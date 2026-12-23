@@ -34,13 +34,14 @@ This repository contains the ongoing work of documenting people, families, event
    - Clear documentation of uncertainty and source criticism
 
 ### Repository structure (initial)
-/
-├── README.md
-├── LICENSE
-├── docs/                  # Theoretical framework, methodology, schema discussions
-├── data/                  # Structured data (JSON, CSV, future database exports)
-├── sources/               # Notes on archival sources and transcriptions
-└── scripts/               # Helper scripts (future)
+
+- `/` (root)
+  - `README.md`
+  - `LICENSE`
+  - `docs/` → Theoretical framework, methodology, schema discussions
+  - `data/` → Structured data (JSON, CSV, future database exports)
+  - `sources/` → Notes on archival sources and transcriptions
+  - `scripts/` → Helper scripts (future)
 
 ### Status
 Early stage – theoretical foundation and database schema are under active development.
