@@ -1,6 +1,6 @@
 """Mistakes of sense: entries that are well formed and cannot be true, or hardly. validate.py calls sense(). Nearly all are warnings,
 because the past holds stranger things than a rule foresees (the dead were tried, and an acquitted man could be fined)."""
-import re,collections,math,os
+import re,collections,math,os,unicodedata
 from lib import *; import vocabulary as V,limits as LM
 AFTER={'resides_in','vecino_of','was_in','occupation','age','marriage','stays_in','signature'}
 SERVES={'galleys':'(?:year|month|day|life)','flogging':'(?:lash|stroke)','fine':'(?!lash|year|month|day)','prison':'(?:year|month|day|life)','banishment':'(?:year|month|day|life|league)','presidio':'(?:year|month|day|life)'}
@@ -245,6 +245,22 @@ def sense(d,e,a,P,G,X,F):
         if q=='takes_part_in' and k in D and D[k][1] and when and h.get('value') in('accused','convicted','defendant','witness','petitioner','complainant','judge','author','signatory') and h.get('presence')!='not_there':
             x=rng(X[h['object']]['date'])[0] if h.get('object') in X and X[h['object']].get('date') else None
             if x and x>D[k][1]: a(w(h),'after the person had died: a trial of the dead? Then add presence: not_there. If not, another person')
+    # --- a place that our own text gives somebody and no field of theirs has
+    root=lambda s:norm(re.sub(r'\s*\(.*','',str(s or ''))); mine=collections.defaultdict(set); known=set()
+    for h in L:
+        z=[h.get('place'),*[y.get('place') for y in h.get('places') or [] if isinstance(y,dict)],*([h.get('value')] if h['predicate'] in V.PLACE_ATTRIBUTES else [])]+[y for x in h.get('penalties') or [] if isinstance(x,dict) for y in x.get('places') or [] if isinstance(y,str)]
+        o=(X.get(h.get('object')) or G.get(h.get('object')) or {}) if h['predicate'] in('takes_part_in','stays_in','member_of') else {}; z+=[o.get('place'),o.get('place_affected')]+[y.get('place') for y in o.get('places') or [] if isinstance(y,dict)]
+        for k in(h['subject'],h.get('object')): mine[k]|={root(y) for y in z if y}
+        known|={root(y) for y in z if y}
+    plain=lambda s:''.join(x for x in unicodedata.normalize('NFD',s) if unicodedata.category(x)!='Mn'); people=None; inside=lambda y,t:re.search(r'(?<!\w)'+re.escape(y)+r'(?!\w)',t)
+    for k,p in P.items():
+        t=plain(' '.join(str(p.get(y) or '') for y in('summary_es','life_story_es'))); low=norm(t); lost=sorted(y for y in known-mine[k] if len(y)>3 and y in low and inside(y,low))
+        if lost:   # a surname or a common word is not a place
+            if people is None: people=sorted({plain(str(x)) for q in P.values() for x in [q.get('name')]+(q.get('aliases') or []) if isinstance(x,str) and len(x)>3},key=lambda x:(-len(x),x))
+            for x in people:
+                if x in t: t=t.replace(x,' _ ')
+            low=norm(re.sub(r'(?<!\w)[a-z]\w*',lambda m:m[0] if m[0] in('de','del','la','las','el','los') else ' _ ',t)); lost=[y for y in lost if inside(y,low)]
+        if lost: a('persons.'+str(k),f'our own text names {", ".join(lost)} and no claim or event of this person has it. Were they there? Say so in a field; if not, say what the place was to them')
     limits(e,a,P,X,F,J,L,w,born); general(e,a,P,X,F,J,L,w,born,D)
     marr=collections.defaultdict(set)
     for h in L:

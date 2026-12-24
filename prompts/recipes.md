@@ -96,6 +96,15 @@ Say what each place was. Number the stops only if the source tells their order.
  {"subject":"juan","predicate":"vecino_of","value":"Murcia","source":"juicio","page":"img 8"}]}
 ```
 
+A presence that the text shows and does not say. He was a herdsman of Baza and was taken "guarding cattle by night"; later the court heard him in Murcia:
+
+```json
+{"claims":[
+ {"subject":"juan","predicate":"resides_in","value":"Baza (Granada)","date":"..1600~","sequence":1,"speaker":"researcher","modality":"deduced","basis":"inferred","probability":85,"arguments":["+ the paper calls him a herdsman of Baza, taken while he guarded cattle","- it does not say where the cattle were"],"source":"juicio","page":"img 8"}]}
+```
+
+and on his part in the hearing, `"presence":"present"`.
+
 The town where a court sits or a letter is signed goes on the event (`decided`), and never as `was_in`. Two possible places: `"places":[{"place":"…"},{"place":"…"}]`. A doubtful one: `"place_confidence":50`.
 
 A place that `find.py place` does not know: write it all the same, and add it to a file `places.json` in your folder, in this shape. Look the coordinates up in a gazetteer and say which:

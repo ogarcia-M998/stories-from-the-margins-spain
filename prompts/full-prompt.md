@@ -83,10 +83,10 @@ Go through the document in this order, so that nothing is left out:
 1. **Sources.** One for each document. Complete shelfmark, type, date, link, method.
 2. **People.** Everybody named, and everybody who acts without a name (`descriptor`: "[criada de la posada]"). Full name as written, other spellings in `spellings`, nicknames in `aliases`, sex, level, and `summary_es` of one to three sentences. For `main` people also `life_story_es`, in the order the life was lived.
 3. **Groups of people and institutions** (`collectives`).
-4. **Events.** One for each act or decision: an arrest, a sentence and an appeal are three. Title neutral and plain, date, place **with its role**, what happened, whether it is established or alleged.
+4. **Events.** If their papers call somebody by the name of a group, put it in `groups`. One for each act or decision: an arrest, a sentence and an appeal are three. Title neutral and plain, date, place **with its role**, what happened, whether it is established or alleged.
 5. **The part each person had** (`takes_part_in`), with offences, outcomes, penalties and harms.
 6. **Names applied** (`group`, `called`), each with the word in `term`, the speaker and the stance.
-7. **Origin, home, presence and journeys**: every place, with what it was for that person, and the order if the source tells it.
+7. **Origin, home, presence and journeys**: every place, with what it was for that person, and the order if the source tells it. Write the life as a list of stops first (where, when, how we know) and then check that each stop is a field. A place where they worked, were arrested, heard, jailed or married is a place where they were: if the text shows it and does not say it, enter it as an inference, never as a statement ([guide](../docs/EXTRACTION_GUIDE.md#places-and-journeys)).
 8. **Birth, baptism, age, marriage, children, death, burial.**
 9. **Ties**: kin, master and enslaved, employer and servant, godparents, neighbours, partners.
 10. **Work, goods and money**: trade in the words of the source, wages, debts, prices, dowries, ransoms, fines.
@@ -107,7 +107,7 @@ The faults that the reviews of this database found most often:
 - An order taken as proof that the thing was done.
 - "Vecino de" taken as living there that day, and "natural de" as having come from there that year.
 - Who pays and who is paid, turned round.
-- A place that appears in the title or in the summary and in no field.
+- A place that appears in the title or in the summary and in no field. The commonest case: a life told in order in `life_story_es`, of which the fields hold only the birthplace and the trial.
 - The date of the paper used as the date of a fact that happened before it.
 - Two people of one name made one.
 

@@ -19,6 +19,8 @@ These are the forks where two careful people entered the same paper differently.
 | Wanted by a court, never found | Event with subtype `requisitoria`, `place_role: decided`, for the court. Where they were sought: `was_in` with `presence: sought_in` |
 | `resides_in`, `vecino_of` or `was_in`? | "Vecino de": `vecino_of`. Lives there or has a house: `resides_in`. Anything else: `was_in` with `presence` |
 | Only a town after the name ("Juan Núñez, de Ocaña") | `vecino_of` for a free adult. It is a domicile, not a presence. Never `resides_in` with the day of the paper |
+| The text shows that they were there and does not say it | In an event: `presence: present` on `takes_part_in`. Otherwise `was_in` or `resides_in`, `modality: deduced`, `basis: inferred`, with `probability` and `arguments` |
+| Tried by a court: were they at its seat? | Only if the text brings them there: a hearing, a prison, a sentence heard. Then `presence: present`. A notice that looks for them never does |
 | Two papers tell one journey differently | The same `journey`, each with its own numbers and source: the program draws one line for each |
 | Sent to the galleys or to a presidio | Penalty with `places` and `place_sense: sent_to`. If a source finds them there: also `stays_in` |
 | Order of stops not told | Leave `sequence` out. The order of the lines on the page is not an order in time |

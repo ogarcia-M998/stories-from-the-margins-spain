@@ -5,7 +5,7 @@
 1. See everything we have: `python3 tools/find.py show P-…` (or `E-…`, `C-…`, `F-…`, `L-…`). Note which facts have a page and a quotation, which are marked `catalogue` or `deduced`, and what is absent.
 2. Go to its sources, with the shelfmark and the link that `show` prints. **Read the document again. Do not complete a record from its own summary**: if summary and document disagree, the document wins.
 3. Look for what is usually left out:
-   - places: where they were born, lived, passed through, were held, died, and in which order. An event without a place, or whose place has no role;
+   - places: where they were born, lived, passed through, were held, died, and in which order. An event without a place, or whose place has no role. In the list that `show` prints, look for a place marked `unknown` or `no` where the life story says that something happened to them, and for a step of the life that has no row;
    - dates of facts, apart from the date of the paper;
    - work, wages, rents, debts, dowries, prices, houses;
    - parents, partners, children, godparents, masters, friends;
