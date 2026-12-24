@@ -59,7 +59,7 @@ People appear with their full names, as the sources give them.
 
 - `data/` → the database: one SQLite file, the same tables as JSON Lines, a graph, and a dictionary. Start with [data/README.md](data/README.md)
 - `prompts/` → [complete instructions, for an AI model or a person](prompts/README.md), to find and add people, events, groups, places and sources
-- `docs/` → [how the database is built and why](docs/SCHEMA.md), [how each thing is entered](docs/EXTRACTION_GUIDE.md), [what to do in doubt](docs/DECISION_RULES.md), and [every field and code](docs/data-dictionary.md)
+- `docs/` → [how the database is built and why](docs/SCHEMA.md), [how each thing is entered](docs/EXTRACTION_GUIDE.md), [what to do in doubt](docs/DECISION_RULES.md), [every field and code](docs/data-dictionary.md), and the [theoretical framework](docs/THEORETICAL_FRAMEWORK.md) with its [authors and terms](docs/AUTHORS_AND_TERMS.md)
 - `tools/` → `find.py` looks things up in the database; `check_batch.py` checks new material. They need only Python 3
 - `contributions/` → [new material, waiting to be loaded](contributions/README.md), with a worked example
 - [CONTRIBUTING.md](CONTRIBUTING.md) → how to correct or add something
