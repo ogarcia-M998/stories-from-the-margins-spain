@@ -332,11 +332,6 @@ def validate(d,path='',known=None):
             try: r=parse_amount(x['amount'],x.get('system'),V.UNITS)
             except ValueError as z: e(wi,str(z)); continue
             if r[2] in SYSTEM_UNITS and not x.get('system'): a(wi,f'{r[2]} without system: it will not be added up')
-        if q in('birth','baptism','age') and h.get('date') and st not in V.NOT_STANDING:
-            try:
-                r=birth_from_age(v,*parse_date(h['date'])) if q=='age' else None
-                if (r[0]>1910 if r else q!='age' and (parse_date(h['date'])[1] or '9')>'1910-12-31') and not any(x.get('subject')==h['subject'] and x.get('predicate') in('death','burial') for x in J): e(w,'possibly living person: born after 1910 without a death')
-            except Exception: pass
     pa={(h['subject'],h['object']) for h in J if h.get('predicate') in('father_of','mother_of') and h.get('object') and h.get('subject') and h.get('status') not in V.OUR_ERROR}
     for x,y in pa:
         if (y,x) in pa and x<y: e('claims',f'{x} and {y} are each a parent of the other')

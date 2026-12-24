@@ -61,7 +61,7 @@ Leave a key out when the report says nothing about it. An empty key is never an 
    A person who denies something is another claim, with `stance: denies`. The word denied goes in `term`; the word put in its place goes in `contrast`.
 5. **No filler.** Missing data: leave the key out. Where a field is required, `unknown`, `not_stated` or `not_recorded` is an answer. Give no percentage that the report does not give. You do estimate `probability` for what you infer, with `arguments` for and against.
 6. **Do not join people across documents** unless the report says they are one. If it is only possible: two persons and `possibly_same`, with `probability`.
-7. **Out**: research on private families, people who may be alive (born after 1910, or only mentioned after 1930, with no death recorded), living researchers as persons.
+7. **Out**: research on private families, researchers as persons, when they only wrote about the history (they are authors of their sources).
 
 ## What goes in
 
