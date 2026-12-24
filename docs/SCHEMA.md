@@ -192,7 +192,7 @@ Some fields exist and are empty in this build, because the papers were read befo
 - **Spanish and English**: titles, summaries and life stories have `_es` and `_en`. For any other Spanish text of ours, look it up in `translations`. Labels of all codes and definitions of the groups are in both. Quotations stay in their language. Where there is no English yet, show the Spanish, marked as Spanish.
 - **Trades**: `claim_trades` sorts about 1,500 wordings into 38 kinds, by rules of ours. Show the wording of the source beside the kind.
 - **Names**: `names` says of each spelling which paper writes it, and `source_basis` how we know. Where it says `not_recorded`, say so.
-- Show who speaks beside every name. Do not offer a list of surnames, or a filter that produces one.
+- Show who speaks beside every name. A surname never shows that somebody belonged to a group.
 
 ## Known limits
 
