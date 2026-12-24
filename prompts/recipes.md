@@ -1,0 +1,176 @@
+# Recipes: one worked case for each kind of thing
+
+*Addressed to the assistant.* Every person and document below is invented. Each block is a piece of a batch, and together they make one that passes the check: a test joins and checks them for each release. Copy the shape, not the facts. The full rules are in the [extraction guide](../docs/EXTRACTION_GUIDE.md) and the [decision rules](../docs/DECISION_RULES.md); the codes, in the [data dictionary](../docs/data-dictionary.md#codes) or with `python3 tools/find.py codes <list>`.
+
+A batch opens like this. Everything else goes inside it.
+
+```json
+{"schema":3,"batch":"example-recipes-01","study":"several","created_on":"2026-12-24","created_by":"Your name","model":"The model, if one did the work","reports":["example-recipes-01/report.md"]}
+```
+
+## A source
+
+One for each document. `method` says how it was seen: `image`, `htr`, `ocr`, `catalogue`, `index`, `study`, `search`.
+
+```json
+{"sources":{
+ "juicio":{"shelfmark":"AHN, Inquisición, 0000, Exp.01","type":"case_file","date":"1625","method":"image","url":"https://pares.cultura.gob.es/"},
+ "carta":{"shelfmark":"AGS, Cámara de Castilla, Libros de cédulas, 000","type":"royal_order","date":"1626","method":"image"},
+ "estudio":{"title":"A. Autora, Un estudio inventado (Madrid, 1990)","type":"book","date":"1990","method":"study"}}}
+```
+
+Known only from the catalogue: `"method":"catalogue"`, and do not say how the case ended.
+
+## A person
+
+With a name, without a name, and one who only passes through the papers.
+
+```json
+{"persons":{
+ "lucia":{"name":"Lucía de Muestra","sex":"female","level":"main","spellings":["Luçia de Muestra"],"aliases":["la Prieta"],"summary_es":"Lavandera, nacida en Baza. Fue esclava en Murcia y consiguió la libertad. La Inquisición la procesó en 1625.","life_story_es":"Lucía de Muestra decía haber nacido en Baza hacia 1595. De niña la llevaron a Lorca y después a Murcia, donde sirvió como esclava a Pedro de Ejemplo. Su libertad costó ochenta ducados, que pagaron ella y su marido, Juan de Prueba. Vivía de lavar ropa. En 1625 una vecina la acusó de hechicería y la Inquisición de Murcia abrió una causa. Ella lo negó."},
+ "juan":{"name":"Juan de Prueba","sex":"male","level":"connected","summary_es":"Aguador, marido de Lucía de Muestra."},
+ "amo":{"name":"Pedro de Ejemplo","sex":"male","level":"connected"},
+ "vecina":{"descriptor":"[vecina que declara contra Lucía]","sex":"female","level":"background"},
+ "hija":{"descriptor":"[hija de Lucía de Muestra]","sex":"female","level":"connected"}}}
+```
+
+## A group of people, or an institution
+
+```json
+{"collectives":{
+ "tribunal":{"description_es":"Tribunal de la Inquisición de Murcia","type":"institution","place":"Murcia","source":"juicio"},
+ "lavanderas":{"description_es":"Lavanderas del río, en Murcia","type":"trade","sex":"female","place":"Murcia","source":"juicio","page":"img 7"}},
+"claims":[
+ {"subject":"lucia","predicate":"member_of","object":"lavanderas","source":"juicio","page":"img 7"},
+ {"subject":"lavanderas","predicate":"size","source":"juicio","page":"img 7","speaker":"witness","speaker_id":"vecina","modality":"alleged","measures":[{"aspect":"present","amount":"20~ person","origin":"stated"}]}]}
+```
+
+## An event
+
+One for each act. The place always with its role. `reality` says if it is established or only alleged.
+
+```json
+{"events":{
+ "causa":{"title_es":"La Inquisición de Murcia procesa a una lavandera por hechicería","type":"PROSECUTION","date":"1625","place":"Murcia","place_role":"decided","reality":"established","level":"main","description_es":"Una vecina la acusa de curar con palabras. No consta el resultado.","offences":["sorcery"],"source":"juicio","page":"img 1-12"},
+ "bando":{"title_es":"Bando que prohíbe a los libertos quedarse en la ciudad","type":"RULE","date":"1626-05","place":"Murcia","place_role":"took_effect","reality":"established","level":"main","groups":["LEG.FREED"],"description_es":"Manda salir en veinte días a los libertos sin oficio. No consta que se cumpliera.","source":"carta","page":"img 4",
+  "impacts":[{"group_code":"LEG.FREED","domain":"residence","direction":"worsens","mechanism":"relocate","scope_ordered":"locality","basis":"text"}]}},
+"claims":[
+ {"subject":"bando","predicate":"threatens","source":"carta","page":"img 4","speaker":"administration","penalties":[{"kind":"banishment","state":"threatened"}]}]}
+```
+
+## The part somebody had in an event
+
+`accused` is not `convicted`. The clerk is not the speaker. A victim always needs a harm.
+
+```json
+{"claims":[
+ {"subject":"lucia","predicate":"takes_part_in","object":"causa","value":"accused","modality":"charged","speaker":"prosecutor","source":"juicio","page":"img 1","offences":[{"code":"sorcery","our_words":"hechicería"}]},
+ {"subject":"vecina","predicate":"takes_part_in","object":"causa","value":"witness","source":"juicio","page":"img 2"},
+ {"subject":"lucia","predicate":"charged_with","stance":"denies","speaker":"self","modality":"alleged","source":"juicio","page":"img 9","offences":[{"code":"sorcery","our_words":"hechicería"}]}]}
+```
+
+A sentence, when there is one: `"value":"convicted"`, `"modality":"ruled"`, `"outcomes":[{"code":"convicted","date":"1626-02"}]`, `"penalties":[{"kind":"banishment","state":"ordered"}]`. Ordered is not carried out.
+
+## A name applied to a person
+
+Three voices, three claims. `term` only for a word that stands between «…» in your report; otherwise `term_unconfirmed`.
+
+```json
+{"claims":[
+ {"subject":"lucia","predicate":"group","value":"ORI.MULATO","term_unconfirmed":"mulata","speaker":"witness","speaker_id":"vecina","stance":"affirms","modality":"alleged","source":"juicio","page":"img 2"},
+ {"subject":"lucia","predicate":"group","value":"LEG.FREED","term_unconfirmed":"libre","speaker":"self","stance":"affirms","modality":"alleged","source":"juicio","page":"img 8"},
+ {"subject":"lucia","predicate":"called","term_unconfirmed":"buena cristiana","value":"buena cristiana","speaker":"self","modality":"alleged","source":"juicio","page":"img 8"}]}
+```
+
+A name we work out: `"speaker":"researcher","modality":"deduced"`, with the reason in `note`. Never from a surname.
+
+## Places and a journey
+
+Say what each place was. Number the stops only if the source tells their order.
+
+```json
+{"claims":[
+ {"subject":"lucia","predicate":"native_of","value":"Baza (Granada)","speaker":"self","modality":"alleged","source":"juicio","page":"img 8"},
+ {"subject":"lucia","predicate":"was_in","value":"Lorca (Murcia)","presence":"passed_through","journey":"to-murcia","sequence":1,"speaker":"self","modality":"alleged","source":"juicio","page":"img 8"},
+ {"subject":"lucia","predicate":"was_in","value":"Murcia","presence":"arrived","journey":"to-murcia","sequence":2,"date":"1605~","speaker":"self","modality":"alleged","source":"juicio","page":"img 8"},
+ {"subject":"juan","predicate":"vecino_of","value":"Murcia","source":"juicio","page":"img 8"}]}
+```
+
+The town where a court sits or a letter is signed goes on the event (`decided`), and never as `was_in`. Two possible places: `"places":[{"place":"…"},{"place":"…"}]`. A doubtful one: `"place_confidence":50`.
+
+A place that `find.py place` does not know: write it all the same, and add it to a file `places.json` in your folder, in this shape. Look the coordinates up in a gazetteer and say which:
+
+```text
+{"places":[{"id":"L-villar-de-prueba-cuenca","name":"Villar de Prueba","type":"village","province":"Cuenca","region":"Castilla-La Mancha","country":"España","lat":40.00,"lon":-2.00,"radius_km":2,"coordinate_origin":"gazetteer","checked":1,"note":"IGN, Nomenclátor"}],
+ "wordings":{"Villar de Prueba (Cuenca)":{"id":"L-villar-de-prueba-cuenca","confidence":95}},
+ "not_located":{"El Villar":"Hay muchos y la ficha no da pista"}}
+```
+
+## Birth, age, marriage, children, death
+
+The subject **is** the predicate of the object: Lucía is the mother of the girl.
+
+```json
+{"claims":[
+ {"subject":"lucia","predicate":"age","value":"30~","date":"1625","speaker":"self","source":"juicio","page":"img 8"},
+ {"subject":"lucia","predicate":"spouse_of","object":"juan","basis":"written","source":"juicio","page":"img 8"},
+ {"subject":"lucia","predicate":"mother_of","object":"hija","basis":"written","source":"juicio","page":"img 8"},
+ {"subject":"hija","predicate":"baptism","date":"1620-03-02","place":"Murcia","source":"juicio","page":"img 8"},
+ {"subject":"juan","predicate":"death","date":"..1626","source":"carta","page":"img 4"}]}
+```
+
+Kinship that we propose: `"basis":"inferred","modality":"deduced","probability":70,"arguments":["+ …","- …"]`.
+
+## Slavery, service and work
+
+```json
+{"claims":[
+ {"subject":"amo","predicate":"master_of","object":"lucia","date":"..1615","speaker":"self","modality":"alleged","source":"juicio","page":"img 8","basis":"written"},
+ {"subject":"lucia","predicate":"occupation","value":"lavandera","term_unconfirmed":"lavandera","source":"juicio","page":"img 7"}]}
+```
+
+Here "self" is wrong if Lucía is the one who tells it, because the subject is her master. Then write `"speaker":"litigant","speaker_id":"lucia"`, or the kind of speaker she is in that act.
+
+## Money
+
+`in` is received, held or owed to them. `out` is paid or owed by them. Read who pays before writing it.
+
+```json
+{"claims":[
+ {"subject":"lucia","predicate":"property","value":"Pagó con su marido ochenta ducados por su libertad","date":"1615~","speaker":"self","modality":"alleged","source":"juicio","page":"img 8","money":[{"kind":"freedom_price","amount":"80 ducado","system":"CAS","direction":"out","payment":"paid","paid_by":"self"}]}]}
+```
+
+## What somebody was made to suffer
+
+The harm is an event of its own when it has its own day, or its own teller.
+
+```json
+{"events":{"tormento":{"title_es":"Lucía de Muestra dice que la interrogaron con tormento","type":"VIOLENCE","date":"1625","place":"Murcia","place_role":"happened","reality":"alleged","level":"main","description_es":"Lo cuenta ella. El acta no lo recoge.","speaker":"self","source":"juicio","page":"img 11"}},
+"claims":[
+ {"subject":"tormento","predicate":"part_of","object":"causa","source":"juicio","page":"img 11"},
+ {"subject":"lucia","predicate":"takes_part_in","object":"tormento","value":"victim","speaker":"self","modality":"alleged","source":"juicio","page":"img 11","harms":[{"code":"torture","our_words":"dice que le dieron tormento"}]}]}
+```
+
+## Two people who may be one
+
+```json
+{"persons":{"otra":{"name":"Lucía de Muestra","sex":"female","level":"connected","not_to_confuse_with":"la lavandera de Murcia procesada en 1625","summary_es":"Vendía fruta en Cartagena en 1626."}},
+"claims":[
+ {"subject":"otra","predicate":"was_in","value":"Cartagena (Murcia)","presence":"present","date":"1626","source":"carta","page":"img 6"},
+ {"subject":"otra","predicate":"possibly_same","object":"lucia","basis":"inferred","modality":"deduced","speaker":"researcher","probability":35,"arguments":["+ mismo nombre y tierra","- otro oficio, y nadie las une"],"source":"carta"}]}
+```
+
+## What a scholar says
+
+```json
+{"claims":[
+ {"subject":"lucia","predicate":"testimony","value":"Una autora cree que la acusación nació de una deuda","speaker":"scholar","speaker_id":"A. Autora","modality":"alleged","source":"estudio","page":"p. 40"}]}
+```
+
+## What was read, what was not, and what is only a lead
+
+```json
+{"readings":[{"source":"juicio","images_read":"1-12","images_not_read":"13-39","reader":"ai_model","read_on":"2026-12-24"}],
+"discarded":[{"what":"Otra Lucía, de Cádiz","reason":"Solo coincide el nombre"}],
+"leads":[{"what":"Pleito de una lavandera liberta en Murcia, 1618","seen_in":"Buscador de PARES, solo el título","date":"1618","place":"Murcia"}]}
+```

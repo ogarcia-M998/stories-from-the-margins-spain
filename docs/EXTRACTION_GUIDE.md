@@ -1,0 +1,200 @@
+# Extraction guide (schema 3)
+
+> **In this repository**, new material goes in a folder of `contributions/`, is checked with `tools/check_batch.py`, and is loaded by whoever keeps the database. `tools/build.py`, `tools/correct.py` and `data/decisions/` belong to the working files: to correct or join what is already here, use `corrections` in your batch, or open an issue. Start with the [full prompt](../prompts/full-prompt.md).
+
+You turn written reports into **batches**: one JSON file each, in `contributions/<batch>/<batch>.json`. What is not in the report does not exist.
+
+- Names of fields and codes are in English. Texts you write (`summary_es`, `description_es`, `title_es`, `value`, `note`) are in Spanish. Quotations, `term` and `words` keep the words of the source.
+- Every key that may be written: [batch-keys.md](batch-keys.md). Every code and its meaning: [data-dictionary.md](data-dictionary.md#codes).
+- When you doubt between two ways of entering something: [DECISION_RULES.md](DECISION_RULES.md). Read it before your first batch.
+- Check each batch: `python3 tools/check_batch.py contributions/<batch>`. It must show 0 errors. Read every warning.
+
+## The keys you will nearly always use
+
+There are many keys. Most claims need these, and nothing else:
+
+- **What**: `subject`, `predicate`, and `object` (another record) or `value` (a text or a code).
+- **From where**: `source`, `page`, `quote`.
+- **Who says it and how**: `speaker`, `speaker_id`, `modality`, `stance`.
+- **When and where**: `date`, `place`.
+- **On `takes_part_in`**: `value` (the part they had), and `offences`, `outcomes`, `penalties`, `harms`.
+- **On `group` and `called`**: `term`.
+
+Leave a key out when the report says nothing about it. An empty key is never an error, except those that the check asks for.
+
+## Principles
+
+1. **Everything is said by somebody.** `modality` gives its force:
+
+   | Code | Use |
+   |---|---|
+   | `recorded` | The document states it directly: entry, signature, sentence passed |
+   | `alleged` | A party or a witness says so |
+   | `charged` | A charge, or a complaint lodged with a judge |
+   | `ruled` | Declared proven by whoever decides |
+   | `ordered` | Ordered. It is not known that it was done |
+   | `deduced` | We infer it. Goes with `speaker: researcher` |
+   | `asked` | A question put to a witness or to an accused person. It is not a statement and never counts as one |
+
+2. **Say who speaks.** `speaker` is the kind of speaker; `speaker_id` is the person or the court, by key or by name. A witness, and the Inquisition, need `speaker_id`; if the report gives no name write `"not named in the report"`. A lawyer needs `on_behalf_of`.
+   - `self` means that **the subject of the claim** speaks. If Ana says who her master was, and the subject is the master, the speaker is not `self`: write the kind that Ana is in that act (`witness`, `litigant`, `family`…), with `speaker_id: ana`.
+   - Words that somebody told and another wrote: in a statement before a court, the speaker is whoever declared. In a letter or a chronicle, the speaker is the writer, and `heard_from` is whoever told them.
+   - Consent (`consent.*`) always needs a speaker of the period or a scholar.
+
+  `said_in` is the event where the word was said. `decided_by` is the office that decided. `heard_from` is who told the speaker.
+3. **A name somebody applies, a charge and our own label are three things.**
+   - `group`: a name applied to a person. Needs `speaker` and `stance`.
+   - `charged_with`, or `offences` on `takes_part_in`: what somebody was tried for. Never a `group`. `charged_with` always carries `offences`.
+   - `offences` on an event: a list of codes that says what the case is about, and names nobody.
+   - `called`: any other word that classes a person ("cristiano viejo", "de sano juicio", "vecino honrado"), with the word in `term`.
+   - What WE conclude: `speaker: researcher`, `modality: deduced`, with `grounds` and a source.
+   - A surname, a trade, a street or a parent never gives a group.
+4. **Error, denial and later ruling are different.** `status`:
+
+   | Code | Use |
+   |---|---|
+   | `corrected`, `refuted` | WE were wrong, or misread. Needs `reason` |
+   | `superseded` | It was true and something replaced it, such as a sentence changed on appeal. Needs `reason` and `superseded_by` |
+   | `overruled` | It was really said, and somebody with authority later denied it. Needs `reason` |
+   | `disputed` | The sources disagree and nobody can settle it. Both claims stay |
+
+   A person who denies something is another claim, with `stance: denies`. The word denied goes in `term`; the word put in its place goes in `contrast`.
+5. **No filler.** Missing data: leave the key out. Where a field is required, `unknown`, `not_stated` or `not_recorded` is an answer. Give no percentage that the report does not give. You do estimate `probability` for what you infer, with `arguments` for and against.
+6. **Do not join people across documents** unless the report says they are one. If it is only possible: two persons and `possibly_same`, with `probability`.
+7. **Out**: research on private families, people who may be alive (born after 1910, or only mentioned after 1930, with no death recorded), living researchers as persons.
+
+## What goes in
+
+**Marginality decides who enters. After that, their whole documented life enters**: birth, kin, work, journeys, houses, goods, faith, friendships and ordinary days. Well-known cases enter like any other.
+
+- **Persons.** `level` says why we follow them: `main`, `connected` (kin, owner, partner, with a life of their own in the papers), `background` (judge, clerk, witness in passing). It never says that somebody was marginal. `study` says through which area we reached them. It is not an identity. A person without a name has a `descriptor`.
+- **Collectives.** People acting or named together, a prison, a hospital, a tribunal. Always `type` and `source`. Its size is a claim, `size`.
+- **Events.** Something that happened, was ordered or was claimed. Births, marriages and deaths are claims, not events. `title_es` is neutral and plain. `type` is one of `RULE`, `MEASURE`, `PROSECUTION`, `LAWSUIT`, `GRACE`, `JURISDICTION`, `OWN_ACTION`, `VIOLENCE`, `TRAFFICKING`, `CATASTROPHE`, `RELIEF`, `ASSOCIATION`, `EXPEDITION`, `EVERYDAY`. `reality: absence` says that something was NOT there; the groups go in `absent_groups`.
+- `summary_es`: one to three sentences, with dates and place. `life_story_es`: 80 to 300 words, in the order the life was lived, never opening with the accusation.
+
+## Places and journeys
+
+A profile must be able to draw the route of a person on a map and follow it in time. **Every place needs its meaning.**
+
+- What the place was for a person comes from the predicate: `native_of`, `birth`, `vecino_of` (a domicile in law), `resides_in`, `marriage`, `death`, `burial`, `stays_in`. For the rest, use `was_in` with `presence`: `present`, `arrived`, `left`, `passed_through`, `bound_for` (nobody says they got there), `sent_to`, `sought_in`, `barred_from`, `not_there`.
+- What the place was for an event goes in `place_role`: `happened`, `decided` (the seat of whoever decided), `took_effect`, `published`, `lived_there`, `unknown`. **The seat of a court, or the town where a notice was printed, is never a place where the accused was.**
+- **A place that your title or your summary names must also be in a field**: in the event with its role, in the person with its claim. The map reads fields, not sentences.
+- **Order without dates.** When the source tells the order, number the stops with `sequence` (1, 2, 3…). When it tells one journey, give all its stops the same `journey`, a short name such as `"flight-1575"`. If the order is not told, leave `sequence` out: no line will be drawn.
+- `duration`: how long, in the words of the source, when there are no dates.
+- `place`: today's name, with province or country in brackets if it could be confused. `place_words`: as the document writes it. Doubtful: `place_confidence`, 0 to 100. Two candidates: `places: [{"place":"Écija (Sevilla)"},{"place":"Fuente Palmera (Córdoba)"}]`.
+- Where a punishment sends somebody, or from where it bans them: in the penalty, `places` with `place_sense` (`sent_to`, `barred_from`).
+
+## Dates
+
+`1682` · `1682-09` · `1682-09-07` · `1670~` (about) · `1679..1691` · `..1688` · `1688..` · `?` at the end for a doubtful reading. The date is that of the fact. When it was said goes in `date_said`. A range needs `date_kind`: `within` (some time between), `duration` (from the first to the last), `several_dates`, `scope_only`, `published`, `unknown`. `date` with `date_end` is something that lasted. An implausible age: `exclude_from_dates: true`.
+
+- **A fact with no known date**, when a date is required (events): the widest range that the paper allows, with `date_kind: within`. "Before the trial of 1686" is `..1686`. Never the date of the paper as if it were that of the fact.
+- **`date` is always in our reckoning**: the year begins on 1 January. If the document counts otherwise (years of the Incarnation, of the Hijra, of the Jewish calendar), convert it, and keep its own words in `date_as_written`, with `calendar`. In the Crown of Aragon and in many notarial papers, a day between 1 January and 24 March may belong to the next year of ours: check it, or write `within` with both years.
+- An age "about 28" goes as `28~`.
+
+## Cases: offence, ending, punishment, harm (on `takes_part_in`)
+
+- `offences`: `[{"code","words","act","degree"}]`, with role `accused` or `convicted`. `act`: 120 characters at most, never graphic.
+- `outcomes`: `[{"code","date"}]`. `penalties`: `[{"kind","amount","state","joint","each","places","place_sense"}]`. `state` says if it was `ordered`, `confirmed`, `changed`, `carried_out`, `not_carried_out` or `unknown`. An order is not proof that it was done.
+- A sentence changed on appeal: two claims. The first is `superseded`, with `superseded_by` the key of the second.
+- A punishment ordered **only if** something is so: `state: conditional`, with the condition in `condition` ("only if they are the bandits of Naples").
+- A punishment that a law, an order or an edict announces for whoever breaks it: predicate `threatens` on the event, with `penalties` in state `threatened`. Nobody has been punished yet.
+- "Absuelto de la instancia" is `acquitted_of_instance`: the case can be opened again. `acquitted` is only for a full acquittal.
+- Tried after death, or in their absence: `presence: not_there` on `takes_part_in`. The map will not place them at the trial.
+- `harms`: `[{"code","words"}]`, with `speaker`. **A `victim` always needs one**. `harm_not_stated` means that the paper does not say it; look first in the description of the event. `harm_not_coded` means that the paper may say it and nobody has looked.
+- What a speaker says about somebody's will is a code `consent.*` with `speaker`. Never inferred from silence.
+- `proof`: what was examined as evidence, with a code `proof.*`, on the event.
+- **Names.** Write everybody's name as the paper gives it, victims and children included. Never leave one out, shorten it or replace it. Without a name in the paper: no `name`, and a `descriptor`.
+
+## Money (`money`, on any claim of a person or collective; new claims use `property`)
+
+Record it for anyone. No conflict and no label is needed.
+
+- `amount`, in the singular and as the source counts it: `1444 libra 17 sueldo 6 dinero` · `1.5 real` · `27..28 ducado` · `2000.. ducado` (more than) · `17000~ maravedi` · `105|150 real` (two readings) · `30 fanega trigo` · `?` (no figure) · `none`.
+- `system` when the source or the place of payment settles it; add `system_inferred: true` if it is only the place.
+- `direction`: `in` receives, holds or is owed; `out` pays or owes. **Read who pays before you write it.**
+- `per`, `times`, `payment` (claimed, promised, owed, part_paid, paid, forgiven). One price or one sum for several people: `for_how_many`, with the number. One sum entered on several records: the same `joint` key. A sum for each member of a collective: `each: true`. Parts of a total: `part: true`.
+- `freedom_price` needs `paid_by`. `price_of_person` goes on the enslaved person and is never their wealth.
+
+## What an event did (`impacts`)
+
+`[{"group_code","domain","direction","mechanism","basis","grounds","speaker","compared_with","target","agent"}]`. One row per side of life. `group_code` only if it was aimed at a group. `mechanism`: see the rules. `basis`: `text`, `documented_consequence` or `inference`. `compared_with`: who, in the same paper, was treated otherwise.
+
+## Stays (`stays_in`, in a collective)
+
+`value` is the capacity: `professed`, `vowed`, `sheltered`, `sent_there`, `deposited`, `prisoner`, `patient`, `forced`, `works_there`, `lives_there`.
+
+## Who decided, and on what (easily forgotten: not one row so far)
+
+For every case ask: `said_in` (in which act), `decided_by`, `on_behalf_of`, the questions put to witnesses (`modality: asked`), the evidence examined (`proof`), who set it going (`started_by`) and what was at stake (`at_stake`).
+
+## Sizes (`size`, on an event or a collective)
+
+`measures`: `[{"aspect","amount","origin","formula","sex","out_of"}]`, with `speaker`. `amount` has a unit: `300..400 household`, `1500.. person`. `origin`: `stated`, `calculated` or `estimated` (the last two need `formula`). Rival figures are rival claims. **Never use the number of people we have entered as the size of an event.**
+
+## Ties
+
+The subject IS the predicate of the object: `isabel mother_of rafael`; `acosta master_of fatima`. `relative_of` and `tied_to`: the subject is the `value` of the object.
+
+- `tie_kind` for a parent: `birth`, `adoptive`, `foster`, `step`. Leave it out if the source does not say.
+- `basis: written` = a source states the tie. `basis: inferred` = we propose it, with `probability` and `arguments`.
+- `cause_of` only when a speaker says that one thing led to another. If it only came after: `follows`.
+- Sharing a place or a file does not create a tie.
+
+## Sex and gender
+
+`sex` on the person is our index. Fill it on a collective too when the report says that all are women, or men. For a sum paid to the women, or the men, of a mixed crew: `of_sex` in `money`. `of_sex` is always that of whoever did the work. For the wages of boys and girls leave it out unless the paper says it, and write their age in `words`. Predicate `sex` only when a source discusses it; it needs `speaker` and `term`. If two claims about a collective disagree, its summary shows `mixed`: write in `note` that they disagree. Women are not a group. When **the source** gives being a woman or a man as a reason: `grounds: ["sex"]`, with speaker and text, and every other reason given beside it (`poverty`, `widowhood_or_marriage`, `age`, `honour`). `applies_to_sex` on an impact needs the same. When it is an argument, ours or a scholar's: `gender_reading`, with `speaker` and `stance`.
+
+## Quotations and passages
+
+- **`quote` on every claim whose words the report transcribes**, copied letter by letter. The program finds the whole passage, files it apart and never changes it.
+- In a report, the words of a document stand between «…» or in a block quotation, with shelfmark and folio beside them. Never put words of yours there.
+- A block quotation without «» may mix words of the report. It counts as copied only when somebody has read it and listed it in `data/passages/declared-blocks.json`. It is quicker to put the «» in the report.
+- `term` and `words` must also stand between quotation marks in the report. If they do not, use `term_unconfirmed` and `our_words`.
+- `[...]` needs a rule in `transcription_rules`: `gap_unread`, `gap_damaged` or `gap_skipped`.
+- A long transcription goes in `passages`. If you read it in a study, `source` is the document and `read_in_source` is the study.
+- A second reading: a new passage with a key, and in `checks`: `{"passage":"T-…","second_passage":"my-key","result":"differs","differing_words":"…","preferred":"my-key","reason":"…"}`. If it was made without seeing the first, `blind: true`.
+- What was read and what was not: `readings`. Something seen only in a search engine: `leads`. It is not data. What somebody says about a document itself (`forged`, `misdated`, `copy`…): `source_remarks`.
+- `shelfmark` always complete and written the same way. Folio and image go in `page`.
+
+## Complete example
+
+The people are invented.
+
+```json
+{"schema":3,"batch":"example-area-01","study":"work_and_lawsuits","created_on":"2026-12-24","created_by":"Name of the person","reports":["example/report.md"],
+ "sources":{"f1":{"shelfmark":"ARCHV, Registro de Ejecutorias, caja 0000,00","type":"royal_order","date":"1575","method":"image"}},
+ "persons":{
+  "ana":{"name":"Ana de Prueba","sex":"female","level":"main","study":["work_and_lawsuits"],"summary_es":"Criada en Valladolid. En 1575 reclamó su salario a su amo."},
+  "amo":{"name":"Pedro de Ejemplo","sex":"male","level":"connected"}},
+ "collectives":{"alcalde":{"description_es":"Alcalde de Valladolid","type":"office","place":"Valladolid","source":"f1"}},
+ "events":{"pleito":{"title_es":"Una criada reclama su salario ante el alcalde","type":"LAWSUIT","date":"1575-03","place":"Valladolid","place_role":"happened","reality":"established","level":"main","description_es":"Ana pide seis ducados que su amo le debe.","source":"f1","page":"img 3"}},
+ "claims":[
+  {"subject":"ana","predicate":"native_of","value":"Toro (Zamora)","speaker":"self","source":"f1","page":"img 3"},
+  {"subject":"ana","predicate":"was_in","value":"Tordesillas (Valladolid)","presence":"passed_through","journey":"to-valladolid","sequence":1,"modality":"alleged","speaker":"self","source":"f1","page":"img 3"},
+  {"subject":"ana","predicate":"was_in","value":"Valladolid","presence":"arrived","journey":"to-valladolid","sequence":2,"date":"1572~","modality":"alleged","speaker":"self","source":"f1","page":"img 3"},
+  {"subject":"amo","predicate":"employer_of","object":"ana","modality":"alleged","speaker":"litigant","speaker_id":"ana","source":"f1","page":"img 3"},
+  {"subject":"ana","predicate":"property","value":"Su amo le debe seis ducados de salario","object":"amo","date":"1575","modality":"alleged","speaker":"self","source":"f1","page":"img 3",
+   "money":[{"kind":"wage","amount":"6 ducado","system":"CAS","payment":"owed"}]},
+  {"subject":"ana","predicate":"takes_part_in","object":"pleito","value":"complainant","source":"f1","page":"img 3","outcomes":[{"code":"claim_won"}],"decided_by":"alcalde"},
+  {"subject":"amo","predicate":"takes_part_in","object":"pleito","value":"accused","source":"f1","page":"img 3"},
+  {"subject":"ana","predicate":"condition","codes":["literacy.does_not_sign"],"date":"1575","source":"f1","page":"img 9"}]}
+```
+
+## Rules of form
+
+- Local keys: lower case and hyphens. Never write an `id`: the program gives it, keeps it for ever and writes it into the batch.
+- 60 persons per batch at most. Name it `<area>-<topic>-NN`, without the name of a person.
+- The batch carries its date and author, and the model if a program read the sources.
+
+## Afterwards: correct, contest, read again, withdraw
+
+| You want to… | Do this |
+|---|---|
+| Correct a slip of ours: a shelfmark, a page, a date | `python3 tools/correct.py F-… shelfmark="…" --cause entry --reason "…"`, then build. It changes every batch that holds it, keeps the identifier and leaves a note |
+| Add facts to a batch already in | Copy it from `data/batches/` to `incoming/`, add, keep every `id`, bring it in |
+| Say that a claim is wrong | A decision `refute` ([decisions.md](decisions.md)). It stays, marked, with the reason |
+| Give a better reading of a passage | A new passage and a `checks` entry (above). The old one stays |
+| Contest what is said of somebody, as a descendant or a community | `objections`: `{"about":"P-…","kind":"harmful","raised_by":"…","raised_on":"…","text":"…","state":"open"}`. While it is open, the public copy leaves it out |
+| Join or separate people | Decisions `same_person` (95 or more), `not_same`, or `cancel` |
+| Withdraw a claim or a whole batch | A decision `withdraw`. The identifiers stay in the list `withdrawn`, with the reason |

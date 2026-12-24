@@ -1,0 +1,154 @@
+{
+ "schema": 3,
+ "batch": "example-area",
+ "study": "work_and_lawsuits",
+ "created_on": "2026-12-24",
+ "created_by": "Name of the person",
+ "reports": [
+  "example-area/report.md"
+ ],
+ "sources": {
+  "f1": {
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 0000,00",
+   "type": "royal_order",
+   "date": "1575",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "ana": {
+   "name": "Ana de Prueba",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "work_and_lawsuits"
+   ],
+   "summary_es": "Criada en Valladolid. En 1575 reclamó su salario a su amo."
+  },
+  "amo": {
+   "name": "Pedro de Ejemplo",
+   "sex": "male",
+   "level": "connected"
+  }
+ },
+ "collectives": {
+  "alcalde": {
+   "description_es": "Alcalde de Valladolid",
+   "type": "office",
+   "place": "Valladolid",
+   "source": "f1"
+  }
+ },
+ "events": {
+  "pleito": {
+   "title_es": "Una criada reclama su salario ante el alcalde",
+   "type": "LAWSUIT",
+   "date": "1575-03",
+   "place": "Valladolid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Ana pide seis ducados que su amo le debe.",
+   "source": "f1",
+   "page": "img 3"
+  }
+ },
+ "claims": [
+  {
+   "subject": "ana",
+   "predicate": "native_of",
+   "value": "Toro (Zamora)",
+   "speaker": "self",
+   "source": "f1",
+   "page": "img 3",
+   "quote": "dixo que es natural de Toro"
+  },
+  {
+   "subject": "ana",
+   "predicate": "was_in",
+   "value": "Tordesillas (Valladolid)",
+   "presence": "passed_through",
+   "journey": "to-valladolid",
+   "sequence": 1,
+   "modality": "alleged",
+   "speaker": "self",
+   "source": "f1",
+   "page": "img 3"
+  },
+  {
+   "subject": "ana",
+   "predicate": "was_in",
+   "value": "Valladolid",
+   "presence": "arrived",
+   "journey": "to-valladolid",
+   "sequence": 2,
+   "date": "1572~",
+   "modality": "alleged",
+   "speaker": "self",
+   "source": "f1",
+   "page": "img 3"
+  },
+  {
+   "subject": "amo",
+   "predicate": "employer_of",
+   "object": "ana",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "speaker_id": "ana",
+   "source": "f1",
+   "page": "img 3"
+  },
+  {
+   "subject": "ana",
+   "predicate": "property",
+   "value": "Su amo le debe seis ducados de salario",
+   "object": "amo",
+   "date": "1575",
+   "modality": "alleged",
+   "speaker": "self",
+   "source": "f1",
+   "page": "img 3",
+   "money": [
+    {
+     "kind": "wage",
+     "amount": "6 ducado",
+     "system": "CAS",
+     "payment": "owed"
+    }
+   ]
+  },
+  {
+   "subject": "ana",
+   "predicate": "takes_part_in",
+   "object": "pleito",
+   "value": "complainant",
+   "source": "f1",
+   "page": "img 3",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ],
+   "decided_by": "alcalde"
+  },
+  {
+   "subject": "amo",
+   "predicate": "takes_part_in",
+   "object": "pleito",
+   "value": "accused",
+   "source": "f1",
+   "page": "img 3"
+  },
+  {
+   "subject": "ana",
+   "predicate": "condition",
+   "codes": [
+    "literacy.does_not_sign"
+   ],
+   "date": "1575",
+   "source": "f1",
+   "page": "img 9",
+   "quote": "no firmo por no saber"
+  }
+ ]
+}

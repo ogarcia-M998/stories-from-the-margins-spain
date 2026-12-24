@@ -7,8 +7,8 @@ Marginalia records lives, communities and events at the margins of society in Sp
 - Every table and field: [data dictionary](data-dictionary.md).
 - How the tables connect: diagram (in the working files, not published).
 - Working examples: [queries](../data/DICTIONARY.md).
-- How to enter data: extraction guide (in the working files, not published), decision rules (in the working files, not published) and allowed keys (in the working files, not published).
-- How to join, refute or withdraw: decisions (in the working files, not published).
+- How to enter data: [extraction guide](EXTRACTION_GUIDE.md), [decision rules](DECISION_RULES.md) and [allowed keys](batch-keys.md).
+- How to join, refute or withdraw: [decisions](decisions.md).
 
 ## A claim, not a fact
 
