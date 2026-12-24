@@ -57,7 +57,7 @@ Cases that are already well known enter like any other. `novelty` says how new a
 
 - **what the place was**: where they were born, lived, passed through, were held, were sent, were only sought;
 - **who says otherwise** (`stance`): a place that a speaker denies stays in the list, with `was_there = no`;
-- **whether that puts them there** (`was_there`): `stated` by a source, `implied` because they took part in something that happened there, `legal` for a domicile in law, `origin`, `after_death`, `unknown` or `no`;
+- **whether that puts them there** (`was_there`): `stated` by a source, `implied` when nobody says it in so many words but they married or took part in something there, the text of the event shows them there, or we deduce it, `legal` for a domicile in law, `origin`, `after_death`, `unknown` or `no`;
 - **where the order comes from** (`order_from`): a date, the order in which the source tells it, or unknown;
 - its date and kind of date, the certainty of the place, the rival places, and the source.
 
@@ -147,7 +147,7 @@ Three questions stay open, and [the queries](../data/DICTIONARY.md) give each on
 
 `event_impacts` says on what side of life an event fell (`domain`), whether it made things worse or better, and by what means (`mechanism`). The means are kept apart because the framework asks for it: to **expel** somebody (`relocate`), to **fix** them in a place (`settle`), to **shut them in** (`confine`), to **count** them (`register`) and to **keep them apart** among the rest (`separate`) are different ways of governing people. A sentence (`punish`) is not the suspicion before it (`accuse`), nor violence without a sentence (`attack`). An insult is not a badge. Plague and drought are `disaster`: nobody decided them. All the effects loaded by December 2026, 1,747 in both builds, were reread one by one with these definitions, by an AI model, against our own descriptions and not against the documents. (An earlier version of this page said so when a third had not been read. That was wrong. They have been read since.)
 
-`event_groups` is an index for finding events. `named_by` says whose word the name is: show it beside every count of events by group. `only_in_another_paper` means that the period does use the name of one of them, but not in the papers of this event.
+`event_groups` is an index for finding events. `named_by` says whose word the name is: show it beside every count of events by group. `only_in_another_paper` means that the period does use the name of one of them, but not in the papers of this event. `basis` says how the name got there. With `named_in_its_papers` the program took it from a paper of the event, which gives that name to somebody the event is about. Names that we deduced, that a scholar gives, that were denied or doubted, or that only another paper gives do not enter that way. A state that begins and ends, such as being a prisoner or enslaved, enters only if its dates meet those of the event. An event with no group is one where no paper of ours names one, and not one where nobody was set apart.
 
 ## The size of an event
 

@@ -273,7 +273,7 @@ def validate(d,path='',known=None):
         for k in('superseded_by','rests_on','rival_of','same_statement'):
             for x in h.get(k) or []:
                 if x not in CK and not(re.fullmatch(r'[HEPC]-[0-9a-f]{12}',x) and (known is None or x in known)) and not(k=='rests_on' and kind(x)): e(w,f'{k}: there is no claim with the key "{x}"')
-        if (h.get('presence') or h.get('journey')) and not(q=='takes_part_in' and h.get('presence')=='not_there') and not(h.get('place') or h.get('places') or q in V.PLACE_ATTRIBUTES or q=='stays_in'): e(w,'presence and journey need a place')
+        if (h.get('presence') or h.get('journey')) and not(q=='takes_part_in' and h.get('presence') in('present','not_there') and not h.get('journey')) and not(h.get('place') or h.get('places') or q in V.PLACE_ATTRIBUTES or q=='stays_in'): e(w,'presence and journey need a place')
         if h.get('presence') and q in('native_of','vecino_of','birth','baptism','burial','death'): e(w,f'{q} already says what the place is: leave presence out, or use was_in')
         if h.get('journey') and h.get('sequence') is None and not h.get('date'): e(w,'a stop of a journey needs its order (sequence) or its date')
         if h.get('journey') and q not in('was_in','resides_in','stays_in','occurred_at'): e(w,'journey goes with was_in, resides_in, stays_in or, for an event, occurred_at')
