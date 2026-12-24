@@ -33,13 +33,13 @@ This repository contains the ongoing work of documenting people, families, event
    - Open, queryable dataset  
    - Clear documentation of uncertainty and source criticism
 
-### The database today: release 6.0.1
+### The database today: release 6.0.2
 
 | | |
 |---|---|
 | People | 9,844 (8,890 with a name) |
-| Events | 4,521 |
-| Statements, each with its source | 62,850 |
+| Events | 4,529 |
+| Statements, each with its source | 63,101 |
 | Sources | 3,333 |
 | Passages copied from documents | 5,800 |
 | Sums of money | 2,127 |
@@ -58,8 +58,17 @@ People appear with their full names, as the sources give them.
 ### Repository structure
 
 - `data/` → the database: one SQLite file, the same tables as JSON Lines, a graph, and a dictionary. Start with [data/README.md](data/README.md)
-- `docs/` → [how the database is built and why](docs/SCHEMA.md), and [every field and code](docs/data-dictionary.md)
+- `prompts/` → [complete instructions, for an AI model or a person](prompts/README.md), to find and add people, events, groups, places and sources
+- `docs/` → [how the database is built and why](docs/SCHEMA.md), [how each thing is entered](docs/EXTRACTION_GUIDE.md), [what to do in doubt](docs/DECISION_RULES.md), and [every field and code](docs/data-dictionary.md)
+- `tools/` → `find.py` looks things up in the database; `check_batch.py` checks new material. They need only Python 3
+- `contributions/` → [new material, waiting to be loaded](contributions/README.md), with a worked example
 - [CONTRIBUTING.md](CONTRIBUTING.md) → how to correct or add something
+
+### Add to the database
+
+Give this to any AI assistant that can read the repository, with your own subject in the brackets:
+
+> Read AGENTS.md and prompts/full-prompt.md. Then find and enter new material about [the people called agotes in the valley of Baztán, 1550 to 1650]. Stop after [three] documents and show me the result of the check.
 
 ### Status
 The design has passed through five rounds of critical review. The data keeps growing and has known gaps.
@@ -70,4 +79,4 @@ The design has passed through five rounds of critical review. The data keeps gro
 Words copied from archives and books keep the terms of whoever holds them.
 
 ### Citation
-If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.1. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.
+If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.2. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.

@@ -1,4 +1,4 @@
-# Data, release 6.0.1
+# Data, release 6.0.2
 
 | File | What it is |
 |---|---|
@@ -12,5 +12,7 @@
 gunzip -k marginalia-public.sqlite.gz
 python3 -c "import sqlite3; print(sqlite3.connect('marginalia-public.sqlite').execute('SELECT label,summary_es FROM persons LIMIT 3').fetchall())"
 ```
+
+Without writing a query: `python3 tools/find.py person "Juan de Egipto Menor"`, from the root of the repository.
 
 Identifiers stay the same from one release to the next. When two records are found to be one person, `redirects` leads from the old identifier to the new one.

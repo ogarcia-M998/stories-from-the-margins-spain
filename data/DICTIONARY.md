@@ -124,7 +124,7 @@ The centre of the database. One row = one source says one thing about a person, 
 - `place_words`: The place as the document writes it
 - `place_text`: The place by its name today, or the clearest name we can give
 - `place_id`: Place located. Empty if there are rival places: see place_readings
-- `place_confidence`: 0 to 100: is it that place? Empty = no doubt was recorded
+- `place_confidence`: 0 to 100: is it that place? Empty = no doubt was recorded. 50 = the reader marked the place as doubtful: it keeps its place_id, so show the doubt beside it
 - `source_id`: Source; empty only for ties we infer
 - `page`: Page, folio or image
 - `method`: How the source was read
