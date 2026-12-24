@@ -1,0 +1,11 @@
+# How to contribute
+
+**You found a mistake.** Open an issue. Give the identifier of the row (`H-…` for a statement, `P-…` for a person, `E-…` for an event), what it says, what it should say, and how you know: the shelfmark, and the page or image.
+
+**You know a document that is missing.** Open an issue with the archive, the full reference, the link if it is online, and a sentence on who appears in it. A transcription helps, letter by letter, with doubts marked `[?]`.
+
+**Two records are one person, or one record is two people.** Say which identifiers, and what makes you think so. The same name is not enough: a date, a trade, a relative or a place must agree too.
+
+**You disagree with a name or a label.** The database records what each source called somebody, and who said it. If a label is presented as ours, or credited to the wrong speaker, tell us.
+
+The files in `data/` are made by a program from the working files, so a change made directly in them would be lost in the next release. Please open an issue and not a pull request on those files.

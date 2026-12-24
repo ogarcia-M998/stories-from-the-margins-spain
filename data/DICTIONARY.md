@@ -1,0 +1,1074 @@
+# What is in this public copy
+
+`marginalia-public.sqlite` holds the same rows as `tables/*.jsonl`, with views and indexes. Every person appears with the names that the papers give. `text_state` says whether the text of a passage is here, or was left out because it belongs to a modern edition or study.
+
+Two cautions before counting: this is what we have read, not a sample of the past; and a name in `groups` or `v_group_claims` is what somebody called somebody.
+
+## Identifiers
+
+The same thing has the same identifier in every copy, also when its texts change. When two records are found to be one person, the old identifier leads to the new one in `redirects`. What is withdrawn as a mistake disappears.
+
+## How to search a name in any spelling
+
+`names.search_key`: small letters, no accents, one space between words. `names.loose_key` puts old spellings together. To compare, do the same to what the reader types: first small letters without accents, with ç read as z; then these replacements, in this order; then double letters become one.
+
+```
+ph\b  ->  ''
+ph  ->  'f'
+th  ->  't'
+ss  ->  's'
+ll  ->  'l'
+nn|ny  ->  'n'
+rr  ->  'r'
+qu(?=[ei])  ->  'k'
+q  ->  'k'
+c(?=[ei])|z|ç  ->  's'
+c(?!h)  ->  'k'
+x|g(?=[ei])|j  ->  'i'
+y  ->  'i'
+v|u(?=[aeio])  ->  'b'
+(?<!c)h  ->  ''
+ii  ->  'i'
+\b(de|del|la|las|los|el|y|i|dit|dicho)\b  ->  ''
+```
+
+For example: "Joseph Cortés" gives `iose kortes`; "Ximénez" gives `imenes`; "Catharina Bonnín" gives `katarina bonin`; "Hernández" gives `ernandes`. It finds candidates; it proves nothing.
+
+## cases
+
+Charges, endings, punishments and harms in one list: the view v_cases, saved.
+
+- `measure`
+- `code`
+- `amount`
+- `quantity_min`
+- `quantity_max`
+- `unit`
+- `detail`
+- `joint`
+- `derived`
+- `words`
+- `our_words`
+- `who_id`
+- `who_kind`
+- `sex`
+- `event_id`
+- `event_found_by_us`
+- `date_from`
+- `date_to`
+- `office`
+- `office_basis`
+- `papers_of`
+- `claim_id`
+- `source_id`
+- `page`
+- `status`
+- `standing`
+- `modality`
+- `speaker`
+- `voice`
+- `stance`
+
+## claim_codes
+
+Household, housing, tax status, literacy, hunger, what a speaker says about consent, and what a proof was. No row means not recorded.
+
+- `claim_id`: Claim it details
+- `code`: Situation
+- `figure`: Figure, for household.size
+- `words`: Words of the source, if given
+
+## claim_links
+
+How one claim depends on another.
+
+- `claim_id`: Claim
+- `relation`: Superseded by, rests on, rival of, same statement
+- `other_id`: The other claim
+
+## claim_trades
+
+Trades that can be counted. The wording of the source stays in claims.value; this is our sorting of it, and one wording can give several. A trade with no row here is one that no rule knows: it is not "no trade".
+
+- `claim_id`: Claim of predicate occupation
+- `code`: Kind of trade, ours
+- `basis`: Who sorted it
+
+## claims
+
+The centre of the database. One row = one source says one thing about a person, an event or a collective. Claims that turn out false stay, marked.
+
+- `id`: Identifier H-…. Given once and never changed, even if the claim is corrected
+- `subject`: Who or what the claim is about
+- `predicate`: What is said: a property (age, occupation), a tie (mother_of), a part in an event, or a statement about an event or collective. Read it as: subject IS predicate object
+- `object`: The other person, event or collective, if any
+- `value`: The content: free text in Spanish, in our words, or a code (see each predicate)
+- `term`: The word of the source for it, found inside a quotation of the report
+- `term_unconfirmed`: A word offered as the source's that does not appear inside any quotation. Do not count it as vocabulary of the period
+- `contrast`: The opposite word, when somebody denies a name: term "converso", contrast "cristiano viejo"
+- `sort_date`: Middle of the range, or the sort_date of the event. Only for putting things in order
+- `tie_kind`: On tied_to: kind of tie. On father_of and mother_of: birth, adoptive, foster or step; empty = not stated
+- `date_text`: Date of the FACT, as entered
+- `date_from`: Earliest date
+- `date_to`: Latest date
+- `date_kind`: What a range means
+- `date_end`: End, as entered
+- `date_end_to`: Latest end
+- `date_said`: When it was said, if that is not the date of the fact
+- `date_as_written`: The date as the document gives it, when it counts the year or the days otherwise. date is then the same day in OUR reckoning (year from 1 January)
+- `calendar`: How the document counts, when it is not the ordinary way. It explains date_as_written: date is already converted
+- `sequence`: Order in the speaker's own account, when the stays have no dates, or of the stops of a journey
+- `presence`: On was_in, resides_in and stays_in: what the source says about being there. Empty = simply that they were, or lived, there
+- `journey`: Name shared by the stops of ONE journey that the source tells. Without it, two places are joined only by us, in order of date
+- `duration`: How long, as told: "doce años"
+- `place_words`: The place as the document writes it
+- `place_text`: The place by its name today, or the clearest name we can give
+- `place_id`: Place located. Empty if there are rival places: see place_readings
+- `place_confidence`: 0 to 100: is it that place? Empty = no doubt was recorded
+- `source_id`: Source; empty only for ties we infer
+- `page`: Page, folio or image
+- `method`: How the source was read
+- `reading_confidence`: 0 to 100: is the text read correctly? Empty = the reader did not say
+- `interpretation_confidence`: 0 to 100: is the meaning right? Empty = the reader did not say
+- `modality`: With what force it is said
+- `speaker`: Who says it
+- `speaker_id`: The speaker, if in the database: a person, or an office
+- `speaker_name`: The speaker in words, if not. "not named in the report" = somebody looked
+- `on_behalf_of`: For whom the speaker speaks (a lawyer, a guardian): identifier or words
+- `coercion`: Whether the speaker was under duress. Empty = nobody noted it
+- `stance`: Whether the speaker affirms, denies, doubts…
+- `grounds`: Reasons the speaker gives for the name or the charge
+- `said_in`: The act in which it was said: the hearing, the petition, the sentence
+- `decided_by`: Who decided or ordered it: identifier of an office or person, or words
+- `basis`: On ties: written in the source or inferred by us. Also "inferred" on other claims that we deduce
+- `probability`: 0 to 100, for inferred ties and for doubts about identity. Empty = no estimate
+- `status`: Whether it stands, and if not, whose word or error it was
+- `undermined`: Why its support has fallen, if it has
+- `standing`: 1 if it can be counted. 0 if it was our error, was superseded or overruled, lost its support, or is only a question. USE THIS TO FILTER
+- `evidence`: What the claim rests on in the source layer
+- `reason`: Why it was corrected, refuted, superseded or overruled
+- `alternative_reading`: Another possible reading
+- `assumed`: Fields the reader left out and the program filled: modality, stance, place_role, speaker_id… A default, not a reading
+- `made_by`: Reader, builder (from the block of an event or collective) or decision
+- `voice`
+- `why`: Why they moved, stayed or left, according to the speaker of the claim, in our words. Empty = nobody says it, or nobody noted it
+- `heard_from`: From whom the speaker heard it: identifier or words
+
+## collectives
+
+A group of people acting or named together: confraternity, gang, brothel, tribunal, "the women of the town". A SUMMARY: size, kind and make-up are claims (size, nature_is, sex).
+
+- `id`: Identifier C-…
+- `description_es`: Description in Spanish. Ours
+- `description_en`: Description in English
+- `type`: Kind of collective
+- `sex`: male, female or mixed; empty = not recorded
+- `place`: Place, by its name today
+- `place_id`: Place located
+- `date_text`: Date as entered
+- `date_from`: Earliest date
+- `date_to`: Latest date
+- `level`: Why we follow it
+- `source_id`: Source
+- `standing`: 1 if it can be counted
+
+## entities
+
+Every person, event and collective in one list, so that any claim can point to any of them.
+
+- `id`: Identifier: P- person, E- event, C- collective. If two are joined, the one that was public first stays, and records or versions says where the other went
+- `kind`: person, event or collective
+- `label`: Name, title or description to show
+
+## event_groups
+
+Index of the groups that an event touches, for finding events. It is not a statement by a source: for who applied a name to whom, use v_group_claims.
+
+- `event_id`: Event
+- `group_code`: Group
+- `basis`: participant (somebody who takes part carries the name), impact (the event is aimed at the group), absence (the source says they were NOT there) or our_reading
+- `named_by`: Whose word the name is, at best, for this event: period, period_as_reported, modern, ours, not_recorded, in_the_passage (a passage copied from the document of this event has the word, but nobody has noted who says it nor of whom) or only_in_another_paper (the period does call one of them so, but not in the papers of this event: it may be years later). ours = nobody recorded in this event says it and no copied passage has the word: the code is our reading. Show it beside every count of events by group
+
+## event_impacts
+
+What an event changed, for whom, and by what means.
+
+- `id`: Identifier
+- `event_id`: Event
+- `group_code`: Group affected, if it was aimed at one
+- `applies_to_sex`: Filled if a speaker says that the rule or harm falls on women, or on men, as such. Never our inference: that is a claim gender_reading
+- `compared_with`: Who, in the words of the report, was treated otherwise in the same matter
+- `domain`: Side of life affected
+- `direction`: Better, worse or neither
+- `mechanism`: By what means
+- `grounds`: Reasons a speaker gives
+- `speaker`: Who gives those reasons, or says on whom it falls
+- `scope_ordered`: Reach as ordered
+- `scope_documented`: Reach as documented
+- `basis`: Text, documented consequence or inference
+- `target`: Who or what was affected, in our words
+- `agent`: Who did it, in our words
+
+## event_sizes
+
+How big each event was, by whoever says it: the view v_event_size_range, saved.
+
+- `event_id`
+- `aspect`
+- `unit`
+- `per`
+- `sex`
+- `reach`
+- `lowest`
+- `highest`
+- `open_below`
+- `open_above`
+- `approximate`
+- `different_figures`
+- `speakers`
+- `sources`
+- `origins`
+- `state`
+
+## events
+
+One event, after joining versions judged to be the same event. A SUMMARY: date, place, reality and size are claims, each with its source (occurred_on, occurred_at, reality_is, size).
+
+- `id`: Identifier E-…
+- `title_es`: Title in Spanish. Ours
+- `title_en`: Title in English
+- `type`: Kind of event
+- `subtype`: Free detail of the kind; "requisitoria" marks a wanted notice in a gazette
+- `date_text`: Date as entered. If versions disagree, all of them, separated by /
+- `sort_date`: Middle of the range, moved where needed so that an event never comes before what it follows or answers. Only for putting things in order
+- `date_from`: Earliest date in any standing version
+- `date_to`: Latest date in any standing version
+- `date_end_to`: Latest end
+- `date_kind`: What a range of dates means; empty if the date is not a range
+- `date_disputed`: 1 if versions give dates that cannot both be true
+- `place`: Place, by its name today
+- `place_id`: Place located
+- `place_role`: What that place is: where it happened, where it was decided…
+- `place_affected`: Place where it took effect, if another
+- `place_affected_id`: That place, located
+- `place_disputed`: 1 if versions give different places for the same role. See v_event_places
+- `reality`: Whether it happened, was only ordered, alleged…
+- `concerns`: marginalisation = a group name, a measure against a group, or one of the 17 charges for what people believed, were or how they lived (vagrancy, sodomy, bigamy, concubinage, adultery, procuring, prostitution, cross-dressing, sorcery, witchcraft, false sanctity, judaizing, secret Islam, Protestantism, propositions, blasphemy, other heresy) stands behind the event; life = none of those is recorded, though there may be another charge, such as theft or killing. Worked out by the program from what is entered, the same way for everybody. Harm done to somebody is not marginalisation by itself. To find every event with a charge use offences, not this column
+- `offences`: What a case, rule or measure is about, in our coding. It names nobody: who was charged is in the claims
+- `speaker`: Who tells it
+- `level`: Why we follow it
+- `description_es`: What happened, in Spanish. Ours
+- `description_en`: The same in English
+- `translation_status`: machine or reviewed; empty if there is no translation
+- `source_id`: Source of the main version
+- `page`: Page, folio or image
+- `method`: How the source was read
+- `status`: Whether it stands
+- `standing`: 1 if it can be counted. 0 if it was our error, was superseded, or lost its support
+- `n_versions`: Versions joined
+- `response`: Answer to a petition, if known
+
+## groups
+
+Names that sources apply to people. A name applied, never an essence.
+
+- `code`: Code. Its first part is in the list group_axis
+- `name_en`: Label in English
+- `name_es`: Label in Spanish
+- `definition_en`: Definition in English
+- `definition_es`: Definition in Spanish
+- `not_included_en`: What it does not mean, in English
+- `not_included_es`: What it does not mean, in Spanish
+- `who_uses_the_word_en`: Who uses the word in what we have read, in English
+- `who_uses_the_word_es`: The same in Spanish
+- `reviewed`: 1 if a person has reviewed the definition; 0 if only an AI model wrote it
+
+## harms
+
+What a person is said to have suffered, in an event or during a stay.
+
+- `claim_id`: Claim that joins person and event or place. Its speaker says who tells it
+- `code`: Harm
+- `words`: Words of the source, found inside a quotation
+- `our_words`: The same in our words, or words that could not be confirmed
+
+## measures
+
+Figures that size an event or a collective: people, households, places, time. One row per figure, detail of a claim, so each has a speaker and a source. Rival figures are rival rows.
+
+- `id`: Identifier of the entry
+- `claim_id`: Claim it details: who says it, where, and whether it still stands
+- `aspect`: What was counted
+- `amount`: Figure as given: 88 person, 300..400 household, 1500.. person (more than), ..20 person (at most), 300~ person (about), 310|400 person (two readings), ? person (many, no figure)
+- `quantity_min`: Lowest figure; empty if there is none
+- `quantity_max`: Highest figure; empty if there is none or it is open
+- `unit`: What one unit is. Never add or compare across units
+- `uncertain`: 1 if approximate or the reading doubtful
+- `origin`: Stated by the speaker, calculated, or estimated
+- `formula`: How it was calculated or estimated, and from what
+- `per`: Rate: per day, month, year
+- `sex`: Filled if the figure counts only women or only men
+- `part`: 1 if it covers only a part (one kingdom, one day). Leave it out of totals
+- `out_of`: Whole it was taken from, if the speaker gives it: 177 house
+- `out_of_min`: Lowest figure of that whole
+- `out_of_max`: Highest figure of that whole
+- `out_of_id`: Collective whose population is the whole. The pairing is our choice, not the speaker's. The share is worked out in v_event_share, for every rival figure
+- `words`: Words of the source, found inside a quotation
+- `our_words`: The same in our words, or words that could not be confirmed
+
+## meta
+
+About this build: release, licence, how to cite, and what these data cannot show.
+
+- `key`: Key
+- `value`: Value
+
+## money
+
+Sums, goods and prices, one row per entry, each the detail of a claim. Rival sums are rival claims: read the speaker before adding.
+
+- `id`: Identifier of the entry
+- `claim_id`: Claim it details: who says it, when, and whether it stands
+- `counterpart`: The other party, if in the database
+- `collected_by`: Who actually collected it, if neither party (a husband who takes his wife's wage)
+- `paid_by`: Who paid; on freedom_price always
+- `kind`: Kind
+- `direction`: Whether the subject receives or pays. Empty = the source does not settle it, or paid_by says it
+- `amount`: Amount as counted by the source. "?" = no figure given; "none" = the source says there was nothing
+- `quantity_min`: Lowest figure in the smallest unit of the system; empty if it cannot be computed safely
+- `quantity_max`: Highest figure in the same unit
+- `unit`: That unit: maravedi, dinero… or the good itself
+- `system`: Money of account. Never add across systems
+- `system_inferred`: 1 if we deduced the system from the place
+- `uncertain`: 1 if the figure is approximate, the reading doubtful, or the ratio of the units unchecked
+- `per`: Rate: per day, year… Empty = a single sum
+- `each`: 1 if the sum is for each member of a collective
+- `times`: How many days or units were paid at that rate
+- `for_how_many`: How many people one sum pays for, or buys: 11 for eleven people sold together. Empty = one, or not stated: read words
+- `payment`: Claimed, ordered, owed, paid… Empty = not recorded
+- `asset`: What part of a total it is
+- `part`: 1 if it is a part of a total, or the balance left of a debt, given in the same claim; leave it out of sums
+- `of_sex`: Filled when the sum is for the women, or for the men, of a mixed group
+- `joint`: Shared key when several claims quote one single sum for several people; count it once
+- `words`: Words of the source, found inside a quotation
+- `our_words`: The same in our words, or words that could not be confirmed as a quotation
+
+## names
+
+Every form of a name, for searching.
+
+- `person_id`: Person
+- `wording`: A form of the name. As the document writes it only when source_basis is stated or found_in_passage
+- `type`: What kind of name it is
+- `source_id`: The document the form is taken from. Read it with source_basis: only with stated or found_in_passage is it known that the document writes it so
+- `source_basis`: How we know the source: stated, found_in_passage, only_source (the record rests on one document, but nobody has checked that it spells the name this way: the form may be ours) or not_recorded
+- `speaker`: Who calls the person so, if the reading says it; empty = not noted
+- `date_text`: When it was used, if the source says
+- `doubtful`: 1 if the reading of the name is doubtful
+- `search_key`: The same name without accents or capitals
+- `loose_key`: A looser key that puts common old spellings together (Joseph and José, x and j, b and v). It finds; it does not prove
+
+## offences
+
+What a person was charged with or convicted of. A charge, never an identity.
+
+- `claim_id`: Claim that joins person and case. Its modality says if it is a charge or a ruling
+- `code`: Offence
+- `words`: The charge as worded, found inside a quotation
+- `our_words`: The charge in our words, or words that could not be confirmed
+- `act`: The act described, if any
+- `degree`: Part taken
+- `derived`: 1 if a program took it from existing text and nobody has checked it
+
+## outcomes
+
+How a case ended for one person. No row means not recorded, not that there was no ending.
+
+- `claim_id`: Claim that joins person and case; decided_by there says who decided
+- `code`: Outcome
+- `date_text`: Date as entered
+- `words`: Words of the source, found inside a quotation
+- `our_words`: The same in our words
+- `derived`: 1 if a program took it from existing text and nobody has checked it
+
+## passage_checks
+
+Each time a passage was read again AND the two readings were compared. Rows are only added.
+
+- `passage_id`: First reading
+- `second_passage_id`: Second reading, if it differs
+- `blind`: 1 if the second reader did not see the first reading
+- `result`: Outcome
+- `differing_words`: Where the readings differ, and how
+- `preferred_passage_id`: Reading preferred after comparing
+- `checked_on`: Date
+
+## passage_links
+
+Which passage each statement rests on. The link is our judgement; the passage is not.
+
+- `passage_id`: Passage
+- `claim_id`: Claim that rests on it
+- `event_id`: Event that rests on it, if it is not a claim
+- `impact`: 1 if it supports an impact of the event
+- `relation`: Supports or contradicts
+- `words`: The part of the passage that matters here
+- `words_en`: English translation of that part, ours
+- `page`: Page as cited with the claim
+
+## passage_locations
+
+Where in the document the words stand. The same words on two folios have two rows. Rows are only added.
+
+- `passage_id`: Passage
+- `page`: Place as cited by the reader
+- `folio`: Folio or page, taken from it
+- `image_from`: First image, taken from it
+- `image_to`: Last image
+- `position`: Where on the page: body, margin…
+- `hand`: A different hand, as described by the reader
+- `transcription_rules`: How the words were copied, and what [...] stands for
+- `reader`: What kind of reader wrote them down
+- `read_on`: Date of the reading, if recorded
+
+## passages
+
+Words copied from a source, and nothing else: no summary, no score, no judgement. Never changed. A better reading is another passage; one that turns out to hold words of ours is withdrawn, with a reason, to the table withdrawn.
+
+- `id`: Identifier T-…; depends on the source and the words, so any change of a letter would give another
+- `source_id`: The document the words belong to
+- `read_in_source_id`: The edition, study, catalogue or later file where we read them, if it was not the document itself
+- `text`: The words, exactly as the reader wrote them down, with the reader's signs
+- `languages`: Languages (ISO codes); empty = not recorded
+- `words_by`: Whose words they are
+- `read_from`: What was looked at to read them
+- `text_state`
+
+## penalties
+
+Punishments, one row each, so that they can be counted.
+
+- `claim_id`: Claim that joins person and case; decided_by there says who ordered it
+- `kind`: Kind of punishment
+- `amount`: Amount or length: 200 lash, 10 year, 2000 maravedi, 1 life
+- `quantity_min`: Lowest figure
+- `quantity_max`: Highest figure
+- `unit`: Unit
+- `each`: 1 if it is for each of several people; 0 if for this person, or not stated
+- `joint`: Shared key when one punishment (a fine, the costs) falls on several people together
+- `state`: Whether it was carried out
+- `condition`: For state conditional: only if what
+- `words`: Words of the source, found inside a quotation
+- `our_words`: The same in our words: from where they were banished, under what threat
+- `derived`: 1 if a program took it from existing text and nobody has checked it
+
+## persons
+
+One row per person, after joining the records judged to be the same person. A summary worked out from the claims.
+
+- `id`: Identifier P-…
+- `name`: Name as best known; empty if the source gives none
+- `label`: Name, or a description in square brackets for people without a name
+- `sex`: Working index of sex, taken from how sources class the person. "disputed" when claims with predicate sex disagree or say that it changed. Empty = not recorded
+- `level`: Why we follow this person: as a main subject, as somebody connected, or as background. It says nothing about being marginalised
+- `study`: Reading campaigns through which the person came in. It says what we were reading, never what the person was. Empty for background
+- `birth_from`: Earliest possible birth date
+- `birth_to`: Latest possible birth date
+- `birth_basis`: documented, baptism, computed (from stated ages), computed_ages_disagree, before_baptism
+- `death_from`: Earliest possible date of death
+- `death_to`: Latest possible date of death
+- `death_basis`: Force of the claim that gives the death: recorded, alleged…
+- `active_from`: First date at which a source places the person in life
+- `active_to`: Last date at which a source places the person in life. Never after death_to
+- `groups`: Names applied to the person and how: affirmed_by_self, self_under_coercion (only under duress), attributed, reported_only, compared (only likened to them), disputed, overruled, denied, doubted, analytical (only we or modern scholars say it)
+- `summary_es`: Short summary in Spanish (the original). Written by us
+- `summary_en`: Its English translation
+- `life_story_es`: Life story in Spanish (the original). Written by us from the claims
+- `life_story_en`: Its English translation
+- `translation_status`: machine or reviewed; empty if there is no translation
+- `not_to_confuse_with`: Similar people who are someone else
+- `verification`: Best reading behind the person: reread (a comparison is recorded), image, htr_ocr or indirect
+- `n_sources`: Different sources behind the claims about the person
+- `disputed`: 1 if some claim about the person is disputed
+
+## place_readings
+
+Several possible places for one claim, or a place that goes against the shared list of wordings.
+
+- `claim_id`: Claim
+- `place_text`: Name
+- `place_id`: Place located
+- `confidence`: 0 to 100
+- `reason`: Why
+
+## places
+
+Places, located. All coordinates come from the memory of an AI model unless checked = 1.
+
+- `id`: Identifier L-…
+- `name`: Name today
+- `type`: Kind
+- `province`: Province
+- `region`: Region
+- `country`: Country
+- `lat`: Latitude
+- `lon`: Longitude
+- `radius_km`: How far the point may be from the truth, or from the edge of a large place
+- `checked`: 1 if checked against a gazetteer
+
+## redirects
+
+Every record identifier with the person it belongs to today.
+
+- `record_id`
+- `person_id`
+
+## route_steps
+
+The steps between places: the view v_route_steps, saved.
+
+- `who_id`
+- `who_kind`
+- `track`
+- `from_position`
+- `to_position`
+- `from_place`
+- `to_place`
+- `from_place_id`
+- `to_place_id`
+- `from_lat`
+- `from_lon`
+- `to_lat`
+- `to_lon`
+- `from_meaning`
+- `to_meaning`
+- `from_date`
+- `to_date`
+- `to_date_from`
+- `to_date_to`
+- `how`
+- `draw`
+- `another_stop_may_fall_between`
+- `weakest_presence`
+- `lowest_place_confidence`
+- `meaning_assumed`
+- `same_record`
+- `from_claim_id`
+- `to_claim_id`
+
+## searches
+
+Searches made, also those that found nothing, and how much was read. Without them a blank area looks like an absence, and a wave of reading looks like a wave of persecution.
+
+- `id`: Identifier
+- `question`: What was sought
+- `where_searched`: Where
+- `series`: The series read, if it was one: Gaceta de Madrid
+- `territory`: Places it covers, by name; empty = not recorded
+- `date_from`: First date covered
+- `date_to`: Last date covered
+- `route`: How
+- `terms`: Words searched
+- `units_total`: Units in that series and period (issues, files, folios); empty = unknown
+- `units_read`: Units read; empty = unknown
+- `units_with_findings`: Units in which something was found; empty = unknown
+- `status`: How it ended
+- `limits`: Limits of the search
+
+## sources
+
+One document, book or notice, by its reference. Nothing here is a judgement of ours except where said.
+
+- `id`: Identifier F-…. Given once and never changed, even if the reference is corrected
+- `shelfmark`: Archive reference
+- `title`: Title. Often a description given by the archive or by us, not the document's own
+- `type`: Kind of source
+- `date`: Date; if readers date it differently, the range that holds them all
+- `url`: Web address
+- `pares_id`: Identifier in PARES, the portal of the Spanish archives
+- `variants`: Other ways its reference has been written in our reports
+- `reuse`: On what terms its words may be published
+- `credit`: The credit line the archive or publisher asks for
+- `found_by`: The search that led to it. Empty = nobody noted it
+
+## stops
+
+The places of each person, group and event: the view v_stops, saved.
+
+- `who_id`
+- `who_kind`
+- `position`
+- `order_from`
+- `meaning`
+- `was_there`
+- `stance`
+- `date_text`
+- `date_from`
+- `date_to`
+- `began_by`
+- `date_kind`
+- `date_said`
+- `sequence`
+- `duration`
+- `journey`
+- `place_words`
+- `place_text`
+- `place_id`
+- `place`
+- `place_type`
+- `lat`
+- `lon`
+- `radius_km`
+- `place_confidence`
+- `is_one_of_rival_places`
+- `meaning_assumed`
+- `event_id`
+- `claim_id`
+- `source_id`
+- `page`
+- `modality`
+- `status`
+- `standing`
+- `speaker_label`
+- `voice`
+- `stands`
+
+## translations
+
+English for the free Spanish texts of the tables, by the Spanish text itself, so that it serves wherever that text stands. What is not here has not been translated: show the Spanish, marked as Spanish. Titles and summaries have their own columns _en, which win.
+
+- `text_es`: Text in Spanish, exactly as in the table
+- `text_en`: English
+- `status`: Who has read it
+
+## unverified_quotes
+
+Text that a batch offered as a quotation and that could not be confirmed as the words of a source. Not evidence until a reader confirms it.
+
+- `claim_id`: Claim
+- `event_id`: Event
+- `source_id`: Source it is attributed to
+- `page`: Page
+- `why`: Why it was not accepted
+
+## vocabulary
+
+Every controlled code used in the tables, with its label in both languages.
+
+- `vocabulary`: Name of the list
+- `code`: Code
+- `label_en`: Label in English
+- `label_es`: Label in Spanish
+- `definition_en`: Definition, where the label is not enough
+
+## Views
+
+- `v_life`: One person, everything in order: what, when, where, who says it and from which source. ORDER BY position. Rows with standing = 0 are shown so that nobody is surprised; leave them out to count. (denied) before what means that the speaker says it is NOT so. A place where nobody says they were is named for what it was: barred_from, sent_to, bound_for, sought_in or not_there, never was_in; was_there says it for every place, as in v_stops.
+- `v_stops`: SAVED also as the table stops, the same rows: use that one to count over everybody. EVERY PLACE in the record of a person, a collective or an event, one row each, for drawing it on a map and following it through time. meaning says what the place was for them; was_there says whether that puts them there: stated, implied (they took part in something that happened there), origin, legal (a domicile in law), after_death, unknown or no. The seat of a court, the town where a notice was printed, a destination nobody says was reached and a place of banishment are always "no"; so are a place somebody denies, an event held after the person had died or in their absence, and any place where another claim says that they were not_there on those dates (a wedding by proxy). The steps of one journey keep their own order, whatever paper tells each of them. When only a program worked out what the place was (meaning_assumed = 1), was_there is unknown and no line is drawn. ORDER BY position; order_from says where the order comes from. began_by = the latest day on which it can have begun; for somebody who took part in a long event on an unknown day, its last day. A stop that WE deduced has no source_id: place_claim_id leads to the source of the place.
+- `v_route_steps`: From one stop to the next, for drawing lines. how says what joins them: recorded_journey (the source tells the journey), told_order (one speaker, or one document whose voices agree, gives the order), from_origin (from the only birthplace anybody states to the stop that is certainly the first of all we know), date_order (joined only by us, because one is known to have begun before the other), maybe_not_first (from the birthplace to a stop that may not be the first) or order_unknown. draw = 0 where no line should be drawn: the last two, or an end with no place on the map. another_stop_may_fall_between = 1: the order of these two is known, but another recorded stop, dated less closely or not at all, may belong between them: draw it as a broken line. No line leaves a place of death, and none leaves a birthplace when two are stated. Witnesses or papers that tell the same journey differently have a track each. A line is never the road they took. track keeps apart where they were (dated) and where they were domiciled in law (domicile): being a vecino of a town does not prove being in it. SAVED also as the table route_steps, the same rows: use that one to count over everybody. Rival places and stops where nobody puts them there are left out: see v_stops.
+- `v_group_moves`: How the people of a group moved, between which places and in which decade of arrival. people is the number the answer rests on: those recorded here, never the size of a movement. A name is an attribution: named_by says whether the period or we gave it.
+- `v_same_place`: POSSIBLE coincidence of two people: same place, dates that overlap. It does not say that they met. same_event = 1 when both took part in one event. Look at place_type (a country is not a meeting place) and at the width of the dates.
+- `v_testimony`: Who said what about whom: every claim whose speaker is known by name, and every accusation. "not named in the report" means that somebody looked.
+- `v_event_persons`: Who took part in each event, and in what role. The number of rows is the number of people NAMED HERE, never the size of the event.
+- `v_event_places`: Every place of every event, with what the place is and who says so.
+- `v_sizes`: Every figure that sizes an event or a collective, one row each, with who says it. The last rows are durations worked out from the dates. The number of people named in the database is not here on purpose: it is never the size of an event.
+- `v_event_size_range`: For the map and the timeline: one row per event, aspect, unit and reach, from the lowest to the highest figure still standing. state says how to draw it. Every event is here; no_figure means that nobody has ENTERED one: the text of the event may still give a number, and it does not mean that it was small. size_of_a_group_in_it = the recorded size of a collective that took part, one row per role: never add them.
+- `v_event_share`: Share of a whole, worked out here and never stored: the figure against the whole its speaker gives, or against every figure for the population of the group. Both sides keep their speaker. Same unit only. years_apart is the distance between the event and the population figure: a share over many years apart means little.
+- `v_ties`: Ties between people and collectives, with both names. basis_assumed = 1: the reader did not say how the tie is known, and the program put "written", because readers are told to say it when a tie is inferred; it is so for nearly all of them, so "written" means that nobody declared an inference. possibly_same is left out: it is a doubt about identity, not a tie. A tie that somebody denies is left out too: see v_testimony. kin_only_in_words = 1 when the record of either person names relatives in words that are not entered as people: they are not alone because this list is short.
+- `v_parentage`: Parent and child. probability is empty when nobody estimated it: "written" is not "certain". rivals = how many different people are given for the same place of father or mother, this one included.
+- `v_group_claims`: Every time somebody applies a group name to a person or collective: who says it, when, with what force and why. voice: period, period_as_reported (we have it through a catalogue or study), modern, ours, not_recorded. words_by says who wrote the words we have: archive_staff beside a speaker of the period means that an indexer reports what that person wrote.
+- `v_terms`: Words used for each group, by whose word it is. Rows with no group_code are the other words that class a person (called): Old Christian, neighbour of good name, of sound mind. Only words found inside a quotation, and only from speakers who do not deny them; what they oppose to it is in contrast. first_applied_here is the first time the word is APPLIED TO SOMEBODY in this database; the word may stand earlier in a passage or a law: look for it in passages.text too (example query "First time a word is seen").
+- `v_group_counts`: People behind each group name, by who applies it. word_not_copied = somebody of the period says it, but the word itself has not been copied: do not quote it. Counts say what was read, not how common anything was. One person can be in several columns.
+- `v_cases`: Charges, endings, punishments and harms in one list, one row each: who, sex, office, date, who says it. measure = offence, outcome, penalty or harm; denied_offence and the like are what somebody says did NOT happen: never count them as charges. office comes from decided_by or, if empty, from whoever judged the case (office_basis says which: stated, judge_in_the_case or seat_only, where all we know is the town of the court). threatened_penalty is what a law or order says will be done, to nobody in particular. Saved also as the table cases, the same rows and faster. papers_of is the archive series that tells it: it is not the court that decided, but it is known for nearly every row. event_found_by_us = 1: the claim names no event, and it is the only case of that person in that document.
+- `v_money`: Every sum with who says it, for whom, when and from which source. Rival statements of one sum are rival rows: do not add them. To add up, take standing = 1, part = 0, one system, one unit, one kind, one speaker per case, and count each joint key once.
+- `v_initiatives`: What people and collectives we follow started themselves: petitions, complaints, claims, protection. Background figures are left out. Being the author of an act of violence is not here.
+- `v_same_institution`: Pairs of people recorded in the same institution at overlapping dates, once each. Same place; contact not documented.
+- `v_co_accused`: Pairs of people accused in the same case, once each. It does not show that they knew each other.
+- `v_by_sex_and_group`: Women and men who carry the same name, compared: charges, endings, punishments, harms, money and situations, each with its denominator, one reading area at a time. people_with_the_name = everybody of that sex who carries it in this database; sources_on_them = documents behind them. named_by says whose label it is. area = the reading campaign through which the person first came in: compare women and men inside one area, because we read different papers in each. Fewer women in the papers does not mean that fewer women were affected.
+- `v_kin_without_the_name`: Kin of people who carry a group name, who do not carry it themselves in anything we have read. Wives known only through their husbands are here. It does NOT say that the name belonged to them.
+- `v_sex_as_reason`: Where a speaker gives being a woman or a man as a reason, with the other reasons beside it; and where somebody argues that it was one (gender_reading). found_in tells them apart. case_id groups rows from one case.
+- `v_claim_evidence`: Each claim beside the words it rests on, in the whole passage and in the part that matters, with where they stand, whether they were read again and which reading is preferred. Start here to check a claim.
+- `v_to_transcribe`: What is missing in the source layer, document by document: claims whose words nobody has copied, quotations to confirm, and claims read in an image with no page. Those with most claims first.
+- `v_untranslated`: Free Spanish texts that a page would show and that have no English yet, by field. n = different texts.
+
+## Example queries that run here
+
+### A profile: everything recorded about one person, in order
+
+Every row says who speaks and where. Rows with `standing = 0` were refuted or replaced: they are shown so that nobody is surprised. Change the identifier.
+
+```sql
+SELECT position,what,was_there,stance,value,other,date_text,date_kind,place,speaker,modality,standing,source_id,page FROM v_life WHERE person_id=:person ORDER BY position
+```
+
+### A route: the places of one life, for the map
+
+`was_there` says whether the source puts them there. The seat of a court is `no`. `order_from` says where the order comes from.
+
+```sql
+SELECT position,order_from,meaning,was_there,place_text,lat,lon,radius_km,date_text,date_kind,journey,sequence,place_confidence,source_id FROM v_stops WHERE who_id=:person AND stands=1 ORDER BY position
+```
+
+### The lines between those places
+
+Draw only `draw = 1`, and draw differently what the source tells (`recorded_journey`, `told_order`) and what only we join (`date_order`, `from_origin`). A line is never the road they took.
+
+```sql
+SELECT from_place,from_date,to_place,to_date,how,draw,weakest_presence,track FROM v_route_steps WHERE who_id=:person ORDER BY track,from_position
+```
+
+### Kin and other ties, with their time
+
+`possibly_same` is not a tie and is not here. `attested_on` is the date of the document.
+
+```sql
+SELECT subject_label,predicate,tie_kind,object_label,value,basis,probability,date_text,attested_on,source_id,status FROM v_ties WHERE :person IN(subject,object) AND standing=1 ORDER BY date_from IS NULL,date_from,attested_on
+```
+
+### Every way the name is written, and which paper writes it so
+
+To find a person by any spelling, compare `loose_key` with the name in small letters and without accents: it puts Joseph and José, x and j, b and v together. It finds candidates; it does not prove that they are the same person.
+
+```sql
+SELECT n.wording,n.type,n.speaker,n.source_basis,n.source_id,s.shelfmark,n.person_id,o.person_id found_by_a_similar_name FROM names n LEFT JOIN sources s ON s.id=n.source_id LEFT JOIN names o ON o.loose_key=n.loose_key AND o.person_id<>n.person_id WHERE n.person_id=:person GROUP BY n.rowid,o.person_id ORDER BY n.type,n.wording
+```
+
+### Trades and property through time
+
+`term` is the word of the source for the trade.
+
+```sql
+SELECT predicate,value,term,date_text,place_text,speaker,modality,source_id,page FROM claims WHERE subject=:person AND predicate IN('occupation','property','signature','condition') AND standing=1 ORDER BY sort_date IS NULL,sort_date,id
+```
+
+### Dealings with authority: charge, ending, punishment, harm
+
+One list. Two rulings of one case may both be here: `standing` leaves out the one that was replaced.
+
+```sql
+SELECT measure,code,stance,detail,date_from,office,office_basis,speaker,modality,status,source_id FROM cases WHERE who_id=:person AND standing=1 ORDER BY date_from
+```
+
+### What a claim rests on
+
+The words of the document beside the claim. Start here to check us.
+
+```sql
+SELECT predicate,value,evidence,relation,words,words_by,read_from,shelfmark,claim_page FROM v_claim_evidence WHERE subject=:person AND standing=1 ORDER BY evidence DESC,claim_id
+```
+
+### Who passed through a place
+
+Counts by meaning. A court seat is not a place where people were: `was_there` keeps it apart. Change the place: its identifiers are in `places`.
+
+```sql
+SELECT meaning,was_there,COUNT(DISTINCT who_id) AS people,COUNT(DISTINCT source_id) AS sources,MIN(date_from) AS first_here,MAX(date_to) AS last_here FROM stops WHERE place_id='L-zaragoza-zaragoza' AND who_kind='person' AND stands=1 GROUP BY 1,2 ORDER BY people DESC,1
+```
+
+### How the people of a group moved
+
+`people` is how many recorded people the line rests on. It never measures a migration. `named_by` says whose label it is.
+
+```sql
+SELECT named_by,from_place,to_place,how,rests_on,SUM(people) AS people FROM v_group_moves WHERE group_code='OCC.QUINCALLERO' AND from_place_id IS NOT to_place_id GROUP BY 1,2,3,4,5 ORDER BY people DESC,2,3
+```
+
+### Who may have been in one place at one time
+
+Possible, never a meeting. The query asks for a town or village and for dates of a year at most.
+
+```sql
+SELECT place,place_type,COUNT(DISTINCT MIN(who_id,other_id)||MAX(who_id,other_id)) AS pairs,COUNT(DISTINCT CASE WHEN same_event=1 THEN MIN(who_id,other_id)||MAX(who_id,other_id) END) AS in_one_event FROM v_same_place WHERE place_type NOT IN('country','region','province') AND julianday(overlap_to)-julianday(overlap_from)<=366 GROUP BY 1,2 ORDER BY pairs DESC,1
+```
+
+### Where people were born and where they were tried
+
+Only first level places. `tried` is the seat of the court.
+
+```sql
+SELECT o.region AS born_in,t.region AS tried_in,COUNT(DISTINCT a.who_id) AS people FROM stops a JOIN stops b ON b.who_id=a.who_id AND b.meaning='tried_by_an_authority_seated_there' JOIN places o ON o.id=a.place_id JOIN places t ON t.id=b.place_id WHERE a.meaning IN('origin','born') AND a.stands=1 AND b.stands=1 AND o.region IS NOT NULL AND t.region IS NOT NULL GROUP BY 1,2 ORDER BY people DESC,1,2
+```
+
+### Who applies a group name, and who denies it
+
+Run this before you write that somebody "was" something. The same person can be in several rows.
+
+```sql
+SELECT voice,speaker,stance,COUNT(DISTINCT who_id) AS people,COUNT(DISTINCT source_id) AS sources FROM v_group_claims WHERE group_code='COM.AGOTE' AND standing=1 GROUP BY 1,2,3 ORDER BY people DESC,1,2,3
+```
+
+### Which words were used for a group
+
+Only words found between quotation marks, from speakers who apply them. `first_applied_here` is the first date in this database, not in history.
+
+```sql
+SELECT term,voice,n,sources,first_applied_here,last_applied_here FROM v_terms WHERE group_code='COM.GITANO' ORDER BY sources DESC,n DESC,term
+```
+
+### The first time a word is seen, in the words we have copied
+
+It searches the passages themselves, whoever the word is applied to, and whether it is applied or denied. It is the first time **in what we have copied**, never the first time in history. Change the word: `%` stands for anything.
+
+```sql
+SELECT s.shelfmark,COALESCE(s.date,'date unknown') AS date_of_the_document,p.words_by,p.read_from,substr(p.text,MAX(1,instr(lower(p.text),'quinquill')-60),150) AS around_the_word FROM passages p JOIN sources s ON s.id=p.source_id WHERE lower(p.text) LIKE '%quinquill%' ORDER BY s.date IS NULL,s.date,p.id
+```
+
+### The other words that class a person
+
+The unmarked side: Old Christian, neighbour, of sound mind. Almost nobody writes it down, and that is itself worth knowing.
+
+```sql
+SELECT term,voice,n,sources,speakers,stances FROM v_terms WHERE group_code IS NULL ORDER BY n DESC,term
+```
+
+### What they opposed to it
+
+The word that a speaker puts in place of a denied name.
+
+```sql
+SELECT group_code,contrast,voice AS named_by,COALESCE(speaker,'not recorded') AS speaker,COUNT(*) AS n,COUNT(DISTINCT source_id) AS sources FROM v_group_claims WHERE contrast IS NOT NULL GROUP BY 1,2,3,4 ORDER BY n DESC,1,2,3,4
+```
+
+### Who testified, and in whose name
+
+`not named in the report` means that somebody looked. An empty name is still to be looked for.
+
+```sql
+SELECT speaker,speaker_name IS NULL AS name_missing,COUNT(*) AS claims,COUNT(DISTINCT about_id) AS about_people,COUNT(DISTINCT source_id) AS sources FROM v_testimony WHERE standing=1 GROUP BY 1,2 ORDER BY claims DESC
+```
+
+### What people say of themselves, and whether they were free to speak
+
+`coercion` empty means that nobody noted it, not that the person spoke freely.
+
+```sql
+SELECT date_text,coercion,predicate,words,source_id FROM v_testimony WHERE speaker='self' AND coercion IS NOT NULL AND words IS NOT NULL AND predicate='testimony' ORDER BY date_text IS NULL,date_text,claim_id
+```
+
+### Measures that touched a group
+
+`reality = ordered`: it was ordered, not that it was done. `place_role` says if the place is where it was decided or where it applied. `named_by` says whose word the name is in that event.
+
+```sql
+SELECT e.date_text,e.type,e.reality,g.named_by,e.place,e.place_role,e.title_es,e.source_id FROM events e JOIN event_groups g ON g.event_id=e.id AND g.group_code='COM.GITANO' WHERE e.type IN('RULE','MEASURE') AND e.standing=1 AND e.date_from<='1783-12-31' ORDER BY e.sort_date,e.id
+```
+
+### What they did, and by what means
+
+`from_text`: the text itself states the effect. An empty `mechanism` means none of the codes, or not known.
+
+```sql
+SELECT CASE WHEN g.named_by LIKE 'period%' THEN 'period' ELSE 'others' END AS named_by,i.domain,i.direction,i.mechanism,COUNT(DISTINCT e.id) AS events,COUNT(DISTINCT CASE WHEN i.basis='text' THEN e.id END) AS from_text FROM event_impacts i JOIN events e ON e.id=i.event_id AND e.standing=1 JOIN event_groups g ON g.event_id=e.id AND g.group_code='COM.GITANO' WHERE COALESCE(i.group_code,'COM.GITANO')='COM.GITANO' GROUP BY 1,2,3,4 ORDER BY events DESC,1,2,3,4
+```
+
+### A petition and the answer to it
+
+Links between events are claims. No link means that nobody has recorded one.
+
+```sql
+SELECT e.date_text,e.title_es AS first,r.predicate AS link,a.date_text AS later_date,a.title_es AS later,r.basis,r.speaker FROM claims r JOIN events e ON e.id=r.object JOIN events a ON a.id=r.subject JOIN event_groups g ON g.event_id=e.id AND g.group_code='COM.VAQUEIRO' WHERE r.predicate IN('responds_to','carries_out','revokes','contradicts','follows') AND r.standing=1 ORDER BY e.sort_date,a.sort_date,a.id
+```
+
+### How large an event was, and who says so
+
+From the lowest to the highest figure. Never the number of people named here.
+
+```sql
+SELECT e.date_text,e.title_es,z.aspect,z.unit,z.reach,z.lowest,z.highest,z.state,z.sources FROM v_event_size_range z JOIN events e ON e.id=z.event_id WHERE z.state<>'no_figure' AND z.unit IN('person','household') ORDER BY z.highest DESC,e.id,z.aspect
+```
+
+### Punishments, by sex and state
+
+Who was whipped, banished or sent to the galleys. `state` tells an order from what was done. `derived` rows were taken by a program from sentences already entered. **It is a floor, not a total**: about half of the people entered as convicted have no punishment here, because the sentence is told only in the text of the event. The next query counts them.
+
+```sql
+SELECT code,detail AS state,COALESCE(sex,'not recorded') AS sex,COUNT(DISTINCT who_id) AS people,COUNT(DISTINCT source_id) AS sources,SUM(derived) AS derived FROM cases WHERE measure='penalty' AND standing=1 GROUP BY 1,2,3 ORDER BY people DESC,1,2,3
+```
+
+### Convicted, and with no punishment recorded
+
+What the previous query leaves out. The sentence may be in the description of the event.
+
+```sql
+SELECT COALESCE(p.sex,'not recorded') AS sex,COUNT(DISTINCT p.id) AS convicted,COUNT(DISTINCT CASE WHEN p.id NOT IN(SELECT x.subject FROM penalties y JOIN claims x ON x.id=y.claim_id) THEN p.id END) AS with_no_punishment_here FROM claims c JOIN persons p ON p.id=c.subject WHERE c.predicate='takes_part_in' AND c.value='convicted' AND c.standing=1 GROUP BY 1 ORDER BY convicted DESC
+```
+
+### Punishments, by the papers that tell them and by period
+
+`papers_of` is the archive series, not the court: the papers of a high court also tell the sentences of a village judge. `office_known` counts the rows where somebody says who decided.
+
+```sql
+SELECT papers_of,substr(date_from,1,2)||'00s' AS century,code,COUNT(DISTINCT who_id) AS people,COUNT(DISTINCT source_id) AS sources,SUM(office IS NOT NULL) AS office_known FROM cases WHERE measure='penalty' AND standing=1 GROUP BY 1,2,3 ORDER BY people DESC,1,2,3
+```
+
+### Punishments, by who decided
+
+`stated`: the source says who decided. `judge_in_the_case`: whoever judged the event of the sentence. `judge_of_the_case_we_matched`: the sentence names no event, and we took the only case of that person in that document whose dates allow it. Sentences with no office are left out.
+
+```sql
+SELECT office,office_basis,code,COUNT(DISTINCT who_id) AS people,COUNT(DISTINCT source_id) AS sources FROM cases WHERE measure='penalty' AND standing=1 AND office IS NOT NULL GROUP BY 1,2,3 ORDER BY people DESC,1,3
+```
+
+### Offences, by sex
+
+Most rows come from the wanted notices of one gazette, so this is mainly a picture of that gazette.
+
+```sql
+SELECT code,COALESCE(sex,'not recorded') AS sex,COUNT(DISTINCT who_id) AS people,COUNT(DISTINCT source_id) AS sources,SUM(derived) AS taken_by_a_program FROM cases WHERE measure='offence' AND standing=1 GROUP BY 1,2 ORDER BY people DESC,1,2
+```
+
+### Harms, and who says so
+
+Counts only. Keep `speaker` and `modality` in view: they tell a complaint from a ruling.
+
+```sql
+SELECT code,COALESCE(sex,'not recorded') AS sex,speaker,modality,COUNT(DISTINCT who_id) AS people,COUNT(DISTINCT source_id) AS sources FROM cases WHERE measure='harm' AND standing=1 GROUP BY 1,2,3,4 ORDER BY people DESC,1,2,3,4
+```
+
+### Sums by kind, inside one system
+
+Never add across `system`, `unit` or `per`. Rival statements of one sum are rival rows.
+
+```sql
+SELECT kind,direction,system,unit,per,COUNT(*) AS entries,COUNT(DISTINCT source_id) AS sources,MIN(quantity_min) AS lowest,MAX(quantity_max) AS highest FROM v_money WHERE standing=1 AND part=0 AND system IS NOT NULL GROUP BY 1,2,3,4,5 ORDER BY entries DESC,1,2,3,4,5
+```
+
+### Trades of women and of men
+
+`code` is our sorting of the wording of each source, made by rules (`basis`). One person can have several.
+
+```sql
+SELECT t.code,COALESCE(p.sex,'not recorded') AS sex,COUNT(DISTINCT p.id) AS people,COUNT(DISTINCT c.source_id) AS sources,COUNT(DISTINCT c.value) AS wordings FROM claim_trades t JOIN claims c ON c.id=t.claim_id AND c.standing=1 JOIN persons p ON p.id=c.subject GROUP BY 1,2 ORDER BY people DESC,1,2
+```
+
+### Wages by the day, by sex
+
+`sex` is that of the person, of the crew, or of the part of a mixed crew that the sum pays. `not recorded` means that the account does not say it: never read it as men. Two wages can be compared only when both pay one person: `one_person` = 0 is a sum for a crew, or one that does not say for how many. A boy counts as male: look at `term` in the claims before you speak of men.
+
+```sql
+SELECT who_kind,COALESCE(sex,'not recorded') AS sex,CASE WHEN each=1 OR for_how_many=1 OR who_kind='person' AND for_how_many IS NULL THEN 1 ELSE 0 END AS one_person,system,unit,COUNT(*) AS entries,MIN(quantity_min) AS lowest,MAX(quantity_max) AS highest,COUNT(DISTINCT source_id) AS sources FROM v_money WHERE kind='wage' AND per='day' AND standing=1 GROUP BY 1,2,3,4,5 ORDER BY entries DESC,1,2,3,4,5
+```
+
+### Stays in convents, hospitals, prisons and refuges
+
+`only_ordered`: sent there, with no record that they arrived.
+
+```sql
+SELECT k.type AS institution,c.value AS capacity,COALESCE(p.sex,'not recorded') AS sex,COUNT(DISTINCT p.id) AS people,COUNT(DISTINCT c.source_id) AS sources,COUNT(DISTINCT CASE WHEN c.modality='ordered' THEN p.id END) AS only_ordered FROM claims c JOIN collectives k ON k.id=c.object JOIN persons p ON p.id=c.subject WHERE c.predicate='stays_in' AND c.standing=1 GROUP BY 1,2,3 ORDER BY people DESC,1,2,3
+```
+
+### Ties that are not kinship
+
+Being accused in one case, or in one prison, is not a tie.
+
+```sql
+SELECT predicate,tie_kind,COUNT(DISTINCT MIN(subject,object)||MAX(subject,object)) AS pairs,COUNT(DISTINCT source_id) AS sources FROM v_ties WHERE standing=1 AND predicate IN('tied_to','partner_of','lives_with','travels_with','business_partner_of','master_of','employer_of','teacher_of','guardian_of','accuses') GROUP BY 1,2 ORDER BY pairs DESC,1,2
+```
+
+### Women and men who carry one name, compared
+
+Compare inside one `area`: we read different papers in each. `people_with_the_name` is the denominator and `sources_on_them` is how much we read. Fewer women in the papers does not mean that fewer were affected.
+
+```sql
+SELECT area,named_by,measure,code,sex,people_named_here,people_with_the_name,sources_on_them FROM v_by_sex_and_group WHERE group_code='OCC.QUINCALLERO' AND measure='offence' AND code IN('theft','robbery','wounding') ORDER BY area,named_by,code,sex
+```
+
+### Charges that may be gendered
+
+One series of papers at a time: of all the women, and all the men, whom it accuses here, how many of this charge, and who words it. `all_accused_of_this_sex` counts everybody accused or convicted there; for `of_them_charge_not_recorded` nobody has entered which charge it was, so every `people` is a floor. **Not a rate of the court**: these are the people we chose to read about.
+
+```sql
+WITH o AS (SELECT * FROM cases WHERE measure='offence' AND standing=1 AND who_kind='person'),pa AS (SELECT id,CASE WHEN instr(shelfmark,',')>0 THEN trim(substr(shelfmark,1,instr(shelfmark,',')+COALESCE(NULLIF(instr(substr(shelfmark,instr(shelfmark,',')+1),','),0),length(shelfmark))-1)) ELSE COALESCE(shelfmark,title) END AS papers_of FROM sources),acc AS (SELECT papers_of,sex,who_id FROM o UNION SELECT pa.papers_of,COALESCE(p.sex,'not recorded'),c.subject FROM claims c JOIN persons p ON p.id=c.subject JOIN pa ON pa.id=c.source_id WHERE c.predicate='takes_part_in' AND c.value IN('accused','convicted') AND c.standing=1 AND COALESCE(c.stance,'')<>'denies'),den AS (SELECT papers_of,sex,COUNT(*) AS n,SUM(NOT EXISTS(SELECT 1 FROM o WHERE o.who_id=acc.who_id AND o.papers_of IS acc.papers_of)) AS nc FROM acc GROUP BY 1,2) SELECT o.papers_of,o.code,o.sex,COUNT(DISTINCT o.who_id) AS people,den.n AS all_accused_of_this_sex,den.nc AS of_them_charge_not_recorded,GROUP_CONCAT(DISTINCT o.voice||': '||COALESCE(o.speaker,'nobody')) AS who_says_it,SUM(o.derived) AS taken_by_a_program FROM o JOIN den ON den.papers_of IS o.papers_of AND den.sex=o.sex WHERE o.code IN('sorcery','witchcraft','false_sanctity','sodomy','bigamy','concubinage','adultery','prostitution','procuring','cross_dressing','infanticide','abortion','estupro','sexual_force','sexual_touching','solicitation') GROUP BY 1,2,3 ORDER BY 2,1,3
+```
+
+### Belonging: who gives the name to women and to men
+
+`all_of_this_sex` is everybody of that sex of whom somebody says something about that name. `stance_supplied` rows were read as "affirms" by the program.
+
+```sql
+WITH g AS (SELECT v.*,COALESCE(p.sex,'not recorded') AS sex FROM v_group_claims v JOIN persons p ON p.id=v.who_id WHERE v.standing=1),t AS (SELECT group_code,sex,COUNT(DISTINCT who_id) AS n FROM g GROUP BY 1,2) SELECT group_code,sex,voice,speaker,stance,COUNT(DISTINCT who_id) AS people,t.n AS all_of_this_sex,COUNT(DISTINCT source_id) AS sources,SUM(COALESCE(assumed LIKE '%stance%',0)) AS stance_supplied FROM g JOIN t USING(group_code,sex) WHERE group_code IN('COM.XUETA','REL.MORISCO','COM.GITANO','REL.CONVERSO','COM.AGOTE') GROUP BY 1,2,3,4,5 ORDER BY 1,2,6 DESC,3,4,5
+```
+
+### Belonging: does the child of a named mother, or a named father, carry the name?
+
+Pairs recorded here. It is not a rule of descent: the pairs are few. `named_by` says whose word the name of the parent is, and `child_has_it_from_the_period` counts only children whom somebody of the time calls so. `other_parent_too`: the other parent has the name as well, so the pair says nothing about which of the two passes it on.
+
+```sql
+WITH nm AS MATERIALIZED (SELECT who_id AS subject,group_code AS value,MAX(voice LIKE 'period%') AS of_the_time FROM v_group_claims WHERE stance='affirms' AND standing=1 AND who_kind='person' GROUP BY 1,2),pr AS (SELECT nm.value AS group_code,c.predicate,CASE WHEN nm.of_the_time THEN 'period' ELSE 'others' END AS named_by,c.subject,c.object,c.source_id,(SELECT x.of_the_time FROM nm x WHERE x.subject=c.object AND x.value=nm.value) AS kid,EXISTS(SELECT 1 FROM claims d JOIN nm y ON y.subject=d.subject AND y.value=nm.value WHERE d.object=c.object AND d.predicate IN('father_of','mother_of') AND d.predicate<>c.predicate AND d.standing=1) AS both_ FROM claims c JOIN nm ON nm.subject=c.subject WHERE c.predicate IN('father_of','mother_of') AND c.standing=1 AND c.object IS NOT NULL) SELECT group_code,predicate,named_by,COUNT(DISTINCT subject||object) AS pairs,COUNT(DISTINCT CASE WHEN kid IS NOT NULL THEN subject||object END) AS child_has_it_too,COUNT(DISTINCT CASE WHEN kid=1 THEN subject||object END) AS child_has_it_from_the_period,COUNT(DISTINCT CASE WHEN both_ THEN subject||object END) AS other_parent_too,COUNT(DISTINCT source_id) AS sources FROM pr GROUP BY 1,2,3 HAVING pairs>=5 ORDER BY 1,2,3
+```
+
+### Kin who do not carry the name
+
+Wives, mothers and children known through somebody else. It does not say that the name was theirs.
+
+```sql
+SELECT group_code,named_by,predicate,COALESCE(sex,'not recorded') AS sex,COUNT(DISTINCT kin_id) AS kin,COUNT(DISTINCT source_id) AS sources FROM v_kin_without_the_name GROUP BY 1,2,3,4 ORDER BY kin DESC,1,2,3,4
+```
+
+### Where somebody gives sex as the reason
+
+`argument` is a reading by somebody, ours included. Keep it apart from what a source says.
+
+```sql
+SELECT found_in,what,COALESCE(speaker,'not_recorded') AS speaker,stance,COUNT(*) AS n,COUNT(DISTINCT source_id) AS sources FROM v_sex_as_reason GROUP BY 1,2,3,4 ORDER BY n DESC,1,2,3,4
+```
+
+### A timeline beside the reading behind it
+
+Cases by decade, with the documents read and how much was read of the series. **A rise here may be a rise in our reading**: where `issues_read` is `unknown`, no curve may be drawn as if it were history.
+
+```sql
+SELECT substr(e.date_from,1,3)||'0s' AS decade,COUNT(DISTINCT e.id) AS notices,COUNT(DISTINCT e.source_id) AS sources,COALESCE(f.id,'no search noted') AS search,COALESCE(CAST(f.units_read AS TEXT),'unknown') AS issues_read,COALESCE(CAST(f.units_total AS TEXT),'unknown') AS issues_that_exist FROM events e JOIN sources s ON s.id=e.source_id LEFT JOIN searches f ON f.id=s.found_by WHERE s.type='gazette' AND e.standing=1 AND e.date_from IS NOT NULL GROUP BY 1,4 ORDER BY 1,4
+```
+
+### Texts ready for a page, in Spanish and in English
+
+A profile needs a summary and, if there is matter for it, a life story. What is missing in one language is missing: never fill it on the page.
+
+```sql
+SELECT level,COUNT(*) AS people,SUM(summary_es IS NOT NULL) AS summary_es,SUM(summary_en IS NOT NULL) AS summary_en,SUM(life_story_es IS NOT NULL) AS life_story_es,SUM(life_story_en IS NOT NULL) AS life_story_en,SUM(translation_status='reviewed') AS reviewed FROM persons GROUP BY 1 ORDER BY 2 DESC
+```
+
+### What has no English yet
+
+The page must show the Spanish, marked as Spanish, where there is no English.
+
+```sql
+SELECT field,n,without_english FROM v_untranslated ORDER BY without_english DESC
+```
+
+### What was searched, and what was not found
+
+Look here before you say that there are no documents. Empty units mean unknown.
+
+```sql
+SELECT question,where_searched,status,units_total,units_read,units_with_findings,limits FROM searches ORDER BY status,id
+```
+
+### What the claims rest on
+
+Most have no transcription yet.
+
+```sql
+SELECT evidence,COUNT(*) AS claims,COUNT(DISTINCT source_id) AS sources FROM claims WHERE standing=1 GROUP BY 1 ORDER BY claims DESC
+```
+
+### Documents to read first
+
+Those that hold up most claims without a copied word.
+
+```sql
+SELECT shelfmark,type,claims,without_words,image_claims_without_page FROM v_to_transcribe ORDER BY without_words DESC,source_id
+```
+
+## Not in the public copy
+
+These need columns about how we work, which only matter to whoever works on the database:
+
+- v_event_versions
+- v_sources
+- v_joins
+- Events whose sources disagree
+- Inside one community: who is charged, punished, harmed or paid
+- People who may be one person
+- A hypothesis, with what speaks for and against it

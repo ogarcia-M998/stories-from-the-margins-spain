@@ -1,0 +1,2814 @@
+# Data dictionary
+
+> Written for the working database. This repository holds the public copy of it: the same people, events, claims and identifiers, without the tables about how we work. `data/DICTIONARY.md` lists what is here.
+
+*Generated from the code by `tools/document.py`. Do not edit by hand.*
+
+45 tables and 30 views, in `generated/marginalia.sqlite`. The same tables are in `generated/tables/` as JSON Lines.
+
+## How to read it
+
+- The centre is **`claims`**: one row says that one source says one thing about a person, an event or a collective. Read it as *subject, predicate, object or value*.
+- **The sources are kept apart from everything we say about them.** `sources` lists the documents and `passages` holds words copied from them, never altered. What we say is in `claims` and the tables around it, and `passage_links` ties each statement to its words. `v_claim_evidence` shows a claim beside its words; `v_to_transcribe` lists what still lacks them.
+- `persons`, `events` and `collectives` are the things claims are about. `entities` lists all three, so that a claim can point to any of them.
+- `money`, `measures`, `claim_codes`, `offences`, `outcomes`, `penalties` and `harms` hold the detail of a claim in columns that can be counted.
+- **An empty field, or no row, means "not recorded". It never means "no" or zero.**
+- Names of tables, fields and codes are in English. Texts that end in `_es` are the Spanish original; `_en` holds a translation, when there is one, with its status. Quotations keep their own language.
+- Counts say what has been read, not how common something was. Always look at the number of sources beside a count.
+
+## Contents
+
+**Sources.** The documents themselves.
+
+- [`sources`](#sources): One document, book or notice, by its reference.
+- [`readings`](#readings): Which images of a source were read, which were not, and what was not found there.
+
+**Passages.** Words copied from the documents, never altered.
+
+- [`passages`](#passages): Words copied from a source, and nothing else: no summary, no score, no judgement.
+- [`passage_locations`](#passage_locations): Where in the document the words stand.
+
+**Statements.** What we say that the sources say, each one tied to its source.
+
+- [`records`](#records): One person as found in one batch of reading, before joining.
+- [`names`](#names): Every form of a name, for searching.
+- [`versions`](#versions): One event or collective as told in one batch, before joining.
+- [`event_impacts`](#event_impacts): What an event changed, for whom, and by what means.
+- [`claims`](#claims): The centre of the database.
+- [`claim_links`](#claim_links): How one claim depends on another.
+- [`place_readings`](#place_readings): Several possible places for one claim, or a place that goes against the shared list of wordings.
+- [`money`](#money): Sums, goods and prices, one row per entry, each the detail of a claim.
+- [`measures`](#measures): Figures that size an event or a collective: people, households, places, time.
+- [`claim_codes`](#claim_codes): Household, housing, tax status, literacy, hunger, what a speaker says about consent, and what a proof was.
+- [`offences`](#offences): What a person was charged with or convicted of.
+- [`outcomes`](#outcomes): How a case ended for one person.
+- [`penalties`](#penalties): Punishments, one row each, so that they can be counted.
+- [`harms`](#harms): What a person is said to have suffered, in an event or during a stay.
+- [`unverified_quotes`](#unverified_quotes): Text that a batch offered as a quotation and that could not be confirmed as the words of a source.
+
+**Analysis.** What we add: joining, summaries, links, judgements, hypotheses.
+
+- [`entities`](#entities): Every person, event and collective in one list, so that any claim can point to any of them.
+- [`persons`](#persons): One row per person, after joining the records judged to be the same person.
+- [`events`](#events): One event, after joining versions judged to be the same event.
+- [`event_groups`](#event_groups): Index of the groups that an event touches, for finding events.
+- [`collectives`](#collectives): A group of people acting or named together: confraternity, gang, brothel, tribunal, "the women of the town".
+- [`source_remarks`](#source_remarks): What somebody, or we, say about a document: that it is forged, misdated, a copy of another; notes from reading it.
+- [`passage_checks`](#passage_checks): Each time a passage was read again AND the two readings were compared.
+- [`passage_links`](#passage_links): Which passage each statement rests on.
+- [`withdrawn`](#withdrawn): Everything taken out, with the reason.
+- [`claim_trades`](#claim_trades): Trades that can be counted.
+- [`corrections`](#corrections): Errors found and corrected, with their cause.
+- [`novelty`](#novelty): How new a finding seems, and how far we searched.
+- [`discarded`](#discarded): Findings considered and dropped.
+- [`searches`](#searches): Searches made, also those that found nothing, and how much was read.
+- [`leads`](#leads): Seen only in a search engine's results or named without a source.
+- [`hypotheses`](#hypotheses): Rival explanations.
+- [`hypothesis_evidence`](#hypothesis_evidence): Evidence for and against each hypothesis.
+- [`objections`](#objections): What a descendant, a community or anybody else objects to in a record.
+- [`decisions`](#decisions): Reversible decisions: joining, refuting, withdrawing, inferring ties.
+
+**Book-keeping.** Lists of codes, places and files.
+
+- [`translations`](#translations): English for the free Spanish texts of the tables, by the Spanish text itself, so that it serves wherever that text stands.
+- [`groups`](#groups): Names that sources apply to people.
+- [`vocabulary`](#vocabulary): Every controlled code used in the tables, with its label in both languages.
+- [`places`](#places): Places, located.
+- [`place_wordings`](#place_wordings): Each name of a place used in the claims, and where it was located, unless a claim says otherwise in place_readings.
+- [`batches`](#batches): Each file of extraction, with who made it and when.
+- [`meta`](#meta): About this build: release, licence, how to cite, and what these data cannot show.
+
+**Ready-made**
+
+- [Views](#views)
+- [Codes](#codes)
+
+## Tables
+
+### sources
+
+Layer: sources. One document, book or notice, by its reference. Nothing here is a judgement of ours except where said. Rows today: 3,333.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier F-…. Given once and never changed, even if the reference is corrected |  | 100% | F-586f9c374a80 |
+| `shelfmark` | text |  | Archive reference |  | 92% | AHN, Inquisición, 1706, Exp.9 |
+| `title` | text |  | Title. Often a description given by the archive or by us, not the document's own |  | 9% | Fernández Chaves, Al-Qantara XXXVI-1 (2015), 107-139 |
+| `type` | text |  | Kind of source | codes: [source_type](#codes-source_type) | 99% | case_file |
+| `date` | text |  | Date; if readers date it differently, the range that holds them all |  | 89% | 1654-08-29 |
+| `url` | text |  | Web address |  | 67% | https://navarra.archivoabierto.es/portalArchivo/ |
+| `pares_id` | text |  | Identifier in PARES, the portal of the Spanish archives |  | 20% | 3562485 |
+| `variants` | JSON text |  | Other ways its reference has been written in our reports |  | <1% | ["AHN, Inquisición, 3725,Exp.208"] |
+| `reuse` | text | yes | On what terms its words may be published | codes: [reuse](#codes-reuse) | 100% | unknown |
+| `credit` | text |  | The credit line the archive or publisher asks for |  | — | — |
+| `found_by` | text |  | The search that led to it. Empty = nobody noted it | → [`searches`](#searches).`id` | 39% | quincalleros-gaceta-madrid |
+
+### readings
+
+Layer: sources. Which images of a source were read, which were not, and what was not found there. With this, a silence can count. Rows today: 0.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `source_id` | text | yes | Source | → [`sources`](#sources).`id` | — | — |
+| `images_read` | text |  | Images, folios or pages read |  | — | — |
+| `images_not_read` | text |  | Those left unread |  | — | — |
+| `not_found` | text |  | What was looked for and does not appear |  | — | — |
+| `reader` | text |  | Kind of reader | codes: [reader](#codes-reader) | — | — |
+| `read_on` | text |  | Date |  | — | — |
+| `report` | text |  | Report |  | — | — |
+| `batch` | text |  | Batch | → [`batches`](#batches).`batch` | — | — |
+
+### passages
+
+Layer: passages. Words copied from a source, and nothing else: no summary, no score, no judgement. Never changed. A better reading is another passage; one that turns out to hold words of ours is withdrawn, with a reason, to the table withdrawn. Rows today: 5,800.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier T-…; depends on the source and the words, so any change of a letter would give another |  | 100% | T-519409517bd3 |
+| `source_id` | text | yes | The document the words belong to | → [`sources`](#sources).`id` | 100% | F-56f51502b9af |
+| `read_in_source_id` | text |  | The edition, study, catalogue or later file where we read them, if it was not the document itself | → [`sources`](#sources).`id` | — | — |
+| `text` | text | yes | The words, exactly as the reader wrote them down, with the reader's signs |  | 100% | de oficio quinquillero y lañador, sin domicilio conocido |
+| `languages` | JSON text |  | Languages (ISO codes); empty = not recorded |  | <1% | ["la"] |
+| `words_by` | text | yes | Whose words they are | codes: [words_by](#codes-words_by) | 100% | document |
+| `words_by_basis` | text | yes | Whether a rule or a reader decided whose words they are | codes: [decided_how](#codes-decided_how) | 100% | rule |
+| `read_from` | text |  | What was looked at to read them | codes: [read_from](#codes-read_from) | 100% | image |
+| `report` | text |  | Report in which the reading was first written down |  | 100% | esclavitud-africanos/ciego-indias.md |
+| `report_hash` | text | yes | Frozen copy of that report in data/frozen-reports/ |  | 100% | 3df5bab571dc74b9 |
+| `recorded_on` | text |  | Date on which it entered this table |  | 100% | 2026-12-23 |
+
+### passage_locations
+
+Layer: passages. Where in the document the words stand. The same words on two folios have two rows. Rows are only added. Rows today: 6,365.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-510176086cbc |
+| `page` | text |  | Place as cited by the reader |  | 85% | f. 27r, img 59 |
+| `folio` | text |  | Folio or page, taken from it |  | 19% | 199r |
+| `image_from` | whole number |  | First image, taken from it |  | 41% | 10 |
+| `image_to` | whole number |  | Last image |  | 41% | 12 |
+| `position` | text |  | Where on the page: body, margin… | codes: [position](#codes-position) | — | — |
+| `hand` | text |  | A different hand, as described by the reader |  | — | — |
+| `image_hash` | text |  | Fingerprint of the image, to find it again |  | — | — |
+| `transcription_rules` | JSON text | yes | How the words were copied, and what [...] stands for | codes: [transcription_rule](#codes-transcription_rule) | 100% | ["not_stated"] |
+| `reader` | text |  | What kind of reader wrote them down | codes: [reader](#codes-reader) | 98% | ai_model |
+| `read_on` | text |  | Date of the reading, if recorded |  | — | — |
+| `added_on` | text |  | Date on which this row was added |  | 100% | 2026-12-23 |
+
+### records
+
+Layer: statements. One person as found in one batch of reading, before joining. Kept so that every join can be undone, and as the list that leads from any old identifier to today's person. Rows today: 11,199.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier P-… of the record. Never changes |  | 100% | P-5629f2ae65e8 |
+| `person_id` | text | yes | Person it belongs to today | → [`persons`](#persons).`id` | 100% | P-50630497da90 |
+| `batch` | text | yes | Batch it came in | → [`batches`](#batches).`batch` | 100% | gaceta-1850 |
+| `local_key` | text | yes | Key inside the batch |  | 100% | ana-cortes |
+| `name` | text |  | Name in this record. A decision never writes over it |  | 91% | María Miró |
+| `descriptor` | text |  | Description used when there is no name |  | 9% | esclavo antes llamado Ramadan, bautizado en Pasai Donibane |
+| `sex` | text |  | Sex as classed in this record | codes: [sex](#codes-sex) | 100% | male |
+| `level` | text | yes | Level given in this record | codes: [level](#codes-level) | 100% | connected |
+| `reason` | text |  | Why it was recorded |  | 37% | citado en la filiación o como cónyuge |
+| `summary_es` | text |  | Summary in Spanish |  | 78% | Felipa, quinquillera. Pareja documentada en 1879/202. |
+| `life_story_es` | text |  | Life story in Spanish |  | 4% | — |
+| `not_to_confuse_with` | text |  | Similar people who are someone else |  | 18% | entierro del 1706-05-06 |
+| `note` | text |  | Free note |  | 22% | OCR «Gruz Seríame», «Carboneros» |
+
+### names
+
+Layer: statements. Every form of a name, for searching. Rows today: 12,209.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `record_id` | text | yes | Record that gives this form | → [`records`](#records).`id` | 100% | P-55ca4defc34f |
+| `person_id` | text | yes | Person | → [`persons`](#persons).`id` | 100% | P-4f75ad33328a |
+| `wording` | text | yes | A form of the name. As the document writes it only when source_basis is stated or found_in_passage |  | 100% | María Miró |
+| `type` | text | yes | What kind of name it is | codes: [name_type](#codes-name_type) | 100% | main |
+| `source_id` | text |  | The document the form is taken from. Read it with source_basis: only with stated or found_in_passage is it known that the document writes it so | → [`sources`](#sources).`id` | 91% | F-53a7eaf23f34 |
+| `source_basis` | text | yes | How we know the source: stated, found_in_passage, only_source (the record rests on one document, but nobody has checked that it spells the name this way: the form may be ours) or not_recorded | codes: [name_basis](#codes-name_basis) | 100% | only_source |
+| `speaker` | text |  | Who calls the person so, if the reading says it; empty = not noted | codes: [speaker](#codes-speaker) | — | — |
+| `date_text` | text |  | When it was used, if the source says |  | — | — |
+| `doubtful` | 0 or 1 | yes | 1 if the reading of the name is doubtful |  | 100% | 0 |
+| `search_key` | text | yes | The same name without accents or capitals |  | 100% | maria miro |
+| `loose_key` | text | yes | A looser key that puts common old spellings together (Joseph and José, x and j, b and v). It finds; it does not prove |  | 100% | gabriel kabrera |
+
+### versions
+
+Layer: statements. One event or collective as told in one batch, before joining. Kept so that every join can be undone. Rows today: 5,380.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier E-… or C-… of the version. Never changes |  | 100% | E-3633a8de450a |
+| `entity_id` | text | yes | Event or collective it belongs to today | → [`entities`](#entities).`id` | 100% | E-35ff7f00dad3 |
+| `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | 100% | esclavitud-vidas-01 |
+| `local_key` | text | yes | Key inside the batch |  | 100% | ev-1874-138 |
+| `title_es` | text | yes | Title of the event, or description of the collective |  | 100% | Los Borra y los Acós, litigantes de 1610-1613 |
+| `description_es` | text |  | What happened |  | 85% | Gaceta de Madrid, 1873/198. Asuntos recogidos: moneda falsa |
+| `source_id` | text |  | Source | → [`sources`](#sources).`id` | 100% | F-59350a7cf4f8 |
+| `page` | text |  | Page |  | 69% | 833 |
+| `method` | text |  | How it was read | codes: [method](#codes-method) | 100% | image |
+| `speaker` | text |  | Who tells it | codes: [speaker](#codes-speaker) | 13% | litigant |
+| `speaker_name` | text |  | Name or description of the speaker |  | 9% | caboto |
+| `reading_confidence` | number |  | 0 to 100: is the text read correctly? |  | 18% | 88.0 |
+| `interpretation_confidence` | number |  | 0 to 100: is the meaning right? |  | 4% | 80.0 |
+| `status` | text | yes | Whether it stands | codes: [status](#codes-status) | 100% | current |
+| `note` | text |  | Free note |  | 9% | Fiabilidad: el informe leyó solo parte del estudio [PARTE]. |
+
+### event_impacts
+
+Layer: statements. What an event changed, for whom, and by what means. Rows today: 1,701.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier |  | 100% | I-596b2593a68c |
+| `event_id` | text | yes | Event | → [`events`](#events).`id` | 100% | E-57c3beb7ae50 |
+| `version_id` | text | yes | Version that says so |  | 100% | E-56fb6ca2cc61 |
+| `group_code` | text |  | Group affected, if it was aimed at one | → [`groups`](#groups).`code` | 86% | LEG.BANISHED |
+| `applies_to_sex` | text |  | Filled if a speaker says that the rule or harm falls on women, or on men, as such. Never our inference: that is a claim gender_reading | codes: [sex](#codes-sex) | <1% | female |
+| `compared_with` | text |  | Who, in the words of the report, was treated otherwise in the same matter |  | — | — |
+| `domain` | text | yes | Side of life affected | codes: [domain](#codes-domain) | 100% | liberty |
+| `direction` | text | yes | Better, worse or neither | codes: [direction](#codes-direction) | 100% | undetermined |
+| `mechanism` | text |  | By what means | codes: [mechanism](#codes-mechanism) | 93% | dispossess |
+| `grounds` | JSON text |  | Reasons a speaker gives | codes: [grounds](#codes-grounds) | <1% | ["sex"] |
+| `speaker` | text |  | Who gives those reasons, or says on whom it falls | codes: [speaker](#codes-speaker) | <1% | inquisition |
+| `scope_ordered` | text |  | Reach as ordered | codes: [scope](#codes-scope) | 7% | locality |
+| `scope_documented` | text |  | Reach as documented | codes: [scope](#codes-scope) | 91% | locality |
+| `basis` | text | yes | Text, documented consequence or inference | codes: [impact_basis](#codes-impact_basis) | 100% | text |
+| `target` | text |  | Who or what was affected, in our words |  | 17% | dinero reclamado al propio tribunal |
+| `agent` | text |  | Who did it, in our words |  | 17% | Real Fisco de la Inquisición |
+| `note` | text |  | Free note |  | 3% | El texto premia la limpieza; no nombra a conversos. |
+
+### claims
+
+Layer: statements. The centre of the database. One row = one source says one thing about a person, an event or a collective. Claims that turn out false stay, marked. Rows today: 62,850.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier H-…. Given once and never changed, even if the claim is corrected |  | 100% | H-54212224c7ca |
+| `subject` | text | yes | Who or what the claim is about | → [`entities`](#entities).`id` | 100% | P-0e5f416a6d98 |
+| `predicate` | text | yes | What is said: a property (age, occupation), a tie (mother_of), a part in an event, or a statement about an event or collective. Read it as: subject IS predicate object | codes: [predicate](#codes-predicate) | 100% | occupation |
+| `object` | text |  | The other person, event or collective, if any | → [`entities`](#entities).`id` | 30% | E-79701adf5ead |
+| `value` | text |  | The content: free text in Spanish, in our words, or a code (see each predicate) |  | 79% | accused |
+| `term` | text |  | The word of the source for it, found inside a quotation of the report |  | 6% | jornales |
+| `term_unconfirmed` | text |  | A word offered as the source's that does not appear inside any quotation. Do not count it as vocabulary of the period |  | 3% | jornalero |
+| `contrast` | text |  | The opposite word, when somebody denies a name: term "converso", contrast "cristiano viejo" |  | <1% | no reconciliado |
+| `tie_kind` | text |  | On tied_to: kind of tie. On father_of and mother_of: birth, adoptive, foster or step; empty = not stated | codes: [tie_kind](#codes-tie_kind) | <1% | enmity |
+| `date_text` | text |  | Date of the FACT, as entered |  | 57% | 1641-11-04 |
+| `date_from` | date |  | Earliest date |  | 55% | 1678-01-01 |
+| `date_to` | date |  | Latest date |  | 57% | 1663-12-31 |
+| `date_kind` | text |  | What a range means | codes: [date_kind](#codes-date_kind) | 4% | unknown |
+| `date_end` | text |  | End, as entered |  | 1% | 1616 |
+| `date_end_to` | date |  | Latest end |  | 1% | 1616-12-31 |
+| `date_said` | text |  | When it was said, if that is not the date of the fact |  | 3% | 1854-03-24 |
+| `date_as_written` | text |  | The date as the document gives it, when it counts the year or the days otherwise. date is then the same day in OUR reckoning (year from 1 January) |  | — | — |
+| `calendar` | text |  | How the document counts, when it is not the ordinary way. It explains date_as_written: date is already converted | codes: [calendar](#codes-calendar) | — | — |
+| `sequence` | whole number |  | Order in the speaker's own account, when the stays have no dates, or of the stops of a journey |  | <1% | 1 |
+| `presence` | text |  | On was_in, resides_in and stays_in: what the source says about being there. Empty = simply that they were, or lived, there | codes: [presence](#codes-presence) | <1% | barred_from |
+| `journey` | text |  | Name shared by the stops of ONE journey that the source tells. Without it, two places are joined only by us, in order of date |  | <1% | de-barcelona-a-niza |
+| `why` | text |  | Why they moved, stayed or left, according to the speaker of the claim, in our words. Empty = nobody says it, or nobody noted it |  | — | — |
+| `duration` | text |  | How long, as told: "doce años" |  | — | — |
+| `sort_date` | date |  | Middle of the range, or the sort_date of the event. Only for putting things in order |  | 68% | 1625-01-08 |
+| `place_words` | text |  | The place as the document writes it |  | — | — |
+| `place_text` | text |  | The place by its name today, or the clearest name we can give |  | 17% | Huete |
+| `place_id` | text |  | Place located. Empty if there are rival places: see place_readings | → [`places`](#places).`id` | 16% | L-guadix-granada |
+| `place_confidence` | number |  | 0 to 100: is it that place? Empty = no doubt was recorded |  | 1% | 85.0 |
+| `source_id` | text |  | Source; empty only for ties we infer | → [`sources`](#sources).`id` | 99% | F-55ea9e7728bb |
+| `page` | text |  | Page, folio or image |  | 67% | 559 |
+| `method` | text |  | How the source was read | codes: [method](#codes-method) | 99% | image |
+| `reading_confidence` | number |  | 0 to 100: is the text read correctly? Empty = the reader did not say |  | 10% | 88.0 |
+| `interpretation_confidence` | number |  | 0 to 100: is the meaning right? Empty = the reader did not say |  | 1% | 75.0 |
+| `modality` | text | yes | With what force it is said | codes: [modality](#codes-modality) | 100% | recorded |
+| `speaker` | text |  | Who says it | codes: [speaker](#codes-speaker) | 48% | not_recorded |
+| `speaker_id` | text |  | The speaker, if in the database: a person, or an office | → [`entities`](#entities).`id` | 6% | P-2bdd8ce8ab25 |
+| `speaker_name` | text |  | The speaker in words, if not. "not named in the report" = somebody looked |  | <1% | el solicitante |
+| `on_behalf_of` | text |  | For whom the speaker speaks (a lawyer, a guardian): identifier or words |  | — | — |
+| `coercion` | text |  | Whether the speaker was under duress. Empty = nobody noted it | codes: [coercion](#codes-coercion) | 1% | prisoner |
+| `stance` | text |  | Whether the speaker affirms, denies, doubts… | codes: [stance](#codes-stance) | 12% | affirms |
+| `grounds` | JSON text |  | Reasons the speaker gives for the name or the charge | codes: [grounds](#codes-grounds) | <1% | ["descent"] |
+| `said_in` | text |  | The act in which it was said: the hearing, the petition, the sentence | → [`events`](#events).`id` | <1% | E-4ef08c8c19ca |
+| `decided_by` | text |  | Who decided or ordered it: identifier of an office or person, or words |  | — | — |
+| `basis` | text |  | On ties: written in the source or inferred by us. Also "inferred" on other claims that we deduce | codes: [basis](#codes-basis) | 11% | written |
+| `probability` | number |  | 0 to 100, for inferred ties and for doubts about identity. Empty = no estimate |  | 2% | 80.0 |
+| `arguments` | JSON text |  | Arguments for and against |  | 2% | ["+ deducido por el extractor de la ficha"] |
+| `status` | text | yes | Whether it stands, and if not, whose word or error it was | codes: [status](#codes-status) | 100% | current |
+| `undermined` | text |  | Why its support has fallen, if it has | codes: [undermined](#codes-undermined) | <1% | joined_since |
+| `standing` | 0 or 1 | yes | 1 if it can be counted. 0 if it was our error, was superseded or overruled, lost its support, or is only a question. USE THIS TO FILTER |  | 100% | 1 |
+| `evidence` | text | yes | What the claim rests on in the source layer | codes: [evidence](#codes-evidence) | 100% | no_transcription_yet |
+| `reason` | text |  | Why it was corrected, refuted, superseded or overruled |  | <1% | En Sevilla dijo que lo reformaron en Cádiz. |
+| `exclude_from_dates` | 0 or 1 | yes | 1 if an age should not be used to compute a birth date |  | 100% | 0 |
+| `heard_from` | text |  | From whom the speaker heard it: identifier or words |  | <1% | P-288d37c778a4 |
+| `alternative_reading` | text |  | Another possible reading |  | <1% | cristiano nuebo |
+| `assumed` | JSON text |  | Fields the reader left out and the program filled: modality, stance, place_role, speaker_id… A default, not a reading |  | 87% | ["modality"] |
+| `note` | text |  | Free note, ours |  | 5% | Lectura dudosa. |
+| `made_by` | text | yes | Reader, builder (from the block of an event or collective) or decision | codes: [made_by](#codes-made_by) | 100% | reader |
+| `batch` | text | yes | Batch, or decision:… |  | 100% | esclavitud-vidas-09 |
+| `subject_record` | text | yes | Record or version the claim was first attached to |  | 100% | P-0fd04ab7943f |
+| `object_record` | text |  | The same for the object |  | 30% | E-79f073056a0c |
+
+### claim_links
+
+Layer: statements. How one claim depends on another. Rows today: 22.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `claim_id` | text | yes | Claim | → [`claims`](#claims).`id` | 100% | H-46884dbf937c |
+| `relation` | text | yes | Superseded by, rests on, rival of, same statement | codes: [claim_relation](#codes-claim_relation) | 100% | rests_on |
+| `other_id` | text | yes | The other claim |  | 100% | H-336ce11589ba |
+
+### place_readings
+
+Layer: statements. Several possible places for one claim, or a place that goes against the shared list of wordings. Rows today: 51.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `claim_id` | text | yes | Claim | → [`claims`](#claims).`id` | 100% | H-479d2b5a1636 |
+| `place_text` | text | yes | Name |  | 100% | Olmedo |
+| `place_id` | text |  | Place located | → [`places`](#places).`id` | 90% | L-murcia-murcia |
+| `confidence` | number |  | 0 to 100 |  | — | — |
+| `reason` | text |  | Why |  | — | — |
+
+### money
+
+Layer: statements. Sums, goods and prices, one row per entry, each the detail of a claim. Rival sums are rival claims: read the speaker before adding. Rows today: 2,127.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier of the entry |  | 100% | M-55c7d39364d9 |
+| `claim_id` | text | yes | Claim it details: who says it, when, and whether it stands | → [`claims`](#claims).`id` | 100% | H-537d326bd05c |
+| `counterpart` | text |  | The other party, if in the database | → [`entities`](#entities).`id` | 39% | C-ac72fc7359f6 |
+| `collected_by` | text |  | Who actually collected it, if neither party (a husband who takes his wife's wage) | → [`entities`](#entities).`id` | 2% | P-4272b2040023 |
+| `paid_by` | text |  | Who paid; on freedom_price always | codes: [payer](#codes-payer) | 1% | not_stated |
+| `kind` | text | yes | Kind | codes: [money_kind](#codes-money_kind) | 100% | loss |
+| `direction` | text |  | Whether the subject receives or pays. Empty = the source does not settle it, or paid_by says it | codes: [money_direction](#codes-money_direction) | 95% | in |
+| `amount` | text | yes | Amount as counted by the source. "?" = no figure given; "none" = the source says there was nothing |  | 100% | 2065 libra |
+| `quantity_min` | number |  | Lowest figure in the smallest unit of the system; empty if it cannot be computed safely |  | 72% | 34.0 |
+| `quantity_max` | number |  | Highest figure in the same unit |  | 71% | 33.0 |
+| `unit` | text |  | That unit: maravedi, dinero… or the good itself |  | 79% | ducado |
+| `system` | text |  | Money of account. Never add across systems | codes: [money_system](#codes-money_system) | 62% | CAS |
+| `system_inferred` | 0 or 1 | yes | 1 if we deduced the system from the place |  | 100% | 0 |
+| `uncertain` | 0 or 1 | yes | 1 if the figure is approximate, the reading doubtful, or the ratio of the units unchecked |  | 100% | 0 |
+| `per` | text |  | Rate: per day, year… Empty = a single sum | codes: [per](#codes-per) | 21% | day |
+| `of_sex` | text |  | Filled when the sum is for the women, or for the men, of a mixed group | codes: [sex](#codes-sex) | 2% | male |
+| `for_how_many` | number |  | How many people one sum pays for, or buys: 11 for eleven people sold together. Empty = one, or not stated: read words |  | 1% | 1.0 |
+| `each` | 0 or 1 | yes | 1 if the sum is for each member of a collective |  | 100% | 0 |
+| `times` | number |  | How many days or units were paid at that rate |  | 9% | 2.0 |
+| `payment` | text |  | Claimed, ordered, owed, paid… Empty = not recorded | codes: [payment](#codes-payment) | 58% | paid |
+| `asset` | text |  | What part of a total it is | codes: [asset](#codes-asset) | 20% | clothing_household |
+| `part` | 0 or 1 | yes | 1 if it is a part of a total, or the balance left of a debt, given in the same claim; leave it out of sums |  | 100% | 0 |
+| `joint` | text |  | Shared key when several claims quote one single sum for several people; count it once |  | 8% | censal-beatriu |
+| `words` | text |  | Words of the source, found inside a quotation |  | 20% | estufezolo que curo |
+| `our_words` | text |  | The same in our words, or words that could not be confirmed as a quotation |  | 16% | devolver lo cobrado a los tres concejos |
+
+### measures
+
+Layer: statements. Figures that size an event or a collective: people, households, places, time. One row per figure, detail of a claim, so each has a speaker and a source. Rival figures are rival rows. Rows today: 353.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier of the entry |  | 100% | Z-58b34f81d559 |
+| `claim_id` | text | yes | Claim it details: who says it, where, and whether it still stands | → [`claims`](#claims).`id` | 100% | H-4f264f851237 |
+| `aspect` | text | yes | What was counted | codes: [aspect](#codes-aspect) | 100% | population |
+| `amount` | text | yes | Figure as given: 88 person, 300..400 household, 1500.. person (more than), ..20 person (at most), 300~ person (about), 310\|400 person (two readings), ? person (many, no figure) |  | 100% | 20..25 person |
+| `quantity_min` | number |  | Lowest figure; empty if there is none |  | 75% | 3.0 |
+| `quantity_max` | number |  | Highest figure; empty if there is none or it is open |  | 68% | 4.0 |
+| `unit` | text | yes | What one unit is. Never add or compare across units | codes: [measure_unit](#codes-measure_unit) | 100% | person |
+| `uncertain` | 0 or 1 | yes | 1 if approximate or the reading doubtful |  | 100% | 0 |
+| `origin` | text | yes | Stated by the speaker, calculated, or estimated | codes: [figure_origin](#codes-figure_origin) | 100% | stated |
+| `formula` | text |  | How it was calculated or estimated, and from what |  | — | — |
+| `per` | text |  | Rate: per day, month, year | codes: [per](#codes-per) | — | — |
+| `sex` | text |  | Filled if the figure counts only women or only men | codes: [sex](#codes-sex) | — | — |
+| `part` | 0 or 1 | yes | 1 if it covers only a part (one kingdom, one day). Leave it out of totals |  | 100% | 0 |
+| `out_of` | text |  | Whole it was taken from, if the speaker gives it: 177 house |  | — | — |
+| `out_of_min` | number |  | Lowest figure of that whole |  | — | — |
+| `out_of_max` | number |  | Highest figure of that whole |  | — | — |
+| `out_of_id` | text |  | Collective whose population is the whole. The pairing is our choice, not the speaker's. The share is worked out in v_event_share, for every rival figure | → [`entities`](#entities).`id` | — | — |
+| `words` | text |  | Words of the source, found inside a quotation |  | 33% | dos |
+| `our_words` | text |  | The same in our words, or words that could not be confirmed |  | 43% | cinco esclavos y una esclava negros |
+
+### claim_codes
+
+Layer: statements. Household, housing, tax status, literacy, hunger, what a speaker says about consent, and what a proof was. No row means not recorded. Rows today: 550.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `claim_id` | text | yes | Claim it details | → [`claims`](#claims).`id` | 100% | H-5cea5726bbfd |
+| `code` | text | yes | Situation | codes: [code](#codes-code) | 100% | housing.none |
+| `figure` | number |  | Figure, for household.size |  | — | — |
+| `words` | text |  | Words of the source, if given |  | 4% | no lo queria hazer |
+
+### offences
+
+Layer: statements. What a person was charged with or convicted of. A charge, never an identity. Rows today: 3,182.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `claim_id` | text | yes | Claim that joins person and case. Its modality says if it is a charge or a ruling | → [`claims`](#claims).`id` | 100% | H-59f1fb99d58a |
+| `code` | text | yes | Offence | codes: [offence](#codes-offence) | 100% | judaizing |
+| `words` | text |  | The charge as worded, found inside a quotation |  | 15% | delito de bigamia |
+| `our_words` | text |  | The charge in our words, or words that could not be confirmed |  | 67% | hurto de caballerías |
+| `act` | text |  | The act described, if any |  | 5% | fuga camino de Acapulco |
+| `degree` | text |  | Part taken | codes: [degree](#codes-degree) | 2% | accomplice |
+| `derived` | 0 or 1 | yes | 1 if a program took it from existing text and nobody has checked it |  | 100% | 1 |
+
+### outcomes
+
+Layer: statements. How a case ended for one person. No row means not recorded, not that there was no ending. Rows today: 894.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `claim_id` | text | yes | Claim that joins person and case; decided_by there says who decided | → [`claims`](#claims).`id` | 100% | H-5b5253423880 |
+| `code` | text | yes | Outcome | codes: [outcome](#codes-outcome) | 100% | convicted |
+| `date_text` | text |  | Date as entered |  | 49% | 1573-09-10? |
+| `words` | text |  | Words of the source, found inside a quotation |  | — | — |
+| `our_words` | text |  | The same in our words |  | — | — |
+| `derived` | 0 or 1 | yes | 1 if a program took it from existing text and nobody has checked it |  | 100% | 0 |
+
+### penalties
+
+Layer: statements. Punishments, one row each, so that they can be counted. Rows today: 395.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `claim_id` | text | yes | Claim that joins person and case; decided_by there says who ordered it | → [`claims`](#claims).`id` | 100% | H-4e59baad7359 |
+| `kind` | text | yes | Kind of punishment | codes: [penalty](#codes-penalty) | 100% | effigy |
+| `amount` | text |  | Amount or length: 200 lash, 10 year, 2000 maravedi, 1 life |  | 45% | 200 lash |
+| `quantity_min` | number |  | Lowest figure |  | 45% | 4.0 |
+| `quantity_max` | number |  | Highest figure |  | 45% | 4.0 |
+| `unit` | text |  | Unit | codes: [penalty_unit](#codes-penalty_unit) | 45% | maravedi |
+| `each` | 0 or 1 | yes | 1 if it is for each of several people; 0 if for this person, or not stated |  | 100% | 0 |
+| `joint` | text |  | Shared key when one punishment (a fine, the costs) falls on several people together |  | 3% | fine-8500 |
+| `state` | text | yes | Whether it was carried out | codes: [penalty_state](#codes-penalty_state) | 100% | ordered |
+| `condition` | text |  | For state conditional: only if what |  | — | — |
+| `words` | text |  | Words of the source, found inside a quotation |  | — | — |
+| `our_words` | text |  | The same in our words: from where they were banished, under what threat |  | 100% | destierro |
+| `derived` | 0 or 1 | yes | 1 if a program took it from existing text and nobody has checked it |  | 100% | 1 |
+
+### harms
+
+Layer: statements. What a person is said to have suffered, in an event or during a stay. Rows today: 841.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `claim_id` | text | yes | Claim that joins person and event or place. Its speaker says who tells it | → [`claims`](#claims).`id` | 100% | H-4e2c1e97eeca |
+| `code` | text | yes | Harm | codes: [harm](#codes-harm) | 100% | confinement |
+| `words` | text |  | Words of the source, found inside a quotation |  | 25% | forzaron varias Mugeres |
+| `our_words` | text |  | The same in our words, or words that could not be confirmed |  | 23% | injuriado |
+
+### unverified_quotes
+
+Layer: statements. Text that a batch offered as a quotation and that could not be confirmed as the words of a source. Not evidence until a reader confirms it. Rows today: 2,792.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `claim_id` | text |  | Claim | → [`claims`](#claims).`id` | 80% | H-567e30a6304f |
+| `event_id` | text |  | Event | → [`events`](#events).`id` | 20% | E-58497abd5cc7 |
+| `source_id` | text | yes | Source it is attributed to | → [`sources`](#sources).`id` | 100% | F-5578a758440c |
+| `page` | text |  | Page |  | 75% | img 1 |
+| `text` | text | yes | The text |  | 100% | de diez y siete o diez y ocho años |
+| `why` | text | yes | Why it was not accepted | codes: [unverified](#codes-unverified) | 100% | not_literal |
+
+### entities
+
+Layer: analysis. Every person, event and collective in one list, so that any claim can point to any of them. Rows today: 15,182.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier: P- person, E- event, C- collective. If two are joined, the one that was public first stays, and records or versions says where the other went |  | 100% | E-f183f5f3ced0 |
+| `kind` | text | yes | person, event or collective |  | 100% | event |
+| `label` | text | yes | Name, title or description to show |  | 100% | María Miró |
+
+### persons
+
+Layer: analysis. One row per person, after joining the records judged to be the same person. A summary worked out from the claims. Rows today: 9,844.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier P-… | → [`entities`](#entities).`id` | 100% | P-53a14bac490e |
+| `name` | text |  | Name as best known; empty if the source gives none |  | 90% | María Miró |
+| `label` | text | yes | Name, or a description in square brackets for people without a name |  | 100% | María Miró |
+| `sex` | text |  | Working index of sex, taken from how sources class the person. "disputed" when claims with predicate sex disagree or say that it changed. Empty = not recorded | codes: [sex](#codes-sex) | 100% | male |
+| `level` | text | yes | Why we follow this person: as a main subject, as somebody connected, or as background. It says nothing about being marginalised | codes: [level](#codes-level) | 100% | connected |
+| `study` | JSON text |  | Reading campaigns through which the person came in. It says what we were reading, never what the person was. Empty for background | codes: [study](#codes-study) | 75% | ["medicine"] |
+| `birth_from` | date |  | Earliest possible birth date |  | 20% | 1704-01-01 |
+| `birth_to` | date |  | Latest possible birth date |  | 20% | 1709-12-31 |
+| `birth_basis` | text |  | documented, baptism, computed (from stated ages), computed_ages_disagree, before_baptism |  | 20% | computed |
+| `death_from` | date |  | Earliest possible date of death |  | 3% | 1631-01-01 |
+| `death_to` | date |  | Latest possible date of death |  | 4% | 1592-06-24 |
+| `death_basis` | text |  | Force of the claim that gives the death: recorded, alleged… | codes: [modality](#codes-modality) | 4% | recorded |
+| `active_from` | date |  | First date at which a source places the person in life |  | 79% | 1600-01-20 |
+| `active_to` | date |  | Last date at which a source places the person in life. Never after death_to |  | 82% | 1600-12-31 |
+| `mentioned_until` | date |  | Last date in any paper about the person, also after death |  | 84% | 1601-04-06 |
+| `groups` | JSON text | yes | Names applied to the person and how: affirmed_by_self, self_under_coercion (only under duress), attributed, reported_only, compared (only likened to them), disputed, overruled, denied, doubted, analytical (only we or modern scholars say it) |  | 43% | {"REL.CONVERSO": "attributed"} |
+| `summary_es` | text |  | Short summary in Spanish (the original). Written by us |  | 80% | Escribano público de Osorno en 1602. |
+| `summary_en` | text |  | Its English translation |  | — | — |
+| `life_story_es` | text |  | Life story in Spanish (the original). Written by us from the claims |  | 5% | — |
+| `life_story_en` | text |  | Its English translation |  | — | — |
+| `translation_status` | text |  | machine or reviewed; empty if there is no translation |  | — | — |
+| `story_to_check` | 0 or 1 | yes | 1 if something said about the person was refuted, or lost its support, after the texts were written |  | 100% | 0 |
+| `not_to_confuse_with` | text |  | Similar people who are someone else |  | 19% | ensamblador, 1627-1630 |
+| `verification` | text | yes | Best reading behind the person: reread (a comparison is recorded), image, htr_ocr or indirect |  | 100% | image |
+| `n_sources` | whole number | yes | Different sources behind the claims about the person |  | 100% | 1 |
+| `disputed` | 0 or 1 | yes | 1 if some claim about the person is disputed |  | 100% | 0 |
+| `note` | text |  | Free note, ours |  | 22% | Nombre de pila ilegible (¿García?). Caballero de Cáceres. |
+
+### events
+
+Layer: analysis. One event, after joining versions judged to be the same event. A SUMMARY: date, place, reality and size are claims, each with its source (occurred_on, occurred_at, reality_is, size). Rows today: 4,521.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier E-… | → [`entities`](#entities).`id` | 100% | E-54e0d4e4a9fe |
+| `title_es` | text | yes | Title in Spanish. Ours |  | 100% | Pleito por un esclavo negro, entre Plasencia y Coria |
+| `title_en` | text |  | Title in English |  | — | — |
+| `type` | text | yes | Kind of event | codes: [event_type](#codes-event_type) | 100% | MEASURE |
+| `subtype` | text |  | Free detail of the kind; "requisitoria" marks a wanted notice in a gazette |  | 35% | requisitoria |
+| `date_text` | text | yes | Date as entered. If versions disagree, all of them, separated by / |  | 100% | 1579-01-27? |
+| `date_from` | date |  | Earliest date in any standing version |  | 94% | 1597-04-29 |
+| `date_to` | date |  | Latest date in any standing version |  | 100% | 1591-01-31 |
+| `date_end_to` | date |  | Latest end |  | 4% | 1602-12-31 |
+| `date_kind` | text |  | What a range of dates means; empty if the date is not a range | codes: [date_kind](#codes-date_kind) | 11% | unknown |
+| `date_disputed` | 0 or 1 | yes | 1 if versions give dates that cannot both be true |  | 100% | 0 |
+| `sort_date` | date |  | Middle of the range, moved where needed so that an event never comes before what it follows or answers. Only for putting things in order |  | 100% | 1590-12-30 |
+| `place` | text |  | Place, by its name today |  | 96% | La Bañeza |
+| `place_id` | text |  | Place located | → [`places`](#places).`id` | 94% | L-iznalloz-granada |
+| `place_role` | text |  | What that place is: where it happened, where it was decided… | codes: [place_role](#codes-place_role) | 96% | decided |
+| `place_affected` | text |  | Place where it took effect, if another |  | 12% | Huesca |
+| `place_affected_id` | text |  | That place, located | → [`places`](#places).`id` | 12% | L-granada-granada |
+| `place_disputed` | 0 or 1 | yes | 1 if versions give different places for the same role. See v_event_places |  | 100% | 0 |
+| `reality` | text | yes | Whether it happened, was only ordered, alleged… | codes: [reality](#codes-reality) | 100% | established |
+| `concerns` | text | yes | marginalisation = a group name, a measure against a group, or one of the 17 charges for what people believed, were or how they lived (vagrancy, sodomy, bigamy, concubinage, adultery, procuring, prostitution, cross-dressing, sorcery, witchcraft, false sanctity, judaizing, secret Islam, Protestantism, propositions, blasphemy, other heresy) stands behind the event; life = none of those is recorded, though there may be another charge, such as theft or killing. Worked out by the program from what is entered, the same way for everybody. Harm done to somebody is not marginalisation by itself. To find every event with a charge use offences, not this column | codes: [concerns](#codes-concerns) | 100% | life |
+| `offences` | JSON text |  | What a case, rule or measure is about, in our coding. It names nobody: who was charged is in the claims | codes: [offence](#codes-offence) | 6% | ["judaizing"] |
+| `speaker` | text |  | Who tells it | codes: [speaker](#codes-speaker) | 15% | litigant |
+| `speaker_name` | text |  | Name or description of the speaker |  | 10% | Isabel de la Sarte |
+| `level` | text | yes | Why we follow it | codes: [level](#codes-level) | 100% | background |
+| `description_es` | text | yes | What happened, in Spanish. Ours |  | 100% | Gaceta de Madrid, 1873/198. Asuntos recogidos: moneda falsa |
+| `description_en` | text |  | The same in English |  | — | — |
+| `translation_status` | text |  | machine or reviewed; empty if there is no translation |  | — | — |
+| `source_id` | text | yes | Source of the main version | → [`sources`](#sources).`id` | 100% | F-5aa1425c961a |
+| `page` | text |  | Page, folio or image |  | 80% | 833 |
+| `method` | text |  | How the source was read | codes: [method](#codes-method) | 100% | image |
+| `status` | text | yes | Whether it stands | codes: [status](#codes-status) | 100% | current |
+| `undermined` | text |  | Why its support has fallen, if it has | codes: [undermined](#codes-undermined) | — | — |
+| `standing` | 0 or 1 | yes | 1 if it can be counted. 0 if it was our error, was superseded, or lost its support |  | 100% | 1 |
+| `n_versions` | whole number | yes | Versions joined |  | 100% | 1 |
+| `response` | text |  | Answer to a petition, if known | codes: [response](#codes-response) | 13% | granted |
+| `note` | text |  | Free note, ours |  | 6% | Fiabilidad: el informe leyó solo parte del estudio [PARTE]. |
+| `batch` | text | yes | Batch of the main version | → [`batches`](#batches).`batch` | 100% | esclavitud-vidas-06 |
+
+### event_groups
+
+Layer: analysis. Index of the groups that an event touches, for finding events. It is not a statement by a source: for who applied a name to whom, use v_group_claims. Rows today: 3,310.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `event_id` 🔑 | text | yes | Event | → [`events`](#events).`id` | 100% | E-53cff3144c03 |
+| `group_code` 🔑 | text | yes | Group | → [`groups`](#groups).`code` | 100% | LEG.ENSLAVED |
+| `basis` | text | yes | participant (somebody who takes part carries the name), impact (the event is aimed at the group), absence (the source says they were NOT there) or our_reading |  | 100% | impact |
+| `named_by` | text | yes | Whose word the name is, at best, for this event: period, period_as_reported, modern, ours, not_recorded, in_the_passage (a passage copied from the document of this event has the word, but nobody has noted who says it nor of whom) or only_in_another_paper (the period does call one of them so, but not in the papers of this event: it may be years later). ours = nobody recorded in this event says it and no copied passage has the word: the code is our reading. Show it beside every count of events by group |  | 100% | ours |
+
+### collectives
+
+Layer: analysis. A group of people acting or named together: confraternity, gang, brothel, tribunal, "the women of the town". A SUMMARY: size, kind and make-up are claims (size, nature_is, sex). Rows today: 817.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier C-… | → [`entities`](#entities).`id` | 100% | C-57622f6944be |
+| `description_es` | text | yes | Description in Spanish. Ours |  | 100% | Cárceles de la Inquisición de Granada |
+| `description_en` | text |  | Description in English |  | — | — |
+| `type` | text |  | Kind of collective | codes: [collective_type](#codes-collective_type) | 79% | household |
+| `type_disputed` | 0 or 1 | yes | 1 if sources disagree about the kind |  | 100% | 0 |
+| `sex` | text |  | male, female or mixed; empty = not recorded | codes: [sex](#codes-sex) | 12% | female |
+| `place` | text |  | Place, by its name today |  | 90% | Granada |
+| `place_id` | text |  | Place located | → [`places`](#places).`id` | 89% | L-granada-granada |
+| `date_text` | text |  | Date as entered |  | 84% | 1539 |
+| `date_from` | date |  | Earliest date |  | 79% | 1562-01-01 |
+| `date_to` | date |  | Latest date |  | 84% | 1562-12-31 |
+| `level` | text |  | Why we follow it | codes: [level](#codes-level) | 59% | connected |
+| `source_id` | text |  | Source | → [`sources`](#sources).`id` | 98% | F-535ea6ca7695 |
+| `standing` | 0 or 1 | yes | 1 if it can be counted |  | 100% | 1 |
+| `note` | text |  | Free note, ours |  | 25% | Ficha creada por el programa: ningún lector la ha revisado |
+| `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | 100% | economia-local-04 |
+
+### source_remarks
+
+Layer: analysis. What somebody, or we, say about a document: that it is forged, misdated, a copy of another; notes from reading it. Rows today: 839.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `source_id` | text | yes | Document | → [`sources`](#sources).`id` | 100% | F-578686abc041 |
+| `kind` | text | yes | What is said of it | codes: [remark](#codes-remark) | 100% | note |
+| `value` | text |  | Detail |  | 100% | Leído en imagen en el visor HTR de PARES, lote 6. |
+| `other_source_id` | text |  | The document it is a copy of | → [`sources`](#sources).`id` | — | — |
+| `words` | text |  | Words of whoever says it |  | — | — |
+| `speaker` | text |  | Who says it. Empty = a note of ours | codes: [speaker](#codes-speaker) | — | — |
+| `reason` | text |  | Reasons |  | — | — |
+| `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | 100% | inquisicion-causas-05 |
+
+### passage_checks
+
+Layer: analysis. Each time a passage was read again AND the two readings were compared. Rows are only added. Rows today: 0.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `passage_id` | text | yes | First reading | → [`passages`](#passages).`id` | — | — |
+| `second_passage_id` | text |  | Second reading, if it differs | → [`passages`](#passages).`id` | — | — |
+| `blind` | 0 or 1 |  | 1 if the second reader did not see the first reading |  | — | — |
+| `result` | text | yes | Outcome | codes: [check_result](#codes-check_result) | — | — |
+| `differing_words` | text |  | Where the readings differ, and how |  | — | — |
+| `preferred_passage_id` | text |  | Reading preferred after comparing | → [`passages`](#passages).`id` | — | — |
+| `reason` | text |  | Why |  | — | — |
+| `reader` | text | yes | Kind of reader | codes: [reader](#codes-reader) | — | — |
+| `checked_on` | text |  | Date |  | — | — |
+
+### passage_links
+
+Layer: analysis. Which passage each statement rests on. The link is our judgement; the passage is not. Rows today: 10,185.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-50eab25978ca |
+| `claim_id` | text |  | Claim that rests on it | → [`claims`](#claims).`id` | 83% | H-545a7ff30bc4 |
+| `event_id` | text |  | Event that rests on it, if it is not a claim | → [`events`](#events).`id` | 17% | E-539a76489ff4 |
+| `impact` | 0 or 1 | yes | 1 if it supports an impact of the event |  | 100% | 0 |
+| `relation` | text | yes | Supports or contradicts | codes: [relation](#codes-relation) | 100% | supports |
+| `words` | text |  | The part of the passage that matters here |  | 100% | dixo no saber escribir |
+| `words_en` | text |  | English translation of that part, ours |  | — | — |
+| `page` | text |  | Page as cited with the claim |  | 78% | im. 12 |
+| `decided_by` | text | yes | rule: a program matched the quotation of the claim; reader: somebody made the link | codes: [decided_how](#codes-decided_how) | 100% | rule |
+| `reason` | text |  | Why, if a reader made it |  | — | — |
+
+### withdrawn
+
+Layer: analysis. Everything taken out, with the reason. The identifiers stay here for ever, so that nothing disappears in silence. Rows today: 752.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier of what was withdrawn: H-, P-, E-, C-, F- or T- |  | 100% | T-3d82f65bc8a7 |
+| `kind` | text | yes | claim, person, event, collective, source or passage |  | 100% | passage |
+| `code` | text |  | Kind of reason, for passages | codes: [withdrawal](#codes-withdrawal) | 88% | not_in_quotation_marks |
+| `reason` | text | yes | Why |  | 100% | It holds a percentage of ours between brackets |
+| `text` | text |  | The words, for passages |  | 88% | de oficio quinquillero ambulante y tratante en caballerías |
+| `by_decision` | text |  | Decision that withdrew it |  | 12% | r3-out-H-c6c2146cc321 |
+| `withdrawn_on` | text |  | Date |  | 100% | 2026-12-24 |
+
+### claim_trades
+
+Layer: analysis. Trades that can be counted. The wording of the source stays in claims.value; this is our sorting of it, and one wording can give several. A trade with no row here is one that no rule knows: it is not "no trade". Rows today: 5,608.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `claim_id` 🔑 | text | yes | Claim of predicate occupation | → [`claims`](#claims).`id` | 100% | H-57bd9a738c29 |
+| `code` 🔑 | text | yes | Kind of trade, ours | codes: [trade](#codes-trade) | 100% | hardware_seller |
+| `basis` | text | yes | Who sorted it | codes: [trade_basis](#codes-trade_basis) | 100% | rule |
+
+### corrections
+
+Layer: analysis. Errors found and corrected, with their cause. Rows today: 385.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `about` | text | yes | What it corrects: a person, event, collective, source (F-) or claim (H-) |  | 100% | E-a27943c4f5d8 |
+| `what` | text |  | What was wrong |  | 100% | fecha |
+| `before` | text |  | Before |  | 100% | Lo califican solo de sospechoso leve |
+| `after` | text |  | After |  | 100% | Juan |
+| `cause` | text | yes | Cause | codes: [correction_cause](#codes-correction_cause) | 100% | misreading |
+| `reason` | text |  | Reason |  | 100% | Releído con aumento del 250 %. No cambia el sentido. |
+| `file` | text |  | File corrected |  | 94% | esclavitud-africanos/rgs.md |
+| `corrected_on` | text |  | Date |  | 6% | 2026-12-24 |
+| `batch` | text |  | Batch |  | 100% | esclavitud-corona-01 |
+
+### novelty
+
+Layer: analysis. How new a finding seems, and how far we searched. Rows today: 968.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `about` | text | yes | Person, event or collective | → [`entities`](#entities).`id` | 100% | E-64cf2d342f48 |
+| `probability` | number |  | 0 to 100 that nobody has published it |  | 99% | 25.0 |
+| `scope` | text |  | What is new |  | 99% | caso |
+| `note` | text |  | Note |  | 96% | La política de expulsión es conocida. |
+| `published_in` | text |  | Where it was already published |  | 40% | Fay (1910), pp. 258-259 y 670 |
+| `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | 100% | conversos-cancilleria-04 |
+
+### discarded
+
+Layer: analysis. Findings considered and dropped. Rows today: 348.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `what` | text | yes | What |  | 100% | Gil y Tomás, caldereros de Ávila, 1513 (Caja 283,31) |
+| `reason` | text |  | Why |  | 100% | conjeturas del investigador |
+| `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | 100% | conversos-cancilleria-02 |
+
+### searches
+
+Layer: analysis. Searches made, also those that found nothing, and how much was read. Without them a blank area looks like an absence, and a wave of reading looks like a wave of persecution. Rows today: 21.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier |  | 100% | chuetas-listas-1678 |
+| `question` | text | yes | What was sought |  | 100% | Jerga o acento atribuidos a los quinquilleros |
+| `where_searched` | text |  | Where |  | 100% | Cadmus (EUI) |
+| `series` | text |  | The series read, if it was one: Gaceta de Madrid |  | 5% | Gaceta de Madrid |
+| `territory` | JSON text |  | Places it covers, by name; empty = not recorded |  | — | — |
+| `date_from` | date |  | First date covered |  | 100% | 1480-01-01 |
+| `date_to` | date |  | Last date covered |  | 100% | 1678-12-31 |
+| `route` | text |  | How |  | 100% | htr |
+| `terms` | JSON text |  | Words searched |  | 67% | ["lazarin*", "lepra", "plagado", "lazrados"] |
+| `units_total` | whole number |  | Units in that series and period (issues, files, folios); empty = unknown |  | — | — |
+| `units_read` | whole number |  | Units read; empty = unknown |  | — | — |
+| `units_with_findings` | whole number |  | Units in which something was found; empty = unknown |  | — | — |
+| `status` | text |  | How it ended | codes: [search_status](#codes-search_status) | 100% | partial |
+| `limits` | text |  | Limits of the search |  | 100% | Es silencio del catálogo, no de los papeles |
+| `groups` | JSON text |  | Group codes |  | 100% | ["COM.VAQUEIRO"] |
+| `report` | text |  | Report |  | 100% | itinerantes/pastores.md |
+
+### leads
+
+Layer: analysis. Seen only in a search engine's results or named without a source. Not data: something to open and check. Rows today: 15.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `what` | text | yes | What is said |  | 100% | Conventos que piden mercedes por pobreza |
+| `groups` | JSON text |  | Group codes it may concern |  | — | — |
+| `date_text` | text |  | Date, as entered |  | 53% | 1501..1600 |
+| `place` | text |  | Place |  | 20% | México |
+| `seen_in` | text | yes | Where it was seen |  | 100% | resultados de búsqueda, según mujeres/ya-conocido.md |
+| `cited_work` | text |  | Work or shelfmark it points to |  | 93% | Enrique Otte (1988) |
+| `note` | text |  | Note |  | 20% | Obras generales nombradas de memoria; no hay caso concreto. |
+| `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | 100% | known-cases-01 |
+
+### hypotheses
+
+Layer: analysis. Rival explanations. Our reasoning, written by an AI model and not reviewed, kept apart from the sources. Rows today: 27.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier |  | 100% | conversos-linaje-b-inquisicion |
+| `topic` | text | yes | Question they compete on |  | 100% | conversos-cuando-pesa-el-linaje |
+| `kind` | text |  | phase, integration, continuity, or machinery (several measures that worked as one) |  | 100% | phase |
+| `thesis` | text | yes | Thesis |  | 100% | — |
+| `period` | text |  | Years |  | 100% | 1400..1800 |
+| `rivals` | JSON text |  | Rival hypotheses |  | 100% | ["vaqueiros-linaje-a-cambio", "vaqueiros-linaje-c-generos"] |
+| `what_would_change_it` | text |  | What would change it |  | 100% | — |
+| `status` | text | yes | open, weakened or abandoned |  | 100% | open |
+
+### hypothesis_evidence
+
+Layer: analysis. Evidence for and against each hypothesis. Rows today: 109.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `hypothesis_id` | text | yes | Hypothesis | → [`hypotheses`](#hypotheses).`id` | 100% | conversos-linaje-b-inquisicion |
+| `side` | text | yes | For or against | codes: [hypothesis_side](#codes-hypothesis_side) | 100% | against |
+| `target_id` | text |  | Claim or event it rests on; empty = only a report is cited, nobody has tied it to a claim yet |  | 33% | E-6a98a7a01589 |
+| `text` | text |  | What it says |  | 100% | — |
+| `fallen` | 0 or 1 | yes | 1 if that claim or event no longer stands |  | 100% | 0 |
+
+### objections
+
+Layer: analysis. What a descendant, a community or anybody else objects to in a record. It is kept beside the record, and hides nothing. Rows today: 0.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier |  | — | — |
+| `about` | text | yes | Identifier of the record |  | — | — |
+| `kind` | text | yes | What they say is wrong with it | codes: [objection](#codes-objection) | — | — |
+| `raised_by` | text |  | Who, in general terms, never their name |  | — | — |
+| `raised_on` | text |  | Date |  | — | — |
+| `text` | text |  | What they say |  | — | — |
+| `answer` | text |  | Our answer |  | — | — |
+| `state` | text | yes | State | codes: [objection_state](#codes-objection_state) | — | — |
+
+### decisions
+
+Layer: analysis. Reversible decisions: joining, refuting, withdrawing, inferring ties. Those that a rule makes at each build start with auto: and lapse with what they rest on. A cancelled one stays here with in_force = 0. Rows today: 1,798.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier |  | 100% | id-chuetas-f-86a5-ca4e |
+| `type` | text | yes | Type | codes: [decision_type](#codes-decision_type) | 100% | same_person |
+| `decided_on` | text | yes | Date |  | 100% | 2026-12-23 |
+| `author` | text | yes | Who decided |  | 100% | genealogista chuetas |
+| `probability` | number |  | 0 to 100 |  | 91% | 96.0 |
+| `reason` | text |  | Reason |  | 100% | el muerto |
+| `data` | JSON text | yes | The decision in full |  | 100% |  |
+| `in_force` | 0 or 1 | yes | 0: it was cancelled by another decision, which says why |  | 100% | 1 |
+
+### translations
+
+Layer: book-keeping. English for the free Spanish texts of the tables, by the Spanish text itself, so that it serves wherever that text stands. What is not here has not been translated: show the Spanish, marked as Spanish. Titles and summaries have their own columns _en, which win. Rows today: 0.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `text_es` 🔑 | text | yes | Text in Spanish, exactly as in the table |  | — | — |
+| `text_en` | text | yes | English |  | — | — |
+| `status` | text | yes | Who has read it | codes: [text_status](#codes-text_status) | — | — |
+
+### groups
+
+Layer: book-keeping. Names that sources apply to people. A name applied, never an essence. Rows today: 89.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `code` 🔑 | text | yes | Code. Its first part is in the list group_axis |  | 100% | LEG.BANISHED |
+| `name_en` | text | yes | Label in English |  | 100% | Called twice married |
+| `name_es` | text | yes | Label in Spanish |  | 100% | Expósitos |
+| `definition_en` | text |  | Definition in English |  | 100% | People walled in beside a church by their own vow. |
+| `definition_es` | text |  | Definition in Spanish |  | 100% | Personas a las que una fuente llama mulatas. |
+| `not_included_en` | text |  | What it does not mean, in English |  | 87% | Not every pedlar or wet nurse from the north. |
+| `not_included_es` | text |  | What it does not mean, in Spanish |  | 87% | No es un diagnóstico nuestro. |
+| `who_uses_the_word_en` | text |  | Who uses the word in what we have read, in English |  | 16% | Judges (95), administration (11), clergy (5). |
+| `who_uses_the_word_es` | text |  | The same in Spanish |  | 16% | Jueces (95), administración (11), clero (5). |
+| `reviewed` | 0 or 1 | yes | 1 if a person has reviewed the definition; 0 if only an AI model wrote it |  | 100% | 0 |
+
+### vocabulary
+
+Layer: book-keeping. Every controlled code used in the tables, with its label in both languages. Rows today: 1,183.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `vocabulary` 🔑 | text | yes | Name of the list |  | 100% | name_type |
+| `code` 🔑 | text | yes | Code |  | 100% | duration |
+| `label_en` | text | yes | Label in English |  | 100% | in the passage |
+| `label_es` | text | yes | Label in Spanish |  | 100% | denunciante |
+| `definition_en` | text |  | Definition, where the label is not enough |  | 46% | Suit over freedom, descent, goods, vecindad or honour |
+
+### places
+
+Layer: book-keeping. Places, located. All coordinates come from the memory of an AI model unless checked = 1. Rows today: 1,820.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier L-… |  | 100% | L-erro-navarra |
+| `name` | text | yes | Name today |  | 100% | Escucha |
+| `type` | text |  | Kind | codes: [place_type](#codes-place_type) | 100% | hamlet |
+| `province` | text |  | Province |  | 81% | Córdoba |
+| `region` | text |  | Region |  | 81% | Castilla y León |
+| `country` | text |  | Country |  | 100% | España |
+| `lat` | number |  | Latitude |  | 100% | 39.29 |
+| `lon` | number |  | Longitude |  | 100% | -4.87 |
+| `radius_km` | number |  | How far the point may be from the truth, or from the edge of a large place |  | 100% | 2.0 |
+| `checked` | 0 or 1 |  | 1 if checked against a gazetteer |  | 100% | 0 |
+| `note` | text |  | Note |  | 17% | Causa de Sevilla; hay otra en Guadalajara |
+
+### place_wordings
+
+Layer: book-keeping. Each name of a place used in the claims, and where it was located, unless a claim says otherwise in place_readings. Rows today: 2,729.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `wording` | text | yes | As entered |  | 100% | Fuente de Cantos |
+| `n` | whole number | yes | Times used |  | 100% | 1 |
+| `place_id` | text |  | Place | → [`places`](#places).`id` | 94% | L-etxarri-aranatz-navarra |
+| `confidence` | number |  | 0 to 100; empty = no doubt was recorded |  | 12% | 80.0 |
+| `reason` | text |  | Why it could not be located, or why there is doubt |  | 3% | No nombra un lugar: juzgado sin identificar |
+
+### batches
+
+Layer: book-keeping. Each file of extraction, with who made it and when. Rows today: 220.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `batch` 🔑 | text | yes | Name of the batch |  | 100% | economia-local-08 |
+| `study` | text |  | What was being read | codes: [study](#codes-study) | 100% | inquisition |
+| `created_on` | text | yes | Date it was made |  | 100% | 2026-12-23 |
+| `created_by` | text | yes | Who made it |  | 100% | Claude, agent a41fb4bd |
+| `model` | text |  | Model, if a program read the reports |  | 100% | Claude (Anthropic), as of December 2026 |
+| `reports` | JSON text |  | Project reports it comes from |  | 100% | ["guerras-bandolerismo/bandoleros-1560-1720.md"] |
+| `notes` | text |  | Notes |  | 98% | Importado de origen-quinquis/fichas/parejas.csv |
+
+### meta
+
+Layer: book-keeping. About this build: release, licence, how to cite, and what these data cannot show. Rows today: 14.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `key` 🔑 | text | yes | Key |  | 100% | licence_note |
+| `value` | text |  | Value |  | 100% | CC BY 4.0 |
+
+## Views
+
+Ready-made questions. They hold no data of their own.
+
+### v_life
+
+One person, everything in order: what, when, where, who says it and from which source. ORDER BY position. Rows with standing = 0 are shown so that nobody is surprised; leave them out to count. (denied) before what means that the speaker says it is NOT so. A place where nobody says they were is named for what it was: barred_from, sent_to, bound_for, sought_in or not_there, never was_in; was_there says it for every place, as in v_stops.
+
+Fields: `person_id`, `position`, `what`, `presence`, `was_there`, `stance`, `value`, `other`, `other_id`, `event`, `date_text`, `date_from`, `date_to`, `date_kind`, `date_said`, `sequence`, `duration`, `place_words`, `place`, `place_id`, `kind_of_place`, `place_confidence`, `rival_places`, `claim_id`, `source_id`, `page`, `status`, `standing`, `modality`, `speaker`, `speaker_label`, `voice`, `undermined`, `evidence`.
+
+### v_stops
+
+SAVED also as the table stops, the same rows: use that one to count over everybody. EVERY PLACE in the record of a person, a collective or an event, one row each, for drawing it on a map and following it through time. meaning says what the place was for them; was_there says whether that puts them there: stated, implied (they took part in something that happened there), origin, legal (a domicile in law), after_death, unknown or no. The seat of a court, the town where a notice was printed, a destination nobody says was reached and a place of banishment are always "no"; so are a place somebody denies, an event held after the person had died or in their absence, and any place where another claim says that they were not_there on those dates (a wedding by proxy). The steps of one journey keep their own order, whatever paper tells each of them. When only a program worked out what the place was (meaning_assumed = 1), was_there is unknown and no line is drawn. ORDER BY position; order_from says where the order comes from. began_by = the latest day on which it can have begun; for somebody who took part in a long event on an unknown day, its last day. A stop that WE deduced has no source_id: place_claim_id leads to the source of the place.
+
+Fields: `who_id`, `who_kind`, `position`, `order_from`, `meaning`, `was_there`, `stance`, `date_text`, `date_from`, `date_to`, `began_by`, `date_kind`, `date_said`, `sequence`, `duration`, `journey`, `place_words`, `place_text`, `place_id`, `place`, `place_type`, `lat`, `lon`, `radius_km`, `place_confidence`, `is_one_of_rival_places`, `meaning_assumed`, `event_id`, `place_claim_id`, `record_id`, `batch`, `claim_id`, `source_id`, `page`, `status`, `standing`, `modality`, `speaker`, `speaker_label`, `voice`, `stands`, `undermined`.
+
+### v_route_steps
+
+From one stop to the next, for drawing lines. how says what joins them: recorded_journey (the source tells the journey), told_order (one speaker, or one document whose voices agree, gives the order), from_origin (from the only birthplace anybody states to the stop that is certainly the first of all we know), date_order (joined only by us, because one is known to have begun before the other), maybe_not_first (from the birthplace to a stop that may not be the first) or order_unknown. draw = 0 where no line should be drawn: the last two, or an end with no place on the map. another_stop_may_fall_between = 1: the order of these two is known, but another recorded stop, dated less closely or not at all, may belong between them: draw it as a broken line. No line leaves a place of death, and none leaves a birthplace when two are stated. Witnesses or papers that tell the same journey differently have a track each. A line is never the road they took. track keeps apart where they were (dated) and where they were domiciled in law (domicile): being a vecino of a town does not prove being in it. SAVED also as the table route_steps, the same rows: use that one to count over everybody. Rival places and stops where nobody puts them there are left out: see v_stops.
+
+Fields: `who_id`, `who_kind`, `track`, `from_position`, `to_position`, `from_place`, `to_place`, `from_place_id`, `to_place_id`, `from_lat`, `from_lon`, `to_lat`, `to_lon`, `from_meaning`, `to_meaning`, `from_date`, `to_date`, `from_date_from`, `from_date_to`, `to_date_from`, `to_date_to`, `how`, `draw`, `another_stop_may_fall_between`, `weakest_presence`, `lowest_place_confidence`, `meaning_assumed`, `same_record`, `from_claim_id`, `to_claim_id`, `from_source_id`, `to_source_id`, `from_modality`, `to_modality`.
+
+### v_group_moves
+
+How the people of a group moved, between which places and in which decade of arrival. people is the number the answer rests on: those recorded here, never the size of a movement. A name is an attribution: named_by says whether the period or we gave it.
+
+Fields: `group_code`, `named_by`, `how`, `from_place_id`, `from_place`, `to_place_id`, `to_place`, `decade`, `people`, `collectives`, `rests_on`, `claims`, `who_ids`.
+
+### v_same_place
+
+POSSIBLE coincidence of two people: same place, dates that overlap. It does not say that they met. same_event = 1 when both took part in one event. Look at place_type (a country is not a meeting place) and at the width of the dates.
+
+Fields: `who_id`, `other_id`, `other`, `place_id`, `place`, `place_type`, `was_there`, `other_was_there`, `overlap_from`, `overlap_to`, `date_text`, `other_date_text`, `same_event`, `claim_id`, `other_claim_id`, `source_id`, `other_source_id`.
+
+### v_testimony
+
+Who said what about whom: every claim whose speaker is known by name, and every accusation. "not named in the report" means that somebody looked.
+
+Fields: `speaker_id`, `speaker_name`, `about_id`, `about`, `predicate`, `value`, `object`, `object_label`, `said_in`, `on_behalf_of`, `heard_from`, `coercion`, `stance`, `date_text`, `date_said`, `words`, `claim_id`, `source_id`, `page`, `status`, `standing`, `modality`, `speaker`, `speaker_label`, `voice`.
+
+### v_event_persons
+
+Who took part in each event, and in what role. The number of rows is the number of people NAMED HERE, never the size of the event.
+
+Fields: `event_id`, `title_es`, `date_text`, `who_id`, `who_kind`, `label`, `role`, `claim_id`, `source_id`, `page`, `status`, `standing`, `modality`, `speaker`, `speaker_label`, `voice`.
+
+### v_event_places
+
+Every place of every event, with what the place is and who says so.
+
+Fields: `event_id`, `title_es`, `reality`, `place_role`, `place_words`, `place_text`, `place_id`, `place`, `lat`, `lon`, `radius_km`, `place_confidence`, `claim_id`, `source_id`, `page`, `status`, `standing`, `modality`, `speaker`, `speaker_label`, `voice`.
+
+### v_event_versions
+
+Date, place and reality of each event as each source gives them. Look here when date_disputed, place_disputed or versions_differ is set.
+
+Fields: `event_id`, `title_es`, `attribute`, `value`, `date_from`, `date_to`, `date_kind`, `n_versions`, `claim_id`, `source_id`, `page`, `status`, `standing`, `modality`, `speaker`, `speaker_label`, `voice`, `version_id`.
+
+### v_sizes
+
+Every figure that sizes an event or a collective, one row each, with who says it. The last rows are durations worked out from the dates. The number of people named in the database is not here on purpose: it is never the size of an event.
+
+Fields: `event_id`, `collective_id`, `label`, `aspect`, `unit`, `per`, `sex`, `part`, `reach`, `quantity_min`, `quantity_max`, `uncertain`, `origin`, `formula`, `amount`, `words`, `our_words`, `measure_id`, `claim_id`, `source_id`, `page`, `status`, `standing`, `modality`, `speaker`, `speaker_label`, `voice`.
+
+### v_event_size_range
+
+For the map and the timeline: one row per event, aspect, unit and reach, from the lowest to the highest figure still standing. state says how to draw it. Every event is here; no_figure means that nobody has ENTERED one: the text of the event may still give a number, and it does not mean that it was small. size_of_a_group_in_it = the recorded size of a collective that took part, one row per role: never add them.
+
+Fields: `event_id`, `aspect`, `unit`, `per`, `sex`, `reach`, `lowest`, `highest`, `open_below`, `open_above`, `approximate`, `different_figures`, `speakers`, `sources`, `origins`, `state`.
+
+### v_event_share
+
+Share of a whole, worked out here and never stored: the figure against the whole its speaker gives, or against every figure for the population of the group. Both sides keep their speaker. Same unit only. years_apart is the distance between the event and the population figure: a share over many years apart means little.
+
+Fields: `event_id`, `claim_id`, `aspect`, `unit`, `part`, `sex`, `figure_by`, `figure_name`, `amount`, `whole_by`, `whole_name`, `whole`, `share_low`, `share_high`, `years_apart`, `figure_source`, `whole_source`, `status`.
+
+### v_ties
+
+Ties between people and collectives, with both names. basis_assumed = 1: the reader did not say how the tie is known, and the program put "written", because readers are told to say it when a tie is inferred; it is so for nearly all of them, so "written" means that nobody declared an inference. possibly_same is left out: it is a doubt about identity, not a tie. A tie that somebody denies is left out too: see v_testimony. kin_only_in_words = 1 when the record of either person names relatives in words that are not entered as people: they are not alone because this list is short.
+
+Fields: `subject`, `subject_kind`, `subject_label`, `predicate`, `object`, `object_kind`, `object_label`, `value`, `term`, `tie_kind`, `basis`, `basis_assumed`, `probability`, `date_text`, `date_from`, `date_to`, `date_end_to`, `attested_on`, `kin_only_in_words`, `claim_id`, `source_id`, `page`, `status`, `standing`, `modality`, `speaker`, `speaker_label`, `voice`, `undermined`.
+
+### v_parentage
+
+Parent and child. probability is empty when nobody estimated it: "written" is not "certain". rivals = how many different people are given for the same place of father or mother, this one included.
+
+Fields: `parent`, `parent_label`, `child`, `child_label`, `predicate`, `tie_kind`, `basis`, `basis_assumed`, `probability`, `estimate`, `rivals`, `modality`, `status`, `standing`, `speaker`, `speaker_label`, `voice`, `claim_id`, `source_id`, `page`.
+
+### v_group_claims
+
+Every time somebody applies a group name to a person or collective: who says it, when, with what force and why. voice: period, period_as_reported (we have it through a catalogue or study), modern, ours, not_recorded. words_by says who wrote the words we have: archive_staff beside a speaker of the period means that an indexer reports what that person wrote.
+
+Fields: `who_id`, `who_kind`, `label`, `group_code`, `term`, `term_unconfirmed`, `contrast`, `stance`, `assumed`, `date_text`, `date_from`, `date_said`, `coercion`, `grounds`, `heard_from`, `alternative_reading`, `probability`, `basis`, `said_in`, `words`, `words_by`, `claim_id`, `source_id`, `page`, `status`, `standing`, `modality`, `speaker`, `speaker_label`, `voice`, `undermined`, `evidence`.
+
+### v_terms
+
+Words used for each group, by whose word it is. Rows with no group_code are the other words that class a person (called): Old Christian, neighbour of good name, of sound mind. Only words found inside a quotation, and only from speakers who do not deny them; what they oppose to it is in contrast. first_applied_here is the first time the word is APPLIED TO SOMEBODY in this database; the word may stand earlier in a passage or a law: look for it in passages.text too (example query "First time a word is seen").
+
+Fields: `term`, `group_code`, `voice`, `n`, `sources`, `first_applied_here`, `last_applied_here`, `speakers`, `stances`.
+
+### v_group_counts
+
+People behind each group name, by who applies it. word_not_copied = somebody of the period says it, but the word itself has not been copied: do not quote it. Counts say what was read, not how common anything was. One person can be in several columns.
+
+Fields: `group_code`, `name_en`, `name_es`, `people_named_here`, `named_by_the_period_with_its_word`, `by_the_period_word_not_copied`, `period_as_reported_with_its_word`, `period_as_reported_word_not_copied`, `named_by_scholars_or_catalogues`, `named_by_us`, `speaker_not_recorded`, `only_by_us_or_scholars`, `sources`, `batches`, `claims`, `stance_assumed`.
+
+### v_cases
+
+Charges, endings, punishments and harms in one list, one row each: who, sex, office, date, who says it. measure = offence, outcome, penalty or harm; denied_offence and the like are what somebody says did NOT happen: never count them as charges. office comes from decided_by or, if empty, from whoever judged the case (office_basis says which: stated, judge_in_the_case or seat_only, where all we know is the town of the court). threatened_penalty is what a law or order says will be done, to nobody in particular. Saved also as the table cases, the same rows and faster. papers_of is the archive series that tells it: it is not the court that decided, but it is known for nearly every row. event_found_by_us = 1: the claim names no event, and it is the only case of that person in that document.
+
+Fields: `measure`, `code`, `amount`, `quantity_min`, `quantity_max`, `unit`, `detail`, `joint`, `derived`, `words`, `our_words`, `who_id`, `who_kind`, `who_label`, `sex`, `event_id`, `event_found_by_us`, `date_from`, `date_to`, `office`, `office_basis`, `papers_of`, `claim_id`, `source_id`, `page`, `status`, `standing`, `modality`, `speaker`, `speaker_label`, `voice`, `stance`, `batch`.
+
+### v_money
+
+Every sum with who says it, for whom, when and from which source. Rival statements of one sum are rival rows: do not add them. To add up, take standing = 1, part = 0, one system, one unit, one kind, one speaker per case, and count each joint key once.
+
+Fields: `id`, `claim_id`, `counterpart`, `collected_by`, `paid_by`, `kind`, `direction`, `amount`, `quantity_min`, `quantity_max`, `unit`, `system`, `system_inferred`, `uncertain`, `per`, `of_sex`, `for_how_many`, `each`, `times`, `payment`, `asset`, `part`, `joint`, `words`, `our_words`, `who_id`, `who_kind`, `who_label`, `sex`, `predicate`, `event_id`, `value`, `date_text`, `date_from`, `date_to`, `source_id`, `page`, `status`, `standing`, `modality`, `speaker`, `speaker_label`, `voice`, `batch`.
+
+### v_initiatives
+
+What people and collectives we follow started themselves: petitions, complaints, claims, protection. Background figures are left out. Being the author of an act of violence is not here.
+
+Fields: `who_id`, `kind`, `label`, `level`, `sex`, `role`, `event_id`, `title_es`, `type`, `date_text`, `response`, `claim_id`, `source_id`, `page`, `status`, `standing`, `modality`, `speaker`, `speaker_label`, `voice`.
+
+### v_same_institution
+
+Pairs of people recorded in the same institution at overlapping dates, once each. Same place; contact not documented.
+
+Fields: `collective_id`, `description_es`, `person_a`, `person_b`, `dates_a`, `dates_b`, `claim_a`, `claim_b`, `source_a`, `source_b`.
+
+### v_co_accused
+
+Pairs of people accused in the same case, once each. It does not show that they knew each other.
+
+Fields: `event_id`, `person_a`, `person_b`, `claim_a`, `claim_b`, `source_a`, `source_b`.
+
+### v_by_sex_and_group
+
+Women and men who carry the same name, compared: charges, endings, punishments, harms, money and situations, each with its denominator, one reading area at a time. people_with_the_name = everybody of that sex who carries it in this database; sources_on_them = documents behind them. named_by says whose label it is. area = the reading campaign through which the person first came in: compare women and men inside one area, because we read different papers in each. Fewer women in the papers does not mean that fewer women were affected.
+
+Fields: `group_code`, `named_by`, `area`, `measure`, `code`, `modality`, `sex`, `people_named_here`, `people_with_the_name`, `sources`, `sources_on_them`, `unchecked_rows`.
+
+### v_kin_without_the_name
+
+Kin of people who carry a group name, who do not carry it themselves in anything we have read. Wives known only through their husbands are here. It does NOT say that the name belonged to them.
+
+Fields: `group_code`, `named_by`, `kin_id`, `kin`, `sex`, `predicate`, `named_id`, `claim_id`, `source_id`, `status`, `speaker`.
+
+### v_sex_as_reason
+
+Where a speaker gives being a woman or a man as a reason, with the other reasons beside it; and where somebody argues that it was one (gender_reading). found_in tells them apart. case_id groups rows from one case.
+
+Fields: `found_in`, `case_id`, `who_id`, `what`, `value`, `grounds`, `stance`, `words`, `evidence`, `claim_id`, `source_id`, `page`, `status`, `standing`, `modality`, `speaker`, `speaker_label`, `voice`.
+
+### v_claim_evidence
+
+Each claim beside the words it rests on, in the whole passage and in the part that matters, with where they stand, whether they were read again and which reading is preferred. Start here to check a claim.
+
+Fields: `claim_id`, `subject_label`, `subject`, `predicate`, `object`, `value`, `status`, `standing`, `undermined`, `evidence`, `speaker`, `claim_page`, `relation`, `words`, `passage`, `words_by`, `words_by_basis`, `read_from`, `pages`, `image_from`, `read_again`, `better_reading`, `source_id`, `shelfmark`, `title`, `url`, `report`, `passage_id`.
+
+### v_to_transcribe
+
+What is missing in the source layer, document by document: claims whose words nobody has copied, quotations to confirm, and claims read in an image with no page. Those with most claims first.
+
+Fields: `source_id`, `shelfmark`, `title`, `type`, `url`, `claims`, `without_words`, `quotes_to_confirm`, `image_claims_without_page`.
+
+### v_sources
+
+Each document with how close we have come to it, whether somebody contests it, and what rests on it. A source with no claims was read and gave nothing.
+
+Fields: `id`, `shelfmark`, `title`, `type`, `date`, `url`, `pares_id`, `variants`, `reuse`, `credit`, `found_by`, `access`, `contested`, `copy_of`, `claims`, `passages`.
+
+### v_untranslated
+
+Free Spanish texts that a page would show and that have no English yet, by field. n = different texts.
+
+Fields: `field`, `n`, `without_english`.
+
+### v_joins
+
+Each joining of records, with its probability and who decided it. For the doubt along a path, use tools/path_doubt.py.
+
+Fields: `decision_id`, `type`, `record_a`, `record_b`, `probability`, `author`, `decided_on`, `reason`.
+
+## Codes
+
+Every code has a label in English and in Spanish; the table `vocabulary` holds them all, and `groups` holds the names that sources apply to people.
+
+### codes predicate
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `birth` | nacimiento |  |
+| `baptism` | bautismo |  |
+| `marriage` | matrimonio |  |
+| `death` | defunción |  |
+| `burial` | entierro |  |
+| `age` | edad | A figure in value |
+| `native_of` | natural de | Where the person is said to come from. It does not place them there on that day: the day it was said goes in date_said |
+| `vecino_of` | vecino de | Holds the legal status of vecino (recognised householder) of a place |
+| `resides_in` | reside en |  |
+| `was_in` | estuvo en | The source places the person there |
+| `occupation` | oficio | Trade or post. value: in our words; term: the word of the source, required |
+| `marital_status` | estado civil |  |
+| `group` | grupo | Somebody applies to the person one of the names in the list of groups. A charge is not a name: it goes in offences |
+| `called` | llamado | Any other word that classes a person, also the unmarked ones: cristiano viejo, de sano juicio, natural del reino. term required, contrast and grounds if given |
+| `charged_with` | acusado de | A charge with no known case: detail in offences. If the case is an event, use takes_part_in |
+| `language` | lengua |  |
+| `appearance` | aspecto |  |
+| `dress` | traje |  |
+| `signature` | firma | Signs, or what the source says about signing |
+| `property` | bienes | Money, goods or work of the person; detail in money |
+| `health` | salud |  |
+| `sentence` | condena | A punishment, when the case itself is not an event; detail in penalties |
+| `testimony` | declara |  |
+| `custom` | costumbre |  |
+| `condition` | situación | Household, housing, tax status, literacy or hunger; detail in codes |
+| `sex` | sexo | On a person, only when a source discusses, disputes or changes it. On a collective, its make-up: male, female or mixed |
+| `gender_reading` | lectura de género | Somebody (a party, a scholar or we) argues that being a woman or a man shaped what happened. Speaker and stance required; value gives the argument |
+| `other` | otro | Free text; only if nothing else fits |
+| `size` | tamaño | A figure somebody gives about an event or a collective; detail in measures. Speaker required |
+| `nature_is` | es de tipo | What kind of collective it is, by whom; value is a code of collective_type |
+| `occurred_on` | ocurrió en fecha | When an event happened, according to one source |
+| `occurred_at` | ocurrió en lugar | A place of an event, according to one source; value says what the place is (place_role) |
+| `reality_is` | realidad | Whether an event happened, was ordered, alleged…, according to one source; value is a code of reality |
+| `started_by` | iniciado por | Who set a case or measure going; value is a code of starter, object the person or office if known |
+| `threatens` | amenaza con | The punishment a law, an order or an edict announces for whoever breaks it; detail in penalties, with state threatened. On an event |
+| `law_applied` | ley aplicada | Whether the ordinary law was applied, set aside or dispensed with, according to a speaker; value is a code of law_use |
+| `at_stake` | en juego | What the parties stood to win or lose, in plain words |
+| `proof` | prueba | Something examined as proof in a case. value: what it was, codes: its kind and its result, object: the person examined, speaker: who brought it |
+| `father_of` | padre de | tie_kind says birth, adoptive, foster or step |
+| `mother_of` | madre de | tie_kind says birth, adoptive, foster or step |
+| `spouse_of` | cónyuge de |  |
+| `partner_of` | pareja de |  |
+| `betrothed_to` | prometido de |  |
+| `sibling_of` | hermano de |  |
+| `relative_of` | pariente de | value says which kinship: the subject is the value of the object |
+| `godparent_of` | padrino de |  |
+| `guardian_of` | tutor de |  |
+| `master_of` | amo de | Owner of an enslaved person, or master of a servant. The owner can be a collective: a convent, an order |
+| `employer_of` | patrón de | Pays the other for work. Can be a collective |
+| `teacher_of` | maestro de |  |
+| `business_partner_of` | socio de |  |
+| `travels_with` | viaja con |  |
+| `lives_with` | convive con | The source says that they lived together |
+| `accuses` | acusa a | Either side can be a collective |
+| `tied_to` | vinculado a | Any other tie; value says which, tie_kind its kind. Either side can be a collective |
+| `possibly_same` | quizá el mismo | Two records, or two collectives, may be one; probability required |
+| `takes_part_in` | participa en | value is the role. An office takes part as judge or enforcer through its collective |
+| `member_of` | miembro de | Person in a collective. value: the role inside it, if any (captain, prior, secretary); term: the word of the source |
+| `stays_in` | permanece en | Stay in an institution or a place of confinement |
+| `part_of` | parte de | An event inside a larger one, or a collective inside another. Those in the part are already counted in the whole |
+| `continues` | continúa | A collective that carries on another |
+| `cause_of` | causa de | Somebody says that one led to the other. The next step of a case is follows |
+| `follows` | sigue a | Comes after it in the same matter; nobody says that it was caused by it |
+| `responds_to` | responde a |  |
+| `carries_out` | ejecuta |  |
+| `revokes` | revoca | value: whole, part, reduced, suspended or pardoned |
+| `contradicts` | contradice |  |
+| `cites` | cita |  |
+
+### codes method
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `image` | imagen | Read in the image of the document |
+| `blind_rereading` | relectura ciega | The report says that it was read twice, the second time without seeing the first. What the comparison gave is in passage_checks, if anybody recorded it |
+| `htr` | HTR | Automatic reading of handwriting |
+| `ocr` | OCR | Automatic reading of print |
+| `catalogue` | catálogo | Known only from an archive catalogue entry |
+| `index` | índice | Known only from an index |
+| `study` | estudio | Taken from a modern study |
+| `search` | búsqueda | Search result, not opened |
+
+### codes source_type
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `case_file` | expediente |  |
+| `register` | libro registro |  |
+| `letter` | carta |  |
+| `royal_order` | cédula |  |
+| `parish_entry` | partida |  |
+| `gazette` | gaceta |  |
+| `press` | prensa |  |
+| `early_print` | impreso antiguo |  |
+| `book` | libro |  |
+| `article` | artículo |  |
+| `catalogue` | catálogo |  |
+| `database` | base de datos |  |
+| `own_report` | informe nuestro | A working report of this project. Not a source: the document behind it has not been identified |
+| `other` | otro |  |
+
+### codes level
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `main` | principal | A main subject of the record: we follow this life or this event |
+| `connected` | relacionado | Kin, neighbours and others we follow in part |
+| `background` | contexto | Judges, officials, owners and others needed to understand the rest |
+
+### codes modality
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `recorded` | consta | The source states it as a fact |
+| `alleged` | alegado | A party says so |
+| `charged` | imputado | An accusation |
+| `ruled` | declarado | A judge or authority ruled it |
+| `ordered` | ordenado | Ordered; it may not have happened |
+| `deduced` | deducido | Deduced by us or by a scholar |
+| `asked` | preguntado | A question put to a witness or a party. Nobody states it, so it is never counted |
+
+### codes status
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `current` | vigente | Stands |
+| `disputed` | en disputa | Rival versions stand |
+| `provisional` | provisional | Needs another check |
+| `superseded` | sustituido | It was so, and something later took its place: a sentence changed on appeal. Not an error. claim_links says by what |
+| `overruled` | dicho y luego negado | It was truly said, and later withdrawn by whoever said it or declared false by an authority. The words are real; what they say is not sustained |
+| `corrected` | corregido | OUR error: replaced by a better reading |
+| `refuted` | refutado | OUR error: shown to be wrong. Kept so that it does not come back |
+
+### codes undermined
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `rests_on_refuted` | se apoya en algo refutado | It cites a claim that has since been corrected, refuted or withdrawn |
+| `event_refuted` | evento refutado | The event it belongs to has been refuted |
+| `source_contested` | fuente cuestionada | Somebody says that the document is forged, altered or misdated |
+| `joined_since` | unidos después | It was a doubt whether two records are one. They have been joined since, so there is no doubt left to count |
+
+### codes made_by
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `reader` | lector | Written by whoever read the document |
+| `builder` | programa | Taken by the builder from the block of an event or a collective |
+| `decision` | decisión | Entered by a decision |
+
+### codes speaker
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `self` | la propia persona | The subject of the claim speaks. On an event, whoever tells it |
+| `family` | familia |  |
+| `neighbour` | vecino |  |
+| `rumour` | rumor |  |
+| `complainant` | denunciante |  |
+| `litigant` | parte | Say on whose side in on_behalf_of |
+| `witness` | testigo | Name required, or not_named |
+| `prosecutor` | fiscal |  |
+| `judge` | juez |  |
+| `inquisition` | Inquisición | Say which tribunal in speaker_id |
+| `administration` | administración |  |
+| `clergy` | clero |  |
+| `physician` | médico |  |
+| `master` | amo |  |
+| `lawyer` | letrado | Say for whom in on_behalf_of |
+| `clerk` | escribano | The clerk in their own words, not somebody else's statement |
+| `press` | prensa |  |
+| `scholar` | estudioso |  |
+| `cataloguer` | catalogador |  |
+| `researcher` | nosotros | This project |
+| `not_recorded` | no consta | The report does not say who speaks |
+
+### codes coercion
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `prisoner` | preso |  |
+| `threat_of_torture` | amenaza de tormento |  |
+| `torture` | tormento |  |
+| `other` | otra |  |
+
+### codes stance
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `affirms` | afirma | The speaker applies the name |
+| `denies` | niega | The speaker rejects it. The opposite word, if given, goes in contrast |
+| `doubts` | duda |  |
+| `disputes_grounds` | impugna el motivo | Does not discuss the name, or the charge, but rejects the reason given for it |
+| `reports` | refiere | Repeats what others say |
+| `ironic` | ironiza | Uses the name in mockery or irony, without applying it |
+| `compares` | compara | Says that they live or look like others so called, not that they are |
+
+### codes basis
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `written` | escrito | The source writes the tie |
+| `inferred` | inferido | We infer it; probability required |
+| `not_given` | sin decir | The reader did not say which |
+
+### codes impact_basis
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `text` | texto |  |
+| `documented_consequence` | consecuencia documentada |  |
+| `inference` | inferencia |  |
+
+### codes role
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `affected` | afectado |  |
+| `victim` | víctima | A coded harm, or harm_not_stated, is required |
+| `petitioner` | solicitante |  |
+| `accused` | acusado |  |
+| `convicted` | condenado |  |
+| `complainant` | denunciante |  |
+| `claimant` | demandante | Sues or claims in a civil suit |
+| `defendant` | demandado | Is sued in a civil suit |
+| `witness` | testigo |  |
+| `judge` | juez | A person or an office |
+| `enforcer` | ejecutor |  |
+| `protector` | protector |  |
+| `beneficiary` | beneficiario |  |
+| `author` | autor |  |
+| `signatory` | firmante | Party to a contract |
+| `clerk` | escribano | Writes the statement down. The words are those of whoever speaks |
+| `mentioned` | mencionado |  |
+
+### codes event_type
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `RULE` | norma | Pragmatic, general order, ordinance, statute |
+| `MEASURE` | medida | Expulsion, levy, distribution, confiscation, registration |
+| `PROSECUTION` | causa | Inquisitorial or criminal case, wanted notice, auto de fe |
+| `LAWSUIT` | pleito | Suit over freedom, descent, goods, vecindad or honour |
+| `GRACE` | gracia | Licence, safe-conduct, pardon, privilege: the legal form of the act. Whether it helped is in the impacts |
+| `JURISDICTION` | competencia | Clash between jurisdictions |
+| `OWN_ACTION` | acción propia | What people do for themselves, together or alone, that is not a lawsuit: flight, plea, concealment, revolt. Whether it was resistance is for whoever reads to argue |
+| `VIOLENCE` | violencia | Assault, robbery, rape, abduction, lynching |
+| `TRAFFICKING` | trata | Capture, sale, ransom, manumission |
+| `CATASTROPHE` | catástrofe | Epidemic, earthquake, plague, famine, shipwreck |
+| `RELIEF` | asistencia | Hospital, alms |
+| `ASSOCIATION` | asociación | Confraternity, guild, company |
+| `EXPEDITION` | expedición | Voyage, conquest, exploration |
+| `EVERYDAY` | cotidiano | Work, trade, food, rite, business |
+
+### codes reality
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `established` | constatado |  |
+| `alleged` | alegado |  |
+| `ordered` | ordenado | Ordered; it may not have been done |
+| `attempted` | intentado |  |
+| `disputed` | disputado |  |
+| `absence` | ausencia | The source says that this was NOT there or did not happen ("there are no gitanos here"). Left out of counts and maps |
+| `versions_differ` | las versiones difieren | Only in the summary of an event: its sources disagree. Read the claims reality_is |
+
+### codes place_role
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `happened` | ocurrió allí |  |
+| `decided` | se decidió allí | Seat of the authority that decided or issued it. It does not place the people there |
+| `took_effect` | tuvo efecto allí |  |
+| `published` | se publicó allí |  |
+| `lived_there` | vivía allí | Home of the person concerned |
+| `unknown` | sin saber | The report gives the place without saying what it is |
+
+### codes presence
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `lived` | vivió allí |  |
+| `present` | estuvo allí | The source places them there and says nothing about arriving or leaving |
+| `arrived` | llegó allí |  |
+| `left` | salió de allí |  |
+| `passed_through` | pasó por allí |  |
+| `bound_for` | iba hacia allí | Nobody says that they arrived |
+| `sent_to` | enviado allí | By an order. Nobody says that they arrived |
+| `sought_in` | buscado allí | An authority looked for them there. It does not place them there |
+| `barred_from` | desterrado de allí | Forbidden to be there: the place of a banishment |
+| `not_there` | no estaba allí | The source says that they were NOT there |
+
+### codes date_kind
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `within` | en algún momento entre | At some point between the two dates |
+| `duration` | de principio a fin | It lasted from the first to the last |
+| `several_dates` | varias fechas | It happened more than once in that time |
+| `scope_only` | solo el ámbito | The years a report covers. It dates nothing |
+| `published` | publicación | Date of the paper that gives the news, not of the fact |
+| `unknown` | sin saber | A range whose meaning nobody recorded |
+
+### codes calendar
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `julian` | juliano | Old calendar in a place or at a date where the new one was already used elsewhere |
+| `year_from_christmas` | año de la Natividad | The year begins on 25 December |
+| `year_from_incarnation` | año de la Encarnación | The year begins on 25 March |
+| `other` | otro | See date_as_written |
+
+### codes starter
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `self` | la propia persona |  |
+| `kin` | parientes |  |
+| `neighbour` | vecinos |  |
+| `rival` | rival |  |
+| `officer` | oficial |  |
+| `higher_order` | orden superior |  |
+| `routine` | rutina | visit, census, levy |
+| `unknown` | sin saber |  |
+
+### codes domain
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `liberty` | libertad |  |
+| `life_body` | vida y cuerpo |  |
+| `property` | bienes |  |
+| `residence` | residencia |  |
+| `occupation` | oficio |  |
+| `worship` | culto |  |
+| `family` | familia |  |
+| `honour` | honor |  |
+| `institutional_access` | acceso a instituciones |  |
+
+### codes direction
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `worsens` | agrava |  |
+| `eases` | alivia |  |
+| `maintains` | mantiene |  |
+| `mixed` | mixta |  |
+| `undetermined` | indeterminada |  |
+
+### codes mechanism
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `prohibit` | prohibir | Forbids an act, a trade, a dress, a place |
+| `punish` | castigar | A penalty laid down in a rule or a sentence. Violence without a sentence is attack; arrest before the sentence is confine, and torture to make somebody speak is attack |
+| `separate` | separar | Keeps people of a group apart from the others who remain in the SAME place: quarter, seat, burial, fountain. Breaking up a family is remove_children or harm; an order to leave is relocate |
+| `relocate` | trasladar | Makes them leave: expulsion, banishment, removal |
+| `confine` | encerrar | Holds them inside: arrest, prison, hospital, house of refuge, quarantine |
+| `settle` | asentar | Obliges them to live fixed in a place under the eye of an authority, or forbids them to leave it |
+| `register` | registrar | Lists, counts or marks down people as a measure in itself: census, roll, list, inspection of papers |
+| `tax` | gravar | Charges them a tribute, a duty or a contribution because of who they are. A fine is punish; goods seized are dispossess; money taken by threats is dispossess |
+| `mark` | señalar | A visible sign imposed: badge, dress, sambenito, brand |
+| `insult` | injuriar | Words that dishonour: an insult, a bad name, an argument about their kind. No measure behind them |
+| `accuse` | acusar | Denounces, investigates or prosecutes: what falls on them is the suspicion, before any sentence |
+| `attack` | agredir | Violence with no sentence behind it: blows, wounds, rape, killing. Also torture during a trial, whoever orders it: the harm torture on the claim of the person says so |
+| `enslave` | esclavizar | Captures, sells, gives or keeps somebody as a slave |
+| `dispossess` | despojar | Takes or keeps their goods, pay or house: seizure, embargo, extortion, robbery, unpaid wages. A fine or a confiscation ordered in a sentence is punish |
+| `refuse` | denegar | Refuses or delays what was asked: a hearing, a licence, payment, freedom |
+| `disaster` | catástrofe | Plague, drought, flood or fire: nobody decided it |
+| `demand_proof` | exigir prueba | Must prove descent, freedom, trade, good conduct |
+| `force_labour` | forzar trabajo | Makes them work without a free contract: galleys, mines, public works, service as a penalty or a levy |
+| `remove_children` | quitar los hijos | Takes children from their parents: by order, by a sale, to be brought up by others |
+| `split_family` | romper una familia | Parts a couple or a family by sale, captivity, prison or expulsion, when it is not only the children who are taken |
+| `protect` | proteger | Forbids or stops a harm against them: safe-conduct, order not to molest them, punishment of whoever attacked them |
+| `exempt` | eximir | Frees somebody from a rule, a tax, a charge or a punishment that would have fallen on them: licence, pardon, acquittal, commutation |
+| `recognise` | reconocer | An authority declares that they have a right, a status or a neighbourhood, or that a name does not apply to them |
+| `assist` | asistir | Gives help: food, shelter, money, care, ransom, legal help |
+| `admit` | admitir | Lets them in where they were or could be kept out: a town, a guild, a brotherhood, an office, a convent |
+
+### codes grounds
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `descent` | ascendencia |  |
+| `religion` | religión |  |
+| `residence` | residencia |  |
+| `way_of_life` | modo de vida |  |
+| `occupation` | oficio |  |
+| `language` | lengua |  |
+| `dress` | traje |  |
+| `body` | cuerpo |  |
+| `document` | documento |  |
+| `reputation` | fama |  |
+| `colour` | color |  |
+| `birthplace` | nacimiento |  |
+| `illness` | enfermedad |  |
+| `conduct` | conducta |  |
+| `sex` | sexo | A speaker gives being a woman or a man as the reason, in words of the text |
+| `age` | edad |  |
+| `poverty` | pobreza |  |
+| `widowhood_or_marriage` | viudez o matrimonio |  |
+| `honour` | honra |  |
+
+### codes response
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `granted` | concedida |  |
+| `denied` | denegada |  |
+| `partial` | parcial |  |
+| `referred` | remitida |  |
+| `no_known_answer` | sin respuesta conocida |  |
+
+### codes revocation
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `whole` | entera |  |
+| `part` | en parte |  |
+| `reduced` | rebajada |  |
+| `suspended` | suspendida |  |
+| `pardoned` | perdonada |  |
+
+### codes scope
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `person` | persona |  |
+| `family` | familia |  |
+| `locality` | localidad |  |
+| `region` | región |  |
+| `kingdom` | reino |  |
+| `monarchy` | monarquía |  |
+
+### codes correction_cause
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `misreading` | error de lectura |  |
+| `wrong_inference` | error de inferencia |  |
+| `omitted_context` | contexto omitido |  |
+| `already_published` | ya publicado |  |
+| `identity` | identidad |  |
+| `catalogue` | catálogo |  |
+| `entry` | error al introducir | A slip in entering what the report says |
+
+### codes sex
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `male` | hombre |  |
+| `female` | mujer |  |
+| `hermaphrodite` | hermafrodita | The word of the source |
+| `other_stated` | otro, dicho | Anything else a source says; term required |
+| `mixed` | mixto | Only on collectives |
+| `disputed` | en disputa | Only in the summary of a person: sources disagree or say that it changed. Read the claims with predicate sex |
+
+### codes money_kind
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `wage` | salario | pay for work, by time or by task |
+| `ration` | ración | food or upkeep supplied |
+| `rent` | arriendo | rent of a house, land or right |
+| `annuity` | pensión o rédito | what a censo, censal, pension or royal grant yields; use per: year |
+| `annuity_capital` | capital de un censo | the principal of a censo or censal |
+| `loan` | préstamo o deuda | any other debt or credit |
+| `dowry` | dote | dowry or arras brought, received or claimed |
+| `inheritance` | herencia |  |
+| `alms` | limosna | charity, gift or legacy |
+| `price` | precio | a thing bought (out) or sold (in) |
+| `tax` | impuesto | quota or levy, paid or assessed |
+| `fine` | multa | money penalty |
+| `costs` | costas | of a case or of prison |
+| `settlement` | indemnización | damages, compensation or support, claimed, agreed or ordered |
+| `seizure` | confiscación | confiscated or embargoed |
+| `trade` | comercio | goods imported, bought or sold in bulk, with quantity or value |
+| `loss` | pérdida | stolen, burnt or destroyed |
+| `estate` | patrimonio | total worth, as valued or declared |
+| `holding` | posesión | one thing, house, herd or plot held |
+| `expense` | gasto | other spending |
+| `price_of_person` | precio de la persona | price or valuation of an enslaved subject; never their wealth |
+| `freedom_price` | precio de la libertad | manumission, ransom, or a payment to be released. paid_by says who paid |
+| `other` | otro |  |
+
+### codes payer
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `self` | la propia persona |  |
+| `kin` | parientes |  |
+| `owner` | amo |  |
+| `crown` | Corona |  |
+| `institution` | institución |  |
+| `other` | otro |  |
+| `not_stated` | no consta |  |
+
+### codes money_direction
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `in` | recibe | the subject receives, holds or is owed |
+| `out` | paga | the subject pays, owes or loses |
+
+### codes money_system
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `CAS` | Castilla | Castile, money of account in maravedís |
+| `CAS.PLATA` | Castilla, plata | Castilian silver |
+| `CAS.VELLON` | Castilla, vellón | Castilian vellón |
+| `MALL` | Mallorca |  |
+| `BCN` | Barcelona |  |
+| `VAL` | Valencia |  |
+| `JAQ` | Aragón (jaquesa) |  |
+| `NAP` | Nápoles |  |
+| `SIC` | Sicilia |  |
+| `SAR` | Cerdeña |  |
+| `NAV` | Navarra |  |
+| `POR` | Portugal |  |
+| `PESO` | Indias (pesos) |  |
+
+### codes per
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `day` | día |  |
+| `week` | semana |  |
+| `month` | mes |  |
+| `year` | año |  |
+| `life` | vida |  |
+| `unit` | unidad |  |
+| `not_stated` | no consta | The words speak of a rate and the report does not say which |
+
+### codes payment
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `claimed` | reclamado | asked for, not agreed or ordered |
+| `threatened` | con amenaza de | due only if an order is disobeyed |
+| `ordered` | ordenado | a judge or authority ordered it |
+| `promised` | prometido |  |
+| `owed` | debido |  |
+| `part_paid` | pagado en parte |  |
+| `paid` | pagado |  |
+| `forgiven` | perdonado |  |
+
+### codes asset
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `annuities` | censos |  |
+| `houses` | casas |  |
+| `land` | tierras |  |
+| `credits` | créditos |  |
+| `goods` | mercancías |  |
+| `cash_jewels` | dinero y joyas |  |
+| `clothing_household` | ropa y ajuar |  |
+| `tools` | herramientas |  |
+| `livestock` | ganado |  |
+| `enslaved_person` | persona esclavizada |  |
+| `other` | otros |  |
+
+### codes aspect
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `population` | población | how many belong to a group or place at that date. Only on a collective, never on an event |
+| `affected` | afectados | touched by it, and the speaker does not say how. Use a more exact code when you can |
+| `present` | presentes | took part, attended, worked or travelled together: crew, band, public |
+| `tried` | procesados |  |
+| `convicted` | condenados |  |
+| `sentenced_to_death` | condenados a muerte | handed over to be executed, in person or in effigy |
+| `executed` | ejecutados | killed by sentence |
+| `effigy` | quemados en estatua | absent or dead when burnt |
+| `reconciled` | reconciliados |  |
+| `died` | muertos | deaths other than by sentence, or not specified |
+| `injured` | heridos |  |
+| `expelled` | expulsados | made to leave |
+| `imprisoned` | presos |  |
+| `captured` | cautivados |  |
+| `enslaved` | esclavizados |  |
+| `sold` | vendidos |  |
+| `fined` | multados |  |
+| `dispossessed` | despojados | lost goods or home |
+| `fled` | huidos |  |
+| `evaded` | eludieron | the measure should have reached them and did not |
+| `returned` | volvieron |  |
+| `exempted` | exceptuados |  |
+| `helped` | socorridos |  |
+| `destroyed` | destruido | buildings, goods or places lost |
+| `territory` | territorio | how many places, or how far |
+| `duration` | duración | how long |
+| `repetition` | repetición | how many times it happened, as said by somebody; never our count of records |
+| `other` | otro | words required |
+
+### codes measure_unit
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `person` | persona |  |
+| `household` | casa o vecino | vecino, fuego, hogar: people under one roof or one tax entry. Never converted to persons |
+| `family` | familia | as the source says; not the same as a household |
+| `house` | edificio | a building |
+| `case` | causa | a file or trial; one person can have several |
+| `group` | grupo | gang, confraternity, community |
+| `place` | lugar | town, village, jurisdiction |
+| `authority` | autoridad | court or official who receives an order |
+| `animal` | animal |  |
+| `league` | legua |  |
+| `day` | día |  |
+| `week` | semana |  |
+| `month` | mes |  |
+| `year` | año |  |
+| `occurrence` | vez |  |
+| `thing` | cosa | anything else counted; words required |
+
+### codes figure_origin
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `stated` | dicho | the speaker gives the figure, true or not |
+| `calculated` | calculado | obtained by adding or dividing other figures or a full list; formula required |
+| `estimated` | estimado | a judgement by a scholar or by us; formula says on what |
+
+### codes code
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `household.head` | cabeza de casa |  |
+| `household.dependant` | dependiente de la casa | for example hija de familia |
+| `household.in_masters_house` | en casa del amo |  |
+| `household.alone` | vive sola o solo |  |
+| `household.institution` | en una institución |  |
+| `household.size` | tamaño de la casa | with a figure: household.size:4 |
+| `housing.owned` | casa propia |  |
+| `housing.rented` | casa alquilada |  |
+| `housing.lent` | casa cedida |  |
+| `housing.seized` | casa confiscada |  |
+| `housing.precarious` | vivienda precaria | cave, hut, outdoors |
+| `housing.none` | sin domicilio fijo |  |
+| `status.taxpayer` | contribuyente |  |
+| `status.exempt` | exento |  |
+| `status.pechero` | pechero |  |
+| `status.vecino` | vecino |  |
+| `status.not_vecino` | sin vecindad |  |
+| `status.declared_poor` | declarado pobre |  |
+| `literacy.reads` | lee |  |
+| `literacy.cannot_read` | no sabe leer |  |
+| `literacy.writes` | escribe |  |
+| `literacy.cannot_write` | no sabe escribir | also when the paper says "no firma por no saber" |
+| `literacy.signs` | firma |  |
+| `literacy.does_not_sign` | no firma | does not mean cannot write |
+| `living.hunger` | pasa hambre | said to go hungry |
+| `consent.against_will` | contra su voluntad | a speaker says so |
+| `consent.deceived` | con engaño | promise or deceit |
+| `consent.consents` | consiente | a speaker says so |
+| `consent.withdraws` | retira su consentimiento |  |
+| `consent.not_heard` | no fue oída | asked for, or absent, in the file |
+| `proof.witnesses` | testigos |  |
+| `proof.paper` | papel o título |  |
+| `proof.parish_entry` | partida parroquial |  |
+| `proof.questioning` | interrogatorio | how the person answered |
+| `proof.confession` | confesión |  |
+| `proof.torture` | tormento |  |
+| `proof.physician` | médico |  |
+| `proof.body` | examen del cuerpo |  |
+| `proof.reputation` | fama pública |  |
+| `proof.objects` | objetos |  |
+| `proof.none` | sin prueba | the paper says that none was brought |
+| `proof_result.accepted` | prueba admitida |  |
+| `proof_result.rejected` | prueba rechazada |  |
+| `proof_result.divided` | prueba dividida |  |
+| `proof_result.not_known` | resultado sin saber |  |
+
+### codes offence
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `theft` | hurto | taking goods |
+| `robbery` | robo | the source says robo, or describes force or threat; keep its word in words |
+| `highway_robbery` | salteamiento | on the road or in open country |
+| `smuggling` | contrabando |  |
+| `fraud_forgery` | estafa o falsedad | coin, papers, identity, deceit over goods |
+| `unlicensed_practice` | ejercicio sin licencia | trade, healing or begging without licence |
+| `vagrancy` | vagancia | as an offence |
+| `escape` | fuga | escape, or broken banishment |
+| `harbouring` | encubrimiento | hiding people or goods |
+| `disobedience` | desacato | resisting authority |
+| `rebellion` | rebelión |  |
+| `desertion` | deserción | includes evading the levy |
+| `abuse_of_office` | abuso de autoridad | by a judge, constable, official or priest |
+| `negligent_custody` | negligencia en la custodia | a gaoler or guard who lets somebody go |
+| `weapons_gambling` | armas o juego |  |
+| `homicide` | homicidio |  |
+| `wounding` | heridas |  |
+| `insult_threat` | injuria o amenaza |  |
+| `ill_treatment` | malos tratos | of spouse, child, servant or enslaved person |
+| `abduction` | rapto |  |
+| `sexual_force` | fuerza sexual | sexual act or attempt said to be by force |
+| `sexual_touching` | tocamientos | touching short of a sexual act; whether it was wanted is in consent codes |
+| `estupro` | estupro | the word of the source; it did not always mean force |
+| `abortion` | aborto |  |
+| `infanticide` | infanticidio |  |
+| `sodomy` | pecado nefando | the word covered several acts |
+| `bigamy` | bigamia |  |
+| `concubinage` | amancebamiento |  |
+| `adultery` | adulterio |  |
+| `procuring` | alcahuetería |  |
+| `prostitution` | prostitución | only when itself prosecuted |
+| `cross_dressing` | traje del otro sexo | only when itself prosecuted |
+| `solicitation` | solicitación | by a confessor |
+| `sorcery` | hechicería | doing something by magic; includes superstitious cures |
+| `witchcraft` | brujería | the source says bruja or brujería, or describes gatherings of witches. A pact alone is sorcery |
+| `false_sanctity` | santidad puesta en duda | visions or holiness that the court calls feigned or deluded: ilusas, alumbrados |
+| `judaizing` | judaizar |  |
+| `secret_islam` | islam oculto |  |
+| `protestantism` | protestantismo |  |
+| `propositions` | proposiciones |  |
+| `blasphemy` | blasfemia |  |
+| `heresy_other` | otra herejía |  |
+| `other` | otro | words required |
+| `not_stated` | no dicho | the paper gives none |
+
+### codes degree
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `author` | autor |  |
+| `accomplice` | cómplice |  |
+| `harbourer` | encubridor |  |
+| `attempt` | tentativa |  |
+
+### codes outcome
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `convicted` | condenado |  |
+| `acquitted` | absuelto | Fully: absuelto y dado por libre |
+| `acquitted_of_instance` | absuelto de la instancia | Released for now for lack of proof: the case can be opened again. It is not a full acquittal |
+| `dismissed` | sobreseído | the case is dropped or closed without judgement |
+| `suspended` | suspendido |  |
+| `warned` | apercibido |  |
+| `reconciled` | reconciliado |  |
+| `not_final` | no firme | awaits confirmation, consultation or appeal |
+| `pardoned` | perdonado |  |
+| `commuted` | conmutado |  |
+| `revoked` | revocado |  |
+| `judged_absent` | en rebeldía | judged or sought while absent |
+| `escaped` | fugado |  |
+| `died_during_case` | muere durante la causa |  |
+| `bailed` | en libertad con fianza |  |
+| `pardon_offered` | perdón ofrecido | offered, not known to be granted |
+| `sentence_not_seen` | sentencia no vista | a sentence is mentioned but we have not read it |
+| `claim_won` | gana la reclamación | for the party who sued or asked |
+| `claim_lost` | pierde la reclamación | for the party who sued or asked |
+| `won_as_defendant` | gana como demandado |  |
+| `lost_as_defendant` | pierde como demandado | a civil suit; it is not a conviction |
+| `settled` | concierto | settlement or bond between the parties |
+| `complaint_withdrawn` | apartamiento de la querella | does not prove consent, nor that nothing happened |
+| `no_known_end` | sin final conocido | the reader reached the end of the file and found none |
+
+### codes penalty
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `death` | muerte | in person |
+| `effigy` | estatua o huesos | burnt or handed over in effigy, or the bones: the person was absent or already dead |
+| `flogging` | azotes | amount: 200 lash |
+| `galleys` | galeras |  |
+| `forced_labour` | presidio, minas u obras |  |
+| `military_service` | servicio de armas |  |
+| `banishment` | destierro | amount: 4 year; words say from where |
+| `expulsion` | expulsión del reino |  |
+| `prison` | cárcel |  |
+| `reclusion` | reclusión en convento, hospital o casa |  |
+| `house_arrest` | la casa o el lugar por cárcel |  |
+| `irons` | grillos o cadenas |  |
+| `public_shame` | vergüenza pública | gag, stocks, parade |
+| `sambenito` | sambenito o hábito |  |
+| `abjuration` | abjuración |  |
+| `spiritual_penance` | penitencia espiritual | prayers, fasts, instruction |
+| `fine` | multa | amount in money: 2000 maravedi |
+| `costs` | costas |  |
+| `confiscation` | confiscación de bienes |  |
+| `loss_of_office` | pérdida de oficio | office, trade or licence |
+| `sale_as_slave` | venta como esclavo |  |
+| `separation` | separación de la pareja |  |
+| `reprimand` | reprensión |  |
+| `other` | otra | words required |
+| `not_stated` | no dicha | the paper mentions a punishment without saying which |
+
+### codes penalty_unit
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `lash` | azote |  |
+| `day` | día |  |
+| `month` | mes |  |
+| `year` | año |  |
+| `life` | de por vida |  |
+| `league` | legua |  |
+| `maravedi` | maravedí |  |
+| `ducado` | ducado |  |
+| `real` | real |  |
+| `libra` | libra |  |
+| `sueldo` | sueldo |  |
+| `escudo` | escudo |  |
+| `peso` | peso |  |
+| `peseta` | peseta |  |
+
+### codes penalty_state
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `ordered` | dictada | the sentence says so; nothing more is known |
+| `conditional` | condicional | ordered only if something is so, or happens: the condition goes in "condition" |
+| `threatened` | amenazada | what a law, an order or an edict announces for whoever breaks it. Nobody has been punished |
+| `confirmed` | confirmada |  |
+| `changed` | cambiada | raised, lowered or replaced later: the later one is another claim |
+| `carried_out` | ejecutada |  |
+| `not_carried_out` | no ejecutada |  |
+| `unknown` | sin saber |  |
+
+### codes harm
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `sexual_force` | fuerza sexual |  |
+| `sexual_attempt` | intento de fuerza |  |
+| `sexual_deceit` | engaño o promesa |  |
+| `forced_prostitution` | prostitución forzada | only when a speaker says that somebody was made to sell sex |
+| `sexual_other` | otro daño sexual | touching, inspection |
+| `ill_treatment` | malos tratos | by spouse, kin or master |
+| `blows` | golpes o heridas |  |
+| `killing` | muerte |  |
+| `confinement` | encierro |  |
+| `abduction` | rapto |  |
+| `insult` | injuria | insult or dishonour |
+| `threat` | amenaza |  |
+| `dispossession` | despojo |  |
+| `family_separation` | separación de la familia |  |
+| `exclusion` | exclusión | refused entry, burial, office or company |
+| `enslavement` | esclavización | captured, sold, given or kept as a slave |
+| `forced_labour` | trabajo forzado | made to work without a free contract: galleys, mines, a levy |
+| `expulsion` | expulsión | made to leave a house, a town or a land |
+| `torture` | tormento | by a court or by anyone, to make somebody speak |
+| `poisoning` | envenenamiento |  |
+| `failed_cure` | mala cura | death or injury that a speaker blames on a cure |
+| `calamity` | calamidad | death or loss that nobody decided: plague, hunger, illness, flood, earthquake, shipwreck |
+| `harm_not_stated` | daño no dicho | the paper calls the person a victim without saying of what |
+| `harm_not_coded` | daño sin codificar | OUR gap: the paper says what the harm was, or may say it, and nobody has coded it yet |
+
+### codes tie_kind
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `friendship` | amistad |  |
+| `kin` | parentesco | only between a person and a group of relatives who are not entered one by one: "their seven children" |
+| `love` | amor | affection or sex outside partner_of |
+| `complicity` | complicidad | acting together, as alleged |
+| `enmity` | enemistad |  |
+| `credit` | crédito |  |
+| `defence` | defensa | lawyer, surety, protector |
+| `confinement` | encierro | only if the source describes dealings between the two |
+| `work` | trabajo |  |
+| `care` | cuidado |  |
+| `neighbourhood` | vecindad |  |
+| `other` | otro |  |
+| `birth` | por nacimiento | father_of, mother_of: only when the source leaves no doubt |
+| `adoptive` | adoptivo | father_of, mother_of |
+| `foster` | de crianza | father_of, mother_of |
+| `step` | padrastro o madrastra | father_of, mother_of |
+
+### codes stay
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `professed` | profesa |  |
+| `vowed` | con voto | beata, emparedada |
+| `sheltered` | recogido |  |
+| `sent_there` | enviado por otro | confined there by someone else |
+| `deposited` | en depósito | placed by a judge in a house while a matter is settled |
+| `prisoner` | preso |  |
+| `patient` | enfermo |  |
+| `forced` | forzado | galley or forced labour |
+| `works_there` | trabaja allí |  |
+| `lives_there` | vive allí |  |
+
+### codes collective_type
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `confraternity` | cofradía |  |
+| `town_council` | concejo |  |
+| `trade` | oficio |  |
+| `institution` | institución |  |
+| `office` | autoridad u oficina | a tribunal, court, council or magistrate's office that decides |
+| `leper_house` | leprosería |  |
+| `religious_order` | orden religiosa |  |
+| `board` | junta |  |
+| `brotherhood` | hermandad |  |
+| `family` | familia |  |
+| `convent` | convento |  |
+| `aljama` | aljama |  |
+| `brothel` | mancebía |  |
+| `enclosure` | emparedamiento |  |
+| `refuge` | recogimiento | house for women sheltered or confined |
+| `hospital` | hospital |  |
+| `prison` | cárcel |  |
+| `galley` | galera | a ship; the women's prison called Galera is a prison |
+| `private_place` | casa o posada como encierro | an inn, a house, a locked room |
+| `gang` | cuadrilla | only if the source says cuadrilla, gavilla or banda |
+| `work_crew` | cuadrilla de trabajo |  |
+| `household` | casa |  |
+| `community` | comunidad | people of one place or name, as the source groups them |
+| `people_named_together` | personas nombradas juntas | several people whom the paper counts but does not name |
+| `other` | otro |  |
+
+### codes evidence
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `transcribed` | transcrito | Words of the document are in passages, and they say this |
+| `described` | descrito por otros | Rests on words of a cataloguer or scholar, not of the document itself |
+| `passage_not_judged` | hay texto, sin comprobar | Words of the document stand beside the claim, but nobody has checked that they say it |
+| `quote_unverified` | cita sin confirmar | A quotation was offered but could not be confirmed |
+| `no_transcription_yet` | sin transcripción aún | Read, but the report only paraphrases it |
+| `inferred` | inferido | No document says it: we deduce it |
+
+### codes search_status
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `searched_found` | buscado y hallado |  |
+| `searched_not_found` | buscado y no hallado |  |
+| `partial` | parcial | Only part of what exists was searched |
+| `not_searched` | sin buscar |  |
+| `inaccessible` | inaccesible |  |
+| `lost` | perdido | The documents no longer exist |
+| `not_recordable` | no registrable | Sources of this kind could not have recorded it |
+
+### codes access
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `image` | imagen | We read the image of at least part of it |
+| `text` | texto | We read an automatic transcription or OCR |
+| `through_study` | a través de un estudio | We know it from an edition or study |
+| `catalogue_only` | solo por catálogo | We know only its entry in a catalogue or index |
+
+### codes reuse
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `free` | libre |  |
+| `with_credit` | con mención | the credit line goes with it |
+| `link_only` | solo enlace | cite and link, do not copy the words |
+| `unknown` | sin saber | nobody has checked. The public copy keeps the words we read ourselves in the old document and leaves out those taken from an edition or a study |
+
+### codes words_by
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `document` | documento |  |
+| `archive_staff` | personal del archivo | The entry of the catalogue or index, not the document |
+| `scholar` | estudioso |  |
+| `unclear` | sin aclarar | Read in a study that may be quoting a document or speaking for itself |
+
+### codes decided_how
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `rule` | regla | A program worked it out from the way of reading and the kind of source |
+| `reader` | lector | A reader looked and decided |
+
+### codes read_from
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `image` | imagen |  |
+| `ocr` | OCR | Automatic reading of print |
+| `htr` | HTR | Automatic reading of handwriting |
+| `edition_or_study` | edición o estudio |  |
+| `catalogue` | catálogo |  |
+| `index` | índice |  |
+| `search_result` | resultado de búsqueda |  |
+
+### codes reader
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `ai_model` | modelo de IA | A Claude model looking at the image |
+| `person` | persona |  |
+| `ocr_software` | programa de OCR |  |
+| `archive_software` | programa del archivo |  |
+| `archive_staff` | personal del archivo |  |
+
+### codes transcription_rule
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `as_written` | tal como está escrito |  |
+| `normalised` | normalizado | accents, punctuation or abbreviations changed without a mark; if marked, it is as_written |
+| `ocr_raw` | OCR sin corregir |  |
+| `ocr_corrected` | OCR corregido |  |
+| `gap_unread` | hueco sin leer | [...] stands for words we could not read |
+| `gap_damaged` | hueco por daño | [...] stands for a hole or a stain |
+| `gap_skipped` | hueco omitido | [...] stands for legible words left out |
+| `gap_not_explained` | hueco sin explicar | [...] is there and the reader did not say why |
+| `not_stated` | no consta | The reader did not say how the words were copied |
+
+### codes position
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `body` | cuerpo |  |
+| `margin` | margen |  |
+| `between_lines` | entre líneas |  |
+| `crossed_out` | tachado |  |
+| `heading` | encabezamiento |  |
+| `cover` | cubierta |  |
+| `table_row` | fila de tabla |  |
+
+### codes check_result
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `agrees` | coincide |  |
+| `differs` | difiere | differing_words required |
+
+### codes relation
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `supports` | apoya | The words say what the claim says: a reader judged it, or the words of the claim stand in them |
+| `not_judged` | sin comprobar | The words come from the same place in the document. Nobody has checked that they say what the claim says |
+| `contradicts` | contradice |  |
+
+### codes claim_relation
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `superseded_by` | sustituido por | the first was so until the second took its place |
+| `rests_on` | se apoya en | the first is deduced from the second |
+| `rival_of` | rival de | two versions of the same thing |
+| `same_statement` | misma declaración | one statement written down twice, by two clerks or in two copies |
+
+### codes unverified
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `not_shown_as_quotation` | no aparece como cita | The words are in the report, but not marked as somebody else's |
+| `in_the_row_of_another_source` | en la fila de otra fuente | The words are quoted in the report, but under the reference of another document |
+| `not_literal` | no es literal | The report does not have these exact words |
+| `block_not_declared` | bloque sin declarar | They stand in an indented block without quotation marks, and no reader has said that the whole block is the document |
+| `has_our_words` | lleva palabras nuestras | The marked stretch holds a note, a reference or a label of ours |
+
+### codes withdrawal
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `our_words` | palabras nuestras | Holds words that are not in the document |
+| `several_documents` | varios documentos | Joined words of more than one document |
+| `several_quotations` | varias citas unidas | Joined separate quotations with nothing to show it |
+| `wrong_document` | otro documento | The words are in another document |
+| `not_in_quotation_marks` | sin comillas | Whole block taken without a reader saying that all of it is the document |
+
+### codes remark
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `forged` | falsificado |  |
+| `altered` | alterado |  |
+| `misdated` | mal fechado |  |
+| `authorship` | autoría |  |
+| `copy` | copia | other_source_id says of what |
+| `note` | nota |  |
+| `other` | otro |  |
+
+### codes objection
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `wrong` | es erróneo |  |
+| `harmful` | causa daño |  |
+| `wording` | la forma de decirlo |  |
+| `remove` | pide retirarlo |  |
+
+### codes objection_state
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `open` | abierta | nobody has answered it yet |
+| `accepted` | aceptada |  |
+| `partly_accepted` | aceptada en parte |  |
+| `declined` | no aceptada | the answer says why |
+
+### codes law_use
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `applied` | aplicada |  |
+| `set_aside` | apartada | The usual procedure or right was not followed for them |
+| `dispensed` | dispensada | Somebody with authority made an exception in their favour |
+| `disputed` | discutida | The parties argue about which law applies |
+
+### codes trade
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `hardware_seller` | vendedor de quincalla | seller of small hardware, needles, ribbons |
+| `street_seller` | vendedor ambulante | sells from place to place |
+| `shopkeeper` | tendero |  |
+| `merchant` | mercader |  |
+| `livestock_dealer` | tratante de ganado |  |
+| `metal_worker` | oficio del metal | tinker, tinsmith, coppersmith, blacksmith, locksmith |
+| `goldsmith` | platero |  |
+| `basket_and_sieve_maker` | cestero, cedacero y afines | baskets, sieves, umbrellas, rope sandals, hats, saddles |
+| `textile_worker` | oficio del textil |  |
+| `leather_worker` | oficio del cuero |  |
+| `wood_and_building` | madera y construcción |  |
+| `food_trade` | alimentación y hospedaje |  |
+| `soap_wax_and_other_goods` | jabón, cera, libros y otros géneros |  |
+| `farmer` | labrador |  |
+| `herder` | pastor o vaquero |  |
+| `labourer` | jornalero |  |
+| `servant` | criado |  |
+| `wet_nurse` | ama de cría |  |
+| `midwife` | partera |  |
+| `healer_without_licence` | curandero o saludador | heals with no title that we know of |
+| `physician_or_surgeon` | médico, cirujano o boticario |  |
+| `sailor` | gente de mar |  |
+| `soldier` | soldado |  |
+| `galley_rower` | remero |  |
+| `carrier` | arriero |  |
+| `clergy` | clero secular |  |
+| `religious` | fraile, monja, beata o ermitaño |  |
+| `rabbi_or_alfaqui` | rabino o alfaquí |  |
+| `inquisition_office` | oficio de la Inquisición |  |
+| `judge_or_official` | juez u oficio público |  |
+| `lawyer_or_notary` | abogado, escribano o procurador |  |
+| `teacher_or_scholar` | maestro, estudiante o intérprete |  |
+| `player_or_musician` | comediante o músico |  |
+| `executioner_or_crier` | verdugo o pregonero |  |
+| `beggar` | mendigo | entered as a trade |
+| `sex_seller` | mujer que vende sexo | entered as a trade by whoever writes |
+| `hunter` | cazador |  |
+| `no_trade` | sin oficio | the source says so |
+
+### codes trade_basis
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `rule` | regla | by the rules of tools/trades.py, from the wording entered |
+| `reader` | lector | a reader decided it |
+
+### codes text_status
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `machine` | máquina | translated by an AI model and not reviewed |
+| `reviewed` | revisada | a person has read it beside the original |
+
+### codes stop_meaning
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `origin` | de donde se dice que es |  |
+| `born` | nació |  |
+| `baptised` | bautizado |  |
+| `married` | se casó |  |
+| `died` | murió |  |
+| `buried` | enterrado |  |
+| `legal_residence` | vecino legal de | A domicile in law, not a presence |
+| `lived` | vivió |  |
+| `present` | estuvo |  |
+| `arrived` | llegó |  |
+| `left` | salió |  |
+| `passed_through` | pasó por |  |
+| `bound_for` | iba hacia | Nobody says they got there |
+| `sent_to` | enviado a | An order |
+| `sought_in` | buscado en |  |
+| `barred_from` | desterrado de |  |
+| `not_there` | no estaba |  |
+| `stayed_in_institution` | estancia en una institución |  |
+| `took_part_in_event` | participó en un hecho ocurrido allí |  |
+| `happened` | ocurrió |  |
+| `event_alleged` | hecho alegado |  |
+| `event_disputed` | hecho discutido |  |
+| `event_ordered` | hecho ordenado |  |
+| `event_absence` | ausencia dicha |  |
+| `event_versions_differ` | las versiones difieren |  |
+| `wanted_by_the_court_seated_there` | buscado por el tribunal de allí |  |
+| `named_in_a_notice_of_the_court_seated_there` | nombrado en un aviso del tribunal de allí | Victim, witness or somebody only mentioned: not wanted |
+| `tried_by_an_authority_seated_there` | juzgado por una autoridad con sede allí |  |
+| `decided_there` | se decidió allí |  |
+| `decided` | sede de quien decide |  |
+| `published` | publicado |  |
+| `news_printed_there` | noticia impresa allí |  |
+| `order_applied_there` | la orden se aplicó allí |  |
+| `took_effect` | tuvo efecto |  |
+| `home_of_the_person_concerned` | casa de la persona afectada |  |
+| `lived_there` | vivían allí |  |
+| `event_place_unexplained` | no se sabe qué es el lugar |  |
+| `unknown` | sin saber |  |
+| `took_part_in_event_as_affected` | intervino allí en un suceso, como afectado | Whether they were there in person is not known |
+| `took_part_in_event_as_victim` | intervino allí en un suceso, como víctima | Whether they were there in person is not known |
+| `took_part_in_event_as_petitioner` | intervino allí en un suceso, como solicitante | Whether they were there in person is not known |
+| `took_part_in_event_as_accused` | intervino allí en un suceso, como acusado | Whether they were there in person is not known |
+| `took_part_in_event_as_convicted` | intervino allí en un suceso, como condenado | Whether they were there in person is not known |
+| `took_part_in_event_as_complainant` | intervino allí en un suceso, como denunciante | Whether they were there in person is not known |
+| `took_part_in_event_as_claimant` | intervino allí en un suceso, como demandante | Whether they were there in person is not known |
+| `took_part_in_event_as_defendant` | intervino allí en un suceso, como demandado | Whether they were there in person is not known |
+| `took_part_in_event_as_witness` | intervino allí en un suceso, como testigo | Whether they were there in person is not known |
+| `took_part_in_event_as_judge` | intervino allí en un suceso, como juez | Whether they were there in person is not known |
+| `took_part_in_event_as_enforcer` | intervino allí en un suceso, como ejecutor | Whether they were there in person is not known |
+| `took_part_in_event_as_protector` | intervino allí en un suceso, como protector | Whether they were there in person is not known |
+| `took_part_in_event_as_beneficiary` | intervino allí en un suceso, como beneficiario | Whether they were there in person is not known |
+| `took_part_in_event_as_author` | intervino allí en un suceso, como autor | Whether they were there in person is not known |
+| `took_part_in_event_as_signatory` | intervino allí en un suceso, como firmante | Whether they were there in person is not known |
+| `took_part_in_event_as_clerk` | intervino allí en un suceso, como escribano | Whether they were there in person is not known |
+| `took_part_in_event_as_mentioned` | intervino allí en un suceso, como mencionado | Whether they were there in person is not known |
+| `event_established` | lugar de un suceso constatado | Not an established event: it puts nobody there |
+| `event_attempted` | lugar de un suceso intentado | Not an established event: it puts nobody there |
+| `place_of_birth` | lugar anotado para: nacimiento | The place goes with that statement: it does not say that the person was there |
+| `place_of_baptism` | lugar anotado para: bautismo | The place goes with that statement: it does not say that the person was there |
+| `place_of_marriage` | lugar anotado para: matrimonio | The place goes with that statement: it does not say that the person was there |
+| `place_of_death` | lugar anotado para: defunción | The place goes with that statement: it does not say that the person was there |
+| `place_of_burial` | lugar anotado para: entierro | The place goes with that statement: it does not say that the person was there |
+| `place_of_age` | lugar anotado para: edad | The place goes with that statement: it does not say that the person was there |
+| `place_of_native_of` | lugar anotado para: natural de | The place goes with that statement: it does not say that the person was there |
+| `place_of_vecino_of` | lugar anotado para: vecino de | The place goes with that statement: it does not say that the person was there |
+| `place_of_resides_in` | lugar anotado para: reside en | The place goes with that statement: it does not say that the person was there |
+| `place_of_was_in` | lugar anotado para: estuvo en | The place goes with that statement: it does not say that the person was there |
+| `place_of_occupation` | lugar anotado para: oficio | The place goes with that statement: it does not say that the person was there |
+| `place_of_marital_status` | lugar anotado para: estado civil | The place goes with that statement: it does not say that the person was there |
+| `place_of_group` | lugar anotado para: grupo | The place goes with that statement: it does not say that the person was there |
+| `place_of_called` | lugar anotado para: llamado | The place goes with that statement: it does not say that the person was there |
+| `place_of_charged_with` | lugar anotado para: acusado de | The place goes with that statement: it does not say that the person was there |
+| `place_of_language` | lugar anotado para: lengua | The place goes with that statement: it does not say that the person was there |
+| `place_of_appearance` | lugar anotado para: aspecto | The place goes with that statement: it does not say that the person was there |
+| `place_of_dress` | lugar anotado para: traje | The place goes with that statement: it does not say that the person was there |
+| `place_of_signature` | lugar anotado para: firma | The place goes with that statement: it does not say that the person was there |
+| `place_of_property` | lugar anotado para: bienes | The place goes with that statement: it does not say that the person was there |
+| `place_of_health` | lugar anotado para: salud | The place goes with that statement: it does not say that the person was there |
+| `place_of_sentence` | lugar anotado para: condena | The place goes with that statement: it does not say that the person was there |
+| `place_of_testimony` | lugar anotado para: declara | The place goes with that statement: it does not say that the person was there |
+| `place_of_custom` | lugar anotado para: costumbre | The place goes with that statement: it does not say that the person was there |
+| `place_of_condition` | lugar anotado para: situación | The place goes with that statement: it does not say that the person was there |
+| `place_of_sex` | lugar anotado para: sexo | The place goes with that statement: it does not say that the person was there |
+| `place_of_gender_reading` | lugar anotado para: lectura de género | The place goes with that statement: it does not say that the person was there |
+| `place_of_other` | lugar anotado para: otro | The place goes with that statement: it does not say that the person was there |
+| `place_of_size` | lugar anotado para: tamaño | The place goes with that statement: it does not say that the person was there |
+| `place_of_nature_is` | lugar anotado para: es de tipo | The place goes with that statement: it does not say that the person was there |
+| `place_of_occurred_on` | lugar anotado para: ocurrió en fecha | The place goes with that statement: it does not say that the person was there |
+| `place_of_occurred_at` | lugar anotado para: ocurrió en lugar | The place goes with that statement: it does not say that the person was there |
+| `place_of_reality_is` | lugar anotado para: realidad | The place goes with that statement: it does not say that the person was there |
+| `place_of_started_by` | lugar anotado para: iniciado por | The place goes with that statement: it does not say that the person was there |
+| `place_of_threatens` | lugar anotado para: amenaza con | The place goes with that statement: it does not say that the person was there |
+| `place_of_law_applied` | lugar anotado para: ley aplicada | The place goes with that statement: it does not say that the person was there |
+| `place_of_at_stake` | lugar anotado para: en juego | The place goes with that statement: it does not say that the person was there |
+| `place_of_proof` | lugar anotado para: prueba | The place goes with that statement: it does not say that the person was there |
+| `place_of_father_of` | lugar anotado para: padre de | The place goes with that statement: it does not say that the person was there |
+| `place_of_mother_of` | lugar anotado para: madre de | The place goes with that statement: it does not say that the person was there |
+| `place_of_spouse_of` | lugar anotado para: cónyuge de | The place goes with that statement: it does not say that the person was there |
+| `place_of_partner_of` | lugar anotado para: pareja de | The place goes with that statement: it does not say that the person was there |
+| `place_of_betrothed_to` | lugar anotado para: prometido de | The place goes with that statement: it does not say that the person was there |
+| `place_of_sibling_of` | lugar anotado para: hermano de | The place goes with that statement: it does not say that the person was there |
+| `place_of_relative_of` | lugar anotado para: pariente de | The place goes with that statement: it does not say that the person was there |
+| `place_of_godparent_of` | lugar anotado para: padrino de | The place goes with that statement: it does not say that the person was there |
+| `place_of_guardian_of` | lugar anotado para: tutor de | The place goes with that statement: it does not say that the person was there |
+| `place_of_master_of` | lugar anotado para: amo de | The place goes with that statement: it does not say that the person was there |
+| `place_of_employer_of` | lugar anotado para: patrón de | The place goes with that statement: it does not say that the person was there |
+| `place_of_teacher_of` | lugar anotado para: maestro de | The place goes with that statement: it does not say that the person was there |
+| `place_of_business_partner_of` | lugar anotado para: socio de | The place goes with that statement: it does not say that the person was there |
+| `place_of_travels_with` | lugar anotado para: viaja con | The place goes with that statement: it does not say that the person was there |
+| `place_of_lives_with` | lugar anotado para: convive con | The place goes with that statement: it does not say that the person was there |
+| `place_of_accuses` | lugar anotado para: acusa a | The place goes with that statement: it does not say that the person was there |
+| `place_of_tied_to` | lugar anotado para: vinculado a | The place goes with that statement: it does not say that the person was there |
+| `place_of_possibly_same` | lugar anotado para: quizá el mismo | The place goes with that statement: it does not say that the person was there |
+| `place_of_takes_part_in` | lugar anotado para: participa en | The place goes with that statement: it does not say that the person was there |
+| `place_of_member_of` | lugar anotado para: miembro de | The place goes with that statement: it does not say that the person was there |
+| `place_of_stays_in` | lugar anotado para: permanece en | The place goes with that statement: it does not say that the person was there |
+| `place_of_part_of` | lugar anotado para: parte de | The place goes with that statement: it does not say that the person was there |
+| `place_of_continues` | lugar anotado para: continúa | The place goes with that statement: it does not say that the person was there |
+| `place_of_cause_of` | lugar anotado para: causa de | The place goes with that statement: it does not say that the person was there |
+| `place_of_follows` | lugar anotado para: sigue a | The place goes with that statement: it does not say that the person was there |
+| `place_of_responds_to` | lugar anotado para: responde a | The place goes with that statement: it does not say that the person was there |
+| `place_of_carries_out` | lugar anotado para: ejecuta | The place goes with that statement: it does not say that the person was there |
+| `place_of_revokes` | lugar anotado para: revoca | The place goes with that statement: it does not say that the person was there |
+| `place_of_contradicts` | lugar anotado para: contradice | The place goes with that statement: it does not say that the person was there |
+| `place_of_cites` | lugar anotado para: cita | The place goes with that statement: it does not say that the person was there |
+| `denied_origin` | alguien niega: de donde se dice que es |  |
+| `denied_born` | alguien niega: nació |  |
+| `denied_baptised` | alguien niega: bautizado |  |
+| `denied_married` | alguien niega: se casó |  |
+| `denied_died` | alguien niega: murió |  |
+| `denied_buried` | alguien niega: enterrado |  |
+| `denied_legal_residence` | alguien niega: vecino legal de |  |
+| `denied_lived` | alguien niega: vivió |  |
+| `denied_present` | alguien niega: estuvo |  |
+| `denied_arrived` | alguien niega: llegó |  |
+| `denied_left` | alguien niega: salió |  |
+| `denied_passed_through` | alguien niega: pasó por |  |
+| `denied_bound_for` | alguien niega: iba hacia |  |
+| `denied_sent_to` | alguien niega: enviado a |  |
+| `denied_sought_in` | alguien niega: buscado en |  |
+| `denied_barred_from` | alguien niega: desterrado de |  |
+| `denied_not_there` | alguien niega: no estaba |  |
+| `denied_stayed_in_institution` | alguien niega: estancia en una institución |  |
+| `denied_took_part_in_event` | alguien niega: participó en un hecho ocurrido allí |  |
+| `denied_happened` | alguien niega: ocurrió |  |
+| `denied_event_alleged` | alguien niega: hecho alegado |  |
+| `denied_event_disputed` | alguien niega: hecho discutido |  |
+| `denied_event_ordered` | alguien niega: hecho ordenado |  |
+| `denied_event_absence` | alguien niega: ausencia dicha |  |
+| `denied_event_versions_differ` | alguien niega: las versiones difieren |  |
+| `denied_wanted_by_the_court_seated_there` | alguien niega: buscado por el tribunal de allí |  |
+| `denied_named_in_a_notice_of_the_court_seated_there` | alguien niega: nombrado en un aviso del tribunal de allí |  |
+| `denied_tried_by_an_authority_seated_there` | alguien niega: juzgado por una autoridad con sede allí |  |
+| `denied_decided_there` | alguien niega: se decidió allí |  |
+| `denied_decided` | alguien niega: sede de quien decide |  |
+| `denied_published` | alguien niega: publicado |  |
+| `denied_news_printed_there` | alguien niega: noticia impresa allí |  |
+| `denied_order_applied_there` | alguien niega: la orden se aplicó allí |  |
+| `denied_took_effect` | alguien niega: tuvo efecto |  |
+| `denied_home_of_the_person_concerned` | alguien niega: casa de la persona afectada |  |
+| `denied_lived_there` | alguien niega: vivían allí |  |
+| `denied_event_place_unexplained` | alguien niega: no se sabe qué es el lugar |  |
+| `denied_unknown` | alguien niega: sin saber |  |
+| `denied_took_part_in_event_as_affected` | alguien niega: intervino allí en un suceso, como afectado |  |
+| `denied_took_part_in_event_as_victim` | alguien niega: intervino allí en un suceso, como víctima |  |
+| `denied_took_part_in_event_as_petitioner` | alguien niega: intervino allí en un suceso, como solicitante |  |
+| `denied_took_part_in_event_as_accused` | alguien niega: intervino allí en un suceso, como acusado |  |
+| `denied_took_part_in_event_as_convicted` | alguien niega: intervino allí en un suceso, como condenado |  |
+| `denied_took_part_in_event_as_complainant` | alguien niega: intervino allí en un suceso, como denunciante |  |
+| `denied_took_part_in_event_as_claimant` | alguien niega: intervino allí en un suceso, como demandante |  |
+| `denied_took_part_in_event_as_defendant` | alguien niega: intervino allí en un suceso, como demandado |  |
+| `denied_took_part_in_event_as_witness` | alguien niega: intervino allí en un suceso, como testigo |  |
+| `denied_took_part_in_event_as_judge` | alguien niega: intervino allí en un suceso, como juez |  |
+| `denied_took_part_in_event_as_enforcer` | alguien niega: intervino allí en un suceso, como ejecutor |  |
+| `denied_took_part_in_event_as_protector` | alguien niega: intervino allí en un suceso, como protector |  |
+| `denied_took_part_in_event_as_beneficiary` | alguien niega: intervino allí en un suceso, como beneficiario |  |
+| `denied_took_part_in_event_as_author` | alguien niega: intervino allí en un suceso, como autor |  |
+| `denied_took_part_in_event_as_signatory` | alguien niega: intervino allí en un suceso, como firmante |  |
+| `denied_took_part_in_event_as_clerk` | alguien niega: intervino allí en un suceso, como escribano |  |
+| `denied_took_part_in_event_as_mentioned` | alguien niega: intervino allí en un suceso, como mencionado |  |
+| `denied_event_established` | alguien niega: lugar de un suceso constatado |  |
+| `denied_event_attempted` | alguien niega: lugar de un suceso intentado |  |
+| `denied_place_of_birth` | alguien niega: lugar anotado para: nacimiento |  |
+| `denied_place_of_baptism` | alguien niega: lugar anotado para: bautismo |  |
+| `denied_place_of_marriage` | alguien niega: lugar anotado para: matrimonio |  |
+| `denied_place_of_death` | alguien niega: lugar anotado para: defunción |  |
+| `denied_place_of_burial` | alguien niega: lugar anotado para: entierro |  |
+| `denied_place_of_age` | alguien niega: lugar anotado para: edad |  |
+| `denied_place_of_native_of` | alguien niega: lugar anotado para: natural de |  |
+| `denied_place_of_vecino_of` | alguien niega: lugar anotado para: vecino de |  |
+| `denied_place_of_resides_in` | alguien niega: lugar anotado para: reside en |  |
+| `denied_place_of_was_in` | alguien niega: lugar anotado para: estuvo en |  |
+| `denied_place_of_occupation` | alguien niega: lugar anotado para: oficio |  |
+| `denied_place_of_marital_status` | alguien niega: lugar anotado para: estado civil |  |
+| `denied_place_of_group` | alguien niega: lugar anotado para: grupo |  |
+| `denied_place_of_called` | alguien niega: lugar anotado para: llamado |  |
+| `denied_place_of_charged_with` | alguien niega: lugar anotado para: acusado de |  |
+| `denied_place_of_language` | alguien niega: lugar anotado para: lengua |  |
+| `denied_place_of_appearance` | alguien niega: lugar anotado para: aspecto |  |
+| `denied_place_of_dress` | alguien niega: lugar anotado para: traje |  |
+| `denied_place_of_signature` | alguien niega: lugar anotado para: firma |  |
+| `denied_place_of_property` | alguien niega: lugar anotado para: bienes |  |
+| `denied_place_of_health` | alguien niega: lugar anotado para: salud |  |
+| `denied_place_of_sentence` | alguien niega: lugar anotado para: condena |  |
+| `denied_place_of_testimony` | alguien niega: lugar anotado para: declara |  |
+| `denied_place_of_custom` | alguien niega: lugar anotado para: costumbre |  |
+| `denied_place_of_condition` | alguien niega: lugar anotado para: situación |  |
+| `denied_place_of_sex` | alguien niega: lugar anotado para: sexo |  |
+| `denied_place_of_gender_reading` | alguien niega: lugar anotado para: lectura de género |  |
+| `denied_place_of_other` | alguien niega: lugar anotado para: otro |  |
+| `denied_place_of_size` | alguien niega: lugar anotado para: tamaño |  |
+| `denied_place_of_nature_is` | alguien niega: lugar anotado para: es de tipo |  |
+| `denied_place_of_occurred_on` | alguien niega: lugar anotado para: ocurrió en fecha |  |
+| `denied_place_of_occurred_at` | alguien niega: lugar anotado para: ocurrió en lugar |  |
+| `denied_place_of_reality_is` | alguien niega: lugar anotado para: realidad |  |
+| `denied_place_of_started_by` | alguien niega: lugar anotado para: iniciado por |  |
+| `denied_place_of_threatens` | alguien niega: lugar anotado para: amenaza con |  |
+| `denied_place_of_law_applied` | alguien niega: lugar anotado para: ley aplicada |  |
+| `denied_place_of_at_stake` | alguien niega: lugar anotado para: en juego |  |
+| `denied_place_of_proof` | alguien niega: lugar anotado para: prueba |  |
+| `denied_place_of_father_of` | alguien niega: lugar anotado para: padre de |  |
+| `denied_place_of_mother_of` | alguien niega: lugar anotado para: madre de |  |
+| `denied_place_of_spouse_of` | alguien niega: lugar anotado para: cónyuge de |  |
+| `denied_place_of_partner_of` | alguien niega: lugar anotado para: pareja de |  |
+| `denied_place_of_betrothed_to` | alguien niega: lugar anotado para: prometido de |  |
+| `denied_place_of_sibling_of` | alguien niega: lugar anotado para: hermano de |  |
+| `denied_place_of_relative_of` | alguien niega: lugar anotado para: pariente de |  |
+| `denied_place_of_godparent_of` | alguien niega: lugar anotado para: padrino de |  |
+| `denied_place_of_guardian_of` | alguien niega: lugar anotado para: tutor de |  |
+| `denied_place_of_master_of` | alguien niega: lugar anotado para: amo de |  |
+| `denied_place_of_employer_of` | alguien niega: lugar anotado para: patrón de |  |
+| `denied_place_of_teacher_of` | alguien niega: lugar anotado para: maestro de |  |
+| `denied_place_of_business_partner_of` | alguien niega: lugar anotado para: socio de |  |
+| `denied_place_of_travels_with` | alguien niega: lugar anotado para: viaja con |  |
+| `denied_place_of_lives_with` | alguien niega: lugar anotado para: convive con |  |
+| `denied_place_of_accuses` | alguien niega: lugar anotado para: acusa a |  |
+| `denied_place_of_tied_to` | alguien niega: lugar anotado para: vinculado a |  |
+| `denied_place_of_possibly_same` | alguien niega: lugar anotado para: quizá el mismo |  |
+| `denied_place_of_takes_part_in` | alguien niega: lugar anotado para: participa en |  |
+| `denied_place_of_member_of` | alguien niega: lugar anotado para: miembro de |  |
+| `denied_place_of_stays_in` | alguien niega: lugar anotado para: permanece en |  |
+| `denied_place_of_part_of` | alguien niega: lugar anotado para: parte de |  |
+| `denied_place_of_continues` | alguien niega: lugar anotado para: continúa |  |
+| `denied_place_of_cause_of` | alguien niega: lugar anotado para: causa de |  |
+| `denied_place_of_follows` | alguien niega: lugar anotado para: sigue a |  |
+| `denied_place_of_responds_to` | alguien niega: lugar anotado para: responde a |  |
+| `denied_place_of_carries_out` | alguien niega: lugar anotado para: ejecuta |  |
+| `denied_place_of_revokes` | alguien niega: lugar anotado para: revoca |  |
+| `denied_place_of_contradicts` | alguien niega: lugar anotado para: contradice |  |
+| `denied_place_of_cites` | alguien niega: lugar anotado para: cita |  |
+
+### codes stop_presence
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `stated` | dicho por la fuente |  |
+| `implied` | se deduce de participar |  |
+| `origin` | origen |  |
+| `legal` | domicilio legal |  |
+| `after_death` | después de morir |  |
+| `unknown` | no se sabe si estuvo |  |
+| `no` | no estuvo por esto |  |
+
+### codes step_how
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `recorded_journey` | viaje contado por la fuente |  |
+| `told_order` | orden contado |  |
+| `from_origin` | desde el origen |  |
+| `date_order` | unido por nosotros según las fechas |  |
+| `maybe_not_first` | quizá no fue la primera parada | From the birthplace to a stop that may not be the first: no line is drawn |
+| `order_unknown` | orden desconocido |  |
+
+### codes stop_order
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `start_of_life` | principio de la vida |  |
+| `date` | por la fecha |  |
+| `told_order` | orden contado |  |
+| `unknown` | sin orden |  |
+
+### codes name_basis
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `stated` | lo dice la lectura |  |
+| `found_in_passage` | la forma está en un texto copiado de ese documento |  |
+| `only_source` | único documento de esa ficha |  |
+| `not_recorded` | no consta | Nobody noted which paper writes it so |
+
+### codes concerns
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `marginalisation` | marginación | A group name, a measure against a group, or a charge for what people believed, were or how they lived (17 codes) stands behind the event. Worked out by the program, never entered |
+| `life` | vida | None of those is recorded. There may be another charge, such as theft or killing |
+
+### codes study
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `agotes` | agotes |  |
+| `xuetas` | chuetas |  |
+| `conversos_lepers` | conversos, cofradías y leproserías |  |
+| `moriscos` | moriscos |  |
+| `enslaved` | esclavitud |  |
+| `gitanos_quincalleros` | gitanos y quincalleros |  |
+| `quinquis` | quinquis y mercheros |  |
+| `vaqueiros` | vaqueiros de alzada |  |
+| `itinerants` | oficios itinerantes |  |
+| `work_and_lawsuits` | trabajo, conventos y pleitos | What was being read: papers of courts, convents and employers. It never says what a person was |
+| `inquisition` | Inquisición |  |
+| `medicine` | medicina y hospitales |  |
+| `wars` | guerras y bandolerismo |  |
+| `local_economy` | economía local |  |
+| `climate` | clima y desastres |  |
+| `indies` | Indias |  |
+| `outside_lineage` | marginalidades fuera del linaje |  |
+| `offices` | autoridades |  |
+| `several` | varios |  |
+
+### codes name_type
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `main` | principal |  |
+| `spelling` | grafía |  |
+| `alias` | alias |  |
+| `before_baptism` | antes del bautismo |  |
+| `nickname` | apodo |  |
+| `false_name` | nombre falso |  |
+| `married_name` | nombre de casada |  |
+
+### codes hypothesis_side
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `for` | a favor |  |
+| `against` | en contra |  |
+
+### codes decision_type
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `same_person` | misma persona | ids, probability 95 or more |
+| `not_same` | no es la misma | ids |
+| `same_event` | mismo evento | ids, probability 95 or more |
+| `not_same_event` | no es el mismo evento | ids |
+| `same_collective` | mismo colectivo | ids, probability 95 or more |
+| `not_same_collective` | no es el mismo colectivo | ids |
+| `refute` | refuta | targets: claims, events or collectives that were our error. Not for what somebody said and later denied: that is change_status, overruled |
+| `change_status` | cambia el estado | targets and status; by if something took its place |
+| `tie` | vínculo | subject, predicate, object, probability, arguments |
+| `text` | texto | person and the new text |
+| `reassign` | reasigna | targets (claims), from and to: moves claims after a joining is undone |
+| `withdraw` | retira | batch or targets: takes out something entered by mistake. The file stays |
+| `cancel` | anula | cancels: the decision that no longer holds |
+
+### codes group_axis
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `COM` | Comunidad o linaje señalado | Community or lineage marked out |
+| `REL` | Religión u origen religioso | Religion or religious origin |
+| `LEG` | Estatuto jurídico | Legal status |
+| `ORI` | Origen o color dicho | Origin or colour as stated |
+| `OCC` | Oficio | Occupation |
+| `MOV` | Movilidad | Mobility |
+| `HEA` | Enfermedad y cuerpo | Illness and body |
+| `GEN` | Sexualidad, matrimonio y nacimiento | Sexuality, marriage and birth |
+| `DIS` | Disidencia perseguida | Persecuted dissent |
+| `POV` | Pobreza | Poverty |
+
+### codes place_type
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `village` | pueblo |  |
+| `town` | villa |  |
+| `city` | ciudad |  |
+| `hamlet` | aldea |  |
+| `region` | región |  |
+| `district` | comarca |  |
+| `island` | isla |  |
+| `country` | país |  |
+| `neighbourhood` | barrio |  |
+| `other` | otro |  |
+| `port` | puerto |  |
+| `kingdom` | reino |  |
+| `province` | provincia |  |
+| `sea` | mar |  |
+| `building` | edificio |  |
+| `mountain` | monte |  |
+| `river` | río |  |
+
+### codes voice
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `period` | de la época | Somebody of the time says it, in the document itself |
+| `period_as_reported` | de la época, según otro | Somebody of the time says it, but we have it through a catalogue, an index or a study |
+| `modern` | moderna | A scholar or a cataloguer says it |
+| `ours` | nuestra | It is our own reading |
+| `not_recorded` | no consta | Nobody has noted who says it |
+
+### codes named_by
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `period` | de la época | Somebody of the time gives the name, in the papers of this event |
+| `period_as_reported` | de la época, según otro | The same, but we have it through a catalogue, an index or a study |
+| `in_the_passage` | en el pasaje copiado | A passage copied from the document of this event has the word. Nobody has noted who says it, nor of whom: read the passage |
+| `only_in_another_paper` | solo en otro papel | Somebody of the time calls one of them so, but not in the papers of this event |
+| `modern` | moderna | A scholar or a cataloguer gives it |
+| `not_recorded` | no consta | Nobody has noted who gives it |
+| `ours` | nuestra | Nobody recorded in this event gives it, and no passage copied from its document has the word: it is where we file it |
+
+### codes case_measure
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `offence` | cargo | What the person is charged with |
+| `denied_offence` | cargo negado | Somebody says that they did not do it |
+| `outcome` | final | How the case ended |
+| `denied_outcome` | final negado | Somebody says that it did not end so |
+| `penalty` | castigo | A punishment asked for, ordered or carried out: read detail |
+| `denied_penalty` | castigo negado | Somebody says that it did not happen |
+| `threatened_penalty` | castigo con que se amenaza | What a law or an order threatens: it fell on nobody |
+| `harm` | daño | What the person suffered |
+| `denied_harm` | daño negado | Somebody says that they did not suffer it |
+
+### codes event_size_state
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `one_figure` | una cifra | Everybody who gives a figure gives the same |
+| `range` | entre dos cifras | From the lowest to the highest that one speaker allows |
+| `rival_figures` | cifras rivales | The sources give different figures: show them all |
+| `words_only` | solo palabras | "Many", "some": no number |
+| `parts_only` | solo partes | There are figures for a part of them, not for the whole |
+| `size_of_a_group_in_it` | tamaño de un grupo que participó | The recorded size of a group that took part, not of the event |
+| `no_figure` | sin cifra anotada | Nobody has entered one. The text of the event may give a number |
+
+### codes office_basis
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `stated` | lo dice la fuente | The source says who decided |
+| `judge_in_the_case` | juez del caso | Whoever judged the event to which the sentence belongs |
+| `judge_of_the_case_we_matched` | juez del caso que emparejamos | The sentence names no event: we took the only case of that person in that document whose dates allow it |
+| `seat_only` | solo la sede | We know only the town of the court |
+
+### codes birth_basis
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `documented` | documentada | A source gives the date of birth |
+| `baptism` | por el bautismo | The date of the baptism: born then or a few days before |
+| `before_baptism` | antes del bautismo | Born some time before a baptism that was not that of a newborn child |
+| `computed` | calculada por la edad | Worked out from an age that somebody gives: one or several years wide |
+| `computed_ages_disagree` | calculada por edades que no concuerdan | Worked out from ages that do not agree with one another: read them |
+
+### codes text_state
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `as_transcribed` | tal como se transcribió | The whole passage |
+| `left_out_belongs_to_somebody_else` | es de otra edición | The words come from somebody else's edition: only the reference is here |
+
+### codes groups
+
+| Code | English | Spanish | What it means here | What it does not include |
+|---|---|---|---|---|
+| `COM.AGOTE` | Agotes, cagots | Agotes, cagotes | People set apart under the names agote, cagot, capot and similar on both sides of the western Pyrenees. | Not people with leprosy, and not carpenters as such. Using one code does not claim that all these names cover one population. Agote and Capot are also surnames. |
+| `COM.XUETA` | Chuetas, xuetes | Chuetas, xuetes | People of Mallorca set apart as belonging to the families of the Calle del Sagell, whether or not the source uses the word chueta. | Not a religion and not proof of judaizing. Not every converso of Mallorca. Never assigned from a surname alone. |
+| `COM.GITANO` | Gitanos | Gitanos | People whom a source calls gitano, egipciano or a related name, or who claim or reject it. | Not itinerants or quinquilleros in general. A denial is recorded as a denial. The name covers different legal situations across the centuries. |
+| `COM.MERCHERO` | Mercheros, quinquis | Mercheros, quinquis | People whom a source calls merchero or quinqui as the name of a group, or who use it of themselves. | Not everybody who sold or mended metalware (use OCC.QUINCALLERO), and not a claim that the group already existed. |
+| `COM.VAQUEIRO` | Vaqueiros de alzada | Vaqueiros de alzada | People of the mountains of Asturias whom a source calls vaqueiros, usually households that moved with their herds. | Not any cowherd: the source must use the word as the name of a people or set them apart from the villagers. |
+| `COM.PASIEGO` | Pasiegos | Pasiegos | People of the Pas valleys of Cantabria, called so by a source. | Not every pedlar or wet nurse from the north. |
+| `COM.MARAGATO` | Maragatos | Maragatos | People of the Maragatería, in León, called so by a source; many were carriers. | Not every carrier. |
+| `COM.BAD_BLOOD` | Lineage said to be stained | Linaje dicho manchado | People whose lineage a source calls stained, bad or not clean, without saying of what. | The words record an insult or a suspicion of others. They say nothing about real descent. If the source says of what, use that group. |
+| `COM.OTHER` | Another community set apart | Otra comunidad señalada | People whom a source sets apart as a community under a name that is not in this list. The word is in term. | Not a trade or a legal status. |
+| `REL.JEW` | Called Jews | Llamados judíos | People whom a source presents as living in Judaism. | Not converts or their descendants (REL.CONVERSO), nor somebody insulted as "judío" after baptism: there the stance and the speaker say that it is an insult. |
+| `REL.CONVERSO` | Conversos | Conversos | People whom a source presents as converts from Judaism or their descendants. | Not an accusation of judaizing and not a statement of belief. Converts from Islam are not included. |
+| `REL.JUDAIZER` | Called judaizers | Llamados judaizantes | People to whom a source gives the name judaizante, or hereje judaizante, as a name for the person. | Not the charge of judaizing: that is an offence, in charged_with or in the case. It does not say that the person kept Jewish practices. |
+| `REL.MUDEJAR` | Mudéjares | Mudéjares | Muslims living under Christian rule, so called by a source or a scholar. | Not baptised people (REL.MORISCO). |
+| `REL.MUSLIM` | Called Muslims | Llamados musulmanes | People whom a source presents as Muslim by religion: moro, mahometano, de seta de Mahoma. | In many papers moro names an origin or a colour, not a faith: the word is in term. |
+| `REL.MORISCO` | Moriscos | Moriscos | People whom a source calls morisco or presents as baptised Muslims or their descendants. | Not unbaptised Muslims, mudéjares or North Africans. It does not mean secret Islam, which is a separate charge. Catalogues sometimes use the word where the paper does not. |
+| `REL.SECRET_MUSLIM` | Called secret Muslims | Llamados moros encubiertos | People to whom a source gives a name that says that they lived as Muslims after baptism. | Not the charge itself, which is an offence (secret_islam), and not proof of belief. |
+| `REL.RENEGADE` | Called renegades | Llamados renegados | People whom a source calls renegado: said to have left Christianity for Islam, often after being captured. | It is the word of those who judged them. Whether they chose it is another claim. |
+| `REL.PROTESTANT` | Called Protestants | Llamados protestantes | People whom a source calls luterano, hugonote, calvinista or protestante. | Courts used luterano loosely. The charge alone is an offence (protestantism). |
+| `REL.PENANCED` | People sentenced by the Inquisition | Penitenciados por la Inquisición | People on whom the Inquisition imposed a penance or sentence. | Not people only accused, and not their descendants (REL.DESCENDANT_OF_PENANCED). It does not say for what offence. |
+| `REL.BEATA` | Beatas | Beatas | People whom a source calls beata: living a religious life in the world, with or without vows. | Not nuns. |
+| `REL.EMPAREDADA` | Emparedadas by vow | Emparedadas por voto | People walled in beside a church by their own vow. | Not people shut in by others: that is a harm or a stay. |
+| `REL.DESCENDANT_OF_PENANCED` | Descendants of penanced people | Descendientes de penitenciados | People whom a source points to as child or grandchild of somebody sentenced by the Inquisition. | It says nothing about their own faith. |
+| `LEG.ENSLAVED` | Enslaved people | Personas esclavizadas | People held as property under the law of their time, during the period the source shows it. | Not freed people (LEG.FREED), captives or galley convicts. It says nothing of colour, origin or faith, which are recorded apart. |
+| `LEG.FREED` | Freed people | Personas liberadas | People who had been enslaved and whom the source shows as free: horro, liberto, ahorrado. | Not somebody still claiming freedom. |
+| `LEG.CAPTIVE` | Captives | Cautivos | People taken in war or at sea and held for ransom, exchange or sale. | When the source shows them held as property, LEG.ENSLAVED; both can be true at different dates. |
+| `LEG.GALLEY_CONVICT` | Galley convicts and forced labourers | Galeotes y forzados | People shown serving a sentence at the oar, in mines, arsenals or presidios. | Not people only sentenced to it: that is a penalty. |
+| `LEG.BANISHED` | Banished people | Desterrados | People shown living under banishment. | Not people only sentenced to it: that is a penalty. |
+| `LEG.EXPELLED` | Expelled as part of a group | Expulsados como grupo | People made to leave because a measure reached the whole group. | Not an individual sentence. |
+| `LEG.FOUNDLING` | Foundlings | Expósitos | Children left to an institution or at a door, whom a source calls expósito or de la piedra, or records as such. | Expósito is also a surname: the surname alone proves nothing. If we deduce it, the speaker is researcher. |
+| `LEG.WARD` | People held in encomienda or as wards | Encomendados y tutelados | People placed by law under another: Indigenous people in encomienda, children given out to serve. | Not ordinary servants on contract. |
+| `LEG.PRISONER` | Prisoners | Presos | People held in custody at the time the source shows. | Not a lasting condition and not proof of guilt. Galley convicts, slaves and captives have their own codes. |
+| `LEG.FOREIGNER` | Treated as foreigners | Tratados como extranjeros | People whom a source treats as extranjero, or whose right to live or trade is questioned because they came from another kingdom. | Birth abroad alone is a native_of. Natives of the crown of Aragon could be foreigners in Castile. |
+| `LEG.NOT_VECINO` | Not recognised as vecinos | No reconocidos como vecinos | People denied, or without, the legal status of vecino where they live. | Not travellers in general. |
+| `ORI.NEGRO` | People called negro | Dichos negros | People whom a source calls negro. The literal word must appear. | Not a synonym of slave. Not a birthplace. Mulato, loro and berberisco are separate words with separate codes. |
+| `ORI.MULATO` | Called mulato | Llamados mulatos | People whom a source calls mulato or mulata. | The word of the source, not a description of ours. |
+| `ORI.LORO` | Called loro | Llamados loros | People whom a source calls loro or lora, a colour word used above all for enslaved people. | Its meaning changed with place and date; we do not translate it into an origin. |
+| `ORI.BERBERISCO` | Said to come from Barbary | Dichos de Berbería | People whom a source calls berberisco, or moro de Berbería, by origin. | Not a faith: that is REL.MUSLIM. Moro alone, without a place, does not enter here. |
+| `ORI.TURCO` | Called turco | Llamados turcos | People whom a source calls turco: subjects of the Ottoman sultan, or taken for such. | Courts and captors also used it for any Muslim from the sea. |
+| `ORI.INDIGENOUS` | Indigenous people of the Americas, the Philippines and the Pacific | Indígenas de América, Filipinas y el Pacífico | People whom a source calls indio, or by the name of an Indigenous people or office, such as cacique. The exact word is in term. | It gathers very different peoples because the papers did. Never count them as one people. |
+| `ORI.CANARIAN` | Indigenous Canarians | Indígenas canarios | People whom a source calls canario, guanche, gomero or similar, as native of the islands before the conquest or their children. | Not later settlers of the islands. |
+| `ORI.ARMENIAN` | Called Armenians | Llamados armenios | People whom a source calls armenio. | Some used the name to ask for alms or licences; the claim says who gives it. |
+| `ORI.GREEK` | Called Greeks | Llamados griegos | People whom a source calls griego or greciano. | Greciano also served for groups later called gitanos; one word does not prove the other. |
+| `ORI.OTHER` | Another origin or colour stated | Otro origen o color dicho | People marked by an origin or a colour that is not in this list. The word is in term. | It is a drawer, not a group: never count its people together. |
+| `OCC.QUINCALLERO` | Quinquilleros, quincalleros | Quinquilleros, quincalleros | People whom a source describes by the trade of selling or mending small metalware and trinkets, in a shop or on the road. | It is a trade, not a people. It does not mean merchero or quinqui, and does not imply gitano. Pedlars called only buhoneros have their own code. |
+| `OCC.COPPERSMITH` | Coppersmiths | Caldereros | People described by the trade of making or mending copper vessels. | Not a claim that they were itinerant or gitanos. |
+| `OCC.TINSMITH` | Tinsmiths | Hojalateros | People described by the trade of making or mending tinware. | Not a people, and not necessarily itinerant: many tinsmiths had a shop. Coppersmiths (OCC.COPPERSMITH) are separate. |
+| `OCC.PEDLAR` | Pedlars | Buhoneros | People described as selling small goods from place to place, under several words, such as buhonero or tendero ambulante. | Not a people, and not foreign by definition. The code gathers different trades, so the literal word must be read. |
+| `OCC.LIVESTOCK_DEALER` | Livestock dealers | Tratantes de ganado | People described as dealing in horses, mules or other animals. | Not herders. |
+| `OCC.EXECUTIONER` | Executioners | Verdugos | People who held the post of executioner or town crier with that duty. | Not everybody who carried out a sentence. |
+| `OCC.TANNER` | Tanners and related trades | Curtidores y afines | People described by the trades of tanning and dressing hides. | It does not say that the trade was despised there: that needs a source. |
+| `OCC.PLAYER` | Players, musicians, puppeteers | Cómicos, músicos, titiriteros | People described by the trade of acting, playing or showing in public. |  |
+| `OCC.SHEPHERD` | Shepherds | Pastores | People described by the trade of herding for others or their own flocks. | Vaqueiros have their own group. |
+| `OCC.DAY_LABOURER` | Day labourers | Jornaleros | People who lived from work paid by the day. |  |
+| `OCC.SERVANT` | Servants | Criados y criadas | People in domestic or personal service, free, for wage or keep. | Not enslaved people in a house. |
+| `OCC.LAUNDRESS` | Laundresses | Lavanderas | People described by the trade of washing clothes for others. |  |
+| `OCC.MIDWIFE` | Midwives | Comadres y parteras | People described as attending births: comadre, partera, madrina. |  |
+| `OCC.HEALER` | Healers without a title | Curanderos | People who cured without the title that the authorities asked for: curandero, ensalmador, algebrista. | Not licensed surgeons or physicians. The charge is an offence (unlicensed_practice, sorcery). |
+| `OCC.SALUDADOR` | Saludadores | Saludadores | People called saludador, said to cure rabies with breath or saliva, often paid by town councils. |  |
+| `OCC.SEX_SELLER` | Said to sell sex | De quienes se dice que venden sexo | People whom a source describes as selling sex, or calls ramera, pública, enamorada, mujer del partido. | Those words were also thrown as insults at women who did not: see who speaks and with what force. If somebody was made to do it, the harm is forced_prostitution. |
+| `OCC.HOSPITAL_KEEPER` | Hospital keepers | Hospitaleros | People in charge of the daily keep of a hospital for the poor or pilgrims. | Not its patrons. |
+| `OCC.SMITH` | Itinerant smiths | Herreros ambulantes | Smiths whom a source shows on the road or sets apart from the rest. | Not a settled village smith. |
+| `OCC.SOLDIER` | Common soldiers and sailors | Soldados y marineros rasos | People serving in arms or at sea without command. | Not officers. |
+| `MOV.ITINERANT` | Itinerant people | Itinerantes | People whose work or life a source places on the road. | Not a community, and not the legal charge of vagrancy (MOV.VAGRANT). A single journey is not enough. |
+| `MOV.VAGRANT` | Called vagrants | Llamados vagos | People to whom a source gives the name vago, vagamundo or malentretenido, a word with legal effects. | Not everybody who travelled (MOV.ITINERANT). The charge is an offence (vagrancy). |
+| `MOV.BEGGAR` | Beggars | Mendigos | People whom a source shows asking for alms as a way of living. | Not somebody who once received alms. |
+| `MOV.FUGITIVE` | Fugitives | Huidos | People on the run from an owner, a sentence, an army or a persecution. | The charge of escaping is an offence (escape). |
+| `HEA.LEPROSY` | Said to have leprosy | De quienes se dice que tienen lepra | People whom a source calls gafo, malato, leproso, or lazarino, or shows living in a leper house as sick. | It is not a diagnosis of ours: several skin diseases got the name, and the accused often denied it. |
+| `HEA.MADNESS` | Said to be mad | De quienes se dice que están locos | People whom a source calls loco, furioso, falto de juicio or similar, in court, hospital or family. | Not a diagnosis. In court it could save a life or take away a voice: read who says it and in which act (said_in). |
+| `HEA.DISABILITY` | Blind, mute, maimed people | Ciegos, mudos, mancos, tullidos | People whom a source describes by the lack or limit of a sense or a limb. |  |
+| `HEA.PLAGUE` | Isolated in an epidemic | Apartados en una epidemia | People shut in, removed or refused entry because of an epidemic, sick or not. |  |
+| `HEA.HOSPITALISED` | Poor patients in hospital | Pobres enfermos en hospital | People recorded as patients in a hospital for the poor. |  |
+| `HEA.BUBAS` | Said to have bubas | De quienes se dice que tienen bubas | People whom a source says to have bubas or mal francés. | Not a diagnosis of ours. |
+| `GEN.SODOMY` | Called sodomites | Llamados sodomitas | People to whom a source gives the name sodomita, puto or similar, as a name for the person. | Not the charge, which is an offence (sodomy), and never a modern sexual identity. |
+| `GEN.BIGAMY` | Called twice married | Llamados casados dos veces | People to whom a source gives the name bígamo or casado dos veces, both living. | Not the charge, which is an offence (bigamy). |
+| `GEN.CONCUBINAGE` | Called manceba or amancebado | Llamados mancebas o amancebados | People to whom a source gives the name manceba, amancebado, amiga, for living as a couple without marriage. | Not the charge, which is an offence (concubinage). The tie itself is partner_of. |
+| `GEN.ILLEGITIMATE` | Called illegitimate | Llamados ilegítimos | People whom a source calls bastardo, natural, espurio or similar, for the marriage of their parents. |  |
+| `DIS.SORCERY` | Called sorcerers or witches | Llamados hechiceros o brujos | People to whom a source gives the name hechicera, bruja, sorgina, encantador or similar, as a name for the person. | Not the charge, which is an offence (sorcery, witchcraft), and not people said to be bewitched (hechizados): those are the supposed victims. |
+| `DIS.PROPOSITIONS` | Known for forbidden words | Señalados por proposiciones | People whom a source names by the things against the faith that they are said to have said. | Not the charge, which is an offence (propositions). Seldom a name for a person: check before using it. |
+| `DIS.BLASPHEMY` | Called blasphemers | Llamados blasfemos | People to whom a source gives the name blasfemo or renegador. | Not the charge, which is an offence (blasphemy). |
+| `DIS.AGERMANADO` | Agermanados | Agermanados | People whom a source calls agermanado, or punishes as part of the Germanías of 1519 to 1523. |  |
+| `DIS.COMUNERO` | Comuneros | Comuneros | People whom a source calls comunero, or punishes as part of the Comunidades of 1520 and 1521. |  |
+| `DIS.BANDIT` | Called bandits | Llamados bandoleros | People to whom a source gives the name bandolero, bandido, salteador or similar. | In Catalonia, Valencia and Mallorca bandolero could mean a member of a noble faction. The charge is an offence (highway_robbery). |
+| `DIS.REBEL` | Called rebels | Llamados rebeldes | People to whom an authority gives the name rebelde, faccioso, insurgente or similar. | It is the word of the side that wrote the paper. The charge is an offence (rebellion). Rebelde can also mean absent from a trial. |
+| `POV.POOR` | Said to be poor | Dichos pobres | People whom a source calls pobre, or who are declared so by an authority. | Pobre was also a legal claim to avoid costs and a word of pity: see who says it and for what. We never deduce it. |
+| `POV.ORPHAN` | Orphans | Huérfanos | Children whom a source shows without one or both parents and in need of keep, guardianship or placement. |  |
+| `HEA.SIMPLE` | Said to be simple | Dichos simples | People whom a source calls simple, tonto or fatuo. | Not a diagnosis. People called loco or sin juicio have HEA.MADNESS. |
+| `DIS.ALUMBRADO` | Called alumbrado or iluso | Llamados alumbrados o ilusos | People whom a source calls alumbrado, iluso or feigned saint. | It does not say that visions were feigned. Not every beata. The charge alone is an offence, not a group. |
+| `REL.HERETIC` | Called heretic | Llamados herejes | People whom a source calls heretic without saying more. | It does not say what the person believed. If the source names a kind, use that code. |
+| `GEN.PROCURESS` | Called procuress or go-between | Llamadas alcahuetas o terceras | People whom a source calls alcahueta or tercera. | The charge alone is an offence, not a group. |
