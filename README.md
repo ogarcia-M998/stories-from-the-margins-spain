@@ -23,7 +23,7 @@ This repository contains the ongoing work of documenting people, families, event
    - Events (especially those that produce or reinforce marginality)  
    - Genealogical and probabilistic links  
    - Detailed primary-source references  
-   The schema is under active design and iteration.
+   See [docs/SCHEMA.md](docs/SCHEMA.md).
 
 3. **Methodology**  
    Systematic extraction from digitized primary sources (protocols, inquisitorial records, parish books, account books, etc.) using multi-agent AI workflows, followed by critical verification and structuring.
@@ -33,21 +33,39 @@ This repository contains the ongoing work of documenting people, families, event
    - Open, queryable dataset  
    - Clear documentation of uncertainty and source criticism
 
-### Repository structure (initial)
+### The database today: release 6.0.0
 
-- `/` (root)
-  - `README.md`
-  - `LICENSE`
-  - `docs/` → Theoretical framework, methodology, schema discussions
-  - `data/` → Structured data (JSON, CSV, future database exports)
-  - `sources/` → Notes on archival sources and transcriptions
-  - `scripts/` → Helper scripts (future)
+| | |
+|---|---|
+| People | 9,844 (8,890 with a name) |
+| Events | 4,521 |
+| Statements, each with its source | 62,850 |
+| Sources | 3,333 |
+| Passages copied from documents | 5,800 |
+| Sums of money | 2,127 |
+
+People appear with their full names, as the sources give them.
+
+**Read this before counting anything.**
+
+- It is what we have read, not a sample of the past. A rise in one decade may be a rise in our reading.
+- A group name is what somebody called somebody. It does not say what the person was, and a surname proves nothing.
+- Documents were read, entered and summarised by AI models under human direction. No person has checked most of it. The fields `verification`, `evidence`, `assumed` and `derived` say how far each row can be trusted.
+- Most statements have no transcription yet: 5,141 are tied to words copied from their document.
+- Summaries are in Spanish. The labels of the codes are in Spanish and English.
+- Coordinates come from an AI model and have not been checked.
+
+### Repository structure
+
+- `data/` → the database: one SQLite file, the same tables as JSON Lines, a graph, and a dictionary. Start with [data/README.md](data/README.md)
+- `docs/` → [how the database is built and why](docs/SCHEMA.md), and [every field and code](docs/data-dictionary.md)
+- [CONTRIBUTING.md](CONTRIBUTING.md) → how to correct or add something
 
 ### Status
-Early stage – theoretical foundation and database schema are under active development.
+The design has passed through five rounds of critical review. The data keeps growing and has known gaps.
 
 ### License
-MIT License (see LICENSE file).
+Code: MIT License (see LICENSE file). Data and texts written by this project: CC BY 4.0. Words copied from archives and books keep the terms of whoever holds them.
 
 ### Citation
-If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”.
+If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.0. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.
