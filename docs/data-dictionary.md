@@ -881,12 +881,12 @@ Layer: book-keeping. Each file of extraction, with who made it and when. Rows to
 
 ### meta
 
-Layer: book-keeping. About this build: release, licence, how to cite, and what these data cannot show. Rows today: 14.
+Layer: book-keeping. About this build: release, licence, how to cite, and what these data cannot show. Rows today: 13.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `key` 🔑 | text | yes | Key |  | 100% | licence_note |
-| `value` | text |  | Value |  | 100% | CC BY 4.0 |
+| `key` 🔑 | text | yes | Key |  | 100% | release |
+| `value` | text |  | Value |  | 100% | 6.0.1 |
 
 ## Views
 

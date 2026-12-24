@@ -33,7 +33,7 @@ This repository contains the ongoing work of documenting people, families, event
    - Open, queryable dataset  
    - Clear documentation of uncertainty and source criticism
 
-### The database today: release 6.0.0
+### The database today: release 6.0.1
 
 | | |
 |---|---|
@@ -65,7 +65,9 @@ People appear with their full names, as the sources give them.
 The design has passed through five rounds of critical review. The data keeps growing and has known gaps.
 
 ### License
-Code: MIT License (see LICENSE file). Data and texts written by this project: CC BY 4.0. Words copied from archives and books keep the terms of whoever holds them.
+[Creative Commons Attribution-NonCommercial 4.0 International](LICENSE) (CC BY-NC 4.0). You may share and adapt the data and texts of this project if you give credit, and **not for commercial purposes**. For commercial use, ask first by opening an issue.
+
+Words copied from archives and books keep the terms of whoever holds them.
 
 ### Citation
-If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.0. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.
+If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.1. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.
