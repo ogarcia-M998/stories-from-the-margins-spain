@@ -20,7 +20,7 @@ Somebody enters when a source applies to them a name that set people apart, char
 
 Connected people enter too: kin, owners, employers, partners, neighbours who testify, judges, clerks. Their `level` says why (`main`, `connected`, `background`).
 
-**What does not enter**: anything without a source; people who may be alive (born after 1910, or only mentioned after 1930 with no death recorded); living scholars as people of the history; novels and legends as if they were facts. A legend enters only as something that somebody said, with who and when.
+**What does not enter**: anything without a source; scholars who only wrote about the history, as people of it (they enter as authors of their sources); novels and legends as if they were facts. A legend enters only as something that somebody said, with who and when.
 
 ## 1. Define the job
 
