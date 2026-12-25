@@ -1,7 +1,7 @@
 # Captives and enslaved people in the chancery of Fernando II, 1481-1515
 
 - **Read by:** Claude (Opus 5.6), 25 December 2026, at the images of PARES. No other reader has checked the transcriptions.
-- **Documents:** eight, in eight registers of the Archivo de la Corona de Aragón (ACA), Cancillería. The links open each register; go then to the page.
+- **Documents:** nine, in nine registers of the Archivo de la Corona de Aragón (ACA), Cancillería. The links open each register; go then to the page.
 
 | Letter | Register | Pages of the digital copy | Link |
 |---|---|---|---|
@@ -13,14 +13,15 @@
 | L. Zaragoza, 4 January 1488 | 3621 | 87-89 | https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2561303 |
 | M. Barcelona, 20 August 1493 | 3610, f. 287r-v | 560-561 | https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2561772 |
 | N. Madrid, 30 January 1514 | 3628, f. 302r-v | 606-607 | https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2562569 |
+| V. Seville, 9 December 1508 | 3674, ff. 106r-107r | 234-236 | https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2566462 |
 
 Pages are counted as in the handwriting search of PARES. Words between «…» are those of the register. `[...]` marks what was not copied; abbreviations are opened in brackets.
 
 ## How they were found, and what was not read
 
 - They came from the handwriting search of PARES (https://pares.cultura.gob.es/pares-htr/) with the words «catiu», «catius» and «negres» at confidence 30, in the registers of Fernando II. Only part of the results was opened.
-- All eight are read whole. G is copied almost in full and the others in part.
-- These pages came up and were **not read**: reg. 3526 p. 244; 3565 pp. 297, 318-319; 3573 p. 124; 3595 p. 318; 3618 p. 289; 3620 p. 171; 3623 p. 241; 3628 p. 459; 3633 p. 122; 3643 p. 79; 3646 p. 16; 3649 p. 187; 3674 p. 233; 3902 pp. 46-47. The results for «catius» from register 3670 on were not looked at.
+- All nine are read whole. G is copied almost in full and the others in part.
+- These pages came up and were **not read**: reg. 3526 p. 244; 3565 pp. 297, 318-319; 3573 p. 124; 3595 p. 318; 3618 p. 289; 3620 p. 171; 3623 p. 241; 3628 p. 459; 3633 p. 122; 3643 p. 79; 3646 p. 16; 3649 p. 187; 3902 pp. 46-47. The results for «catius» from register 3670 on were not looked at.
 - M was in the database already (E-88e5655ec83f), without a date. It is now read whole, and its date and description are corrected.
 
 ## Doubts
@@ -33,6 +34,7 @@ Pages are counted as in the handwriting search of PARES. Words between «…» a
 - **J.** The story is told by the accused couple.
 - **K.** The clerk left blank the name of the captive who killed, and the first name of his owner.
 - **L.** The name of the man who acted for the wife of Andreu Vizcay begins «Anthoni vi» and is not read with confidence. He is not entered.
+- **V.** This letter follows another in the same register, and was read because it names Bernat Nicolau of Ibiza. The appointment is of 23 July 1508. The day of the king's confirmation, 9 December, is not read with confidence. The inquisitor is taken to be the «Guillem Casells» already in the database.
 - **M.** The kingdom is not named («aqueix Regne»). It may be Valencia; the earlier record says Catalonia. The place is left as it was. The leaf was given before as 277r and is read here as 287r.
 - «Catiu» in these letters is somebody held as property. The record says «enslaved», except for the three Moors of H, whose captivity was in dispute, and for Andreu Vizcay.
 
@@ -79,3 +81,9 @@ p. 561 «Expedita In ciuitate barch(ino)ne xx die mensis Augusti anno a nat(iuit
 ACA, Cancillería, reg. 3628, pages 606 (f. 302r)-607. Heading «Sadalla et aliorum agarenorum». Read whole, copied in part. In Catalan. To the governor of Menorca. The leaves are eaten in places.
 p. 606 «Per part de Sadalla y altres moros detenguts en captiuitat en aqueixa Illa hauem entes que essent Galcera(n) de parets de dita Illa ab vna sua fusta de rems en lo port de tudela terra de moros sots lo domini y senoria n(ost)ra vingueren ala dita fusta los dits moros tenint lo dit parets alçada la bandera de seguretat y praticare(n) ab ell y altres de dita fusta yls donaren vitualles y altres coses de que tenien necessitat y entrare(n) en la dita fusta y essent en aq(ue)lla lo dit perets los pres per catius y per be aq(ue)lls lo requirissen los dexas en sa libertat no sols per esser aq(ue)lls vassalls n(ost)res mas p(er) esser stats assegurats p(er) lo dit perets James aq(ue)ll ho volgue fer ans los ha portats en aqueixa Illa yls ha venuts com a catius»
 p. 607 «vos aço se diu haurieu rebudes fermances dels qui huy los posseheixen de restituir los tostemps q(ue)n seran req(ue)sts y perque los dits moros pretenen esser franchs han recorregut a n(ost)ra Ma(ies)t(at) [...] vos diem encarregam e mana(m) que conuocat lo dit Galceran de parets y los altres de quis diu esser los dits sclaus vos Informareu dela forma com son stats presos los dits moros y constant vos aq(ue)lls al temps que foren presos esser vassalls n(ost)res o esser presos ab bandera y paraula de seguretat p(er) lo dit Galceran perets segons se preten en tal cas los donareu libertat [...] que liberame(n)t puguen star aqui o tornar en sa terra [...] y segons en les causes de libertat en aqueixa Illa se sol p(ro)cehir per priuilegis de aq(ue)lla [...] de forma que los dits moros no reben algun greuge [...] Dat(um) en la vila de Madrit a xxx del mes de Janer any dela nat(iuitat) de n(ost)re Senor Mil D y quatorze».
+
+### V. Seville, 9(?) December 1508. Bernat Nicolau, son of Bernat Nicolau, bailiff of the Inquisition in Ibiza
+ACA, Cancillería, reg. 3674, pages 234-236 (ff. 106r-107r in ink). Heading «bernardi nicolai». Read whole, copied in part. In Latin; the appointment inside it is in Catalan.
+p. 234 «desijants per obligacio de n(ost)re offici prouehir en tot lo districte dela Inquisicio a nos comanada [...] q(ue) los hereges fugitius y arribats en aquestes Illes mallorca menorca y euiça ab diuersos nauillis no stapen ni passen a barb(ari)a [...] Instituym feu e crea(m) a vos mosse bernot fill de bernot nicholau loctinent de alguazir dela dita sancta Inquisicio en la Illa de yuiça»
+p. 235 «per tot quels hereges e robes de aq(ue)lls no passe(n) sens esser requests no mostrar deguda licencia dels R(euerends) Inquisidors. Dada en mallorcas en lo Castell del temple en lo qual lo dit sacre offici exerci(m) a xxiii de Juliol any mil D viii frater Gui(llelmus) Caselles». The king confirms it.
+p. 236 «Dat(um) In vrbe hispalis die viiii mensis decembris anno a nat(iuitat)e domini millesimo Quingentesimo octauo» «yo el Rey».

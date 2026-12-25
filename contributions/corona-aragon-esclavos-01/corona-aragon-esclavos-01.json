@@ -85,6 +85,16 @@
    "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2562569",
    "method": "image",
    "note": "Carta leída: primera orden sobre los tres moros de Tedelis, f. 302r-v (págs. 606-607 de la digitalización). La fecha es la de la carta."
+  },
+  "r3674": {
+   "shelfmark": "ACA, Cancillería, reg. 3674",
+   "type": "register",
+   "date": "1508..1509",
+   "pares_id": "2566462",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2566462",
+   "method": "image",
+   "note": "Confirmación leída: alguacil de la Inquisición en Ibiza, ff. 106r-107r (págs. 234-236 de la digitalización).",
+   "id": "F-9727026573eb"
   }
  },
  "persons": {
@@ -356,6 +366,18 @@
    "summary_es": "Hijo de Pere d’Anglesola. Llevó después de él la escribanía de la bailía general.",
    "spellings": [
     "Jaume de Anglesola"
+   ]
+  },
+  "nicp": {
+   "name": "Bernat Nicolau",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Padre del Bernat Nicolau que en 1508 fue nombrado teniente de alguacil de la Inquisición en Ibiza.",
+   "spellings": [
+    "bernot nicholau"
    ]
   }
  },
@@ -771,6 +793,30 @@
    ],
    "reading_confidence": 88,
    "interpretation_confidence": 88
+  },
+  "algu": {
+   "title_es": "Nombran a Bernat Nicolau alguacil de la Inquisición en Ibiza para que no pasen herejes huidos a Berbería",
+   "type": "MEASURE",
+   "date": "1508-07-23",
+   "description_es": "El inquisidor de Mallorca, fray Guillem Caselles, quiere impedir que los herejes huidos que llegan en barco a Mallorca, Menorca e Ibiza sigan hacia tierra de moros. Ni ellos ni sus ropas pueden pasar sin licencia de los inquisidores. Fernando II lo confirma en Sevilla en diciembre de 1508.",
+   "source": "r3674",
+   "reality": "established",
+   "level": "main",
+   "place": "Mallorca",
+   "place_role": "decided",
+   "place_affected": "Ibiza (Baleares)",
+   "page": "págs. 234-236",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Personas acusadas de herejía que huyen por las islas"
+    }
+   ],
+   "reading_confidence": 80,
+   "interpretation_confidence": 85
   }
  },
  "claims": [
@@ -1908,15 +1954,73 @@
   {
    "subject": "nic",
    "predicate": "possibly_same",
-   "source": "r3621",
+   "source": "r3674",
    "object": "P-2e2a54860417",
-   "probability": 45,
+   "probability": 10,
    "arguments": [
-    "Mismo nombre y la misma isla pequeña. Pero hay veinticuatro años entre 1488 y 1512, cuando el otro era alguacil de la Inquisición, y podrían ser padre e hijo."
+    "Mismo nombre y la misma isla. Pero en 1508 el alguacil era hijo de otro Bernat Nicolau, así que el dueño de Cassi, ya adulto hacia 1476, encaja mejor como el padre."
    ],
    "speaker": "researcher",
    "modality": "deduced",
    "basis": "inferred"
+  },
+  {
+   "subject": "nicp",
+   "predicate": "possibly_same",
+   "source": "r3674",
+   "object": "nic",
+   "probability": 65,
+   "arguments": [
+    "Mismo nombre, la misma isla pequeña y la generación que corresponde: el hijo ya tenía cargo en 1508. La carta no dice nada más del padre."
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "P-2e2a54860417",
+   "predicate": "takes_part_in",
+   "source": "r3674",
+   "object": "algu",
+   "value": "enforcer",
+   "page": "pág. 234",
+   "quote": "a vos mosse bernot fill de bernot nicholau"
+  },
+  {
+   "subject": "P-d1cba2283052",
+   "predicate": "takes_part_in",
+   "source": "r3674",
+   "object": "algu",
+   "value": "author",
+   "page": "pág. 235"
+  },
+  {
+   "subject": "P-f85550849c42",
+   "predicate": "takes_part_in",
+   "source": "r3674",
+   "object": "algu",
+   "value": "signatory",
+   "page": "pág. 236"
+  },
+  {
+   "subject": "nicp",
+   "predicate": "father_of",
+   "source": "r3674",
+   "object": "P-2e2a54860417",
+   "date": "1508-07-23",
+   "page": "pág. 234",
+   "quote": "fill de bernot nicholau",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-2e2a54860417",
+   "predicate": "occupation",
+   "source": "r3674",
+   "value": "teniente de alguacil de la Inquisición en Ibiza",
+   "term": "loctinent de alguazir",
+   "date": "1508-07-23",
+   "page": "pág. 234",
+   "speaker": "administration"
   },
   {
    "subject": "nic6",
@@ -2061,6 +2165,12 @@
   {
    "source": "r3628",
    "images_read": "606-607",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3674",
+   "images_read": "234-236",
    "reader": "ai_model",
    "read_on": "2026-12-25"
   }
