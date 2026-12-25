@@ -10,7 +10,7 @@
   python3 tools/find.py codes [list]                    the codes that may be written, and what they mean
   python3 tools/find.py gaps                            what is missing or half done
 The first time, it unpacks data/marginalia-public.sqlite.gz into .cache/."""
-import sys,os,gzip,shutil,sqlite3,re
+import json,sys,os,gzip,shutil,sqlite3,re
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE); sys.path.insert(0,HERE)
 from lib import norm,norm_shelfmark
 GZ=os.path.join(BASE,'data','marginalia-public.sqlite.gz'); _DB=None
@@ -69,6 +69,7 @@ def show(i):
     for h in H[:300]:
         what=' '.join(str(x) for x in(h['predicate'],f"-> {h['ol']} ({h['object']})" if h['object'] else None,h['value'],f"[{h['term']}]" if h['term'] else None,f"at {h['place_text']}" if h['place_text'] and h['place_text']!=h['value'] else None) if x)
         print(f"  {h['id']}  {h['date_text'] or '-'}  {h['sl'] or h['subject']}: {cut(what,230)}  | said by {h['speaker'] or 'the document'}, {h['modality'] or '-'}{', '+h['stance'] if h['stance'] not in(None,'affirms') else ''}{'' if h['standing'] else ', no longer stands: '+str(h['status'])}  | {h['source_id'] or 'our own'} {cut(h['shelfmark'] or h['title'],70)}, {h['page'] or 'no page'} ({h['method'] or '-'})")
+        if 'arguments' in h.keys() and h['arguments']: print('      for (+) and against (-)'+(f", probability {h['probability']:g}" if h['probability'] else '')+': '+' | '.join(json.loads(h['arguments'])))
     for x in q('SELECT id,text FROM passages WHERE source_id=?',i) if i[0]=='F' else []: print('  passage',x[0],cut(x[1],300))
     if i[0] in 'EHF' and cols('primary_sources'):
         k={'E':'event_id','H':'claim_id','F':'source_id'}[i[0]]
