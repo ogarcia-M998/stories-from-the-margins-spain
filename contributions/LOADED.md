@@ -52,3 +52,8 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [corona-aragon-mudejares-07](corona-aragon-mudejares-07/report.md) | 6.0.30 | nineteen letters of the chancery of Aragon on Muslims, converts and Jews, 1479-1533 (#65) |
 | [vaqueiros-lavio-06](vaqueiros-lavio-06/report.md) | 6.0.30 | the rest of the Lavio lawsuit: the sentence of 1765, the list of 1698 and the offices (#66) |
 | [pares-imagenes-04](pares-imagenes-04/report.md) | 6.0.30 | six papers read in their images: how each case ended |
+| [pares-imagenes-05](pares-imagenes-05/report.md) | 6.0.31 | Six documents read in their images in PARES: Simonico and Catalina, Lucía, Luisa Pizarro Pedraza, Juan de Orán, the pilgrims of Pancorbo and the questors of San Antón |
+| [corona-aragon-letras-08](corona-aragon-letras-08/report.md) | 6.0.31 | Sixteen letters of the chancery of Aragon, 1479-1514 |
+| [corona-aragon-letras-09](corona-aragon-letras-09/report.md) | 6.0.31 | Seventeen letters of the chancery of Aragon, 1459-1529: public women, enslaved people, the poor and Jewish physicians |
+| [vaqueiros-lindes-07](vaqueiros-lindes-07/report.md) | 6.0.31 | The lawsuit over the pastures of Las Lindes and El Dibumal, Cangas, 1826-1831 |
+| [vaqueiros-lindes-08](vaqueiros-lindes-08/report.md) | 6.0.31 | The summons of August 1831, house by house, in Las Lindes and El Dibumal |
