@@ -1,0 +1,4064 @@
+{
+ "schema": 3,
+ "batch": "inquisicion-toledo-relacion-01",
+ "study": "several",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "inquisicion-toledo-relacion-01/report.md"
+ ],
+ "sources": {
+  "rrel": {
+   "shelfmark": "Boletín de la Real Academia de la Historia, 11 (1887), ed. Fita, relación de los autos de Toledo, 289-311",
+   "type": "book",
+   "date": "1485-05-24..1538",
+   "url": "https://archive.org/details/boletndelarealac11madr",
+   "method": "ocr",
+   "note": "Relación anónima de un vecino de Toledo, contemporánea de los hechos, copiada y anotada a mediados del siglo XVI por el licenciado Sebastián de Horozco. El manuscrito es Biblioteca Nacional, Aa 105, ff. 85r-91v en la edición. Leída en el texto automático de la edición completa. No hemos visto el manuscrito."
+  },
+  "rlis": {
+   "shelfmark": "Boletín de la Real Academia de la Historia, 11 (1887), ed. Fita, lista de procesos de la Inquisición de Toledo, 311-321",
+   "type": "catalogue",
+   "date": "1480..1501",
+   "url": "https://archive.org/details/boletndelarealac11madr",
+   "method": "ocr",
+   "note": "Lista que Fita sacó del catálogo oficial del Archivo General Central de Alcalá de Henares, donde estaban los procesos en 1887. No hemos abierto ningún proceso."
+  }
+ },
+ "persons": {
+  "san": {
+   "name": "Sancho de Ciudad",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Vecino de Ciudad Real. Huyó con su familia de la Inquisición, y un viento contrario devolvió su barco a Valencia. Lo quemaron en Toledo, entre los primeros.",
+   "spellings": [
+    "sancho de cibdad"
+   ]
+  },
+  "mdi": {
+   "name": "María Díaz",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Mujer de Sancho de Ciudad, de Ciudad Real. Huyó con él por mar desde Valencia, los prendieron y la quemaron en Toledo."
+  },
+  "jci": {
+   "name": "Juan Ciudad",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Hijo de Sancho de Ciudad, de Ciudad Real. Huyó por mar con su familia, los prendieron y lo quemaron en Toledo."
+  },
+  "ite": {
+   "name": "Isabel Teba",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Mujer de Juan Ciudad, de Ciudad Real. Huyó por mar con su familia, los prendieron y la quemaron en Toledo."
+  },
+  "pgt": {
+   "name": "Pero González de Teba",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Natural de Villarreal, hoy Ciudad Real. Huyó por mar desde Valencia con su mujer, los prendieron y lo quemaron en Toledo.",
+   "spellings": [
+    "pero goncalez de teba"
+   ]
+  },
+  "pgm": {
+   "descriptor": "Mujer de Pero González de Teba, de Ciudad Real",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Huyó por mar desde Valencia con su marido. Los prendieron y la quemaron en Toledo. La relación no dice su nombre."
+  },
+  "lop": {
+   "name": "Lope Mauriço",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Calcetero de Toledo. El corregidor lo ahorcó en junio de 1485, acusado de una conjura de conversos. La lectura de su apellido es dudosa.",
+   "spellings": [
+    "lope [majurico"
+   ]
+  },
+  "bto": {
+   "descriptor": "Bachiller de la Torre",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Lo ahorcaron en Toledo en junio de 1485 como capitán de una conjura de conversos. La relación no dice su nombre."
+  },
+  "mse": {
+   "name": "Miguel de Sepúlveda",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Jubetero. Lo ahorcaron en Toledo en junio de 1485, acusado de una conjura de conversos. La lectura de su apellido es dudosa."
+  },
+  "hva": {
+   "descriptor": "Hilador de seda de Valencia",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Hilador de seda. Lo ahorcaron en Toledo en junio de 1485, acusado de una conjura de conversos. La nota que da su nombre está rota."
+  },
+  "jtr": {
+   "name": "Juan de la Trinidad",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Vecino de Toledo. Lo ahorcaron en junio de 1485 con una cruz de la Trinidad en la ropa, acusado de una conjura de conversos."
+  },
+  "jva": {
+   "name": "Juan de Valladolid",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Barbero. Lo ahorcaron en Toledo en junio de 1485, acusado de una conjura de conversos."
+  },
+  "vas": {
+   "name": "Vasco Ramírez de Ribera",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Arcediano de Talavera. Llegó en mayo de 1485 a Toledo como uno de sus dos primeros inquisidores."
+  },
+  "cos": {
+   "name": "Pero Díaz de la Costana",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Licenciado en teología, canónigo de Burgos. Desde mayo de 1485 fue inquisidor en Toledo, y en 1486 ya era deán de su catedral.",
+   "spellings": [
+    "pero díaz de la costana"
+   ]
+  },
+  "alf": {
+   "name": "Juan de Alfaro",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Hidalgo de Sevilla, alguacil de la Inquisición de Toledo en 1485.",
+   "spellings": [
+    "Juan de alfaro"
+   ]
+  },
+  "gma": {
+   "name": "Gómez Manrique",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Corregidor de Toledo en 1485. Ahorcó a seis conversos por una conjura que decía haber descubierto, y puso multas a los demás.",
+   "spellings": [
+    "gomez manrique"
+   ]
+  },
+  "cot": {
+   "name": "Alonso Cota",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Doctor, vecino de Toledo. La Inquisición lo quemó en la vega de Toledo el 16 de agosto de 1486.",
+   "spellings": [
+    "doctor alonso cota"
+   ]
+  },
+  "ago": {
+   "name": "Andrés González",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Cura de San Martín de Talavera. En agosto de 1486 la Inquisición le quitó las órdenes en Toledo y lo quemó."
+  },
+  "bac": {
+   "descriptor": "Capellán de la capilla de los Reyes de Toledo",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Bachiller en medicina, decía misa cada día en la capilla de los Reyes de Toledo. En agosto de 1486 la Inquisición le quitó las órdenes y lo quemó."
+  },
+  "can": {
+   "descriptor": "Canónigo de la catedral de Toledo",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "La Inquisición lo atormentó, le quitó las órdenes y lo quemó en mayo de 1487. La relación no dice su nombre."
+  },
+  "rio": {
+   "name": "Juan del Río",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Racionero de la catedral de Toledo. Se conserva su proceso de la Inquisición, de 1487 y 1488. Es probable que sea el racionero que quemaron el 27 de julio de 1488."
+  },
+  "gar": {
+   "name": "Fernando Garval",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Vecino de Toledo. La Inquisición lo quemó el 24 de mayo de 1490. En su casa apareció una cruz en un madero.",
+   "spellings": [
+    "fernando garval"
+   ]
+  },
+  "adn": {
+   "descriptor": "Mujer que murió en la ley de Moisés, Toledo, 1490",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "La quemaron en la plaza de Toledo en mayo de 1490. Decía en público que quería morir en la ley de Moisés, y murió diciendo «adonay». La relación no dice su nombre."
+  },
+  "lce": {
+   "name": "Lope",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Cerero. La Inquisición lo quemó en Toledo el 25 de julio de 1492."
+  },
+  "alv": {
+   "name": "Álvaro",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Tundidor. La Inquisición lo quemó en Toledo el 25 de julio de 1492.",
+   "spellings": [
+    "álbaro tundidor"
+   ]
+  },
+  "trl": {
+   "name": "Tristán",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Librero de Toledo. La Inquisición lo quemó el 30 de julio de 1494."
+  },
+  "ggo": {
+   "name": "Garci González",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Platero de Toledo. La Inquisición lo quemó el 30 de julio de 1494.",
+   "spellings": [
+    "garci goncález"
+   ]
+  },
+  "moz": {
+   "descriptor": "Moza de Herrera que hablaba con el Mesías",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Tenía unos quince años cuando la prendieron en Herrera. Decía que el Mesías le hablaba y la subía al cielo, y mucha gente iba a verla. Pidió misericordia y no la mataron.",
+   "life_story_es": "Vivía en Herrera, en el arzobispado de Toledo. Decía que el Mesías hablaba con ella y la subía al cielo. Contaba que allí había visto a los quemados, sentados en sillas de oro. Decía que el Mesías vendría pronto a llevar a los suyos a la tierra prometida. Los conversos de la zona iban a verla y le hacían regalos. La prendieron con unos quince años. Confesó que su padre y un tío suyo le habían aconsejado que dijera aquello por los regalos. Pidió misericordia y dijo que, si la hubieran criado en la fe cristiana, habría sido cristiana. No la mataron, porque no la habían reconciliado antes. En febrero de 1501 la Inquisición quemó en Toledo a más de cien hombres y mujeres de Herrera y de la Puebla de Alcocer. La relación culpa de esas muertes a la moza."
+  },
+  "mpa": {
+   "descriptor": "Padre de la moza de Herrera",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Su hija dijo que él le aconsejaba contar que el Mesías hablaba con ella. La relación no dice qué fue de él."
+  },
+  "mti": {
+   "descriptor": "Tío de la moza de Herrera",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Su sobrina dijo que él le aconsejaba contar que el Mesías hablaba con ella. La relación no dice qué fue de él."
+  },
+  "hor": {
+   "name": "Sebastián de Horozco",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Licenciado, vecino de Toledo. A mediados del siglo XVI copió la relación anónima de los autos de fe y le añadió lo que él mismo había visto.",
+   "spellings": [
+    "sebastián de Horozco"
+   ]
+  },
+  "yan": {
+   "name": "Juan Yáñez",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Licenciado, inquisidor de Toledo en 1538 y después obispo de Calahorra.",
+   "spellings": [
+    "Johán yáñez"
+   ]
+  },
+  "gir": {
+   "name": "Diego Girón de Loaysa",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Doctor, inquisidor de Toledo en 1538.",
+   "spellings": [
+    "diego girón de loaysa"
+   ]
+  }
+ },
+ "events": {
+  "lle": {
+   "title_es": "La Inquisición llega a Toledo y da cuarenta días para confesar",
+   "type": "PROSECUTION",
+   "date": "1485-05-24",
+   "description_es": "Vinieron dos inquisidores, un fiscal, un alguacil y dos notarios. Pasaron quince días sin que se presentara nadie.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 292-294",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Los conversos de Toledo"
+    },
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Los conversos de Toledo"
+    }
+   ],
+   "groups": [
+    "REL.CONVERSO"
+   ]
+  },
+  "cnj": {
+   "title_es": "Acusan a los conversos de Toledo de preparar una matanza el día del Corpus",
+   "type": "PROSECUTION",
+   "date": "1485-06-01~",
+   "description_es": "Lo cuenta un vecino que aplaude a la Inquisición. Según él, querían matar en la procesión a los inquisidores y a los cristianos, y alzarse con la ciudad. No se conoce ningún papel de aquella causa.",
+   "source": "rrel",
+   "reality": "alleged",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 292-294",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Los conversos de Toledo"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "groups": [
+    "REL.CONVERSO"
+   ]
+  },
+  "hor_": {
+   "title_es": "El corregidor de Toledo ahorca a seis hombres por una conjura de conversos",
+   "type": "PROSECUTION",
+   "date": "1485-06-01..1485-06-30",
+   "description_es": "Primero ahorcó a uno antes de que saliera la procesión, y después al bachiller de la Torre y a otros cuatro. Horozco preguntó años más tarde quiénes eran y apuntó cinco nombres.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 292-294",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los seis ahorcados"
+    }
+   ],
+   "groups": [
+    "REL.CONVERSO"
+   ],
+   "date_kind": "within"
+  },
+  "mul": {
+   "title_es": "El corregidor de Toledo pone multas a los conversos para la guerra de Granada",
+   "type": "MEASURE",
+   "date": "1485-06..1485-07",
+   "description_es": "Vio que si ajusticiaba a tanta gente la ciudad quedaría vacía. Cada uno pagó según lo que tenía.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 292-294",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los conversos de Toledo"
+    }
+   ],
+   "groups": [
+    "REL.CONVERSO"
+   ],
+   "date_kind": "within"
+  },
+  "rab": {
+   "title_es": "Los inquisidores obligan a los rabinos de Toledo a excomulgar al judío que calle",
+   "type": "RULE",
+   "date": "1485-07-04..1485-10-02",
+   "description_es": "Los amenazaron con perder la vida y los bienes. Los judíos fueron a declarar contra los conversos.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 292-294",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "demand_proof",
+     "basis": "text",
+     "target": "Los judíos de Toledo"
+    }
+   ],
+   "groups": [
+    "REL.JEW"
+   ],
+   "date_kind": "within"
+  },
+  "mar": {
+   "title_es": "Seis conversos de Ciudad Real huyen por mar desde Valencia y el viento los devuelve",
+   "type": "OWN_ACTION",
+   "date": "1485-05-24..1486-02-12",
+   "description_es": "Compraron una nave y navegaron cinco días. Los prendieron en el puerto y los llevaron a Toledo.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Valencia",
+   "place_role": "happened",
+   "page": "págs. 292-294",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "target": "Los seis huidos"
+    }
+   ],
+   "groups": [
+    "REL.CONVERSO",
+    "REL.PENANCED"
+   ],
+   "places_affected": [
+    {
+     "place": "Ciudad Real",
+     "confidence": 90,
+     "reason": "Los seis eran de Villarreal, hoy Ciudad Real"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "pri": {
+   "title_es": "La Inquisición quema en Toledo a los primeros, seis huidos de Ciudad Real",
+   "type": "PROSECUTION",
+   "date": "1485-06..1486-02-12",
+   "description_es": "La relación los pone entre la llegada de los inquisidores y el auto de febrero de 1486. No da el día.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 292-294",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los seis de Ciudad Real"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Ciudad Real",
+     "confidence": 90,
+     "reason": "Los seis eran de Villarreal, hoy Ciudad Real"
+    }
+   ],
+   "date_kind": "within",
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "f86": {
+   "title_es": "La Inquisición saca en procesión a setecientas cincuenta personas de siete parroquias de Toledo",
+   "type": "PROSECUTION",
+   "date": "1486-02-12",
+   "description_es": "Iban descalzos y con la cabeza descubierta, con mucho frío, ante gente venida de toda la comarca. Iban llorando y gritando. Les prohibieron para siempre los oficios públicos, la seda, los colores y las joyas.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 294-296",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los penitentes de Toledo"
+    },
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Los penitentes de Toledo"
+    },
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los penitentes de Toledo"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "p86": {
+   "title_es": "Los penitentes de Toledo se azotan en procesión seis días de Cuaresma",
+   "type": "PROSECUTION",
+   "date": "1486-02-17..1486-03-23",
+   "description_es": "Fueron cinco viernes y el Jueves Santo por la noche. Además pagaron la quinta parte de sus bienes para la guerra de Granada.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "pág. 296",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los penitentes de Toledo"
+    },
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los penitentes de Toledo"
+    }
+   ],
+   "date_kind": "within",
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "a86": {
+   "title_es": "La Inquisición saca en procesión a novecientas personas de seis parroquias de Toledo",
+   "type": "PROSECUTION",
+   "date": "1486-04-02",
+   "description_es": "Un notario leyó en público en qué había judaizado cada uno. Les prohibieron la seda, montar a caballo, los oficios públicos, arrendar y llevar armas.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 296-297",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los penitentes de Toledo"
+    },
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Los penitentes de Toledo"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "m86": {
+   "title_es": "Los penitentes de Toledo se azotan en procesión cinco viernes de primavera",
+   "type": "PROSECUTION",
+   "date": "1486-04-07..1486-05-05",
+   "description_es": "Les perdonaron el sexto viernes. Pagaron la quinta parte de sus bienes para la guerra de Granada.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 297-298",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los penitentes de Toledo"
+    },
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los penitentes de Toledo"
+    }
+   ],
+   "date_kind": "within",
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "ll1": {
+   "title_es": "La Inquisición de Toledo llama a los huidos y a los arcedianatos de Toledo, Madrid y Guadalajara",
+   "type": "RULE",
+   "date": "1486-05-15",
+   "description_es": "A los huidos les dieron noventa días. Entre ellos había tres frailes jerónimos y varios clérigos.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "pág. 298",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Los conversos del arzobispado"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Madrid",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    },
+    {
+     "place": "Guadalajara",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "j86": {
+   "title_es": "La Inquisición saca en procesión a setecientas cincuenta personas de cuatro parroquias de Toledo",
+   "type": "PROSECUTION",
+   "date": "1486-06-11",
+   "description_es": "Con ellos acabaron los reconciliados de la ciudad. Les mandaron pagar para la guerra de Granada según lo que tenían.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 298-299",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los penitentes de Toledo"
+    },
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Los penitentes de Toledo"
+    },
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los penitentes de Toledo"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "ll2": {
+   "title_es": "La Inquisición de Toledo llama a los arcedianatos de Alcaraz y Talavera",
+   "type": "RULE",
+   "date": "1486-06-18",
+   "description_es": "Dio cuarenta días al de Alcaraz y treinta al de Talavera. Así fue llamando a todo el arzobispado.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "pág. 299",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Los conversos del arzobispado"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Alcaraz (Albacete)",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    },
+    {
+     "place": "Talavera de la Reina (Toledo)",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "q86": {
+   "title_es": "La Inquisición quema en Toledo a veinticinco personas",
+   "type": "PROSECUTION",
+   "date": "1486-08-16",
+   "description_es": "Entre ellos estaban el doctor Alonso Cota, un regidor, un fiscal y un comendador de Santiago. Leer los procesos duró de las seis de la mañana a las doce.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 299-300",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los veinticinco quemados"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "c86": {
+   "title_es": "La Inquisición quita las órdenes a dos clérigos en Toledo y los quema",
+   "type": "PROSECUTION",
+   "date": "1486-08-17",
+   "description_es": "Los vistieron como para decir misa, y un obispo les fue quitando las ropas una a una.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 300-301",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los dos clérigos"
+    },
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los dos clérigos"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Talavera de la Reina (Toledo)",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "o86": {
+   "title_es": "La Inquisición de Toledo pide cuentas a los herederos de los difuntos condenados",
+   "type": "PROSECUTION",
+   "date": "1486-10-15",
+   "description_es": "Les dio veinte días para presentarse. Dijo que esos bienes eran del rey.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "pág. 301",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "dispossess",
+     "basis": "text",
+     "target": "Los herederos de los difuntos condenados"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "d86": {
+   "title_es": "La Inquisición saca en procesión en Toledo a novecientas personas de su arcedianato",
+   "type": "PROSECUTION",
+   "date": "1486-12-10",
+   "description_es": "Pasaron mucho frío de pie en la iglesia. Juraron no volver a judaizar y denunciar a quien lo hiciera.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 301-302",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los penitentes del arcedianato de Toledo"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "s86": {
+   "title_es": "La Inquisición manda a doscientos penitentes de Toledo llevar un sambenito durante un año",
+   "type": "PROSECUTION",
+   "date": "1486-12-11",
+   "description_es": "A los novecientos del arcedianato les mandaron además azotarse en procesión siete viernes, y después una vez al mes durante un año.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 302-303",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "mark",
+     "basis": "text",
+     "target": "Unos doscientos penitentes"
+    },
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los penitentes del arcedianato de Toledo"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "e87": {
+   "title_es": "La Inquisición saca en procesión en Toledo a setecientas personas del arcedianato de Alcaraz",
+   "type": "PROSECUTION",
+   "date": "1487-01-15",
+   "description_es": "Les dio la misma penitencia que a los del arcedianato de Toledo.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "pág. 303",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los penitentes de Alcaraz"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Alcaraz (Albacete)",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "z87": {
+   "title_es": "La Inquisición saca en procesión en Toledo a mil doscientas personas de Talavera, Madrid y Guadalajara",
+   "type": "PROSECUTION",
+   "date": "1487-03-10",
+   "description_es": "Es la mayor procesión de la relación. A algunos les mandaron llevar sambenito toda la vida.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "pág. 303",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los penitentes de los tres arcedianatos"
+    },
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "mark",
+     "basis": "text",
+     "target": "Algunos de ellos"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Talavera de la Reina (Toledo)",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    },
+    {
+     "place": "Madrid",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    },
+    {
+     "place": "Guadalajara",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "q87": {
+   "title_es": "La Inquisición quema en Toledo a veintitrés personas, entre ellas un canónigo",
+   "type": "PROSECUTION",
+   "date": "1487-05-07",
+   "description_es": "Lo habían pregonado ocho días antes y vino mucha gente de la comarca.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 303-304",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los veintitrés quemados"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "h87": {
+   "title_es": "La Inquisición quema en la plaza de Toledo los huesos de los difuntos y las estatuas de los huidos",
+   "type": "PROSECUTION",
+   "date": "1487-05-08",
+   "description_es": "Pusieron un sepulcro en el tablado y sacaron de él las estatuas, amortajadas como enterraban los judíos a sus muertos.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 304-305",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los difuntos y los huidos"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "q88": {
+   "title_es": "La Inquisición quema en Toledo a treinta y siete personas el día de Santiago",
+   "type": "PROSECUTION",
+   "date": "1488-07-25",
+   "description_es": "Eran veinte hombres y diecisiete mujeres. Los quemaron en la vega.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "pág. 305",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los treinta y siete quemados"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "h88": {
+   "title_es": "La Inquisición condena en Toledo a más de cien difuntos de la comarca y a sus descendientes",
+   "type": "PROSECUTION",
+   "date": "1488-07-26",
+   "description_es": "Mandó desenterrar y quemar sus huesos y les quitó los bienes. A sus hijos y nietos por línea masculina les prohibió los oficios, los caballos, las armas y la seda.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 305-306",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los difuntos condenados"
+    },
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "dispossess",
+     "basis": "text",
+     "target": "Sus herederos"
+    },
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Sus hijos y nietos"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Illescas (Toledo)",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    },
+    {
+     "place": "San Martín de Valdeiglesias (Madrid)",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    },
+    {
+     "place": "Escalona (Toledo)",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    },
+    {
+     "place": "Santa Olalla (Toledo)",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    },
+    {
+     "place": "Torrijos (Toledo)",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    },
+    {
+     "place": "Orgaz (Toledo)",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "c88": {
+   "title_es": "La Inquisición quema en Toledo a un racionero de la catedral y a dos frailes jerónimos",
+   "type": "PROSECUTION",
+   "date": "1488-07-27",
+   "description_es": "Antes les quitó las órdenes. Los frailes eran del monasterio de la Sisla, donde ya habían quemado a otros tres.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "pág. 306",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "El racionero y los dos frailes"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "q90": {
+   "title_es": "La Inquisición quema en Toledo a veintiuna personas y condena a once a cárcel perpetua",
+   "type": "PROSECUTION",
+   "date": "1490-05-24",
+   "description_es": "A todos los quemaron vivos menos a uno, que murió como cristiano y al que ahogaron antes.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "pág. 306",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los veintiún quemados"
+    },
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "target": "Los once condenados a cárcel"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "h90": {
+   "title_es": "La Inquisición condena en Toledo a más de cuatrocientos difuntos y quema libros y biblias",
+   "type": "PROSECUTION",
+   "date": "1490-05-25",
+   "description_es": "Quemaron en la plaza los huesos de muchos, sacados de iglesias y monasterios, y a una mujer que no renegó de la ley de Moisés.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 306-307",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los difuntos condenados"
+    },
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Quienes tenían esos libros"
+    },
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "La mujer quemada"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "q92": {
+   "title_es": "La Inquisición quema en Toledo a un cerero, a un tundidor y a otros",
+   "type": "PROSECUTION",
+   "date": "1492-07-25",
+   "description_es": "Condenó a otras personas a cárcel perpetua, y la relación no dice a cuántas.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "pág. 307",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los cinco quemados"
+    },
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "target": "Los condenados a cárcel"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "q94": {
+   "title_es": "La Inquisición quema en Toledo a dieciséis personas y condena a treinta a cárcel perpetua",
+   "type": "PROSECUTION",
+   "date": "1494-07-30",
+   "description_es": "Eran nueve hombres y siete mujeres, de Guadalajara y Alcalá, menos dos de Toledo.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "pág. 307",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los dieciséis quemados"
+    },
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "target": "Los treinta condenados a cárcel"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Guadalajara",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    },
+    {
+     "place": "Alcalá de Henares (Madrid)",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "mes": {
+   "title_es": "Conversos de Herrera van a ver a una moza que dice que el Mesías la sube al cielo",
+   "type": "OWN_ACTION",
+   "date": "..1501-02-22",
+   "description_es": "Fue antes del auto de febrero de 1501, y la relación no dice cuándo. Ella dijo que su padre y su tío le aconsejaron contarlo por los regalos.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Herrera del Duque (Badajoz)",
+   "place_role": "happened",
+   "page": "págs. 307-308",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "date_kind": "unknown",
+   "groups": [
+    "REL.CONVERSO",
+    "REL.PENANCED"
+   ],
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Los conversos de Herrera y su comarca"
+    }
+   ]
+  },
+  "h01": {
+   "title_es": "La Inquisición quema en Toledo a treinta y ocho hombres de Herrera y la Puebla de Alcocer",
+   "type": "PROSECUTION",
+   "date": "1501-02-22",
+   "description_es": "Ya los habían reconciliado antes. La relación los une a la moza de Herrera que hablaba con el Mesías.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 307-308",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los treinta y ocho quemados"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Herrera del Duque (Badajoz)",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    },
+    {
+     "place": "Puebla de Alcocer (Badajoz)",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "w01": {
+   "title_es": "La Inquisición quema en Toledo a sesenta y siete mujeres de Herrera y la Puebla de Alcocer",
+   "type": "PROSECUTION",
+   "date": "1501-02-23",
+   "description_es": "Fue al día siguiente que a los hombres. A algunas las ahogaron antes, porque murieron como cristianas.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "pág. 308",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Las sesenta y siete quemadas"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Herrera del Duque (Badajoz)",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    },
+    {
+     "place": "Puebla de Alcocer (Badajoz)",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "cor": {
+   "title_es": "Llega a Toledo la noticia de que en Córdoba han quemado a más de noventa vecinos de Chillón",
+   "type": "PROSECUTION",
+   "date": "1501-02",
+   "description_es": "La relación dice que también los había engañado la moza de Herrera. No da el día.",
+   "source": "rrel",
+   "reality": "alleged",
+   "level": "main",
+   "place": "Córdoba",
+   "place_role": "happened",
+   "page": "pág. 308",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los quemados de Chillón"
+    }
+   ],
+   "speaker": "rumour",
+   "places_affected": [
+    {
+     "place": "Chillón (Ciudad Real)",
+     "confidence": 95,
+     "reason": "La relación dice que eran de esa villa"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "p01": {
+   "title_es": "La Inquisición quema en Toledo a nueve personas y condena a ciento cuarenta y tres jóvenes a cárcel perpetua",
+   "type": "PROSECUTION",
+   "date": "1501-03-30",
+   "description_es": "Los condenados a cárcel tenían menos de treinta años, y entre ellos había niños. Les perdonaron la vida porque los habían engañado los viejos.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 308-309",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los nueve quemados"
+    },
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "target": "Los ciento cuarenta y tres jóvenes"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Puebla de Alcocer (Badajoz)",
+     "confidence": 90,
+     "reason": "El auto fue de vecinos de esos lugares"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "s38": {
+   "title_es": "La Inquisición de Toledo renueva los sambenitos y los cuelga en las parroquias de cada familia",
+   "type": "MEASURE",
+   "date": "1538",
+   "description_es": "Estaban en el claustro de la catedral y ya no se podían leer. Los volvieron a renovar en 1567.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 309-310",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "mark",
+     "basis": "text",
+     "target": "Los descendientes de los condenados"
+    }
+   ],
+   "groups": [
+    "REL.DESCENDANT_OF_PENANCED"
+   ]
+  },
+  "nom": {
+   "title_es": "Descendientes de conversos de Toledo cambian de apellido para que no los reconozcan",
+   "type": "OWN_ACTION",
+   "date": "1538..1580",
+   "description_es": "Horozco copia unos cuarenta apellidos que ya nadie llevaba en la ciudad.",
+   "source": "rrel",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "págs. 309-310",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "mark",
+     "basis": "text",
+     "target": "Los descendientes de los condenados"
+    }
+   ],
+   "groups": [
+    "REL.DESCENDANT_OF_PENANCED"
+   ],
+   "date_kind": "within"
+  }
+ },
+ "claims": [
+  {
+   "subject": "f86",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Unas setecientas cincuenta personas",
+   "quote": "setecientas y cinquenta personas",
+   "page": "págs. 294-296",
+   "measures": [
+    {
+     "aspect": "reconciled",
+     "amount": "750~ person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "a86",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Unas novecientas personas",
+   "quote": "fasta novecientas personas",
+   "page": "págs. 296-297",
+   "measures": [
+    {
+     "aspect": "reconciled",
+     "amount": "900~ person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "j86",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Unas setecientas cincuenta personas",
+   "quote": "setecientas ycinquenta personas",
+   "page": "págs. 298-299",
+   "measures": [
+    {
+     "aspect": "reconciled",
+     "amount": "750~ person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "q86",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Veinticinco personas",
+   "quote": "quemaron veinte y cinco personas",
+   "page": "págs. 299-300",
+   "measures": [
+    {
+     "aspect": "executed",
+     "amount": "25 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "c86",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Dos clérigos",
+   "quote": "sacaron á quemar dos clérigos",
+   "page": "págs. 300-301",
+   "measures": [
+    {
+     "aspect": "executed",
+     "amount": "2 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "d86",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Novecientas personas",
+   "quote": "nuevecientas",
+   "page": "págs. 301-302",
+   "measures": [
+    {
+     "aspect": "reconciled",
+     "amount": "900 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "s86",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Unos doscientos con sambenito",
+   "quote": "que serían fasta dozieníos hombres y mugeres",
+   "page": "págs. 302-303",
+   "measures": [
+    {
+     "aspect": "affected",
+     "amount": "200~ person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "e87",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Unas setecientas personas",
+   "quote": "setecientas *",
+   "page": "pág. 303",
+   "measures": [
+    {
+     "aspect": "reconciled",
+     "amount": "700~ person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "z87",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Unas mil doscientas personas",
+   "quote": "fasta mil y dozientas",
+   "page": "pág. 303",
+   "measures": [
+    {
+     "aspect": "reconciled",
+     "amount": "1200~ person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "q87",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Catorce hombres y nueve mujeres",
+   "quote": "sacaron á quemar veinte y tres personas",
+   "page": "págs. 303-304",
+   "measures": [
+    {
+     "aspect": "executed",
+     "amount": "23 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "q88",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Veinte hombres y diecisiete mujeres",
+   "quote": "sacaron á quemar veinte hombres y diez é siete mugeres",
+   "page": "pág. 305",
+   "measures": [
+    {
+     "aspect": "executed",
+     "amount": "37 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "h88",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Más de cien difuntos",
+   "quote": "fueron publicados por herejes mas de cien personas",
+   "page": "págs. 305-306",
+   "measures": [
+    {
+     "aspect": "convicted",
+     "amount": "100.. person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "c88",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Un racionero y dos frailes",
+   "quote": "sacaron á quemar un clérigo Racionero",
+   "page": "pág. 306",
+   "measures": [
+    {
+     "aspect": "executed",
+     "amount": "3 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "q90",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Dieciocho hombres y tres mujeres",
+   "quote": "quemar diez y ocho hombres y tres mugeres",
+   "page": "pág. 306",
+   "measures": [
+    {
+     "aspect": "executed",
+     "amount": "21 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "h90",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Cuatrocientos difuntos o más",
+   "quote": "quatro cientas",
+   "page": "págs. 306-307",
+   "measures": [
+    {
+     "aspect": "convicted",
+     "amount": "400.. person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "q92",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Cinco quemados",
+   "quote": "á lope cerero y á otros cuatro",
+   "page": "pág. 307",
+   "measures": [
+    {
+     "aspect": "executed",
+     "amount": "5 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "q94",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Nueve hombres y siete mujeres",
+   "quote": "sacaron á quemar nueve hombres y siete mugeres",
+   "page": "pág. 307",
+   "measures": [
+    {
+     "aspect": "executed",
+     "amount": "16 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "h01",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Treinta y ocho hombres",
+   "quote": "sacaron á quemar treynta y ocho hombres",
+   "page": "págs. 307-308",
+   "measures": [
+    {
+     "aspect": "executed",
+     "amount": "38 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "w01",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Sesenta y siete mujeres",
+   "quote": "sacaron á quemar sesenta y siete mugeres",
+   "page": "pág. 308",
+   "measures": [
+    {
+     "aspect": "executed",
+     "amount": "67 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "p01",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Seis hombres y tres mujeres",
+   "quote": "sacaron á quemar seis hombres y tres mugeres",
+   "page": "págs. 308-309",
+   "measures": [
+    {
+     "aspect": "executed",
+     "amount": "9 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "cor",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Noventa y tantas personas",
+   "quote": "noventa y tantas personas",
+   "page": "pág. 308",
+   "measures": [
+    {
+     "aspect": "executed",
+     "amount": "90.. person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "q90",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Cinco hombres y seis mujeres a cárcel perpetua",
+   "quote": "cárcel perpetua á cinco hombres y seis mugeres",
+   "page": "pág. 306",
+   "measures": [
+    {
+     "aspect": "imprisoned",
+     "amount": "11 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "q94",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Treinta personas a cárcel perpetua",
+   "quote": "cárcel perpetua otras treynta personas",
+   "page": "pág. 307",
+   "measures": [
+    {
+     "aspect": "imprisoned",
+     "amount": "30 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "p01",
+   "predicate": "size",
+   "source": "rrel",
+   "value": "Cincuenta y seis hombres y ochenta y siete mujeres a cárcel perpetua",
+   "quote": "hombres y ochenta y siete mugeres",
+   "page": "págs. 308-309",
+   "measures": [
+    {
+     "aspect": "imprisoned",
+     "amount": "143 person",
+     "origin": "calculated",
+     "formula": "56 hombres más 87 mujeres"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "hor_",
+   "predicate": "responds_to",
+   "source": "rrel",
+   "object": "cnj",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "mul",
+   "predicate": "follows",
+   "source": "rrel",
+   "object": "hor_",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "pri",
+   "predicate": "follows",
+   "source": "rrel",
+   "object": "mar",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "p86",
+   "predicate": "follows",
+   "source": "rrel",
+   "object": "f86",
+   "page": "pág. 296",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "m86",
+   "predicate": "follows",
+   "source": "rrel",
+   "object": "a86",
+   "page": "págs. 297-298",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "s86",
+   "predicate": "follows",
+   "source": "rrel",
+   "object": "d86",
+   "page": "págs. 302-303",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "w01",
+   "predicate": "follows",
+   "source": "rrel",
+   "object": "h01",
+   "page": "pág. 308",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "san",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "mar",
+   "value": "accused",
+   "page": "págs. 292-294",
+   "quote": "un sancho de cibdad, y su muger",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "san",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "pri",
+   "value": "convicted",
+   "page": "págs. 292-294",
+   "quote": "fueron los primeros que en esta cibdad fueron quemados",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "judaizar"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "quemados en Toledo"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "mdi",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "mar",
+   "value": "accused",
+   "page": "págs. 292-294",
+   "quote": "y su muger (4), y un hijo suyo y su muger",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "mdi",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "pri",
+   "value": "convicted",
+   "page": "págs. 292-294",
+   "quote": "fueron los primeros que en esta cibdad fueron quemados",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "judaizar"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "quemados en Toledo"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "jci",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "mar",
+   "value": "accused",
+   "page": "págs. 292-294",
+   "quote": "y un hijo suyo y su muger",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "jci",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "pri",
+   "value": "convicted",
+   "page": "págs. 292-294",
+   "quote": "fueron los primeros que en esta cibdad fueron quemados",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "judaizar"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "quemados en Toledo"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "ite",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "mar",
+   "value": "accused",
+   "page": "págs. 292-294",
+   "quote": "y un hijo suyo y su muger",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "ite",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "pri",
+   "value": "convicted",
+   "page": "págs. 292-294",
+   "quote": "fueron los primeros que en esta cibdad fueron quemados",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "judaizar"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "quemados en Toledo"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "pgt",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "mar",
+   "value": "accused",
+   "page": "págs. 292-294",
+   "quote": "pero goncalez de teba e su muger",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "pgt",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "pri",
+   "value": "convicted",
+   "page": "págs. 292-294",
+   "quote": "fueron los primeros que en esta cibdad fueron quemados",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "judaizar"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "quemados en Toledo"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "pgm",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "mar",
+   "value": "accused",
+   "page": "págs. 292-294",
+   "quote": "pero goncalez de teba e su muger",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "pgm",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "pri",
+   "value": "convicted",
+   "page": "págs. 292-294",
+   "quote": "fueron los primeros que en esta cibdad fueron quemados",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "judaizar"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "quemados en Toledo"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "bto",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "hor_",
+   "value": "convicted",
+   "page": "págs. 292-294",
+   "quote": "prendieron al bachiller de la torre",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "offences": [
+    {
+     "code": "rebellion",
+     "our_words": "una conjura para matar a los inquisidores y a los cristianos"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "ahorcado"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "lop",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "hor_",
+   "value": "convicted",
+   "page": "págs. 292-294",
+   "quote": "Que se llamava lope",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco",
+   "offences": [
+    {
+     "code": "rebellion",
+     "our_words": "una conjura para matar a los inquisidores y a los cristianos"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "ahorcado"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "mse",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "hor_",
+   "value": "convicted",
+   "page": "págs. 292-294",
+   "quote": "jubetero",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco",
+   "offences": [
+    {
+     "code": "rebellion",
+     "our_words": "una conjura para matar a los inquisidores y a los cristianos"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "ahorcado"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "hva",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "hor_",
+   "value": "convicted",
+   "page": "págs. 292-294",
+   "quote": "hilador de sela",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco",
+   "offences": [
+    {
+     "code": "rebellion",
+     "our_words": "una conjura para matar a los inquisidores y a los cristianos"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "ahorcado"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "jtr",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "hor_",
+   "value": "convicted",
+   "page": "págs. 292-294",
+   "quote": "la trinidad, que vivía en las casas",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco",
+   "offences": [
+    {
+     "code": "rebellion",
+     "our_words": "una conjura para matar a los inquisidores y a los cristianos"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "ahorcado"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "jva",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "hor_",
+   "value": "convicted",
+   "page": "págs. 292-294",
+   "quote": "juan de valladolid barbero",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco",
+   "offences": [
+    {
+     "code": "rebellion",
+     "our_words": "una conjura para matar a los inquisidores y a los cristianos"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "ahorcado"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "gma",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "hor_",
+   "value": "judge",
+   "page": "págs. 292-294",
+   "quote": "gomez manrique, que era corregidor",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "gma",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "mul",
+   "value": "author",
+   "page": "págs. 292-294",
+   "quote": "vido gómez manrique corregidor",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "vas",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "lle",
+   "value": "judge",
+   "page": "págs. 292-294",
+   "quote": "Ribera arcediano de talavera",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "cos",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "lle",
+   "value": "judge",
+   "page": "págs. 292-294",
+   "quote": "pero díaz de la costana",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "alf",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "lle",
+   "value": "enforcer",
+   "page": "págs. 292-294",
+   "quote": "alguazily executor Juan de alfaro",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "cos",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "ll1",
+   "value": "author",
+   "page": "pág. 298",
+   "quote": "licenciado Costana inquisidor",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "cot",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "q86",
+   "value": "convicted",
+   "page": "págs. 299-300",
+   "quote": "doctor alonso cota vezino de toledo",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "judaizar"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "lo quemaron"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "ago",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "c86",
+   "value": "convicted",
+   "page": "págs. 300-301",
+   "quote": "un cura de la iglesia de sant martín de talavera",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "judaizar"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "lo quemaron"
+    },
+    {
+     "kind": "other",
+     "state": "carried_out",
+     "our_words": "le quitaron las órdenes"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "bac",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "c86",
+   "value": "convicted",
+   "page": "págs. 300-301",
+   "quote": "capellán en la capilla de los Reyes",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "judaizar"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "lo quemaron"
+    },
+    {
+     "kind": "other",
+     "state": "carried_out",
+     "our_words": "le quitaron las órdenes"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "can",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "q87",
+   "value": "convicted",
+   "page": "págs. 303-304",
+   "quote": "un canónigo de toledo",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "judaizar"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "lo quemaron"
+    },
+    {
+     "kind": "other",
+     "state": "carried_out",
+     "our_words": "le quitaron las órdenes"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "can",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "q87",
+   "value": "victim",
+   "page": "págs. 303-304",
+   "quote": "confessó por el tormento",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "harms": [
+    {
+     "code": "torture",
+     "our_words": "tormento"
+    }
+   ]
+  },
+  {
+   "subject": "rio",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "c88",
+   "value": "convicted",
+   "page": "pág. 306",
+   "quote": "un clérigo Racionero de la sancta iglesia de toledo",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "interpretation_confidence": 80,
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "judaizar"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "lo quemaron"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "gar",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "q90",
+   "value": "convicted",
+   "page": "pág. 306",
+   "quote": "El uno des tos fue fernando garval",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "judaizar"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "lo quemaron"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "adn",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "h90",
+   "value": "convicted",
+   "page": "págs. 306-307",
+   "quote": "quemaron en la dicha placa una muger",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "judaizar"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "la quemaron"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "lce",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "q92",
+   "value": "convicted",
+   "page": "pág. 307",
+   "quote": "quemaron á lope cerero",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "judaizar"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "lo quemaron"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "alv",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "q92",
+   "value": "convicted",
+   "page": "pág. 307",
+   "quote": "fue quemado álbaro tundidor",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "judaizar"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "lo quemaron"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "trl",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "q94",
+   "value": "convicted",
+   "page": "pág. 307",
+   "quote": "librero, y otro platero",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "judaizar"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "lo quemaron"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "ggo",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "q94",
+   "value": "convicted",
+   "page": "pág. 307",
+   "quote": "otro platero que se llamava garci goncález",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "judaizar"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "our_words": "lo quemaron"
+    }
+   ],
+   "modality": "ruled"
+  },
+  {
+   "subject": "moz",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "mes",
+   "value": "author",
+   "page": "págs. 307-308",
+   "quote": "dezía que era profeta del mexias",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "moz",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "h01",
+   "value": "accused",
+   "page": "págs. 307-308",
+   "quote": "demandó misericordia",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "outcomes": [
+    {
+     "code": "no_known_end"
+    }
+   ]
+  },
+  {
+   "subject": "mpa",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "mes",
+   "value": "mentioned",
+   "page": "págs. 307-308",
+   "quote": "por consejo de su padre y de un tío suyo",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "mti",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "mes",
+   "value": "mentioned",
+   "page": "págs. 307-308",
+   "quote": "por consejo de su padre y de un tío suyo",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "yan",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "s38",
+   "value": "judge",
+   "page": "págs. 309-310",
+   "quote": "licenciado Johán yáñez",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco"
+  },
+  {
+   "subject": "gir",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "s38",
+   "value": "judge",
+   "page": "págs. 309-310",
+   "quote": "diego girón de loaysa",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco"
+  },
+  {
+   "subject": "hor",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "s38",
+   "value": "witness",
+   "page": "págs. 309-310",
+   "quote": "yo lo vi",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco"
+  },
+  {
+   "subject": "hor",
+   "predicate": "takes_part_in",
+   "source": "rrel",
+   "object": "nom",
+   "value": "witness",
+   "page": "págs. 309-310",
+   "quote": "no se hallará quien de aquellos nombres",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco"
+  },
+  {
+   "subject": "bto",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.CONVERSO",
+   "term": "algunos conversos que eran en la trayción",
+   "stance": "affirms",
+   "date": "1485-06",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "lop",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.CONVERSO",
+   "term": "algunos conversos que eran en la trayción",
+   "stance": "affirms",
+   "date": "1485-06",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "mse",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.CONVERSO",
+   "term": "algunos conversos que eran en la trayción",
+   "stance": "affirms",
+   "date": "1485-06",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "hva",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.CONVERSO",
+   "term": "algunos conversos que eran en la trayción",
+   "stance": "affirms",
+   "date": "1485-06",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "jtr",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.CONVERSO",
+   "term": "algunos conversos que eran en la trayción",
+   "stance": "affirms",
+   "date": "1485-06",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "jva",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.CONVERSO",
+   "term": "algunos conversos que eran en la trayción",
+   "stance": "affirms",
+   "date": "1485-06",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "san",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.PENANCED",
+   "term": "fueron quemados por herejes",
+   "stance": "affirms",
+   "date": "1486-02-12",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mdi",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.PENANCED",
+   "term": "fueron quemados por herejes",
+   "stance": "affirms",
+   "date": "1486-02-12",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jci",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.PENANCED",
+   "term": "fueron quemados por herejes",
+   "stance": "affirms",
+   "date": "1486-02-12",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ite",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.PENANCED",
+   "term": "fueron quemados por herejes",
+   "stance": "affirms",
+   "date": "1486-02-12",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "date_kind": "within"
+  },
+  {
+   "subject": "pgt",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.PENANCED",
+   "term": "fueron quemados por herejes",
+   "stance": "affirms",
+   "date": "1486-02-12",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "date_kind": "within"
+  },
+  {
+   "subject": "pgm",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.PENANCED",
+   "term": "fueron quemados por herejes",
+   "stance": "affirms",
+   "date": "1486-02-12",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "date_kind": "within"
+  },
+  {
+   "subject": "cot",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.PENANCED",
+   "term": "hereje condenado",
+   "stance": "affirms",
+   "date": "1486-08-16",
+   "page": "págs. 299-300",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "ago",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.PENANCED",
+   "term": "donde fueron quemados; y así acabaron",
+   "stance": "affirms",
+   "date": "1486-08-17",
+   "page": "págs. 300-301",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "bac",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.PENANCED",
+   "term": "donde fueron quemados; y así acabaron",
+   "stance": "affirms",
+   "date": "1486-08-17",
+   "page": "págs. 300-301",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "can",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.PENANCED",
+   "term": "fueron quemados ellos é sus heregías con ellos",
+   "stance": "affirms",
+   "date": "1487-05-07",
+   "page": "págs. 303-304",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "gar",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.PENANCED",
+   "term": "quemaron vivos",
+   "stance": "affirms",
+   "date": "1490-05-24",
+   "page": "pág. 306",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "adn",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.PENANCED",
+   "term": "muy famosa hereje",
+   "stance": "affirms",
+   "date": "1490-05-25",
+   "page": "págs. 306-307",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "lce",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.PENANCED",
+   "term": "á lope cerero",
+   "stance": "affirms",
+   "date": "1492-07-25",
+   "page": "pág. 307",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "alv",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.PENANCED",
+   "term": "fue quemado álbaro tundidor",
+   "stance": "affirms",
+   "date": "1492-07-25",
+   "page": "pág. 307",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "trl",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.PENANCED",
+   "term": "sacaron á quemar nueve hombres",
+   "stance": "affirms",
+   "date": "1494-07-30",
+   "page": "pág. 307",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "ggo",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.PENANCED",
+   "term": "sacaron á quemar nueve hombres",
+   "stance": "affirms",
+   "date": "1494-07-30",
+   "page": "pág. 307",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "rio",
+   "predicate": "group",
+   "source": "rrel",
+   "value": "REL.PENANCED",
+   "term": "fueron llevados á quemar á la vega",
+   "stance": "affirms",
+   "date": "1488-07-27",
+   "page": "pág. 306",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "interpretation_confidence": 80
+  },
+  {
+   "subject": "san",
+   "predicate": "resides_in",
+   "source": "rlis",
+   "value": "Ciudad Real",
+   "quote": "Sancho de Ciudad y María Díaz su mujer, vecinos de Ciudad-Real",
+   "date": "1484",
+   "page": "págs. 311-322",
+   "speaker": "cataloguer",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "mdi",
+   "predicate": "resides_in",
+   "source": "rlis",
+   "value": "Ciudad Real",
+   "quote": "Sancho de Ciudad y María Díaz su mujer, vecinos de Ciudad-Real",
+   "date": "1484",
+   "page": "págs. 311-322",
+   "speaker": "cataloguer",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "jci",
+   "predicate": "native_of",
+   "source": "rrel",
+   "value": "Ciudad Real",
+   "quote": "naturales de villarreal",
+   "date": "1485",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "ite",
+   "predicate": "native_of",
+   "source": "rrel",
+   "value": "Ciudad Real",
+   "quote": "naturales de villarreal",
+   "date": "1485",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "pgt",
+   "predicate": "native_of",
+   "source": "rrel",
+   "value": "Ciudad Real",
+   "quote": "naturales de villarreal",
+   "date": "1485",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "pgm",
+   "predicate": "native_of",
+   "source": "rrel",
+   "value": "Ciudad Real",
+   "quote": "naturales de villarreal",
+   "date": "1485",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "cot",
+   "predicate": "resides_in",
+   "source": "rrel",
+   "value": "Toledo",
+   "quote": "doctor alonso cota vezino de toledo",
+   "date": "1486-08-16",
+   "page": "págs. 299-300",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "jtr",
+   "predicate": "resides_in",
+   "source": "rrel",
+   "value": "Toledo",
+   "quote": "la trinidad, que vivía en las casas",
+   "date": "1485-06",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco"
+  },
+  {
+   "subject": "ago",
+   "predicate": "resides_in",
+   "source": "rrel",
+   "value": "Talavera de la Reina (Toledo)",
+   "quote": "cura de la iglesia de sant martín de talavera",
+   "date": "1486-08-17",
+   "page": "págs. 300-301",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "trl",
+   "predicate": "resides_in",
+   "source": "rrel",
+   "value": "Toledo",
+   "quote": "eceto dos que eran de toledo",
+   "date": "1494-07-30",
+   "page": "pág. 307",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "ggo",
+   "predicate": "resides_in",
+   "source": "rrel",
+   "value": "Toledo",
+   "quote": "eceto dos que eran de toledo",
+   "date": "1494-07-30",
+   "page": "pág. 307",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "moz",
+   "predicate": "resides_in",
+   "source": "rrel",
+   "value": "Herrera del Duque (Badajoz)",
+   "quote": "en la dicha villa de herrera fue tomada una moca",
+   "date": "1501-02-22",
+   "page": "págs. 307-308",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "alf",
+   "predicate": "native_of",
+   "source": "rrel",
+   "value": "Sevilla",
+   "quote": "natural de la cibdad de Sevilla",
+   "date": "1485-05",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "hor",
+   "predicate": "resides_in",
+   "source": "rrel",
+   "value": "Toledo",
+   "quote": "vezino de esta muy noble cibdad de toledo",
+   "date": "1550~",
+   "page": "págs. 291-292",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco"
+  },
+  {
+   "subject": "lop",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "calcetero",
+   "date": "1485-06",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco",
+   "term_unconfirmed": "cal[ce]tero"
+  },
+  {
+   "subject": "mse",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "jubetero",
+   "term": "jubetero",
+   "date": "1485-06",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco"
+  },
+  {
+   "subject": "hva",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "hilador de seda",
+   "term": "hilador de sela",
+   "date": "1485-06",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco"
+  },
+  {
+   "subject": "jva",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "barbero",
+   "term": "juan de valladolid barbero",
+   "date": "1485-06",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco"
+  },
+  {
+   "subject": "gma",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "corregidor de Toledo",
+   "term": "que era corregidor á la sazón",
+   "date": "1485-06",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "vas",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "arcediano de Talavera",
+   "term": "arcediano de talavera",
+   "date": "1485-05",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "vas",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "inquisidor de Toledo",
+   "term": "fueron administradores",
+   "date": "1485-05",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "cos",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "canónigo de Burgos",
+   "term": "canónigo en la iglesia de burgos",
+   "date": "1485-05",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "cos",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "inquisidor de Toledo",
+   "term": "licenciado Costana inquisidor",
+   "date": "1486-05-15",
+   "page": "pág. 298",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "cos",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "deán de Toledo",
+   "term": "era deán de toledo",
+   "date": "1486-05-15",
+   "page": "pág. 298",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "alf",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "alguacil de la Inquisición de Toledo",
+   "term": "alguazily executor",
+   "date": "1485-05",
+   "page": "págs. 292-294",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "ago",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "cura de San Martín de Talavera",
+   "term": "cura de la iglesia de sant martín de talavera",
+   "date": "1486-08-17",
+   "page": "págs. 300-301",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "bac",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "bachiller en medicina",
+   "term": "bachiller en medicina",
+   "date": "1486-08-17",
+   "page": "págs. 300-301",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "bac",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "capellán de la capilla de los Reyes de Toledo",
+   "term": "capellán en la capilla de los Reyes",
+   "date": "1486-08-17",
+   "page": "págs. 300-301",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "can",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "canónigo de la catedral de Toledo",
+   "term": "un canónigo de toledo",
+   "date": "1487-05-07",
+   "page": "págs. 303-304",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "rio",
+   "predicate": "occupation",
+   "source": "rlis",
+   "value": "racionero de la catedral de Toledo",
+   "term": "racionero de la santa Iglesia Catedral",
+   "date": "1487..1488",
+   "page": "págs. 311-322",
+   "speaker": "cataloguer",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "date_kind": "within"
+  },
+  {
+   "subject": "lce",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "cerero",
+   "term": "lope cerero",
+   "date": "1492-07-25",
+   "page": "pág. 307",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "alv",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "tundidor",
+   "term": "álbaro tundidor",
+   "date": "1492-07-25",
+   "page": "pág. 307",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "trl",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "librero",
+   "term": "librero",
+   "date": "1494-07-30",
+   "page": "pág. 307",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "ggo",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "platero",
+   "term": "otro platero",
+   "date": "1494-07-30",
+   "page": "pág. 307",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "hor",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "licenciado",
+   "term": "licenciado Sebastián de Horozco",
+   "date": "1550~",
+   "page": "págs. 291-292",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco"
+  },
+  {
+   "subject": "yan",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "inquisidor de Toledo",
+   "term": "siendo en esta cibdad inquisidor",
+   "date": "1538",
+   "page": "págs. 309-310",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco"
+  },
+  {
+   "subject": "gir",
+   "predicate": "occupation",
+   "source": "rrel",
+   "value": "inquisidor de Toledo",
+   "term": "el doctor diego girón de loaysa",
+   "date": "1538",
+   "page": "págs. 309-310",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco"
+  },
+  {
+   "subject": "san",
+   "predicate": "spouse_of",
+   "source": "rlis",
+   "object": "mdi",
+   "page": "págs. 311-322",
+   "quote": "Sancho de Ciudad y María Díaz su mujer",
+   "speaker": "cataloguer",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "san",
+   "predicate": "father_of",
+   "source": "rlis",
+   "object": "jci",
+   "page": "págs. 311-322",
+   "quote": "Juan Ciudad hijo de Sancho Ciudad",
+   "speaker": "cataloguer",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "jci",
+   "predicate": "spouse_of",
+   "source": "rlis",
+   "object": "ite",
+   "page": "págs. 311-322",
+   "quote": "Isabel Teba su mujer",
+   "speaker": "cataloguer",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "pgm",
+   "predicate": "spouse_of",
+   "source": "rrel",
+   "object": "pgt",
+   "page": "págs. 292-294",
+   "quote": "pero goncalez de teba e su muger",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "mpa",
+   "predicate": "father_of",
+   "source": "rrel",
+   "object": "moz",
+   "page": "págs. 307-308",
+   "quote": "su padre y su tío le aconsejavan",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "mti",
+   "predicate": "relative_of",
+   "source": "rrel",
+   "object": "moz",
+   "page": "págs. 307-308",
+   "quote": "su padre y su tío le aconsejavan",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "value": "tío"
+  },
+  {
+   "subject": "moz",
+   "predicate": "age",
+   "source": "rrel",
+   "value": "15~",
+   "quote": "de fasta quinze años",
+   "page": "pág. 307",
+   "date": "..1501-02-22",
+   "date_kind": "unknown",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "moz",
+   "predicate": "other",
+   "source": "rrel",
+   "value": "La relación culpa a la moza de que muchos perdieran la vida y los bienes",
+   "quote": "los quales perdieron la vida y haziendas",
+   "page": "págs. 307-308",
+   "date": "1501-02-22",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "moz",
+   "predicate": "other",
+   "source": "rrel",
+   "value": "Según la relación, decía que veía en el cielo a los quemados, sentados en sillas de oro",
+   "quote": "estavan asentados en sillas de oro",
+   "page": "págs. 307-308",
+   "date": "..1501-02-22",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "moz",
+   "predicate": "other",
+   "source": "rrel",
+   "value": "Según la relación, prometía que el Mesías los llevaría a la tierra prometida",
+   "quote": "á la tierra de promissión",
+   "page": "págs. 307-308",
+   "date": "..1501-02-22",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "moz",
+   "predicate": "testimony",
+   "source": "rrel",
+   "value": "Confesó que su padre y su tío le aconsejaban decirlo por los regalos",
+   "quote": "le davan dádivas",
+   "page": "págs. 307-308",
+   "date": "1501-02",
+   "speaker": "self",
+   "modality": "alleged",
+   "coercion": "prisoner"
+  },
+  {
+   "subject": "moz",
+   "predicate": "testimony",
+   "source": "rrel",
+   "value": "Dijo que habría sido cristiana si la hubieran criado en esa fe",
+   "quote": "cristiana fuera",
+   "page": "págs. 307-308",
+   "date": "1501-02",
+   "speaker": "self",
+   "modality": "alleged",
+   "coercion": "prisoner"
+  },
+  {
+   "subject": "adn",
+   "predicate": "other",
+   "source": "rrel",
+   "value": "Decía en público que quería morir en la ley de Moisés",
+   "quote": "en la ley de moysén quería morir",
+   "page": "págs. 306-307",
+   "date": "1490-05-25",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "adn",
+   "predicate": "other",
+   "source": "rrel",
+   "value": "Murió diciendo «adonay»",
+   "quote": "murió diziendo adonay",
+   "page": "págs. 306-307",
+   "date": "1490-05-25",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "can",
+   "predicate": "testimony",
+   "source": "rrel",
+   "value": "Dijo en el tormento que al celebrar cambiaba las palabras de la consagración por una burla",
+   "quote": "Sús, periquete",
+   "page": "págs. 303-304",
+   "date": "1487-05-07",
+   "speaker": "self",
+   "modality": "alleged",
+   "coercion": "torture"
+  },
+  {
+   "subject": "gar",
+   "predicate": "other",
+   "source": "rrel",
+   "value": "En su casa hallaron una cruz en un madero, que Horozco vio después en el sagrario de la catedral",
+   "quote": "una cruz en un madero",
+   "page": "pág. 306",
+   "date": "1490-05-24",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "jtr",
+   "predicate": "other",
+   "source": "rrel",
+   "value": "Lo ahorcaron con una lobita y en ella una cruz de la Trinidad",
+   "quote": "una cruz de la trinidad",
+   "page": "págs. 292-294",
+   "date": "1485-06",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco"
+  },
+  {
+   "subject": "f86",
+   "predicate": "other",
+   "source": "rrel",
+   "value": "El autor cree que lloraban más por la deshonra que por haber ofendido a Dios",
+   "quote": "más por la desonra que recebían",
+   "page": "págs. 294-296",
+   "date": "1486-02-12",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "d86",
+   "predicate": "other",
+   "source": "rrel",
+   "value": "El autor duda de que juraran la fe de corazón",
+   "quote": "non sé si lo dezían con todo coracón",
+   "page": "págs. 301-302",
+   "date": "1486-12-10",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "mul",
+   "predicate": "other",
+   "source": "rrel",
+   "value": "El autor cree que los conversos se reconciliaron por miedo al fuego y no por voluntad",
+   "quote": "por miedo de ser quemados",
+   "page": "págs. 292-294",
+   "date": "1485-07",
+   "speaker": "witness",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación"
+  },
+  {
+   "subject": "nom",
+   "predicate": "other",
+   "source": "rrel",
+   "value": "Horozco copia los apellidos de conversos que ya nadie llevaba en Toledo, entre ellos Golondrinos, Cotas y Cañamones",
+   "quote": "ya en esta cibdad no se hallará quien",
+   "page": "págs. 309-310",
+   "date": "1550~",
+   "speaker": "witness",
+   "speaker_id": "Sebastián de Horozco"
+  },
+  {
+   "subject": "ago",
+   "predicate": "other",
+   "source": "rlis",
+   "value": "El nombre sale de la lista de procesos: en 1486 hay uno contra Andrés González, cura de San Martín de Talavera. La relación habla del cura de esa iglesia sin nombrarlo",
+   "quote": "Andrés González, clérigo, cura de la iglesia de San Martín",
+   "page": "págs. 311-322",
+   "date": "1486",
+   "speaker": "researcher",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "rio",
+   "predicate": "other",
+   "source": "rlis",
+   "value": "La relación no nombra al racionero que quemaron en 1488. En la lista hay un proceso de 1487 y 1488 contra Juan del Río, racionero de la catedral",
+   "quote": "Juan del Río, de Toledo, racionero",
+   "page": "págs. 311-322",
+   "date": "1487..1488",
+   "speaker": "researcher",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "date_kind": "within",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "jtr",
+   "predicate": "other",
+   "source": "rlis",
+   "value": "En la lista hay un proceso de 1489 y 1490 contra Juan de Toledo, «el de la Trinidad», ya difunto. Puede ser él",
+   "quote": "Juan de Toledo, el de la Trinidad",
+   "page": "págs. 311-322",
+   "date": "1489..1490",
+   "speaker": "researcher",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "date_kind": "within",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "bto",
+   "predicate": "other",
+   "source": "rlis",
+   "value": "En la lista hay un proceso de 1489 contra Fernando de la Torre, ya difunto, «el que ahorcaron». Fita cree que es él",
+   "quote": "Fernando de la Torre, difunto, el que ahorcaron",
+   "page": "págs. 311-322",
+   "date": "1489",
+   "speaker": "researcher",
+   "speaker_id": "Vecino anónimo de Toledo, autor de la relación",
+   "modality": "deduced",
+   "basis": "inferred"
+  }
+ ],
+ "readings": [
+  {
+   "source": "rrel",
+   "images_read": "Páginas 289-311 de la edición, enteras, en texto automático",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "rlis",
+   "images_read": "Páginas 311-322 de la edición, enteras, en texto automático",
+   "images_not_read": "Ninguno de los procesos de la lista se ha abierto",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Procesos de la Inquisición de Toledo y Ciudad Real de 1480 a 1501: la lista de Fita, entera en el informe, para buscar cada uno en el Archivo Histórico Nacional",
+   "seen_in": "BRAH 11 (1887), pp. 311-321",
+   "date": "1480..1501",
+   "place": "Toledo",
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  {
+   "what": "Proceso de la moza de Herrera que hablaba con el Mesías, y los de Herrera y la Puebla de Alcocer",
+   "seen_in": "BRAH 11 (1887), pp. 307-308",
+   "date": "1500..1501",
+   "place": "Herrera del Duque (Badajoz)",
+   "groups": [
+    "REL.PENANCED"
+   ]
+  }
+ ]
+}

@@ -104,6 +104,8 @@ To protect anybody, the order also needed an office that received petitions, a r
 
 The Spanish sociologist Jesús Ibáñez helps with the same question. He looks at what a discourse does to whoever receives it, and not only at what it says (1979, p. 323). The brothers' words say that they fear being troubled. They also ask for a protection, and they get it. The order that answers them shows that the words had an effect. Where no reply, sentence or blow shows it, an effect is only our reading ([three examples](SAYING_AND_DOING.md)).
 
+**Done by saying it, or done later by somebody else?** Ibáñez takes a distinction from the philosopher J. L. Austin (1979, pp. 160-161 and note 59). A promise binds because it is said. Other effects need another person to act: whoever shouts for a forbidden cause may be punished, but the one who punishes is the one who completes that effect. In 1595 the court of Valladolid ordered Jorge de Soto to take up residence and keep it, or go to the galleys for six years (ARCHV, Registro de Ejecutorias, caja 1794,35) [R]. The order put him under that duty at once. Whether he stayed, or was ever sent, needs another paper. Mild words can also carry a grave act: Ibáñez recalls the clergy who handed a prisoner over "de palabra" (by word) to the secular arm, which did the violence (p. 155, note 42). So keep the formula, and name both the one who pronounced it and the one who carried it out.
+
 - *Ask.* Who says the word, to whom, and what for? Which earlier law or form is being repeated? Whose need did the measure answer?
 - *The risk here* is to see change where a scribe only repeats an old phrase from a book of model documents.
 
@@ -237,6 +239,8 @@ In 1696 the provincial assembly of Gipuzkoa ordered mayors to find and expel ago
 **Neighbours can do it by talking.** The sociologist Norbert Elias, with John Scotson, studied two neighbourhoods much alike in class. The older one, close-knit and holding the local posts, looked down on the newer. Gossip did the daily work, with no need of experts or the State, where Foucault would have us look. In Legorreta, though, an official order set the gossip to work.
 
 **An authority can do it, or undo it, with a paper.** A licence counts for more than a neighbour's word, because others already accept the authority behind it. The sociologist Pierre Bourdieu argued that people stop noticing how arbitrary such authority is, and that the title it grants becomes a thing of value. So ask what a certificate allowed, and what it cost.
+
+**Which name was chosen, when there were several?** One person can be a bricklayer, a gitano and a man from Ronda. Ibáñez observes that it is not the same to report a crime with one of those names or with another, and that the news of his time named "gitanos" or "negros" (blacks) but not "payos" (people who are not gitanos) or "blancos" (whites) (1979, p. 341, note 57). In our papers too, ask what else this person could have been called, and who goes without a name of this kind. The silence is recorded as a silence: it does not prove by itself that anybody was favoured or wiped out.
 
 **Was the difference known, or could it come out?** The sociologist Erving Goffman separated people whose mark everybody knows from people whose difference could still come out, and who must watch what they say. Much of our material concerns the second kind: a purity inquiry turns a possible secret into a public fact.
 
@@ -678,11 +682,13 @@ Ask the first group of every document, and the rest where the paper invites it.
 
 **The word and the reason given**
 - Who says it first, and to achieve what? Do they use it, quote it, deny it or only file it?
+- What other name could have been used for the same person, here or in another paper?
 - Is it a name, a *comparison*, a trade or an insult? Is the reason faith, descent, colour, birthplace, residence, trade, way of life, illness or conduct? Which reason does the authority answer?
 
 **The office and its form**
 - What did the office need to know, and what did the procedure cost?
 - What does this form ask of *everyone*, and which words go beyond it?
+- Is this sentence an answer? Then who put the question, and is the question written down?
 
 **Let in, or shut out**
 - What was granted, shared or left undisturbed?
@@ -697,6 +703,7 @@ Ask the first group of every document, and the rest where the paper invites it.
 - Would the same have happened to a man, or to a woman? Does the source say so?
 
 **Silence, and ourselves**
+- Did somebody keep silent or was somebody made to be silent, and does the paper say so? That is an event. A blank in our records is not.
 - Is something absent, unread, lost, or never noted in this kind of source?
 - How did we find this document, and which word did we search?
 - Which word in our record is ours?
@@ -774,6 +781,8 @@ The rules are grouped by subject. Their numbers are fixed, so that other files c
 - **11. Sample without group words.** From time to time, read everything in one box or register. It is the only real control on searches that find only what we name.
 - **13. Beware of vividness.** The best stories are the least typical, including ours.
 - **15. State who read.** Two AI readings of one page may agree because both make the same mistake.
+- **16. Data are made, not picked up.** Ibáñez objects to the word "recogida" (gathering): to observe is to intervene, and what comes out is a product of the observation. This also holds for data that already existed, since somebody asked for them first (1979, pp. 38-39). Our records are made twice, by the office that wrote and by us who search and read. *Example:* of the 1,113 quincallero events dated 1850 to 1909, 1,106 come from one source, the Gaceta de Madrid, which printed courts' wanted notices and which we searched for them (release 6.0.41). The rise shows where we looked and what was printed there. It does not show that there were more quincalleros, or more prosecutions. So say with every count what was searched, how much of it was read and what the form asked.
+- **17. Before counting, say who made the units.** Things can be counted only after somebody has decided what is the same and what is different (1979, p. 43). A chart by group counts names that somebody applied. Say who applied them, and what the count leaves out.
 
 **Names**
 
@@ -789,6 +798,10 @@ The rules are grouped by subject. Their numbers are fixed, so that other files c
 
 **Layer 2, arguments.** Interpretations that join many statements: that a category took shape, that two names cover one population, that several measures worked as one machinery. These are signed, versioned, have at least one rival and say what would change them. They are never written into the definition of a group or into someone's record.
 
+**A step between the two: the reasons that a document gives.** Since release 6.0.41 four tables keep them ([how](ARGUMENTS.md)). The word "argument" has two uses here, and they must not be confused. The *arguments* in those tables belong to layer 1: they are reasons that somebody gives in a paper, in their exact words. A *reading* of what such a reason does belongs to layer 2: it is signed, says what speaks against it and what would disprove it, and only a person can accept it.
+
+Ibáñez helps to see why both are needed. Each region of a text has its own logic, and it has to be followed from inside (1979, p. 343). But an analysis that stops there "disipa toda la fuerza" (lets all the force escape), and the situation has to be brought back (p. 344). In our terms: reasoning from the words is a necessary step, and what the words did to anybody needs a trace outside them.
+
 Foucault's vocabulary belongs almost entirely to layer 2. If we had a field called *biopolitics*, we would fill it with our theory and then find it there.
 
 ### 9.2 From theory to fields
@@ -798,6 +811,7 @@ Foucault's vocabulary belongs almost entirely to layer 2. If we had a field call
 | Nobody simply *is* marginal: someone says so | For each group label: who speaks (`speaker`, `speaker_id`), the exact word (`term`), their stance (`stance`), and the date. A person's list of groups is only an index of these facts |
 | Quoting a word is not adopting it | The stance: `reports` it from others, `affirms`, `denies`, `doubts`, or accepts the word but `disputes_grounds` |
 | People speak under pressure | Whether they were constrained (`coercion`), when the words were spoken (`date_said`), and from whom they had heard it (`heard_from`) |
+| Words do things | The reason in its exact words, who gives it, to whom, and what it answers (`arguments`, `argument_texts`, `argument_links`); whether it is said only for the sake of argument (`even_if`); and, apart, what it does (`argument_readings`), with a `level`: the document tells it, the words show it, or it cannot be told |
 | Ordered is not done | For claims, their standing (`modality`): on record, alleged, charged, asked, ruled, ordered or deduced. For events (`reality`): among others, established, alleged, ordered, attempted or disputed. |
 | Shut out *from what*, and *by whom*? | For each effect on a person (an "impact"): the area of life (`domain`), the means (`mechanism`), what was refused or granted (`target`), who did it (`agent`) and the reason given (`grounds`) |
 | How people lived, whether or not anybody labelled them | Sums owed, paid or held (`money`: wage, rent, loan, dowry, tax, alms and others), with the amount and unit as the source counts them; house, household, literacy and hunger (`claim_codes`) |
@@ -822,7 +836,7 @@ The figures are those of release 6.0.2, of December 2026.
 - *Impacts* have no field for their end. For now it goes in the quotation and the note. Who set a document in motion (`started_by`) and the reason for a journey (`why`) have a place, and it is still empty. The roles `petitioner` and `complainant` help in part with the first.
 - *The answer to a request* has a field (`response`, with the value `no_known_answer`), filled so far in 608 of 4,529 events.
 - *The ground of a label* (`grounds`) is still almost always empty: 180 of 7,619 group labels have one. So we cannot yet say on what grounds labels rest.
-- *What words do.* No field ties a word to what followed it, or says to whom it was said. The mark for a question put to somebody (`modality: asked`) exists and no claim uses it yet, and only 137 of 80,043 claims name the act in which something was said (`said_in`). A clerk can be named in an event, but not tied to the words. These figures are from release 6.0.38. A way of recording this is being tested.
+- *What words do.* On a claim, no field ties a word to what followed it, or says to whom it was said. The mark for a question put to somebody (`modality: asked`) exists and no claim uses it yet, and only 137 of 80,043 claims name the act in which something was said (`said_in`). A clerk can be named in an event, but not tied to the words. These figures are from release 6.0.38. Release 6.0.41 brought the argument tables, which do say to whom somebody speaks, who chose the words and what they answer. They cover only eight documents so far: 398 arguments and 15 readings, all of them accepted by the owner of the project. For everything else the gap remains: in that release 161 of 86,101 claims name the act, and none is marked as a question.
 - *The list of groups* on a person's record names no speaker. Read it as an index and not as an attribution. On events, `named_by` says whose word the name is.
 
 Every record also has a level (`level`: main, connected or background). That is our decision about scope, and there this database itself draws a line between the marginal and the rest.
@@ -834,6 +848,8 @@ The first hypotheses and searches have been entered by AI from the project's rep
 No single page shows who and what made people marginal, so we record the parts: practices, as events with a mechanism and an outcome; discourses, as literal words, stated grounds and chains of norms; institutions, as issuers of documents *(planned)*; and agents, when the source names them. How these worked together is an argument for layer 2 (§9.1).
 
 The first audit found a named speaker behind most labels given by neighbours, and behind almost none of those given by the Inquisition or by judges. This comes from how we extracted the data, and perhaps from the archive. It hides who used power.
+
+Ibáñez describes a danger that every compilation runs. Speaking of the sacred and legal texts of the Church, he says that compiling wipes out the fact that "alguien dijo algo" (somebody said something) at some moment and place, and makes it look like a necessary truth (1979, p. 194). A database is also a compilation. That is why a claim without its speaker, its date and its paper is incomplete here, and why a summary must not turn "a neighbour said" into "was".
 
 ### 9.5 Lessons from auditing the first load
 
@@ -881,7 +897,9 @@ These are the strongest objections we know.
 
 8. **Refusing to conclude is also a position.** Neutrality can favour whoever benefited from the silence. The project avoids conclusions about *origins and causes*, but it should not hesitate to state what a document shows: that a beggar was flogged by the Inquisition in 1569, or that three brothers were allowed to stay. And by labelling people more carefully we may only be perfecting the kind of register that marked them. Our one answer is to keep our labels visible and open to dispute.
 
-9. **It was drafted by AI systems from searches.** Such systems reproduce the best-known version of each author and flatten disagreement. They also tend to agree with whoever commissions the work. So far its critics were AI systems too. Hostile human readers are needed.
+9. **It was drafted by AI systems from searches.** Such systems reproduce the best-known version of each author and flatten disagreement. They also tend to agree with whoever commissions the work. So far its critics were AI systems too. Hostile human readers are needed. Ibáñez gives a further reason: for him no procedure of the kind a computer uses can produce the unity of a discourse. A person has to intuit it, and that intuition must then be tested (1979, p. 320). So here an AI proposes a reading and does not settle it.
+
+10. **To search for the truth about people may be to repeat the inquisitor.** Ibáñez ends his book of 1979 by saying that every pursuit of the good and the true is inquisitorial, and that the inquiry, the examination and the confession all belong to that strategy (pp. 360-361). We look for people whom offices looked for, with those offices' own papers, and we ask how sure each thing is. *We do not follow him to the end.* Without asking what is certain, a charge and a fact would look alike, and that would favour the accuser. But the objection sets limits: a person's record is not a verdict, a doubt stays written, and nobody is given a group to complete a table.
 
 ### How to change this document
 
