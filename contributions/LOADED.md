@@ -24,3 +24,4 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [corona-aragon-cautivos-04](corona-aragon-cautivos-04/report.md) | 6.0.14 | Captives and ransoms in the chancery registers of the Crown of Aragon, 1484-1558 |
 | [corona-aragon-teruel-1504-01](corona-aragon-teruel-1504-01/report.md) | 6.0.15 | The converted Muslims of Teruel and their agreement with the council, 1504 |
 | [corona-aragon-mudejares-01](corona-aragon-mudejares-01/report.md) | 6.0.16 | The Muslims of the Crown of Aragon and their converts, 1479-1513 |
+| [corona-aragon-mudejares-02](corona-aragon-mudejares-02/report.md) | 6.0.17 | The Muslim quarters of Valencia and Aragon, 1468-1517 |
