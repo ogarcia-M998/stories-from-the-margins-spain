@@ -1,0 +1,1579 @@
+{
+ "schema": 3,
+ "batch": "gitanos-mombeltran-1595-01",
+ "study": "gitanos_quincalleros",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-25",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-mombeltran-1595-01/report.md"
+ ],
+ "notes": "Lectura completa de un documento que ya estaba en la base con diez fragmentos.",
+ "sources": {
+  "ej": {
+   "id": "F-03c4a60fe5a4",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1794,35",
+   "type": "case_file",
+   "date": "1595-09-18",
+   "url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/6039424",
+   "pares_id": "6039424",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "busto": {
+   "name": "Martín de Busto",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Doctor, fiscal del rey en la Chancillería de Valladolid. En 1595 pide que se confirme la condena de Jorge de Soto. Cuando lo absuelven, no recurre.",
+   "spellings": [
+    "Martin de Busto"
+   ]
+  },
+  "alarcon": {
+   "name": "Diego Fernando de Alarcón",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Licenciado, uno de los alcaldes de la Chancillería de Valladolid que en 1595 absuelven de la instancia a Jorge de Soto.",
+   "spellings": [
+    "Diego Fernando de Alarcon"
+   ]
+  },
+  "egas": {
+   "name": "Egas Venegas Girón",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Licenciado, uno de los alcaldes de la Chancillería de Valladolid que en 1595 absuelven de la instancia a Jorge de Soto y dan la ejecutoria.",
+   "spellings": [
+    "Egas Venegas Xiron"
+   ]
+  },
+  "porto": {
+   "name": "Martín Fernández Portocarrero",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Licenciado. En 1595 firma con otros la ejecutoria que manda soltar a Jorge de Soto.",
+   "spellings": [
+    "Martin Fernandez Puerto Carrero"
+   ]
+  }
+ },
+ "events": {
+  "pide": {
+   "title_es": "Jorge de Soto pide vecindad en Los Mijares y lo prenden",
+   "type": "OWN_ACTION",
+   "date": "1595-05~",
+   "place": "Mombeltrán (Ávila)",
+   "place_role": "happened",
+   "places_affected": [
+    {
+     "place": "Mijares (Ávila)"
+    }
+   ],
+   "reality": "alleged",
+   "speaker": "lawyer",
+   "speaker_id": "P-17a6be85335c",
+   "level": "main",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "description_es": "Lo cuenta su procurador en la apelación. Llevaba seis días en Los Mijares, aldea de Mombeltrán, y fue a la villa a pedir que lo admitieran por vecino. Entonces lo prendieron.",
+   "source": "ej",
+   "page": "imgs. 22-23",
+   "method": "image",
+   "quote": "luego abia acudido a la dicha billa de Monbeltran a la justicia de la villa a pedir le diessen bezindad"
+  },
+  "carta": {
+   "title_es": "La Chancillería da la ejecutoria y manda soltar a Jorge de Soto",
+   "type": "PROSECUTION",
+   "date": "1595-09-18",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Mombeltrán (Ávila)"
+    }
+   ],
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "description_es": "Nadie recurrió la sentencia. El 15 de septiembre los alcaldes mandan darle la carta, y el 18 se despacha. Las justicias han de soltarlo y notificarle que tome vecindad. No consta si se cumplió.",
+   "source": "ej",
+   "page": "imgs. 31-37",
+   "method": "image",
+   "quote": "para el dicho efeto le areys soltar de la carzel e prision en que esta"
+  }
+ },
+ "claims": [
+  {
+   "subject": "P-e93c441792b2",
+   "predicate": "occupation",
+   "source": "ej",
+   "page": "img. 29",
+   "method": "image",
+   "quote": "el licenciado Garzia Ruyz de Rroxas, alcalde mayor de la villa de Monbeltran",
+   "reading_confidence": 92,
+   "value": "alcalde mayor de Mombeltrán",
+   "term": "alcalde mayor",
+   "date": "1595",
+   "modality": "recorded",
+   "speaker": "judge"
+  },
+  {
+   "subject": "E-3d7b6af09603",
+   "predicate": "started_by",
+   "source": "ej",
+   "page": "img. 5",
+   "method": "image",
+   "quote": "a su notizia abia benido que ziertos xitanos andaban bagando en la dicha villa contra el tenor de las prematicas nuestras",
+   "reading_confidence": 92,
+   "value": "officer",
+   "object": "P-e93c441792b2",
+   "modality": "recorded",
+   "speaker": "judge",
+   "speaker_id": "P-e93c441792b2",
+   "date": "1595-05-30"
+  },
+  {
+   "subject": "P-abfe6d951bb8",
+   "predicate": "occupation",
+   "source": "ej",
+   "page": "img. 14",
+   "method": "image",
+   "quote": "Juan Fernandez Clabixo, promutor fiscal por el ofizio de la justicia desta villa",
+   "reading_confidence": 92,
+   "value": "promotor fiscal nombrado en la causa",
+   "term": "promutor fiscal",
+   "date": "1595",
+   "modality": "recorded",
+   "speaker": "judge",
+   "speaker_id": "P-e93c441792b2"
+  },
+  {
+   "subject": "P-121dc5b099d3",
+   "predicate": "occupation",
+   "source": "ej",
+   "page": "img. 14",
+   "method": "image",
+   "quote": "Juan Gomez de Oropessa, su procurador e curador en su nonbre",
+   "reading_confidence": 92,
+   "value": "procurador y curador de los dos presos",
+   "term": "procurador e curador",
+   "date": "1595",
+   "modality": "recorded",
+   "speaker": "judge",
+   "speaker_id": "P-e93c441792b2",
+   "note": "El papel lo llama también curador, que solía darse a menores de edad. No dice por qué."
+  },
+  {
+   "subject": "busto",
+   "predicate": "occupation",
+   "source": "ej",
+   "page": "img. 29",
+   "method": "image",
+   "quote": "el doctor Martin de Busto, fiscal del rrey nuestro señor en esta su corte e chancilleria",
+   "reading_confidence": 92,
+   "value": "fiscal del rey en la Chancillería de Valladolid",
+   "term": "fiscal del rrey",
+   "date": "1595-09-05",
+   "modality": "recorded",
+   "speaker": "judge"
+  },
+  {
+   "subject": "busto",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "imgs. 25-29",
+   "method": "image",
+   "reading_confidence": 92,
+   "object": "E-726584594416",
+   "value": "complainant",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alarcon",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 30",
+   "method": "image",
+   "quote": "El licenciado don Diego Fernando de Alarcon",
+   "reading_confidence": 92,
+   "object": "E-726584594416",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-2711c824dbd8",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 30",
+   "method": "image",
+   "quote": "el licenciado Arebalo Sedeño",
+   "reading_confidence": 92,
+   "object": "E-726584594416",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "egas",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 30",
+   "method": "image",
+   "quote": "el licenciado don Egas",
+   "reading_confidence": 92,
+   "object": "E-726584594416",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-2711c824dbd8",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 37",
+   "method": "image",
+   "quote": "Arebalo Sedeño",
+   "reading_confidence": 92,
+   "object": "carta",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "egas",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 37",
+   "method": "image",
+   "quote": "el licenciado don Egas Venegas Xiron",
+   "reading_confidence": 92,
+   "object": "carta",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "porto",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 37",
+   "method": "image",
+   "quote": "el licenciado don Martin Fernandez Puerto Carrero",
+   "reading_confidence": 92,
+   "object": "carta",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-abdc26596805",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "imgs. 34-36",
+   "method": "image",
+   "quote": "le areys soltar de la carzel e prision en que esta",
+   "reading_confidence": 92,
+   "object": "carta",
+   "value": "beneficiary",
+   "modality": "ordered"
+  },
+  {
+   "subject": "carta",
+   "predicate": "follows",
+   "source": "ej",
+   "page": "imgs. 31-36",
+   "method": "image",
+   "reading_confidence": 92,
+   "object": "E-726584594416",
+   "modality": "recorded"
+  },
+  {
+   "subject": "carta",
+   "predicate": "part_of",
+   "source": "ej",
+   "page": "imgs. 2-37",
+   "method": "image",
+   "reading_confidence": 92,
+   "object": "E-3d7b6af09603",
+   "modality": "recorded"
+  },
+  {
+   "subject": "carta",
+   "predicate": "threatens",
+   "source": "ej",
+   "page": "img. 36",
+   "method": "image",
+   "quote": "so pena de la nuestra merced e de diez mill maravedis para la nuestra camara e fisco",
+   "reading_confidence": 92,
+   "modality": "ordered",
+   "speaker": "judge",
+   "penalties": [
+    {
+     "kind": "fine",
+     "amount": "10000 maravedi",
+     "state": "threatened",
+     "condition": "a la justicia que no cumpla la carta",
+     "words": "so pena de la nuestra merced e de diez mill maravedis para la nuestra camara e fisco"
+    }
+   ]
+  },
+  {
+   "subject": "P-abdc26596805",
+   "predicate": "group",
+   "source": "ej",
+   "page": "img. 6",
+   "method": "image",
+   "quote": "acusaba criminalmente a los Francisco Hernandez e Xorze de Soto, xitanos",
+   "reading_confidence": 92,
+   "date": "1595-05-30..1595-06-22",
+   "term": "xitanos",
+   "value": "COM.GITANO",
+   "modality": "alleged",
+   "speaker": "prosecutor",
+   "speaker_id": "P-abfe6d951bb8",
+   "stance": "affirms",
+   "said_in": "E-3d7b6af09603",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-5664656dff7e",
+   "predicate": "group",
+   "source": "ej",
+   "page": "img. 6",
+   "method": "image",
+   "quote": "acusaba criminalmente a los Francisco Hernandez e Xorze de Soto, xitanos",
+   "reading_confidence": 92,
+   "date": "1595-05-30..1595-06-22",
+   "term": "xitanos",
+   "value": "COM.GITANO",
+   "modality": "alleged",
+   "speaker": "prosecutor",
+   "speaker_id": "P-abfe6d951bb8",
+   "stance": "affirms",
+   "said_in": "E-3d7b6af09603",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-abdc26596805",
+   "predicate": "group",
+   "source": "ej",
+   "page": "img. 26",
+   "method": "image",
+   "quote": "siendo el susodicho xitano andaba bagando sin se abezindar conforme",
+   "reading_confidence": 92,
+   "date": "1595-07..1595-09",
+   "term": "xitano",
+   "value": "COM.GITANO",
+   "modality": "alleged",
+   "speaker": "prosecutor",
+   "speaker_id": "busto",
+   "stance": "affirms",
+   "said_in": "E-726584594416",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-abdc26596805",
+   "predicate": "group",
+   "source": "ej",
+   "page": "img. 29",
+   "method": "image",
+   "quote": "Jorze de Soto, xitano, presso en Monbeltran, rreo acussado",
+   "reading_confidence": 92,
+   "date": "1595-09-05",
+   "term": "xitano",
+   "value": "COM.GITANO",
+   "modality": "recorded",
+   "stance": "affirms",
+   "speaker": "judge",
+   "said_in": "E-726584594416",
+   "note": "Lo escribe el encabezamiento de la sentencia que lo suelta. La sala no decide si lo es."
+  },
+  {
+   "subject": "P-abdc26596805",
+   "predicate": "group",
+   "source": "ej",
+   "page": "img. 33",
+   "method": "image",
+   "quote": "lo pedido por parte de Jorze de Soto, xitano, presso en Monbeltran",
+   "reading_confidence": 92,
+   "date": "1595-09-15",
+   "term": "xitano",
+   "value": "COM.GITANO",
+   "modality": "recorded",
+   "stance": "affirms",
+   "speaker": "judge",
+   "said_in": "carta",
+   "note": "Auto de los alcaldes del crimen, 15 de septiembre de 1595."
+  },
+  {
+   "subject": "P-5664656dff7e",
+   "predicate": "occupation",
+   "source": "ej",
+   "page": "img. 11",
+   "method": "image",
+   "quote": "eran ofiziales de herreros e trabaxadores",
+   "reading_confidence": 92,
+   "value": "oficial de herrero o trabajador",
+   "term": "ofiziales de herreros e trabaxadores",
+   "on_behalf_of": "P-5664656dff7e",
+   "date": "1595-05-30..1595-06-22",
+   "speaker": "lawyer",
+   "speaker_id": "P-121dc5b099d3",
+   "modality": "alleged",
+   "said_in": "E-3d7b6af09603",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-5664656dff7e",
+   "predicate": "group",
+   "source": "ej",
+   "page": "img. 11",
+   "method": "image",
+   "quote": "e porque sus partes no eran bagamundos",
+   "reading_confidence": 92,
+   "value": "MOV.VAGRANT",
+   "term": "bagamundos",
+   "stance": "denies",
+   "contrast": "ofiziales de herreros e trabaxadores",
+   "on_behalf_of": "P-5664656dff7e",
+   "date": "1595-05-30..1595-06-22",
+   "speaker": "lawyer",
+   "speaker_id": "P-121dc5b099d3",
+   "modality": "alleged",
+   "said_in": "E-3d7b6af09603",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-5664656dff7e",
+   "predicate": "native_of",
+   "source": "ej",
+   "page": "img. 11",
+   "method": "image",
+   "quote": "castellano español, nazido en estos reynos de España",
+   "reading_confidence": 92,
+   "value": "España",
+   "on_behalf_of": "P-5664656dff7e",
+   "date": "1595-05-30..1595-06-22",
+   "speaker": "lawyer",
+   "speaker_id": "P-121dc5b099d3",
+   "modality": "alleged",
+   "said_in": "E-3d7b6af09603",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-5664656dff7e",
+   "predicate": "testimony",
+   "source": "ej",
+   "page": "imgs. 11-12",
+   "method": "image",
+   "quote": "en caso negado que fuera xitano, no por esso abia de ser",
+   "reading_confidence": 92,
+   "value": "aunque fuera gitano, no por eso habría que castigarlo si no había cometido delito",
+   "on_behalf_of": "P-5664656dff7e",
+   "date": "1595-05-30..1595-06-22",
+   "speaker": "lawyer",
+   "speaker_id": "P-121dc5b099d3",
+   "modality": "alleged",
+   "said_in": "E-3d7b6af09603",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-abdc26596805",
+   "predicate": "testimony",
+   "source": "ej",
+   "page": "img. 12",
+   "method": "image",
+   "quote": "e porque es permitido, e era, a qualquiera persona el andar por el rreyno procurando de trabaxar e ganar de comer",
+   "reading_confidence": 92,
+   "value": "a cualquiera le está permitido andar por el reino buscando trabajo",
+   "on_behalf_of": "P-abdc26596805",
+   "date": "1595-05-30..1595-06-22",
+   "speaker": "lawyer",
+   "speaker_id": "P-121dc5b099d3",
+   "modality": "alleged",
+   "said_in": "E-3d7b6af09603",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-5664656dff7e",
+   "predicate": "testimony",
+   "source": "ej",
+   "page": "img. 12",
+   "method": "image",
+   "quote": "e porque es permitido, e era, a qualquiera persona el andar por el rreyno procurando de trabaxar e ganar de comer",
+   "reading_confidence": 92,
+   "value": "a cualquiera le está permitido andar por el reino buscando trabajo",
+   "on_behalf_of": "P-5664656dff7e",
+   "date": "1595-05-30..1595-06-22",
+   "speaker": "lawyer",
+   "speaker_id": "P-121dc5b099d3",
+   "modality": "alleged",
+   "said_in": "E-3d7b6af09603",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-abdc26596805",
+   "predicate": "testimony",
+   "source": "ej",
+   "page": "img. 23",
+   "method": "image",
+   "quote": "e porque el dicho su parte abia bibido sienpre muy bien de su trabaxo",
+   "reading_confidence": 92,
+   "value": "siempre había vivido de su trabajo, sin hacer agravio a nadie",
+   "date": "1595-07..1595-09",
+   "speaker": "lawyer",
+   "speaker_id": "P-17a6be85335c",
+   "on_behalf_of": "P-abdc26596805",
+   "modality": "alleged",
+   "said_in": "E-726584594416",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-abdc26596805",
+   "predicate": "testimony",
+   "source": "ej",
+   "page": "img. 24",
+   "method": "image",
+   "quote": "e porque el dicho su parte era buen cristiano e de buena bibienda e de opinion e fama",
+   "reading_confidence": 92,
+   "value": "era buen cristiano y de buena fama",
+   "date": "1595-07..1595-09",
+   "speaker": "lawyer",
+   "speaker_id": "P-17a6be85335c",
+   "on_behalf_of": "P-abdc26596805",
+   "modality": "alleged",
+   "said_in": "E-726584594416",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-abdc26596805",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "imgs. 22-23",
+   "method": "image",
+   "quote": "luego abia acudido a la dicha billa de Monbeltran a la justicia de la villa a pedir le diessen bezindad",
+   "reading_confidence": 92,
+   "object": "pide",
+   "value": "petitioner",
+   "speaker": "lawyer",
+   "speaker_id": "P-17a6be85335c",
+   "on_behalf_of": "P-abdc26596805",
+   "modality": "alleged",
+   "said_in": "E-726584594416"
+  },
+  {
+   "subject": "pide",
+   "predicate": "part_of",
+   "source": "ej",
+   "page": "imgs. 22-23",
+   "method": "image",
+   "reading_confidence": 92,
+   "object": "E-3d7b6af09603",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "speaker_id": "P-17a6be85335c",
+   "on_behalf_of": "P-abdc26596805"
+  },
+  {
+   "subject": "P-abdc26596805",
+   "predicate": "sentence",
+   "source": "ej",
+   "page": "imgs. 17-18",
+   "method": "image",
+   "quote": "so pena de los serbir doblados al dicho rremo",
+   "reading_confidence": 92,
+   "value": "si quebranta las galeras, servirá el doble",
+   "date": "1595-06-22",
+   "modality": "ruled",
+   "speaker": "judge",
+   "decided_by": "P-e93c441792b2",
+   "said_in": "E-f4e2f41c6b1a",
+   "penalties": [
+    {
+     "kind": "galleys",
+     "amount": "12 year",
+     "state": "conditional",
+     "condition": "si quebranta los seis años de galeras",
+     "words": "so pena de los serbir doblados al dicho rremo"
+    }
+   ]
+  },
+  {
+   "subject": "P-5664656dff7e",
+   "predicate": "sentence",
+   "source": "ej",
+   "page": "imgs. 17-18",
+   "method": "image",
+   "quote": "so pena de seys años de galeras e de zien azotes",
+   "reading_confidence": 92,
+   "value": "si quebranta el destierro, seis años de galeras y cien azotes",
+   "date": "1595-06-22",
+   "modality": "ruled",
+   "speaker": "judge",
+   "decided_by": "P-e93c441792b2",
+   "said_in": "E-f4e2f41c6b1a",
+   "penalties": [
+    {
+     "kind": "galleys",
+     "amount": "6 year",
+     "state": "conditional",
+     "condition": "si quebranta el destierro",
+     "words": "seys años de galeras"
+    },
+    {
+     "kind": "flogging",
+     "amount": "100 lash",
+     "state": "conditional",
+     "condition": "si quebranta el destierro",
+     "words": "zien azotes"
+    }
+   ]
+  },
+  {
+   "subject": "P-abdc26596805",
+   "predicate": "sentence",
+   "source": "ej",
+   "page": "img. 18",
+   "method": "image",
+   "quote": "Mas condeno a los dichos Jorze de Soto e Francisco Hernandez en las costas deste prozesso",
+   "reading_confidence": 92,
+   "value": "costas del proceso",
+   "date": "1595-06-22",
+   "modality": "ruled",
+   "speaker": "judge",
+   "decided_by": "P-e93c441792b2",
+   "said_in": "E-f4e2f41c6b1a",
+   "penalties": [
+    {
+     "kind": "costs",
+     "state": "ordered",
+     "words": "en las costas deste prozesso"
+    }
+   ]
+  },
+  {
+   "subject": "P-5664656dff7e",
+   "predicate": "sentence",
+   "source": "ej",
+   "page": "img. 18",
+   "method": "image",
+   "quote": "Mas condeno a los dichos Jorze de Soto e Francisco Hernandez en las costas deste prozesso",
+   "reading_confidence": 92,
+   "value": "costas del proceso",
+   "date": "1595-06-22",
+   "modality": "ruled",
+   "speaker": "judge",
+   "decided_by": "P-e93c441792b2",
+   "said_in": "E-f4e2f41c6b1a",
+   "penalties": [
+    {
+     "kind": "costs",
+     "state": "ordered",
+     "words": "en las costas deste prozesso"
+    }
+   ]
+  },
+  {
+   "subject": "P-ec0b08e494b8",
+   "predicate": "property",
+   "source": "ej",
+   "page": "imgs. 18-19",
+   "method": "image",
+   "quote": "se buelban al dicho Salazar como bienes suyos",
+   "reading_confidence": 92,
+   "value": "unas bestias embargadas, que el juez manda devolverle",
+   "date": "1595-06-22",
+   "modality": "ordered",
+   "speaker": "judge",
+   "speaker_id": "P-e93c441792b2",
+   "said_in": "E-f4e2f41c6b1a"
+  },
+  {
+   "subject": "P-ec0b08e494b8",
+   "predicate": "other",
+   "source": "ej",
+   "page": "img. 18",
+   "method": "image",
+   "quote": "en quanto a la bezindad yntentada contra el dicho Salazar, rreserbo probeer justicia",
+   "reading_confidence": 92,
+   "value": "alguien discute su vecindad, y el juez lo deja para más adelante",
+   "date": "1595-06-22",
+   "modality": "recorded",
+   "speaker": "judge",
+   "speaker_id": "P-e93c441792b2",
+   "said_in": "E-f4e2f41c6b1a",
+   "note": "El papel no explica la disputa ni quién es Salazar."
+  },
+  {
+   "subject": "P-abdc26596805",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 30",
+   "method": "image",
+   "quote": "debemos de ansolber e ansolbemos al dicho Jorze de Soto de la ynstanzia deste juyzio",
+   "reading_confidence": 92,
+   "object": "E-726584594416",
+   "value": "beneficiary",
+   "key": "absuelto",
+   "modality": "ruled",
+   "speaker": "judge",
+   "outcomes": [
+    {
+     "code": "acquitted_of_instance",
+     "date": "1595-09-05",
+     "words": "ansolbemos al dicho Jorze de Soto de la ynstanzia deste juyzio"
+    }
+   ]
+  },
+  {
+   "subject": "P-abdc26596805",
+   "predicate": "sentence",
+   "source": "ej",
+   "page": "img. 30",
+   "method": "image",
+   "quote": "le mandamos tome bezindad e la guarde e cunpla e no la quebrante, so pena de seys años de galeras",
+   "reading_confidence": 92,
+   "value": "ha de tomar vecindad y guardarla; si no, seis años de galeras",
+   "date": "1595-09-05",
+   "modality": "ruled",
+   "speaker": "judge",
+   "said_in": "E-726584594416",
+   "penalties": [
+    {
+     "kind": "galleys",
+     "amount": "6 year",
+     "state": "conditional",
+     "condition": "si no toma vecindad, o la quebranta",
+     "words": "so pena de seys años de galeras"
+    }
+   ]
+  },
+  {
+   "subject": "busto",
+   "predicate": "testimony",
+   "source": "ej",
+   "page": "img. 31",
+   "method": "image",
+   "quote": "No suplico desta sentenzia",
+   "reading_confidence": 92,
+   "value": "no recurre la sentencia que suelta a Jorge de Soto",
+   "date": "1595-09-05..1595-09-15",
+   "modality": "recorded",
+   "speaker": "prosecutor",
+   "speaker_id": "busto",
+   "said_in": "E-726584594416",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "E-f4e2f41c6b1a",
+   "predicate": "occurred_on",
+   "source": "ej",
+   "page": "img. 19",
+   "method": "image",
+   "quote": "a beynte e dos dias del mes de junio de mill e quinientos e nobenta e cinco años",
+   "reading_confidence": 95,
+   "date": "1595-06-22",
+   "modality": "recorded",
+   "note": "La base la tenía por dudosa. Se lee con claridad."
+  }
+ ],
+ "corrections": [
+  {
+   "about": "P-e93c441792b2",
+   "what": "name",
+   "before": "García Ruiz de Orozco",
+   "after": "García Ruiz de Rojas",
+   "cause": "misreading",
+   "reason": "El papel escribe «Garzia de Rrojas» (img. 4), «Garzi Rroiz [?] de Rrojas» (img. 19) y «Garzia Ruyz de Rroxas» (img. 29). En la última la equis es clara.",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "P-e93c441792b2",
+   "what": "summary_es",
+   "before": "Licenciado, alcalde mayor de Mombeltrán. En 1595 prende y condena a Jorge de Soto y Francisco Hernández. Nombre dudoso.",
+   "after": "Licenciado, alcalde mayor de Mombeltrán. En 1595 prende y condena a Jorge de Soto y Francisco Hernández. La Chancillería dice que «juzgo e pronuncio mal».",
+   "cause": "misreading",
+   "reason": "El nombre ya no es dudoso: se lee en tres sitios del documento. Se añade lo que dice la sentencia de apelación.",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "P-abfe6d951bb8",
+   "what": "name",
+   "before": "Juan Fernández",
+   "after": "Juan Fernández Clavijo",
+   "cause": "misreading",
+   "reason": "Se lee «Clabixo» en la sentencia (imgs. 14 y 15). La lectura «Rrelabizo» era un error.",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "P-abfe6d951bb8",
+   "what": "summary_es",
+   "before": "Vecino de Mombeltrán nombrado fiscal en la causa de 1595. Apodo o segundo apellido dudoso: «Rrelabizo».",
+   "after": "Vecino de Mombeltrán nombrado promotor fiscal en la causa de 1595. Acusa a los dos presos de andar vagando y de quitar la limosna a quienes la necesitaban.",
+   "cause": "misreading",
+   "reason": "El segundo apellido dudoso, «Rrelabizo», se lee ahora «Clabixo» (imgs. 14 y 15) y pasa al nombre.",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "P-121dc5b099d3",
+   "what": "name",
+   "before": "Juan Gómez",
+   "after": "Juan Gómez de Oropesa",
+   "cause": "omitted_context",
+   "reason": "La sentencia da el nombre completo: «Juan Gomez de Oropessa» (img. 14).",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "E-f4e2f41c6b1a",
+   "what": "description_es",
+   "before": "A Francisco Hernández lo destierran para siempre de la villa.",
+   "after": "A Jorge de Soto lo sacarán en una bestia, atado y con una soga al cuello, y después irá seis años a galeras. A Francisco Hernández lo destierran para siempre de la villa. Los dos pagan las costas. Unas bestias embargadas se devuelven a un tal Salazar.",
+   "cause": "omitted_context",
+   "reason": "Se ha leído la sentencia entera (imgs. 14 a 19).",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "E-726584594416",
+   "what": "description_es",
+   "before": "Revoca al alcalde mayor. Si no toma y guarda vecindad, seis años de galeras. Manda soltarlo. No lo declara inocente ni explica el motivo.",
+   "after": "Revoca al alcalde mayor, que «juzgo e pronuncio mal». Si Jorge de Soto no toma y guarda vecindad, seis años de galeras. Manda soltarlo. No lo declara inocente ni explica el motivo, y lo sigue llamando «xitano». El fiscal no recurrió.",
+   "cause": "omitted_context",
+   "reason": "Se ha leído la sentencia entera y lo que siguió (imgs. 29 a 36).",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "E-726584594416",
+   "what": "place_affected",
+   "before": null,
+   "after": "Mombeltrán (Ávila)",
+   "cause": "omitted_context",
+   "reason": "La sentencia se da en Valladolid para un preso de Mombeltrán (img. 29).",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "H-839ecb4a7372",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El resultado decía absuelto del todo. El papel dice «de la ynstanzia deste juyzio». Ocupa su lugar: absuelto.",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "P-abdc26596805",
+   "what": "life_story_es",
+   "before": "Jorge de Soto contaba, por boca de su procurador, que lo habían soltado de las galeras a finales de 1594 en El Puerto de Santa María. Allí había estado enfermo y se le había muerto la mujer. Era muy viejo, de más de sesenta años, y tenía manco el brazo izquierdo por una herida recibida en galeras. Caminó hasta Los Mijares, aldea de Mombeltrán, donde vivía casada su única hija, para que lo socorriese. A los seis días fue a la villa a pedir vecindad, y lo prendieron. El alcalde mayor lo condenó «por xitano e bagamundo» a vergüenza pública y a seis años al remo. Solo él apeló. El fiscal lo llamó ladrón de cabalgaduras, sin prueba copiada. En septiembre de 1595 la Chancillería revocó la sentencia, lo absolvió de la instancia y mandó soltarlo. Le ordenó tomar vecindad y guardarla, so pena de otros seis años de galeras. Los papeles lo siguen llamando gitano. No consta si se avecindó. La defensa habló primero de una hermana en Los Mijares, y después de una hija.",
+   "after": "Jorge de Soto contaba, por boca de su procurador, que lo habían soltado de las galeras a finales de 1594 en El Puerto de Santa María. Allí había estado enfermo y se le había muerto la mujer. Era muy viejo, de más de sesenta años, y tenía manco el brazo izquierdo por un balazo recibido en galeras. Caminó hasta Los Mijares, aldea de Mombeltrán, donde vivía casada su única hija, para que lo socorriese. A los seis días fue a la villa a pedir vecindad, y lo prendieron. Su primera defensa dijo que él y Francisco Hernández eran oficiales de herrero y buscaban trabajo. El alcalde mayor lo condenó «por xitano e bagamundo» a vergüenza pública y a seis años al remo. Solo él apeló. El fiscal lo llamó ladrón de cabalgaduras, sin prueba copiada. En septiembre de 1595 la Chancillería revocó la sentencia, lo absolvió de la instancia y mandó soltarlo. Le ordenó tomar vecindad y guardarla, so pena de otros seis años de galeras. El fiscal del rey no recurrió. Los papeles lo siguen llamando gitano. No consta si se avecindó. La defensa habló primero de una hermana en Los Mijares, y después de una hija.",
+   "cause": "omitted_context",
+   "reason": "«un balazo que le abian dado en el estando en las galeras» (img. 24). Se añaden el oficio que alegó la defensa (img. 11) y que el fiscal no recurrió (img. 31).",
+   "corrected_on": "2026-12-25"
+  }
+ ],
+ "passages": [
+  {
+   "key": "img02",
+   "source": "ej",
+   "page": "img. 2",
+   "image_from": 2,
+   "image_to": 2,
+   "position": "body",
+   "text": "Executoria en fforma a pedim(ien)to de Jorje de Soto xitano v(ecin)o de los Mixares. S(ecretari)o Arriete [?]. [al margen: set(iembr)e 1595] Don Phelipe etc.a al nuestro justizia mayor e a los de nuestro consexo, presidente e oydores, alcaldes, alguaziles de la nuestra cassa corte e chanzillerias, e a todos los corregidores, asistentes, gobernadores, alcaldes mayores e hordinarios e juezes de residenzia e otros juezes e justizias qualesquier de todas las ciudades, villas e lugares de los nuestros reynos e señorios, y a cada uno e qualquier de vos en vuestros",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img03",
+   "source": "ej",
+   "page": "img. 3",
+   "image_from": 3,
+   "image_to": 3,
+   "position": "body",
+   "text": "lugares e juridiziones a quien esta nuestra carta executoria [...] e su treslado signado de escrivano publico, sacado con autoridad de juez en publica forma y en manera que haga fee, fuere mostrada, salud e gracia. Sepades que pleyto criminal passo e se trato en la nuestra corte e chancilleria que esta e reside en la villa de Valladolid ante los nuestros alcaldes del crimen della, el qual vino ante ellos en grado de apelacion",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "img04",
+   "source": "ej",
+   "page": "img. 4",
+   "image_from": 4,
+   "image_to": 4,
+   "position": "body",
+   "text": "de ante el licenciado Garzia de Rrojas, alcalde mayor de la villa de Monbeltran, y era entre el doctor Martin de Busto, nuestro fiscal acusador, de la una parte, y Jorze de Soto, xitano, presso en Monbeltran, reo acussado, de la otra, sobre rrazon que pareze que en la dicha villa de Monbeltran, a treynta dias del mes de mayo del año de mill e quinientos e noventa e cinco, el dicho licenciado Garzia de Rrojas [...] dixo",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "img05",
+   "source": "ej",
+   "page": "img. 5",
+   "image_from": 5,
+   "image_to": 5,
+   "position": "body",
+   "text": "que a su notizia abia benido que ziertos xitanos andaban bagando en la dicha villa contra el tenor de las prematicas nuestras, y para que fuessen castigados mandosse pusiesen en la carzel e les secretasen sus bienes; e para ello mando hazer e hizo zierta ynformazion, de la qual resultaron culpados los dichos Francisco Hernandez e Jorze de Soto, los quales fueron pressos, e tomadoles sus dichos e deposiziones, e hizoles cargo",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img06",
+   "source": "ej",
+   "page": "img. 6",
+   "image_from": 6,
+   "image_to": 6,
+   "position": "body",
+   "text": "de la culpa que del dicho prozesso e causa e pleyto contra ellos resultaba, e mandandoles dar treslado de todo ello; e para en el dicho pleyto fue nonbrado por fiscal un Juan Fernandes Clabizo [?], vezino de la dicha villa, el qual presento ante el dicho corregidor una petizion e acussazion, por la qual dixo que como mexor hubiesse lugar de derecho acusaba criminalmente a los Francisco Hernandez e Xorze de Soto, xitanos; e premiso lo de derecho dezia que los sobredichos, pos-",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ],
+   "folio": "f. 2r"
+  },
+  {
+   "key": "img07",
+   "source": "ej",
+   "page": "img. 7",
+   "image_from": 7,
+   "image_to": 7,
+   "position": "body",
+   "text": "puesto el temor de Dios e de su conzienzia, e contra lo dispuesto por nuestras leyes e prematicas, de un año aquella parte, y al presente andaban e abian andado juntos e bagando juntos por estos rreynos, sin tener ni exerzer ofizio alguno ni serbir a señor ni tener trato ni ministerio de donde poder ganar de comer, antes lo abian pedido e pedian de limosna, quitandolo a los que tenian nezesidad dello, haziendo otros exzessos e delitos que resultaban del andar bagando,",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img08",
+   "source": "ej",
+   "page": "img. 8",
+   "image_from": 8,
+   "image_to": 8,
+   "position": "body",
+   "text": "en lo qual abian cometido delito, por [que] pedia al dicho corregidor le hiziesse de los susodichos entero cumplimiento de justicia, e les condenasse a cada uno dellos en las mayores e mas grabes penas en que abian yncurrido, executandolas en sus personas e bienes, para que a ellos fuese castigo e a otros exenplo, e los mandasse tener presos e a buen recado asta que dellos fuesse echo entero cumplimiento de justicia; e juraba en",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img09",
+   "source": "ej",
+   "page": "img. 9",
+   "image_from": 9,
+   "image_to": 9,
+   "position": "body",
+   "text": "forma la dicha querella e acussazion, e las costas pedia. De la qual dicha petizion por los dichos nuestros alcaldes fue mandado dar treslado a la otra parte; e por otra petizion que Juan Gomes en nonbre de los dichos Jorze de Soto e Francisco Hernandez ante el dicho corregidor presento, dixo que respondiendo a la acussazion contra sus partes puesta por el dicho Juan Fernandes Clabizo [?], fiscal que se dezia de la justicia,",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img10",
+   "source": "ej",
+   "page": "img. 10",
+   "image_from": 10,
+   "image_to": 10,
+   "position": "body",
+   "text": "en que dezia que sus partes eran xitanos bagamundos, como se contenia mas largo en la dicha acusazion, a que se referia, su tenor abido por supuesto, dezia que mediante justicia el dicho corregidor los debia ansolber e dar por libres a los dichos sus partes, mandandoles soltar de la dicha prission sin costas, condenando en ellas a la parte contraria; e ansi lo pedia por lo siguiente: lo uno por lo general; negaba la dicha acussazion como en ella se con-",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ],
+   "folio": "f. 3r"
+  },
+  {
+   "key": "img11",
+   "source": "ej",
+   "page": "img. 11",
+   "image_from": 11,
+   "image_to": 11,
+   "position": "body",
+   "text": "tenia, en todo lo perjudizial a las confesiones de sus partes; e porque sus partes no eran bagamundos, e antes eran ofiziales de herreros e trabaxadores, que andaban procurando e buscando a donde trabaxar, ansi a su ofizio como a otro qualquier trabaxo; e porque el dicho Francisco Hernandes no era xitano, sino castellano español, nazido en estos reynos de España, y en caso negado que fuera xitano, no por esso abia de ser",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img12",
+   "source": "ej",
+   "page": "img. 12",
+   "image_from": 12,
+   "image_to": 12,
+   "position": "body",
+   "text": "castigado no cometiendo, como no abia cometido, delito alguno, ni se probaba contra ellos aberle cometido, ni abia testigo que le condenasse ni dañasse [?] en cossa alguna; e porque es permitido, e era, a qualquiera persona el andar por el rreyno procurando de trabaxar e ganar de comer; y el dicho Jorze de Soto a ber a una [?] hermana suya, que bibia en el lugar de los Mixares; por lo qual sus partes debian ser sueltos de la dicha prision,",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img13",
+   "source": "ej",
+   "page": "img. 13",
+   "image_from": 13,
+   "image_to": 13,
+   "position": "body",
+   "text": "como tenia [?] pedido [?], e pedia justicia. De la qual dicha petizion por el dicho corregidor fue mandado dar treslado a la otra parte, e sobre ello el dicho pleyto fue concluso, e las partes rezebidas a prueba en forma con zierto termino, dentro del qual por las dichas partes fueron echas ziertas probanzas por testigos, e dellas fue pedida y echa publicazion, y el dicho pleyto fue concluso, e bien visto por el dicho corregidor, dio e pronuncio la sentenzia definitiva",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img14",
+   "source": "ej",
+   "page": "img. 14",
+   "image_from": 14,
+   "image_to": 14,
+   "position": "body",
+   "text": "del tenor siguiente: [al margen: S(entenci)a] Visto este prozesso e autos del, que a sido e passado entre partes, de la una autor acussante Juan Fernandez Clabixo, promutor fiscal por el ofizio de la justicia desta villa, e de la otra reos acussados Jorze de Soto e Francisco Hernandez, xitanos, e Juan Gomez de Oropessa, su procurador e curador en su nonbre; visto todo lo demas que en este casso ver se debia, etzetera. Fallo, atento los autos e meritos della, a que me refiero, que por quanto",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ],
+   "folio": "f. 4r"
+  },
+  {
+   "key": "img15",
+   "source": "ej",
+   "page": "img. 15",
+   "image_from": 15,
+   "image_to": 15,
+   "position": "body",
+   "text": "el dicho Juan Fernandez Clabixo, fiscal aserto, actor acusante, probo bien y sufizientemente su acusazion, e conforme probarle convino, en lo que de yuso se ara minzion, que lo debo de declarar e pronunziar por bien probada; e por quanto los dichos Jorze de Soto e Francisco Hernandez, rreos, e su procurador e curador en su nonbre no probaron sus exzepziones e defensiones segun e conforme probarles convino, en lo que de yuso en esta",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img16",
+   "source": "ej",
+   "page": "img. 16",
+   "image_from": 16,
+   "image_to": 16,
+   "position": "body",
+   "text": "se hara minzion, que no las debo de declarar ni pronunziar por bien probadas; en cuya consequenzia, administrando en este casso justicia, debo de condenar e condeno al dicho Jorze de Soto a que de la carzel e prision en que esta sea sacado caballero en una bestia de albarda e una soga de esparto a la garganta, atados pies e manos, con boz de pregonero que manifieste su delito, sea traydo a la berguenza por las calles publicas acostunbradas por xitano e bagabun-",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img17",
+   "source": "ej",
+   "page": "img. 17",
+   "image_from": 17,
+   "image_to": 17,
+   "position": "body",
+   "text": "do, e sea buelto a la carzel e prision en que estaba, de donde condeno al susodicho sea llebado a las galeras del rrey nuestro señor, donde sirba al rremo sin sueldo ni salario alguno por tienpo de seys años, en los quales no quebrante en modo ni manera alguna so pena de los serbir doblados al dicho rremo, en que le e por condenado lo contrario haziendo; y condeno al dicho Francisco Hernandez en destierro perpetuo desta villa y su juridizion e terminos, en lo que",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img18",
+   "source": "ej",
+   "page": "img. 18",
+   "image_from": 18,
+   "image_to": 18,
+   "position": "body",
+   "text": "[no que-]brante, so pena de seys años de galeras e de zien azotes, en que le e por condenado lo contrario haziendo; e declaro no aber abido lugar la rrestituzion por su parte pedida; y en quanto a la bezindad yntentada contra el dicho Salazar, rreserbo probeer justicia como e quando de derecho lugar aya. Mas condeno a los dichos Jorze de Soto e Francisco Hernandez en las costas deste prozesso, justamente fechas, a mi tassazion. E por esta mi sentenzia definitivamente juzgando, ansi lo pronuncio e mando; y que las bestias",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ],
+   "folio": "f. 5r"
+  },
+  {
+   "key": "img19",
+   "source": "ej",
+   "page": "img. 19",
+   "image_from": 19,
+   "image_to": 19,
+   "position": "body",
+   "text": "questan enbargadas se buelban al dicho Salazar como bienes suyos, no estando enbargados por otra cossa mas de por lo que tocaba a esta caussa. El licenciado Garzi Rroiz [?] de Rrojas. La qual dicha sentenzia fue dada e pronunciada por el dicho corregidor en la dicha villa de Monbeltran a beynte e dos dias del mes de junio de mill e quinientos e nobenta e cinco años, e fue notificada a las dichas partes; e della por parte del dicho [Jorze de Soto] fue apelado para ante los dichos nuestros alcal-",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img20",
+   "source": "ej",
+   "page": "img. 20",
+   "image_from": 20,
+   "image_to": 20,
+   "position": "body",
+   "text": "des, ante los quales Lucas Ximenez en su nonbre se presento en grado de apelazion, e se le dio e libro nuestra carta e provision rreal en forma para que el escribano de la caussa le diesse el prozesso, e zito al dicho fiscal; en bertud de la qual traxo e presento el prozesso del dicho pleyto; e por una petizion que el dicho Lucas Ximenez en nonbre del dicho Jorze de Soto ante los dichos nuestros alcaldes presento, dixo que mandado por nos ber el prozesso del dicho pleyto allariamos la",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img21",
+   "source": "ej",
+   "page": "img. 21",
+   "image_from": 21,
+   "image_to": 21,
+   "position": "body",
+   "text": "sentenzia en el dada e pronunziada por la justicia de la dicha villa, por la qual abia condenado al dicho su parte en berguenza publica, seys años de galeras e costas, ser contra el dicho su parte e ynjusta, e se debia rrebocar y enmendar, por lo general siguiente; e porque debiendo la justicia de la dicha villa dar por libre al dicho su parte, no lo abia echo; e porque, como constaba de la fee presentada por el dicho su parte, abia sido suelto de las galeras por fin",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img22",
+   "source": "ej",
+   "page": "img. 22",
+   "image_from": 22,
+   "image_to": 22,
+   "position": "body",
+   "text": "del año passado de nobenta e quatro en el Puerto de Santa Maria, donde abia estado enfermo, e se le abia muerto su muger; e por berse ansi, e por ser tan biejo como era, y [que] se abia ydo al lugar de los Mixares, a donde tenia una hija cassada, para poder conbalezer e rremediarse; e porque no abia mas de seys dias que el dicho su parte abia llegado al dicho lugar de los Mixares, e luego abia acudido a la dicha billa de Monbeltran a la justicia de la villa a pedir le diessen bezindad en el dicho lugar de",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ],
+   "folio": "f. 6r"
+  },
+  {
+   "key": "img23",
+   "source": "ej",
+   "page": "img. 23",
+   "image_from": 23,
+   "image_to": 23,
+   "position": "body",
+   "text": "los Mixares, por ser aldea de la dicha villa, y entonzes le abian prendido sin culpa alguna; e porque el dicho su parte abia bibido sienpre muy bien de su trabaxo, sin azer agrabio a nayde [?], ni estaba aprobado cossa en contrario, ni se podria probar con berdad; e porque el dicho su parte no abia andado ni andaba bagando quando le abian prendido, sino que solo abia benido desde el Puerto de Santa Maria al dicho lugar de los Mixares, a donde estaba cassada una hixa sola que tenia, para que le socorriesen e rremediasen",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img24",
+   "source": "ej",
+   "page": "img. 24",
+   "image_from": 24,
+   "image_to": 24,
+   "position": "body",
+   "text": "e dandole bezindad, estarse con ellos; e porque el dicho su parte era un honbre muy biejo e de hedad de mas de sesenta años, y que tenia el brazo yzquierdo manco de un balazo que le abian dado en el estando en las galeras; e porque el dicho su parte era buen cristiano e de buena bibienda e de opinion e fama; por todo lo qual nos pedia e suplicaba mandasemos rrebocar e rrebocasemos la dicha sentenzia como en ella se contenia, e diessemos por libre al dicho su parte de todo lo contra el pedido e acussado,",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img25",
+   "source": "ej",
+   "page": "img. 25",
+   "image_from": 25,
+   "image_to": 25,
+   "position": "body",
+   "text": "aziendo en el casso justicia, lo qual pedia, e costas, e se ofrezia a probar lo nezessario. De la qual dicha petizion por los dichos nuestros alcaldes fue mandado dar treslado a la otra parte; y el dicho pleyto se llebo al dicho nuestro fiscal, el qual presento ante los dichos nuestros alcaldes una petizion por la qual dixo que rrespondiendo al escrito por la parte contraria presentado, nos debiamos mandar confirmar la sentenzia en el dicho pleyto",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img26",
+   "source": "ej",
+   "page": "img. 26",
+   "image_from": 26,
+   "image_to": 26,
+   "position": "body",
+   "text": "dada e pronunziada por la justicia hordinaria de la dicha villa, sin enbargo de las rrazones en el dicho escrito alegadas, que se exzluyan e zessaban por lo siguiente: lo primero por lo general, dicho e alegado e probado contra la parte contraria, en que se afirmaba, e si nezessario era lo dezia e alegaba de nuebo ante nos; e porque contra la parte contraria estaba bastantemente probado el delito de que era acussado, que siendo el susodicho xitano andaba bagando sin se abezindar conforme",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ],
+   "folio": "f. 7r"
+  },
+  {
+   "key": "img27",
+   "source": "ej",
+   "page": "img. 27",
+   "image_from": 27,
+   "image_to": 27,
+   "position": "body",
+   "text": "a nuestras leyes e prematicas rreales, hurtando e robando las cabalgaduras que allaba en el canpo, e con algunas dellas abia ssido aprehendido; e por lo propio el susodicho abia estado en galeras e abia quebrantado el destierro en que ansimismo estaba condenado despues de aber cunplido en galeras; y ansi justamente estaba condenado en las penas contenidas en la dicha sentenzia; e sobre todo pedia justicia e costas. De la dicha peti-",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img28",
+   "source": "ej",
+   "page": "img. 28",
+   "image_from": 28,
+   "image_to": 28,
+   "position": "body",
+   "text": "zion por los dichos nuestros alcaldes fue mandado dar treslado a la otra parte, y sobre ello el dicho pleyto fue concluso, e las partes rrezebidas a prueba en forma con zierto termino, dentro del qual por parte del dicho Jorze de Soto, xitano, fue echa zierta probanza por testigos, de la qual fue pedida y echa publicazion, y el dicho pleyto fue concluso, e bisto por los dichos nuestros alcaldes dieron e pronunziaron la sentenzia definitiva del tenor siguiente:",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img29",
+   "source": "ej",
+   "page": "img. 29",
+   "image_from": 29,
+   "image_to": 29,
+   "position": "body",
+   "text": "[al margen: S(entenci)a] En el pleyto ques entre el doctor Martin de Busto, fiscal del rrey nuestro señor en esta su corte e chancilleria, acussador, de la una parte, y Jorze de Soto, xitano, presso en Monbeltran, rreo acussado, de la otra. Fallamos, atentos los autos e meritos del prozesso deste dicho pleyto, que el licenciado Garzia Ruyz de Rroxas, alcalde mayor de la villa de Monbeltran, que del conoszio, en la sentenzia definitiva que en el dio e pronunzio, de que por parte del dicho Jorze de Soto fue a-",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img30",
+   "source": "ej",
+   "page": "img. 30",
+   "image_from": 30,
+   "image_to": 30,
+   "position": "body",
+   "text": "pelado, juzgo e pronuncio mal; por ende debemos de rrebocar su juyzio e sentenzia del dicho alcalde mayor, e la damos por ninguna e de ningun balor y efeto; y aziendo justicia en la caussa, debemos de ansolber e ansolbemos al dicho Jorze de Soto de la ynstanzia deste juyzio, al qual le mandamos tome bezindad e la guarde e cunpla e no la quebrante, so pena de seys años de galeras; e por esta nuestra sentenzia definitiva ansi lo pronunziamos e mandamos, con costas. El licenciado don Diego Fernando de Alarcon, el licenciado Arebalo Sedeño, el licenciado don Egas",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ],
+   "folio": "f. 8r"
+  },
+  {
+   "key": "img31",
+   "source": "ej",
+   "page": "img. 31",
+   "image_from": 31,
+   "image_to": 31,
+   "position": "body",
+   "text": "La qual dicha sentenzia fue dada e pronunziada por los dichos nuestros alcaldes en audienzia publica en Valladolid a cinco de setienbre de mill e quinientos e nobenta e zinco años, e fue notificada al dicho Lucas Ximenez como a procurador del dicho Jorze de Soto, y el dicho pleyto se llebo al dicho nuestro fiscal, el qual pusso a las espaldas de la dicha sentenzia un capitulo rrubricado de la rrubrica de su firma, del tenor siguiente: No suplico desta sentenzia. Despues de lo qual",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img32",
+   "source": "ej",
+   "page": "img. 32",
+   "image_from": 32,
+   "image_to": 32,
+   "position": "body",
+   "text": "por parte del dicho Jorze de Soto nos fue hecha rrelazion diziendo que en la dicha caussa se abia dado sentenzia por los dichos nuestros alcaldes en ffabor de su parte, de la qual no se abia suplicado e abia passado en autoridad de cossa juzgada; que nos suplicaba le mandasemos dar nuestra carta e provision rreal y executoria de la dicha sentenzia, para que se cunpliesse y executasse, o como la nuestra merced fuesse; lo qual visto por los dichos nuestros alcaldes juntamente con el prozesso del dicho pleyto, dieron e pronun-",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img33",
+   "source": "ej",
+   "page": "img. 33",
+   "image_from": 33,
+   "image_to": 33,
+   "position": "body",
+   "text": "ziaron zerca dello un auto señalado de sus rrubricas, del tenor siguiente: [al margen: auto] Visto este prozesso e autos e lo pedido por parte de Jorze de Soto, xitano, presso en Monbeltran, por los señores alcaldes desta corte e chancilleria del rrey nuestro señor, en Valladolid a quinze dias del mes de setienbre de mill e quinientos e nobenta e cinco años, dixeron que mandaban e mandaron dar carta executoria rreal a la parte del dicho Jorze de Soto de la sentenzia en este dicho pleyto por",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img34",
+   "source": "ej",
+   "page": "img. 34",
+   "image_from": 34,
+   "image_to": 34,
+   "position": "body",
+   "text": "los dichos señores dada, atento que ninguna de las partes no a suplicado della. E conforme al dicho auto, por los dichos nuestros alcaldes fue acordado que debiamos mandar dar esta nuestra carta executoria para vos en la dicha rrazon, e nos tubimoslo por bien; por que vos mandamos que luego que con ella fueredes rrequeridos qualquier de vos por parte del dicho Jorze de Soto, beays la dicha sentenzia difinitiva entre las dichas partes e sobre la dicha rrazon dada e pronunciada por los dichos nuestros alcaldes, que ba de suso yncorpo-",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ],
+   "folio": "f. 9r"
+  },
+  {
+   "key": "img35",
+   "source": "ej",
+   "page": "img. 35",
+   "image_from": 35,
+   "image_to": 35,
+   "position": "body",
+   "text": "rada, e la guardeys e cunplays y executeys, e la agays e mandeys guardar, cunplir y executar, y llevar e lleveys, e que sea llebada a pura e debida execuzion e con efeto; e contra el tenor e forma della e de lo en ella contenido no bays ni paseys, ni consintays yr ni passar en tienpo alguno ni por alguna manera; e guardandola e cunpliendola, vos mandamos agays notificar e notificareys al susodicho Jorze de Soto tome la dicha bezindad e la guarde e cunpla, so las penas en la dicha senten-",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img36",
+   "source": "ej",
+   "page": "img. 36",
+   "image_from": 36,
+   "image_to": 36,
+   "position": "body",
+   "text": "tenzia contenidas; e para el dicho efeto le areys soltar de la carzel e prision en que esta; e no fagades ni fagan ende al, so pena de la nuestra merced e de diez mill maravedis para la nuestra camara e fisco; so la qual dicha pena mandamos a qualquier nuestro escribano publico que para ello fuere llamado vos la notifique e de testimonio dello, porque nos sepamos como se cunple nuestro mandado. Dada en Valladolid a diez e ocho dias del mes de setienbre de mill e quinientos e nobenta e cinco años. El licenciado",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "img37",
+   "source": "ej",
+   "page": "img. 37",
+   "image_from": 37,
+   "image_to": 37,
+   "position": "body",
+   "text": "Arebalo Sedeño, el licenciado don Egas Venegas Xiron, el licenciado don Martin Fernandez Puerto Carrero. [de otra mano:] Sacose en [...] fojas en Vallid a 18 de setienbre de mill e quis e noventa y cinco años. [de través, al pie:] [...] en catorze fojas en 18 de septe de 1595 [...]",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  }
+ ],
+ "readings": [
+  {
+   "source": "ej",
+   "images_read": "2 a 37, enteras",
+   "images_not_read": "1 (la portada del archivo)",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "report": "gitanos-mombeltran-1595-01/report.md",
+   "not_found": "si Jorge de Soto tomó vecindad; qué fue de Francisco Hernández; quién era Salazar"
+  }
+ ]
+}
