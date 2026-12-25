@@ -314,6 +314,7 @@
 {"id": "I-20dcb9ada236", "event_id": "E-2c09dcc036df", "group_code": "REL.CONVERSO", "domain": "occupation", "direction": "eases", "mechanism": "recognise", "scope_documented": "locality", "basis": "text"}
 {"id": "I-20f5283d6375", "event_id": "E-cfce0142b8a6", "group_code": "REL.MORISCO", "domain": "occupation", "direction": "worsens", "mechanism": "punish", "scope_documented": "locality", "basis": "inference"}
 {"id": "I-211785dcbad5", "event_id": "E-1793e12c4149", "domain": "property", "direction": "eases", "mechanism": "assist", "basis": "text", "target": "Joan Marote"}
+{"id": "I-212f3bff5305", "event_id": "E-07a976eccba9", "group_code": "COM.VAQUEIRO", "domain": "institutional_access", "direction": "worsens", "mechanism": "refuse", "grounds": "[\"residence\"]", "basis": "text"}
 {"id": "I-2174e9848b7b", "event_id": "E-b20fa84a6e8c", "group_code": "REL.MORISCO", "domain": "residence", "direction": "worsens", "mechanism": "relocate", "scope_ordered": "region", "basis": "text"}
 {"id": "I-219181f0b3c4", "event_id": "E-a99ef163a2a3", "domain": "liberty", "direction": "worsens", "mechanism": "confine", "basis": "text", "target": "Joana"}
 {"id": "I-21deb1cb4dec", "event_id": "E-4f612e52376f", "group_code": "COM.AGOTE", "domain": "worship", "direction": "worsens", "mechanism": "separate", "basis": "text"}
@@ -638,6 +639,7 @@
 {"id": "I-4487232d72fa", "event_id": "E-de5a3c6130f9", "group_code": "REL.MORISCO", "domain": "residence", "direction": "eases", "mechanism": "exempt", "scope_documented": "person", "basis": "documented_consequence"}
 {"id": "I-44988f484cb1", "event_id": "E-5cc70a1e2a44", "group_code": "ORI.LORO", "domain": "liberty", "direction": "undetermined", "mechanism": "demand_proof", "scope_documented": "person", "basis": "text"}
 {"id": "I-449a586447cc", "event_id": "E-4c5ea68b81ef", "group_code": "LEG.GALLEY_CONVICT", "domain": "liberty", "direction": "eases", "mechanism": "exempt", "scope_documented": "person", "basis": "text"}
+{"id": "I-44a5bd30743c", "event_id": "E-20f2c2b649cb", "group_code": "COM.VAQUEIRO", "domain": "honour", "direction": "worsens", "mechanism": "mark", "basis": "text"}
 {"id": "I-44b295457066", "event_id": "E-46c77f5a046f", "domain": "life_body", "direction": "worsens", "mechanism": "attack", "basis": "text", "target": "El cuñado de Francesc de Lemos y otros"}
 {"id": "I-451168431079", "event_id": "E-d6f557cd2324", "group_code": "LEG.CAPTIVE", "domain": "liberty", "direction": "worsens", "mechanism": "enslave", "scope_documented": "person", "basis": "inference"}
 {"id": "I-4513e8a2325e", "event_id": "E-c72efd159920", "group_code": "LEG.ENSLAVED", "domain": "liberty", "direction": "maintains", "mechanism": "enslave", "scope_documented": "person", "basis": "text", "target": "cambio de dueño por venta", "agent": "casa del marqués de Santa Cruz"}
@@ -703,6 +705,7 @@
 {"id": "I-4c9693599564", "event_id": "E-884cab7d14c3", "group_code": "ORI.BERBERISCO", "domain": "residence", "direction": "worsens", "mechanism": "relocate", "scope_ordered": "region", "basis": "inference"}
 {"id": "I-4ca986ae9cdd", "event_id": "E-ee0b67cb732e", "group_code": "ORI.NEGRO", "domain": "honour", "direction": "eases", "mechanism": "recognise", "scope_documented": "person", "basis": "documented_consequence"}
 {"id": "I-4cbcc73722bb", "event_id": "E-2f52b7d7c047", "group_code": "REL.MORISCO", "domain": "liberty", "direction": "worsens", "mechanism": "enslave", "scope_documented": "person", "basis": "text"}
+{"id": "I-4ccc8fb126de", "event_id": "E-22024d391dc3", "group_code": "COM.VAQUEIRO", "domain": "institutional_access", "direction": "eases", "mechanism": "admit", "basis": "text"}
 {"id": "I-4ce2f90919ad", "event_id": "E-cecc03468a0d", "group_code": "HEA.PLAGUE", "domain": "life_body", "direction": "worsens", "mechanism": "disaster", "scope_documented": "family", "basis": "text"}
 {"id": "I-4d0378d89f2c", "event_id": "E-58a474770e5a", "group_code": "POV.POOR", "domain": "institutional_access", "direction": "eases", "mechanism": "exempt", "scope_documented": "locality", "basis": "text"}
 {"id": "I-4d047f23841f", "event_id": "E-bb27a7b08393", "domain": "liberty", "direction": "eases", "mechanism": "protect", "basis": "text"}
@@ -1122,6 +1125,7 @@
 {"id": "I-7562f3489c95", "event_id": "E-10cca1215853", "group_code": "LEG.ENSLAVED", "domain": "life_body", "direction": "eases", "mechanism": "assist", "scope_documented": "person", "basis": "text", "target": "cura pagada por la casa", "agent": "casa del marqués de Santa Cruz"}
 {"id": "I-7589abd49f37", "event_id": "E-3f7d50128235", "group_code": "POV.POOR", "domain": "property", "direction": "worsens", "mechanism": "refuse", "scope_documented": "person", "basis": "text", "target": "merced para el viaje", "agent": "Consejo de Indias"}
 {"id": "I-75adaec1f004", "event_id": "E-a21d8fe76165", "group_code": "REL.PENANCED", "domain": "institutional_access", "direction": "eases", "mechanism": "admit", "scope_documented": "person", "basis": "text"}
+{"id": "I-75f0c26dcb0f", "event_id": "E-61f3730cec88", "group_code": "COM.VAQUEIRO", "domain": "worship", "direction": "worsens", "mechanism": "separate", "basis": "text"}
 {"id": "I-7601b9957ef7", "event_id": "E-9bb26cf56de4", "group_code": "REL.PENANCED", "domain": "family", "direction": "worsens", "mechanism": "refuse", "scope_documented": "person", "basis": "text"}
 {"id": "I-7652f8f956c9", "event_id": "E-1845cefb4c94", "group_code": "REL.MORISCO", "domain": "honour", "direction": "undetermined", "mechanism": "exempt", "scope_documented": "locality", "basis": "inference"}
 {"id": "I-76539fd3dfc7", "event_id": "E-21f7800d805e", "group_code": "REL.MORISCO", "domain": "liberty", "direction": "worsens", "mechanism": "confine", "scope_documented": "family", "basis": "text"}
@@ -1900,6 +1904,7 @@
 {"id": "I-c5bd98b1a5f0", "event_id": "E-b7578b4ecf6d", "group_code": "MOV.VAGRANT", "domain": "liberty", "direction": "worsens", "mechanism": "force_labour", "scope_ordered": "locality", "basis": "text", "agent": "Junta de Jerez"}
 {"id": "I-c5f13b772279", "event_id": "E-4fadba2424b4", "domain": "liberty", "direction": "worsens", "mechanism": "confine", "basis": "text", "target": "La familia de Demetrio de Sisia"}
 {"id": "I-c61f059eb2db", "event_id": "E-4dfac7db92bd", "domain": "liberty", "direction": "eases", "mechanism": "assist", "basis": "text", "target": "La mujer y las hijas de Joan Rodríguez"}
+{"id": "I-c66eaedf0aa8", "event_id": "E-a129766894af", "group_code": "COM.VAQUEIRO", "domain": "institutional_access", "direction": "eases", "mechanism": "admit", "basis": "text"}
 {"id": "I-c68239b04a30", "event_id": "E-12243bad22da", "domain": "institutional_access", "direction": "worsens", "mechanism": "prohibit", "basis": "text"}
 {"id": "I-c6906e39ad55", "event_id": "E-62745aaed544", "domain": "worship", "direction": "worsens", "mechanism": "disaster", "scope_documented": "locality", "basis": "text", "target": "oír misa"}
 {"id": "I-c6b9e5a5a258", "event_id": "E-9d380bf143a9", "group_code": "REL.MUDEJAR", "domain": "property", "direction": "undetermined", "mechanism": "assist", "basis": "text", "target": "La aljama de Borja"}
