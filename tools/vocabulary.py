@@ -119,6 +119,56 @@ baptism|por el bautismo|The date of the baptism: born then or a few days before
 before_baptism|antes del bautismo|Born some time before a baptism that was not that of a newborn child
 computed|calculada por la edad|Worked out from an age that somebody gives: one or several years wide
 computed_ages_disagree|calculada por edades que no concuerdan|Worked out from ages that do not agree with one another: read them"""),
+composed_by=_v("""party|la persona interesada|The person concerned chose the words, also through a notary
+lawyer|un letrado o procurador|
+authority|una autoridad|
+not_stated|no consta|"""),
+reaches_us=_v("""copied|copiado|The text itself is there
+retold|contado por otro|Somebody else reports it: "he said that…"
+not_stated|no consta|"""),
+argument_text_kind=_v("""petition|petición|
+claim|demanda|
+answer|contestación|
+reply|réplica|
+appeal|recurso|
+ruling|sentencia|
+order|orden|
+letter|carta|
+report|informe|
+statement|declaración|
+deed|escritura|
+testament|testamento|
+power_of_attorney|poder|"""),
+reasons_given=_v("""given|las da|The decision gives its reasons
+none_given|no da ninguna|The decision was read whole and gives no reason"""),
+argument_kind=_v("""origin|origen|Birth, descent, homeland
+character|carácter o costumbres|Habits, language, way of living
+comparison|comparación|
+harm|daño o peligro|Danger or damage, to them or by them
+status|condición|Free, enslaved, resident, a body or not
+right|derecho|Custom, possession, title, proof, law
+worth|valía|Honour, religion as merit
+measure|medida|What should be done
+motive|motivo|Why somebody does it"""),
+argument_side=_v("""for|a favor|Of those to whom the name is applied
+against|en contra|Against those to whom the name is applied
+neither|ni a favor ni en contra|
+unclear|no está claro|"""),
+argument_act=_v("""states|afirma o niega|It says that something is so, or that it is not
+doubts|duda|
+asks|pide|
+orders|manda|"""),
+argument_link_kind=_v("""answers|contesta|It replies on the same point
+decides_on|decide sobre|A ruling or an order settles it
+takes_up|retoma|It gives the same reason again, or relies on it"""),
+argument_link_basis=_v("""stated|lo dice el documento|The document itself says that one replies to the other
+inferred|lo deduce un lector|A reader saw it"""),
+reading_level=_v("""document_tells|lo cuenta el documento|The document tells what was done with the word
+words_show|lo muestran las palabras|The words themselves show it
+cannot_tell|no se puede saber|What we have read does not tell"""),
+reading_state=_v("""proposal|propuesta|Nobody has accepted it yet
+accepted|aceptada|A person has accepted it
+rejected|rechazada|A person has rejected it"""),
 text_state=_v("""as_transcribed|tal como se transcribió|The whole passage
 left_out_belongs_to_somebody_else|es de otra edición|The words come from somebody else's edition: only the reference is here"""),
 )
@@ -797,7 +847,8 @@ withdrawal=_v("""our_words|palabras nuestras|Holds words that are not in the doc
 several_documents|varios documentos|Joined words of more than one document
 several_quotations|varias citas unidas|Joined separate quotations with nothing to show it
 wrong_document|otro documento|The words are in another document
-not_in_quotation_marks|sin comillas|Whole block taken without a reader saying that all of it is the document"""),
+not_in_quotation_marks|sin comillas|Whole block taken without a reader saying that all of it is the document
+misread|mal leído|A second look at the document reads other words, and the first reading changed the meaning. The new reading is another passage"""),
 remark=_v("""forged|falsificado|
 altered|alterado|
 misdated|mal fechado|

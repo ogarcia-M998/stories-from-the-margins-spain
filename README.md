@@ -33,16 +33,16 @@ This repository contains the ongoing work of documenting people, families, event
    - Open, queryable dataset  
    - Clear documentation of uncertainty and source criticism
 
-### The database today: release 6.0.40
+### The database today: release 6.0.41
 
 | | |
 |---|---|
-| People | 12,911 (11,710 with a name) |
-| Events | 5,597 |
-| Statements, each with its source | 84,262 |
-| Sources | 3,577 |
-| Passages copied from documents | 8,693 |
-| Sums of money | 2,414 |
+| People | 13,224 (12,010 with a name) |
+| Events | 5,664 |
+| Statements, each with its source | 86,101 |
+| Sources | 3,616 |
+| Passages copied from documents | 9,092 |
+| Sums of money | 2,415 |
 
 People appear with their full names, as the sources give them.
 
@@ -81,4 +81,4 @@ The design has passed through five rounds of critical review. The data keeps gro
 Words copied from archives and books keep the terms of whoever holds them.
 
 ### Citation
-If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.40. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.
+If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.41. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.

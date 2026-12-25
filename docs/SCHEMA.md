@@ -107,6 +107,12 @@ Between the two there is the **joined life** (`lives`, with an identifier V-…)
 
 Ties between people carry a `basis`. *Written* means that a source states the tie. *Inferred* means that we propose it, with a probability and arguments for and against. A written tie without an estimate shows "no estimate", not a number. A parent can be by birth, adoptive, foster or step. `tools/path_doubt.py` gives the doubt along a line of kinship, as a range.
 
+## The reasons that documents give
+
+A document may call somebody a slave or a vaquero, and it may also argue: this woman was born free, those men pay their taxes. Four tables keep those reasons apart from what happened and from what people were called. `argument_texts` holds each occasion on which somebody speaks. `arguments` holds each reason, with its exact words. `argument_links` says which one answers, settles or repeats which other. `argument_readings` holds what a reader thinks an argument does, with what speaks against it and whether a person has accepted it.
+
+An argument is always somebody's. It is never a fact, it gives nobody a group, and no count of people or events looks at it. Their number measures nothing: a long lawsuit has many and a short letter has few. The build refuses an argument whose words are not, letter by letter, in a passage of its document. In the files that contributions bring, the fields are called `source`, `text`, `from`, `to`, `on` and `speaker`: here they are `source_id`, `text_id`, `from_id`, `to_id`, `argument_ids` and `speaker_label`. [ARGUMENTS.md](ARGUMENTS.md) gives the rules.
+
 ## Identifiers
 
 Persons, events, collectives, claims, sources and passages each have an identifier that is given once, written into the batch and never changed: not when a page is added, a shelfmark corrected or two people joined. A ledger keeps every identifier ever given. The build stops if one disappears without a decision that names it.
