@@ -1,0 +1,1829 @@
+{
+ "schema": 3,
+ "batch": "cataluna-registros-enrique-01",
+ "study": "several",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "cataluna-registros-enrique-01/report.md"
+ ],
+ "sources": {
+  "r3801": {
+   "shelfmark": "ACA, Cancillería, reg. 3801",
+   "type": "register",
+   "date": "1484..1488",
+   "pares_id": "2566586",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2566586",
+   "method": "image",
+   "note": "Cartas leídas: judíos de Tortosa, imgs 114-115 y ff. 55v-56r (imgs 127-128); Abram Bonisach, imgs 371-372; Juan de Costa, ff. 178v-179r (imgs 373-374)."
+  },
+  "r3859": {
+   "shelfmark": "ACA, Cancillería, reg. 3859",
+   "type": "register",
+   "date": "1482..1491",
+   "pares_id": "2575125",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2575125",
+   "method": "image",
+   "note": "Cartas leídas: los Exees, ff. 84v-85v (imgs 179-181); Abram Vinas del Portal, img 257.",
+   "id": "F-59350a7cf4f8"
+  },
+  "r3803": {
+   "shelfmark": "ACA, Cancillería, reg. 3803",
+   "type": "register",
+   "date": "1487..1492",
+   "pares_id": "2566588",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2566588",
+   "method": "image",
+   "note": "Cartas leídas: Jaffuda, ff. 50r-51r (imgs 116-118); aljama de Cervera, ff. 89r-90r (imgs 194-196).",
+   "id": "F-707b79f59925"
+  }
+ },
+ "persons": {
+  "andreas": {
+   "name": "Andreas",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Griego de la compañía de Juan de Costa, hijo de Georgius. En febrero de 1486 un juez del obispo de Barcelona le prohibió casarse con Gerana, pariente suya en tercer grado, y vivir con ella.",
+   "life_story_es": "Andreas, hijo de Georgius, iba en la compañía de griegos de Juan de Costa, que estaba entonces en Barcelona y en Cataluña. Quería casarse con Gerana, de la misma compañía. Costa los denunció ante el oficial del obispo de Barcelona. Los dos confesaron que eran parientes en tercer grado, y otros griegos lo confirmaron. El 25 de febrero de 1486 el oficial les prohibió el matrimonio y dio a Andreas ocho días para dejar de vivir con ella, bajo pena de excomunión. El infante Enrique mandó después a los oficiales de Vic y Osona que los obligaran a cumplirlo. No se sabe si se separaron.",
+   "not_to_confuse_with": "Andrés Caranza, capitán de otros griegos en 1493: solo coincide el nombre"
+  },
+  "gerana": {
+   "name": "Gerana",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Griega de la compañía de Juan de Costa. En febrero de 1486 un juez del obispo de Barcelona le prohibió casarse con Andreas, pariente suyo en tercer grado, y el infante mandó que no vivieran juntos.",
+   "life_story_es": "Gerana iba en la compañía de griegos de Juan de Costa. La letra del nombre no deja distinguir bien entre Gerana y Gerava. Quería casarse con Andreas, hijo de Georgius. Costa los denunció en Barcelona. Ella y Andreas confesaron ante el oficial del obispo que eran parientes en tercer grado. El 25 de febrero de 1486 el oficial les prohibió el matrimonio, bajo pena de excomunión. El infante Enrique mandó después que se cumpliera y que no vivieran juntos. No se sabe qué fue de ella.",
+   "spellings": [
+    "Gerava",
+    "Jerana"
+   ]
+  },
+  "georgius": {
+   "name": "Georgius",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Padre de Andreas, el griego de la compañía de Juan de Costa al que en 1486 se prohibió casarse con Gerana.",
+   "not_to_confuse_with": "Los otros griegos llamados Jorge en 1488: solo coincide el nombre, muy común"
+  },
+  "rius": {
+   "name": "Petrus Rius",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Doctor en decretos y canónigo de Urgell, oficial del obispo Gonzalo de Barcelona. En febrero de 1486 prohibió el matrimonio de dos griegos parientes."
+  },
+  "jona": {
+   "name": "Bonjua Jona",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Judío de la aljama de Tortosa. En agosto de 1484 pidió con otros siete que los dejaran entrar en los oficios de la aljama. El infante lo mandó, pero le vedó ser clavario.",
+   "spellings": [
+    "Bonjuha Yona",
+    "Bonjua Yona"
+   ]
+  },
+  "yanto": {
+   "name": "Yanto de Palencia",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Judío de la aljama de Tortosa. En agosto de 1484 pidió con otros siete que los dejaran entrar en los oficios de la aljama. El infante lo mandó, pero le vedó ser clavario.",
+   "spellings": [
+    "Yantho de Palencia",
+    "Yanto de Placencia"
+   ]
+  },
+  "cohen": {
+   "name": "Benvenist Cohen",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Judío de la aljama de Tortosa. En agosto de 1484 pidió con otros siete que los dejaran entrar en los oficios de la aljama."
+  },
+  "aroni": {
+   "name": "Mosse Aroni",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Judío de la aljama de Tortosa. En agosto de 1484 pidió con otros siete que los dejaran entrar en los oficios de la aljama."
+  },
+  "levi": {
+   "name": "Mosse Levi",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Judío de la aljama de Tortosa. En agosto de 1484 pidió con otros siete que los dejaran entrar en los oficios de la aljama."
+  },
+  "jento": {
+   "name": "Jento Toledano",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Judío de la aljama de Tortosa. En agosto de 1484 pidió con otros siete que los dejaran entrar en los oficios de la aljama.",
+   "spellings": [
+    "Iento Toledano"
+   ]
+  },
+  "cap": {
+   "name": "Juceff Cap",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Judío de la aljama de Tortosa. En agosto de 1484 pidió con otros siete que los dejaran entrar en los oficios de la aljama. En septiembre la aljama lo nombró al pedir que se anulara la orden.",
+   "spellings": [
+    "Josephus Cap",
+    "Jusephus Cap"
+   ]
+  },
+  "albar": {
+   "name": "Salom Albar",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Judío de la aljama de Tortosa. En agosto de 1484 pidió con otros siete que los dejaran entrar en los oficios de la aljama."
+  },
+  "gento": {
+   "name": "Gento de Pollença",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Judío de Tortosa. En septiembre de 1484 la aljama lo nombró entre los que habían conseguido, callando un privilegio, entrar en los oficios. Puede ser Yanto de Palencia."
+  },
+  "bon": {
+   "name": "Abram Bonisach",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Judío de Tortosa. En febrero de 1486 el infante Enrique le aplazó tres años el pago de deudas de hasta cuatrocientos florines, con un tercio cada año.",
+   "life_story_es": "Abram Bonisach era judío y vivía en Tortosa. Debía dinero a varias personas. El 9 de febrero de 1486 el infante Enrique le dio, a él y a sus fiadores, tres años para pagar deudas de hasta cuatrocientos florines, un tercio al final de cada año, sin penas ni usuras. Quedaron fuera las dotes, los depósitos, los censales y las deudas ya sentenciadas, entre otras. La carta no dice por qué debía ni a quién.",
+   "spellings": [
+    "Abraham Bonisac"
+   ]
+  },
+  "faraig": {
+   "name": "Faraig Exea",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Moro de Tortosa, del bando de los Exees. En junio de 1482 llevaba tiempo preso con hierros y grillos por el procurador real, y el infante Enrique mandó soltarlo.",
+   "life_story_es": "Faraig Exea era moro de Tortosa, del bando de los Exees, enfrentado al de los Gacenis. Los suyos decían que los dos bandos ya habían firmado la paz cuando el procurador real de la ciudad consiguió una comisión para prenderlos. El procurador encerró a Faraig, con hierros y grillos, y le exigía que hiciera firmar la paz a dos gentilhombres cristianos, Berenguer Ramon y Vallseguer. Los Exees alegaron que un moro no tenía poder sobre ellos y que el procurador favorecía a los contrarios. El 21 de junio de 1482 el infante mandó al baile soltarlo, y si el procurador tenía razones que dar, dejarlo libre con fianza mientras se veían. No se sabe si salió."
+  },
+  "proc": {
+   "descriptor": "[procurador real de Tortosa en 1482]",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Procurador real de Tortosa en 1482. Prendió a los Exees; ellos lo acusaron de ayudar al bando contrario."
+  },
+  "ramon": {
+   "name": "Berenguer Ramon",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Gentilhombre que, según se decía, intervino en la lucha de dos bandos de moros de Tortosa hacia 1482."
+  },
+  "vall": {
+   "name": "Vallseguer",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Gentilhombre que, según se decía, intervino en la lucha de dos bandos de moros de Tortosa hacia 1482."
+  },
+  "serra": {
+   "name": "Berthomeu Serra",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Doctor en leyes encargado en 1482 de oír al procurador real sobre la prisión de Faraig Exea."
+  },
+  "vinas": {
+   "name": "Abram Vinas del Portal",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Judío de Girona acusado en 1491 de fabricar moneda falsa en su casa. No se sabe cómo acabó la causa.",
+   "life_story_es": "Abram Vinas del Portal era judío de Girona. El apellido Vinas se lee con alguna duda. Lo acusaron de haber hecho, o dejado hacer, moneda falsa en su casa, junto con otros a los que la carta no nombra. Llevaba la investigación el baile de los judíos de la ciudad. El 8 de marzo de 1491 el infante Enrique, a petición del procurador fiscal, le mandó acabarla, enviarla cerrada y asegurar entretanto a los que resultaran culpables, sin absolver ni condenar a nadie. La investigación no se ha encontrado."
+  },
+  "baile": {
+   "descriptor": "[baile de los judíos de Girona en 1491]",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Baile de los judíos de Girona en 1491. Investigaba a Abram Vinas del Portal por moneda falsa."
+  },
+  "jaffuda": {
+   "name": "Jaffuda",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Judío de Solsona, médico. En junio de 1488 el infante Enrique lo nombró uno de sus médicos y le permitió andar por Cataluña sin la rodela ni otra señal de judío.",
+   "life_story_es": "Jaffuda era judío de Solsona y había curado a mucha gente en Cataluña. El 2 de junio de 1488, en Barcelona, el infante Enrique lo nombró su médico de por vida, con el sueldo y las honras de los demás. El escribano había puesto que sería el médico principal, y lo tachó en cada línea. Podía ir por toda Cataluña sin rodela ni señal en la ropa, vestir paños de lana o seda de cualquier color y quedarse en Barcelona y en otras ciudades cuanto quisiera, a pesar de las prohibiciones, sin pedir permiso ni presentarse al baile. La carta no da su apellido.",
+   "spellings": [
+    "Jafuda"
+   ]
+  },
+  "monfort": {
+   "name": "Jacobus de Monfort",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Regente de la tesorería del rey. En 1489 cobró trescientos sueldos de la aljama de los judíos de Cervera por un perdón.",
+   "spellings": [
+    "Ja. Monfort"
+   ]
+  }
+ },
+ "collectives": {
+  "alj": {
+   "description_es": "Aljama de los judíos de Tortosa",
+   "type": "aljama",
+   "sex": "mixed",
+   "place": "Tortosa (Tarragona)",
+   "date": "1484..1486",
+   "level": "main",
+   "source": "r3801",
+   "page": "img 114"
+  },
+  "exe": {
+   "description_es": "Los Exees, familia o bando de moros de Tortosa",
+   "type": "family",
+   "sex": "mixed",
+   "place": "Tortosa (Tarragona)",
+   "date": "1482",
+   "level": "main",
+   "source": "r3859",
+   "page": "f. 84v",
+   "note": "La carta no dice si todos eran parientes: los llama así por el nombre."
+  },
+  "gac": {
+   "description_es": "Los Gacenis, familia o bando de moros de Tortosa, contrario a los Exees",
+   "type": "family",
+   "sex": "mixed",
+   "place": "Tortosa (Tarragona)",
+   "date": "1482",
+   "level": "connected",
+   "source": "r3859",
+   "page": "f. 84v",
+   "note": "Nombre de lectura dudosa."
+  },
+  "cer": {
+   "description_es": "Aljama de los judíos de Cervera, con sus secretarios",
+   "type": "aljama",
+   "sex": "mixed",
+   "place": "Cervera (Lleida)",
+   "date": "1489",
+   "level": "main",
+   "source": "r3803",
+   "page": "f. 89r"
+  }
+ },
+ "events": {
+  "sent": {
+   "title_es": "Un juez del obispo de Barcelona prohíbe casarse a dos griegos parientes en tercer grado",
+   "type": "PROSECUTION",
+   "date": "1486-02-25",
+   "description_es": "Juan de Costa, que se dice conde y capitán de una compañía de griegos, denuncia a Andreas y a Gerana, de su compañía, porque quieren casarse siendo parientes en tercer grado, y los acusa de vivir amancebados. Los dos confiesan el parentesco y otros griegos lo confirman. El oficial prohíbe el matrimonio bajo pena de excomunión y manda que a los ocho días Andreas ya no viva con ella. No condena en costas a nadie. Se dicta en Santa María del Mar, un sábado.",
+   "source": "r3801",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "happened",
+   "page": "ff. 178v-179r",
+   "offences": [
+    "concubinage"
+   ],
+   "groups": [
+    "ORI.GREEK"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 88
+  },
+  "exec": {
+   "title_es": "El infante Enrique manda separar a dos griegos parientes, a petición de Juan de Costa",
+   "type": "PROSECUTION",
+   "date": "1486-02-25..1486-03-31",
+   "description_es": "El infante copia la sentencia del oficial del obispo y manda al veguer y al subveguer de Vic y Osona y a los demás oficiales reales que obliguen a Andreas y a Gerana a cumplirla y no los dejen vivir juntos. Pena de mil florines para el oficial que no obedezca. La carta lleva fecha de 5 de febrero, anterior a la sentencia que copia. El escribano debió de equivocarse, quizá por marzo.",
+   "source": "r3801",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "date_kind": "unknown",
+   "page": "ff. 178v-179r",
+   "groups": [
+    "ORI.GREEK"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 85
+  },
+  "of1": {
+   "title_es": "Ocho judíos de Tortosa piden entrar en los oficios de su aljama y el infante lo manda",
+   "type": "GRACE",
+   "date": "1484-08-31",
+   "description_es": "Ocho judíos dicen que pagan todas las cargas de la aljama y que los regidores, por pasiones e intereses propios, los echan de los oficios. El infante Enrique manda admitirlos en todas las elecciones, según un privilegio que el rey dio a la aljama en Lleida. A Bonjua Jona y a Yanto de Palencia no los deja ser clavarios, y no dice por qué. Pena de mil florines. Un mes después revoca la orden.",
+   "source": "r3801",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "page": "imgs 114-115",
+   "response": "granted",
+   "groups": [
+    "REL.JEW"
+   ],
+   "reading_confidence": 85,
+   "interpretation_confidence": 90,
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text"
+    }
+   ]
+  },
+  "of2": {
+   "title_es": "El infante Enrique revoca la orden que abría los oficios de la aljama de Tortosa",
+   "type": "GRACE",
+   "date": "1484-09",
+   "description_es": "La aljama alega que un privilegio del rey y el sorteo (insaculación) que mandó hacer fijan cómo se eligen sus oficiales, y que Gento de Pollença, Josephus Cap y otros callaron eso cuando consiguieron su carta. El infante deja sin efecto la orden de agosto y manda hacer la elección según el privilegio. El día se lee con duda: 28 de septiembre.",
+   "source": "r3801",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "page": "ff. 55v-56r",
+   "response": "granted",
+   "groups": [
+    "REL.JEW"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 88,
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "maintains",
+     "mechanism": "refuse",
+     "basis": "text"
+    }
+   ]
+  },
+  "mor": {
+   "title_es": "El infante Enrique da tres años de plazo por sus deudas a Abram Bonisach, judío de Tortosa",
+   "type": "GRACE",
+   "date": "1486-02-09",
+   "description_es": "La carta va al gobernador, a los oficiales y jueces de Tortosa y a los adelantados de su aljama. Vale para deudas de hasta cuatrocientos florines con cristianos, judíos o moros, y alcanza a los fiadores. Bonisach pagará un tercio al fin de cada año. Se exceptúan, entre otras, dotes, ventas de bienes raíces, depósitos, censales y deudas con sentencia firme. Pena de quinientos florines de oro.",
+   "source": "r3801",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "page": "imgs 371-372",
+   "response": "granted",
+   "groups": [
+    "REL.JEW"
+   ],
+   "reading_confidence": 85,
+   "interpretation_confidence": 88
+  },
+  "pres": {
+   "title_es": "El procurador real de Tortosa encierra con grillos a Faraig Exea, moro",
+   "type": "PROSECUTION",
+   "date": "..1482-06-21",
+   "description_es": "Según los Exees, el procurador real consiguió en Barcelona una comisión para prenderlos, con la excusa de hacer paz entre ellos y los Gacenis, aunque la paz ya estaba firmada. Prendió a Faraig Exea y lo tuvo con hierros y grillos para que hiciera firmar la paz a dos gentilhombres. Otros Exees huyeron de la ciudad al verlo.",
+   "source": "r3859",
+   "reality": "alleged",
+   "level": "main",
+   "place": "Tortosa (Tarragona)",
+   "place_role": "happened",
+   "date_kind": "unknown",
+   "page": "ff. 84v-85r",
+   "speaker": "complainant",
+   "groups": [
+    "REL.MUSLIM"
+   ],
+   "reading_confidence": 87,
+   "interpretation_confidence": 85
+  },
+  "solt": {
+   "title_es": "El infante Enrique manda soltar a Faraig Exea y dejar volver a los Exees a Tortosa",
+   "type": "GRACE",
+   "date": "1482-06-21",
+   "description_es": "Manda al baile de Tortosa soltar a Faraig Exea. Si el procurador real cree tener razones, irá en diez días ante el doctor Berthomeu Serra, y mientras tanto el preso saldrá con fianza, obligado a volver en tres días si lo llaman. Los moros que huyeron podrán volver y vivir en la ciudad si la paz está firmada. Pena de mil florines de oro.",
+   "source": "r3859",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "page": "ff. 84v-85v",
+   "response": "granted",
+   "groups": [
+    "REL.MUSLIM"
+   ],
+   "reading_confidence": 87,
+   "interpretation_confidence": 88,
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text"
+    },
+    {
+     "domain": "residence",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text"
+    }
+   ]
+  },
+  "falsa": {
+   "title_es": "El infante Enrique reclama la investigación contra Abram Vinas del Portal, judío de Girona, por moneda falsa",
+   "type": "PROSECUTION",
+   "date": "1491-03-08",
+   "description_es": "Manda al baile de los judíos de Girona acabar la investigación y enviarla cerrada y sellada al Consejo real. Mientras, debe asegurar a las personas que resulten culpables y no puede pactar, absolver, condenar ni soltar a nadie. Lo pide el procurador fiscal. Pena de quinientos florines de oro.",
+   "source": "r3859",
+   "reality": "established",
+   "level": "main",
+   "place": "Figueres (Girona)",
+   "place_role": "decided",
+   "page": "img 257",
+   "offences": [
+    "fraud_forgery"
+   ],
+   "groups": [
+    "REL.JEW"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90
+  },
+  "med": {
+   "title_es": "El infante Enrique nombra médico suyo a Jaffuda, judío de Solsona, y lo libra de la señal",
+   "type": "GRACE",
+   "date": "1488-06-02",
+   "description_es": "Lo nombra de por vida, con la paga ordinaria de sus otros médicos. Podrá ir por Cataluña sin rodela ni la señal que suelen llevar los judíos, vestir lana o seda de cualquier color y estar en Barcelona y en otras ciudades y villas, a pesar de las prohibiciones, sin licencia y sin presentarse al baile. Pena de mil florines de oro. El borrador decía médico principal (protofísico) y se tachó.",
+   "source": "r3803",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "page": "ff. 50r-51r",
+   "response": "granted",
+   "groups": [
+    "REL.JEW"
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 92,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "eases",
+     "mechanism": "exempt",
+     "basis": "text"
+    },
+    {
+     "domain": "residence",
+     "direction": "eases",
+     "mechanism": "exempt",
+     "basis": "text"
+    }
+   ]
+  },
+  "perd": {
+   "title_es": "El infante Enrique perdona a los judíos de Cervera por trescientos sueldos",
+   "type": "GRACE",
+   "date": "1489-02-13",
+   "description_es": "Perdona a los secretarios, los oficiales y todos los judíos y judías de la aljama, como si estuvieran nombrados uno por uno, las penas por contratos con más usura de la permitida en Cataluña y cualquier otro delito, sabido u oculto. No entran la lesa majestad, la moneda falsa, el homicidio, la sodomía ni la mutilación. Los procesos quedan anulados. Que haya perdón no prueba que hubiera delitos: la carta dice «hayáis incurrido o se diga que incurristeis». Pena de tres mil florines de oro para el oficial que no lo respete.",
+   "source": "r3803",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "page": "ff. 89r-90r",
+   "response": "granted",
+   "groups": [
+    "REL.JEW"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "mixed",
+     "mechanism": "exempt",
+     "basis": "text"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "exec",
+   "predicate": "occurred_on",
+   "source": "r3801",
+   "date": "1486-02-05",
+   "value": "Fecha escrita en la carta, imposible porque copia una sentencia del 25 de febrero",
+   "speaker": "administration",
+   "page": "f. 179r",
+   "quote": "Dat(um) Barch(ino)ne v die mensis februarii"
+  },
+  {
+   "subject": "exec",
+   "predicate": "follows",
+   "source": "r3801",
+   "object": "sent",
+   "speaker": "researcher",
+   "modality": "deduced"
+  },
+  {
+   "subject": "P-e2d71cc348d5",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "sent",
+   "value": "complainant",
+   "page": "f. 178v",
+   "quote": "Visa denunciacione per Nobilem costa comitem ac Capitaneu(m) vt se asseruit societatis Grecor(um)"
+  },
+  {
+   "subject": "P-e2d71cc348d5",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "exec",
+   "value": "petitioner",
+   "page": "f. 179r",
+   "quote": "ad supplicacione(m) perhumilim(am) per dictum comitem nob(is) factam"
+  },
+  {
+   "subject": "rius",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "sent",
+   "value": "judge",
+   "page": "f. 178v"
+  },
+  {
+   "subject": "P-0579dc75b14b",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "exec",
+   "value": "author",
+   "page": "f. 179r"
+  },
+  {
+   "subject": "andreas",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "sent",
+   "value": "accused",
+   "page": "f. 178v",
+   "modality": "charged",
+   "speaker": "complainant",
+   "speaker_id": "P-e2d71cc348d5",
+   "presence": "present",
+   "offences": [
+    {
+     "code": "concubinage",
+     "our_words": "concubinato, según la denuncia de Costa"
+    }
+   ],
+   "quote": "dictus costa dictos Andream et Geranam in concubinatu eos acusabat",
+   "place": "Barcelona"
+  },
+  {
+   "subject": "andreas",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "exec",
+   "value": "affected",
+   "page": "f. 179r",
+   "quote": "prohibendo ip(s)os in dedecus et contemptum sancte matris Eccl(es)ie ab inde simul viuere et cohabitare"
+  },
+  {
+   "subject": "andreas",
+   "predicate": "testimony",
+   "source": "r3801",
+   "value": "Confiesa que es pariente en tercer grado de la persona con quien quiere casarse",
+   "speaker": "self",
+   "modality": "recorded",
+   "date_said": "1486-02",
+   "said_in": "sent",
+   "page": "f. 178v",
+   "quote": "coram nobis ip(s)os tercio gradu consanguinitat(is) se attinge(re) confessi fueru(n)t"
+  },
+  {
+   "subject": "andreas",
+   "predicate": "member_of",
+   "source": "r3801",
+   "object": "C-f528952aa352",
+   "date": "1486-02",
+   "speaker": "complainant",
+   "speaker_id": "P-e2d71cc348d5",
+   "modality": "alleged",
+   "page": "f. 178v",
+   "quote": "cum in eius societate seu Capitania vt asserit essent"
+  },
+  {
+   "subject": "andreas",
+   "predicate": "group",
+   "source": "r3801",
+   "value": "ORI.GREEK",
+   "term": "societatis Grecor(um)",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1486-02-25",
+   "page": "f. 178v",
+   "note": "El nombre se da a la compañía en la que iban, no a cada uno."
+  },
+  {
+   "subject": "gerana",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "sent",
+   "value": "accused",
+   "page": "f. 178v",
+   "modality": "charged",
+   "speaker": "complainant",
+   "speaker_id": "P-e2d71cc348d5",
+   "presence": "present",
+   "offences": [
+    {
+     "code": "concubinage",
+     "our_words": "concubinato, según la denuncia de Costa"
+    }
+   ],
+   "quote": "dictus costa dictos Andream et Geranam in concubinatu eos acusabat",
+   "place": "Barcelona"
+  },
+  {
+   "subject": "gerana",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "exec",
+   "value": "affected",
+   "page": "f. 179r",
+   "quote": "prohibendo ip(s)os in dedecus et contemptum sancte matris Eccl(es)ie ab inde simul viuere et cohabitare"
+  },
+  {
+   "subject": "gerana",
+   "predicate": "testimony",
+   "source": "r3801",
+   "value": "Confiesa que es pariente en tercer grado de la persona con quien quiere casarse",
+   "speaker": "self",
+   "modality": "recorded",
+   "date_said": "1486-02",
+   "said_in": "sent",
+   "page": "f. 178v",
+   "quote": "coram nobis ip(s)os tercio gradu consanguinitat(is) se attinge(re) confessi fueru(n)t"
+  },
+  {
+   "subject": "gerana",
+   "predicate": "member_of",
+   "source": "r3801",
+   "object": "C-f528952aa352",
+   "date": "1486-02",
+   "speaker": "complainant",
+   "speaker_id": "P-e2d71cc348d5",
+   "modality": "alleged",
+   "page": "f. 178v",
+   "quote": "cum in eius societate seu Capitania vt asserit essent"
+  },
+  {
+   "subject": "gerana",
+   "predicate": "group",
+   "source": "r3801",
+   "value": "ORI.GREEK",
+   "term": "societatis Grecor(um)",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1486-02-25",
+   "page": "f. 178v",
+   "note": "El nombre se da a la compañía en la que iban, no a cada uno."
+  },
+  {
+   "subject": "gerana",
+   "predicate": "relative_of",
+   "source": "r3801",
+   "object": "andreas",
+   "value": "pariente en tercer grado de consanguinidad",
+   "basis": "written",
+   "speaker": "self",
+   "modality": "recorded",
+   "page": "f. 178v"
+  },
+  {
+   "subject": "andreas",
+   "predicate": "partner_of",
+   "source": "r3801",
+   "object": "gerana",
+   "basis": "written",
+   "speaker": "complainant",
+   "speaker_id": "P-e2d71cc348d5",
+   "modality": "alleged",
+   "date": "1486-02",
+   "page": "f. 178v",
+   "note": "Querían casarse. El oficial lo prohibió."
+  },
+  {
+   "subject": "georgius",
+   "predicate": "father_of",
+   "source": "r3801",
+   "object": "andreas",
+   "basis": "written",
+   "page": "f. 178v",
+   "quote": "Andreas filius Georgii"
+  },
+  {
+   "subject": "P-e2d71cc348d5",
+   "predicate": "other",
+   "source": "r3801",
+   "value": "conde y capitán de la compañía de griegos, según dice él",
+   "speaker": "self",
+   "modality": "alleged",
+   "date": "1486-02-25",
+   "page": "f. 178v",
+   "quote": "comit(is) et Capitanei vt se asserit societatis Grecor(um)"
+  },
+  {
+   "subject": "exec",
+   "predicate": "threatens",
+   "source": "r3801",
+   "value": "Pena para el oficial que no cumpla la orden",
+   "speaker": "administration",
+   "page": "f. 179r",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "mil florines"
+    }
+   ]
+  },
+  {
+   "subject": "sent",
+   "predicate": "threatens",
+   "source": "r3801",
+   "value": "Excomunión si se casan o si Andreas sigue viviendo con Gerana pasados ocho días",
+   "speaker": "judge",
+   "page": "f. 178v",
+   "penalties": [
+    {
+     "kind": "other",
+     "state": "threatened",
+     "our_words": "excomunión"
+    }
+   ]
+  },
+  {
+   "subject": "alj",
+   "predicate": "group",
+   "source": "r3801",
+   "value": "REL.JEW",
+   "term": "Aljama de Juheus",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1484-08-31",
+   "page": "img 114"
+  },
+  {
+   "subject": "of2",
+   "predicate": "revokes",
+   "source": "r3801",
+   "object": "of1",
+   "value": "whole",
+   "speaker": "administration",
+   "page": "f. 55v",
+   "quote": "l(itte)ris n(ost)ris antedictis quor(um) effectu(m) pro obseruancia d(i)c(t)i p(ri)uilegii tollimus"
+  },
+  {
+   "subject": "jona",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "of1",
+   "value": "petitioner",
+   "page": "img 114",
+   "quote": "bonjua jona",
+   "outcomes": [
+    {
+     "code": "claim_won",
+     "date": "1484-08-31"
+    },
+    {
+     "code": "revoked",
+     "date": "1484-09"
+    }
+   ]
+  },
+  {
+   "subject": "jona",
+   "predicate": "member_of",
+   "source": "r3801",
+   "object": "alj",
+   "page": "img 114",
+   "date": "1484"
+  },
+  {
+   "subject": "jona",
+   "predicate": "group",
+   "source": "r3801",
+   "value": "REL.JEW",
+   "term": "Juheus dela dita Aljama",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1484-08-31",
+   "page": "img 114"
+  },
+  {
+   "subject": "yanto",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "of1",
+   "value": "petitioner",
+   "page": "img 114",
+   "quote": "yantho de palencia",
+   "outcomes": [
+    {
+     "code": "claim_won",
+     "date": "1484-08-31"
+    },
+    {
+     "code": "revoked",
+     "date": "1484-09"
+    }
+   ]
+  },
+  {
+   "subject": "yanto",
+   "predicate": "member_of",
+   "source": "r3801",
+   "object": "alj",
+   "page": "img 114",
+   "date": "1484"
+  },
+  {
+   "subject": "yanto",
+   "predicate": "group",
+   "source": "r3801",
+   "value": "REL.JEW",
+   "term": "Juheus dela dita Aljama",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1484-08-31",
+   "page": "img 114"
+  },
+  {
+   "subject": "cohen",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "of1",
+   "value": "petitioner",
+   "page": "img 114",
+   "quote": "benuenist cohen",
+   "outcomes": [
+    {
+     "code": "claim_won",
+     "date": "1484-08-31"
+    },
+    {
+     "code": "revoked",
+     "date": "1484-09"
+    }
+   ]
+  },
+  {
+   "subject": "cohen",
+   "predicate": "member_of",
+   "source": "r3801",
+   "object": "alj",
+   "page": "img 114",
+   "date": "1484"
+  },
+  {
+   "subject": "cohen",
+   "predicate": "group",
+   "source": "r3801",
+   "value": "REL.JEW",
+   "term": "Juheus dela dita Aljama",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1484-08-31",
+   "page": "img 114"
+  },
+  {
+   "subject": "aroni",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "of1",
+   "value": "petitioner",
+   "page": "img 114",
+   "quote": "Mosse aroni",
+   "outcomes": [
+    {
+     "code": "claim_won",
+     "date": "1484-08-31"
+    },
+    {
+     "code": "revoked",
+     "date": "1484-09"
+    }
+   ]
+  },
+  {
+   "subject": "aroni",
+   "predicate": "member_of",
+   "source": "r3801",
+   "object": "alj",
+   "page": "img 114",
+   "date": "1484"
+  },
+  {
+   "subject": "aroni",
+   "predicate": "group",
+   "source": "r3801",
+   "value": "REL.JEW",
+   "term": "Juheus dela dita Aljama",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1484-08-31",
+   "page": "img 114"
+  },
+  {
+   "subject": "levi",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "of1",
+   "value": "petitioner",
+   "page": "img 114",
+   "quote": "Mosse leui",
+   "outcomes": [
+    {
+     "code": "claim_won",
+     "date": "1484-08-31"
+    },
+    {
+     "code": "revoked",
+     "date": "1484-09"
+    }
+   ]
+  },
+  {
+   "subject": "levi",
+   "predicate": "member_of",
+   "source": "r3801",
+   "object": "alj",
+   "page": "img 114",
+   "date": "1484"
+  },
+  {
+   "subject": "levi",
+   "predicate": "group",
+   "source": "r3801",
+   "value": "REL.JEW",
+   "term": "Juheus dela dita Aljama",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1484-08-31",
+   "page": "img 114"
+  },
+  {
+   "subject": "jento",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "of1",
+   "value": "petitioner",
+   "page": "img 114",
+   "quote": "Iento toledano",
+   "outcomes": [
+    {
+     "code": "claim_won",
+     "date": "1484-08-31"
+    },
+    {
+     "code": "revoked",
+     "date": "1484-09"
+    }
+   ]
+  },
+  {
+   "subject": "jento",
+   "predicate": "member_of",
+   "source": "r3801",
+   "object": "alj",
+   "page": "img 114",
+   "date": "1484"
+  },
+  {
+   "subject": "jento",
+   "predicate": "group",
+   "source": "r3801",
+   "value": "REL.JEW",
+   "term": "Juheus dela dita Aljama",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1484-08-31",
+   "page": "img 114"
+  },
+  {
+   "subject": "cap",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "of1",
+   "value": "petitioner",
+   "page": "img 114",
+   "quote": "Juceff cap",
+   "outcomes": [
+    {
+     "code": "claim_won",
+     "date": "1484-08-31"
+    },
+    {
+     "code": "revoked",
+     "date": "1484-09"
+    }
+   ]
+  },
+  {
+   "subject": "cap",
+   "predicate": "member_of",
+   "source": "r3801",
+   "object": "alj",
+   "page": "img 114",
+   "date": "1484"
+  },
+  {
+   "subject": "cap",
+   "predicate": "group",
+   "source": "r3801",
+   "value": "REL.JEW",
+   "term": "Juheus dela dita Aljama",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1484-08-31",
+   "page": "img 114"
+  },
+  {
+   "subject": "albar",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "of1",
+   "value": "petitioner",
+   "page": "img 114",
+   "quote": "Salom albar",
+   "outcomes": [
+    {
+     "code": "claim_won",
+     "date": "1484-08-31"
+    },
+    {
+     "code": "revoked",
+     "date": "1484-09"
+    }
+   ]
+  },
+  {
+   "subject": "albar",
+   "predicate": "member_of",
+   "source": "r3801",
+   "object": "alj",
+   "page": "img 114",
+   "date": "1484"
+  },
+  {
+   "subject": "albar",
+   "predicate": "group",
+   "source": "r3801",
+   "value": "REL.JEW",
+   "term": "Juheus dela dita Aljama",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1484-08-31",
+   "page": "img 114"
+  },
+  {
+   "subject": "jona",
+   "predicate": "testimony",
+   "source": "r3801",
+   "value": "Los ocho dicen que pagan las cargas de la aljama como los demás y que los echan de los oficios sin razón",
+   "speaker": "self",
+   "modality": "alleged",
+   "date_said": "1484-08",
+   "said_in": "of1",
+   "page": "imgs 114-115",
+   "quote": "los expellin e foragitau de tots los officis dela dita Aljama"
+  },
+  {
+   "subject": "gento",
+   "predicate": "member_of",
+   "source": "r3801",
+   "object": "alj",
+   "page": "f. 55v",
+   "date": "1484"
+  },
+  {
+   "subject": "gento",
+   "predicate": "group",
+   "source": "r3801",
+   "value": "REL.JEW",
+   "term": "Judei d(i)c(t)e aljame",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1484-09",
+   "page": "f. 55v"
+  },
+  {
+   "subject": "gento",
+   "predicate": "possibly_same",
+   "source": "r3801",
+   "object": "yanto",
+   "probability": 75,
+   "arguments": [
+    "+ la segunda carta anula la primera y nombra a sus peticionarios; Josephus Cap está en las dos",
+    "+ Yanto y Gento son grafías posibles de un mismo nombre",
+    "- Palencia y Pollença son lugares distintos, y la primera carta escribe también Placencia",
+    "- en la primera carta hay otro Jento, Toledano"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "gento",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "of2",
+   "value": "affected",
+   "page": "f. 55v",
+   "speaker": "litigant",
+   "speaker_id": "alj",
+   "modality": "alleged",
+   "quote": "Gento de pollença / Jusephus cap et alii"
+  },
+  {
+   "subject": "cap",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "of2",
+   "value": "affected",
+   "page": "f. 55v",
+   "speaker": "litigant",
+   "speaker_id": "alj",
+   "modality": "alleged",
+   "quote": "Gento de pollença / Jusephus cap et alii"
+  },
+  {
+   "subject": "alj",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "of2",
+   "value": "petitioner",
+   "page": "f. 55v"
+  },
+  {
+   "subject": "alj",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "of1",
+   "value": "affected",
+   "page": "img 114"
+  },
+  {
+   "subject": "P-0579dc75b14b",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "of1",
+   "value": "signatory",
+   "page": "img 115"
+  },
+  {
+   "subject": "P-0579dc75b14b",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "of2",
+   "value": "author",
+   "page": "f. 55v"
+  },
+  {
+   "subject": "of1",
+   "predicate": "threatens",
+   "source": "r3801",
+   "value": "Pena para los oficiales de la aljama que no obedezcan",
+   "speaker": "administration",
+   "page": "img 115",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "mil florines"
+    }
+   ]
+  },
+  {
+   "subject": "bon",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "mor",
+   "value": "beneficiary",
+   "page": "img 371",
+   "quote": "elongasse penis et vsuris cessantib(us) quibuscumq(ue) fidelem seruu(m) Camere regie Abram bonisach Judeum"
+  },
+  {
+   "subject": "P-0579dc75b14b",
+   "predicate": "takes_part_in",
+   "source": "r3801",
+   "object": "mor",
+   "value": "author",
+   "page": "img 371"
+  },
+  {
+   "subject": "bon",
+   "predicate": "group",
+   "source": "r3801",
+   "value": "REL.JEW",
+   "term": "Judeum",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1486-02-09",
+   "page": "img 371"
+  },
+  {
+   "subject": "bon",
+   "predicate": "resides_in",
+   "source": "r3801",
+   "value": "Tortosa (Tarragona)",
+   "date": "1486",
+   "speaker": "administration",
+   "page": "img 371",
+   "quote": "Judeum d(i)c(t)e ciuitatis dertuse habitatore(m)"
+  },
+  {
+   "subject": "bon",
+   "predicate": "property",
+   "source": "r3801",
+   "value": "Deudas aplazadas tres años, hasta un máximo de cuatrocientos florines",
+   "date": "1486-02-09",
+   "speaker": "administration",
+   "page": "img 371",
+   "quote": "vsq(ue) ad quantitate(m) Quadringentor(um) flor(enorum)",
+   "note": "Es el tope de la gracia, no la suma que debía.",
+   "money": [
+    {
+     "kind": "loan",
+     "amount": "0..400 florin",
+     "system": "BCN",
+     "direction": "out",
+     "payment": "owed"
+    }
+   ]
+  },
+  {
+   "subject": "mor",
+   "predicate": "threatens",
+   "source": "r3801",
+   "value": "Pena para quien no respete el plazo",
+   "speaker": "administration",
+   "page": "img 372",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "quinientos florines de oro de Aragón"
+    }
+   ]
+  },
+  {
+   "subject": "solt",
+   "predicate": "follows",
+   "source": "r3859",
+   "object": "pres",
+   "speaker": "researcher",
+   "modality": "deduced"
+  },
+  {
+   "subject": "faraig",
+   "predicate": "takes_part_in",
+   "source": "r3859",
+   "object": "pres",
+   "value": "victim",
+   "page": "f. 85r",
+   "speaker": "complainant",
+   "speaker_id": "exe",
+   "modality": "alleged",
+   "presence": "present",
+   "harms": [
+    {
+     "code": "confinement",
+     "our_words": "encerrado con hierros y grillos"
+    }
+   ],
+   "quote": "carrega(n)t aquell de ferros e grillos",
+   "place": "Tortosa (Tarragona)"
+  },
+  {
+   "subject": "proc",
+   "predicate": "takes_part_in",
+   "source": "r3859",
+   "object": "pres",
+   "value": "enforcer",
+   "page": "f. 84v",
+   "speaker": "complainant",
+   "speaker_id": "exe",
+   "modality": "alleged",
+   "quote": "haueu p(ro)cehit ab suma diligencia a capcio d(e)les p(er)sones dels dits Exees"
+  },
+  {
+   "subject": "exe",
+   "predicate": "takes_part_in",
+   "source": "r3859",
+   "object": "pres",
+   "value": "affected",
+   "page": "f. 84v",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "ramon",
+   "predicate": "takes_part_in",
+   "source": "r3859",
+   "object": "pres",
+   "value": "mentioned",
+   "page": "f. 85r",
+   "modality": "alleged",
+   "speaker": "not_recorded",
+   "quote": "bere(n)guer ramo[n]"
+  },
+  {
+   "subject": "vall",
+   "predicate": "takes_part_in",
+   "source": "r3859",
+   "object": "pres",
+   "value": "mentioned",
+   "page": "f. 85r",
+   "modality": "alleged",
+   "speaker": "not_recorded",
+   "quote": "vallseguer"
+  },
+  {
+   "subject": "exe",
+   "predicate": "takes_part_in",
+   "source": "r3859",
+   "object": "solt",
+   "value": "petitioner",
+   "page": "f. 84v",
+   "quote": "moros dela dita Ciutat apellats los Exees"
+  },
+  {
+   "subject": "faraig",
+   "predicate": "takes_part_in",
+   "source": "r3859",
+   "object": "solt",
+   "value": "beneficiary",
+   "page": "f. 85r",
+   "quote": "lo dit faraig Exea d(e)les presons e carcres en los quals es detengut solteu e delliureu"
+  },
+  {
+   "subject": "proc",
+   "predicate": "takes_part_in",
+   "source": "r3859",
+   "object": "solt",
+   "value": "affected",
+   "page": "f. 85v"
+  },
+  {
+   "subject": "serra",
+   "predicate": "takes_part_in",
+   "source": "r3859",
+   "object": "solt",
+   "value": "judge",
+   "page": "f. 85v"
+  },
+  {
+   "subject": "P-0579dc75b14b",
+   "predicate": "takes_part_in",
+   "source": "r3859",
+   "object": "solt",
+   "value": "author",
+   "page": "f. 84v"
+  },
+  {
+   "subject": "exe",
+   "predicate": "group",
+   "source": "r3859",
+   "value": "REL.MUSLIM",
+   "term": "moros",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1482-06-21",
+   "page": "f. 84v"
+  },
+  {
+   "subject": "gac",
+   "predicate": "group",
+   "source": "r3859",
+   "value": "REL.MUSLIM",
+   "term": "moros",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1482-06-21",
+   "page": "f. 84v"
+  },
+  {
+   "subject": "faraig",
+   "predicate": "group",
+   "source": "r3859",
+   "value": "REL.MUSLIM",
+   "term": "moro",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1482-06-21",
+   "page": "f. 84v"
+  },
+  {
+   "subject": "faraig",
+   "predicate": "group",
+   "source": "r3859",
+   "value": "LEG.PRISONER",
+   "term": "detengut",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1482-06-21",
+   "page": "f. 85r"
+  },
+  {
+   "subject": "faraig",
+   "predicate": "member_of",
+   "source": "r3859",
+   "object": "exe",
+   "page": "f. 84v",
+   "quote": "apellat faraig exea dela part dels dits exees"
+  },
+  {
+   "subject": "proc",
+   "predicate": "testimony",
+   "source": "r3859",
+   "value": "Dice que prendió a los Exees por el bien de la paz y que Faraig tiene dos gentilhombres que deben firmarla",
+   "speaker": "complainant",
+   "speaker_id": "exe",
+   "modality": "alleged",
+   "page": "ff. 84v-85r",
+   "note": "Lo cuentan los Exees; no se ha leído al procurador."
+  },
+  {
+   "subject": "exe",
+   "predicate": "testimony",
+   "source": "r3859",
+   "value": "Un moro no tiene fuerza, dominio ni jurisdicción sobre unos gentilhombres para obligarlos a firmar la paz",
+   "speaker": "self",
+   "modality": "alleged",
+   "date_said": "1482-06",
+   "said_in": "solt",
+   "page": "f. 85r",
+   "quote": "lo dit moro no tenga força domini potestat o Jurisdiccio algu(n)a en los dits gentils homens"
+  },
+  {
+   "subject": "solt",
+   "predicate": "threatens",
+   "source": "r3859",
+   "value": "Pena para el baile y el procurador si no obedecen",
+   "speaker": "administration",
+   "page": "f. 85r",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "mil florines de oro"
+    }
+   ]
+  },
+  {
+   "subject": "vinas",
+   "predicate": "takes_part_in",
+   "source": "r3859",
+   "object": "falsa",
+   "value": "accused",
+   "page": "img 257",
+   "modality": "charged",
+   "speaker": "prosecutor",
+   "offences": [
+    {
+     "code": "fraud_forgery",
+     "our_words": "fabricar moneda falsa en su casa"
+    }
+   ],
+   "quote": "delatum q(uod) in domo sua cudit et seu fabricauit aut cudi et fabricari fecit et p(er)misit falsam monetam"
+  },
+  {
+   "subject": "baile",
+   "predicate": "takes_part_in",
+   "source": "r3859",
+   "object": "falsa",
+   "value": "enforcer",
+   "page": "img 257"
+  },
+  {
+   "subject": "P-0579dc75b14b",
+   "predicate": "takes_part_in",
+   "source": "r3859",
+   "object": "falsa",
+   "value": "author",
+   "page": "img 257"
+  },
+  {
+   "subject": "vinas",
+   "predicate": "group",
+   "source": "r3859",
+   "value": "REL.JEW",
+   "term": "Judeum dicte Ciuitatis Gerunde",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1491-03-08",
+   "page": "img 257"
+  },
+  {
+   "subject": "vinas",
+   "predicate": "resides_in",
+   "source": "r3859",
+   "value": "Girona",
+   "date": "1491",
+   "speaker": "administration",
+   "page": "img 257",
+   "note": "La carta lo llama judío de la ciudad de Girona y habla de su casa."
+  },
+  {
+   "subject": "falsa",
+   "predicate": "threatens",
+   "source": "r3859",
+   "value": "Pena para el baile si no obedece",
+   "speaker": "administration",
+   "page": "img 257",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "quinientos florines de oro"
+    }
+   ]
+  },
+  {
+   "subject": "jaffuda",
+   "predicate": "takes_part_in",
+   "source": "r3803",
+   "object": "med",
+   "value": "beneficiary",
+   "page": "f. 50r",
+   "quote": "tui Jaffude Judei ville Solsone"
+  },
+  {
+   "subject": "P-0579dc75b14b",
+   "predicate": "takes_part_in",
+   "source": "r3803",
+   "object": "med",
+   "value": "signatory",
+   "page": "f. 51r"
+  },
+  {
+   "subject": "jaffuda",
+   "predicate": "group",
+   "source": "r3803",
+   "value": "REL.JEW",
+   "term": "Judei ville Solsone",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1488-06-02",
+   "page": "f. 50r"
+  },
+  {
+   "subject": "jaffuda",
+   "predicate": "resides_in",
+   "source": "r3803",
+   "value": "Solsona (Lleida)",
+   "date": "1488",
+   "speaker": "administration",
+   "page": "f. 50r"
+  },
+  {
+   "subject": "jaffuda",
+   "predicate": "occupation",
+   "source": "r3803",
+   "value": "médico",
+   "term": "fisicum nostrum",
+   "speaker": "administration",
+   "date": "1488-06-02",
+   "page": "f. 50v",
+   "quote": "diuersos Langores et Infirmitates multor(um) hominum In hoc Cathalonie principatu"
+  },
+  {
+   "subject": "jaffuda",
+   "predicate": "dress",
+   "source": "r3803",
+   "value": "Licencia para ir sin rodela ni señal de judío y vestir lana o seda de cualquier color",
+   "speaker": "administration",
+   "modality": "ordered",
+   "date": "1488-06-02",
+   "page": "f. 50v",
+   "quote": "sine rodeta siue signo Judeis Inuestime(n)tis eorum defferri consueto"
+  },
+  {
+   "subject": "med",
+   "predicate": "threatens",
+   "source": "r3803",
+   "value": "Pena para los oficiales que no lo respeten",
+   "speaker": "administration",
+   "page": "f. 50v",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "mil florines de oro"
+    }
+   ]
+  },
+  {
+   "subject": "cer",
+   "predicate": "takes_part_in",
+   "source": "r3803",
+   "object": "perd",
+   "value": "beneficiary",
+   "page": "f. 89r",
+   "quote": "Judeis et Judeabus illius quos et quas hic haberi volumus pro sufficienter exp(re)ssis ac si nominatim descripti",
+   "outcomes": [
+    {
+     "code": "pardoned",
+     "date": "1489-02-13"
+    }
+   ]
+  },
+  {
+   "subject": "P-0579dc75b14b",
+   "predicate": "takes_part_in",
+   "source": "r3803",
+   "object": "perd",
+   "value": "signatory",
+   "page": "f. 90r"
+  },
+  {
+   "subject": "monfort",
+   "predicate": "takes_part_in",
+   "source": "r3803",
+   "object": "perd",
+   "value": "mentioned",
+   "page": "f. 90r"
+  },
+  {
+   "subject": "cer",
+   "predicate": "group",
+   "source": "r3803",
+   "value": "REL.JEW",
+   "term": "Aliama Judeor(um)",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1489-02-13",
+   "page": "f. 89r"
+  },
+  {
+   "subject": "cer",
+   "predicate": "property",
+   "source": "r3803",
+   "value": "Paga trescientos sueldos a la corte del rey por el perdón",
+   "date": "..1489-02-13",
+   "speaker": "administration",
+   "page": "f. 90r",
+   "quote": "seruiuistis Regie Curie de Trecentis solidis",
+   "money": [
+    {
+     "kind": "other",
+     "our_words": "servicio por un perdón",
+     "amount": "300 sueldo",
+     "system": "BCN",
+     "direction": "out",
+     "payment": "paid"
+    }
+   ]
+  },
+  {
+   "subject": "perd",
+   "predicate": "threatens",
+   "source": "r3803",
+   "value": "Pena para los oficiales que no respeten el perdón",
+   "speaker": "administration",
+   "page": "f. 89v",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "tres mil florines de oro de Aragón"
+    }
+   ]
+  }
+ ],
+ "corrections": [
+  {
+   "about": "P-e2d71cc348d5",
+   "what": "life_story_es",
+   "before": "Juan de Costa, o de Acosta, contaba que era caballero, natural de Grecia, y que había huido hacia 1476, cuando los turcos invadieron su tierra. Anduvo por los reinos cristianos pidiendo limosna con otros griegos pobres, hombres, mujeres y niños, que lo tomaron por mayoral. El 22 de diciembre de 1485, en Barcelona, el infante Enrique lo reconoció como su capitán y les permitió pedir limosna y vender lo que hicieran con sus oficios. Se decía conde y capitán. Con provisiones de las que se habla en 1488 quiso cobrar un ducado de oro al año por hogar a otros griegos que andaban por los reinos y hacerlos ir con él. Varios grupos reclamaron en Barcelona, y en agosto de aquel año el infante Enrique anuló aquellas provisiones y le prohibió molestarlos. En enero de 1489 Jorge López, de Negroponte, llevó la misma queja al Consejo de los Reyes en Valladolid: Costa quería hacerse mayoral de todos, decía que eran sus vasallos y les había sacado, según él, ciento cincuenta ducados. Se le mandó comparecer y no cobrar entre tanto. En octubre de 1493 el rey Fernando le prohibió vejar a otro capitán griego, Andrés Caranza. En febrero de 1499, según el catálogo, un Juan Acosta, griego, pleiteaba contra Álvaro Platero y Jorge López. Los estudiosos lo cuentan entre los primeros jefes gitanos; los documentos leídos solo lo llaman griego.",
+   "after": "Juan de Costa, o de Acosta, contaba que era caballero, natural de Grecia, y que había huido hacia 1476, cuando los turcos invadieron su tierra. Anduvo por los reinos cristianos pidiendo limosna con otros griegos pobres, hombres, mujeres y niños, que lo tomaron por mayoral. El 22 de diciembre de 1485, en Barcelona, el infante Enrique lo reconoció como su capitán y les permitió pedir limosna y vender lo que hicieran con sus oficios. Se decía conde y capitán. En febrero de 1486 denunció ante el oficial del obispo de Barcelona a dos de su compañía, Andreas y Gerana, que eran parientes y querían casarse, y logró del infante una orden para que no vivieran juntos. Con provisiones de las que se habla en 1488 quiso cobrar un ducado de oro al año por hogar a otros griegos que andaban por los reinos y hacerlos ir con él. Varios grupos reclamaron en Barcelona, y en agosto de aquel año el infante Enrique anuló aquellas provisiones y le prohibió molestarlos. En enero de 1489 Jorge López, de Negroponte, llevó la misma queja al Consejo de los Reyes en Valladolid: Costa quería hacerse mayoral de todos, decía que eran sus vasallos y les había sacado, según él, ciento cincuenta ducados. Se le mandó comparecer y no cobrar entre tanto. En octubre de 1493 el rey Fernando le prohibió vejar a otro capitán griego, Andrés Caranza. En febrero de 1499, según el catálogo, un Juan Acosta, griego, pleiteaba contra Álvaro Platero y Jorge López. Los estudiosos lo cuentan entre los primeros jefes gitanos; los documentos leídos solo lo llaman griego.",
+   "cause": "omitted_context",
+   "reason": "Documento nuevo, leído en imagen: ACA, Cancillería, reg. 3801, ff. 178v-179r."
+  }
+ ],
+ "readings": [
+  {
+   "source": "r3801",
+   "images_read": "373-374",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3801",
+   "images_read": "371-372",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3801",
+   "images_read": "114-115",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3801",
+   "images_read": "127-128",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3859",
+   "images_read": "179-181",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3859",
+   "images_read": "257",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3803",
+   "images_read": "116-118",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3803",
+   "images_read": "194-196",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Investigación del baile de los judíos de Girona contra Abram Vinas del Portal por moneda falsa, y su respuesta al Consejo real",
+   "seen_in": "ACA, Cancillería, reg. 3859, img 257, que la pide",
+   "date": "1491",
+   "place": "Girona",
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  {
+   "what": "Privilegio del rey sobre la elección de oficiales de la aljama de los judíos de Tortosa, dado en Lleida",
+   "seen_in": "ACA, Cancillería, reg. 3801, imgs 114-115 y 127-128, que lo citan",
+   "place": "Lleida",
+   "groups": [
+    "REL.JEW"
+   ]
+  }
+ ]
+}

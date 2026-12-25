@@ -66,5 +66,7 @@ These are the forks where two careful people entered the same paper differently.
 | A tax that a court removes | The tax is an event with an effect `tax`. The ruling is another, with an effect `exempt` or `recognise`. If a name was denied with it, the claim `group` becomes `overruled` |
 | Taken by corsairs, then sold | `LEG.CAPTIVE` while somebody may ransom them; `LEG.ENSLAVED` once they are sold, or the paper says esclavo. Both, if the paper uses both |
 | Were they a member, or did they only offer to join? | What somebody offered or promised is `testimony`. A `group` needs a speaker who calls them so |
+| A study tells the fact and cites the document | Look for the document and read it. If you cannot reach it: the study is the source (`method: study`, `speaker: scholar` where the fact is the scholar's), and the document goes in `primary_sources` with `stated_by: scholar` |
+| Is it better to correct or to leave as it is? | Correct only with a reason that somebody can check. A change that cuts, blurs or simplifies what is here is not a correction |
 | Is `life_story_es` compulsory? | Yes for `main`. For the rest, `summary_es` is enough |
 | The field you need does not exist | `other`, or a `note`. Tell whoever keeps the schema. Do not bend another field |

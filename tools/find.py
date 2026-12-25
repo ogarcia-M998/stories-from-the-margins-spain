@@ -70,6 +70,9 @@ def show(i):
         what=' '.join(str(x) for x in(h['predicate'],f"-> {h['ol']} ({h['object']})" if h['object'] else None,h['value'],f"[{h['term']}]" if h['term'] else None,f"at {h['place_text']}" if h['place_text'] and h['place_text']!=h['value'] else None) if x)
         print(f"  {h['id']}  {h['date_text'] or '-'}  {h['sl'] or h['subject']}: {cut(what,230)}  | said by {h['speaker'] or 'the document'}, {h['modality'] or '-'}{', '+h['stance'] if h['stance'] not in(None,'affirms') else ''}{'' if h['standing'] else ', no longer stands: '+str(h['status'])}  | {h['source_id'] or 'our own'} {cut(h['shelfmark'] or h['title'],70)}, {h['page'] or 'no page'} ({h['method'] or '-'})")
     for x in q('SELECT id,text FROM passages WHERE source_id=?',i) if i[0]=='F' else []: print('  passage',x[0],cut(x[1],300))
+    if i[0] in 'EHF' and cols('primary_sources'):
+        k={'E':'event_id','H':'claim_id','F':'source_id'}[i[0]]
+        for x in q(f'SELECT * FROM primary_sources WHERE {k}=?'+(' OR source_id=? AND claim_id IS NULL AND event_id IS NULL' if i[0]=='E' else ''),*([i] if i[0]!='E' else [i,r[0]['source_id']])): print('  document behind it, as cited by',x['stated_by']+':',x['reference'] or x['primary_source_id'],x['page'] or '',x['url'] or '',x['note'] or '')
 def codes(k=None):
     if k in('group','groups'):
         for r in q('SELECT * FROM groups ORDER BY code'): print(f"{r['code']}  {r['name_en']} / {r['name_es']}\n    {r['definition_en']} {r['not_included_en'] or ''}")

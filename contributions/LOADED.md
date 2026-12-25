@@ -1,0 +1,27 @@
+# Contributions already in the database
+
+These folders stay here as a record of what was read and by whom. Do not edit them: to change something, write a new batch with `corrections`.
+
+| Folder | Since release | What it holds |
+|---|---|---|
+| [gitanos-siglo-xv-01](gitanos-siglo-xv-01/report.md) | 6.0.5 | Letters to the counts of Egypt and the Greek captains, 1425-1499 |
+| [gitanos-siglo-xv-02](gitanos-siglo-xv-02/report.md) | 6.0.5 | Count Tomás in 1425-1435, the towns, Huesca in 1501 and the voyage of 1498 |
+| [cataluna-registros-enrique-01](cataluna-registros-enrique-01/report.md) | 6.0.6 | Eight letters of the infante Enrique on Greeks, Jews and Moors in Catalonia, 1482-1491 |
+| [cataluna-registros-enrique-02](cataluna-registros-enrique-02/report.md) | 6.0.6 | Five more, 1482-1489 |
+| [corona-aragon-burdeles-01](corona-aragon-burdeles-01/report.md) | 6.0.7 | Public women, brothels and enslaved people in the chancery of the Crown of Aragon, 1365-1514 |
+| [cataluna-registros-enrique-03](cataluna-registros-enrique-03/report.md) | 6.0.7 | The Jews of Cervera and the choice of their officers, 1453-1486 |
+| [corona-aragon-judios-01](corona-aragon-judios-01/report.md) | 6.0.8 | Jews in the chancery of Fernando II, 1474-1493: Cervera, Lleida, Xàtiva and Cagliari |
+| [corona-aragon-esclavos-01](corona-aragon-esclavos-01/report.md) | 6.0.8 | Captives and enslaved people in the chancery of Fernando II, 1481-1515 |
+| [corona-aragon-cautivos-01](corona-aragon-cautivos-01/report.md) | 6.0.8 | Captives on both shores, and slaves sent to collect rents, 1479-1513 |
+| [corona-aragon-moriscos-01](corona-aragon-moriscos-01/report.md) | 6.0.8 | Moriscos in the letters of Charles V, prince Felipe and princess Juana, 1528-1558 |
+| [corona-aragon-nicolau-01](corona-aragon-nicolau-01/report.md) | 6.0.8 | The children of Bernat Nicolau of Ibiza against their father, 1506 |
+| [corona-aragon-moriscos-02](corona-aragon-moriscos-02/report.md) | 6.0.9 | "New converts": moriscos of Aragon, Catalonia and Valencia in the chancery registers, 1533-1559 |
+| [corona-aragon-moriscos-03](corona-aragon-moriscos-03/report.md) | 6.0.10 | Moriscos of Aragon, Catalonia and Valencia in the chancery registers, 1529-1557 |
+| [corona-aragon-cautivos-02](corona-aragon-cautivos-02/report.md) | 6.0.11 | Captives and ransoms in the chancery registers of the Crown of Aragon, 1482-1516 |
+| [corona-aragon-cautivos-03](corona-aragon-cautivos-03/report.md) | 6.0.12 | Captives and slaves in the chancery registers of the Crown of Aragon, 1492-1555 |
+| [corona-aragon-ciutadella-1558-01](corona-aragon-ciutadella-1558-01/report.md) | 6.0.13 | The people of Ciutadella de Menorca carried off in 1558, and their ransoms |
+| [corona-aragon-ibiza-1536-01](corona-aragon-ibiza-1536-01/report.md) | 6.0.14 | The people taken captive in Ibiza in 1536, and the money for their ransoms |
+| [corona-aragon-cautivos-04](corona-aragon-cautivos-04/report.md) | 6.0.14 | Captives and ransoms in the chancery registers of the Crown of Aragon, 1484-1558 |
+| [corona-aragon-teruel-1504-01](corona-aragon-teruel-1504-01/report.md) | 6.0.15 | The converted Muslims of Teruel and their agreement with the council, 1504 |
+| [corona-aragon-mudejares-01](corona-aragon-mudejares-01/report.md) | 6.0.16 | The Muslims of the Crown of Aragon and their converts, 1479-1513 |
+| [corona-aragon-mudejares-02](corona-aragon-mudejares-02/report.md) | 6.0.17 | The Muslim quarters of Valencia and Aragon, 1468-1517 |

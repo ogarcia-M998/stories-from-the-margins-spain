@@ -21,6 +21,9 @@ One for each document. `method` says how it was seen: `image`, `htr`, `ocr`, `ca
 
 Known only from the catalogue: `"method":"catalogue"`, and do not say how the case ended.
 
+- **Two foliations.** If the leaf has two numbers, say in `note` which one you cite: "106 in ink, 110 in pencil". If the printed reference takes you to another leaf, say that too.
+- **A page seen through a tool that summarises it** is not the page. Give the method of the work (`study`), write in `note` that a tool summarised it, copy no words from it between «…», and open the page itself for every figure and name that you use.
+
 ## A person
 
 With a name, without a name, and one who only passes through the papers.
@@ -57,6 +60,10 @@ One for each act. The place always with its role. `reality` says if it is establ
 "claims":[
  {"subject":"bando","predicate":"threatens","source":"carta","page":"img 4","speaker":"administration","penalties":[{"kind":"banishment","state":"threatened"}]}]}
 ```
+
+- **An accusation that its author withdrew** is a `PROSECUTION`, with the outcome `complaint_withdrawn` on both sides. It does not prove that they consented, nor that it was false.
+- **The same act every year, with no names** (alms, a payment so that people go away) is one event, with the first and last year in `date` and `"date_kind":"several_dates"`. The sums of each year go in claims, each with its year.
+- **A letter is given in one place and used in another.** The town at the foot of a safe-conduct says where it was signed: `"place_role":"decided"`. It does not prove that the person was there.
 
 ## The part somebody had in an event
 
@@ -175,6 +182,16 @@ The harm is an event of its own when it has its own day, or its own teller.
 {"claims":[
  {"subject":"lucia","predicate":"testimony","value":"Una autora cree que la acusación nació de una deuda","speaker":"scholar","speaker_id":"A. Autora","modality":"alleged","source":"estudio","page":"p. 40"}]}
 ```
+
+## The document behind a study
+
+The study is what we read; the trial that it cites is what the reader wants to reach. First try to read it. If you cannot:
+
+```json
+{"primary_sources":[{"source":"estudio","reference":"AHN, Inquisición, 1999, Exp.9, f. 12","stated_by":"scholar","note":"Sin imágenes en PARES. No lo hemos visto"}]}
+```
+
+With `event` or `claim` it backs only that one. If the document is already here, use `primary_source` with its `F-…` in place of `reference`.
 
 ## What was read, what was not, and what is only a lead
 

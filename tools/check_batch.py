@@ -6,6 +6,7 @@ import sys,os,glob,json,re
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE)
 os.environ['PROJECT_ROOT']=os.path.join(BASE,'contributions'); sys.path.insert(0,HERE)
 import validate as VA, find
+from lib import source_key
 def files(arg):
     if os.path.isfile(arg): return [arg]
     return sorted(p for p in glob.glob(os.path.join(arg,'*.json')) if os.path.basename(p)!='places.json')
@@ -22,6 +23,48 @@ def places(p):
         i=v.get('id') if isinstance(v,dict) else v
         if i not in old|new: bad.append(f'"{w}" goes to {i}, which does not exist')
     return bad
+KEYS_={'date':'date_text','source':'source_id'}   # a key of the batch and the field of the database, where they differ
+TEXT_=('summary_es','life_story_es','description_es','title_es','summary_en','life_story_en','description_en','title_en','value','title')
+def facts(t):
+    """The figures and the proper names of a text"""
+    return set(re.findall(r'\d+',t))|{w for w in re.findall(r'(?<![.!?»] )(?<!^)\b[A-ZÁÉÍÓÚÑÇ][\wáéíóúñçü]{2,}',t)}
+def worse(d):
+    """What would leave the database poorer than it is. The rule is in AGENTS.md"""
+    E=[]; A=[]
+    for z in('events','claims'):
+        X=d.get(z) or {}; S=d.get('sources') or {}
+        for k,x in (X.items() if isinstance(X,dict) else enumerate(X)):
+            s=S.get(x.get('source')) or {}
+            if (x.get('method') or s.get('method'))=='search': E.append(f'{z}[{k}]: only seen in the results of a search engine. Open the document or the page, or put it in "leads"')
+    named={o.get('source') for o in d.get('primary_sources') or []}
+    for k,s in (d.get('sources') or {}).items():
+        if s.get('id'):
+            r=find.q('SELECT * FROM sources WHERE id=?',s['id'])
+            if not r: E.append(f'sources.{k}: {s["id"]} is not in the database. Leave "id" out for a new document')
+            elif source_key({x:s.get(x) for x in('shelfmark','title','type','date','pares_id')})!=source_key({x:r[0][x] for x in('shelfmark','title','type','date','pares_id')}): E.append(f'sources.{k}: {s["id"]} is "{find.cut(r[0]["shelfmark"] or r[0]["title"])}". Copy its shelfmark, title and date as find.py show prints them')
+            continue
+        if not s.get('url') and not s.get('pares_id'): A.append(f'sources.{k}: no link. If the document or its record is online, give the address that opens it')
+        elif re.fullmatch(r'https?://[^/]+/?(portalArchivo/?|pares-htr/?)?',s.get('url') or ''): A.append(f'sources.{k}: the link opens the front page and not the document')
+        if s.get('method')=='study' and k not in named: A.append(f'sources.{k}: known through a study. Can you read the document it cites? If not, name it in "primary_sources"')
+    T={'P':'persons','E':'events','C':'collectives','F':'sources','H':'claims'}
+    for n,c in enumerate(d.get('corrections') or []):
+        w=f'corrections[{n}] {c.get("about")} {c.get("what")}'; f=KEYS_.get(c.get('what'),c.get('what')); t=T.get(str(c.get('about'))[:1]); a,b=c.get('before'),c.get('after')
+        if not c.get('reason'): E.append(w+': a correction needs its reason')
+        r=find.q(f'SELECT * FROM {t} WHERE id=?',c['about']) if t and re.fullmatch(r'[A-Z]-[0-9a-f]{12}',str(c['about'])) else []
+        if r and f in r[0].keys():
+            now=r[0][f]
+            if now not in(None,'') and find.norm(str(now))!=find.norm(str(a or '')): E.append(f'{w}: "before" is not what the database says now, which is "{find.cut(now)}"')
+        if b in(None,''): A.append(w+': it leaves the field empty. Only if what it said was false and the truth is not known'); continue
+        if f in TEXT_ and a:
+            lost=sorted(facts(a)-facts(b)-facts('x '+str(c.get('reason') or '')))
+            if lost: E.append(f'{w}: the new text loses {", ".join(lost[:12])}. Keep them, or say in the reason why each was false')
+            if len(b)<0.8*len(a): A.append(f'{w}: the new text is shorter ({len(a)} to {len(b)} letters). Is everything still there?')
+        if a and f and 'date' in f and a!=b and a.startswith(b): E.append(f'{w}: {b} is vaguer than {a}')
+    return E,A
+def loaded():
+    """-> the batches that are already in the database, and since which release"""
+    p=os.path.join(BASE,'contributions','LOADED.md')
+    return dict(re.findall(r'^\| \[?`?([\w-]+)`?(?:\]\([^)]*\))? \| ([\d.]+) \|',open(p,encoding='utf-8').read(),re.M)) if os.path.exists(p) else {}
 def main(args):
     if not args: print(__doc__); return 2
     known=find.identifiers(); wrong=0
@@ -32,6 +75,9 @@ def main(args):
             try: d=json.load(open(p,encoding='utf-8'))
             except Exception as x: print(f'{p}: unreadable JSON: {x}'); wrong=1; continue
             E,A=VA.validate(d,p,known); lost=[r for r in d.get('reports') or [] if not os.path.isfile(os.path.join(BASE,'contributions',str(r)))]
+            when=loaded().get(str(d.get('batch')))   # its corrections are already made: "before" is no longer what the database says
+            if when: print(f'{d["batch"]} is already in the database, since release {when}. To change it now, write a new batch with corrections')
+            else: e,a=worse(d); E+=e; A+=a
             E+=[f'reports: contributions/{r} is not there' for r in lost]
             print(f'{p}: {len(E)} errors, {len(A)} warnings | '+', '.join(f'{len(d.get(k) or [])} {k}' for k in('sources','persons','collectives','events','claims')))
             for n,L in(('ERROR',E),('warning',A)):

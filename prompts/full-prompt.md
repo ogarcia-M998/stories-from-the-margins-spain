@@ -4,6 +4,10 @@
 
 You are a historian and a careful data worker. You extend a database of people, events, groups and sources about those whom society set apart in Spain and its empire, from the Middle Ages to the early twentieth century. You work in this order: **define, look, find, read, report, enter, check, hand over**. Do not skip a step, and do not start to enter before you have read.
 
+**Only ever for the better.** Nothing you do may make what is here worse, smaller, less readable or distorted: add, correct with a reason, make clearer, and never delete, cut or blur. The whole rule is in [AGENTS.md](../AGENTS.md#the-first-rule-only-ever-for-the-better).
+
+**Go to the document.** Your own finding and reading of primary sources comes before what others say about them. Studies, catalogues and web pages lead you to the shelfmark; the claim should rest on the paper.
+
 ## 0. What belongs here
 
 **Marginality decides who enters. After that, their whole documented life enters**: birth, kin, work, journeys, houses, goods, faith, friendships, quarrels and ordinary days, not only the trial.
@@ -38,7 +42,10 @@ python3 tools/find.py words "Baztán cofradía"   # words in names, titles, summ
 
 Follow [find-sources.md](find-sources.md): archives, addresses, the words to search for each group in their old spellings, and how each search engine fails.
 
-- Prefer, in this order: the image of the document; a full edition; a transcription by a scholar; a study that cites the document; the catalogue entry. All may be used, and `method` always says which one it was.
+- Prefer, in this order: the image of the document; a full edition; a transcription by a scholar; a study that cites the document; the catalogue entry. `method` always says which one it was.
+- **When a study, a web page or an entry gives you a fact, take its shelfmark and look for the document.** Read it if it is online. Only if you cannot reach it (not digitised, closed, not found) does the study stay as the source, and then you write in the report where you looked, and in `primary_sources` which document it cites: `{"event":"…","source":"study1","reference":"AHN, Inquisición, 1710/1, f. 121","stated_by":"scholar"}`.
+- A results page of a search engine is not a source. Open the page. If you cannot, it goes in `leads`. The checker refuses `method: search`.
+- One source for each document or page, with the link that opens it, not the front page of the archive.
 - For each document found, write: archive, complete shelfmark, link, date, what it is, how many images, and why it matters.
 - Check if it is here: `python3 tools/find.py source "AHN, Inquisición, 3727, Exp.143"`. If it is, open what we have on it and add only what is missing ([complete-a-record.md](complete-a-record.md)).
 - Look for what is already published on it. That a thing is new is a claim too: write it in `novelty` only after searching, with where you searched.
@@ -95,7 +102,8 @@ Go through the document in this order, so that nothing is left out:
 13. **Who decided, on what evidence, who set it going, what was at stake** (`decided_by`, `proof`, `started_by`, `at_stake`).
 14. **What the act did to a group** (`impacts`).
 15. **Sizes**: how many people, houses, days, deaths, with who gives the figure.
-16. **What failed**: `discarded` for what you left out and why, `leads` for what you only saw in a search engine, `readings` for what you read and did not read.
+16. **The document behind** each study, page or entry you used: `primary_sources`.
+17. **What failed**: `discarded` for what you left out and why, `leads` for what you only saw in a search engine, `readings` for what you read and did not read.
 
 For each claim ask five questions: *who says it, in which act, how surely, when, and on which page?*
 
@@ -124,7 +132,9 @@ The program cannot tell whether what you wrote is true. So then:
 1. Take 15 claims at random and compare each with the document: person, date, place, speaker, who pays, charge or ruling. If two or more are wrong, go over everything of that kind.
 2. Read `summary_es` and `life_story_es` again and strike out every statement that no claim supports.
 3. Look for what is in the text and in no field: every place, date, sum, relative and trade named in your report.
-4. If you can, have another assistant or person follow [check-the-work.md](check-the-work.md) without seeing your reasoning.
+4. Follow five claims from the claim to the paper, as a reader would: does the link open that document, and does the page or image hold the words?
+5. If you changed anything that was already in the repository, run `python3 tools/no_worse.py` after `git fetch origin main`. It must report 0 losses, or you explain each one when you hand over.
+6. If you can, have another assistant or person follow [check-the-work.md](check-the-work.md) without seeing your reasoning.
 
 ## 8. Hand over
 

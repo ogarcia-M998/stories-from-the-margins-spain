@@ -1,0 +1,77 @@
+{
+ "places": [
+  {
+   "id": "L-reino-de-valencia-espana",
+   "name": "Reino de Valencia",
+   "type": "kingdom",
+   "region": "Comunidad Valenciana",
+   "country": "España",
+   "lat": 39.28,
+   "lon": -0.44,
+   "radius_km": 150,
+   "coordinate_origin": "gazetteer",
+   "checked": 1,
+   "note": "Punto medio de los municipios de Alicante, Castellón y Valencia en GeoNames (paquete cities.json 1.1.67). El radio es aproximado"
+  },
+  {
+   "id": "L-benaguasil-valencia",
+   "name": "Benaguasil",
+   "type": "town",
+   "province": "Valencia",
+   "region": "Comunidad Valenciana",
+   "country": "España",
+   "lat": 39.6,
+   "lon": -0.58333,
+   "radius_km": 2,
+   "coordinate_origin": "gazetteer",
+   "checked": 1,
+   "note": "Coordenadas de GeoNames en el paquete cities.json 1.1.67"
+  },
+  {
+   "id": "L-benimuslem-valencia",
+   "name": "Benimuslem",
+   "type": "village",
+   "province": "Valencia",
+   "region": "Comunidad Valenciana",
+   "country": "España",
+   "lat": 39.13162,
+   "lon": -0.49288,
+   "radius_km": 2,
+   "coordinate_origin": "gazetteer",
+   "checked": 1,
+   "note": "Coordenadas de GeoNames en el paquete cities.json 1.1.67"
+  },
+  {
+   "id": "L-simat-de-la-valldigna-valencia",
+   "name": "Simat de la Valldigna",
+   "type": "village",
+   "province": "Valencia",
+   "region": "Comunidad Valenciana",
+   "country": "España",
+   "lat": 39.03333,
+   "lon": -0.31667,
+   "radius_km": 5,
+   "coordinate_origin": "gazetteer",
+   "checked": 1,
+   "note": "Coordenadas de GeoNames en el paquete cities.json 1.1.67. El monasterio de Valldigna está en su término"
+  }
+ ],
+ "wordings": {
+  "Reino de Valencia": {
+   "id": "L-reino-de-valencia-espana",
+   "confidence": 85
+  },
+  "Benaguasil (Valencia)": {
+   "id": "L-benaguasil-valencia",
+   "confidence": 90
+  },
+  "Benimuslem (Valencia)": {
+   "id": "L-benimuslem-valencia",
+   "confidence": 90
+  },
+  "Simat de la Valldigna (Valencia)": {
+   "id": "L-simat-de-la-valldigna-valencia",
+   "confidence": 80
+  }
+ }
+}

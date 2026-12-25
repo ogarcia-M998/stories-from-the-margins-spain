@@ -34,6 +34,7 @@ Goes in: the file itself.
 | `checks` | block, see below |  |
 | `readings` | block, see below |  |
 | `source_remarks` | block, see below |  |
+| `primary_sources` | block, see below |  |
 | `leads` | block, see below |  |
 | `objections` | block, see below |  |
 
@@ -467,6 +468,22 @@ Goes in: `source_remarks`, a list.
 | `words` | text |  |
 | `speaker` | code [speaker](data-dictionary.md#codes-speaker) |  |
 | `reason` | text |  |
+
+## primary_source
+
+Goes in: `primary_sources`, a list.
+
+| Key | Type | Required |
+|---|---|---|
+| `claim` | text |  |
+| `event` | text |  |
+| `source` | key or identifier | yes |
+| `primary_source` | key or identifier |  |
+| `reference` | text |  |
+| `page` | text |  |
+| `url` | text |  |
+| `stated_by` | code [speaker](data-dictionary.md#codes-speaker) | yes |
+| `note` | text |  |
 
 ## correction
 

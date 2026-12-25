@@ -157,7 +157,7 @@ The subject IS the predicate of the object: `isabel mother_of rafael`; `acosta m
 - `[...]` needs a rule in `transcription_rules`: `gap_unread`, `gap_damaged` or `gap_skipped`.
 - A long transcription goes in `passages`. If you read it in a study, `source` is the document and `read_in_source` is the study.
 - A second reading: a new passage with a key, and in `checks`: `{"passage":"T-…","second_passage":"my-key","result":"differs","differing_words":"…","preferred":"my-key","reason":"…"}`. If it was made without seeing the first, `blind: true`.
-- What was read and what was not: `readings`. Something seen only in a search engine: `leads`. It is not data. What somebody says about a document itself (`forged`, `misdated`, `copy`…): `source_remarks`.
+- What was read and what was not: `readings`. Something seen only in a search engine: `leads`. It is not data. What stands behind a study, a web page or a catalogue entry (the document it cites, with shelfmark and folio): `primary_sources`, tied to the event or the claim, or to the whole source. It is a reference and not a reading: when somebody reads that document, it becomes a source of its own with its own claims. What somebody says about a document itself (`forged`, `misdated`, `copy`…): `source_remarks`.
 - `shelfmark` always complete and written the same way. Folio and image go in `page`.
 
 ## Complete example
@@ -196,6 +196,7 @@ The people are invented.
 |---|---|
 | Correct a slip of ours: a shelfmark, a page, a date | `python3 tools/correct.py F-… shelfmark="…" --cause entry --reason "…"`, then build. It changes every batch that holds it, keeps the identifier and leaves a note |
 | Add facts to a batch already in | Copy it from `data/batches/` to `incoming/`, add, keep every `id`, bring it in |
+| Correct a claim that the builder made from the fields of an event | Change the field. If the old claim must stay beside the new one, write it out in `claims` with its `id`, its old value and source, `status: corrected`, `reason` and `superseded_by`: the builder then does not make it again |
 | Say that a claim is wrong | A decision `refute` ([decisions.md](decisions.md)). It stays, marked, with the reason |
 | Give a better reading of a passage | A new passage and a `checks` entry (above). The old one stays |
 | Contest what is said of somebody, as a descendant or a community | `objections`: `{"about":"P-…","kind":"harmful","raised_by":"…","raised_on":"…","text":"…","state":"open"}`. While it is open, the public copy leaves it out |

@@ -1,0 +1,1560 @@
+{
+ "schema": 3,
+ "batch": "corona-aragon-cautivos-01",
+ "study": "several",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "corona-aragon-cautivos-01/report.md"
+ ],
+ "sources": {
+  "r3565": {
+   "shelfmark": "ACA, Cancillería, reg. 3565",
+   "type": "register",
+   "date": "1488",
+   "pares_id": "2452224",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2452224",
+   "method": "image",
+   "note": "Cartas leídas: familia de Guillem Palau, págs. 296-297; dos mercaderes de Mallorca, págs. 317-318 de la digitalización.",
+   "id": "F-9ed00bbb46bf"
+  },
+  "r3633": {
+   "shelfmark": "ACA, Cancillería, reg. 3633",
+   "type": "register",
+   "date": "1479",
+   "pares_id": "2562420",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2562420",
+   "method": "image",
+   "note": "Comisión leída: rescate de Jaume Torà, págs. 122-123 de la digitalización. La fecha es la de la carta."
+  },
+  "r3628": {
+   "shelfmark": "ACA, Cancillería, reg. 3628",
+   "type": "register",
+   "date": "1513..1514",
+   "pares_id": "2562569",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2562569",
+   "method": "image",
+   "note": "Carta leída: Alfonso del Río y los cautivos de Ibiza, págs. 459-460 de la digitalización."
+  },
+  "r3674": {
+   "shelfmark": "ACA, Cancillería, reg. 3674",
+   "type": "register",
+   "date": "1509",
+   "pares_id": "2566462",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2566462",
+   "method": "image",
+   "note": "Carta leída: cinco cautivos de Ibiza, págs. 233-234 de la digitalización.",
+   "id": "F-9727026573eb"
+  },
+  "r3618": {
+   "shelfmark": "ACA, Cancillería, reg. 3618",
+   "type": "register",
+   "date": "1481",
+   "pares_id": "2561305",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2561305",
+   "method": "image",
+   "note": "Carta leída: derecho de cautivos y esclavos de Mallorca, pág. 289 de la digitalización. La fecha es la de la carta."
+  },
+  "r3526": {
+   "shelfmark": "ACA, Cancillería, reg. 3526",
+   "type": "register",
+   "date": "1488",
+   "pares_id": "2441857",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2441857",
+   "method": "image",
+   "note": "Comisión leída: remensas de Terrassa y los cautivos de Jofre de Sentmenat, págs. 243-246 de la digitalización. La fecha es la de la carta."
+  }
+ },
+ "persons": {
+  "pal": {
+   "name": "Guillem Palau",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Natural de Ibiza. Hacia 1484 unos moros lo llevaron a Argel con su mujer, tres hijos y su cuñado. Lo dejaron volver a buscar el rescate y su familia quedó de rehén.",
+   "spellings": [
+    "guillem palau"
+   ]
+  },
+  "mpal": {
+   "descriptor": "[mujer de Guillem Palau, sin nombre en la carta]",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Cautiva en Argel desde hacia 1484. Quedó de rehén con sus hijos mientras su marido, Guillem Palau, buscaba el rescate."
+  },
+  "hija": {
+   "descriptor": "[hija de Guillem Palau, sin nombre en la carta]",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Hija de Guillem Palau, cautiva en Argel desde hacia 1484. Sus dueños la habían hecho renegar antes de marzo de 1488."
+  },
+  "gis": {
+   "name": "Bartholomeu Gisbert",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Cuñado de Guillem Palau. Lo capturaron con él en un mas de Ibiza hacia 1484 y seguía cautivo en Argel en 1488.",
+   "spellings": [
+    "bartholomeu gisbert"
+   ]
+  },
+  "mac": {
+   "name": "Macanet",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Micer, vecino de Mallorca. Tenía cautivo a uno de los tres moros que el rey de Bugía reclamaba en 1488.",
+   "spellings": [
+    "macanet"
+   ]
+  },
+  "mmac": {
+   "descriptor": "[moro cautivo de micer Macanet, sin nombre en la carta]",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Moro, cautivo de micer Macanet en Mallorca. En 1488 el rey quería cambiarlo por dos mercaderes retenidos en Bugía."
+  },
+  "bla": {
+   "name": "Blanes",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Mosén. Con su ballener prendieron a tres moros que iban con seguro, según se decía en 1488.",
+   "spellings": [
+    "blanes"
+   ]
+  },
+  "esc": {
+   "name": "Ximén Pérez Escrivà",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Lugarteniente general en Mallorca en 1488.",
+   "spellings": [
+    "ximen perez scriua"
+   ]
+  },
+  "tor": {
+   "name": "Jaume Torà",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Vecino de Orihuela. Unos almogávares moros de Vera lo capturaron una víspera de Navidad. Sus parientes lo rescataron con dinero prestado, y en 1479 pedía que lo pagara la ciudad.",
+   "spellings": [
+    "Jaume tora"
+   ]
+  },
+  "mol": {
+   "name": "Miquel Molsos",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Micer, ya difunto en 1479. Dejó dinero para rescatar cautivos de Orihuela.",
+   "spellings": [
+    "Miquel molsos"
+   ]
+  },
+  "rio": {
+   "name": "Alfonso del Río",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Vecino de Mallorca. Adelantó el dinero para rescatar a cautivos de Ibiza y aceptó que le pagaran con sal.",
+   "spellings": [
+    "alonso del rio"
+   ]
+  },
+  "ros": {
+   "name": "Andreu Rosselló",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Pelaire de Ibiza, cautivo en tierra de moros en agosto de 1509.",
+   "spellings": [
+    "andreu rossello"
+   ]
+  },
+  "coc": {
+   "name": "Joan Cocorella",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Picapedrero de Ibiza, cautivo en tierra de moros en agosto de 1509.",
+   "spellings": [
+    "Joan cocorella"
+   ]
+  },
+  "org": {
+   "name": "Jaume Orgell",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Vecino de Ibiza, cautivo en tierra de moros en agosto de 1509.",
+   "spellings": [
+    "Jaume orgell"
+   ]
+  },
+  "arm": {
+   "descriptor": "[hijo de Joan Armengoll, sin nombre en la carta]",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Hijo de Joan Armengoll, de Ibiza. Estaba cautivo en tierra de moros en agosto de 1509."
+  },
+  "arp": {
+   "name": "Joan Armengoll",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Vecino de Ibiza. En 1509 tenía un hijo cautivo en tierra de moros.",
+   "spellings": [
+    "Joan armengoll"
+   ]
+  },
+  "fpa": {
+   "name": "Francesch Palau",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Había vuelto a Ibiza del cautiverio en tierra de moros en 1509, pero aún debía el rescate.",
+   "spellings": [
+    "francesch palau"
+   ]
+  },
+  "pac": {
+   "name": "Miquel de Pacs",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Caballero de Mallorca. Compró en 1479 el derecho que se cobraba en el reino por cautivos y esclavos.",
+   "spellings": [
+    "Miquel de pachs"
+   ]
+  },
+  "sen": {
+   "name": "Jofre de Sentmenat",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Doncel que cobraba rentas y malos usos a los payeses de Terrassa. En 1488 lo acusaban de mandar a sus cautivos a cobrar y embargar.",
+   "spellings": [
+    "Joffre de sentmenat"
+   ]
+  }
+ },
+ "collectives": {
+  "hpal": {
+   "description_es": "Dos hijos de Guillem Palau, cautivos en Argel",
+   "type": "family",
+   "sex": "male",
+   "place": "Argel (Argelia)",
+   "date": "1484~..1488-03-15",
+   "level": "main",
+   "source": "r3565",
+   "page": "pág. 296"
+  },
+  "merc": {
+   "description_es": "Dos mercaderes de Mallorca retenidos por el rey de Bugía",
+   "type": "people_named_together",
+   "sex": "male",
+   "place": "Bugía (Argelia)",
+   "date": "1488-03-15",
+   "level": "main",
+   "source": "r3565",
+   "page": "pág. 317"
+  },
+  "tres": {
+   "description_es": "Tres moros que, según se decía, prendió el ballener de mosén Blanes pese a llevar seguro",
+   "type": "people_named_together",
+   "sex": "male",
+   "place": "Mallorca",
+   "date": "..1488-03-15",
+   "level": "main",
+   "source": "r3565",
+   "page": "pág. 318"
+  },
+  "cibi": {
+   "description_es": "Cristianos de Ibiza rescatados o por rescatar con dinero de Alfonso del Río",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Ibiza (Baleares)",
+   "date": "1513-01-30",
+   "level": "main",
+   "source": "r3628",
+   "page": "pág. 459"
+  },
+  "rem": {
+   "description_es": "Payeses de remensa de la villa y el término de Terrassa",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Terrassa (Barcelona)",
+   "date": "1488-01-16",
+   "level": "main",
+   "source": "r3526",
+   "page": "pág. 243"
+  },
+  "cse": {
+   "description_es": "Cautivos de Jofre de Sentmenat, a los que hizo bailes y sayones para cobrar a los payeses de Terrassa",
+   "type": "work_crew",
+   "sex": "mixed",
+   "place": "Terrassa (Barcelona)",
+   "date": "1488-01-16",
+   "level": "main",
+   "source": "r3526",
+   "page": "pág. 244"
+  }
+ },
+ "events": {
+  "mas": {
+   "title_es": "Una galeota de moros captura en Ibiza a la familia de Guillem Palau y quema su mas",
+   "type": "TRAFFICKING",
+   "date": "1484~",
+   "description_es": "El mas estaba a tres leguas de la villa. Se llevaron a Palau, a su mujer, a dos hijos, a una hija y al cuñado Bartholomeu Gisbert, con todos sus bienes, a Argel. Lo cuenta Palau, que enseñó una certificación.",
+   "source": "r3565",
+   "reality": "alleged",
+   "level": "main",
+   "place": "Ibiza (Baleares)",
+   "place_role": "happened",
+   "place_affected": "Argel (Argelia)",
+   "page": "pág. 296",
+   "speaker": "complainant",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "enslave",
+     "basis": "text",
+     "group_code": "LEG.CAPTIVE"
+    },
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "dispossess",
+     "basis": "text",
+     "group_code": "LEG.CAPTIVE"
+    }
+   ],
+   "groups": [
+    "LEG.CAPTIVE"
+   ],
+   "reading_confidence": 92,
+   "interpretation_confidence": 90
+  },
+  "sal88": {
+   "title_es": "El rey pide a Ibiza que Guillem Palau venda sal para rescatar a su familia de Argel",
+   "type": "RELIEF",
+   "date": "1488-03-15",
+   "description_es": "Palau reunió limosnas y consiguió sal en la isla, pero el turno de venta no le dejaba venderla. Fernando II pide a los oficiales que se la dejen vender fuera de turno. Su familia seguía de rehén y corría peligro de renegar. No se sabe si los rescató.",
+   "source": "r3565",
+   "reality": "established",
+   "level": "main",
+   "place": "Valencia",
+   "place_role": "decided",
+   "place_affected": "Ibiza (Baleares)",
+   "page": "págs. 296-297",
+   "response": "granted",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "group_code": "LEG.CAPTIVE"
+    }
+   ],
+   "groups": [
+    "LEG.CAPTIVE"
+   ],
+   "reading_confidence": 92,
+   "interpretation_confidence": 90
+  },
+  "camb": {
+   "title_es": "El rey manda vender un moro cautivo para cambiarlo por dos mercaderes de Mallorca retenidos en Bugía",
+   "type": "MEASURE",
+   "date": "1488-03-15",
+   "description_es": "El rey de Bugía soltó a los cristianos que naufragaron en la nave de Vallori, pero retuvo a dos mercaderes hasta recobrar a tres moros que le habían tomado pese al seguro. Fernando II prometió devolverlos. Un privilegio de Mallorca obliga al dueño a revender al cautivo por lo que le costó. El rey pide que se cumpla con el moro de micer Macanet. No se sabe si se hizo el cambio.",
+   "source": "r3565",
+   "reality": "established",
+   "level": "main",
+   "place": "Valencia",
+   "place_role": "decided",
+   "place_affected": "Mallorca",
+   "page": "págs. 317-318",
+   "groups": [
+    "LEG.CAPTIVE",
+    "REL.MUSLIM"
+   ],
+   "response": "granted",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "group_code": "LEG.CAPTIVE"
+    },
+    {
+     "domain": "liberty",
+     "direction": "mixed",
+     "mechanism": "recognise",
+     "basis": "text",
+     "group_code": "REL.MUSLIM"
+    }
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 88
+  },
+  "ver": {
+   "title_es": "Almogávares moros de Vera capturan a Jaume Torà cuando volvía a casa en Orihuela",
+   "type": "TRAFFICKING",
+   "date": "..1479-02-25",
+   "description_es": "Era víspera de Navidad y volvía de sus tierras. Orihuela y Vera estaban enfrentadas, y él dice que la ciudad no avisó a sus vecinos. No se dice el año.",
+   "source": "r3633",
+   "reality": "alleged",
+   "level": "main",
+   "place": "Orihuela (Alicante)",
+   "place_role": "happened",
+   "page": "pág. 122",
+   "date_kind": "unknown",
+   "speaker": "complainant",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "enslave",
+     "basis": "text",
+     "group_code": "LEG.CAPTIVE"
+    }
+   ],
+   "groups": [
+    "LEG.CAPTIVE"
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 90
+  },
+  "t79": {
+   "title_es": "El rey manda juzgar si Orihuela debe pagar el rescate de Jaume Torà",
+   "type": "LAWSUIT",
+   "date": "1479-02-25",
+   "description_es": "La ciudad debía gastar cada año treinta y siete timbres y medio en rescatar cautivos, por dinero que dejó Miquel Molsos, pero se negó. Los parientes pidieron prestado a unas cofradías para que Torà no renegara por la miseria. Él, muy pobre, no puede devolverlo. El baile general y el justicia deben oír a las partes. No se ha visto la sentencia.",
+   "source": "r3633",
+   "reality": "established",
+   "level": "main",
+   "place": "Trujillo (Cáceres)",
+   "place_role": "decided",
+   "place_affected": "Orihuela (Alicante)",
+   "page": "págs. 122-123",
+   "response": "referred",
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "group_code": "LEG.CAPTIVE"
+    }
+   ],
+   "groups": [
+    "LEG.CAPTIVE"
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 90
+  },
+  "rio13": {
+   "title_es": "El rey deja sacar sal de Ibiza fuera de turno para pagar el rescate de unos cautivos",
+   "type": "RELIEF",
+   "date": "1513-01-30",
+   "description_es": "Alfonso del Río, de Mallorca, había adelantado el dinero. Los cautivos eran gente pobre y le cedieron sus turnos de venta de sal. El rey le permite sacar hasta doscientos modines. No se dice cuántos cautivos eran ni cómo se llamaban.",
+   "source": "r3628",
+   "reality": "established",
+   "level": "main",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "place_affected": "Ibiza (Baleares)",
+   "page": "págs. 459-460",
+   "response": "granted",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "group_code": "LEG.CAPTIVE"
+    }
+   ],
+   "groups": [
+    "LEG.CAPTIVE"
+   ],
+   "reading_confidence": 86,
+   "interpretation_confidence": 88
+  },
+  "sal09": {
+   "title_es": "El rey deja vender sal fuera de turno para rescatar a cinco cautivos de Ibiza",
+   "type": "RELIEF",
+   "date": "1509-08-30",
+   "description_es": "Andreu Rosselló, Joan Cocorella, Jaume Orgell y un hijo de Joan Armengoll seguían en poder de moros y corrían peligro de renegar. Francesch Palau ya había salido, pero debía el rescate. Son pobres. El rey los autoriza, a ellos o a sus parientes, a vender la sal que tengan o les den por amor de Dios.",
+   "source": "r3674",
+   "reality": "established",
+   "level": "main",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "place_affected": "Ibiza (Baleares)",
+   "page": "págs. 233-234",
+   "response": "granted",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "group_code": "LEG.CAPTIVE"
+    }
+   ],
+   "groups": [
+    "LEG.CAPTIVE"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 88
+  },
+  "dret": {
+   "title_es": "El rey obliga a los notarios de Mallorca a declarar los contratos de cautivos y esclavos",
+   "type": "RULE",
+   "date": "1481-07-18",
+   "description_es": "Miquel de Pacs compró en 1479 el derecho que se paga por ellos, y no podía cobrarlo porque los notarios callaban muchos contratos. Deben declararlos bajo juramento, los hechos y los que se hagan. No se dice cuánto se pagaba por persona.",
+   "source": "r3618",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "place_affected": "Mallorca",
+   "page": "pág. 289",
+   "response": "granted",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "maintains",
+     "mechanism": "register",
+     "basis": "text",
+     "group_code": "LEG.ENSLAVED"
+    }
+   ],
+   "groups": [
+    "LEG.ENSLAVED"
+   ],
+   "reading_confidence": 80,
+   "interpretation_confidence": 85
+  },
+  "emba": {
+   "title_es": "Jofre de Sentmenat manda a sus cautivos, con bastón de oficial, a embargar a los payeses de Terrassa",
+   "type": "VIOLENCE",
+   "date": "..1488-01-16",
+   "description_es": "Los hizo bailes y sayones. Embargaban ropa, animales y otros bienes por servidumbres de hasta veintinueve años, que la sentencia del rey ya había perdonado. También los mandaba a llevarse la paja, mucha más de la debida. Es lo que dice el síndico de la villa; Sentmenat no habla en la carta.",
+   "source": "r3526",
+   "reality": "alleged",
+   "level": "main",
+   "place": "Terrassa (Barcelona)",
+   "place_role": "happened",
+   "page": "págs. 244-245",
+   "date_kind": "unknown",
+   "speaker": "complainant",
+   "groups": [
+    "LEG.ENSLAVED"
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "dispossess",
+     "basis": "text",
+     "target": "Payeses de remensa de Terrassa"
+    }
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 88
+  },
+  "u88": {
+   "title_es": "El rey encarga hacer justicia a los remensas de Terrassa contra Jofre de Sentmenat",
+   "type": "LAWSUIT",
+   "date": "1488-01-16",
+   "description_es": "El síndico de Terrassa se queja de que Sentmenat no cumple la sentencia que dio el rey entre señores y payeses de remensa. El lugarteniente general debe oír a las partes de palabra, sin proceso escrito, y hacer cumplir la sentencia. No se ha visto el resultado.",
+   "source": "r3526",
+   "reality": "established",
+   "level": "main",
+   "place": "Zaragoza",
+   "place_role": "decided",
+   "place_affected": "Terrassa (Barcelona)",
+   "page": "págs. 243-246",
+   "response": "referred",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "target": "Payeses de remensa de Terrassa"
+    }
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 90
+  }
+ },
+ "claims": [
+  {
+   "subject": "sal88",
+   "predicate": "responds_to",
+   "source": "r3565",
+   "object": "mas",
+   "page": "pág. 296",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pal",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "mas",
+   "value": "victim",
+   "page": "pág. 296",
+   "quote": "foren presos en vn mas",
+   "speaker": "self",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "abduction",
+     "our_words": "se los llevaron en la galeota"
+    },
+    {
+     "code": "enslavement",
+     "our_words": "los tuvieron cautivos en Argel, maltratados"
+    }
+   ]
+  },
+  {
+   "subject": "pal",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "sal88",
+   "value": "petitioner",
+   "page": "pág. 297"
+  },
+  {
+   "subject": "pal",
+   "predicate": "group",
+   "source": "r3565",
+   "value": "LEG.CAPTIVE",
+   "term": "catius",
+   "stance": "affirms",
+   "date": "1488-03-15",
+   "page": "pág. 296",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mpal",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "mas",
+   "value": "victim",
+   "page": "pág. 296",
+   "quote": "foren presos en vn mas",
+   "speaker": "complainant",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "abduction",
+     "our_words": "se los llevaron en la galeota"
+    },
+    {
+     "code": "enslavement",
+     "our_words": "los tuvieron cautivos en Argel, maltratados"
+    }
+   ]
+  },
+  {
+   "subject": "mpal",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "sal88",
+   "value": "beneficiary",
+   "page": "pág. 297"
+  },
+  {
+   "subject": "mpal",
+   "predicate": "group",
+   "source": "r3565",
+   "value": "LEG.CAPTIVE",
+   "term": "catius",
+   "stance": "affirms",
+   "date": "1488-03-15",
+   "page": "pág. 296",
+   "speaker": "administration"
+  },
+  {
+   "subject": "hija",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "mas",
+   "value": "victim",
+   "page": "pág. 296",
+   "quote": "foren presos en vn mas",
+   "speaker": "complainant",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "abduction",
+     "our_words": "se los llevaron en la galeota"
+    },
+    {
+     "code": "enslavement",
+     "our_words": "los tuvieron cautivos en Argel, maltratados"
+    }
+   ]
+  },
+  {
+   "subject": "hija",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "sal88",
+   "value": "beneficiary",
+   "page": "pág. 297"
+  },
+  {
+   "subject": "hija",
+   "predicate": "group",
+   "source": "r3565",
+   "value": "LEG.CAPTIVE",
+   "term": "catius",
+   "stance": "affirms",
+   "date": "1488-03-15",
+   "page": "pág. 296",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gis",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "mas",
+   "value": "victim",
+   "page": "pág. 296",
+   "quote": "foren presos en vn mas",
+   "speaker": "complainant",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "abduction",
+     "our_words": "se los llevaron en la galeota"
+    },
+    {
+     "code": "enslavement",
+     "our_words": "los tuvieron cautivos en Argel, maltratados"
+    }
+   ]
+  },
+  {
+   "subject": "gis",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "sal88",
+   "value": "beneficiary",
+   "page": "pág. 297"
+  },
+  {
+   "subject": "gis",
+   "predicate": "group",
+   "source": "r3565",
+   "value": "LEG.CAPTIVE",
+   "term": "catius",
+   "stance": "affirms",
+   "date": "1488-03-15",
+   "page": "pág. 296",
+   "speaker": "administration"
+  },
+  {
+   "subject": "hpal",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "mas",
+   "value": "victim",
+   "page": "pág. 296",
+   "quote": "foren presos en vn mas",
+   "speaker": "complainant",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "abduction",
+     "our_words": "se los llevaron en la galeota"
+    },
+    {
+     "code": "enslavement",
+     "our_words": "los tuvieron cautivos en Argel, maltratados"
+    }
+   ]
+  },
+  {
+   "subject": "hpal",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "sal88",
+   "value": "beneficiary",
+   "page": "pág. 297"
+  },
+  {
+   "subject": "hpal",
+   "predicate": "group",
+   "source": "r3565",
+   "value": "LEG.CAPTIVE",
+   "term": "catius",
+   "stance": "affirms",
+   "date": "1488-03-15",
+   "page": "pág. 296",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-f85550849c42",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "sal88",
+   "value": "author",
+   "page": "pág. 297"
+  },
+  {
+   "subject": "hija",
+   "predicate": "other",
+   "source": "r3565",
+   "value": "Los moros la habían hecho renegar de la fe católica",
+   "speaker": "complainant",
+   "modality": "alleged",
+   "date": "..1488-03-15",
+   "page": "pág. 296",
+   "quote": "ya los moros hauien ya fet renegar vna sua filla"
+  },
+  {
+   "subject": "mpal",
+   "predicate": "other",
+   "source": "r3565",
+   "value": "Quedó de rehén con los hijos para que su marido saliera a buscar el rescate",
+   "speaker": "complainant",
+   "modality": "alleged",
+   "date": "..1488-03-15",
+   "page": "pág. 296",
+   "quote": "dexant en reenes la dita muller"
+  },
+  {
+   "subject": "pal",
+   "predicate": "spouse_of",
+   "source": "r3565",
+   "object": "mpal",
+   "page": "pág. 296",
+   "quote": "ell e sa muller",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pal",
+   "predicate": "father_of",
+   "source": "r3565",
+   "object": "hija",
+   "page": "pág. 296",
+   "quote": "vna sua filla",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gis",
+   "predicate": "sibling_of",
+   "source": "r3565",
+   "object": "mpal",
+   "page": "pág. 296",
+   "quote": "hun Jerma dela dita muller apellat bartholomeu gisbert",
+   "speaker": "administration"
+  },
+  {
+   "subject": "hpal",
+   "predicate": "size",
+   "source": "r3565",
+   "value": "dos hijos",
+   "page": "pág. 296",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "2 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "pal",
+   "predicate": "native_of",
+   "source": "r3565",
+   "value": "Ibiza",
+   "page": "pág. 296",
+   "quote": "natural de aquexa vila",
+   "speaker": "administration"
+  },
+  {
+   "subject": "merc",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "camb",
+   "value": "beneficiary",
+   "page": "pág. 317",
+   "quote": "dos mercaders de aqueixa Ciutat e regne q(ue) lo Rey de bugia se ha aturats"
+  },
+  {
+   "subject": "mmac",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "camb",
+   "value": "affected",
+   "page": "pág. 317",
+   "quote": "micer macanet reuena hun moro q(ue) te catiu"
+  },
+  {
+   "subject": "tres",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "camb",
+   "value": "affected",
+   "page": "pág. 318"
+  },
+  {
+   "subject": "mac",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "camb",
+   "value": "affected",
+   "page": "pág. 317"
+  },
+  {
+   "subject": "esc",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "camb",
+   "value": "enforcer",
+   "page": "pág. 318"
+  },
+  {
+   "subject": "bla",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "camb",
+   "value": "mentioned",
+   "page": "pág. 318"
+  },
+  {
+   "subject": "P-f85550849c42",
+   "predicate": "takes_part_in",
+   "source": "r3565",
+   "object": "camb",
+   "value": "author",
+   "page": "pág. 318"
+  },
+  {
+   "subject": "mmac",
+   "predicate": "group",
+   "source": "r3565",
+   "value": "REL.MUSLIM",
+   "term": "moro",
+   "stance": "affirms",
+   "date": "1488-03-15",
+   "page": "pág. 317",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mmac",
+   "predicate": "group",
+   "source": "r3565",
+   "value": "LEG.ENSLAVED",
+   "term": "catiu",
+   "stance": "affirms",
+   "date": "1488-03-15",
+   "page": "pág. 317",
+   "speaker": "administration"
+  },
+  {
+   "subject": "merc",
+   "predicate": "group",
+   "source": "r3565",
+   "value": "LEG.CAPTIVE",
+   "term": "detentor(um) In captiuitate",
+   "stance": "affirms",
+   "date": "1488-03-15",
+   "page": "pág. 317",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tres",
+   "predicate": "group",
+   "source": "r3565",
+   "value": "REL.MUSLIM",
+   "term": "moros",
+   "stance": "affirms",
+   "date": "1488-03-15",
+   "page": "pág. 318",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mac",
+   "predicate": "master_of",
+   "source": "r3565",
+   "object": "mmac",
+   "date": "1488-03-15",
+   "page": "pág. 317",
+   "quote": "hun moro q(ue) te catiu",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mmac",
+   "predicate": "member_of",
+   "source": "r3565",
+   "object": "tres",
+   "page": "pág. 318",
+   "quote": "lo hu dels dits moros es lo del dit macanet",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tres",
+   "predicate": "testimony",
+   "source": "r3565",
+   "said_in": "camb",
+   "value": "Según se decía, los prendieron cuando iban con seguro",
+   "speaker": "administration",
+   "modality": "alleged",
+   "page": "pág. 318",
+   "quote": "tres moros q(ue) diu li foren p(re)sos e lleuats sobre fe"
+  },
+  {
+   "subject": "merc",
+   "predicate": "size",
+   "source": "r3565",
+   "value": "dos mercaderes",
+   "page": "pág. 317",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "2 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "tres",
+   "predicate": "size",
+   "source": "r3565",
+   "value": "tres moros",
+   "page": "pág. 318",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "3 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "t79",
+   "predicate": "responds_to",
+   "source": "r3633",
+   "object": "ver",
+   "page": "pág. 122",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tor",
+   "predicate": "takes_part_in",
+   "source": "r3633",
+   "object": "ver",
+   "value": "victim",
+   "page": "pág. 122",
+   "quote": "li ixqueren certs almogauers moros dela predita Ciutat de bera e sen portaren catiu aquell",
+   "harms": [
+    {
+     "code": "abduction",
+     "our_words": "se lo llevaron cautivo"
+    }
+   ],
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "tor",
+   "predicate": "takes_part_in",
+   "source": "r3633",
+   "object": "t79",
+   "value": "claimant",
+   "page": "pág. 122"
+  },
+  {
+   "subject": "mol",
+   "predicate": "takes_part_in",
+   "source": "r3633",
+   "object": "t79",
+   "value": "mentioned",
+   "page": "pág. 122"
+  },
+  {
+   "subject": "P-f85550849c42",
+   "predicate": "takes_part_in",
+   "source": "r3633",
+   "object": "t79",
+   "value": "author",
+   "page": "pág. 123"
+  },
+  {
+   "subject": "tor",
+   "predicate": "group",
+   "source": "r3633",
+   "value": "LEG.CAPTIVE",
+   "term": "catiu",
+   "stance": "affirms",
+   "date": "..1479-02-25",
+   "page": "pág. 122",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tor",
+   "predicate": "other",
+   "source": "r3633",
+   "value": "Es pobre y no puede devolver el dinero de su rescate, prestado por cofradías de Orihuela",
+   "page": "pág. 122",
+   "date": "1479-02-25",
+   "quote": "en gran miseria e pobresa constituit no ha pogut ni pot pagar la dita quantitat",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "t79",
+   "predicate": "threatens",
+   "source": "r3633",
+   "value": "Pena para los jueces que no cumplan",
+   "page": "pág. 123",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "dos mil florines de oro"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "rio",
+   "predicate": "resides_in",
+   "source": "r3628",
+   "value": "Mallorca",
+   "date": "1513-01-30",
+   "page": "pág. 459",
+   "quote": "dela n(ost)ra Ciutat de Mallorcas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rio",
+   "predicate": "takes_part_in",
+   "source": "r3628",
+   "object": "rio13",
+   "value": "petitioner",
+   "page": "pág. 459"
+  },
+  {
+   "subject": "cibi",
+   "predicate": "takes_part_in",
+   "source": "r3628",
+   "object": "rio13",
+   "value": "beneficiary",
+   "page": "pág. 459",
+   "quote": "rescat de certs catius xp(ist)ians naturals de aq(uei)xa ylla"
+  },
+  {
+   "subject": "P-f85550849c42",
+   "predicate": "takes_part_in",
+   "source": "r3628",
+   "object": "rio13",
+   "value": "author",
+   "page": "pág. 460"
+  },
+  {
+   "subject": "cibi",
+   "predicate": "group",
+   "source": "r3628",
+   "value": "LEG.CAPTIVE",
+   "term": "catius",
+   "stance": "affirms",
+   "date": "1513-01-30",
+   "page": "pág. 459",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cibi",
+   "predicate": "other",
+   "source": "r3628",
+   "value": "Gente pobre, sin otra forma de pagar su rescate que ceder su sal",
+   "page": "pág. 459",
+   "quote": "p(er) esser p(er)sones miserables y de poques facultats",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ros",
+   "predicate": "takes_part_in",
+   "source": "r3674",
+   "object": "sal09",
+   "value": "petitioner",
+   "page": "pág. 233",
+   "quote": "andreu rossello perayre"
+  },
+  {
+   "subject": "ros",
+   "predicate": "group",
+   "source": "r3674",
+   "value": "LEG.CAPTIVE",
+   "term": "catiu",
+   "stance": "affirms",
+   "date": "1509-08-30",
+   "page": "pág. 233",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ros",
+   "predicate": "occupation",
+   "source": "r3674",
+   "value": "pelaire",
+   "term": "perayre",
+   "page": "pág. 233",
+   "speaker": "administration"
+  },
+  {
+   "subject": "coc",
+   "predicate": "takes_part_in",
+   "source": "r3674",
+   "object": "sal09",
+   "value": "petitioner",
+   "page": "pág. 233",
+   "quote": "Joan cocorella picapedrer"
+  },
+  {
+   "subject": "coc",
+   "predicate": "group",
+   "source": "r3674",
+   "value": "LEG.CAPTIVE",
+   "term": "catiu",
+   "stance": "affirms",
+   "date": "1509-08-30",
+   "page": "pág. 233",
+   "speaker": "administration"
+  },
+  {
+   "subject": "coc",
+   "predicate": "occupation",
+   "source": "r3674",
+   "value": "picapedrero",
+   "term": "picapedrer",
+   "page": "pág. 233",
+   "speaker": "administration"
+  },
+  {
+   "subject": "org",
+   "predicate": "takes_part_in",
+   "source": "r3674",
+   "object": "sal09",
+   "value": "petitioner",
+   "page": "pág. 233",
+   "quote": "Jaume orgell"
+  },
+  {
+   "subject": "org",
+   "predicate": "group",
+   "source": "r3674",
+   "value": "LEG.CAPTIVE",
+   "term": "catiu",
+   "stance": "affirms",
+   "date": "1509-08-30",
+   "page": "pág. 233",
+   "speaker": "administration"
+  },
+  {
+   "subject": "arm",
+   "predicate": "takes_part_in",
+   "source": "r3674",
+   "object": "sal09",
+   "value": "petitioner",
+   "page": "pág. 233",
+   "quote": "vn fill de Joan armengoll"
+  },
+  {
+   "subject": "arm",
+   "predicate": "group",
+   "source": "r3674",
+   "value": "LEG.CAPTIVE",
+   "term": "catiu",
+   "stance": "affirms",
+   "date": "1509-08-30",
+   "page": "pág. 233",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fpa",
+   "predicate": "takes_part_in",
+   "source": "r3674",
+   "object": "sal09",
+   "value": "petitioner",
+   "page": "pág. 233",
+   "quote": "francesch palau q(ue) fonch pres catiu"
+  },
+  {
+   "subject": "fpa",
+   "predicate": "group",
+   "source": "r3674",
+   "value": "LEG.CAPTIVE",
+   "term": "catiu",
+   "stance": "affirms",
+   "date": "..1509-08-30",
+   "page": "pág. 233",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-f85550849c42",
+   "predicate": "takes_part_in",
+   "source": "r3674",
+   "object": "sal09",
+   "value": "author",
+   "page": "pág. 234"
+  },
+  {
+   "subject": "arp",
+   "predicate": "father_of",
+   "source": "r3674",
+   "object": "arm",
+   "page": "pág. 233",
+   "quote": "vn fill de Joan armengoll",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sal09",
+   "predicate": "other",
+   "source": "r3674",
+   "value": "Los que seguían cautivos corrían peligro de renegar por los trabajos que sufrían cada día",
+   "page": "pág. 233",
+   "quote": "p(er) los molts treballs Incomportables q(ue) dels dits moros cada jorn reben",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pac",
+   "predicate": "takes_part_in",
+   "source": "r3618",
+   "object": "dret",
+   "value": "petitioner",
+   "page": "pág. 289"
+  },
+  {
+   "subject": "P-f85550849c42",
+   "predicate": "takes_part_in",
+   "source": "r3618",
+   "object": "dret",
+   "value": "author",
+   "page": "pág. 289"
+  },
+  {
+   "subject": "dret",
+   "predicate": "other",
+   "source": "r3618",
+   "value": "Los notarios hacían muchos contratos de cautivos y esclavos y no los declaraban",
+   "speaker": "litigant",
+   "modality": "alleged",
+   "page": "pág. 289",
+   "quote": "se fan molts contractes los quals los notaris reebents aq(ue)lls nols volen denunciar"
+  },
+  {
+   "subject": "dret",
+   "predicate": "threatens",
+   "source": "r3618",
+   "value": "Pena para el oficial que no lo haga cumplir",
+   "page": "pág. 289",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "quinientos florines"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "u88",
+   "predicate": "responds_to",
+   "source": "r3526",
+   "object": "emba",
+   "page": "pág. 245",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rem",
+   "predicate": "takes_part_in",
+   "source": "r3526",
+   "object": "emba",
+   "value": "victim",
+   "page": "pág. 244",
+   "quote": "fent penyorar e exequtar als dits pagesos",
+   "speaker": "self",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "dispossession",
+     "our_words": "les quitaron ropa, animales y otros bienes"
+    }
+   ]
+  },
+  {
+   "subject": "rem",
+   "predicate": "takes_part_in",
+   "source": "r3526",
+   "object": "u88",
+   "value": "petitioner",
+   "page": "pág. 243"
+  },
+  {
+   "subject": "cse",
+   "predicate": "takes_part_in",
+   "source": "r3526",
+   "object": "emba",
+   "value": "enforcer",
+   "page": "pág. 244",
+   "quote": "catius seus los quals ha creats batles y saigs",
+   "speaker": "complainant",
+   "modality": "alleged"
+  },
+  {
+   "subject": "sen",
+   "predicate": "takes_part_in",
+   "source": "r3526",
+   "object": "emba",
+   "value": "accused",
+   "page": "pág. 244"
+  },
+  {
+   "subject": "sen",
+   "predicate": "takes_part_in",
+   "source": "r3526",
+   "object": "u88",
+   "value": "defendant",
+   "page": "pág. 243"
+  },
+  {
+   "subject": "P-f85550849c42",
+   "predicate": "takes_part_in",
+   "source": "r3526",
+   "object": "u88",
+   "value": "author",
+   "page": "pág. 246"
+  },
+  {
+   "subject": "cse",
+   "predicate": "group",
+   "source": "r3526",
+   "value": "LEG.ENSLAVED",
+   "term": "catius",
+   "stance": "affirms",
+   "date": "1488-01-16",
+   "page": "pág. 244",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cse",
+   "predicate": "occupation",
+   "source": "r3526",
+   "value": "bailes y sayones puestos por su dueño para cobrar a los payeses",
+   "term": "batles y saigs",
+   "speaker": "complainant",
+   "modality": "alleged",
+   "date": "..1488-01-16",
+   "page": "pág. 244",
+   "quote": "portant basto com los officials reals"
+  },
+  {
+   "subject": "sen",
+   "predicate": "master_of",
+   "source": "r3526",
+   "object": "cse",
+   "date": "1488-01-16",
+   "page": "pág. 244",
+   "quote": "catius seus",
+   "speaker": "complainant",
+   "modality": "alleged"
+  },
+  {
+   "subject": "cse",
+   "predicate": "other",
+   "source": "r3526",
+   "value": "Los mandaba a llevarse la paja de los payeses, cuatro o cinco quintales en lugar de un haz",
+   "speaker": "complainant",
+   "modality": "alleged",
+   "page": "pág. 245",
+   "quote": "tramet los seus catius ab vna gran xanega"
+  }
+ ],
+ "readings": [
+  {
+   "source": "r3565",
+   "images_read": "296-297, 317-318",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3633",
+   "images_read": "122-123",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3628",
+   "images_read": "459-460",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3674",
+   "images_read": "233-234",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3618",
+   "images_read": "289",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3526",
+   "images_read": "243-246",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}

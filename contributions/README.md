@@ -12,10 +12,11 @@ contributions/
 
 1. Follow [prompts/full-prompt.md](../prompts/full-prompt.md).
 2. Run `python3 tools/check_batch.py contributions/<area>-<topic>-NN`. It must show 0 errors.
-3. Open a pull request with the folder, or attach it to an issue.
+3. If you changed anything that was already here, run `git fetch origin main` and `python3 tools/no_worse.py`. It must report 0 losses.
+4. Open a pull request with the folder, or attach it to an issue.
 
 In the batch, `reports` holds the path inside this folder: `["<area>-<topic>-NN/report.md"]`. The folder, the file and the key `batch` have the same name.
 
-**What happens then.** Somebody compares the batch with the document. If it holds, it is loaded into the working files, which give a permanent identifier to each person, event and claim, and it appears in the next release. Your name stays on it in `created_by`; use a pseudonym if you prefer. What you add is published under the [licence](../LICENSE) of the project. Do not include images of documents: link to them.
+**What happens then.** Somebody compares the batch with the document. If it holds, it is loaded into the working files, which give a permanent identifier to each person, event and claim, and it appears in the next release. The folder stays here, and [LOADED.md](LOADED.md) says since which release it is in. Your name stays on it in `created_by`; use a pseudonym if you prefer. What you add is published under the [licence](../LICENSE) of the project. Do not include images of documents: link to them.
 
 [example-area/](example-area/) is a small complete example. Its people and its document are invented, and it is never loaded.
