@@ -44,7 +44,7 @@
    "pares_id": "2355107",
    "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2355107",
    "method": "image",
-   "note": "Carta leída: a los señores de moriscos de Valencia, págs. 252-254 de la digitalización. El día no se lee bien."
+   "note": "Carta leída: a los señores de moriscos de Valencia, págs. 252-254; a prelados, al inquisidor Miranda y a los oficiales, págs. 256-259 de la digitalización. El día no se lee bien."
   },
   "r3983": {
    "shelfmark": "ACA, Cancillería, reg. 3983",
@@ -58,11 +58,11 @@
   "r3985": {
    "shelfmark": "ACA, Cancillería, reg. 3985",
    "type": "register",
-   "date": "1548-07-17",
+   "date": "1548..1554",
    "pares_id": "2376500",
    "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2376500",
    "method": "image",
-   "note": "Orden leída: Federico Ricardi, págs. 72-73 de la digitalización. La fecha es la de la orden."
+   "note": "Leído: orden sobre Federico Ricardi, 17 de julio de 1548, págs. 72-73; carta sobre la doctrina de los moriscos, 1554, págs. 200-201 de la digitalización. Las fechas son las de las cartas."
   },
   "r3987": {
    "shelfmark": "ACA, Cancillería, reg. 3987",
@@ -100,6 +100,44 @@
    "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2340414",
    "method": "image",
    "note": "Carta leída: convertidos de Tierz, págs. 334-335 de la digitalización. La fecha es la de la carta."
+  },
+  "r3900 bis": {
+   "shelfmark": "ACA, Cancillería, reg. 3900 bis",
+   "type": "register",
+   "date": "1537..1540",
+   "pares_id": "2329467",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2329467",
+   "method": "image",
+   "note": "Cartas leídas en este lote: págs. 79-84, 191-192, 209, 213-214, 292-293 y 563-564 de la digitalización.",
+   "id": "F-f9055d14a796"
+  },
+  "r3984": {
+   "shelfmark": "ACA, Cancillería, reg. 3984",
+   "type": "register",
+   "date": "1545",
+   "pares_id": "2356773",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2356773",
+   "method": "image",
+   "note": "Cartas leídas en este lote: págs. 17-19 y 26-32 de la digitalización.",
+   "id": "F-6034bd1d6f15"
+  },
+  "r3997": {
+   "shelfmark": "ACA, Cancillería, reg. 3997",
+   "type": "register",
+   "date": "1553-09-22",
+   "pares_id": "2337519",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2337519",
+   "method": "image",
+   "note": "Carta leída: Camillo de Gay, pág. 74 de la digitalización. La fecha es la de la carta."
+  },
+  "r4011": {
+   "shelfmark": "ACA, Cancillería, reg. 4011",
+   "type": "register",
+   "date": "1554-12-23",
+   "pares_id": "2355109",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2355109",
+   "method": "image",
+   "note": "Carta leída: al papa, págs. 196-197 de la digitalización. La fecha es la de la carta."
   }
  },
  "persons": {
@@ -316,9 +354,11 @@
    "name": "Fernando de Aragón",
    "sex": "male",
    "level": "background",
-   "summary_es": "Duque, marido de la reina Germana y lugarteniente de Carlos V en Valencia en 1533.",
+   "summary_es": "Duque, marido de la reina Germana y lugarteniente de Carlos V en Valencia en 1533. Seguía en el cargo en 1545.",
    "spellings": [
-    "fernando de Arago(n)"
+    "fernando de Arago(n)",
+    "Her(nan)do",
+    "fernando de aragon"
    ]
   },
   "urr": {
@@ -341,6 +381,96 @@
     "several"
    ],
    "summary_es": "Doctor Quintana, abad de Montearagón y predicador de Carlos V. En 1533 quiso devolver sus tierras a los moriscos de Tierz."
+  },
+  "dse": {
+   "descriptor": "[duque de Segorbe, 1537, sin nombre en la carta]",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Duque de Segorbe en 1537. Era el señor con más vasallos de Valencia, según el rey."
+  },
+  "car": {
+   "descriptor": "[cardenal arzobispo de Sevilla, inquisidor general, 1537-1538, sin nombre en las cartas]",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Cardenal arzobispo de Sevilla e inquisidor general en 1537 y 1538."
+  },
+  "gas": {
+   "descriptor": "[licenciado Gasca, del Consejo de la Inquisición, 1545]",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Licenciado Gasca, del Consejo de la Inquisición. En 1545 revisaba en Valencia las cuentas reales."
+  },
+  "obs": {
+   "descriptor": "[obispo de Segovia, 1545, sin nombre en las cartas]",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Obispo de Segovia en 1545. Se ocupaba de las rectorías y colegios para los moriscos de Valencia y Tortosa."
+  },
+  "izq": {
+   "name": "Juan Izquierdo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Fraile, maestro en teología. En 1545 debía cobrar el dinero para los colegios de Tortosa, uno de ellos para moriscos.",
+   "spellings": [
+    "Juan yzquierdo"
+   ]
+  },
+  "fil": {
+   "descriptor": "[micer Filibert, regente, 1545]",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Micer Filibert, regente. En 1545 podía ser nombrado para revisar las cuentas de los colegios de Tortosa."
+  },
+  "maq": {
+   "descriptor": "[duque de Maqueda, virrey de Valencia, 1553-1554, sin nombre en las cartas]",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Duque de Maqueda, virrey de Valencia en 1553 y 1554."
+  },
+  "mir": {
+   "descriptor": "[inquisidor Miranda, Valencia, 1554]",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Inquisidor Miranda, de Valencia. En 1554 trabajaba en la reforma de los moriscos."
+  },
+  "cga": {
+   "name": "Camillo de Gay",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Primo de Juan Bautista Camaña. En 1553 pidió su cargo, el reparto de 2.000 ducados entre los rectores de los moriscos de Valencia."
+  },
+  "cam": {
+   "name": "Juan Bautista Camaña",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Repartía sin salario 2.000 ducados entre los rectores de los moriscos de Valencia. Se fue a vivir a Italia y dejó el cargo a su primo.",
+   "spellings": [
+    "Juan Baptista Camaña"
+   ]
   }
  },
  "collectives": {
@@ -405,14 +535,14 @@
    "page": "pág. 352"
   },
   "alz": {
-   "description_es": "Moriscos de Alzira y su comarca que pasaron el mar sin licencia y perdieron los bienes",
-   "type": "people_named_together",
+   "description_es": "Nuevos convertidos de Alzira, antes vecinos de la morería",
+   "type": "community",
    "sex": "mixed",
    "place": "Alzira (Valencia)",
-   "date": "..1548-07-17",
+   "date": "1545",
    "level": "main",
-   "source": "r3985",
-   "page": "pág. 73"
+   "source": "r3984",
+   "page": "pág. 18"
   },
   "cbo": {
    "description_es": "Moriscos de Albeta, Ribas y Maleján, lugares que dependían de Borja",
@@ -473,6 +603,26 @@
    "level": "main",
    "source": "r3918",
    "page": "pág. 334"
+  },
+  "sgo": {
+   "description_es": "Nuevos convertidos de la ciudad de Segorbe",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Segorbe (Castellón)",
+   "date": "1537-05-18",
+   "level": "main",
+   "source": "r3900 bis",
+   "page": "pág. 83"
+  },
+  "tor": {
+   "description_es": "Moriscos pobres y muchachos moriscos de la diócesis de Tortosa",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Tortosa (Tarragona)",
+   "date": "1545-06-30",
+   "level": "main",
+   "source": "r3984",
+   "page": "págs. 27-28"
   }
  },
  "events": {
@@ -1033,6 +1183,375 @@
    ],
    "reading_confidence": 92,
    "interpretation_confidence": 92
+  },
+  "des": {
+   "title_es": "Carlos V manda quitar las armas a los moriscos de Valencia",
+   "type": "MEASURE",
+   "date": "1537-05-18",
+   "description_es": "Teme que algunos se entiendan con Barbarroja y Argel. Debía hacerse el mismo día en todo el reino, con cinco mil soldados listos y gente en las sierras de Espadán y Bèrnia. Podían quedarse la espada para andar camino. Los oficiales y algunos principales conservaban las armas de su persona. Lo demás se guardaría en fortalezas. A los moriscos se les diría que no era por desconfianza. No se sabe si se cumplió.",
+   "source": "r3900 bis",
+   "reality": "established",
+   "level": "main",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "place_affected": "Reino de Valencia",
+   "page": "págs. 79-81",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "group_code": "REL.MORISCO"
+    }
+   ],
+   "groups": [
+    "REL.MORISCO"
+   ],
+   "reading_confidence": 95,
+   "interpretation_confidence": 95
+  },
+  "dep": {
+   "title_es": "Carlos V pide a los moriscos de Segorbe y de otros pueblos que entreguen sus armas en depósito",
+   "type": "MEASURE",
+   "date": "1537-05-18",
+   "description_es": "Les dice que los soldados que van a la costa podrían revolverse con ellos, como ya pasó. También habla de los mozos bulliciosos. Podrían recobrar las armas al acabar el temor de guerra, y promete protegerlos. Se enviaron diecinueve cartas iguales a pueblos de convertidos.",
+   "source": "r3900 bis",
+   "reality": "established",
+   "level": "main",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "place_affected": "Segorbe (Castellón)",
+   "page": "págs. 83-84",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "group_code": "REL.MORISCO"
+    },
+    {
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "group_code": "REL.MORISCO"
+    }
+   ],
+   "groups": [
+    "REL.MORISCO"
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 95
+  },
+  "ren": {
+   "title_es": "Las Cortes de Valencia ofrecen 400 ducados al año para que la Inquisición no multe a los moriscos",
+   "type": "MEASURE",
+   "date": "1537-11-16",
+   "description_es": "Los tres brazos dicen que las multas rompen el privilegio que libraba a los convertidos de confiscaciones. El rey pide al inquisidor general que acepte la renta, modere el número de familiares y evite las multas. El Consejo de la Inquisición la rechazó.",
+   "source": "r3900 bis",
+   "reality": "established",
+   "level": "main",
+   "place": "Monzón (Huesca)",
+   "place_role": "decided",
+   "place_affected": "Reino de Valencia",
+   "page": "págs. 191-192",
+   "response": "denied",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "eases",
+     "mechanism": "exempt",
+     "basis": "text",
+     "group_code": "REL.MORISCO"
+    }
+   ],
+   "groups": [
+    "REL.MORISCO"
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 92
+  },
+  "ins": {
+   "title_es": "El rey insiste al inquisidor general para que acepte la renta y no multe a los moriscos de Valencia",
+   "type": "MEASURE",
+   "date": "1538-04-22",
+   "description_es": "El reino no quería pagar el servicio de Cortes si no se cumplía. El rey necesitaba ese dinero para el viaje a Niza y la armada contra el Turco. Propone probarlo unos años. Dice que los moriscos se guardarían de errar para no perder el privilegio y que sus dueños los harían ser cristianos.",
+   "source": "r3900 bis",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "place_affected": "Reino de Valencia",
+   "page": "págs. 213-214",
+   "response": "no_known_answer",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "eases",
+     "mechanism": "exempt",
+     "basis": "text",
+     "group_code": "REL.MORISCO"
+    }
+   ],
+   "groups": [
+    "REL.MORISCO"
+   ],
+   "reading_confidence": 93,
+   "interpretation_confidence": 94
+  },
+  "ebj": {
+   "title_es": "El rey no recibirá a los enviados de Valencia hasta que paguen, aunque siga sin arreglarse lo de las multas a los moriscos",
+   "type": "MEASURE",
+   "date": "1538-11-08",
+   "description_es": "Los estamentos no quieren pagar el servicio si los inquisidores no guardan lo de las penitencias. La renta de 400 ducados seguía sin aceptarse. El rey manda al duque que lo impida si insisten.",
+   "source": "r3900 bis",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "decided",
+   "place_affected": "Reino de Valencia",
+   "page": "págs. 292-293",
+   "response": "denied",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "maintains",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "REL.MORISCO"
+    }
+   ],
+   "groups": [
+    "REL.MORISCO"
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 90
+  },
+  "har": {
+   "title_es": "Antonio Ramírez de Haro va a Valencia a enseñar la doctrina a los moriscos",
+   "type": "MEASURE",
+   "date": "1540-05-13",
+   "description_es": "Era obispo de Ciudad Rodrigo y comisario apostólico. El rey manda a los oficiales del reino que lo reciban bien y le den posada a él y a los suyos.",
+   "source": "r3900 bis",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "decided",
+   "place_affected": "Reino de Valencia",
+   "page": "págs. 563-564",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "undetermined",
+     "mechanism": "assist",
+     "basis": "text",
+     "group_code": "REL.MORISCO"
+    }
+   ],
+   "groups": [
+    "REL.MORISCO"
+   ],
+   "reading_confidence": 96,
+   "interpretation_confidence": 94
+  },
+  "pec": {
+   "title_es": "Los moriscos de Alzira dicen que ya no deben los tributos de cuando eran moros",
+   "type": "JURISDICTION",
+   "date": "1545",
+   "description_es": "Eran cien sueldos al año por la cena de ausencia o peita, y el besante, de tres sueldos y cuatro dineros por casa. Se apoyan en un privilegio que el rey les dio al convertirse. También alegan que son menos que antes. El príncipe manda averiguar cómo se usa ese privilegio en otros lugares y resolverlo con la Audiencia.",
+   "source": "r3984",
+   "reality": "established",
+   "level": "main",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "place_affected": "Alzira (Valencia)",
+   "page": "págs. 17-19",
+   "response": "referred",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "undetermined",
+     "mechanism": "tax",
+     "basis": "text",
+     "group_code": "REL.MORISCO"
+    }
+   ],
+   "groups": [
+    "REL.MORISCO"
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 94
+  },
+  "col": {
+   "title_es": "El príncipe reparte la pensión de Tortosa: 500 ducados para el colegio de moriscos y lo que sobre para casarlos con cristianos viejos",
+   "type": "MEASURE",
+   "date": "1545-06-30",
+   "description_es": "Los otros 300 eran para los frailes de Santo Domingo. Si no había bastantes muchachos moriscos, no debían entrar en el colegio hijos de cristianos viejos. El dinero serviría para casar a cristianos nuevos pobres con hijos de cristianos viejos de la diócesis. El príncipe dice que había muchos en la ribera del Ebro y en Valencia.",
+   "source": "r3984",
+   "reality": "established",
+   "level": "main",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "place_affected": "Tortosa (Tarragona)",
+   "page": "págs. 26-28",
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "group_code": "REL.MORISCO"
+    },
+    {
+     "domain": "family",
+     "direction": "mixed",
+     "mechanism": "assist",
+     "basis": "text",
+     "group_code": "REL.MORISCO"
+    }
+   ],
+   "groups": [
+    "REL.MORISCO"
+   ],
+   "reading_confidence": 92,
+   "interpretation_confidence": 93
+  },
+  "rec": {
+   "title_es": "El príncipe mantiene unas 140 rectorías para los moriscos del arzobispado de Valencia y pide que se doten bien",
+   "type": "MEASURE",
+   "date": "1545-06-30",
+   "description_es": "Algunos querían reducirlas y que los moriscos fueran a las parroquias antiguas vecinas. El obispo respondió que cada una tenía ya tres, cuatro o cinco lugares anexos y un solo clérigo. Los visitadores debían informar de las distancias y del dinero.",
+   "source": "r3984",
+   "reality": "established",
+   "level": "main",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "place_affected": "Reino de Valencia",
+   "page": "págs. 28-31",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "undetermined",
+     "mechanism": "assist",
+     "basis": "text",
+     "group_code": "REL.MORISCO"
+    }
+   ],
+   "groups": [
+    "REL.MORISCO"
+   ],
+   "reading_confidence": 92,
+   "interpretation_confidence": 92
+  },
+  "gay": {
+   "title_es": "Camillo de Gay pide el cargo de repartir 2.000 ducados entre los rectores de los moriscos de Valencia",
+   "type": "MEASURE",
+   "date": "1553-09-22",
+   "description_es": "Se lo había dejado su primo Juan Bautista Camaña, que lo hizo sin salario y se fue a Italia. Camillo pide además un salario. El príncipe quiere saber antes quién lo ha llevado desde entonces y cómo.",
+   "source": "r3997",
+   "reality": "established",
+   "level": "main",
+   "place": "Aranjuez (Madrid)",
+   "place_role": "decided",
+   "place_affected": "Reino de Valencia",
+   "page": "pág. 74",
+   "response": "referred",
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "undetermined",
+     "mechanism": "assist",
+     "basis": "text",
+     "group_code": "REL.MORISCO"
+    }
+   ],
+   "groups": [
+    "REL.MORISCO"
+   ],
+   "reading_confidence": 95,
+   "interpretation_confidence": 93
+  },
+  "jun": {
+   "title_es": "El príncipe encarga a una junta la enseñanza de los moriscos de Valencia",
+   "type": "MEASURE",
+   "date": "1554",
+   "description_es": "La forman el duque de Maqueda, un prelado, el obispo de Tortosa, el inquisidor Miranda y algunos de la Audiencia. Mientras tanto, el prelado debía enviar predicadores a los lugares de moriscos y repartir limosnas entre los pobres. Lo que acordaran iría a la princesa Juana, que iba a gobernar.",
+   "source": "r3985",
+   "reality": "established",
+   "level": "main",
+   "place_affected": "Reino de Valencia",
+   "page": "págs. 200-201",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "undetermined",
+     "mechanism": "assist",
+     "basis": "text",
+     "group_code": "REL.MORISCO"
+    }
+   ],
+   "groups": [
+    "REL.MORISCO"
+   ],
+   "reading_confidence": 92,
+   "interpretation_confidence": 92
+  },
+  "pat": {
+   "title_es": "La princesa manda a los oficiales y señores de Valencia que no dejen a los moriscos vivir como moros",
+   "type": "RULE",
+   "date": "1554-12-23",
+   "description_es": "Los prelados debían enseñarles la fe en persona o por sustitutos. Los señores no podían consentir los ritos de los moros en sus vasallos. Los laicos se arriesgaban a pagar mil florines de oro. En la carta a un prelado pide benignidad y buenas obras, para no tener que pasar a otros remedios.",
+   "source": "r4008",
+   "reality": "established",
+   "level": "main",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "place_affected": "Reino de Valencia",
+   "page": "págs. 256-259",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "group_code": "REL.MORISCO"
+    }
+   ],
+   "groups": [
+    "REL.MORISCO"
+   ],
+   "reading_confidence": 92,
+   "interpretation_confidence": 94
+  },
+  "pap": {
+   "title_es": "La princesa pide al papa breves para acabar la reforma de los moriscos de Valencia",
+   "type": "MEASURE",
+   "date": "1554-12-23",
+   "description_es": "Los tramitará el marqués de Sarria, embajador en Roma. Ella dice que ya ha mandado empezar la reforma. No se ha visto la respuesta.",
+   "source": "r4011",
+   "reality": "established",
+   "level": "main",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "place_affected": "Reino de Valencia",
+   "page": "págs. 196-197",
+   "response": "no_known_answer",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "undetermined",
+     "mechanism": "assist",
+     "basis": "text",
+     "group_code": "REL.MORISCO"
+    }
+   ],
+   "groups": [
+    "REL.MORISCO"
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 93
   }
  },
  "claims": [
@@ -2315,6 +2834,594 @@
    "term": "abad de mo(n)tarago(n)",
    "page": "pág. 334",
    "speaker": "administration"
+  },
+  {
+   "subject": "sgo",
+   "predicate": "group",
+   "source": "r3900 bis",
+   "value": "REL.MORISCO",
+   "term": "nuevos convertidos",
+   "stance": "affirms",
+   "date": "1537-05-18",
+   "page": "pág. 83",
+   "speaker": "administration"
+  },
+  {
+   "subject": "alz",
+   "predicate": "group",
+   "source": "r3984",
+   "value": "REL.MORISCO",
+   "term": "nuevos convertidos de Algezira",
+   "stance": "affirms",
+   "date": "1545",
+   "page": "pág. 18",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tor",
+   "predicate": "group",
+   "source": "r3984",
+   "value": "REL.MORISCO",
+   "term": "muchachos de nuevos convertidos",
+   "stance": "affirms",
+   "date": "1545-06-30",
+   "page": "pág. 27",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dep",
+   "predicate": "part_of",
+   "source": "r3900 bis",
+   "object": "des",
+   "page": "pág. 83",
+   "speaker": "administration"
+  },
+  {
+   "subject": "C-9a3db8b201cb",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "des",
+   "value": "affected",
+   "page": "pág. 79",
+   "quote": "quitarse las armas a los nuevos convertidos de moros"
+  },
+  {
+   "subject": "P-db015460ebb7",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "des",
+   "value": "author",
+   "page": "pág. 81"
+  },
+  {
+   "subject": "fdo",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "des",
+   "value": "enforcer",
+   "page": "pág. 79"
+  },
+  {
+   "subject": "dse",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "des",
+   "value": "enforcer",
+   "page": "págs. 81-82",
+   "quote": "por ser el que mayor numero de vassallos tiene en esse reyno"
+  },
+  {
+   "subject": "sgo",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "dep",
+   "value": "affected",
+   "page": "págs. 83-84",
+   "quote": "dexeys y pongays en deposito las armas q(ue) teneys"
+  },
+  {
+   "subject": "P-db015460ebb7",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "dep",
+   "value": "author",
+   "page": "pág. 84"
+  },
+  {
+   "subject": "fdo",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "dep",
+   "value": "enforcer",
+   "page": "pág. 84"
+  },
+  {
+   "subject": "C-9a3db8b201cb",
+   "predicate": "other",
+   "source": "r3900 bis",
+   "value": "El rey dice que algunos se entendían con Barbarroja y con sus ministros de Argel",
+   "date": "1537-05-18",
+   "page": "pág. 79",
+   "quote": "algunos delos dichos convertidos tiene(n) su Intelligencia con barbarrossa",
+   "speaker": "administration",
+   "modality": "alleged"
+  },
+  {
+   "subject": "C-9a3db8b201cb",
+   "predicate": "other",
+   "source": "r3900 bis",
+   "value": "El rey recuerda que los soldados los saquearon en tiempo de la Germanía",
+   "date": "1537-05-18",
+   "page": "pág. 80",
+   "quote": "saquearlos como se hizo en tiempo dela germania",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-d881f859cfab",
+   "predicate": "follows",
+   "source": "r3900 bis",
+   "object": "des",
+   "page": "págs. 79-81",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "ins",
+   "predicate": "responds_to",
+   "source": "r3900 bis",
+   "object": "ren",
+   "page": "pág. 213",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ebj",
+   "predicate": "follows",
+   "source": "r3900 bis",
+   "object": "ins",
+   "page": "pág. 292",
+   "speaker": "administration"
+  },
+  {
+   "subject": "C-9a3db8b201cb",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "ren",
+   "value": "beneficiary",
+   "page": "pág. 191",
+   "quote": "rompen el privilegio de las confiscaciones de los nuevos convertidos"
+  },
+  {
+   "subject": "P-db015460ebb7",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "ren",
+   "value": "author",
+   "page": "pág. 192"
+  },
+  {
+   "subject": "car",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "ren",
+   "value": "judge",
+   "page": "pág. 191"
+  },
+  {
+   "subject": "C-9a3db8b201cb",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "ins",
+   "value": "affected",
+   "page": "pág. 213",
+   "quote": "la vexacion q(ue) reciben y sienten los nuevos convertidos"
+  },
+  {
+   "subject": "P-db015460ebb7",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "ins",
+   "value": "author",
+   "page": "pág. 214"
+  },
+  {
+   "subject": "P-db015460ebb7",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "ins",
+   "value": "author",
+   "page": "pág. 209",
+   "quote": "por redemir las penitencias y penas pecuniarias"
+  },
+  {
+   "subject": "car",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "ins",
+   "value": "judge",
+   "page": "pág. 213"
+  },
+  {
+   "subject": "C-9a3db8b201cb",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "ebj",
+   "value": "affected",
+   "page": "pág. 292",
+   "quote": "no esta aceptado el acto de corte"
+  },
+  {
+   "subject": "P-db015460ebb7",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "ebj",
+   "value": "author",
+   "page": "pág. 293"
+  },
+  {
+   "subject": "fdo",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "ebj",
+   "value": "enforcer",
+   "page": "pág. 292"
+  },
+  {
+   "subject": "P-8d5bf9bbb7c8",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "har",
+   "value": "enforcer",
+   "page": "pág. 563",
+   "quote": "Antonio Ramirez de haro"
+  },
+  {
+   "subject": "C-9a3db8b201cb",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "har",
+   "value": "affected",
+   "page": "pág. 563",
+   "quote": "para la Instruccio(n) y dotrina delos nuevamente convertidos de moros"
+  },
+  {
+   "subject": "P-db015460ebb7",
+   "predicate": "takes_part_in",
+   "source": "r3900 bis",
+   "object": "har",
+   "value": "author",
+   "page": "pág. 564"
+  },
+  {
+   "subject": "alz",
+   "predicate": "takes_part_in",
+   "source": "r3984",
+   "object": "pec",
+   "value": "petitioner",
+   "page": "pág. 18",
+   "quote": "pretenden los d(ic)hos nuevos convertidos que no son obligados a pagar",
+   "speaker": "complainant",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-5a54c8c4c860",
+   "predicate": "takes_part_in",
+   "source": "r3984",
+   "object": "pec",
+   "value": "author",
+   "page": "pág. 17"
+  },
+  {
+   "subject": "gas",
+   "predicate": "takes_part_in",
+   "source": "r3984",
+   "object": "pec",
+   "value": "enforcer",
+   "page": "pág. 17",
+   "quote": "Licenciado gasca del consejo dela sancta general Inquisicion"
+  },
+  {
+   "subject": "fdo",
+   "predicate": "takes_part_in",
+   "source": "r3984",
+   "object": "pec",
+   "value": "enforcer",
+   "page": "pág. 18"
+  },
+  {
+   "subject": "tor",
+   "predicate": "takes_part_in",
+   "source": "r3984",
+   "object": "col",
+   "value": "beneficiary",
+   "page": "págs. 27-28",
+   "quote": "casamientos de christianos nuevos pobres con hijos de christianos viejos"
+  },
+  {
+   "subject": "P-5a54c8c4c860",
+   "predicate": "takes_part_in",
+   "source": "r3984",
+   "object": "col",
+   "value": "author",
+   "page": "pág. 31"
+  },
+  {
+   "subject": "obs",
+   "predicate": "takes_part_in",
+   "source": "r3984",
+   "object": "col",
+   "value": "enforcer",
+   "page": "pág. 32",
+   "quote": "el obispo de segouia"
+  },
+  {
+   "subject": "izq",
+   "predicate": "takes_part_in",
+   "source": "r3984",
+   "object": "col",
+   "value": "enforcer",
+   "page": "pág. 28",
+   "quote": "fray Juan yzquierdo maestro en sacra Theologia"
+  },
+  {
+   "subject": "fdo",
+   "predicate": "takes_part_in",
+   "source": "r3984",
+   "object": "col",
+   "value": "enforcer",
+   "page": "págs. 31-32"
+  },
+  {
+   "subject": "fil",
+   "predicate": "takes_part_in",
+   "source": "r3984",
+   "object": "col",
+   "value": "mentioned",
+   "page": "pág. 32",
+   "quote": "rregente m(osse)r filibert"
+  },
+  {
+   "subject": "gas",
+   "predicate": "takes_part_in",
+   "source": "r3984",
+   "object": "col",
+   "value": "mentioned",
+   "page": "pág. 32",
+   "quote": "al licenciado la gassa"
+  },
+  {
+   "subject": "izq",
+   "predicate": "occupation",
+   "source": "r3984",
+   "value": "fraile, maestro en teología",
+   "term": "maestro en sacra Theologia",
+   "page": "pág. 28",
+   "speaker": "administration"
+  },
+  {
+   "subject": "C-9a3db8b201cb",
+   "predicate": "takes_part_in",
+   "source": "r3984",
+   "object": "rec",
+   "value": "affected",
+   "page": "págs. 28-29",
+   "quote": "son ciento y quarenta o cerca dellas"
+  },
+  {
+   "subject": "P-5a54c8c4c860",
+   "predicate": "takes_part_in",
+   "source": "r3984",
+   "object": "rec",
+   "value": "author",
+   "page": "pág. 31"
+  },
+  {
+   "subject": "obs",
+   "predicate": "takes_part_in",
+   "source": "r3984",
+   "object": "rec",
+   "value": "enforcer",
+   "page": "págs. 28-30"
+  },
+  {
+   "subject": "cga",
+   "predicate": "takes_part_in",
+   "source": "r3997",
+   "object": "gay",
+   "value": "petitioner",
+   "page": "pág. 74",
+   "quote": "Por parte de Camillo de Gay"
+  },
+  {
+   "subject": "cam",
+   "predicate": "takes_part_in",
+   "source": "r3997",
+   "object": "gay",
+   "value": "mentioned",
+   "page": "pág. 74",
+   "quote": "Juan Baptista Camaña su primo"
+  },
+  {
+   "subject": "maq",
+   "predicate": "takes_part_in",
+   "source": "r3997",
+   "object": "gay",
+   "value": "enforcer",
+   "page": "pág. 74",
+   "quote": "Al Duque de Maqueda"
+  },
+  {
+   "subject": "P-5a54c8c4c860",
+   "predicate": "takes_part_in",
+   "source": "r3997",
+   "object": "gay",
+   "value": "author",
+   "page": "pág. 74"
+  },
+  {
+   "subject": "C-9a3db8b201cb",
+   "predicate": "takes_part_in",
+   "source": "r3997",
+   "object": "gay",
+   "value": "mentioned",
+   "page": "pág. 74"
+  },
+  {
+   "subject": "cam",
+   "predicate": "relative_of",
+   "source": "r3997",
+   "object": "cga",
+   "value": "primo",
+   "page": "pág. 74",
+   "quote": "Juan Baptista Camaña su primo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "C-9a3db8b201cb",
+   "predicate": "takes_part_in",
+   "source": "r3985",
+   "object": "jun",
+   "value": "affected",
+   "page": "pág. 200",
+   "quote": "la necesidad grande que tienen de ser ensinados y bien instruydos los dichos moriscos"
+  },
+  {
+   "subject": "P-5a54c8c4c860",
+   "predicate": "takes_part_in",
+   "source": "r3985",
+   "object": "jun",
+   "value": "author",
+   "page": "pág. 200"
+  },
+  {
+   "subject": "maq",
+   "predicate": "takes_part_in",
+   "source": "r3985",
+   "object": "jun",
+   "value": "enforcer",
+   "page": "pág. 200"
+  },
+  {
+   "subject": "mir",
+   "predicate": "takes_part_in",
+   "source": "r3985",
+   "object": "jun",
+   "value": "enforcer",
+   "page": "pág. 200",
+   "quote": "el inquisidor miranda"
+  },
+  {
+   "subject": "P-a41657d9e963",
+   "predicate": "takes_part_in",
+   "source": "r3985",
+   "object": "jun",
+   "value": "mentioned",
+   "page": "pág. 200",
+   "quote": "mi hermana que por mi absencia a de quedar en el gouierno"
+  },
+  {
+   "subject": "pat",
+   "predicate": "threatens",
+   "source": "r4008",
+   "value": "A los oficiales y señores que lo permitan, mil florines de oro",
+   "page": "pág. 259",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "mil florines de oro de Aragón"
+    }
+   ],
+   "speaker": "administration",
+   "quote": "la pena de mill florines de oro de aragon"
+  },
+  {
+   "subject": "pat",
+   "predicate": "follows",
+   "source": "r4008",
+   "object": "jun",
+   "page": "pág. 258",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "C-9a3db8b201cb",
+   "predicate": "takes_part_in",
+   "source": "r4008",
+   "object": "pat",
+   "value": "affected",
+   "page": "págs. 258-259",
+   "quote": "apartandose del camino de n(uest)ra ley christiana"
+  },
+  {
+   "subject": "P-a41657d9e963",
+   "predicate": "takes_part_in",
+   "source": "r4008",
+   "object": "pat",
+   "value": "author",
+   "page": "pág. 259"
+  },
+  {
+   "subject": "mir",
+   "predicate": "takes_part_in",
+   "source": "r4008",
+   "object": "pat",
+   "value": "enforcer",
+   "page": "pág. 257",
+   "quote": "Inquisitori miranda"
+  },
+  {
+   "subject": "maq",
+   "predicate": "takes_part_in",
+   "source": "r4008",
+   "object": "pat",
+   "value": "enforcer",
+   "page": "pág. 257",
+   "quote": "duque de maqueda visorrey desse reyno"
+  },
+  {
+   "subject": "pap",
+   "predicate": "follows",
+   "source": "r4011",
+   "object": "pat",
+   "page": "pág. 196",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-a41657d9e963",
+   "predicate": "takes_part_in",
+   "source": "r4011",
+   "object": "pap",
+   "value": "petitioner",
+   "page": "pág. 197"
+  },
+  {
+   "subject": "C-9a3db8b201cb",
+   "predicate": "takes_part_in",
+   "source": "r4011",
+   "object": "pap",
+   "value": "affected",
+   "page": "págs. 196-197",
+   "quote": "la reformacion delos nuevamente convertidos del reyno de valencia"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "P-8d5bf9bbb7c8",
+   "what": "name",
+   "before": "Antonio Ramírez",
+   "after": "Antonio Ramírez de Haro",
+   "cause": "omitted_context",
+   "reason": "Una carta de Madrid, 13 de mayo de 1540, da el nombre entero: «Antonio Ramirez de haro», obispo de Ciudad Rodrigo y comisario apostólico (ACA, Cancillería, reg. 3900 bis, pág. 563)."
+  },
+  {
+   "about": "P-8d5bf9bbb7c8",
+   "what": "summary_es",
+   "before": "Don, obispo de Ciudad Rodrigo en 1539. Había sido comisario para fundar iglesias entre los nuevos convertidos de Valencia.",
+   "after": "Don, obispo de Ciudad Rodrigo en 1539 y 1540. Había sido comisario para fundar iglesias entre los nuevos convertidos de Valencia, y en 1540 volvió como comisario apostólico para enseñarles la doctrina.",
+   "cause": "omitted_context",
+   "reason": "La misma carta de 1540 cuenta su nuevo encargo (reg. 3900 bis, págs. 563-564)."
   }
  ],
  "readings": [
@@ -2338,7 +3445,7 @@
   },
   {
    "source": "r4008",
-   "images_read": "252-254",
+   "images_read": "252-254, 256-260",
    "reader": "ai_model",
    "read_on": "2026-12-25"
   },
@@ -2350,7 +3457,7 @@
   },
   {
    "source": "r3985",
-   "images_read": "72-73, 200",
+   "images_read": "72-73, 200-201",
    "reader": "ai_model",
    "read_on": "2026-12-25"
   },
@@ -2375,6 +3482,30 @@
   {
    "source": "r3918",
    "images_read": "334-335",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3900 bis",
+   "images_read": "79-84, 191-192, 209-210, 213-214, 292-293, 563-564",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3984",
+   "images_read": "17-19, 25-32",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3997",
+   "images_read": "74",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r4011",
+   "images_read": "196-197",
    "reader": "ai_model",
    "read_on": "2026-12-25"
   }
