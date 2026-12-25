@@ -28,6 +28,7 @@ def compare(old,new):
                 if f=='method':
                     if RANK.get(z[f],0)<RANK.get(a[f],0): bad.append(f'{i}: it rested on {a[f]} and now on {z[f]}')
                 elif a[f] not in(None,'') and z[f] in(None,''): bad.append(f'{i}: {f} was "{str(a[f])[:60]}" and is empty')
+                elif f=='label' and not a.get('name') and z.get('name') and str(a[f]).strip('[]') in str(z.get('not_to_confuse_with') or ''): pass   # a person without a name has got one, and the old description is kept
                 elif f in TEXTS[t] and shorter(a[f],z[f]): bad.append(f'{i}: {f} went from {len(str(a[f]))} to {len(str(z[f]))} letters')
     return bad
 def database(raw):
