@@ -70,6 +70,8 @@ What an argument does, and not only what it says. A proposal of a reader, with w
 One occasion on which somebody gives reasons: a claim, an answer, a ruling, a petition. docs/ARGUMENTS.md explains how the four tables of arguments are made and what they cannot show.
 
 - `id`: Identifier AT-…
+- `batch`: File it came in
+- `position`: Order in the file: the order in which the document gives them
 - `source_id`: The document
 - `images`: The images of the document where the text is
 - `speaker_label`: Who speaks, as a name or a description
@@ -96,6 +98,8 @@ One occasion on which somebody gives reasons: a claim, an answer, a ruling, a pe
 One reason, claim, denial, request or order that turns on somebody belonging to a group, with the exact words. It is always somebody's, and never a fact about a person or a group. It gives nobody a name, and their number measures nothing.
 
 - `id`: Identifier AG-…
+- `batch`: File it came in
+- `position`: Order in the file: the order in which the document gives them
 - `text_id`: The occasion on which it was said
 - `source_id`: The document
 - `image`: The image of the document
