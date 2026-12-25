@@ -61,3 +61,4 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [vaqueiros-somiedo-10](vaqueiros-somiedo-10/report.md) | 6.0.32 | Vaqueiros of Las Cerezales, Somiedo, 1736-1760 |
 | [corona-aragon-letras-10](corona-aragon-letras-10/report.md) | 6.0.32 | Ten letters of the chancery of Aragon, 1482-1552: a banished maid, orphans, captives, public women and settlers |
 | [segundas-lecturas-01](segundas-lecturas-01/report.md) | 6.0.32 | Six documents looked at again to put right who speaks |
+| [corona-aragon-letras-11](corona-aragon-letras-11/report.md) | 6.0.33 | Twelve letters of the chancery of Aragon, 1479-1511: servants, enslaved women, wives and banished couples |
