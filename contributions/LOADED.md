@@ -10,3 +10,8 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [cataluna-registros-enrique-02](cataluna-registros-enrique-02/report.md) | 6.0.6 | Five more, 1482-1489 |
 | [corona-aragon-burdeles-01](corona-aragon-burdeles-01/report.md) | 6.0.7 | Public women, brothels and enslaved people in the chancery of the Crown of Aragon, 1365-1514 |
 | [cataluna-registros-enrique-03](cataluna-registros-enrique-03/report.md) | 6.0.7 | The Jews of Cervera and the choice of their officers, 1453-1486 |
+| [corona-aragon-judios-01](corona-aragon-judios-01/report.md) | 6.0.8 | Jews in the chancery of Fernando II, 1474-1493: Cervera, Lleida, Xàtiva and Cagliari |
+| [corona-aragon-esclavos-01](corona-aragon-esclavos-01/report.md) | 6.0.8 | Captives and enslaved people in the chancery of Fernando II, 1481-1515 |
+| [corona-aragon-cautivos-01](corona-aragon-cautivos-01/report.md) | 6.0.8 | Captives on both shores, and slaves sent to collect rents, 1479-1513 |
+| [corona-aragon-moriscos-01](corona-aragon-moriscos-01/report.md) | 6.0.8 | Moriscos in the letters of Charles V, prince Felipe and princess Juana, 1528-1558 |
+| [corona-aragon-nicolau-01](corona-aragon-nicolau-01/report.md) | 6.0.8 | The children of Bernat Nicolau of Ibiza against their father, 1506 |
