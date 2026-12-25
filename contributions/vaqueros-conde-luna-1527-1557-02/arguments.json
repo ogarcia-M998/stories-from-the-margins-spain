@@ -1,0 +1,807 @@
+{
+ "schema": 1,
+ "batch": "vaqueros-conde-luna-1527-1557-02",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-25",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vaqueros-conde-luna-1527-1557-02/report.md"
+ ],
+ "notes": "Un solo lector. Completa los argumentos del pleito que están en argumentos-ocho-documentos-01.",
+ "texts": [
+  {
+   "key": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "images": [
+    10,
+    11
+   ],
+   "speaker": "Juan del Otero, vaquero",
+   "speaker_persons": [
+    "P-b6312c9f3c5e"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "él y los otros vaqueros",
+   "to_whom": "el juez Pedro de Corita",
+   "kind": "reply",
+   "date": "1527-05-10..1527-06-21",
+   "answers": [
+    "argumentos-ocho-documentos-01/1557-t07"
+   ],
+   "asks_es": "Que el juez falle como han pedido los vaqueros.",
+   "asks_en": "That the judge rule as the vaqueros have asked.",
+   "note_es": "Menciona al «letrado» de la otra parte. No dice quién redactó este escrito."
+  }
+ ],
+ "arguments": [
+  {
+   "key": "a001",
+   "text": "argumentos-ocho-documentos-01/1557-t07",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "arrendador que queria ynterbertir la posiçion para costituirla contra el señor",
+   "gist_es": "Un arrendatario no puede convertir su arriendo en una posesión contra el señor.",
+   "gist_en": "A tenant cannot turn a lease into possession against the lord.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "a002",
+   "text": "argumentos-ocho-documentos-01/1557-t07",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "los dichos vaqueros presentes ni los pasados ningun provecho consiguio dellos el dicho prinçipado ni otra parte donde abitavan, sino muchos daños",
+   "gist_es": "Ni el principado ni los sitios donde viven sacan provecho de los vaqueros, sino muchos daños.",
+   "gist_en": "Neither the principality nor the places where they live gain anything from the vaqueros, only much damage.",
+   "group_named": "vaqueros",
+   "kind": "harm",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a003",
+   "text": "argumentos-ocho-documentos-01/1557-t07",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "quando no heran vistos, los panes, yervas y cotos de bueis de sus vezinos con puercos y otros ganados que trayan",
+   "gist_es": "Cuando nadie los ve, meten puercos y otros ganados en los panes y las hierbas de sus vecinos.",
+   "gist_en": "When nobody sees them, they let pigs and other animals into their neighbours' grain and grass.",
+   "kind": "harm",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a004",
+   "text": "argumentos-ocho-documentos-01/1557-t07",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "conprando pan ante mano e vendiendolo despues en grandes preçios",
+   "gist_es": "Compran grano por adelantado y luego lo venden muy caro.",
+   "gist_en": "They buy grain in advance and then sell it at high prices.",
+   "kind": "harm",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a005",
+   "text": "argumentos-ocho-documentos-01/1557-t07",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "declarase a los dichos vaqueros por no partes, e su demanda por ninguna",
+   "gist_es": "Que el juez declare que los vaqueros no son parte en el pleito y que su demanda no vale.",
+   "gist_en": "That the judge declare that the vaqueros are no party to the suit and their claim void.",
+   "group_named": "vaqueros",
+   "kind": "measure",
+   "side": "against",
+   "act": "asks",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a006",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "no fundava su derecho por convençion",
+   "gist_es": "Su derecho no nace del acuerdo de los cinco maravedís.",
+   "gist_en": "Their right does not come from the agreement on five maravedís.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a007",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "sus aguelos y pasados avian tenido el tal derecho, o por origen o vezidad, o por costunbre o prescriçion",
+   "gist_es": "Sus abuelos ya tenían ese derecho, por origen, por vecindad o por costumbre.",
+   "gist_en": "Their grandparents already had that right, by origin, by residence or by custom.",
+   "kind": "origin",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a008",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "no heran los de al presente stranos de aquellos",
+   "gist_es": "Los vaqueros de ahora no son extraños a aquellos antepasados.",
+   "gist_en": "The vaqueros of today are no strangers to those forebears.",
+   "kind": "origin",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a009",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "mas presumiase por vezindad y naturaleza de los conçejos",
+   "gist_es": "Se presume que entraron por ser vecinos y naturales de los concejos, y no por voluntad del conde.",
+   "gist_en": "It is presumed that they came in as residents and natives of the districts, not by the count's leave.",
+   "kind": "status",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "a010",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "ni sabia quel dicho conde de [Luna] justamente se pudiese dizir señor de la Çiana",
+   "gist_es": "No sabe que el conde pueda llamarse con justicia señor de Laciana.",
+   "gist_en": "He does not know that the count can rightly call himself lord of Laciana.",
+   "kind": "right",
+   "side": "for",
+   "act": "doubts",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "a011",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "a quien quisiese dizir lo contrario seria obligado a provar servidunbre",
+   "gist_es": "La tierra es libre, y quien diga lo contrario tiene que probarlo.",
+   "gist_en": "The land is free, and whoever says otherwise must prove it.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "a012",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "la libertad hera de suyo, y en los tales puertos a ellos no se podia poner ynpedimiento ni ynposiçion",
+   "gist_es": "La libertad va de suyo, y en esos puertos no se les puede poner estorbo ni carga.",
+   "gist_en": "Freedom goes without saying, and in those pastures no obstacle or charge can be put on them.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a013",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "heran vasallos de la corona real",
+   "gist_es": "Son vasallos de la corona real.",
+   "gist_en": "They are vassals of the Crown.",
+   "kind": "status",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "a014",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "era ynposiçion reprovada por derecho comun e por leis destos reynos",
+   "gist_es": "La carga está reprobada por el derecho común y por las leyes del reino.",
+   "gist_en": "The charge is condemned by common law and by the laws of the realm.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a015",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "los pastos no bastavan para todo",
+   "gist_es": "Si entra ganado de Extremadura, los pastos no bastan para todos.",
+   "gist_en": "If herds from Extremadura come in, there is not enough pasture for all.",
+   "kind": "harm",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a016",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "las ovejas venian untadas con azeite de nebro",
+   "gist_es": "Las ovejas de fuera venían untadas con aceite de enebro, y los ganados de los vaqueros lo aborrecían.",
+   "gist_en": "The sheep from outside came smeared with juniper oil, and the vaqueros' animals loathed it.",
+   "kind": "harm",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "a017",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "aviendo sido spelidos no perdian derecho, porque avian tomado testimonios",
+   "gist_es": "Los echaron, y por eso no perdieron su derecho: habían pedido testimonio escrito de ello.",
+   "gist_en": "They were driven out, and so did not lose their right: they had obtained written testimony of it.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "a018",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "maltratando fasta pelarles las barbas e tomandoles sus ganados",
+   "gist_es": "Los maltrataron hasta pelarles las barbas, y les tomaron los ganados.",
+   "gist_en": "They were ill-treated, even to having their beards plucked, and their animals were taken.",
+   "kind": "harm",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a019",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "termino de veinte años duplicados, por ser la causa discontinua",
+   "gist_es": "Para perder el derecho por no usarlo harían falta dos veces veinte años, porque el uso no es continuo.",
+   "gist_en": "To lose the right by not using it would take twice twenty years, because the use is not continuous.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "a020",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "heran hijos e [?] vezinos de los dichos conçejos",
+   "gist_es": "No son gente sin casa: son hijos y vecinos de esos concejos.",
+   "gist_en": "They are not people without a home: they are sons and residents of those districts.",
+   "kind": "origin",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "a021",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "a los geçianos a quien los conparavan reçibian [?] las gentes entre si",
+   "gist_es": "También a los egipcianos, con quienes los comparaban, los recibía la gente entre sí.",
+   "gist_en": "People received among them even the Egyptians to whom they were being compared.",
+   "group_named": "geçianos",
+   "kind": "comparison",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 1,
+   "found_by": 1,
+   "note_es": "El verbo «reçibian» se lee mal y la frase es dudosa. Es seguro que habla de los «geçianos a quien los conparavan»."
+  },
+  {
+   "key": "a022",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "avian pagado todas las alcavalas e mis [?] de tributo en la dicha Çiana e Ribas de Sil sin fraude",
+   "gist_es": "Han pagado todas las alcabalas en Laciana y Ribas de Sil, sin fraude.",
+   "gist_en": "They have paid all the sales taxes in Laciana and Ribas de Sil, without fraud.",
+   "kind": "status",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a023",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "pagavan la terçera parte del encabeçamiento",
+   "gist_es": "Pagan la tercera parte del encabezamiento, la cuota de impuestos del concejo.",
+   "gist_en": "They pay a third of the encabezamiento, the tax quota of the district.",
+   "kind": "status",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a024",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "no avia confesado que los dichos vaqueros ovieran entrado por arrendamiento",
+   "gist_es": "Él nunca ha reconocido que los vaqueros entraran como arrendatarios.",
+   "gist_en": "He has never admitted that the vaqueros came in as tenants.",
+   "group_named": "vaqueros",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a025",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "avia muchos provechos en toda la tierra donde stavan",
+   "gist_es": "Toda la tierra donde están saca mucho provecho de ellos.",
+   "gist_en": "All the land where they live gains much from them.",
+   "kind": "harm",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "a026",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "por faltar ellos ya no avia ministro que quisiese servir, y çesava el ofiçio divino",
+   "gist_es": "Sin ellos ya no hay clérigo que quiera servir las iglesias, y cesa el oficio divino.",
+   "gist_en": "Without them no priest is willing to serve the churches, and worship stops.",
+   "kind": "harm",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "a027",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "aunque la menor parte del año en los dichos conçejos stoviesen, por solo ello alli dezmavan y pagavan por toda casa",
+   "gist_es": "Aunque pasan allí la menor parte del año, pagan diezmo y tributo por toda la casa.",
+   "gist_en": "Though they spend the lesser part of the year there, they pay tithe and dues for the whole household.",
+   "kind": "status",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "a028",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "dellos se aprovechavan muchos pueblos en Castilla de carnes para matar, y de quesos e manteca",
+   "gist_es": "Muchos pueblos de Castilla se abastecen de su carne, su queso y su manteca.",
+   "gist_en": "Many towns in Castile live on their meat, cheese and butter.",
+   "kind": "harm",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a029",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "quien mal lo hiziese, justiçia avia para le castigar",
+   "gist_es": "Si alguno obra mal, hay justicia para castigarlo a él.",
+   "gist_en": "If anyone does wrong, there is justice to punish that person.",
+   "kind": "harm",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "a030",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "no solamente ellos pero los moradores de los dichos dos conçejos e de los de Cangas y Somiedo",
+   "gist_es": "El ganado de fuera no daña solo a los vaqueros, sino a los vecinos de Laciana, Ribas de Sil, Cangas y Somiedo.",
+   "gist_en": "The outside herds harm not only the vaqueros but the residents of Laciana, Ribas de Sil, Cangas and Somiedo.",
+   "kind": "harm",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "a031",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "con sus cavañas dañavan panes y prados por doquiera que entrasen",
+   "gist_es": "Es el ganado de Extremadura el que daña panes y prados por donde entra.",
+   "gist_en": "It is the herds from Extremadura that damage grain and meadows wherever they go.",
+   "kind": "harm",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a032",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "las leis de mestas e cañadas fueron locales, a estas partes no se entendian",
+   "gist_es": "Las leyes de la Mesta son locales y no alcanzan a esta tierra.",
+   "gist_en": "The laws of the Mesta are local and do not reach this land.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a033",
+   "text": "t01",
+   "source": "F-1ad3fc8f5e72",
+   "image": 10,
+   "words": "salvo por el provecho del dicho conde en particular",
+   "gist_es": "Aquello no trae provecho a nadie más que al conde.",
+   "gist_en": "It profits nobody but the count.",
+   "kind": "motive",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  }
+ ],
+ "links": [
+  {
+   "from": "a006",
+   "to": "argumentos-ocho-documentos-01/1557-a031",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a006",
+   "to": "argumentos-ocho-documentos-01/1557-a032",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a006",
+   "to": "argumentos-ocho-documentos-01/1557-a033",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a007",
+   "to": "argumentos-ocho-documentos-01/1557-a030",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a007",
+   "to": "argumentos-ocho-documentos-01/1557-a036",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a008",
+   "to": "argumentos-ocho-documentos-01/1557-a032",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a009",
+   "to": "argumentos-ocho-documentos-01/1557-a039",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a010",
+   "to": "argumentos-ocho-documentos-01/1557-a029",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a011",
+   "to": "argumentos-ocho-documentos-01/1557-a038",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a012",
+   "to": "argumentos-ocho-documentos-01/1557-a044",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a014",
+   "to": "argumentos-ocho-documentos-01/1557-a043",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a014",
+   "to": "argumentos-ocho-documentos-01/1557-a045",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a015",
+   "to": "argumentos-ocho-documentos-01/1557-a046",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a016",
+   "to": "argumentos-ocho-documentos-01/1557-a046",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a017",
+   "to": "argumentos-ocho-documentos-01/1557-a041",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a019",
+   "to": "argumentos-ocho-documentos-01/1557-a041",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a020",
+   "to": "argumentos-ocho-documentos-01/1557-a048",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a020",
+   "to": "argumentos-ocho-documentos-01/1557-a051",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a021",
+   "to": "argumentos-ocho-documentos-01/1557-a049",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a022",
+   "to": "argumentos-ocho-documentos-01/1557-a050",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a023",
+   "to": "argumentos-ocho-documentos-01/1557-a050",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a024",
+   "to": "argumentos-ocho-documentos-01/1557-a042",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a025",
+   "to": "argumentos-ocho-documentos-01/1557-a049",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a025",
+   "to": "a002",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a026",
+   "to": "a002",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a027",
+   "to": "argumentos-ocho-documentos-01/1557-a048",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a027",
+   "to": "argumentos-ocho-documentos-01/1557-a051",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a028",
+   "to": "argumentos-ocho-documentos-01/1557-a049",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a028",
+   "to": "a002",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a029",
+   "to": "a003",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a029",
+   "to": "a004",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a030",
+   "to": "argumentos-ocho-documentos-01/1557-a046",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a031",
+   "to": "a003",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a033",
+   "to": "argumentos-ocho-documentos-01/1557-a044",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a033",
+   "to": "argumentos-ocho-documentos-01/1557-a046",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "argumentos-ocho-documentos-01/1557-a074",
+   "to": "a018",
+   "kind": "takes_up",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "argumentos-ocho-documentos-01/1557-a061",
+   "to": "a017",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "argumentos-ocho-documentos-01/1557-a126",
+   "to": "a023",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  }
+ ]
+}

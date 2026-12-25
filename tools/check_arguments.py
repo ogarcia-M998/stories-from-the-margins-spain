@@ -2,7 +2,8 @@
 """Checks a record of arguments.   python3 tools/check_arguments.py contributions/<folder> [another folder…]
 It reads <folder>/arguments.json. docs/ARGUMENTS.md explains every field. It says whether the file is well formed and whether every quotation
 stands letter by letter in a passage of its document. It cannot say whether a paraphrase or a reading is right.
-rows(file) returns the rows of the four tables, with stable identifiers, for the program that builds the database."""
+rows(file) returns the rows of the four tables, with stable identifiers, for the program that builds the database.
+A file can name a text or an argument of another file as <batch>/<key>."""
 import sys,os,glob,json,re
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE); sys.path.insert(0,HERE)
 from lib import hid,parse_date
@@ -41,6 +42,17 @@ def passages():
         r=json.loads(l); D.setdefault(r.get('source_id'),[]).append(r.get('text') or '')
     return P,D
 
+def others(j):
+    """The texts and arguments of other files that this one names as <batch>/<key>"""
+    names={r for x in j.get('texts') or [] for r in x.get('answers',[])}|{x.get('text') for x in j.get('arguments') or []}|{x.get(k) for x in j.get('links') or [] for k in('from','to')}|{r for x in j.get('readings') or [] for r in x.get('on',[])}
+    T={}; G={}
+    for b in sorted({n.split('/')[0] for n in names if n and '/' in n}):
+        p=os.path.join(BASE,'contributions',b,'arguments.json')
+        if not os.path.exists(p): continue
+        o=json.load(open(p,encoding='utf-8'))
+        T.update({f'{b}/{x["key"]}':x for x in o['texts']}); G.update({f'{b}/{x["key"]}':{**x,'text':f'{b}/{x["text"]}'} for x in o['arguments']})
+    return T,G
+
 def check(folder):
     """-> (errors, notes, the file)"""
     p=folder if folder.endswith('.json') else os.path.join(folder,'arguments.json'); E=[]; A=[]
@@ -60,7 +72,8 @@ def check(folder):
     keys=[x.get('key') for z in('texts','arguments','readings') for x in j.get(z) or []]
     E+=[f'"{k}" is used twice' for k in sorted({k for k in keys if keys.count(k)>1},key=str)]
     if E: return E,A,j
-    T={x['key']:x for x in j['texts']}; G={x['key']:x for x in j['arguments']}; P,D=passages()
+    T={x['key']:x for x in j['texts']}; G={x['key']:x for x in j['arguments']}; own=dict(G); P,D=passages()
+    T2,G2=others(j); mine=set(T); T={**T2,**T}; G={**G2,**G}
     for n,x in enumerate(j.get('misreadings') or []):   # a passage that was badly copied: the quotations follow the new reading
         k=(x['source'],x['image']); new=[p.replace(x['before'],x['after']) for p in P.get(k,[])]
         if not any(x['before'] in p or x['after'] in p for p in P.get(k,[])): E.append(f'misreadings.{n}: neither reading is in a passage of that image')
@@ -69,11 +82,12 @@ def check(folder):
     for (s,_),v in P.items(): whole.setdefault(s,[]).extend(v)
     src={r[0] for r in find.db().execute('SELECT id FROM sources')}; per={r[0] for r in find.db().execute('SELECT id FROM persons')}; said=set()
     for k,x in T.items():
+        if k not in mine: continue
         if x['source'] not in src: E.append(f'texts.{k}: {x["source"]} is not in the database')
         E+=[f'texts.{k}: the person {i} is not in the database' for i in x.get('speaker_persons',[]) if i not in per]
         E+=[f'texts.{k}: answers "{t}", which is not here' for t in x.get('answers',[]) if t not in T or t==k]
         if not any(a['text']==k for a in G.values()): A.append(f'texts.{k}: no argument')
-    for k,x in G.items():
+    for k,x in own.items():
         w=f'arguments.{k}'; t=T.get(x['text'])
         if not t: E.append(f'{w}: the text "{x["text"]}" is not here'); continue
         if x['source']!=t['source'] or x['image'] not in t['images']: E.append(f'{w}: image {x["image"]} is not one of the images of its text')
@@ -109,13 +123,15 @@ def rows(p):
     j=json.load(open(p,encoding='utf-8')); b=j['batch']; I={}
     for z,q in(('texts','AT'),('arguments','AG'),('readings','AR')):
         for x in j.get(z) or []: I[x['key']]=hid(q,b,x['key'])
+    at=lambda k: I[k] if '/' not in k else hid('AT' if k in T2 else 'AG',*k.split('/',1))   # <batch>/<key> gives the identifier that the other file has
+    T2,_=others(j)
     pick=lambda x,z,but=(): {k:x.get(k) for k in FIELDS[z][0]+FIELDS[z][1] if k not in but and k!='key'}
     R={'argument_texts':[],'arguments':[],'argument_links':[],'argument_readings':[]}
     for x in j['texts']:
-        R['argument_texts'].append({'id':I[x['key']],'batch':b,**pick(x,'texts'),'answers':[I[k] for k in x.get('answers',[])]})
-    for x in j['arguments']: R['arguments'].append({'id':I[x['key']],'batch':b,**pick(x,'arguments'),'text':I[x['text']]})
-    for x in j.get('links') or []: R['argument_links'].append({'id':hid('AL',b,x['from'],x['to']),'batch':b,**pick(x,'links'),'from':I[x['from']],'to':I[x['to']]})
-    for x in j.get('readings') or []: R['argument_readings'].append({'id':I[x['key']],'batch':b,**pick(x,'readings'),'on':[I[k] for k in x['on']]})
+        R['argument_texts'].append({'id':I[x['key']],'batch':b,**pick(x,'texts'),'answers':[at(k) for k in x.get('answers',[])]})
+    for x in j['arguments']: R['arguments'].append({'id':I[x['key']],'batch':b,**pick(x,'arguments'),'text':at(x['text'])})
+    for x in j.get('links') or []: R['argument_links'].append({'id':hid('AL',b,x['from'],x['to']),'batch':b,**pick(x,'links'),'from':at(x['from']),'to':at(x['to'])})
+    for x in j.get('readings') or []: R['argument_readings'].append({'id':I[x['key']],'batch':b,**pick(x,'readings'),'on':[at(k) for k in x['on']]})
     return R
 
 if __name__=='__main__':
