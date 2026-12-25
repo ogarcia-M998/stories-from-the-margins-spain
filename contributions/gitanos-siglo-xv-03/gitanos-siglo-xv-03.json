@@ -1,0 +1,943 @@
+{
+ "schema": 3,
+ "batch": "gitanos-siglo-xv-03",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-siglo-xv-03/report.md"
+ ],
+ "sources": {
+  "navarro": {
+   "id": "F-1240a4eff339",
+   "title": "G. Navarro Espinach, La historia de los gitanos en la Edad Media (2022), pp. 112-126",
+   "type": "article",
+   "date": "2022",
+   "method": "study",
+   "url": "https://zaguan.unizar.es/record/134877/files/texto_completo.pdf"
+  },
+  "blogt": {
+   "id": "F-0da2d8c77c2d",
+   "title": "M. Martínez Martínez, blog adonay55, El conde Tomás y el Día del Gitano (noviembre de 2024)",
+   "type": "article",
+   "date": "2024-11",
+   "method": "study",
+   "url": "https://adonay55.blogspot.com/2024/11/el-conde-tomas-y-el-dia-del-gitano.html"
+  },
+  "blogs": {
+   "id": "F-36046730117b",
+   "title": "M. Martínez Martínez, blog adonay55, La polémica de la llegada del primer gitano a Cataluña (octubre de 2019)",
+   "type": "article",
+   "date": "2019-10",
+   "method": "study",
+   "url": "https://adonay55.blogspot.com/2019/10/la-polemica-de-la-llegada-del-primer.html"
+  },
+  "fuero": {
+   "title": "Cortes del reinado de Fernando II, Acta Curiarum Regni Aragonum, XVI, vol. 1, ed. C. Monterde Albiac (2011), p. 205",
+   "type": "book",
+   "date": "1510",
+   "method": "study",
+   "page": "p. 205",
+   "url": "https://zaguan.unizar.es/record/134877/files/texto_completo.pdf",
+   "note": "Leído en la cita de G. Navarro Espinach (2022), pp. 112-113. El enlace abre ese estudio; la edición de las Cortes no se ha visto."
+  },
+  "const": {
+   "title": "Constitucions fetes per la reina dona Germana com a lloctinent general de Ferran II en la sisena cort (Barcelona, 1512), lib. VII, tít. 2",
+   "type": "early_print",
+   "date": "1512",
+   "method": "study",
+   "url": "https://zaguan.unizar.es/record/134877/files/texto_completo.pdf",
+   "note": "Leído en la cita de G. Navarro Espinach (2022), p. 113. El enlace abre ese estudio; el impreso de 1512 no se ha visto."
+  }
+ },
+ "persons": {
+  "ami": {
+   "name": "Tomás",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Conde de Egipto Menor en Amiens el 27 de septiembre de 1427, con una carta del papa. Puede ser el Tomás de Zaragoza de 1425.",
+   "not_to_confuse_with": "Los otros condes Tomás de Egipto Menor: pueden ser el mismo, sin prueba"
+  },
+  "nev": {
+   "name": "Tomás",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Conde del Pequeño Egipto en Nevers en mayo de 1436, con unas treinta personas. Puede ser el Tomás que un año antes pasó por Jaca.",
+   "not_to_confuse_with": "Los otros condes Tomás de Egipto Menor: pueden ser el mismo, sin prueba"
+  },
+  "tro": {
+   "name": "Tomás",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Conde de Egipto Menor que recibió limosna en Troyes en 1441. Puede ser el Tomás de 1425-1435 o el de Barcelona de 1447.",
+   "not_to_confuse_with": "Los otros condes Tomás de Egipto Menor: pueden ser el mismo, sin prueba"
+  },
+  "mid": {
+   "name": "Tomás",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Conde de Egipto Menor que recibió ocho florines en Middelburg en 1451, con cartas de Felipe de Borgoña. Puede ser alguno de los otros condes Tomás.",
+   "not_to_confuse_with": "Los otros condes Tomás de Egipto Menor: pueden ser el mismo, sin prueba"
+  },
+  "mil": {
+   "name": "Tomás",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Conde del Pequeño Egipto de Bohemia en Millau en mayo de 1457, con salvoconducto del rey de Francia. Puede ser alguno de los otros condes Tomás.",
+   "not_to_confuse_with": "Los otros condes Tomás de Egipto Menor: pueden ser el mismo, sin prueba"
+  },
+  "mca": {
+   "name": "María Cabrera",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Bailaba en las fiestas del Corpus de Guadalajara hacia 1479. Los estudios la llaman gitana. Tuvo con Diego Hurtado de Mendoza, futuro duque del Infantado, un hijo, Martín.",
+   "not_to_confuse_with": "Otras María Cabrera de siglos posteriores"
+  },
+  "mme": {
+   "name": "Martín de Mendoza",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Llamado «El Gitano» (1481-1555). Hijo de María Cabrera y de Diego Hurtado de Mendoza, tercer duque del Infantado. Nació fuera de matrimonio, fue legitimado y llegó a arcediano de Guadalajara y de Talavera. Desde 1535 vivió en Roma.",
+   "life_story_es": "Martín de Mendoza nació en 1481, fuera de matrimonio. Su madre, María Cabrera, bailaba en las fiestas del Corpus de Guadalajara, y los estudios la llaman gitana. Su padre, Diego Hurtado de Mendoza, sería después tercer duque del Infantado. En 1499 el cardenal Cisneros le dio licencia para la tonsura. Julio II le dispensó de su nacimiento ilegítimo, y la reina Juana lo legitimó en 1514. Fue arcediano de Guadalajara y abad de Santillana. En 1529 Clemente VII lo confirmó como arcediano de Guadalajara y de Talavera. En 1535 se fue a Roma, donde fue notario apostólico. Tuvo una hija con una tía paterna de Miguel de Cervantes. Murió en 1555. Todo esto se conoce por un estudio que resume otros de 1968 y 1972: no se ha visto ningún documento que en su tiempo llame gitanos a su madre o a él."
+  },
+  "dhm": {
+   "name": "Diego Hurtado de Mendoza y Luna",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Tercer duque del Infantado desde 1500 (1461-1531). Padre de Martín de Mendoza, que tuvo con María Cabrera.",
+   "not_to_confuse_with": "El embajador Diego Hurtado de Mendoza, que estaba en Roma en 1547"
+  },
+  "tia": {
+   "descriptor": "[tía paterna de Miguel de Cervantes, madre de una hija de Martín de Mendoza]",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Tía paterna de Miguel de Cervantes, según el estudio, que no da su nombre. Tuvo una hija con Martín de Mendoza."
+  },
+  "hij": {
+   "descriptor": "[hija de Martín de Mendoza y de una tía de Cervantes]",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hija de Martín de Mendoza y de una tía paterna de Miguel de Cervantes. El estudio no da su nombre."
+  }
+ },
+ "collectives": {
+  "cmad": {
+   "description_es": "Unos trescientos gitanos que pasaron por Madrid en 1493",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "date": "1493",
+   "source": "navarro",
+   "page": "p. 122",
+   "level": "main"
+  }
+ },
+ "events": {
+  "eami": {
+   "title_es": "Amiens deja entrar unos días al conde Tomás de Egipto Menor y le da limosna",
+   "type": "RELIEF",
+   "date": "1427-09-27",
+   "description_es": "Llegó con dos compañeros y dijo que iba de paso a Flandes. Enseñó un salvoconducto del papa. El concejo los dejó entrar dos o tres días y le dio ocho libras. Otros resúmenes modernos hablan de unas cuarenta personas. No se ha visto el documento.",
+   "source": "blogt",
+   "reality": "established",
+   "level": "background",
+   "place": "Amiens (Francia)",
+   "place_role": "happened",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "speaker": "scholar",
+   "response": "granted"
+  },
+  "enev": {
+   "title_es": "El conde Tomás de Egipto Menor pasa por Nevers con unas treinta personas",
+   "type": "EVERYDAY",
+   "date": "1436-05",
+   "description_es": "Se presentó como «noble príncipe, conde Tomás del Pequeño Egipto», según la traducción del estudio. No se ha visto el documento.",
+   "source": "blogt",
+   "reality": "established",
+   "level": "background",
+   "place": "Nevers (Francia)",
+   "place_role": "happened",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "speaker": "scholar"
+  },
+  "etro": {
+   "title_es": "Troyes da limosna al conde Tomás de Egipto Menor y a los suyos por su pobreza",
+   "type": "RELIEF",
+   "date": "1441",
+   "description_es": "El estudio cuenta que vivían y viajaban en la pobreza. No da el mes ni cuántos eran. No se ha visto el documento.",
+   "source": "blogt",
+   "reality": "established",
+   "level": "background",
+   "place": "Troyes (Francia)",
+   "place_role": "happened",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "speaker": "scholar"
+  },
+  "emid": {
+   "title_es": "Middelburg da ocho florines al conde Tomás de Egipto Menor y a los suyos",
+   "type": "RELIEF",
+   "date": "1451",
+   "description_es": "Enseñó cartas de Felipe de Borgoña. La ciudad pagó también la limpieza del sitio donde dejaron los caballos. No se ha visto el documento.",
+   "source": "blogt",
+   "reality": "established",
+   "level": "background",
+   "place": "Middelburg (Países Bajos)",
+   "place_role": "happened",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "speaker": "scholar",
+   "response": "granted"
+  },
+  "emil": {
+   "title_es": "El conde Tomás del Pequeño Egipto de Bohemia pasa por Millau con salvoconducto del rey de Francia",
+   "type": "EVERYDAY",
+   "date": "1457-05-29",
+   "description_es": "Se presentó como «noble Tomás, conde del Pequeño Egipto de Bohemia», según la traducción del estudio. No se ha visto el documento.",
+   "source": "blogt",
+   "reality": "established",
+   "level": "background",
+   "place": "Millau (Francia)",
+   "place_role": "happened",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "speaker": "scholar"
+  },
+  "mon": {
+   "title_es": "Las Cortes de Monzón dan a los bohemios dos meses para asentarse en Aragón o marcharse",
+   "type": "RULE",
+   "date": "1510",
+   "description_es": "Fuero de Fernando II. Vale para los bohemios y para «otras gentes que vayan en aquel habito». A quien pasados dos meses no se haya asentado, cien azotes; si aun así no se asienta, destierro perpetuo.",
+   "source": "fuero",
+   "reality": "established",
+   "level": "main",
+   "place": "Monzón (Huesca)",
+   "place_role": "decided",
+   "place_affected": "Aragón",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "page": "p. 205",
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "settle",
+     "basis": "text"
+    },
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text"
+    }
+   ]
+  },
+  "mad": {
+   "title_es": "Madrid da diez reales a unos trescientos gitanos para que pasen de largo",
+   "type": "RELIEF",
+   "date": "1493",
+   "description_es": "El concejo dio la limosna a petición de vecinos de Madrid, para que no se detuvieran en la villa. El estudio lo toma de Aguirre (2006, p. 248) y de Plötz (2015, p. 192); el acuerdo del concejo no se ha visto.",
+   "source": "navarro",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "happened",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  "ton": {
+   "title_es": "Cisneros da licencia a Martín de Mendoza para la tonsura",
+   "type": "GRACE",
+   "date": "1499",
+   "description_es": "Tenía unos dieciocho años.",
+   "source": "navarro",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "page": "p. 122",
+   "speaker": "scholar",
+   "response": "granted"
+  },
+  "leg": {
+   "title_es": "La reina Juana legitima a Martín de Mendoza, hijo de María Cabrera",
+   "type": "GRACE",
+   "date": "1514",
+   "description_es": "El papa Julio II le había dispensado antes de su nacimiento ilegítimo, para la carrera eclesiástica. El estudio no da la fecha de la dispensa.",
+   "source": "navarro",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "page": "p. 122",
+   "speaker": "scholar",
+   "response": "granted",
+   "impacts": [
+    {
+     "domain": "family",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text"
+    }
+   ]
+  },
+  "arc": {
+   "title_es": "Clemente VII confirma a Martín de Mendoza como arcediano de Guadalajara y de Talavera",
+   "type": "GRACE",
+   "date": "1529",
+   "description_es": "Seis años después se fue a vivir a Roma.",
+   "source": "navarro",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "page": "p. 122",
+   "speaker": "scholar",
+   "response": "granted",
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "ami",
+   "predicate": "takes_part_in",
+   "source": "blogt",
+   "object": "eami",
+   "value": "beneficiary",
+   "presence": "present",
+   "speaker": "scholar",
+   "place": "Amiens (Francia)"
+  },
+  {
+   "subject": "ami",
+   "predicate": "group",
+   "source": "blogt",
+   "value": "COM.GITANO",
+   "stance": "affirms",
+   "date": "1427-09-27",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "nev",
+   "predicate": "takes_part_in",
+   "source": "blogt",
+   "object": "enev",
+   "value": "beneficiary",
+   "presence": "present",
+   "speaker": "scholar",
+   "place": "Nevers (Francia)"
+  },
+  {
+   "subject": "nev",
+   "predicate": "group",
+   "source": "blogt",
+   "value": "COM.GITANO",
+   "stance": "affirms",
+   "date": "1436-05",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "tro",
+   "predicate": "takes_part_in",
+   "source": "blogt",
+   "object": "etro",
+   "value": "beneficiary",
+   "presence": "present",
+   "speaker": "scholar",
+   "place": "Troyes (Francia)"
+  },
+  {
+   "subject": "tro",
+   "predicate": "group",
+   "source": "blogt",
+   "value": "COM.GITANO",
+   "stance": "affirms",
+   "date": "1441",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mid",
+   "predicate": "takes_part_in",
+   "source": "blogt",
+   "object": "emid",
+   "value": "beneficiary",
+   "presence": "present",
+   "speaker": "scholar",
+   "place": "Middelburg (Países Bajos)"
+  },
+  {
+   "subject": "mid",
+   "predicate": "group",
+   "source": "blogt",
+   "value": "COM.GITANO",
+   "stance": "affirms",
+   "date": "1451",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mil",
+   "predicate": "takes_part_in",
+   "source": "blogt",
+   "object": "emil",
+   "value": "beneficiary",
+   "presence": "present",
+   "speaker": "scholar",
+   "place": "Millau (Francia)"
+  },
+  {
+   "subject": "mil",
+   "predicate": "group",
+   "source": "blogt",
+   "value": "COM.GITANO",
+   "stance": "affirms",
+   "date": "1457-05-29",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "possibly_same",
+   "source": "blogt",
+   "object": "ami",
+   "probability": 50,
+   "arguments": [
+    "+ mismo nombre y mismo título de conde del Pequeño Egipto",
+    "+ dos años entre Zaragoza y Amiens; los dos alegan al papa",
+    "+ el estudio los da por el mismo",
+    "- ningún papel leído cita al otro; Tomás es nombre corriente y pudo pasar de padre a hijo"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "possibly_same",
+   "source": "blogt",
+   "object": "nev",
+   "probability": 60,
+   "arguments": [
+    "+ mismo nombre y mismo título de conde del Pequeño Egipto",
+    "+ un año entre Jaca y Nevers, y se marchaba de los reinos con una compañía",
+    "- ningún papel leído cita al otro; Tomás es nombre corriente y pudo pasar de padre a hijo"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "nev",
+   "predicate": "possibly_same",
+   "source": "blogt",
+   "object": "tro",
+   "probability": 45,
+   "arguments": [
+    "+ mismo nombre y mismo título de conde del Pequeño Egipto",
+    "+ cinco años y la misma tierra, el norte de Francia",
+    "- ningún papel leído cita al otro; Tomás es nombre corriente y pudo pasar de padre a hijo"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "tro",
+   "predicate": "possibly_same",
+   "source": "blogt",
+   "object": "P-1fa1591658ee",
+   "probability": 40,
+   "arguments": [
+    "+ mismo nombre y mismo título de conde del Pequeño Egipto",
+    "+ seis años",
+    "- ningún papel leído cita al otro; Tomás es nombre corriente y pudo pasar de padre a hijo"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "P-1fa1591658ee",
+   "predicate": "possibly_same",
+   "source": "blogt",
+   "object": "mid",
+   "probability": 35,
+   "arguments": [
+    "+ mismo nombre y mismo título de conde del Pequeño Egipto",
+    "+ cuatro años",
+    "- ningún papel leído cita al otro; Tomás es nombre corriente y pudo pasar de padre a hijo"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "mid",
+   "predicate": "possibly_same",
+   "source": "blogt",
+   "object": "mil",
+   "probability": 35,
+   "arguments": [
+    "+ mismo nombre y mismo título de conde del Pequeño Egipto",
+    "+ seis años",
+    "- ningún papel leído cita al otro; Tomás es nombre corriente y pudo pasar de padre a hijo"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "mil",
+   "predicate": "possibly_same",
+   "source": "blogt",
+   "object": "P-1aa90512a505",
+   "probability": 45,
+   "arguments": [
+    "+ mismo nombre y mismo título de conde del Pequeño Egipto",
+    "+ tres años entre Millau y Tarazona, por el camino que une Francia y Aragón",
+    "- el conde de Tarazona se llama Jacobo en una lista",
+    "- ningún papel leído cita al otro; Tomás es nombre corriente y pudo pasar de padre a hijo"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "P-1aa90512a505",
+   "predicate": "possibly_same",
+   "source": "blogt",
+   "object": "P-d2f975f82b7c",
+   "probability": 60,
+   "arguments": [
+    "+ mismo nombre y mismo título de conde del Pequeño Egipto",
+    "+ treinta y dos meses; en 1460 los condes Tomás y Martín iban a juntarse en Castelló, y en Jaén llegaron juntos los condes Tomás y Martín",
+    "- el conde de Tarazona se llama Jacobo en una lista",
+    "- ningún papel leído cita al otro; Tomás es nombre corriente y pudo pasar de padre a hijo"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "P-1aa90512a505",
+   "predicate": "possibly_same",
+   "source": "blogt",
+   "object": "P-1fa1591658ee",
+   "probability": 45,
+   "arguments": [
+    "+ mismo nombre y mismo título de conde del Pequeño Egipto",
+    "+ en 1447 y en 1460 aparecen también un conde Martín y un conde Tomás a la vez",
+    "- trece años; el conde de Tarazona se llama Jacobo en una lista",
+    "- ningún papel leído cita al otro; Tomás es nombre corriente y pudo pasar de padre a hijo"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "possibly_same",
+   "source": "blogt",
+   "object": "P-1aa90512a505",
+   "probability": 30,
+   "arguments": [
+    "+ mismo nombre y mismo título de conde del Pequeño Egipto",
+    "- veinticinco años desde Jaca; el conde de Tarazona se llama Jacobo en una lista",
+    "- ningún papel leído cita al otro; Tomás es nombre corriente y pudo pasar de padre a hijo"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "possibly_same",
+   "source": "blogs",
+   "object": "P-9b4564f94837",
+   "probability": 5,
+   "arguments": [
+    "+ se llama Tomás, se dice de familia de duques de Oriente, viaja con los suyos, oro y plata, y va a Santiago",
+    "- dice venir de la India mayor de Etiopía y no de Egipto Menor; es hijo de duque y no conde; nadie lo llama egipcio ni bohemio; diez años; la carta de 1425 no recuerda una anterior"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "possibly_same",
+   "source": "blogs",
+   "object": "P-bdc035d94338",
+   "probability": 3,
+   "arguments": [
+    "+ se llama Tomás, viene de lejos y va en peregrinación",
+    "- en 1431 lo llaman hijo de Antonio de Sabba, de la parte de la India, y no conde de Egipto Menor; el conde Tomás tenía ya su propia carta desde 1425"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "mon",
+   "predicate": "threatens",
+   "source": "fuero",
+   "value": "A los bohemios que pasados dos meses no se hayan asentado",
+   "speaker": "administration",
+   "page": "p. 205",
+   "penalties": [
+    {
+     "kind": "flogging",
+     "state": "threatened",
+     "our_words": "cien azotes"
+    },
+    {
+     "kind": "banishment",
+     "state": "conditional",
+     "our_words": "destierro perpetuo",
+     "condition": "Si después de los azotes siguen sin asentarse"
+    }
+   ]
+  },
+  {
+   "subject": "E-4f19a627ba42",
+   "predicate": "reality_is",
+   "source": "const",
+   "value": "established",
+   "speaker": "scholar",
+   "page": "lib. VII, tít. 2"
+  },
+  {
+   "subject": "E-4f19a627ba42",
+   "predicate": "other",
+   "source": "const",
+   "value": "Dos meses de plazo para salir de Cataluña, el Rosellón y la Cerdaña, sin opción de asentarse. Alcanza también a griegos y egipcianos llamados bohemios",
+   "speaker": "scholar",
+   "page": "lib. VII, tít. 2"
+  },
+  {
+   "subject": "E-4f19a627ba42",
+   "predicate": "other",
+   "source": "const",
+   "value": "La razón que da es limpiar la provincia de malos hombres",
+   "speaker": "administration",
+   "page": "lib. VII, tít. 2",
+   "quote": "Com sia degut al príncep purgar la província de mals hòmens"
+  },
+  {
+   "subject": "cmad",
+   "predicate": "takes_part_in",
+   "source": "navarro",
+   "object": "mad",
+   "value": "beneficiary",
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "cmad",
+   "predicate": "group",
+   "source": "navarro",
+   "value": "COM.GITANO",
+   "stance": "affirms",
+   "date": "1493",
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mca",
+   "predicate": "mother_of",
+   "source": "navarro",
+   "object": "mme",
+   "basis": "written",
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "dhm",
+   "predicate": "father_of",
+   "source": "navarro",
+   "object": "mme",
+   "basis": "written",
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mme",
+   "predicate": "father_of",
+   "source": "navarro",
+   "object": "hij",
+   "basis": "written",
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "tia",
+   "predicate": "mother_of",
+   "source": "navarro",
+   "object": "hij",
+   "basis": "written",
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mca",
+   "predicate": "partner_of",
+   "source": "navarro",
+   "object": "dhm",
+   "basis": "written",
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mca",
+   "predicate": "group",
+   "source": "navarro",
+   "value": "COM.GITANO",
+   "stance": "affirms",
+   "date": "1479~",
+   "interpretation_confidence": 55,
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mme",
+   "predicate": "group",
+   "source": "navarro",
+   "value": "COM.GITANO",
+   "term_unconfirmed": "El Gitano",
+   "stance": "affirms",
+   "interpretation_confidence": 55,
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mme",
+   "predicate": "called",
+   "source": "navarro",
+   "value": "El Gitano",
+   "term_unconfirmed": "El Gitano",
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mca",
+   "predicate": "was_in",
+   "source": "navarro",
+   "value": "Guadalajara",
+   "date": "1479~",
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mca",
+   "predicate": "occupation",
+   "source": "navarro",
+   "value": "bailarina en las fiestas del Corpus de Guadalajara",
+   "date": "1479~",
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mme",
+   "predicate": "other",
+   "source": "navarro",
+   "value": "Vivió de 1481 a 1555",
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mme",
+   "predicate": "occupation",
+   "source": "navarro",
+   "value": "arcediano de Guadalajara y de Talavera",
+   "date": "1529",
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mme",
+   "predicate": "occupation",
+   "source": "navarro",
+   "value": "abad de Santillana",
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mme",
+   "predicate": "occupation",
+   "source": "navarro",
+   "value": "notario apostólico en Roma",
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mme",
+   "predicate": "was_in",
+   "source": "navarro",
+   "value": "Roma (Italia)",
+   "date": "1535",
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mme",
+   "predicate": "takes_part_in",
+   "source": "navarro",
+   "object": "ton",
+   "value": "beneficiary",
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mme",
+   "predicate": "takes_part_in",
+   "source": "navarro",
+   "object": "leg",
+   "value": "beneficiary",
+   "page": "p. 122",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mme",
+   "predicate": "takes_part_in",
+   "source": "navarro",
+   "object": "arc",
+   "value": "beneficiary",
+   "page": "p. 122",
+   "speaker": "scholar"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "H-08341108868c",
+   "what": "probability",
+   "before": "45.0",
+   "after": "50",
+   "cause": "omitted_context",
+   "reason": "Entre Jaca y Barcelona hay ahora un conde Tomás en Nevers, 1436, y en Troyes, 1441: el silencio de doce años se parte en tramos de seis años o poco menos. El autor que los reúne duda de que el de 1447 sea el mismo."
+  },
+  {
+   "about": "H-b25fa1f6337e",
+   "what": "probability",
+   "before": "30.0",
+   "after": "35",
+   "cause": "omitted_context",
+   "reason": "Entre 1435 y 1462 aparecen condes Tomás en Nevers, Troyes, Barcelona, Middelburg, Millau y Tarazona. Navarro Espinach cree que debió de ser el mismo. Sigue sin haber un papel que los enlace, y habría pasado al menos treinta y siete años viajando como conde."
+  },
+  {
+   "about": "P-e568a69d8d25",
+   "what": "life_story_es",
+   "before": "Tomás se titulaba conde de Egipto Menor y contaba que los infieles lo habían echado de su tierra con toda su familia. Por carta dada en Zaragoza el 8 de mayo de 1425, el rey Alfonso V le permitió pasar sin peajes. Ese mes le robaron en Alagón dos perros blancos, un alano y un galgo, y el rey mandó al justicia ayudar a recobrarlos. El 26 de noviembre de 1434 hizo copiar su carta ante notario, en una villa que parece Montblanc, aunque también se ha leído Montalbán. El 27 de abril de 1435, en Olite, dio recibo, firmado por el secretario de la reina, de veinticuatro florines que le dio la reina Blanca. Iba camino de cumplir penitencias del papa. El 23 de mayo pasó por Jaca. Enseñó la copia, juró que llevaba cinco caballos, cinco ropas de seda y cuatro tazas de plata, y pasó sin pagar. Que el Tomás de 1425 y el de 1435 son uno lo muestra la propia carta. Otros condes Tomás aparecen en Barcelona en 1447 y en Jaén en 1462, sin prueba de que sean él.",
+   "after": "Tomás se titulaba conde de Egipto Menor y contaba que los infieles lo habían echado de su tierra con toda su familia. Por carta dada en Zaragoza el 8 de mayo de 1425, el rey Alfonso V le permitió pasar sin peajes. Ese mes le robaron en Alagón dos perros blancos, un alano y un galgo, y el rey mandó al justicia ayudar a recobrarlos. El 26 de noviembre de 1434 hizo copiar su carta ante notario, en una villa que parece Montblanc, aunque también se ha leído Montalbán. El 27 de abril de 1435, en Olite, dio recibo, firmado por el secretario de la reina, de veinticuatro florines que le dio la reina Blanca. Iba camino de cumplir penitencias del papa. El 23 de mayo pasó por Jaca. Enseñó la copia, juró que llevaba cinco caballos, cinco ropas de seda y cuatro tazas de plata, y pasó sin pagar. Que el Tomás de 1425 y el de 1435 son uno lo muestra la propia carta. Puede que su historia siga. Un conde Tomás de Egipto Menor pasa por Amiens en 1427, Nevers en 1436, Troyes en 1441, Barcelona en 1447, Middelburg en 1451, Millau en 1457, Tarazona en 1460 y Jaén en 1462. Entre una noticia y la siguiente nunca pasa mucho más de siete años, y un historiador cree que el de Jaén debió de ser él. Pero ningún papel leído enlaza a uno con otro, y el nombre pudo pasar de padre a hijo. Son hipótesis, cada una con su probabilidad.",
+   "cause": "omitted_context",
+   "reason": "Las otras noticias se daban solo como negación, y faltaban las de fuera de España y la de Tarazona. Los hechos de su vida no cambian."
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "navarro",
+   "reference": "A. López de Meneses, Un arcediano gitano. Don Martín de Mendoza (1481-1555), Pomezia, 35-36 (1968), pp. 273-274",
+   "stated_by": "scholar",
+   "event": "ton"
+  },
+  {
+   "source": "navarro",
+   "reference": "A. López de Meneses, Un arcediano gitano. Don Martín de Mendoza (1481-1555), Pomezia, 35-36 (1968), pp. 273-274",
+   "stated_by": "scholar",
+   "event": "leg"
+  },
+  {
+   "source": "navarro",
+   "reference": "A. López de Meneses, Un arcediano gitano. Don Martín de Mendoza (1481-1555), Pomezia, 35-36 (1968), pp. 273-274",
+   "stated_by": "scholar",
+   "event": "arc"
+  },
+  {
+   "source": "fuero",
+   "reference": "Cortes de Monzón de 1510, fuero citado en la ed. de C. Monterde Albiac (2011), p. 205",
+   "stated_by": "scholar",
+   "event": "mon"
+  },
+  {
+   "source": "navarro",
+   "reference": "F. Aguirre, Historia de las itinerancias gitanas (2006), p. 248; R. Plötz (2015), p. 192",
+   "stated_by": "scholar",
+   "event": "mad"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Una prima gitana de Miguel de Cervantes, Estudis Romànics, 14 (1972), pp. 247-250: la hija de Martín de Mendoza",
+   "seen_in": "Navarro Espinach 2022; el repositorio del IEC no deja leerlo a programas",
+   "note": "https://publicacions.iec.cat/repository/pdf/00000154/00000087.pdf",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "Bautizo de unos 150 gitanos en Metz, con un duque y dos caballeros; el blog da la fecha de 5 de junio de 1530, que no casa con su relato de condes de 1457-1462",
+   "seen_in": "M. Martínez Martínez, blog adonay55, noviembre de 2024",
+   "place": "Metz",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "Paris, agosto y septiembre de 1427: el blog cree que el conde anónimo era probablemente Tomás",
+   "seen_in": "M. Martínez Martínez, blog adonay55, noviembre de 2024",
+   "date": "1427",
+   "place": "París",
+   "groups": [
+    "COM.GITANO"
+   ]
+  }
+ ]
+}
