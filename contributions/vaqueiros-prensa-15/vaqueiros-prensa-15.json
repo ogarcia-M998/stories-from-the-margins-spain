@@ -1,0 +1,1264 @@
+{
+ "schema": 3,
+ "batch": "vaqueiros-prensa-15",
+ "study": "vaqueiros",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vaqueiros-prensa-15/report.md"
+ ],
+ "sources": {
+  "re79": {
+   "shelfmark": "Estudio crítico-filosófico sobre la monarquía asturiana, capítulo VI, Don Aurelio (Revista de España, tomo 70, septiembre de 1879)",
+   "type": "press",
+   "date": "1879-09",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=126766cc-b81e-4c17-8c15-e7fd253cb752&page=214",
+   "method": "image"
+  },
+  "rl91": {
+   "shelfmark": "Revista de España, tomo 136, septiembre de 1891, estudio sobre Jovellanos",
+   "type": "press",
+   "date": "1891-09",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=35235def-d4d5-4f46-ab86-1e982351575a&page=78",
+   "method": "image"
+  },
+  "im93": {
+   "shelfmark": "El Imparcial (Madrid), 13 de abril de 1893, noticia del libro de Bernardo Acevedo y Huelves",
+   "type": "press",
+   "date": "1893-04-13",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=307f3fa7-60a7-4d67-9278-8a81812b6ada&page=3",
+   "method": "image"
+  },
+  "ld94": {
+   "shelfmark": "M. Moreno y López, Teocracia y república (Las Dominicales del libre pensamiento, 28 de diciembre de 1894)",
+   "type": "press",
+   "date": "1894-12-28",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=127cca53-238d-4149-802e-dd549a254da6&page=4",
+   "method": "image"
+  },
+  "pa95": {
+   "shelfmark": "El País (Madrid), 19 de noviembre de 1895, Ni por esas",
+   "type": "press",
+   "date": "1895-11-19",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=c2affa04-8b63-49a4-9bc5-dec63c3f9bb3&page=1",
+   "method": "image"
+  },
+  "rc97": {
+   "shelfmark": "Revista contemporánea, tomo 108, octubre de 1897, estudio sobre el padre Sarmiento",
+   "type": "press",
+   "date": "1897-10",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=10bb0c4e-d550-4c7f-b3f1-897c65452148&page=120",
+   "method": "image"
+  },
+  "as09": {
+   "shelfmark": "C., Cosas de Asturias. Por qué se llama así á esta región (Asturias, Madrid, diciembre de 1909)",
+   "type": "press",
+   "date": "1909-12",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=c2d28d72-4c3a-4d98-aef8-651280971cd1&page=6",
+   "method": "image"
+  },
+  "as10": {
+   "shelfmark": "Fresmasán, Donde Cristo dió las tres voces (Asturias, Madrid, julio de 1910)",
+   "type": "press",
+   "date": "1910-07",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=9000f980-a087-49f2-a892-3bf4606886bb&page=11",
+   "method": "image"
+  },
+  "rm15": {
+   "shelfmark": "R. Villar, Cantos y bailes populares leoneses (Revista musical hispano-americana, febrero de 1915)",
+   "type": "press",
+   "date": "1915-02",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=b2325b7c-8641-43e8-a0f7-8878336d315c&page=4",
+   "method": "image"
+  },
+  "dg15": {
+   "shelfmark": "Di Gonsa, Gijón (Revista musical hispano-americana, mayo-junio de 1915)",
+   "type": "press",
+   "date": "1915-06",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=84a96968-f3b5-4b3d-9b04-909499ebed1a&page=12",
+   "method": "image"
+  },
+  "ra15": {
+   "shelfmark": "Contribución al estudio de la Arqueología monumental en España. San Pelayo de Mena (Revista de archivos, bibliotecas y museos, julio-agosto de 1915)",
+   "type": "press",
+   "date": "1915-07..1915-08",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=0f4b5c84-64b1-4d69-9bb6-bc49165797ce&page=136",
+   "method": "image"
+  },
+  "me16": {
+   "shelfmark": "Mesalán, crónica del Centro Asturiano (Asturias, Madrid, abril de 1916)",
+   "type": "press",
+   "date": "1916-04",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=95f90de0-8607-4ce6-975c-09bdb025beb0&page=3",
+   "method": "image"
+  },
+  "ba16": {
+   "shelfmark": "A. Balbín, Bibliografía. Los vaqueiros de alzada (Asturias, Madrid, abril de 1916)",
+   "type": "press",
+   "date": "1916-04",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=95f90de0-8607-4ce6-975c-09bdb025beb0&page=9",
+   "method": "image"
+  },
+  "bo16": {
+   "shelfmark": "Asturias (Madrid), mayo de 1916, la fiesta del bollu",
+   "type": "press",
+   "date": "1916-05",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=daa0fd34-1186-4a60-8237-7f5f29c0651d&page=5",
+   "method": "image"
+  },
+  "mi16": {
+   "shelfmark": "Carlos Miranda, Acuse de recibo, soneto (Asturias, Madrid, mayo de 1916)",
+   "type": "press",
+   "date": "1916-05",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=daa0fd34-1186-4a60-8237-7f5f29c0651d&page=14",
+   "method": "image"
+  },
+  "es16": {
+   "shelfmark": "M. Roso de Luna, Por la Asturias tenebrosa. El concejo de Miranda (La Esfera, 13 de mayo de 1916)",
+   "type": "press",
+   "date": "1916-05-13",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=61aa1add-d456-49b5-a348-9a1e7da0be09&page=8",
+   "method": "image"
+  },
+  "am17": {
+   "shelfmark": "Alrededor del mundo, 14 de mayo de 1917, Divisiones tradicionales de España",
+   "type": "press",
+   "date": "1917-05-14",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=33bff868-eb73-4eba-9880-6770ebe48958&page=13",
+   "method": "image"
+  },
+  "ep25": {
+   "shelfmark": "La Época, 29 de agosto de 1925, El viaje del Príncipe de Asturias",
+   "type": "press",
+   "date": "1925-08-29",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=f9e77f8b-ff7f-46d7-bf4e-1ea3e12ad893&page=1",
+   "method": "image"
+  },
+  "hm28": {
+   "shelfmark": "Pachín de Melas, El piar de los bardos (Heraldo de Madrid, 6 de septiembre de 1928)",
+   "type": "press",
+   "date": "1928-09-06",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=fe57ca1b-adfd-49cd-a901-d2794acbf433&page=4",
+   "method": "image"
+  },
+  "im28": {
+   "shelfmark": "El Imparcial (Madrid), 1 de diciembre de 1928, sesión de la Sociedad Española de Antropología",
+   "type": "press",
+   "date": "1928-12-01",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=c6422ef4-ea39-4e1e-8d9e-19cd3f817fe4&page=3",
+   "method": "image"
+  },
+  "on29": {
+   "shelfmark": "Ondas, 28 de diciembre de 1929, programa de Radio Catalana",
+   "type": "press",
+   "date": "1929-12-28",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=6020d03d-04c0-454e-9acf-610bd6e4dd41&page=9",
+   "method": "image"
+  },
+  "vo32": {
+   "shelfmark": "La Voz (Madrid), 11 de abril de 1932, programa de las fiestas de la República",
+   "type": "press",
+   "date": "1932-04-11",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=8c6b2b43-96b7-4799-b99c-5b17baaa6aae&page=3",
+   "method": "image"
+  },
+  "hm35": {
+   "shelfmark": "Heraldo de Madrid, 18 de marzo de 1935, ¿Qué obras prepara usted?",
+   "type": "press",
+   "date": "1935-03-18",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=9f7c82c2-a04d-4102-9525-efc7c609cd4e&page=4",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "torner": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Músico joven. En 1915 dio en Gijón unas conferencias sobre las canciones de Asturias, con una pareja que cantaba los ejemplos. El Ateneo se las había encargado.",
+   "name": "Martínez Torner"
+  },
+  "roso": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Escribió en 1916 sobre el concejo de Miranda, en Asturias. Dice que a los vaqueiros todavía casi se los apartaba.",
+   "name": "M. Roso de Luna"
+  },
+  "balbin": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Escribía en la revista Asturias. En 1916 celebró el libro de Bernardo Acevedo sobre los vaqueiros, que era amigo suyo.",
+   "name": "A. Balbín"
+  },
+  "miranda": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Autor de un soneto de 1916 en el que pide que en Asturias traten como hermanos a los vaqueiros.",
+   "name": "Carlos Miranda"
+  },
+  "pachin": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Firma un artículo de 1928 sobre los poetas populares de Asturias. Copia dos coplas de los vaqueiros.",
+   "name": "Pachín de Melas"
+  },
+  "escosura": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Autor de teatro. En 1935 dijo que escribía una película que pasa entre vaqueiros, en el puerto de Somiedo.",
+   "name": "Alfredo Escosura"
+  },
+  "villar": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Escribió en 1915 sobre las canciones populares de León. Nombra las de los vaqueiros de Somiedo.",
+   "name": "Rogelio Villar"
+  }
+ },
+ "collectives": {
+  "mir": {
+   "description_es": "Vaqueiros de las brañas altas del concejo de Miranda, en Asturias",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Brañas altas de Miranda (Belmonte de Miranda, Asturias)",
+   "level": "main",
+   "source": "es16",
+   "page": "p. 8"
+  }
+ },
+ "events": {
+  "torn15": {
+   "title_es": "Un músico presenta en un teatro de Gijón las canciones de los vaqueiros",
+   "type": "EVERYDAY",
+   "date": "..1915-06",
+   "place": "Gijón (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "dg15",
+   "page": "p. 12",
+   "description_es": "Martínez Torner habló de las canciones de Asturias por encargo del Ateneo. Una pareja cantó los ejemplos. El periódico no dice que los cantantes fueran vaqueiros.",
+   "speaker": "press",
+   "date_kind": "unknown",
+   "places_affected": [
+    {
+     "place": "Principado de Asturias"
+    }
+   ]
+  },
+  "bollu16": {
+   "title_es": "El Centro Asturiano de Madrid anuncia que los vaqueiros bailarán en su fiesta de mayo",
+   "type": "EVERYDAY",
+   "date": "1916-05-14..1916-05-17",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "ordered",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "me16",
+   "page": "p. 59",
+   "description_es": "Se anunció en marzo y otra vez en mayo. El programa detallado nombra a otros grupos de Asturias y ya no nombra a los vaqueiros. No sabemos si llegaron a bailar.",
+   "speaker": "press",
+   "date_kind": "duration"
+  },
+  "antro28": {
+   "title_es": "En Madrid leen un escrito sobre costumbres de los vaqueiros que dan por perdidas",
+   "type": "EVERYDAY",
+   "date": "1928-11..1928-12-01",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "im28",
+   "page": "p. 3",
+   "description_es": "Lo leyó el secretario de la Sociedad Española de Antropología, el señor Sánchez. El periódico no dice qué costumbres eran.",
+   "speaker": "press",
+   "date_kind": "within",
+   "places_affected": [
+    {
+     "place": "Principado de Asturias"
+    }
+   ]
+  },
+  "radio29": {
+   "title_es": "Una radio de Barcelona pone canciones de los vaqueiros",
+   "type": "EVERYDAY",
+   "date": "1929-12-29",
+   "place": "Barcelona",
+   "place_role": "happened",
+   "reality": "ordered",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "on29",
+   "page": "p. 9",
+   "description_es": "Está en el programa de Radio Catalana para la noche del domingo. No dice quién canta.",
+   "speaker": "press"
+  },
+  "cine35": {
+   "title_es": "Un autor de teatro escribe una película sobre los vaqueiros",
+   "type": "EVERYDAY",
+   "date": "..1935-03-18",
+   "place": "Somiedo (Asturias)",
+   "place_role": "unknown",
+   "reality": "alleged",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "hm35",
+   "page": "p. 4",
+   "description_es": "Se titula Cumbres y pasa en el puerto de Somiedo. Alfredo Escosura dice que se la encargó una empresa extranjera de cine. No sabemos si se rodó.",
+   "speaker": "self",
+   "date_kind": "unknown",
+   "speaker_id": "escosura"
+  }
+ },
+ "claims": [
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "re79",
+   "page": "p. 214",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1879-09",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "re79",
+   "page": "p. 214",
+   "value": "En 1879 un autor escribe que en Asturias los siguen despreciando y tratando como inferiores",
+   "date": "1879-09",
+   "speaker": "scholar",
+   "quote": "el estado de servidumbre, desprecio y falta de consideracion social en que hasta aún hoy se tienen en Astúrias á los conocidos por vaqueros",
+   "note": "Dos páginas después, una nota del mismo artículo dice lo contrario: que ya no queda nada de aquello."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "re79",
+   "page": "p. 216, nota",
+   "value": "Una nota del mismo artículo de 1879 dice que en Asturias ya no queda nada de los prejuicios contra los vaqueros",
+   "date": "1879-09",
+   "speaker": "scholar",
+   "quote": "no permite ni conserva ya, como sucede en otras provincias, nada de las preocupaciones que contra los vaqueros alcanzó el Sr. Jovellanos",
+   "note": "Contradice lo que el artículo dice en la p. 214."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "re79",
+   "page": "p. 219",
+   "value": "Según el mismo autor, el trato aparte duró hasta unos veinte o veinticinco años antes de 1879",
+   "date": "1854~..1859~",
+   "speaker": "scholar",
+   "quote": "hasta hace unos cuatro ó cinco lustros las relaciones entre los vaqueros y demás clases sociales del Principado asturiano",
+   "note": "Un lustro son cinco años. La cuenta de los años es nuestra.",
+   "date_kind": "within"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "re79",
+   "page": "p. 219",
+   "value": "Aunque los despreciaran y los apartaran, nadie negaba que fueran libres",
+   "date": "1879-09",
+   "speaker": "scholar",
+   "quote": "en medio de una independencia personal que nadie les negaba"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "re79",
+   "page": "p. 220",
+   "value": "REL.CONVERSO",
+   "term": "judíos semiconversos",
+   "stance": "doubts",
+   "date": "1879-09",
+   "speaker": "scholar",
+   "modality": "alleged",
+   "grounds": [
+    "descent"
+   ],
+   "quote": "ó tal vez una agrupacion de judíos semiconversos",
+   "note": "Es la tercera de tres explicaciones que propone sin pruebas. Las otras dos son que desciendan de los primeros habitantes de Asturias o de gente vencida por el rey Ramiro."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "re79",
+   "page": "p. 218",
+   "value": "REL.MORISCO",
+   "term": "moriscos",
+   "stance": "reports",
+   "date": "1879-09",
+   "speaker": "scholar",
+   "modality": "alleged",
+   "grounds": [
+    "descent"
+   ],
+   "quote": "los que intentan hacerlos proceder de los moriscos",
+   "note": "Cuenta lo que otros dicen. Él busca otra explicación."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "rl91",
+   "page": "p. 78",
+   "value": "Un autor de 1891 recuerda que Jovellanos no aceptó que vinieran de esclavos romanos, de esclavos moros ni de moriscos",
+   "date": "1891-09",
+   "speaker": "scholar",
+   "quote": "concluyendo, á vuelta de numerosos argumentos, que ninguna de aquellas teorías era",
+   "note": "La frase sigue en la página siguiente, que no se leyó."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "rl91",
+   "page": "p. 78",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1891-09",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "ld94",
+   "page": "p. 4",
+   "value": "Un periódico contrario a la Iglesia los pone en 1894 como ejemplo de gente que se levanta para defender sus derechos",
+   "date": "1894-12-28",
+   "speaker": "press",
+   "quote": "como á los Vaqueros de Alzada, los Hermandinos ó los Comuneros, que impulsados por nuevas ideas se lanzan á la defensa de sus derechos",
+   "note": "No cuenta ningún levantamiento concreto. Es un artículo de opinión."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "pa95",
+   "page": "p. 1",
+   "value": "Un periódico republicano los nombra en 1895 junto a los payeses de remensa y las Comunidades, como parte de una historia de protesta y de igualdad",
+   "date": "1895-11-19",
+   "speaker": "press",
+   "quote": "del espíritu de reforma y de protesta que ante la Historia reivindican los Vaqueiros de alzada de Asturias",
+   "note": "Es un artículo de opinión contra los carlistas."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "ld94",
+   "page": "p. 4",
+   "value": "COM.VAQUEIRO",
+   "term": "Vaqueros de Alzada",
+   "stance": "affirms",
+   "date": "1894-12-28",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "pa95",
+   "page": "p. 1",
+   "value": "COM.VAQUEIRO",
+   "term": "Vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1895-11-19",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "im93",
+   "page": "p. 3",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "reports",
+   "date": "1893-04-13",
+   "speaker": "press",
+   "note": "Es el título del libro de Bernardo Acevedo, que el periódico anuncia."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "rc97",
+   "page": "p. 120",
+   "value": "COM.AGOTE",
+   "term": "agotes",
+   "stance": "compares",
+   "date": "1897-10",
+   "speaker": "scholar",
+   "modality": "alleged",
+   "grounds": [
+    "descent"
+   ],
+   "quote": "nota sus muchas semejanzas y parentesco con los vaqueiros de alzada de Asturias, gente singularísima",
+   "note": "El artículo habla de los maragatos, que alguien tiene por una especie de agotes y emparienta con los vaqueiros. En la página leída no se ve quién lo dice: la frase empieza en la anterior."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "rc97",
+   "page": "p. 120",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1897-10",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "rc97",
+   "page": "p. 120",
+   "value": "Los asturianos Acevedo y Marcelino Fernández defienden que son más antiguos en España que los celtas y los griegos",
+   "date": "1897-10",
+   "speaker": "scholar",
+   "quote": "haciendo ver que son más antíguos que los celtas y los griegos en España, huyendo de cuya dominación subieron á las montañas",
+   "note": "Es una teoría de la época, sin pruebas en el artículo."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "as09",
+   "page": "visor 6",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1909-12",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "as09",
+   "page": "visor 6",
+   "value": "Un artículo de 1909 los tiene por los primeros habitantes de Asturias, empujados a las peores tierras",
+   "date": "1909-12",
+   "speaker": "press",
+   "quote": "les fueron echando hacia los peores terrenos del país",
+   "note": "Lo firma «C». Es una teoría, y no da pruebas."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "as10",
+   "page": "visor 11",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1910-07",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "as10",
+   "page": "visor 11",
+   "value": "Un artículo de 1910 los compara con otros grupos señalados: los del Albaicín, los de las Batuecas, los charros y los maragatos",
+   "date": "1910-07",
+   "speaker": "press",
+   "quote": "Vallelmoro con los vaqueiros de alzada, en Asturias, son lo que los del Albaicín en Granada, lo que los de las Batuecas en Salamanca"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "rm15",
+   "page": "p. 4",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros de alzada",
+   "stance": "affirms",
+   "date": "1915-02",
+   "speaker": "scholar",
+   "speaker_id": "villar"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "rm15",
+   "page": "p. 4",
+   "value": "Tienen canciones propias, muy distintas de las otras",
+   "date": "1915-02",
+   "speaker": "scholar",
+   "speaker_id": "villar",
+   "quote": "tienen unas costumbres muy pintorescas y unos cantares originalísimos"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "dg15",
+   "page": "p. 12",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros de alzada",
+   "stance": "affirms",
+   "date": "1915-06",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "dg15",
+   "page": "p. 12",
+   "value": "En 1915 una revista de música los llama raza proscrita y dice que casi no tratan con la gente de alrededor",
+   "date": "1915-06",
+   "speaker": "press",
+   "quote": "raza proscrita, que vive confinada en sus montañas, sin contacto apenas con los habitantes de los concejos inmediatos"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "dg15",
+   "page": "p. 12",
+   "value": "Su música le parece antigua, y compara sus canciones con las de los negros de América",
+   "date": "1915-06",
+   "speaker": "press",
+   "quote": "parecen tener cierta afinidad con los de los negros de América, que Dvorak utilizó en algunas de sus obras"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "dg15",
+   "page": "p. 12",
+   "object": "torn15",
+   "value": "mentioned"
+  },
+  {
+   "subject": "torner",
+   "predicate": "takes_part_in",
+   "source": "dg15",
+   "page": "p. 12",
+   "object": "torn15",
+   "value": "author",
+   "quote": "dió por encargo del Ateneo en el teatro Jovellanos unas interesantes conferencias"
+  },
+  {
+   "subject": "torner",
+   "predicate": "occupation",
+   "source": "dg15",
+   "page": "p. 12",
+   "value": "Músico",
+   "term": "músico",
+   "date": "1915-06"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "ra15",
+   "page": "p. 121",
+   "value": "COM.VAQUEIRO",
+   "term": "Vaqueros de Alzada",
+   "stance": "affirms",
+   "date": "1915-07..1915-08",
+   "speaker": "scholar",
+   "date_kind": "within"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "ra15",
+   "page": "p. 121",
+   "object": "E-182b3c003ad2",
+   "value": "affected",
+   "speaker": "scholar",
+   "quote": "teniendo hasta hace poco lugar aparte señalado en el templo y dividido por una verja",
+   "note": "No dice en qué iglesia. Remite a la Historia eclesiástica de La Fuente, de 1874. Dice que duró «hasta hace poco», y escribe en 1915."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "ra15",
+   "page": "p. 121",
+   "value": "No se mezclan con los demás habitantes",
+   "date": "1915-07..1915-08",
+   "speaker": "scholar",
+   "quote": "no se mezclan con el resto de los habitantes del país",
+   "date_kind": "within"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "me16",
+   "page": "p. 59",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1916-03-30",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "me16",
+   "page": "p. 59",
+   "object": "bollu16",
+   "value": "mentioned",
+   "quote": "parejas de bailes típicos asturianos, entre las que figurarán los vaqueiros de alzada y los llaniscos"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "bo16",
+   "page": "p. 77",
+   "object": "bollu16",
+   "value": "mentioned",
+   "quote": "acudirán gaiteros, grupos de bailadores llaniscos y de vaqueiros de alzada",
+   "note": "El programa detallado de la misma página ya no los nombra."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "ba16",
+   "page": "p. 65",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1916-04",
+   "speaker": "press",
+   "speaker_id": "balbin"
+  },
+  {
+   "subject": "balbin",
+   "predicate": "takes_part_in",
+   "source": "ba16",
+   "page": "p. 65",
+   "object": "E-d9742fa9f336",
+   "value": "mentioned",
+   "quote": "la fiesta de reconciliación en Oviedo celebrada hace años entre marnuetos, xaldos y vaqueiros, reconociéndose todos asturianos",
+   "note": "No dice que él estuviera. Comenta las páginas del libro que cuentan la fiesta."
+  },
+  {
+   "subject": "P-1a535c6eaac6",
+   "predicate": "other",
+   "source": "ba16",
+   "page": "p. 65",
+   "value": "Un amigo escribe en 1916 que su trabajo ayudó a la reconciliación entre los vaqueiros y sus vecinos",
+   "date": "1916-04",
+   "speaker": "press",
+   "speaker_id": "balbin",
+   "quote": "sus trabajos en pro de los infundada e injustificadamente perseguidos no son extraños a este resultado"
+  },
+  {
+   "subject": "balbin",
+   "predicate": "tied_to",
+   "source": "ba16",
+   "page": "p. 65",
+   "object": "P-1a535c6eaac6",
+   "value": "amigo",
+   "quote": "nuestro querido y antiguo amigo el autor"
+  },
+  {
+   "subject": "P-1a535c6eaac6",
+   "predicate": "other",
+   "source": "im93",
+   "page": "p. 3",
+   "value": "Publicó en Oviedo en 1893 su libro sobre los vaqueiros",
+   "date": "1893",
+   "speaker": "press",
+   "quote": "Los vaqueiros de alzada en Asturias"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "mi16",
+   "page": "p. 86",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1916-05",
+   "speaker": "press",
+   "speaker_id": "miranda",
+   "quote": "con que dulcifica la amargura de los pobres “vaqueiros”"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "mi16",
+   "page": "p. 86",
+   "value": "Un soneto de 1916 pide que los demás los tengan por hermanos",
+   "date": "1916-05",
+   "speaker": "press",
+   "speaker_id": "miranda",
+   "quote": "de hoy más los consideren como hermanos, ya que son hijos de la madre España"
+  },
+  {
+   "subject": "mir",
+   "predicate": "group",
+   "source": "es16",
+   "page": "p. 8",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1916-05-13",
+   "speaker": "press",
+   "speaker_id": "roso"
+  },
+  {
+   "subject": "mir",
+   "predicate": "resides_in",
+   "source": "es16",
+   "page": "p. 8",
+   "value": "Brañas altas de Miranda (Belmonte de Miranda, Asturias)",
+   "date": "1916-05-13",
+   "quote": "las brañas de las cumbres de San Esteban, Villar de Zuegos, el Quintanal y el Abedul"
+  },
+  {
+   "subject": "mir",
+   "predicate": "other",
+   "source": "es16",
+   "page": "p. 8",
+   "value": "En 1916 dice que todavía casi se los aparta, y los compara con los agotes y los chuetas",
+   "date": "1916-05-13",
+   "speaker": "press",
+   "speaker_id": "roso",
+   "quote": "una raza aún casi proscrita, la de los vaqueiros de alzada, antiguos parias como los agotes navarros, los chuetas baleares, los cagots"
+  },
+  {
+   "subject": "mir",
+   "predicate": "custom",
+   "source": "es16",
+   "page": "pp. 8 y 9",
+   "value": "Pasan el invierno en estas brañas y suben después con el ganado a los puertos de Leitariegos, Somiedo, Pajares y Laviana",
+   "date": "1916-05-13",
+   "speaker": "press",
+   "speaker_id": "roso",
+   "quote": "desde sus brañas de invierno, se han internado, nieve arriba, dominando los más enhiestos puertos de Leitariegos, Somiedo, Pajares, Laviana"
+  },
+  {
+   "subject": "mir",
+   "predicate": "part_of",
+   "source": "es16",
+   "page": "p. 8",
+   "object": "C-e87c5d84acdd"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "am17",
+   "page": "visor 13",
+   "value": "Casi no tratan con los de la montaña, a quienes llaman xaldos, ni con los de la costa, a quienes llaman marnuetos",
+   "date": "1917-05-14",
+   "speaker": "press",
+   "quote": "casi no se relacionan con los de la montaña, á quienes llaman xaldos, ni con los de la costa, conocidos con el nombre de marnuetos",
+   "note": "Resume un trabajo de Gabriel María Vergara. Pone a los vaqueiros en la vega, y otras fuentes los ponen en los montes."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "am17",
+   "page": "visor 13",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1917-05-14",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "ep25",
+   "page": "p. 1",
+   "object": "E-2bfa0905c509",
+   "value": "affected",
+   "quote": "los “vaqueiros de Alzada” ejecutaron bailes típicos"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "hm28",
+   "page": "p. 4",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1928-09-06",
+   "speaker": "press",
+   "speaker_id": "pachin"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "hm28",
+   "page": "p. 4",
+   "value": "Tocan una sartén de mango largo con un hierro y un pandero grande con pocas sonajas",
+   "date": "1928-09-06",
+   "speaker": "press",
+   "speaker_id": "pachin",
+   "quote": "Tienen como únicos instrumentos una sartén de largo mango tañido a golpe de hierro y un pandero grande, de escasas sonajas"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "hm28",
+   "page": "p. 4",
+   "value": "En los días de fiesta se juntan a bailar en la braña con sus trajes. La joven que canta toca el pandero y no baila",
+   "date": "1928-09-06",
+   "speaker": "press",
+   "speaker_id": "pachin",
+   "quote": "La moza que canta toca el pandero"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "hm28",
+   "page": "p. 4",
+   "value": "Una copla suya cuenta el hambre: una madre sin pan le da besos a su hijo y se echa a llorar",
+   "date": "1928-09-06",
+   "speaker": "press",
+   "speaker_id": "pachin",
+   "quote": "Mi madre, como era probe, / non tenía pan que me dare, / fartucábame de besos / y luego rompía a llorare"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "hm28",
+   "page": "p. 4",
+   "value": "Otra copla la canta una joven a un amigo que sale a bailar",
+   "date": "1928-09-06",
+   "speaker": "press",
+   "speaker_id": "pachin",
+   "quote": "Ahora sale a bailare / un amigo que yo tengo, / y por eso voy a dare / (mi vida del alma) / dos golpes más al pandeiro"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "im28",
+   "page": "p. 3",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros de alzada",
+   "stance": "affirms",
+   "date": "1928-12-01",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "im28",
+   "page": "p. 3",
+   "object": "antro28",
+   "value": "mentioned",
+   "quote": "antiguas costumbres extinguidas ya de los vaqueros de alzada en Asturias"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "on29",
+   "page": "p. 9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de Alzada",
+   "stance": "affirms",
+   "date": "1929-12-29",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "on29",
+   "page": "p. 9",
+   "object": "radio29",
+   "value": "mentioned",
+   "quote": "Canciones de los vaqueiros de Alzada y de la montaña del occidente de Asturias"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "vo32",
+   "page": "p. 3",
+   "object": "E-132658919071",
+   "value": "mentioned",
+   "quote": "Vaqueiros de Alzada",
+   "note": "Es el programa: los grupos de cada región iban a bailar en el Campo del Moro."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "hm35",
+   "page": "p. 4",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1935-03-18",
+   "speaker": "press",
+   "speaker_id": "escosura"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "hm35",
+   "page": "p. 4",
+   "object": "cine35",
+   "value": "mentioned",
+   "quote": "cuya acción se desarrolla entre las “vaqueiros de alzada”, allá por el puerto de Somiedo"
+  },
+  {
+   "subject": "escosura",
+   "predicate": "takes_part_in",
+   "source": "hm35",
+   "page": "p. 4",
+   "object": "cine35",
+   "value": "author",
+   "speaker": "self",
+   "quote": "Ahora trabajo por el guión de una película titulada “Cumbres”"
+  },
+  {
+   "subject": "escosura",
+   "predicate": "occupation",
+   "source": "hm35",
+   "page": "p. 4",
+   "value": "Autor de teatro",
+   "term": "autores",
+   "date": "1935-03-18"
+  },
+  {
+   "subject": "roso",
+   "predicate": "other",
+   "source": "es16",
+   "page": "p. 9",
+   "value": "Firma un artículo sobre el concejo de Miranda",
+   "date": "1916-05-13"
+  },
+  {
+   "subject": "miranda",
+   "predicate": "other",
+   "source": "mi16",
+   "page": "p. 86",
+   "value": "Firma un soneto en elogio del libro de Bernardo Acevedo",
+   "date": "1916-05",
+   "quote": "¡Qué hermoso libro el suyo!"
+  },
+  {
+   "subject": "pachin",
+   "predicate": "other",
+   "source": "hm28",
+   "page": "p. 4",
+   "value": "Firma un artículo sobre los poetas populares de Asturias",
+   "date": "1928-09-06",
+   "quote": "PACHIN DE MELAS"
+  },
+  {
+   "subject": "villar",
+   "predicate": "other",
+   "source": "rm15",
+   "page": "p. 3 a 6",
+   "value": "Firma un artículo sobre las canciones populares de León",
+   "date": "1915-02"
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "El Liberal, 1 de diciembre de 1928, p. 2, y La Libertad, 5 de diciembre de 1928, p. 2: la misma sesión sobre costumbres de los vaqueiros",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Madrid",
+   "seen_in": "Buscador de la Hemeroteca Digital de la BNE"
+  },
+  {
+   "what": "El Imparcial, p. 2, y El Sol, p. 3, 1 de octubre de 1930: un trabajo sobre la ascendencia morisca de los vaqueros de alzada y Fernando Conde López",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Asturias",
+   "seen_in": "Buscador de la Hemeroteca Digital de la BNE"
+  },
+  {
+   "what": "El Sol, 13 de abril de 1932, p. 2: reseña del trabajo de Juan Uría Ríu sobre los vaqueiros de alzada, con referencias del siglo XVIII",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Asturias",
+   "seen_in": "Página vista y leída solo en parte"
+  },
+  {
+   "what": "La Voz, 24 de septiembre de 1930, p. 7: un artículo sobre los vaqueiros en la revista de montaña de Peñalara",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Asturias",
+   "seen_in": "Página vista, letra borrosa"
+  },
+  {
+   "what": "V. de la Fuente, Historia eclesiástica de España, 1874, tomo V, p. 218: la verja que separaba a los vaqueros en la iglesia",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Asturias",
+   "seen_in": "Revista de archivos, bibliotecas y museos, 1915, p. 121, nota"
+  }
+ ],
+ "readings": [
+  {
+   "source": "re79",
+   "images_read": "pp. 212 a 222",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rl91",
+   "images_read": "el pasaje de la p. 78",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "im93",
+   "images_read": "la noticia, con líneas borrosas",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "ld94",
+   "images_read": "el pasaje de la p. 4",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "pa95",
+   "images_read": "el final del artículo",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rc97",
+   "images_read": "la p. 120",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "as09",
+   "images_read": "el artículo entero",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "as10",
+   "images_read": "el artículo, salvo unas líneas de arriba de la segunda columna",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rm15",
+   "images_read": "el pasaje de la p. 4",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "dg15",
+   "images_read": "el pasaje de la p. 12",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "ra15",
+   "images_read": "pp. 117 a 124 del artículo, a la vista",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "me16",
+   "images_read": "la crónica, p. 59",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "ba16",
+   "images_read": "la reseña entera",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "bo16",
+   "images_read": "la p. 77",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "mi16",
+   "images_read": "el soneto entero",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "es16",
+   "images_read": "pp. 8 y 9",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "am17",
+   "images_read": "el pasaje",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "ep25",
+   "images_read": "la noticia de Luarca",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "hm28",
+   "images_read": "el artículo entero",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "im28",
+   "images_read": "la noticia de la sesión",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "on29",
+   "images_read": "el programa de Radio Catalana, p. 9",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "vo32",
+   "images_read": "la lista de grupos",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "hm35",
+   "images_read": "la respuesta de Escosura",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}
