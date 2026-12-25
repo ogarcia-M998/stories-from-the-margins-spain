@@ -1,0 +1,1697 @@
+{
+ "schema": 3,
+ "batch": "vaqueiros-navia-03",
+ "study": "vaqueiros",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vaqueiros-navia-03/report.md"
+ ],
+ "sources": {
+  "r85": {
+   "id": "F-c27524f7b10b",
+   "shelfmark": "AGS, RGS, 1485-02, 127",
+   "type": "case_file",
+   "method": "image"
+  },
+  "ov": {
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1563,12",
+   "type": "case_file",
+   "date": "1586-10-13",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5335264",
+   "method": "image"
+  },
+  "br": {
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1573,61",
+   "type": "case_file",
+   "date": "1587-02-11",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5395627",
+   "method": "image"
+  },
+  "pl": {
+   "shelfmark": "ARCHV, Pleitos Civiles, Fernando Alonso (F), caja 794,3",
+   "type": "case_file",
+   "date": "1584..1590",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/205419",
+   "method": "catalogue"
+  }
+ },
+ "persons": {
+  "dom": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de las brañas de Busantiane, en Navia, y de Valongo, en Cangas. En 1565 prestó doce ducados a unos labradores de Caborno a cambio de grano cada año. En 1584 perdió Busantiane ante un acreedor rico, y dijo que había firmado la venta en la cárcel. Murió mientras seguía el otro pleito, no más tarde de 1590.",
+   "name": "Domingo Pérez Reduello",
+   "spellings": [
+    "Domingo Reduello",
+    "Domingo Rreduello",
+    "Domingo Rreduelo",
+    "Domingo Reduelo",
+    "Domingo Redollo"
+   ]
+  },
+  "mf": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Mujer del vaquero Domingo Reduello en 1565. Con él compró una renta de grano a unos labradores de Caborno.",
+   "name": "María Fernández"
+  },
+  "muj": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Mujer de Domingo Reduello en 1584. La echaron de su casa de la braña de Busantiane para dar posesión al comprador. El documento no dice su nombre.",
+   "descriptor": "Mujer de Domingo Reduello, echada de su casa de Busantiane en 1584"
+  },
+  "rod": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero. Pidió la copia de la escritura de Domingo Reduelo y en 1583 puso precio al grano que se le debía. El documento no dice si eran parientes.",
+   "name": "Rodrigo Reduelo",
+   "spellings": [
+    "Rodrigo Rreduelo"
+   ]
+  },
+  "juan": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Testigo en 1584 de la venta de la braña de Busantiane.",
+   "name": "Juan de Reduello",
+   "spellings": [
+    "Juan Reduelo"
+   ]
+  },
+  "fr": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de la braña de Busantiane, testigo en 1565 del préstamo de Domingo Reduello. El apellido se lee con duda.",
+   "name": "Fernando Riego",
+   "spellings": [
+    "Fernando Rriego"
+   ]
+  },
+  "gar": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de Naraval, en Tineo, testigo en 1565 del préstamo de Domingo Reduello. Nombre y apellido se leen con duda.",
+   "name": "Alonso Garzón",
+   "spellings": [
+    "Alonso Garçón"
+   ]
+  },
+  "gut": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de Cangas. Compró en 1584 la braña de Busantiane al vaquero Domingo Reduello, que le debía dinero. Domingo lo llama persona poderosa.",
+   "name": "Gutierre de Miranda"
+  },
+  "isa": {
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Mujer de Gutierre de Miranda. Compró con él la braña de Busantiane en 1584.",
+   "name": "Isabel",
+   "spellings": [
+    "doña Ysabel"
+   ]
+  },
+  "dal": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de Luarca. Denunció en 1584 que le habían quitado sus cabras y ovejas en Caborno para pagar una renta de grano al vaquero Domingo Reduello.",
+   "name": "Diego Álvarez Abella",
+   "spellings": [
+    "Diego Álvarez de Cavorno",
+    "Diego Álvarez el Rubio"
+   ]
+  },
+  "dav": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Había vendido la braña de Busantiane al vaquero Domingo Reduello. En 1584 fue testigo de cómo se la entregaban a otro.",
+   "name": "Diego Álvarez Avello"
+  },
+  "lop": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Alcalde de Navia. En 1583 mandó vender el rebaño de Diego Álvarez Abella para pagar a un vaquero. Acusado por ello, fue absuelto en Oviedo.",
+   "name": "Diego López de Andes"
+  },
+  "ms": {
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Mujer de Pedro Peláez, de Caborno. En 1565 vendió con él una renta de grano al vaquero Domingo Reduello.",
+   "name": "María Sánchez"
+  },
+  "pp": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vivía en Caborno. En 1565 vendió con su mujer una renta de grano al vaquero Domingo Reduello.",
+   "name": "Pedro Peláez de Cavorno"
+  },
+  "mm": {
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Madre de Diego Álvarez Abella. Ya había muerto en 1574, cuando reclamaron contra sus bienes la renta de grano.",
+   "name": "María Méndez"
+  },
+  "jsu": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Teniente de alcalde mayor de Navia. El 8 de noviembre de 1584 puso a Gutierre de Miranda en la casa de Domingo Reduello.",
+   "name": "Juan Suárez de Navia"
+  },
+  "fue": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Teniente de alcalde mayor de Navia. En 1586 confirmó la entrega de la braña de Busantiane.",
+   "name": "Melchor Fuertes"
+  },
+  "mal": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Teniente en Oviedo. En enero de 1584 absolvió al alcalde de Navia que había vendido el rebaño.",
+   "name": "Melchor Maldonado"
+  },
+  "por": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Firmó por Domingo Reduello la venta de la braña de Busantiane en 1584.",
+   "name": "Alonso Menéndez de Porley"
+  },
+  "bel": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de Caborno. Testigo del embargo del rebaño en 1582 y de la entrega de la braña en 1584.",
+   "name": "Diego Bello"
+  },
+  "jrb": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "En 1583 salió fiador del vaquero Domingo Reduello. No sabía firmar.",
+   "name": "Juan Rodríguez de Boronas"
+  },
+  "arf": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Fiador del vaquero Domingo Reduello en 1583. Ese año pujó también por el rebaño embargado.",
+   "name": "Arias Fernández Navia"
+  }
+ },
+ "collectives": {
+  "hij": {
+   "description_es": "Hijos y herederos del vaquero Domingo Redollo, que siguieron su pleito",
+   "type": "family",
+   "sex": "mixed",
+   "place": "Navia (Asturias)",
+   "level": "main",
+   "source": "pl",
+   "page": "entrada del catálogo"
+  }
+ },
+ "events": {
+  "l85": {
+   "title_es": "La Corona manda impedir que quiten por la fuerza el ganado a los vaqueros de Asturias",
+   "type": "GRACE",
+   "date": "1485-02-08",
+   "place": "Sevilla",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "r85",
+   "page": "img. 1 y 2",
+   "description_es": "Los vaqueros dicen en el Consejo que viven con sus mujeres e hijos en los montes y brañas y que pagan la hierba a sus dueños. Muchas gentes les exigen novillos, vacas, terneras, carneros, quesos y manteca; si no los dan, los amenazan y se los quitan. Avisan de que tendrán que dejar de criar ganado. La carta manda al corregidor Luis Mexía y a las demás justicias que lo impidan y que persigan a los culpables como a ladrones. No nombra a ningún vaquero ni a ninguno de los que les quitaban el ganado.",
+   "places_affected": [
+    {
+     "place": "Principado de Asturias"
+    }
+   ],
+   "response": "granted",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "rob": {
+   "title_es": "Les quitan ganado, quesos y manteca a los vaqueros en los montes de Asturias",
+   "type": "VIOLENCE",
+   "date": "..1485-02-08",
+   "place": "Principado de Asturias",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "r85",
+   "page": "img. 1",
+   "description_es": "Lo cuentan los propios vaqueros en su petición. No dicen quiénes eran ni en qué montes ocurría.",
+   "speaker": "complainant",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "attack",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "date_kind": "unknown"
+  },
+  "cen": {
+   "title_es": "Un vaquero presta doce ducados en Caborno a cambio de grano cada año",
+   "type": "EVERYDAY",
+   "date": "1565",
+   "place": "Busantiane (Navia, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "ov",
+   "page": "img. 4 y 5",
+   "description_es": "Domingo Reduelo, vaquero de Busantiane, y su mujer María Fernández compran a Pedro Peláez y María Sánchez una emina de escanda al año, para siempre. La escanda es un trigo. Responden de ella la casa, dos tierras y el hórreo de los vendedores. Se escribe en la propia braña, y ninguno sabe firmar. La última cifra del año se lee con duda.",
+   "places_affected": [
+    {
+     "place": "Caborno (Navia, Asturias)"
+    }
+   ]
+  },
+  "emb": {
+   "title_es": "Venden el rebaño de un vecino de Luarca para pagar el grano que debía a un vaquero",
+   "type": "MEASURE",
+   "date": "1582-10-23..1583-12-24",
+   "place": "Caborno (Navia, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "ov",
+   "page": "img. 7 a 9",
+   "description_es": "Domingo Reduelo reclama cuatro años de renta. En Caborno embargan a Diego Álvarez 42 cabras y ovejas, delante de su mujer y sus hijos. El alcalde de Navia manda venderlas el 26 de abril de 1583, y se subastan el 24 de diciembre. Se puja a tres reales por cabeza. Era el final de una reclamación empezada en 1574.",
+   "places_affected": [
+    {
+     "place": "Navia (Asturias)"
+    }
+   ],
+   "date_kind": "duration"
+  },
+  "plo": {
+   "title_es": "Diego Álvarez denuncia al alcalde de Navia y a un vaquero por quitarle el rebaño",
+   "type": "LAWSUIT",
+   "date": "1584-01-02",
+   "place": "Oviedo (Asturias)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "ov",
+   "page": "img. 2, 3 y 9",
+   "description_es": "Dice que Domingo Reduelo y otros, por mandato del alcalde, le quitaron sesenta y tantas cabras y ovejas en Caborno. El alcalde responde que era un embargo legal por una deuda. El 26 de enero de 1584 el teniente de Oviedo lo absuelve, carga las costas a Diego y devuelve el caso a Navia. Diego estuvo preso y salió con fianza.",
+   "places_affected": [
+    {
+     "place": "Navia (Asturias)"
+    },
+    {
+     "place": "Caborno (Navia, Asturias)"
+    }
+   ]
+  },
+  "s1586": {
+   "title_es": "La Chancillería devuelve el rebaño, pero manda pagar al vaquero su renta en dinero",
+   "type": "LAWSUIT",
+   "date": "1586-09-16",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "ov",
+   "page": "img. 12 a 14",
+   "description_es": "La sentencia anula lo hecho en Navia y manda devolver a Diego Álvarez los animales y el dinero. También le manda pagar a Domingo Reduelo la renta desde que se fundó, en dinero y no en grano. Domingo recurrió la primera sentencia, y la segunda la confirmó. El 3 de octubre añaden que los animales vuelvan con sus crías. No consta si se cumplió.",
+   "places_affected": [
+    {
+     "place": "Navia (Asturias)"
+    },
+    {
+     "place": "Caborno (Navia, Asturias)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "mixed",
+     "mechanism": "recognise",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "ven": {
+   "title_es": "Domingo Reduello vende la braña de Busantiane al vecino de Cangas a quien debía dinero",
+   "type": "EVERYDAY",
+   "date": "1584-09-13",
+   "place": "Cangas del Narcea (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "br",
+   "page": "img. 2 y 3",
+   "description_es": "La vende con sus casas, prados y montes por 1.250 reales de plata. El comprador, Gutierre de Miranda, ya le tenía embargados los bienes por deudas de pan, vino, paños y dinero. Si la braña valía más, pagaría la diferencia que dijeran dos tasadores. Domingo guardaba un papel que le permitía recuperarla si devolvía el dinero. Después dijo que había firmado para salir de la cárcel.",
+   "places_affected": [
+    {
+     "place": "Busantiane (Navia, Asturias)"
+    }
+   ]
+  },
+  "pre": {
+   "title_es": "Domingo Reduello dice que lo metieron en la cárcel para que vendiera su braña",
+   "type": "PROSECUTION",
+   "date": "..1584-09-13",
+   "place": "Cangas del Narcea (Asturias)",
+   "place_role": "unknown",
+   "reality": "alleged",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "br",
+   "page": "img. 7",
+   "description_es": "Lo cuenta su abogado en Valladolid en 1586. Gutierre de Miranda, hombre poderoso en Cangas, lo habría hecho prender y tener preso fuera de su tierra, siendo viejo y sin deberle todo lo que pedía. Allí habría firmado la venta y reconocido la deuda. No consta la respuesta de Gutierre a este punto.",
+   "speaker": "litigant",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "date_kind": "unknown"
+  },
+  "pos": {
+   "title_es": "Sacan de su casa a la mujer de Domingo Reduello para entregar la braña al comprador",
+   "type": "MEASURE",
+   "date": "1584-11-08",
+   "place": "Busantiane (Navia, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "br",
+   "page": "img. 4",
+   "description_es": "El teniente de alcalde mayor lleva de la mano a Gutierre de Miranda hasta la casa y echa a la mujer de Domingo y a las demás personas. Gutierre se encierra dentro, y después toma tierra, piedra y hierba en señal de que ya es suya. Quien lo estorbe pagará 50.000 maravedís. Uno de los testigos es el hombre que había vendido la braña a Domingo.",
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "snav": {
+   "title_es": "El juez de Navia confirma la entrega de Busantiane y da unos días para recuperarla",
+   "type": "LAWSUIT",
+   "date": "1586-05-22",
+   "place": "Navia (Asturias)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "br",
+   "page": "img. 6",
+   "description_es": "Rechaza la oposición de Domingo Pérez Reduello. Si estorba al comprador pagará 10.000 maravedís y será castigado. Pero si en unos quince días devuelve los 1.250 reales y las costas, la braña vuelve a ser suya. El número de días se lee con duda. Domingo apela a Valladolid.",
+   "places_affected": [
+    {
+     "place": "Busantiane (Navia, Asturias)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "dispossess",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "sval": {
+   "title_es": "La Chancillería confirma la pérdida de la braña, pero manda tasarla",
+   "type": "LAWSUIT",
+   "date": "1586-10-03..1587-02-11",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "br",
+   "page": "img. 7 y 8",
+   "description_es": "La primera sentencia, del 3 de octubre de 1586, da la razón a Gutierre de Miranda. La segunda, de noviembre, la confirma, y añade que cada parte nombre un tasador: si la braña valía más, Gutierre pagará la diferencia. Domingo había pedido un año de plazo. La orden se despacha el 11 de febrero de 1587. No consta si se tasó ni si cobró algo.",
+   "places_affected": [
+    {
+     "place": "Busantiane (Navia, Asturias)"
+    }
+   ],
+   "date_kind": "duration",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "dispossess",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "C-d7b1f52c22ec",
+   "predicate": "takes_part_in",
+   "source": "r85",
+   "page": "img. 1",
+   "object": "l85",
+   "value": "petitioner",
+   "quote": "los vaqueros que guardan ganado en el dicho prinçipado nos enbiaron faser relaçión por su petiçión",
+   "speaker": "administration"
+  },
+  {
+   "subject": "C-d7b1f52c22ec",
+   "predicate": "takes_part_in",
+   "source": "r85",
+   "page": "img. 1 y 2",
+   "object": "l85",
+   "value": "beneficiary",
+   "quote": "los dichos vaqueros no sean de aquí adelante robados de las tales personas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "C-d7b1f52c22ec",
+   "predicate": "group",
+   "source": "r85",
+   "page": "img. 1",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1485-02-08",
+   "speaker": "administration"
+  },
+  {
+   "subject": "C-d7b1f52c22ec",
+   "predicate": "testimony",
+   "source": "r85",
+   "page": "img. 1",
+   "object": "l85",
+   "value": "Viven con sus mujeres e hijos en los montes y brañas, y pagan la hierba a sus dueños",
+   "quote": "fasen vida con sus mugeres e fijos en los montes e brañas e pagan las brañas e yervas",
+   "speaker": "complainant",
+   "modality": "alleged",
+   "date": "1485-02-08"
+  },
+  {
+   "subject": "C-d7b1f52c22ec",
+   "predicate": "testimony",
+   "source": "r85",
+   "page": "img. 1",
+   "object": "l85",
+   "value": "Les exigen novillos, vacas, terneras, carneros, quesos y manteca; si no los dan, los amenazan y se los quitan",
+   "quote": "demandándoles novillos vacas e terneras e carneros e quesos e manteca",
+   "speaker": "complainant",
+   "modality": "alleged",
+   "date": "1485-02-08"
+  },
+  {
+   "subject": "C-d7b1f52c22ec",
+   "predicate": "testimony",
+   "source": "r85",
+   "page": "img. 1",
+   "object": "l85",
+   "value": "Si esto sigue, tendrán que dejar de criar ganado",
+   "quote": "abrían de dexar de criar los dichos sus ganados",
+   "speaker": "complainant",
+   "modality": "alleged",
+   "date": "1485-02-08"
+  },
+  {
+   "subject": "l85",
+   "predicate": "threatens",
+   "source": "r85",
+   "page": "img. 2",
+   "value": "10.000 maravedís a quien no cumpla la carta",
+   "quote": "so pena de diez mill maravedís",
+   "date": "1485-02-08",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "10.000 maravedís"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l85",
+   "predicate": "follows",
+   "source": "r85",
+   "page": "img. 1",
+   "object": "E-dfb468d7470f",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "note": "La otra carta es del día anterior, para los mismos vaqueros, y trata de las amenazas contra sus personas."
+  },
+  {
+   "subject": "C-d7b1f52c22ec",
+   "predicate": "takes_part_in",
+   "source": "r85",
+   "page": "img. 1",
+   "object": "rob",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "dispossession",
+     "our_words": "les quitan ganado y comida por la fuerza"
+    },
+    {
+     "code": "threat",
+     "our_words": "amenazas y desafíos"
+    }
+   ],
+   "speaker": "complainant",
+   "modality": "alleged",
+   "quote": "amenazan e desafían e gelo toman por fuerça e contra su voluntad"
+  },
+  {
+   "subject": "l85",
+   "predicate": "responds_to",
+   "source": "r85",
+   "page": "img. 1",
+   "object": "rob",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dom",
+   "predicate": "group",
+   "source": "ov",
+   "page": "img. 4",
+   "value": "COM.VAQUEIRO",
+   "term": "baquero",
+   "stance": "affirms",
+   "date": "1565",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "dom",
+   "predicate": "group",
+   "source": "br",
+   "page": "img. 2",
+   "value": "COM.VAQUEIRO",
+   "term": "vaquero",
+   "stance": "affirms",
+   "date": "1584-09-13",
+   "speaker": "clerk",
+   "note": "El documento dice «vaquero», no «vaquero de alzada», y lo sitúa en dos brañas de concejos distintos."
+  },
+  {
+   "subject": "dom",
+   "predicate": "group",
+   "source": "pl",
+   "page": "entrada del catálogo",
+   "value": "COM.VAQUEIRO",
+   "term": "vaquero",
+   "stance": "affirms",
+   "date": "1584..1590",
+   "speaker": "cataloguer",
+   "date_kind": "within"
+  },
+  {
+   "subject": "rod",
+   "predicate": "group",
+   "source": "ov",
+   "page": "img. 5",
+   "value": "COM.VAQUEIRO",
+   "term": "baquero",
+   "stance": "affirms",
+   "date": "1565..1586",
+   "speaker": "clerk",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fr",
+   "predicate": "group",
+   "source": "ov",
+   "page": "img. 5",
+   "value": "COM.VAQUEIRO",
+   "term": "baquero",
+   "stance": "affirms",
+   "date": "1565",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "gar",
+   "predicate": "group",
+   "source": "ov",
+   "page": "img. 5",
+   "value": "COM.VAQUEIRO",
+   "term": "vaquero",
+   "stance": "affirms",
+   "date": "1565",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "dom",
+   "predicate": "occupation",
+   "source": "br",
+   "page": "img. 2",
+   "value": "Vaquero",
+   "term": "vaquero",
+   "date": "1584-09-13",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "rod",
+   "predicate": "occupation",
+   "source": "ov",
+   "page": "img. 5",
+   "value": "Vaquero",
+   "term": "baquero",
+   "date": "1565..1586",
+   "speaker": "clerk",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fr",
+   "predicate": "occupation",
+   "source": "ov",
+   "page": "img. 5",
+   "value": "Vaquero",
+   "term": "baquero",
+   "date": "1565",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "gar",
+   "predicate": "occupation",
+   "source": "ov",
+   "page": "img. 5",
+   "value": "Vaquero",
+   "term": "vaquero",
+   "date": "1565",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "dom",
+   "predicate": "resides_in",
+   "source": "ov",
+   "page": "img. 4",
+   "value": "Busantiane (Navia, Asturias)",
+   "date": "1565",
+   "quote": "baquero abitante en la aldea e braña de Busantiane jurisdiçión del conçejo de Navia",
+   "speaker": "clerk",
+   "note": "Este documento y el de 1587 ponen Busantiane en el concejo de Navia. En esta base figuraba en el de Valdés."
+  },
+  {
+   "subject": "dom",
+   "predicate": "was_in",
+   "source": "br",
+   "page": "img. 2",
+   "value": "Braña de Valongo (Cangas del Narcea, Asturias)",
+   "date": "1584-09-13",
+   "quote": "estante al presente en la braña de Valongo",
+   "speaker": "clerk",
+   "note": "El nombre de la braña se lee con duda."
+  },
+  {
+   "subject": "dom",
+   "predicate": "vecino_of",
+   "source": "br",
+   "page": "img. 2",
+   "value": "Cangas del Narcea (Asturias)",
+   "date": "1584..1587",
+   "date_kind": "duration",
+   "quote": "vaquero vezino del conçejo de Cangas",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "fr",
+   "predicate": "resides_in",
+   "source": "ov",
+   "page": "img. 5",
+   "value": "Busantiane (Navia, Asturias)",
+   "date": "1565",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "gar",
+   "predicate": "resides_in",
+   "source": "ov",
+   "page": "img. 5",
+   "value": "Naraval (Tineo, Asturias)",
+   "date": "1565",
+   "quote": "vaquero abitante en la feligresía de Naraval del conçejo de Tineo",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "dom",
+   "predicate": "spouse_of",
+   "source": "ov",
+   "page": "img. 4",
+   "object": "mf",
+   "date": "1565",
+   "quote": "a vuestra muger María Fernández",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "dom",
+   "predicate": "spouse_of",
+   "source": "br",
+   "page": "img. 4",
+   "object": "muj",
+   "date": "1584-11-08",
+   "quote": "echando della a la muger del dicho Domingo Rreduello",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "muj",
+   "predicate": "resides_in",
+   "source": "br",
+   "page": "img. 4",
+   "value": "Busantiane (Navia, Asturias)",
+   "date": "..1584-11-08",
+   "modality": "deduced",
+   "note": "Estaba en la casa cuando la echaron de ella."
+  },
+  {
+   "subject": "mf",
+   "predicate": "resides_in",
+   "source": "ov",
+   "page": "img. 4",
+   "value": "Busantiane (Navia, Asturias)",
+   "date": "1565",
+   "modality": "deduced",
+   "note": "El documento da la braña como casa de su marido."
+  },
+  {
+   "subject": "muj",
+   "predicate": "possibly_same",
+   "source": "br",
+   "page": "img. 4",
+   "object": "mf",
+   "probability": 65,
+   "speaker": "researcher",
+   "arguments": [
+    "Las dos son mujeres del mismo hombre, pero hay diecinueve años entre los dos documentos y el segundo no da el nombre."
+   ]
+  },
+  {
+   "subject": "dom",
+   "predicate": "possibly_same",
+   "source": "br",
+   "page": "img. 2",
+   "object": "P-c9abdd141b19",
+   "probability": 40,
+   "speaker": "researcher",
+   "arguments": [
+    "Mismo nombre, mismo oficio y casi el mismo apellido, en la misma comarca y con doce años de diferencia. El otro tiene su braña en «Rusio», de lectura dudosa, y no en Busantiane ni en Valongo."
+   ]
+  },
+  {
+   "subject": "dal",
+   "predicate": "possibly_same",
+   "source": "br",
+   "page": "img. 3 y 4",
+   "object": "dav",
+   "probability": 80,
+   "speaker": "researcher",
+   "arguments": [
+    "Mismo nombre y casi el mismo apellido. Los dos son vecinos de Luarca y están en Caborno en los mismos años. Ningún documento dice que sean uno solo."
+   ]
+  },
+  {
+   "subject": "dom",
+   "predicate": "signature",
+   "source": "ov",
+   "page": "img. 5",
+   "value": "No sabía firmar. Firmó por él Rodrigo, sobrino del escribano",
+   "codes": [
+    "literacy.cannot_write"
+   ],
+   "date": "1565",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "jrb",
+   "predicate": "signature",
+   "source": "ov",
+   "page": "img. 8",
+   "value": "No sabía firmar. Firmó por él Alonso Pérez de Navia",
+   "codes": [
+    "literacy.cannot_write"
+   ],
+   "date": "1583",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "jrb",
+   "predicate": "tied_to",
+   "source": "ov",
+   "page": "img. 8",
+   "object": "dom",
+   "tie_kind": "defence",
+   "value": "Sale fiador suyo",
+   "date": "1583"
+  },
+  {
+   "subject": "arf",
+   "predicate": "tied_to",
+   "source": "ov",
+   "page": "img. 8",
+   "object": "dom",
+   "tie_kind": "defence",
+   "value": "Sale fiador suyo",
+   "date": "1583"
+  },
+  {
+   "subject": "dom",
+   "predicate": "tied_to",
+   "source": "br",
+   "page": "img. 2",
+   "object": "gut",
+   "tie_kind": "credit",
+   "value": "Le debe pan, vino, paños y dinero",
+   "date": "1584-09-13",
+   "quote": "de pan e vino e paños e dineros",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "ms",
+   "predicate": "spouse_of",
+   "source": "ov",
+   "page": "img. 4",
+   "object": "pp",
+   "date": "1565",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "gut",
+   "predicate": "spouse_of",
+   "source": "br",
+   "page": "img. 2",
+   "object": "isa",
+   "date": "1584-09-13",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "mm",
+   "predicate": "mother_of",
+   "source": "ov",
+   "page": "img. 6",
+   "object": "dal",
+   "tie_kind": "birth",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "ms",
+   "predicate": "sibling_of",
+   "source": "ov",
+   "page": "img. 12",
+   "object": "dal",
+   "speaker": "litigant",
+   "speaker_id": "lop"
+  },
+  {
+   "subject": "dal",
+   "predicate": "vecino_of",
+   "source": "ov",
+   "page": "img. 2",
+   "value": "Luarca (Asturias)",
+   "date": "1584..1586",
+   "date_kind": "duration"
+  },
+  {
+   "subject": "dav",
+   "predicate": "vecino_of",
+   "source": "br",
+   "page": "img. 3",
+   "value": "Luarca (Asturias)",
+   "date": "1584-09-13"
+  },
+  {
+   "subject": "dav",
+   "predicate": "vecino_of",
+   "source": "br",
+   "page": "img. 4",
+   "value": "Caborno (Navia, Asturias)",
+   "date": "1584-11-08",
+   "note": "La escritura de septiembre lo hace vecino de Luarca, y el acta de noviembre, de Caborno."
+  },
+  {
+   "subject": "gut",
+   "predicate": "vecino_of",
+   "source": "br",
+   "page": "img. 2",
+   "value": "Cangas del Narcea (Asturias)",
+   "date": "1584..1587",
+   "date_kind": "duration"
+  },
+  {
+   "subject": "bel",
+   "predicate": "vecino_of",
+   "source": "br",
+   "page": "img. 4",
+   "value": "Caborno (Navia, Asturias)",
+   "date": "1584-11-08"
+  },
+  {
+   "subject": "pp",
+   "predicate": "resides_in",
+   "source": "ov",
+   "page": "img. 4",
+   "value": "Caborno (Navia, Asturias)",
+   "date": "1565"
+  },
+  {
+   "subject": "ms",
+   "predicate": "resides_in",
+   "source": "ov",
+   "page": "img. 4",
+   "value": "Caborno (Navia, Asturias)",
+   "date": "1565"
+  },
+  {
+   "subject": "lop",
+   "predicate": "occupation",
+   "source": "ov",
+   "page": "img. 2",
+   "value": "Alcalde de Navia",
+   "date": "1583..1584",
+   "term": "alcalde",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jsu",
+   "predicate": "occupation",
+   "source": "br",
+   "page": "img. 2",
+   "value": "Teniente de alcalde mayor de Navia",
+   "date": "1584-11-08",
+   "term_unconfirmed": "teniente de alcalde mayor"
+  },
+  {
+   "subject": "fue",
+   "predicate": "occupation",
+   "source": "br",
+   "page": "img. 2",
+   "value": "Teniente de alcalde mayor de Navia",
+   "date": "1586-05-22",
+   "term_unconfirmed": "teniente de alcalde mayor"
+  },
+  {
+   "subject": "mal",
+   "predicate": "occupation",
+   "source": "ov",
+   "page": "img. 2",
+   "value": "Teniente en Oviedo",
+   "date": "1584-01",
+   "term_unconfirmed": "teniente"
+  },
+  {
+   "subject": "juan",
+   "predicate": "was_in",
+   "source": "br",
+   "page": "img. 3",
+   "value": "Cangas del Narcea (Asturias)",
+   "date": "1584-09-13",
+   "modality": "deduced"
+  },
+  {
+   "subject": "por",
+   "predicate": "was_in",
+   "source": "br",
+   "page": "img. 3",
+   "value": "Cangas del Narcea (Asturias)",
+   "date": "1584-09-13",
+   "modality": "deduced"
+  },
+  {
+   "subject": "lop",
+   "predicate": "was_in",
+   "source": "ov",
+   "page": "img. 8",
+   "value": "Navia (Asturias)",
+   "date": "1583-04-26"
+  },
+  {
+   "subject": "jsu",
+   "predicate": "was_in",
+   "source": "br",
+   "page": "img. 2 y 4",
+   "value": "Busantiane (Navia, Asturias)",
+   "date": "1584-11-08"
+  },
+  {
+   "subject": "fue",
+   "predicate": "was_in",
+   "source": "br",
+   "page": "img. 6",
+   "value": "Navia (Asturias)",
+   "date": "1586-05-22"
+  },
+  {
+   "subject": "mal",
+   "predicate": "was_in",
+   "source": "ov",
+   "page": "img. 2",
+   "value": "Oviedo (Asturias)",
+   "date": "1584-01"
+  },
+  {
+   "subject": "dom",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 4",
+   "object": "cen",
+   "value": "signatory"
+  },
+  {
+   "subject": "mf",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 4",
+   "object": "cen",
+   "value": "signatory"
+  },
+  {
+   "subject": "ms",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 4",
+   "object": "cen",
+   "value": "signatory"
+  },
+  {
+   "subject": "pp",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 4",
+   "object": "cen",
+   "value": "signatory"
+  },
+  {
+   "subject": "fr",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 5",
+   "object": "cen",
+   "value": "witness"
+  },
+  {
+   "subject": "gar",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 5",
+   "object": "cen",
+   "value": "witness"
+  },
+  {
+   "subject": "dom",
+   "predicate": "property",
+   "source": "ov",
+   "page": "img. 4",
+   "value": "Compra una renta de una emina de escanda al año sobre bienes de Caborno",
+   "date": "1565",
+   "quote": "doze ducados de oro",
+   "speaker": "clerk",
+   "money": [
+    {
+     "kind": "annuity_capital",
+     "amount": "12 ducado",
+     "system": "CAS",
+     "direction": "out",
+     "asset": "annuities",
+     "counterpart": "ms"
+    }
+   ]
+  },
+  {
+   "subject": "dom",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 7",
+   "object": "emb",
+   "value": "petitioner"
+  },
+  {
+   "subject": "dal",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 7",
+   "object": "emb",
+   "value": "affected"
+  },
+  {
+   "subject": "lop",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 8",
+   "object": "emb",
+   "value": "author"
+  },
+  {
+   "subject": "bel",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 7",
+   "object": "emb",
+   "value": "witness"
+  },
+  {
+   "subject": "rod",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 8 y 9",
+   "object": "emb",
+   "value": "mentioned"
+  },
+  {
+   "subject": "arf",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 8 y 9",
+   "object": "emb",
+   "value": "mentioned"
+  },
+  {
+   "subject": "rod",
+   "predicate": "testimony",
+   "source": "ov",
+   "page": "img. 9",
+   "object": "emb",
+   "value": "Pone precio a las cuatro eminas de escanda: 64 reales, 16 por cada una",
+   "date": "1583-12-24",
+   "speaker": "self"
+  },
+  {
+   "subject": "emb",
+   "predicate": "follows",
+   "source": "ov",
+   "page": "img. 7",
+   "object": "cen"
+  },
+  {
+   "subject": "dal",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 2",
+   "object": "plo",
+   "value": "complainant"
+  },
+  {
+   "subject": "lop",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 2",
+   "object": "plo",
+   "value": "accused",
+   "outcomes": [
+    {
+     "code": "acquitted"
+    }
+   ]
+  },
+  {
+   "subject": "mal",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 9",
+   "object": "plo",
+   "value": "judge"
+  },
+  {
+   "subject": "dom",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 2",
+   "object": "plo",
+   "value": "accused",
+   "speaker": "complainant",
+   "speaker_id": "dal",
+   "modality": "alleged",
+   "quote": "Domingo Rreduelo baquero por su mandado"
+  },
+  {
+   "subject": "dal",
+   "predicate": "testimony",
+   "source": "ov",
+   "page": "img. 2",
+   "object": "plo",
+   "value": "Le quitaron más de sesenta cabras y ovejas en Caborno, las encerraron en Navia y las vendieron",
+   "quote": "sesenta e tantas cabeças de cabras e obejas",
+   "date": "1584-01-02",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "plo",
+   "predicate": "follows",
+   "source": "ov",
+   "page": "img. 2",
+   "object": "emb"
+  },
+  {
+   "subject": "dom",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 12",
+   "object": "s1586",
+   "value": "defendant",
+   "quote": "Domingo rreduelo baquero"
+  },
+  {
+   "subject": "lop",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 12",
+   "object": "s1586",
+   "value": "defendant"
+  },
+  {
+   "subject": "dal",
+   "predicate": "takes_part_in",
+   "source": "ov",
+   "page": "img. 12",
+   "object": "s1586",
+   "value": "claimant"
+  },
+  {
+   "subject": "s1586",
+   "predicate": "follows",
+   "source": "ov",
+   "page": "img. 12",
+   "object": "plo"
+  },
+  {
+   "subject": "dom",
+   "predicate": "death",
+   "source": "pl",
+   "page": "entrada del catálogo",
+   "date": "1584..1590",
+   "date_kind": "within",
+   "value": "Murió antes de que acabara el pleito",
+   "quote": "A la muerte de Domingo, continuan el pleito sus hijos",
+   "speaker": "cataloguer",
+   "note": "La sentencia de septiembre de 1586 todavía lo da como parte."
+  },
+  {
+   "subject": "dom",
+   "predicate": "tied_to",
+   "source": "pl",
+   "page": "entrada del catálogo",
+   "object": "hij",
+   "tie_kind": "kin",
+   "value": "Son sus hijos y herederos",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "hij",
+   "predicate": "takes_part_in",
+   "source": "pl",
+   "page": "entrada del catálogo",
+   "object": "plo",
+   "value": "defendant",
+   "speaker": "cataloguer",
+   "quote": "continuan el pleito sus hijos"
+  },
+  {
+   "subject": "dom",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 2",
+   "object": "ven",
+   "value": "signatory"
+  },
+  {
+   "subject": "gut",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 2",
+   "object": "ven",
+   "value": "signatory"
+  },
+  {
+   "subject": "isa",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 2",
+   "object": "ven",
+   "value": "signatory"
+  },
+  {
+   "subject": "juan",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 3",
+   "object": "ven",
+   "value": "witness"
+  },
+  {
+   "subject": "por",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 3",
+   "object": "ven",
+   "value": "witness"
+  },
+  {
+   "subject": "dav",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 3",
+   "object": "ven",
+   "value": "mentioned"
+  },
+  {
+   "subject": "dom",
+   "predicate": "property",
+   "source": "br",
+   "page": "img. 3",
+   "value": "Vende la braña de Busantiane, con casas, prados y montes",
+   "date": "1584-09-13",
+   "quote": "casas e prados e montes exidos e términos",
+   "speaker": "clerk",
+   "money": [
+    {
+     "kind": "price",
+     "amount": "1250 real",
+     "system": "CAS.PLATA",
+     "direction": "in",
+     "asset": "land",
+     "counterpart": "gut"
+    }
+   ]
+  },
+  {
+   "subject": "dom",
+   "predicate": "property",
+   "source": "br",
+   "page": "img. 3",
+   "value": "Había comprado la braña de Busantiane a Diego Álvarez Avello, vecino de Luarca",
+   "date": "..1584-09-13",
+   "object": "dav",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "dom",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 7",
+   "object": "pre",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "confinement",
+     "our_words": "preso en la cárcel, fuera de su tierra"
+    }
+   ],
+   "speaker": "self",
+   "modality": "alleged",
+   "quote": "le tuviera ansí preso e afligido en la cárçel e fuera de su tierra"
+  },
+  {
+   "subject": "gut",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 7",
+   "object": "pre",
+   "value": "author",
+   "speaker": "litigant",
+   "speaker_id": "dom",
+   "modality": "alleged",
+   "quote": "como persona poderosa en aquella tierra del conçejo de Cangas"
+  },
+  {
+   "subject": "dom",
+   "predicate": "testimony",
+   "source": "br",
+   "page": "img. 7",
+   "object": "ven",
+   "value": "Por salir de la cárcel habría confesado y firmado mucho más",
+   "quote": "que por verse fuera de la dicha cárçel confesara e hiçiera mucho más",
+   "date": "1586",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "dom",
+   "predicate": "other",
+   "source": "br",
+   "page": "img. 7",
+   "value": "Era muy viejo y muy pobre",
+   "quote": "honbre muy viejo e muy pobre",
+   "date": "1586",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "muj",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 4",
+   "object": "pos",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "expulsion",
+     "our_words": "echada de su casa"
+    }
+   ],
+   "quote": "echando della a la muger del dicho Domingo Rreduello e a las más personas que dentro",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "dom",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 4",
+   "object": "pos",
+   "value": "affected"
+  },
+  {
+   "subject": "gut",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 4",
+   "object": "pos",
+   "value": "beneficiary"
+  },
+  {
+   "subject": "jsu",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 4",
+   "object": "pos",
+   "value": "enforcer"
+  },
+  {
+   "subject": "dav",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 4",
+   "object": "pos",
+   "value": "witness"
+  },
+  {
+   "subject": "bel",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 4",
+   "object": "pos",
+   "value": "witness"
+  },
+  {
+   "subject": "pos",
+   "predicate": "follows",
+   "source": "br",
+   "page": "img. 2",
+   "object": "ven"
+  },
+  {
+   "subject": "dom",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 6",
+   "object": "snav",
+   "value": "defendant",
+   "quote": "sin enbargo de la opusiçión e provança hecha por el dicho Domingo Pérez Rreduello"
+  },
+  {
+   "subject": "gut",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 6",
+   "object": "snav",
+   "value": "claimant"
+  },
+  {
+   "subject": "fue",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 6",
+   "object": "snav",
+   "value": "judge"
+  },
+  {
+   "subject": "snav",
+   "predicate": "follows",
+   "source": "br",
+   "page": "img. 6",
+   "object": "pos"
+  },
+  {
+   "subject": "dom",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 7 y 8",
+   "object": "sval",
+   "value": "defendant"
+  },
+  {
+   "subject": "gut",
+   "predicate": "takes_part_in",
+   "source": "br",
+   "page": "img. 7 y 8",
+   "object": "sval",
+   "value": "claimant"
+  },
+  {
+   "subject": "sval",
+   "predicate": "follows",
+   "source": "br",
+   "page": "img. 7",
+   "object": "snav"
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "ARCHV, Sala de Hijosdalgo, caja 1293,6 (1780-1785): hidalguía de Domingo, Pedro y José Gayo, los dos primeros de la braña de la Candanosa. No dice que fueran vaqueiros.",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Valdés (Asturias)",
+   "seen_in": "Catálogo de PARES, 478543"
+  },
+  {
+   "what": "Condes de Revilla Gigedo, C.135, D.17 (1663): Pedro Garrido, de La Braña de Llanos, y Juan de Arnizo, de La Braña de Valongo, por una casa en Navia.",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Navia (Asturias)",
+   "seen_in": "Catálogo de PARES, 13501588"
+  },
+  {
+   "what": "AHN, Consejos, 27654, Exp.17 (1801): Juan Gancedo, vecino de la Braña de Busmente, pide plazo para pagar.",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Principado de Asturias",
+   "seen_in": "Catálogo de PARES, 5920425"
+  },
+  {
+   "what": "ARCHV, Salas de lo Criminal, caja 1038,5 (1826): muerte de Pablo Riesgo, vecino de La Braña, en Valdés.",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Valdés (Asturias)",
+   "seen_in": "Catálogo de PARES, 7316334"
+  },
+  {
+   "what": "ARCHV, Registro de Ejecutorias, caja 1508,47 (1584): Lope de Miranda y Diego García de Tineo por las brañas de Hordiel y el Acebadal. Tiene 8 imágenes.",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Principado de Asturias",
+   "seen_in": "Catálogo de PARES, 5204524"
+  },
+  {
+   "what": "ARCHV, Registro de Ejecutorias, caja 1730,76 (1592): La Braña. Tiene 10 imágenes.",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Principado de Asturias",
+   "seen_in": "Catálogo de PARES, 5871294"
+  },
+  {
+   "what": "AGA, 33,F,00234,02,015: fotografía «Pueblo de vaqueiros, en Asturias».",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Principado de Asturias",
+   "seen_in": "Catálogo de PARES, 3490298"
+  },
+  {
+   "what": "ARCHV, Pleitos Civiles, Fernando Alonso (F), caja 794,3 (1584-1590): el pleito original del rebaño. Sin imágenes; puede nombrar a los hijos de Domingo Reduello.",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Navia (Asturias)",
+   "seen_in": "Catálogo de PARES, 205419"
+  }
+ ],
+ "readings": [
+  {
+   "source": "r85",
+   "images_read": "1 y 2, enteras",
+   "images_not_read": "ninguna",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "ov",
+   "images_read": "1 a 14, por su contenido; copiados los pasajes de personas, lugares, sumas y motivos",
+   "images_not_read": "ninguna imagen; quedan palabras sueltas y fórmulas sin copiar",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "br",
+   "images_read": "1 a 8, por su contenido; copiados los pasajes de personas, lugares, sumas y motivos",
+   "images_not_read": "ninguna imagen; quedan palabras sueltas y fórmulas sin copiar",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "pl",
+   "images_read": "la entrada del catálogo",
+   "images_not_read": "el documento, sin imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}
