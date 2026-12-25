@@ -1,0 +1,3215 @@
+{
+ "schema": 3,
+ "batch": "redes-parentesco-01",
+ "study": "quinquis",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "redes-parentesco-01/report.md"
+ ],
+ "sources": {
+  "s001": {
+   "id": "F-15a5392cb8e5",
+   "shelfmark": "Gaceta de Madrid, 1860/054",
+   "type": "gazette",
+   "date": "1860-02-23",
+   "method": "ocr"
+  },
+  "s002": {
+   "id": "F-ae8cb61e4ee1",
+   "shelfmark": "Gaceta de Madrid, 1854/661",
+   "type": "gazette",
+   "date": "1854-10-24",
+   "method": "ocr"
+  },
+  "s003": {
+   "id": "F-277bf25e2d7f",
+   "shelfmark": "Gaceta de Madrid, 1877/134",
+   "type": "gazette",
+   "date": "1877-05-14",
+   "method": "image"
+  },
+  "s004": {
+   "id": "F-afafd0f107b9",
+   "shelfmark": "ARCHV, SALAS,CAJA 1313,9",
+   "type": "case_file",
+   "date": "1792",
+   "method": "catalogue"
+  },
+  "s005": {
+   "id": "F-d16a2744e89b",
+   "shelfmark": "Gaceta de Madrid, 1874/341",
+   "type": "gazette",
+   "date": "1874-12-07",
+   "method": "ocr"
+  },
+  "s006": {
+   "id": "F-5c7d6feae3ef",
+   "shelfmark": "Gaceta de Madrid, 1876/271",
+   "type": "gazette",
+   "date": "1876-09-27",
+   "method": "ocr"
+  },
+  "s007": {
+   "id": "F-46e0c80828ee",
+   "shelfmark": "Gaceta de Madrid, 1875/254",
+   "type": "gazette",
+   "date": "1875-09-11",
+   "method": "ocr"
+  },
+  "s008": {
+   "id": "F-e6106553f12e",
+   "shelfmark": "AGN, TRIBUNALES REALES (registro interno 02529562)",
+   "type": "case_file",
+   "date": "1807",
+   "method": "catalogue"
+  },
+  "s009": {
+   "id": "F-beb2ec7cd792",
+   "shelfmark": "Gaceta de Madrid, 1900/356",
+   "type": "gazette",
+   "date": "1900-12-22",
+   "method": "ocr"
+  },
+  "s010": {
+   "id": "F-6974decdf6e1",
+   "shelfmark": "Gaceta de Madrid, 1900/324",
+   "type": "gazette",
+   "date": "1900-11-20",
+   "method": "ocr"
+  },
+  "s011": {
+   "id": "F-852fdfad7646",
+   "shelfmark": "Gaceta de Madrid, 1906/028",
+   "type": "gazette",
+   "date": "1906-01-28",
+   "method": "ocr"
+  },
+  "s012": {
+   "id": "F-e18d59928429",
+   "shelfmark": "Gaceta de Madrid, 1897/245",
+   "type": "gazette",
+   "date": "1897-09-02",
+   "method": "ocr"
+  },
+  "s013": {
+   "id": "F-f8b2607c0f43",
+   "shelfmark": "Gaceta de Madrid, 1893/077",
+   "type": "gazette",
+   "date": "1893-03-18",
+   "method": "ocr"
+  },
+  "s014": {
+   "id": "F-9fd145ef8ed1",
+   "shelfmark": "Gaceta de Madrid, 1873/168",
+   "type": "gazette",
+   "date": "1873-06-17",
+   "method": "ocr"
+  },
+  "s015": {
+   "id": "F-a4aa1a45cad5",
+   "shelfmark": "Gaceta de Madrid, 1876/013",
+   "type": "gazette",
+   "date": "1876-01-13",
+   "method": "ocr"
+  },
+  "s016": {
+   "id": "F-8eb07b721f36",
+   "shelfmark": "Gaceta de Madrid, 1901/113",
+   "type": "gazette",
+   "date": "1901-04-23",
+   "method": "ocr"
+  },
+  "s017": {
+   "id": "F-6dfdda73ebb2",
+   "shelfmark": "Gaceta de Madrid, 1887/017",
+   "type": "gazette",
+   "date": "1887-01-17",
+   "method": "ocr"
+  },
+  "s018": {
+   "id": "F-4942746d29b2",
+   "shelfmark": "AHN, Inquisición, 3733, Exp.258",
+   "type": "case_file",
+   "date": "1720..1721",
+   "pares_id": "3703780",
+   "method": "image"
+  },
+  "s019": {
+   "id": "F-5382131a8997",
+   "shelfmark": "Gaceta de Madrid, 1907/111",
+   "type": "gazette",
+   "date": "1907-04-21",
+   "method": "ocr"
+  },
+  "s020": {
+   "id": "F-2dc0bfe43e65",
+   "shelfmark": "Gaceta de Madrid, 1891/352",
+   "type": "gazette",
+   "date": "1891-12-18",
+   "method": "ocr"
+  },
+  "s021": {
+   "id": "F-093aad4b2093",
+   "shelfmark": "Gaceta de Madrid, 1892/160",
+   "type": "gazette",
+   "date": "1892-06-08",
+   "method": "image"
+  },
+  "s022": {
+   "id": "F-c2500c32b15f",
+   "shelfmark": "Gaceta de Madrid, 1892/057",
+   "type": "gazette",
+   "date": "1892-02-26",
+   "method": "image"
+  },
+  "s023": {
+   "id": "F-ecc686e0fec1",
+   "shelfmark": "Gaceta de Madrid, 1876/126",
+   "type": "gazette",
+   "date": "1876-05-05",
+   "method": "ocr"
+  },
+  "s024": {
+   "id": "F-5f9d503b8c12",
+   "shelfmark": "Gaceta de Madrid, 1904/120",
+   "type": "gazette",
+   "date": "1904-04-29",
+   "method": "ocr"
+  },
+  "s025": {
+   "id": "F-578686abc041",
+   "shelfmark": "Gaceta de Madrid, 1878/043",
+   "type": "gazette",
+   "date": "1878-02-12",
+   "method": "ocr"
+  },
+  "s026": {
+   "id": "F-22b5e5a91e34",
+   "shelfmark": "Gaceta de Madrid, 1883/128",
+   "type": "gazette",
+   "date": "1883-05-08",
+   "method": "ocr"
+  },
+  "s027": {
+   "id": "F-b13bb49e18fb",
+   "shelfmark": "Gaceta de Madrid, 1870/300",
+   "type": "gazette",
+   "date": "1870-10-27",
+   "method": "ocr"
+  },
+  "s028": {
+   "id": "F-32a1b4d34328",
+   "shelfmark": "Gaceta de Madrid, 1903/078",
+   "type": "gazette",
+   "date": "1903-03-19",
+   "method": "ocr"
+  },
+  "s029": {
+   "id": "F-448d49b8b3c5",
+   "shelfmark": "Gaceta de Madrid, 1905/256",
+   "type": "gazette",
+   "date": "1905-09-13",
+   "method": "ocr"
+  },
+  "s030": {
+   "id": "F-dc3034e5d235",
+   "shelfmark": "Gaceta de Madrid, 1881/283",
+   "type": "gazette",
+   "date": "1881-10-10",
+   "method": "ocr"
+  },
+  "s031": {
+   "id": "F-d23955cf87a3",
+   "shelfmark": "Gaceta de Madrid, 1873/125",
+   "type": "gazette",
+   "date": "1873-05-05",
+   "method": "ocr"
+  },
+  "s032": {
+   "id": "F-b839f14f0154",
+   "shelfmark": "Gaceta de Madrid, 1908/290",
+   "type": "gazette",
+   "date": "1908-10-16",
+   "method": "ocr"
+  },
+  "s033": {
+   "id": "F-71aa39346760",
+   "shelfmark": "Gaceta de Madrid, 1876/038",
+   "type": "gazette",
+   "date": "1876-02-07",
+   "method": "ocr"
+  },
+  "s034": {
+   "id": "F-7c0aa04c1533",
+   "shelfmark": "Gaceta de Madrid, 1875/169",
+   "type": "gazette",
+   "date": "1875-06-18",
+   "method": "ocr"
+  },
+  "s035": {
+   "id": "F-6c60688bbf3f",
+   "shelfmark": "Gaceta de Madrid, 1875/178",
+   "type": "gazette",
+   "date": "1875-06-27",
+   "method": "ocr"
+  },
+  "s036": {
+   "id": "F-c69291001535",
+   "shelfmark": "Gaceta de Madrid, 1873/038",
+   "type": "gazette",
+   "date": "1873-02-07",
+   "method": "ocr"
+  },
+  "s037": {
+   "id": "F-f32f0cfe0222",
+   "shelfmark": "Gaceta de Madrid, 1887/292",
+   "type": "gazette",
+   "date": "1887-10-19",
+   "method": "ocr"
+  },
+  "s038": {
+   "id": "F-1b37f34b2640",
+   "shelfmark": "Gaceta de Madrid, 1887/119",
+   "type": "gazette",
+   "date": "1887-04-29",
+   "method": "ocr"
+  },
+  "s039": {
+   "id": "F-f9055d14a796",
+   "shelfmark": "ACA, Cancillería, reg. 3900 bis",
+   "type": "register",
+   "date": "1537..1540",
+   "pares_id": "2329467",
+   "method": "image"
+  },
+  "s040": {
+   "id": "F-0b4b752b65f9",
+   "shelfmark": "ACA, Cancillería, reg. 3669",
+   "type": "register",
+   "date": "1498..1501",
+   "method": "blind_rereading"
+  },
+  "s041": {
+   "id": "F-d0a592f4f682",
+   "shelfmark": "ACA, Cancillería, reg. 3974",
+   "type": "register",
+   "date": "1530-10-10..1536-02-17",
+   "pares_id": "2341197",
+   "method": "image"
+  },
+  "s042": {
+   "id": "F-b23da30fef28",
+   "shelfmark": "ACA, Cancillería, reg. 3594",
+   "type": "register",
+   "date": "1506-08-12",
+   "pares_id": "2494259",
+   "method": "image"
+  },
+  "s043": {
+   "id": "F-10a4c527bfed",
+   "shelfmark": "ACA, Cancillería, reg. 3649",
+   "type": "register",
+   "date": "1492-01-05..1492-06-05",
+   "pares_id": "2562436",
+   "method": "image"
+  },
+  "s044": {
+   "id": "F-b9020fea2fb4",
+   "shelfmark": "ACA, Cancillería, reg. 3644",
+   "type": "register",
+   "date": "1471..1489",
+   "pares_id": "2562431",
+   "method": "image"
+  },
+  "s045": {
+   "id": "F-dad46c53659b",
+   "shelfmark": "ACA, Cancillería, reg. 3526",
+   "type": "register",
+   "date": "1481..1488",
+   "pares_id": "2441857",
+   "method": "image"
+  },
+  "s046": {
+   "id": "F-a1262bb86977",
+   "shelfmark": "ACA, Cancillería, reg. 3548",
+   "type": "register",
+   "date": "1483-04-26",
+   "pares_id": "2452439",
+   "method": "image"
+  },
+  "s047": {
+   "id": "F-cc14acc3d9d9",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1907,8",
+   "type": "case_file",
+   "date": "1600-10-16",
+   "pares_id": "5716466",
+   "method": "catalogue"
+  },
+  "s048": {
+   "id": "F-18637c1dd010",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1015,1",
+   "type": "case_file",
+   "date": "1562-01-13",
+   "pares_id": "3740380",
+   "method": "image"
+  },
+  "s049": {
+   "id": "F-68cac87c2598",
+   "shelfmark": "AHN, Inquisición, 1710, Exp.7",
+   "type": "case_file",
+   "date": "1689..1692",
+   "pares_id": "3565775",
+   "method": "image"
+  },
+  "s050": {
+   "id": "F-211bf04b9859",
+   "shelfmark": "ACA, Cancillería, reg. 3600",
+   "type": "register",
+   "date": "1500-04-11",
+   "pares_id": "2562357",
+   "method": "image"
+  },
+  "s051": {
+   "id": "F-3cbf2b3423b8",
+   "shelfmark": "ACA, Cancillería, reg. 3835",
+   "type": "register",
+   "date": "1485-03-26",
+   "pares_id": "2581898",
+   "method": "image"
+  },
+  "s052": {
+   "id": "F-687e523d6d10",
+   "shelfmark": "AHN, Inquisición, 1711, Exp.9",
+   "type": "case_file",
+   "pares_id": "3567226",
+   "method": "image"
+  },
+  "s053": {
+   "id": "F-8c2b02f2fc16",
+   "shelfmark": "Archivo General de Navarra, F153/AT_004779",
+   "type": "catalogue",
+   "date": "1780..1781",
+   "method": "catalogue"
+  },
+  "s054": {
+   "id": "F-8d899e53a5da",
+   "shelfmark": "AHN, Inquisición, 1714, Exp.2",
+   "type": "case_file",
+   "pares_id": "3559143",
+   "method": "image"
+  },
+  "s055": {
+   "id": "F-91a8620e6287",
+   "shelfmark": "ACA, Cancillería, reg. 3606",
+   "type": "register",
+   "date": "1483..1494",
+   "pares_id": "2561768",
+   "method": "image"
+  },
+  "s056": {
+   "id": "F-e21b62e2ceeb",
+   "shelfmark": "AGI, FILIPINAS, 4, N.40",
+   "type": "case_file",
+   "date": "1655-10",
+   "pares_id": "419606",
+   "method": "image"
+  },
+  "s057": {
+   "id": "F-e9ad9bf8ff95",
+   "shelfmark": "AHN, Inquisición, 1709, Exp.4",
+   "title": "Resumen de la causa de Rafael Benito Tarongí, certificado en 1692",
+   "type": "case_file",
+   "date": "1692..1694",
+   "pares_id": "3565013",
+   "method": "image"
+  },
+  "s058": {
+   "id": "F-dd02f61ac04d",
+   "shelfmark": "AHN, Inquisición, 1715, Exp.5",
+   "title": "Proceso de Rafael Joaquín Valls, con su Discurso",
+   "type": "case_file",
+   "date": "1706..1723",
+   "pares_id": "3561408",
+   "method": "image"
+  },
+  "s059": {
+   "id": "F-f4e2e51c7463",
+   "shelfmark": "Gaceta de Madrid, 1886/342",
+   "type": "gazette",
+   "date": "1886-12-08",
+   "method": "ocr"
+  },
+  "s060": {
+   "id": "F-9d69ee713606",
+   "shelfmark": "AHN, Inquisición, 3733,Exp.133",
+   "type": "case_file",
+   "date": "1736..1745",
+   "method": "image"
+  },
+  "s061": {
+   "id": "F-63ed6ed7f88a",
+   "shelfmark": "AHN, Inquisición, 3733, Exp.166",
+   "type": "case_file",
+   "date": "1737..1739",
+   "pares_id": "3730085",
+   "method": "image"
+  },
+  "s062": {
+   "id": "F-608beb9bd55e",
+   "shelfmark": "Gaceta de Madrid, 1883/050",
+   "type": "gazette",
+   "date": "1883-02-19",
+   "method": "ocr"
+  },
+  "s063": {
+   "id": "F-b8c4b6a7d439",
+   "shelfmark": "Archivo de la Santa Caridad y Misericordia de Arahal, Leg. 17",
+   "type": "register",
+   "date": "1796..1833",
+   "method": "blind_rereading"
+  },
+  "s064": {
+   "id": "F-8f89f73fc084",
+   "shelfmark": "ARCHV, SALAS (CAJA no recogida)",
+   "type": "case_file",
+   "date": "1768..1770",
+   "method": "catalogue"
+  },
+  "s065": {
+   "id": "F-96f5a47c714f",
+   "shelfmark": "ARCHV, SALAS,CAJA 186,1",
+   "type": "case_file",
+   "date": "1804..1814",
+   "method": "catalogue"
+  },
+  "s066": {
+   "id": "F-377321e82a0f",
+   "shelfmark": "AGN, TRIBUNALES REALES (registro interno 02738111; 02818635)",
+   "type": "case_file",
+   "date": "1809..1816",
+   "method": "catalogue"
+  },
+  "s067": {
+   "id": "F-fde07e3deeff",
+   "shelfmark": "AGN, TRIBUNALES REALES (registro interno 02861022)",
+   "type": "case_file",
+   "date": "1772",
+   "method": "catalogue"
+  },
+  "s068": {
+   "id": "F-aa0e19d6ebfc",
+   "shelfmark": "Gaceta de Madrid, 1865/013",
+   "type": "gazette",
+   "date": "1865-01-13",
+   "method": "ocr"
+  },
+  "s069": {
+   "id": "F-97bd59b6908c",
+   "shelfmark": "Gaceta de Madrid, 1907/327",
+   "type": "gazette",
+   "date": "1907-11-23",
+   "method": "ocr"
+  },
+  "s070": {
+   "id": "F-de21dc470129",
+   "shelfmark": "Gaceta de Madrid, 1888/290",
+   "type": "gazette",
+   "date": "1888-10-16",
+   "method": "image"
+  },
+  "s071": {
+   "id": "F-696d0aff8a4b",
+   "shelfmark": "Gaceta de Madrid, 1905/001",
+   "type": "gazette",
+   "date": "1905-01-01",
+   "method": "ocr"
+  },
+  "s072": {
+   "id": "F-9c75d28e9ca8",
+   "shelfmark": "AGI, ESCRIBANIA, 133A, N.1",
+   "type": "case_file",
+   "date": "1579..1580",
+   "pares_id": "13364048",
+   "method": "blind_rereading"
+  },
+  "s073": {
+   "id": "F-d7bff67a22fd",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 3371,35",
+   "type": "case_file",
+   "date": "1773-11-16",
+   "method": "image"
+  },
+  "s074": {
+   "id": "F-489c566d8a64",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 3458,23",
+   "type": "case_file",
+   "date": "1780-11-18",
+   "method": "image"
+  },
+  "s075": {
+   "id": "F-8e425d1e9f4b",
+   "shelfmark": "Gaceta de Madrid, 1880/248",
+   "type": "gazette",
+   "date": "1880-09-04",
+   "method": "ocr"
+  },
+  "s076": {
+   "id": "F-0e4332296185",
+   "shelfmark": "Gaceta de Madrid, 1865/098",
+   "type": "gazette",
+   "date": "1865-04-08",
+   "method": "ocr"
+  },
+  "s077": {
+   "id": "F-823463e91f32",
+   "shelfmark": "Gaceta de Madrid, 1908/112",
+   "type": "gazette",
+   "date": "1908-04-21",
+   "method": "ocr"
+  },
+  "s078": {
+   "id": "F-3b18e484df4c",
+   "shelfmark": "Gaceta de Madrid, 1894/302",
+   "type": "gazette",
+   "date": "1894-10-29",
+   "method": "ocr"
+  },
+  "s079": {
+   "id": "F-bcb4ffd0e08e",
+   "shelfmark": "Gaceta de Madrid, 1894/293",
+   "type": "gazette",
+   "date": "1894-10-20",
+   "method": "ocr"
+  },
+  "s080": {
+   "id": "F-a64f19b1f2a4",
+   "shelfmark": "Gaceta de Madrid, 1901/027",
+   "type": "gazette",
+   "date": "1901-01-27",
+   "method": "ocr"
+  },
+  "s081": {
+   "id": "F-258a651ddc9f",
+   "shelfmark": "Gaceta de Madrid, 1895/013",
+   "type": "gazette",
+   "date": "1895-01-13",
+   "method": "ocr"
+  },
+  "s082": {
+   "id": "F-04283574864e",
+   "shelfmark": "Gaceta de Madrid, 1877/077",
+   "type": "gazette",
+   "date": "1877-03-18",
+   "method": "ocr"
+  },
+  "s083": {
+   "id": "F-cf8af8af7404",
+   "shelfmark": "Gaceta de Madrid, 1878/019",
+   "type": "gazette",
+   "date": "1878-01-19",
+   "method": "ocr"
+  },
+  "s084": {
+   "id": "F-d6498f46b8ab",
+   "shelfmark": "Gaceta de Madrid, 1888/212",
+   "type": "gazette",
+   "date": "1888-07-30",
+   "method": "ocr"
+  },
+  "s085": {
+   "id": "F-8c7fbe5602fb",
+   "shelfmark": "Gaceta de Madrid, 1886/348",
+   "type": "gazette",
+   "date": "1886-12-14",
+   "method": "ocr"
+  },
+  "s086": {
+   "id": "F-40a2f16de9fa",
+   "shelfmark": "Gaceta de Madrid, 1906/059",
+   "type": "gazette",
+   "date": "1906-02-28",
+   "method": "ocr"
+  },
+  "s087": {
+   "id": "F-4e2688646335",
+   "shelfmark": "Gaceta de Madrid, 1908/285",
+   "type": "gazette",
+   "date": "1908-10-11",
+   "method": "image"
+  },
+  "s088": {
+   "id": "F-e8daff3264ea",
+   "shelfmark": "Gaceta de Madrid, 1902/323",
+   "type": "gazette",
+   "date": "1902-11-19",
+   "method": "ocr"
+  },
+  "s089": {
+   "id": "F-9948ef228095",
+   "shelfmark": "Gaceta de Madrid, 1900/232",
+   "type": "gazette",
+   "date": "1900-08-20",
+   "method": "ocr"
+  },
+  "s090": {
+   "id": "F-05d34e9bcfe5",
+   "shelfmark": "Gaceta de Madrid, 1908/287",
+   "type": "gazette",
+   "date": "1908-10-13",
+   "method": "ocr"
+  },
+  "s091": {
+   "id": "F-3e2cee31b6ad",
+   "shelfmark": "Gaceta de Madrid, 1868/318",
+   "type": "gazette",
+   "date": "1868-11-13",
+   "method": "ocr"
+  },
+  "s092": {
+   "id": "F-2944fdd315c1",
+   "shelfmark": "Gaceta de Madrid, 1867/218",
+   "type": "gazette",
+   "date": "1867-08-06",
+   "method": "ocr"
+  },
+  "s093": {
+   "id": "F-6cccdc58b11e",
+   "shelfmark": "Gaceta de Madrid, 1877/233",
+   "type": "gazette",
+   "date": "1877-08-21",
+   "method": "ocr"
+  },
+  "s094": {
+   "id": "F-6dc8df44072a",
+   "shelfmark": "Gaceta de Madrid, 1893/024",
+   "type": "gazette",
+   "date": "1893-01-24",
+   "method": "ocr"
+  },
+  "s095": {
+   "id": "F-d495aa64f0eb",
+   "shelfmark": "Gaceta de Madrid, 1886/349",
+   "type": "gazette",
+   "date": "1886-12-15",
+   "method": "ocr"
+  },
+  "s096": {
+   "id": "F-09b484a4bb03",
+   "shelfmark": "BOP Guadalajara 132",
+   "type": "case_file",
+   "date": "1897-10-27",
+   "method": "ocr"
+  },
+  "s097": {
+   "id": "F-ee96673ca44a",
+   "shelfmark": "BOP Guadalajara 27",
+   "type": "case_file",
+   "date": "1910-03-04",
+   "method": "ocr"
+  },
+  "s098": {
+   "id": "F-8917a6c63e3e",
+   "shelfmark": "Gaceta de Madrid, 1879/054",
+   "type": "gazette",
+   "date": "1879-02-23",
+   "method": "ocr"
+  },
+  "s099": {
+   "id": "F-754062a94005",
+   "shelfmark": "Gaceta de Madrid, 1888/004",
+   "type": "gazette",
+   "date": "1888-01-04",
+   "method": "ocr"
+  },
+  "s100": {
+   "id": "F-efade18bec2a",
+   "shelfmark": "Gaceta de Madrid, 1877/221",
+   "type": "gazette",
+   "date": "1877-08-09",
+   "method": "ocr"
+  },
+  "s101": {
+   "id": "F-fdbbcf8ba365",
+   "shelfmark": "Gaceta de Madrid, 1900/013",
+   "type": "gazette",
+   "date": "1900-01-13",
+   "method": "ocr"
+  },
+  "s102": {
+   "id": "F-ad2fc45d8c87",
+   "shelfmark": "Gaceta de Madrid, 1900/239",
+   "type": "gazette",
+   "date": "1900-08-27",
+   "method": "ocr"
+  },
+  "s103": {
+   "id": "F-03299a42959e",
+   "shelfmark": "Gaceta de Madrid, 1875/021",
+   "type": "gazette",
+   "date": "1875-01-21",
+   "method": "ocr"
+  },
+  "s104": {
+   "id": "F-68d15b519df2",
+   "shelfmark": "Gaceta de Madrid, 1870/277",
+   "type": "gazette",
+   "date": "1870-10-04",
+   "method": "ocr"
+  },
+  "s105": {
+   "id": "F-6b38c9cf1044",
+   "shelfmark": "Gaceta de Madrid, 1886/246",
+   "type": "gazette",
+   "date": "1886-09-03",
+   "method": "ocr"
+  },
+  "s106": {
+   "id": "F-3fcd906589da",
+   "shelfmark": "Gaceta de Madrid, 1879/343",
+   "type": "gazette",
+   "date": "1879-12-09",
+   "method": "ocr"
+  },
+  "s107": {
+   "id": "F-38fe985e572e",
+   "shelfmark": "Gaceta de Madrid, 1877/211",
+   "type": "gazette",
+   "date": "1877-07-30",
+   "method": "ocr"
+  },
+  "s108": {
+   "id": "F-72c314ddcc02",
+   "shelfmark": "Gaceta de Madrid, 1905/345",
+   "type": "gazette",
+   "date": "1905-12-11",
+   "method": "ocr"
+  },
+  "s109": {
+   "id": "F-8dbe9d2f8994",
+   "shelfmark": "Gaceta de Madrid, 1882/191",
+   "type": "gazette",
+   "date": "1882-07-10",
+   "method": "ocr"
+  },
+  "s110": {
+   "id": "F-3832fc69f075",
+   "shelfmark": "Gaceta de Madrid, 1906/178",
+   "type": "gazette",
+   "date": "1906-06-27",
+   "method": "ocr"
+  },
+  "s111": {
+   "id": "F-2b7d257e1668",
+   "shelfmark": "Gaceta de Madrid, 1894/352",
+   "type": "gazette",
+   "date": "1894-12-18",
+   "method": "ocr"
+  },
+  "s112": {
+   "id": "F-c219e5913f11",
+   "shelfmark": "Gaceta de Madrid, 1903/145",
+   "type": "gazette",
+   "date": "1903-05-25",
+   "method": "ocr"
+  },
+  "s113": {
+   "id": "F-fef845fea251",
+   "shelfmark": "Gaceta de Madrid, 1883/078",
+   "type": "gazette",
+   "date": "1883-03-19",
+   "method": "ocr"
+  },
+  "s114": {
+   "id": "F-cc9412e54620",
+   "shelfmark": "Gaceta de Madrid, 1877/294",
+   "type": "gazette",
+   "date": "1877-10-21",
+   "method": "ocr"
+  },
+  "s115": {
+   "id": "F-479f5752b628",
+   "shelfmark": "Gaceta de Madrid, 1901/294",
+   "type": "gazette",
+   "date": "1901-10-21",
+   "method": "ocr"
+  },
+  "s116": {
+   "id": "F-0cf9c043e1f8",
+   "shelfmark": "Gaceta de Madrid, 1883/146",
+   "type": "gazette",
+   "date": "1883-05-26",
+   "method": "ocr"
+  },
+  "s117": {
+   "id": "F-6587ad1d4519",
+   "shelfmark": "Gaceta de Madrid, 1904/316",
+   "type": "gazette",
+   "date": "1904-11-11",
+   "method": "ocr"
+  },
+  "s118": {
+   "id": "F-1c04955de73b",
+   "shelfmark": "ADPalencia, partida_id 1065942, libro 11 f.69r",
+   "type": "parish_entry",
+   "date": "1884-10-07",
+   "method": "index"
+  },
+  "s119": {
+   "id": "F-2055e0e1a809",
+   "shelfmark": "ADPalencia, partida_id 508262, libro 9 f.389v",
+   "type": "parish_entry",
+   "date": "1886-07-11",
+   "method": "index"
+  },
+  "s120": {
+   "id": "F-ee426d2f89ed",
+   "shelfmark": "ADPalencia, partida_id 1066346, libro 11 f.161r",
+   "type": "parish_entry",
+   "date": "1894-05-19",
+   "method": "index"
+  },
+  "s121": {
+   "id": "F-10754ac7b510",
+   "shelfmark": "ADPalencia, partida_id 1066066, libro 11 f.92r",
+   "type": "parish_entry",
+   "date": "1887-10-31",
+   "method": "index"
+  },
+  "s122": {
+   "id": "F-cc7b8df25cad",
+   "shelfmark": "ADPalencia, partida_id 1016760, libro 12 f.81r",
+   "type": "parish_entry",
+   "date": "1900-02-25",
+   "method": "index"
+  },
+  "s123": {
+   "id": "F-b130b9ef9a98",
+   "shelfmark": "ADPalencia, partida_id 1066177, libro 11 f.118r",
+   "type": "parish_entry",
+   "date": "1890-04-29",
+   "method": "index"
+  },
+  "s124": {
+   "id": "F-5c5e2d84d357",
+   "shelfmark": "ADPalencia, partida_id 1066316, libro 11 f.153r",
+   "type": "parish_entry",
+   "date": "1893-09-05",
+   "method": "index"
+  },
+  "s125": {
+   "id": "F-31b1a7a9be71",
+   "shelfmark": "ADPalencia, partida_id 372978, libro 5 f.159v",
+   "type": "parish_entry",
+   "date": "1885-07-19",
+   "method": "index"
+  },
+  "s126": {
+   "id": "F-bd5b0e1c2b41",
+   "shelfmark": "ADPalencia, partida_id 1327688, libro 4 f.56r",
+   "type": "parish_entry",
+   "date": "1878-11-08",
+   "method": "index"
+  },
+  "s127": {
+   "id": "F-205b27423551",
+   "shelfmark": "Gaceta de Madrid, 1900/047",
+   "type": "gazette",
+   "date": "1900-02-16",
+   "method": "ocr"
+  },
+  "s128": {
+   "id": "F-87e47ad6b8fe",
+   "shelfmark": "AGS, CCA, CED, 257",
+   "type": "register",
+   "date": "1575..1579",
+   "method": "image"
+  },
+  "s129": {
+   "id": "F-d1fdbd71dbf0",
+   "shelfmark": "Gaceta de Madrid, 1884/351",
+   "type": "gazette",
+   "date": "1884-12-16",
+   "method": "ocr"
+  },
+  "s130": {
+   "id": "F-397e6b0d6116",
+   "shelfmark": "Gaceta de Madrid, 1906/308",
+   "type": "gazette",
+   "date": "1906-11-04",
+   "method": "ocr"
+  },
+  "s131": {
+   "id": "F-7390ac031b58",
+   "shelfmark": "Gaceta de Madrid, 1903/311",
+   "type": "gazette",
+   "date": "1903-11-07",
+   "method": "ocr"
+  },
+  "s132": {
+   "id": "F-503e7792a453",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 3914,24",
+   "type": "case_file",
+   "date": "1832-02-16",
+   "method": "image"
+  },
+  "s133": {
+   "id": "F-58675eb3357f",
+   "shelfmark": "ACA, Cancillería, reg. 3657",
+   "type": "register",
+   "date": "1504..1506",
+   "pares_id": "2562444",
+   "method": "image"
+  },
+  "s134": {
+   "id": "F-f0f3c5edfc73",
+   "shelfmark": "Gaceta de Madrid, 1864/073",
+   "type": "gazette",
+   "date": "1864-03-13",
+   "method": "ocr"
+  }
+ },
+ "persons": {
+  "bargas": {
+   "name": "María Jacinta de Bargas",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Gitana, llamada la Rondeña. Se casó con Domingo Quirós en Ronda el 11 de abril de 1715. Fue su primera mujer.",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "spellings": [
+    "María Jacinta de Bargas",
+    "la Rondeña"
+   ]
+  },
+  "acosta": {
+   "name": "Juana de Acosta",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Gitana. Se casó con Domingo Quirós en Cuevas el 18 de junio de 1736. También la llamaban María Isabel Maldonado. Fue su segunda mujer.",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "spellings": [
+    "Juana de Acosta",
+    "María Isabel Maldonado"
+   ]
+  },
+  "berm": {
+   "name": "Juana Bermúdez",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Hermana de Domingo Quirós por parte de madre.",
+   "study": [
+    "gitanos_quincalleros"
+   ]
+  },
+  "jgarcia": {
+   "name": "Juana García",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Abuela del buhonero Juan Felipe Abad, procesado en Murcia en 1737."
+  },
+  "pabad": {
+   "name": "D. Pedro Abad",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Canónigo. Era tío del buhonero Juan Felipe Abad, procesado en Murcia en 1737."
+  },
+  "ginesab": {
+   "name": "D. Ginés",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Comisario del Santo Oficio. Era tío del buhonero Juan Felipe Abad, procesado en Murcia en 1737."
+  },
+  "silv": {
+   "name": "Silverio Herrero",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Cuñado de Pedro Antonio Lafuente y Morón, vecino de Arnedo, a quien buscaban en 1883 por haberlo matado."
+  },
+  "ar_5cbcf": {
+   "name": "Vicente",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Padre de Vicente Pérez, según el libro del hospital de Arahal. El libro no da su apellido."
+  },
+  "ar_5cbcm": {
+   "name": "Isabel Teresa López",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Madre de Vicente Pérez, según el libro del hospital de Arahal."
+  },
+  "ar_6efcf": {
+   "name": "Marcos",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Padre de Julián de Gracia, según el libro del hospital de Arahal. El libro no da su apellido."
+  },
+  "ar_6efcm": {
+   "name": "Isabel Navarro",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Madre de Julián de Gracia, según el libro del hospital de Arahal."
+  },
+  "ar_94e9f": {
+   "name": "Gregorio",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Padre de Juan Francisco Sánchez, según el libro del hospital de Arahal. El libro no da su apellido."
+  },
+  "ar_94e9m": {
+   "name": "Francisca Pérez",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Madre de Juan Francisco Sánchez, según el libro del hospital de Arahal."
+  },
+  "ar_9aacf": {
+   "name": "Domingo",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Padre de Benito Sotolino, según el libro del hospital de Arahal. El libro no da su apellido."
+  },
+  "ar_6297f": {
+   "name": "Francisco",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Padre de Antonio Moreno, según el libro del hospital de Arahal. El libro no da su apellido."
+  },
+  "isarod": {
+   "name": "Isabel Rodríguez",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Hija de Juan Rodríguez y de la buhonera Andrea Castillo Lobo."
+  },
+  "simont": {
+   "name": "Simón Tadeo",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Hijo de Pedro Galera y de María Hernández Almarcha. El documento lo apunta con el año 1799."
+  },
+  "pestan": {
+   "name": "Pedro Estanislao",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Hijo de Pedro Galera y de María Hernández Almarcha. El documento lo apunta con el año 1803."
+  },
+  "josegab": {
+   "name": "José Gabriel",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Hermano de José Domingo Gabriel, según un expediente de Navarra."
+  },
+  "lorseg": {
+   "name": "Lorenza de Segura",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "De Tarazona. En 1772 la justicia de Navarra procesó a Agustín Castillo, quincallero casado de Corella, por vivir con ella."
+  },
+  "malopez": {
+   "name": "María Antonia López",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Primera mujer de Miguel Escaloni y Herrando. En 1873 él ya vivía con otra."
+  },
+  "justina": {
+   "name": "Justina Sanz Hernáiz",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Madrastra de D. Pablo Bayón Moyano. En 1864 y 1865 un juzgado de Medina del Campo lo buscaba como heredero de su padre, D. Celestino."
+  },
+  "isidro": {
+   "name": "D. Isidro",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Hermano de D. Pablo Bayón Moyano, según un anuncio de 1864 por la herencia del padre."
+  },
+  "sever": {
+   "name": "Dª Severiana",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Hermana de D. Pablo Bayón Moyano, según un anuncio de 1864 por la herencia del padre."
+  },
+  "felher": {
+   "name": "Felipe Hernández Nieto",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Hijo del hojalatero Manuel Hernández Frías. En 1907 ya había muerto, y buscaban al padre por esa muerte."
+  },
+  "cn_j": {
+   "name": "Josefa",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Niña de corta edad en 1888. Era hija de Cecilia Notario Martínez, viuda que vendía quincalla de pueblo en pueblo."
+  },
+  "cn_d": {
+   "name": "Dolores",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Niña de corta edad en 1888. Era hija de Cecilia Notario Martínez, viuda que vendía quincalla de pueblo en pueblo."
+  },
+  "cn_c": {
+   "name": "Carmen",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Niña de corta edad en 1888. Era hija de Cecilia Notario Martínez, viuda que vendía quincalla de pueblo en pueblo."
+  },
+  "antrod": {
+   "name": "Antonio Rodríguez Pérez",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Yerno de la quincallera Dolores Díaz. Huyó cuando lo buscaban por moneda falsa, hacia 1905. También lo llamaban Martínez García.",
+   "spellings": [
+    "Antonio Rodríguez Pérez",
+    "Martínez García"
+   ]
+  },
+  "pedher": {
+   "name": "Pedro Hernández",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Padre de Pedro Montañés, a quien presentó el fiscal como testigo sobre el buzo hacia 1579."
+  },
+  "prubd": {
+   "name": "Pedro Rubio",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Marido de Dominga del Río, vaquera de la braña de Las Cerezales, en Somiedo. En agosto de 1736 ya había muerto.",
+   "study": [
+    "vaqueiros"
+   ],
+   "spellings": [
+    "Pedro Ruvio"
+   ],
+   "not_to_confuse_with": "Otro Pedro Rubio de Las Cerezales vivía en 1736 y firmó con los demás."
+  },
+  "pgarlav": {
+   "name": "Pedro García",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Marido de María Mendoza, vecina de las brañas de Lavio. En 1698 ya había muerto.",
+   "study": [
+    "vaqueiros"
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "P-01f070e870fa",
+   "predicate": "sibling_of",
+   "object": "P-ba02273f3558",
+   "source": "s001",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "3"
+  },
+  {
+   "subject": "P-7d8b2032d66c",
+   "predicate": "sibling_of",
+   "object": "P-ba02273f3558",
+   "source": "s001",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "3"
+  },
+  {
+   "subject": "P-9ec3c3466a48",
+   "predicate": "sibling_of",
+   "object": "P-ba02273f3558",
+   "source": "s001",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "3"
+  },
+  {
+   "subject": "P-07e6d190072d",
+   "predicate": "sibling_of",
+   "object": "P-13c55c33347b",
+   "source": "s002",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-6a17c1bd7278",
+   "predicate": "sibling_of",
+   "object": "P-fdf747c793b1",
+   "source": "s003",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "483"
+  },
+  {
+   "subject": "P-1961ab1beff7",
+   "predicate": "sibling_of",
+   "object": "P-31be761c4d2f",
+   "source": "s004",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-26b438d5c709",
+   "predicate": "sibling_of",
+   "object": "P-4ba011d2e713",
+   "source": "s005",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "621"
+  },
+  {
+   "subject": "P-37f2467b9825",
+   "predicate": "sibling_of",
+   "object": "P-b6ff8c0f3247",
+   "source": "s006",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "890"
+  },
+  {
+   "subject": "P-4a0f2df3f4f8",
+   "predicate": "sibling_of",
+   "object": "P-78f1e087d697",
+   "source": "s007",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "703"
+  },
+  {
+   "subject": "P-531435e747fd",
+   "predicate": "sibling_of",
+   "object": "P-846cff40580d",
+   "source": "s008",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-91fa929bf74f",
+   "predicate": "sibling_of",
+   "object": "P-d71b5d99acd5",
+   "source": "s009",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "2"
+  },
+  {
+   "subject": "P-8d6aeeb48761",
+   "predicate": "sibling_of",
+   "object": "P-ffea2a929ba0",
+   "source": "s010",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-2469b18e3e9d",
+   "predicate": "sibling_of",
+   "object": "P-321ae138c326",
+   "source": "s011",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "2"
+  },
+  {
+   "subject": "P-0b2709353843",
+   "predicate": "sibling_of",
+   "object": "P-65ef0d657b8c",
+   "source": "s012",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "3"
+  },
+  {
+   "subject": "P-08a80dcb0ab5",
+   "predicate": "sibling_of",
+   "object": "P-b425beddb870",
+   "source": "s013",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "2"
+  },
+  {
+   "subject": "P-2753dc169d5c",
+   "predicate": "sibling_of",
+   "object": "P-b3b71a886c86",
+   "source": "s014",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "755"
+  },
+  {
+   "subject": "P-395886f585de",
+   "predicate": "sibling_of",
+   "object": "P-7f674aee703f",
+   "source": "s015",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "100"
+  },
+  {
+   "subject": "P-8a9cd3f742aa",
+   "predicate": "sibling_of",
+   "object": "P-e7a30577d0ac",
+   "source": "s016",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "2",
+   "value": "hermanos de madre",
+   "note": "Hermanos solo por parte de madre."
+  },
+  {
+   "subject": "P-6b6f0bd1b6fb",
+   "predicate": "sibling_of",
+   "object": "P-7d85863e8774",
+   "source": "s017",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "165"
+  },
+  {
+   "subject": "P-6eedbc98fca4",
+   "predicate": "relative_of",
+   "object": "P-7d85863e8774",
+   "source": "s017",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "165",
+   "value": "cuñado"
+  },
+  {
+   "subject": "P-02485bb42f00",
+   "predicate": "relative_of",
+   "object": "P-bad4c870a4cd",
+   "source": "s018",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "primo"
+  },
+  {
+   "subject": "P-04cd0de88aaf",
+   "predicate": "relative_of",
+   "object": "P-2c9f54b1d1e9",
+   "source": "s019",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "292",
+   "value": "primo",
+   "note": "«Se dice primo del Francisco»: lo dice él, y el edicto no lo confirma."
+  },
+  {
+   "subject": "P-10d59cc90f77",
+   "predicate": "relative_of",
+   "object": "P-a904cebe8f97",
+   "source": "s020",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "4",
+   "value": "cuñada"
+  },
+  {
+   "subject": "P-3821f30c493f",
+   "predicate": "relative_of",
+   "object": "P-37075fdb11c4",
+   "source": "s021",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "4",
+   "value": "cuñado"
+  },
+  {
+   "subject": "P-81c6cce82d3b",
+   "predicate": "relative_of",
+   "object": "P-37075fdb11c4",
+   "source": "s022",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "2",
+   "value": "cuñado"
+  },
+  {
+   "subject": "P-41a68aed7759",
+   "predicate": "relative_of",
+   "object": "P-df46594008ca",
+   "source": "s023",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "368",
+   "value": "primo"
+  },
+  {
+   "subject": "P-454fa30edf44",
+   "predicate": "relative_of",
+   "object": "P-6fa192c154ed",
+   "source": "s024",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "1",
+   "value": "cuñado"
+  },
+  {
+   "subject": "P-bb8c780a95d2",
+   "predicate": "relative_of",
+   "object": "P-6fa192c154ed",
+   "source": "s024",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "1",
+   "value": "cuñado"
+  },
+  {
+   "subject": "P-e956ac32d330",
+   "predicate": "relative_of",
+   "object": "P-9a351be417f1",
+   "source": "s025",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "361",
+   "value": "cuñado",
+   "note": "La mujer que iba con Francisco Nieto «dice ser su esposa». Félix y Francisco se llaman cuñados."
+  },
+  {
+   "subject": "P-b4ebc2000ddd",
+   "predicate": "relative_of",
+   "object": "P-90d0aadb2ea6",
+   "source": "s026",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "361",
+   "value": "cuñado",
+   "note": "El anuncio pone «se dice ser cuñado»."
+  },
+  {
+   "subject": "P-c8a91efdc436",
+   "predicate": "relative_of",
+   "object": "P-c9c613046352",
+   "source": "s027",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "6",
+   "value": "tío",
+   "note": "El anuncio pone «otro que dice ser su sobrino»."
+  },
+  {
+   "subject": "P-f76eb7e6c4df",
+   "predicate": "relative_of",
+   "object": "P-cd297b957c3c",
+   "source": "s028",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "4",
+   "value": "sobrina",
+   "note": "El anuncio dice «otra que dicen es sobrina», sin decir si de él o de ella."
+  },
+  {
+   "subject": "P-f76eb7e6c4df",
+   "predicate": "relative_of",
+   "object": "P-30ccb611c652",
+   "source": "s028",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "4",
+   "value": "sobrina",
+   "note": "El anuncio dice «otra que dicen es sobrina», sin decir si de él o de ella."
+  },
+  {
+   "subject": "P-f46b42619a11",
+   "predicate": "relative_of",
+   "object": "P-89e4319d7d55",
+   "source": "s029",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "1",
+   "value": "cuñado"
+  },
+  {
+   "subject": "P-f642fa145075",
+   "predicate": "father_of",
+   "object": "P-af1277694440",
+   "source": "s030",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-396a3de6c5e8",
+   "predicate": "father_of",
+   "object": "P-14f08fa714bb",
+   "source": "s031",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "323"
+  },
+  {
+   "subject": "P-683807ed22da",
+   "predicate": "father_of",
+   "object": "P-18350e7320f1",
+   "source": "s032",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "251"
+  },
+  {
+   "subject": "P-87b6c20f07ba",
+   "predicate": "father_of",
+   "object": "P-24e703c9290b",
+   "source": "s033",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "310",
+   "tie_kind": "step",
+   "note": "Padrastro: los hijos son de un matrimonio anterior de su mujer."
+  },
+  {
+   "subject": "P-87b6c20f07ba",
+   "predicate": "father_of",
+   "object": "P-5857e1f6ff73",
+   "source": "s033",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "310",
+   "tie_kind": "step",
+   "note": "Padrastro: los hijos son de un matrimonio anterior de su mujer."
+  },
+  {
+   "subject": "P-7cb479d5944f",
+   "predicate": "spouse_of",
+   "object": "P-1b27ada3a39b",
+   "source": "s034",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "774",
+   "note": "En 1875 Eustaquio ya había muerto y ella era su viuda."
+  },
+  {
+   "subject": "P-078d6eff1765",
+   "predicate": "lives_with",
+   "object": "P-2995d8bd766e",
+   "source": "s035",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "866"
+  },
+  {
+   "subject": "P-3580af432ff2",
+   "predicate": "lives_with",
+   "object": "P-6634ae15c717",
+   "source": "s036",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "438"
+  },
+  {
+   "subject": "P-3eeebed0d784",
+   "predicate": "lives_with",
+   "object": "P-cff892592114",
+   "source": "s037",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "206"
+  },
+  {
+   "subject": "P-780523dc2000",
+   "predicate": "lives_with",
+   "object": "P-3cc94a70683f",
+   "source": "s038",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "269",
+   "note": "El anuncio dice «vive ó ha vivido en compañía de» ella."
+  },
+  {
+   "subject": "P-021967604c13",
+   "predicate": "relative_of",
+   "object": "P-db015460ebb7",
+   "source": "s039",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "tío"
+  },
+  {
+   "subject": "P-b6cb2f82a6fa",
+   "predicate": "sibling_of",
+   "object": "P-f85550849c42",
+   "source": "s040",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-698e8b348fe1",
+   "predicate": "spouse_of",
+   "object": "P-db015460ebb7",
+   "source": "s041",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-20d15a8ac4c3",
+   "predicate": "spouse_of",
+   "object": "P-6198bf9b8fa4",
+   "source": "s042",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "págs. 542-546"
+  },
+  {
+   "subject": "P-6198bf9b8fa4",
+   "predicate": "father_of",
+   "object": "P-497a6929006a",
+   "source": "s042",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "págs. 542-546"
+  },
+  {
+   "subject": "P-20d15a8ac4c3",
+   "predicate": "mother_of",
+   "object": "P-497a6929006a",
+   "source": "s042",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "págs. 542-546"
+  },
+  {
+   "subject": "P-2ecde96a4430",
+   "predicate": "spouse_of",
+   "object": "P-d495e491a722",
+   "source": "s043",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "págs. 248-249"
+  },
+  {
+   "subject": "P-304c4ea44b87",
+   "predicate": "spouse_of",
+   "object": "P-680226ae6cb4",
+   "source": "s044",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "págs. 118-122"
+  },
+  {
+   "subject": "P-d8c975d2057e",
+   "predicate": "spouse_of",
+   "object": "P-4dae4f5dad17",
+   "source": "s045",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "págs. 30-31"
+  },
+  {
+   "subject": "P-f8f4f6496759",
+   "predicate": "sibling_of",
+   "object": "P-a787bf427a8d",
+   "source": "s046",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "págs. 291-292"
+  },
+  {
+   "subject": "P-0d80287d9d8b",
+   "predicate": "spouse_of",
+   "object": "P-365d31408cb4",
+   "source": "s047",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-5fd01ad31ad9",
+   "predicate": "relative_of",
+   "object": "P-a499e1e3b19e",
+   "source": "s048",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "cuñado"
+  },
+  {
+   "subject": "P-0e596f85b8a0",
+   "predicate": "relative_of",
+   "object": "P-ec2c92ff5972",
+   "source": "s041",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "pág. 41",
+   "value": "cognado (cuñado o pariente)"
+  },
+  {
+   "subject": "P-0bcf37141961",
+   "predicate": "betrothed_to",
+   "object": "P-6ad0e849bdc5",
+   "source": "s049",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "img 67 (f. 28r)"
+  },
+  {
+   "subject": "P-022db10da628",
+   "predicate": "father_of",
+   "object": "P-f85550849c42",
+   "source": "s050",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "págs. 202-206"
+  },
+  {
+   "subject": "P-84368a59d4f5",
+   "predicate": "mother_of",
+   "object": "P-6d22971cbad1",
+   "source": "s043",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "págs. 44-45"
+  },
+  {
+   "subject": "P-de528cea5357",
+   "predicate": "spouse_of",
+   "object": "P-903e9768a5b4",
+   "source": "s051",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "págs. 63-65",
+   "note": "Ella ya era viuda de Pere Vaquer."
+  },
+  {
+   "subject": "P-9396bde0f7d0",
+   "predicate": "spouse_of",
+   "object": "P-f9ead7ff30bf",
+   "source": "s044",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "págs. 118-122"
+  },
+  {
+   "subject": "P-0be8c6752289",
+   "predicate": "relative_of",
+   "object": "P-e8fddab393bf",
+   "source": "s052",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "img 163",
+   "value": "yerno"
+  },
+  {
+   "subject": "P-4f17de6befb4",
+   "predicate": "relative_of",
+   "object": "P-7da3f5349459",
+   "source": "s053",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "suegra"
+  },
+  {
+   "subject": "P-749d643faff7",
+   "predicate": "relative_of",
+   "object": "P-7adcf8a79b81",
+   "source": "s054",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "img 129-130",
+   "value": "cuñada"
+  },
+  {
+   "subject": "P-ff1609986876",
+   "predicate": "relative_of",
+   "object": "P-404ead32582a",
+   "source": "s055",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "págs. 158-160",
+   "value": "sobrino"
+  },
+  {
+   "subject": "P-e3fff3b44483",
+   "predicate": "relative_of",
+   "object": "P-11237c788b47",
+   "source": "s041",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "págs. 64-65",
+   "value": "primo"
+  },
+  {
+   "subject": "P-194734497c7b",
+   "predicate": "relative_of",
+   "object": "P-78d254b86ed1",
+   "source": "s041",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "pág. 85",
+   "value": "primo"
+  },
+  {
+   "subject": "P-d32992ecd3af",
+   "predicate": "mother_of",
+   "object": "P-7eff5225f97c",
+   "source": "s041",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "pág. 128"
+  },
+  {
+   "subject": "P-9526fb01c5ff",
+   "predicate": "relative_of",
+   "object": "P-80a8718bd965",
+   "source": "s056",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "img. 8",
+   "value": "pariente"
+  },
+  {
+   "subject": "P-17db3f1799c8",
+   "predicate": "relative_of",
+   "object": "P-95aea237e55d",
+   "source": "s057",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "img 302",
+   "value": "pariente"
+  },
+  {
+   "subject": "P-806d4635d4c1",
+   "predicate": "betrothed_to",
+   "object": "P-c4b20a158f70",
+   "source": "s058",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "f. 139r, img 279",
+   "note": "Se lo prometió y no lo cumplió: no hubo boda."
+  },
+  {
+   "subject": "P-39f0ec87ef85",
+   "predicate": "mother_of",
+   "object": "P-549c6446aad9",
+   "source": "s059",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "pp. 753-754",
+   "tie_kind": "adoptive"
+  },
+  {
+   "subject": "P-7d0d0ab43501",
+   "predicate": "spouse_of",
+   "object": "bargas",
+   "source": "s060",
+   "basis": "written",
+   "modality": "recorded",
+   "note": "Primera mujer, según la partida de Ronda del 11 de abril de 1715. Esa partida da a Domingo otros padres, y su mujer dudó de que fuera la suya.",
+   "date": "1715-04-11"
+  },
+  {
+   "subject": "P-7d0d0ab43501",
+   "predicate": "spouse_of",
+   "object": "acosta",
+   "source": "s060",
+   "basis": "written",
+   "modality": "recorded",
+   "note": "Segunda mujer. Cuevas, 18 de junio de 1736.",
+   "date": "1736-06-18"
+  },
+  {
+   "subject": "berm",
+   "predicate": "sibling_of",
+   "object": "P-7d0d0ab43501",
+   "source": "s060",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "hermana uterina"
+  },
+  {
+   "subject": "jgarcia",
+   "predicate": "relative_of",
+   "object": "P-693f70eb1dd8",
+   "source": "s061",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "abuela"
+  },
+  {
+   "subject": "pabad",
+   "predicate": "relative_of",
+   "object": "P-693f70eb1dd8",
+   "source": "s061",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "tío"
+  },
+  {
+   "subject": "ginesab",
+   "predicate": "relative_of",
+   "object": "P-693f70eb1dd8",
+   "source": "s061",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "tío"
+  },
+  {
+   "subject": "silv",
+   "predicate": "relative_of",
+   "object": "P-2f59ad41f6d7",
+   "source": "s062",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "354",
+   "value": "cuñado"
+  },
+  {
+   "subject": "ar_5cbcf",
+   "predicate": "father_of",
+   "object": "P-5cbcddd1424a",
+   "source": "s063",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ar_5cbcm",
+   "predicate": "mother_of",
+   "object": "P-5cbcddd1424a",
+   "source": "s063",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ar_6efcf",
+   "predicate": "father_of",
+   "object": "P-6efc70b9cb89",
+   "source": "s063",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ar_6efcm",
+   "predicate": "mother_of",
+   "object": "P-6efc70b9cb89",
+   "source": "s063",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ar_94e9f",
+   "predicate": "father_of",
+   "object": "P-94e9727abaeb",
+   "source": "s063",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ar_94e9m",
+   "predicate": "mother_of",
+   "object": "P-94e9727abaeb",
+   "source": "s063",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ar_9aacf",
+   "predicate": "father_of",
+   "object": "P-9aac270068f2",
+   "source": "s063",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ar_6297f",
+   "predicate": "father_of",
+   "object": "P-6297e3245b5f",
+   "source": "s063",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-564229d001d5",
+   "predicate": "father_of",
+   "object": "isarod",
+   "source": "s064",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-a84e169ee551",
+   "predicate": "mother_of",
+   "object": "isarod",
+   "source": "s064",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-3efda566163e",
+   "predicate": "father_of",
+   "object": "simont",
+   "source": "s065",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-3efda566163e",
+   "predicate": "father_of",
+   "object": "pestan",
+   "source": "s065",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "josegab",
+   "predicate": "sibling_of",
+   "object": "P-3ce55608b810",
+   "source": "s066",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-4802c07ad3ce",
+   "predicate": "partner_of",
+   "object": "lorseg",
+   "source": "s067",
+   "basis": "written",
+   "modality": "recorded",
+   "note": "El proceso lo llama amancebamiento. Él estaba casado con otra. Se conoce por el catálogo."
+  },
+  {
+   "subject": "P-3580af432ff2",
+   "predicate": "spouse_of",
+   "object": "malopez",
+   "source": "s036",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "438",
+   "note": "El anuncio dice que «estuvo casado» con ella."
+  },
+  {
+   "subject": "justina",
+   "predicate": "mother_of",
+   "object": "P-3eb50cd7cdfa",
+   "source": "s068",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "3",
+   "tie_kind": "step"
+  },
+  {
+   "subject": "isidro",
+   "predicate": "sibling_of",
+   "object": "P-3eb50cd7cdfa",
+   "source": "s068",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "3"
+  },
+  {
+   "subject": "sever",
+   "predicate": "sibling_of",
+   "object": "P-3eb50cd7cdfa",
+   "source": "s068",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "3"
+  },
+  {
+   "subject": "P-0698519abe19",
+   "predicate": "father_of",
+   "object": "felher",
+   "source": "s069",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "716"
+  },
+  {
+   "subject": "P-068712ab4529",
+   "predicate": "mother_of",
+   "object": "cn_j",
+   "source": "s070",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "167"
+  },
+  {
+   "subject": "P-068712ab4529",
+   "predicate": "mother_of",
+   "object": "cn_d",
+   "source": "s070",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "167"
+  },
+  {
+   "subject": "P-068712ab4529",
+   "predicate": "mother_of",
+   "object": "cn_c",
+   "source": "s070",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "167"
+  },
+  {
+   "subject": "antrod",
+   "predicate": "relative_of",
+   "object": "P-f28828a37afd",
+   "source": "s071",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "2",
+   "value": "yerno"
+  },
+  {
+   "subject": "pedher",
+   "predicate": "father_of",
+   "object": "P-78556c59ce66",
+   "source": "s072",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "img 1227"
+  },
+  {
+   "subject": "P-995eab91c3da",
+   "predicate": "spouse_of",
+   "object": "prubd",
+   "source": "s073",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "img. 18"
+  },
+  {
+   "subject": "P-fa52b39828d8",
+   "predicate": "spouse_of",
+   "object": "pgarlav",
+   "source": "s074",
+   "basis": "written",
+   "modality": "recorded",
+   "page": "img. 47"
+  },
+  {
+   "subject": "P-05faa93d65d4",
+   "predicate": "sibling_of",
+   "object": "P-d3feac5f1774",
+   "source": "s075",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 3, y por azar se esperaría 0,02",
+    "+ van juntos en el mismo anuncio y son vecinos del mismo pueblo, Aldea del Obispo",
+    "+ tienen edades cercanas, 27 y 24 años",
+    "- nacidos lejos uno de otro, en Montijo y en Benavente",
+    "- el anuncio no los llama hermanos"
+   ]
+  },
+  {
+   "subject": "P-815e7d0da821",
+   "predicate": "sibling_of",
+   "object": "P-06b409028303",
+   "source": "s076",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 75,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 2, y por azar se esperaría 0,09",
+    "+ los procesan juntos en 1865, con dos personas más, por viajar con cédula falsa",
+    "+ tienen edades cercanas, 22 y 26 años",
+    "- nacidos en Fuenlabrada y en Navas del Madroño",
+    "- los papeles eran falsos, y los nombres pueden serlo",
+    "- el anuncio no los llama hermanos"
+   ],
+   "page": "3"
+  },
+  {
+   "subject": "P-076399a3dcbd",
+   "predicate": "sibling_of",
+   "object": "P-12a4af636f6a",
+   "source": "s077",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 6, y por azar se esperaría 2,08",
+    "+ van en el mismo anuncio, por la muerte de Domingo",
+    "- los apellidos Pérez y García son muy corrientes",
+    "- el anuncio no da edades ni los llama hermanos"
+   ],
+   "page": "3"
+  },
+  {
+   "subject": "P-9acd61073123",
+   "predicate": "sibling_of",
+   "object": "P-12a4af636f6a",
+   "source": "s077",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 6, y por azar se esperaría 2,08",
+    "+ van en el mismo anuncio, por la muerte de Domingo",
+    "- los apellidos Pérez y García son muy corrientes",
+    "- el anuncio no da edades ni los llama hermanos"
+   ],
+   "page": "3"
+  },
+  {
+   "subject": "P-1559e4ff4b46",
+   "predicate": "sibling_of",
+   "object": "P-2c764ca579c3",
+   "source": "s078",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 3, y por azar se esperaría menos de 0,01",
+    "+ el anuncio escribe los apellidos una vez para los dos: «Gregorio y Felipe Cebrián Aguirre, vecinos»",
+    "+ son vecinos del mismo pueblo, Navas de Jorquera",
+    "- el anuncio no da edades ni los llama hermanos"
+   ],
+   "page": "335"
+  },
+  {
+   "subject": "P-10f6a214a676",
+   "predicate": "sibling_of",
+   "object": "P-1559e4ff4b46",
+   "source": "s079",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 78,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 3, y por azar se esperaría menos de 0,01",
+    "+ los tres Cebrián Aguirre salen en la Gaceta en el otoño de 1894 (números 293 y 302)",
+    "- José va sin domicilio y Gregorio es vecino de Navas de Jorquera",
+    "- ningún anuncio los llama hermanos",
+    "+ la ficha del otro sale de Gaceta de Madrid, 1894/302"
+   ],
+   "page": "218"
+  },
+  {
+   "subject": "P-22a3d440c87a",
+   "predicate": "sibling_of",
+   "object": "P-7f2e015cd8f4",
+   "source": "s080",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 76,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 4, y por azar se esperaría 0,12",
+    "+ van en el mismo anuncio de 1901, entre quincalleros ambulantes",
+    "- no se dan edades, pueblos ni padres",
+    "- el anuncio no los llama hermanos"
+   ],
+   "page": "371"
+  },
+  {
+   "subject": "P-269456463722",
+   "predicate": "sibling_of",
+   "object": "P-9da7ea42275c",
+   "source": "s081",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 3, y por azar se esperaría 0,58",
+    "+ van en el mismo anuncio de 1895, entre quincalleros ambulantes",
+    "- los apellidos Rodríguez y Sánchez son muy corrientes",
+    "- el anuncio no da edades ni los llama hermanos"
+   ],
+   "page": "158"
+  },
+  {
+   "subject": "P-330183951b14",
+   "predicate": "sibling_of",
+   "object": "P-488e2d02ff1f",
+   "source": "s083",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 3, y por azar se esperaría 0,02",
+    "+ los dos son de Salvaleón y venden quincalla",
+    "+ la madre se llama igual: María Agustina",
+    "+ sale uno en 1877 y el otro en 1878, con edades posibles",
+    "- son dos anuncios distintos, y ninguno los llama hermanos",
+    "+ la ficha del otro sale de Gaceta de Madrid, 1877/077"
+   ],
+   "page": "165"
+  },
+  {
+   "subject": "P-98ec740156ea",
+   "predicate": "sibling_of",
+   "object": "P-488e2d02ff1f",
+   "source": "s084",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 62,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 3, y por azar se esperaría 0,02",
+    "+ los dos venden quincalla por los caminos",
+    "- once años entre los dos anuncios",
+    "- de Feliciana no se sabe pueblo, edad ni padres",
+    "+ la ficha del otro sale de Gaceta de Madrid, 1877/077"
+   ],
+   "page": "315"
+  },
+  {
+   "subject": "P-42347b170639",
+   "predicate": "sibling_of",
+   "object": "P-fbdd511384ed",
+   "source": "s085",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 92,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 3, y por azar se esperaría 0,01",
+    "+ el anuncio escribe los apellidos una vez para los dos y les da la misma casa: Murcia, barrio de San Juan, calle de los Postigos, 38",
+    "+ tienen 24 y 27 años",
+    "- el anuncio no los llama hermanos"
+   ],
+   "page": "806"
+  },
+  {
+   "subject": "P-6c1c32fc132b",
+   "predicate": "sibling_of",
+   "object": "P-b43d37c67fba",
+   "source": "s086",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 82,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 3, y por azar se esperaría 0,03",
+    "+ van en el mismo anuncio de 1906, «todos gitanos, sin residencia conocida»",
+    "+ tienen edades cercanas, 43 y 34 años",
+    "- nacidos en Santa Elena y en Huerta del Rey",
+    "- el anuncio no los llama hermanos"
+   ],
+   "page": "805"
+  },
+  {
+   "subject": "P-e64905df96bc",
+   "predicate": "sibling_of",
+   "object": "P-b43d37c67fba",
+   "source": "s087",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 62,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 3, y por azar se esperaría 0,03",
+    "+ a los dos los llaman gitanos, con dos años entre los anuncios",
+    "- de José, muerto en 1908 en Matamorosa, no se sabe edad, pueblo ni padres",
+    "- ningún anuncio los llama hermanos",
+    "+ la ficha del otro sale de Gaceta de Madrid, 1906/059"
+   ],
+   "page": "3"
+  },
+  {
+   "subject": "P-70fb32e01a78",
+   "predicate": "sibling_of",
+   "object": "P-8fd7e75a8140",
+   "source": "s088",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 3, y por azar se esperaría 0,49",
+    "+ van en el mismo anuncio: «ambos solteros, hojalateros, naturales y vecinos de Valladolid»",
+    "+ tienen 25 y 14 años",
+    "- los apellidos Sánchez y Rodríguez son muy corrientes",
+    "- el anuncio no los llama hermanos"
+   ],
+   "page": "3"
+  },
+  {
+   "subject": "P-779d3fe9d7c9",
+   "predicate": "sibling_of",
+   "object": "P-d7e494240b41",
+   "source": "s089",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 2, y por azar se esperaría 0,12",
+    "+ los procesan juntos en 1900 y los dos visten de pordioseros",
+    "- de José no se dan edad ni padres",
+    "- el anuncio no los llama hermanos"
+   ],
+   "page": "3"
+  },
+  {
+   "subject": "P-79c486d411a0",
+   "predicate": "sibling_of",
+   "object": "P-98fd45e4fc2d",
+   "source": "s090",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 88,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 2, y por azar se esperaría 0,18",
+    "+ viajan en el mismo carro, con 15 y 17 años",
+    "- pueden ser nombres falsos: es probable que sean dos hermanos Virosta Altivérez",
+    "- el anuncio no los llama hermanos"
+   ]
+  },
+  {
+   "subject": "P-8c3733e19ffe",
+   "predicate": "sibling_of",
+   "object": "P-f89c3a9516d4",
+   "source": "s091",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 2, y por azar se esperaría 0,05",
+    "+ van en el mismo anuncio de 1868, entre quincalleros ambulantes",
+    "- no se dan edades, pueblos ni padres",
+    "- el anuncio no los llama hermanos"
+   ]
+  },
+  {
+   "subject": "P-ae503f954b19",
+   "predicate": "sibling_of",
+   "object": "P-ce3c2fcd6acb",
+   "source": "s092",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 78,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 2, y por azar se esperaría 0,02",
+    "+ van en el mismo anuncio de 1867",
+    "+ nacidos los dos en la provincia de Toledo: Calzada de Oropesa y Buenaventura",
+    "- se llevan unos diez años y viven en sitios distintos: Madrid y El Guijo",
+    "- el anuncio no los llama hermanos"
+   ]
+  },
+  {
+   "subject": "P-c04455ec5e24",
+   "predicate": "sibling_of",
+   "object": "P-ebe67e32a7c7",
+   "source": "s093",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 5, y por azar se esperaría 0,33",
+    "+ van juntas en el mismo anuncio y son vecinas de Linares de la Sierra",
+    "+ tienen 13 y 16 años y visten igual, «como quinquilleras»",
+    "- nacidas en Tornadizos y en Linares",
+    "- el anuncio no las llama hermanas"
+   ],
+   "page": "529"
+  },
+  {
+   "subject": "P-e03975d355ea",
+   "predicate": "sibling_of",
+   "object": "P-fdf681dab4eb",
+   "source": "s095",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 85,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 3, y por azar se esperaría 0,05",
+    "+ los dos nacieron en Yela, un pueblo pequeño de Guadalajara, y venden quincalla",
+    "+ nacidos hacia 1856-1868",
+    "- son dos anuncios distintos, de 1886 y 1893",
+    "- de Nicanora no se dicen los padres",
+    "+ la ficha del otro sale de Gaceta de Madrid, 1893/024"
+   ],
+   "page": "819"
+  },
+  {
+   "subject": "P-049de87f3355",
+   "predicate": "sibling_of",
+   "object": "P-9ca8cdc2dc06",
+   "source": "s097",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 2, y por azar se esperaría menos de 0,01",
+    "+ los dos aparecen en la provincia de Guadalajara o de allí son vecinos",
+    "- trece años entre los dos anuncios",
+    "- de Narciso no se dicen edad ni padres",
+    "+ la ficha del otro sale de BOP Guadalajara 132"
+   ],
+   "page": "4"
+  },
+  {
+   "subject": "P-9a351be417f1",
+   "predicate": "sibling_of",
+   "object": "P-6b4426a6dab1",
+   "source": "s025",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 78,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 5, y por azar se esperaría 0,03",
+    "+ Francisco nació en Fuensanta (Albacete) y Felipe es vecino de Fuensanta",
+    "+ salen con un año de diferencia, en 1878 y 1879",
+    "- hay más de un pueblo llamado Fuensanta",
+    "- ningún anuncio dice los padres",
+    "+ la ficha del otro sale de Gaceta de Madrid, 1879/054"
+   ],
+   "page": "361"
+  },
+  {
+   "subject": "P-07902ad8df6b",
+   "predicate": "sibling_of",
+   "object": "P-9a351be417f1",
+   "source": "s099",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 5, y por azar se esperaría 0,03",
+    "+ Nicolasa vive en La Roda y Francisco nació en Fuensanta, dos pueblos cercanos de Albacete",
+    "+ los dos son quincalleros y tienen edades posibles",
+    "- diez años entre los dos anuncios",
+    "- nacidos en pueblos distintos",
+    "+ la ficha del otro sale de Gaceta de Madrid, 1878/043"
+   ],
+   "page": "33 ó 34"
+  },
+  {
+   "subject": "P-4333ca325a22",
+   "predicate": "sibling_of",
+   "object": "P-2f59ad41f6d7",
+   "source": "s100",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 88,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 3, y por azar se esperaría menos de 0,01",
+    "+ los dos nacieron en Arnedo",
+    "+ tienen edades cercanas: nacidos hacia 1861 y 1856",
+    "- de Pedro Antonio no se dicen los padres",
+    "- son dos anuncios distintos, de 1877 y 1883",
+    "+ la ficha del otro sale de Gaceta de Madrid, 1883/050"
+   ],
+   "page": "419"
+  },
+  {
+   "subject": "P-3739bed2b36f",
+   "predicate": "sibling_of",
+   "object": "P-953c5ce7c101",
+   "source": "s102",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 82,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 2, y por azar se esperaría menos de 0,01",
+    "+ las dos son quincalleras y tienen que ver con San Esteban del Valle: allí vive Carlota y de allí es Clementa",
+    "+ salen en el mismo año, 1900",
+    "- Carlota nació en Huete",
+    "- ningún anuncio dice los padres",
+    "+ la ficha del otro sale de Gaceta de Madrid, 1900/013"
+   ],
+   "page": "3"
+  },
+  {
+   "subject": "P-7d97df0e22a3",
+   "predicate": "sibling_of",
+   "object": "P-920590f63cf8",
+   "source": "s104",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 62,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 4, y por azar se esperaría 0,01",
+    "+ los dos son quinquilleros, con cinco años entre los anuncios",
+    "- se llevan unos catorce años",
+    "- nacidos en Talavera de la Reina y en «Alanzo»",
+    "- ningún anuncio dice los padres",
+    "+ la ficha del otro sale de Gaceta de Madrid, 1875/021"
+   ],
+   "page": "6"
+  },
+  {
+   "subject": "P-39de632ec092",
+   "predicate": "sibling_of",
+   "object": "P-e2c6faa8501f",
+   "source": "s106",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 2, y por azar se esperaría 0,02",
+    "+ los dos son quinquilleros, y nacieron hacia 1859 y 1863",
+    "+ salen con dos años de diferencia, en 1884 y 1886",
+    "- de Felipe no se sabe el pueblo",
+    "- ningún anuncio dice los padres",
+    "+ la ficha del otro sale de Gaceta de Madrid, 1886/246"
+   ],
+   "page": "709"
+  },
+  {
+   "subject": "P-3c1dc4985925",
+   "predicate": "sibling_of",
+   "object": "P-776c9082ac0b",
+   "source": "s108",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 75,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 2, y por azar se esperaría menos de 0,01",
+    "+ los dos son quinquilleros, y nacieron hacia 1858 y 1862",
+    "- nacidos en Laguna de Duero y en Madrid",
+    "- de Ricardo no se dicen los padres",
+    "- casi treinta años entre los anuncios",
+    "+ la ficha del otro sale de Gaceta de Madrid, 1877/211"
+   ],
+   "page": "4"
+  },
+  {
+   "subject": "P-4f141a613fb1",
+   "predicate": "sibling_of",
+   "object": "P-72840466c899",
+   "source": "s110",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 68,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 2, y por azar se esperaría 0,01",
+    "+ los dos andan con quinquilleros",
+    "- de Petra no se dicen edad, pueblo ni padres",
+    "- veinticuatro años entre los anuncios",
+    "+ la ficha del otro sale de Gaceta de Madrid, 1882/191"
+   ],
+   "page": "4"
+  },
+  {
+   "subject": "P-83013fc88a27",
+   "predicate": "sibling_of",
+   "object": "P-cd60f49b0d4c",
+   "source": "s112",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 62,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 3, y por azar se esperaría 0,04",
+    "+ los dos andan con quinquilleros, y nacieron hacia 1866 y 1867",
+    "- nacidos en Zaragoza y en Pedro Bernardo",
+    "- de Francisca no se dicen los padres",
+    "+ la ficha del otro sale de Gaceta de Madrid, 1894/352"
+   ],
+   "page": "2"
+  },
+  {
+   "subject": "P-d45f0efcf601",
+   "predicate": "sibling_of",
+   "object": "P-87059b64422e",
+   "source": "s114",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 3, y por azar se esperaría 0,03",
+    "+ los dos son quinquilleros solteros de la provincia de Segovia: los buscan en Riaza en 1877 y en Segovia en 1883",
+    "- de Andrés no se dicen edad, pueblo ni padres",
+    "- ningún anuncio los llama hermanos",
+    "+ la ficha del otro sale de Gaceta de Madrid, 1883/078"
+   ],
+   "page": "230"
+  },
+  {
+   "subject": "P-e38ab5151628",
+   "predicate": "sibling_of",
+   "object": "P-da8b7f6931d0",
+   "source": "s116",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 3, y por azar se esperaría 0,03",
+    "+ los dos son quincalleros o quinquilleros ambulantes",
+    "- de Cesáreo no se dicen edad, pueblo ni padres",
+    "- diecisiete años entre los anuncios",
+    "+ la ficha del otro sale de Gaceta de Madrid, 1901/294"
+   ]
+  },
+  {
+   "subject": "P-a595e47e761e",
+   "predicate": "sibling_of",
+   "object": "P-5ea79c1374e8",
+   "source": "s038",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 82,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 2, y por azar se esperaría 0,09",
+    "+ los padres se llaman igual en los dos anuncios: Vicente y María",
+    "+ nacidas hacia 1858 y 1868, y las dos quincalleras",
+    "- nacidas en San Miguel de Aras y en Lastras del Pozo",
+    "- Vicente y María son nombres corrientes",
+    "+ la ficha del otro sale de Gaceta de Madrid, 1904/316"
+   ]
+  },
+  {
+   "subject": "P-7ef515a7b332",
+   "predicate": "sibling_of",
+   "object": "P-aa32d78802e6",
+   "source": "s119",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 88,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 4, y por azar se esperaría 0,02",
+    "+ los padres se llaman igual en las dos partidas: Saturnino y Antonia",
+    "+ nacidos en 1884 y 1886, en la misma provincia de Palencia",
+    "- bautizados en Guardo y en Villalcázar de Sirga",
+    "+ la ficha del otro sale de ADPalencia, partida_id 1065942, libro 11 f.69r"
+   ]
+  },
+  {
+   "subject": "P-d804b69b227a",
+   "predicate": "sibling_of",
+   "object": "P-aa32d78802e6",
+   "source": "s120",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 93,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 4, y por azar se esperaría 0,02",
+    "+ los padres se llaman igual en las dos partidas: Saturnino y Antonia",
+    "+ bautizados los dos en Guardo, en 1884 y 1894",
+    "- ningún papel de los leídos los nombra juntos",
+    "+ la ficha del otro sale de ADPalencia, partida_id 1065942, libro 11 f.69r"
+   ]
+  },
+  {
+   "subject": "P-311b9dc63de6",
+   "predicate": "sibling_of",
+   "object": "P-8e0afe524275",
+   "source": "s122",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 7, y por azar se esperaría 0,41",
+    "+ los padres se llaman Ramón y Dolores en las dos partidas",
+    "+ bautizados los dos en Guardo, en 1887 y 1900",
+    "- trece años entre los dos",
+    "+ la ficha del otro sale de ADPalencia, partida_id 1066066, libro 11 f.92r"
+   ]
+  },
+  {
+   "subject": "P-adae0f0b6e75",
+   "predicate": "sibling_of",
+   "object": "P-8e0afe524275",
+   "source": "s123",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 93,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 7, y por azar se esperaría 0,41",
+    "+ los padres se llaman Ramón y Dolores en las dos partidas",
+    "+ bautizados los dos en Guardo, en 1887 y 1890",
+    "- ningún papel de los leídos los nombra juntos",
+    "+ la ficha del otro sale de ADPalencia, partida_id 1066066, libro 11 f.92r"
+   ]
+  },
+  {
+   "subject": "P-bd7db560c56c",
+   "predicate": "sibling_of",
+   "object": "P-8e0afe524275",
+   "source": "s124",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 93,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 7, y por azar se esperaría 0,41",
+    "+ los padres se llaman Ramón y Dolores en las dos partidas",
+    "+ bautizados los dos en Guardo, en 1887 y 1893",
+    "- ningún papel de los leídos los nombra juntos",
+    "+ la ficha del otro sale de ADPalencia, partida_id 1066066, libro 11 f.92r"
+   ]
+  },
+  {
+   "subject": "P-a0835f8c47e2",
+   "predicate": "sibling_of",
+   "object": "P-8e0afe524275",
+   "source": "s125",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 87,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 7, y por azar se esperaría 0,41",
+    "+ los padres se llaman Ramón y Dolores en las dos fichas",
+    "+ nacidos en 1885 y 1887, en la misma provincia de Palencia",
+    "- Emiliano nació en Celada de Roblecedo, y Vicente en Guardo",
+    "- un anuncio llama María a la madre de Emiliano",
+    "+ la ficha del otro sale de ADPalencia, partida_id 1066066, libro 11 f.92r"
+   ]
+  },
+  {
+   "subject": "P-28b98c07bb4e",
+   "predicate": "sibling_of",
+   "object": "P-8e0afe524275",
+   "source": "s126",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ los mismos dos apellidos y en el mismo orden: entre las 1382 personas ambulantes de la base con dos apellidos los llevan 7, y por azar se esperaría 0,41",
+    "+ los padres se llaman Ramón y Dolores en las dos fichas",
+    "- de Rafaela, de 1878, no se sabe el pueblo",
+    "- nueve años entre los dos",
+    "+ la ficha del otro sale de ADPalencia, partida_id 1066066, libro 11 f.92r"
+   ]
+  },
+  {
+   "subject": "P-4dc5d78738f0",
+   "predicate": "sibling_of",
+   "object": "P-e956ac32d330",
+   "source": "s025",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ ella dice ser la esposa de Francisco Nieto, y Félix es cuñado de Francisco",
+    "+ los tres viajan juntos",
+    "- cuñado puede ser también por una hermana de Francisco casada con Félix, pero Félix es soltero y tiene 17 años",
+    "- el anuncio no la nombra ni la llama hermana de Félix"
+   ],
+   "page": "361"
+  },
+  {
+   "subject": "P-34012d29a5bb",
+   "predicate": "relative_of",
+   "object": "P-c11fa3e3b0a1",
+   "source": "s127",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 75,
+   "arguments": [
+    "+ el niño de doce años que lleva Luciana es hijo de Juana, y el anuncio lo llama sobrino de Luciana",
+    "- el anuncio no dice por qué lado es sobrino: Luciana puede ser hermana de Juana, de su marido o mujer de un hermano",
+    "- los apellidos no ayudan: una es Pérez y la otra Moreno Sanz"
+   ],
+   "page": "5",
+   "value": "hermana o cuñada"
+  },
+  {
+   "subject": "P-8d3dadf4132b",
+   "predicate": "father_of",
+   "object": "P-98fd45e4fc2d",
+   "source": "s090",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 75,
+   "arguments": [
+    "+ viajan juntos en un carro y tienen 56 y 17 años",
+    "+ comparten el apellido Iglesias",
+    "- el anuncio no dice que sea su hijo",
+    "- los nombres pueden ser falsos"
+   ]
+  },
+  {
+   "subject": "P-8d3dadf4132b",
+   "predicate": "father_of",
+   "object": "P-79c486d411a0",
+   "source": "s090",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ viajan juntos en un carro y tienen 56 y 15 años",
+    "+ comparten el apellido Iglesias",
+    "- el anuncio no dice que sea su hija",
+    "- los nombres pueden ser falsos"
+   ]
+  },
+  {
+   "subject": "P-d215a7435969",
+   "predicate": "sibling_of",
+   "object": "P-4339a09e6e87",
+   "source": "s128",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 68,
+   "arguments": [
+    "+ piden juntos la misma licencia, porque «sus padres» pasan hambre en un lugar de Sevilla",
+    "+ llevan el mismo apellido, Ramón",
+    "- el papel no los llama hermanos: podrían ser primos"
+   ]
+  },
+  {
+   "subject": "P-08bdd084715b",
+   "predicate": "mother_of",
+   "object": "P-2530c15e6d9f",
+   "source": "s129",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ los citan juntos por el mismo hurto, y los dos son quinquilleros de Quintanar de la Orden",
+    "+ el segundo apellido de Pedro es el primero de Gertrudis, Brea, que es raro",
+    "- no se dan edades: ella puede ser tía",
+    "- el anuncio no dice el parentesco"
+   ]
+  },
+  {
+   "subject": "P-5b859ee42243",
+   "predicate": "possibly_same",
+   "object": "P-3351dbdfa51c",
+   "source": "s130",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 85,
+   "arguments": [
+    "+ la madre de Dolores Pons se llama María, y María Ballester va con Dolores en el mismo anuncio",
+    "+ María Ballester y Dolores nacieron en Orán, viven en el Astillero, son quinquilleras y las procesan juntas",
+    "+ tienen 44 y 26 años",
+    "- el anuncio no dice que sea su madre, ni el apellido de la madre"
+   ],
+   "page": "2"
+  },
+  {
+   "subject": "P-69d1e0fa7490",
+   "predicate": "mother_of",
+   "object": "P-d45f0efcf601",
+   "source": "s114",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 62,
+   "arguments": [
+    "+ los busca el mismo juzgado, Riaza, en los mismos días, y los dos son quinquilleros",
+    "+ el segundo apellido de Andrés es el primero de Marcelina, Lozano",
+    "+ ella tiene 39 años y él es soltero",
+    "- los buscan por hurtos distintos",
+    "- la edad y los padres de Andrés no se dicen"
+   ],
+   "page": "230"
+  },
+  {
+   "subject": "P-397e6b528439",
+   "predicate": "father_of",
+   "object": "P-01af95186eb0",
+   "source": "s131",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ los buscan juntos por el mismo hurto, y tienen 46 y 18 años",
+    "+ el primer apellido de ella es el de él, Sánchez",
+    "- Sánchez es un apellido muy corriente",
+    "- el anuncio no dice que sea su hija"
+   ],
+   "page": "534"
+  },
+  {
+   "subject": "P-7aa24c5a88f7",
+   "predicate": "spouse_of",
+   "object": "P-017b4fd29618",
+   "source": "s073",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ ella es «viuda de Manuel García» en 1770, en la braña de Las Cerezales",
+    "+ un Manuel García vaquero veraneaba en esa misma braña en 1736",
+    "- treinta y cuatro años entre los dos papeles: puede ser un hijo del mismo nombre",
+    "- Manuel García es un nombre corriente"
+   ],
+   "page": "img. 50"
+  },
+  {
+   "subject": "P-d8a7b43aa72b",
+   "predicate": "spouse_of",
+   "object": "P-691b7e9eaf60",
+   "source": "s132",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 82,
+   "arguments": [
+    "+ ella es viuda de un Domingo Mayo, y otro papel del mismo pleito nombra entre los vaqueros a Domingo Mayo",
+    "+ los dos defienden las mismas brañas, Las Lindes y El Dibumal",
+    "- puede haber dos hombres del mismo nombre"
+   ],
+   "page": "img. 30 y 31"
+  },
+  {
+   "subject": "P-e1e7b422baa5",
+   "predicate": "spouse_of",
+   "object": "P-2296075722c3",
+   "source": "s132",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ ella es viuda de un Juan Rodríguez, y el mismo pleito nombra entre los vaqueros a Juan Rodríguez",
+    "- Juan Rodríguez es un nombre muy corriente"
+   ],
+   "page": "img. 30 y 31"
+  },
+  {
+   "subject": "P-c9ada83c0b01",
+   "predicate": "father_of",
+   "object": "P-6fd1fa402ad9",
+   "source": "s133",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 68,
+   "arguments": [
+    "+ el padre de Ubecar se llama Miguel, y Miguel Beluys es de la misma ciudad, Teruel, y del mismo apellido",
+    "- el papel no da el apellido del padre",
+    "- Miguel es nombre de cristiano nuevo, y varios lo tomaron al bautizarse"
+   ],
+   "page": "pág. 191"
+  },
+  {
+   "subject": "P-691365513421",
+   "predicate": "possibly_same",
+   "object": "P-49c9563f81d9",
+   "source": "s134",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 82,
+   "arguments": [
+    "+ Alfonso e Ildefonso son dos formas del mismo nombre",
+    "+ los dos nacieron en Consuegra y son vecinos de Granátula",
+    "+ los dos apellidos coinciden, y hay un año y medio entre los anuncios",
+    "- pueden ser dos hermanos: de Ildefonso no se sabe la edad"
+   ],
+   "page": "4"
+  },
+  {
+   "subject": "P-3821f30c493f",
+   "predicate": "possibly_same",
+   "object": "P-81c6cce82d3b",
+   "source": "s021",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 94,
+   "arguments": [
+    "+ los dos se llaman Rufino, alias Calzones, y son cuñados de Isaac Hornal, alias Pequeño",
+    "+ los dos anuncios son de 1892 y dan los mismos pueblos de la suegra",
+    "- ninguno da su apellido"
+   ],
+   "page": "4"
+  },
+  {
+   "subject": "P-454fa30edf44",
+   "predicate": "possibly_same",
+   "object": "P-bb8c780a95d2",
+   "source": "s024",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 94,
+   "arguments": [
+    "+ son el mismo cuñado de Juan García en el mismo anuncio de 1904",
+    "+ quinquillero ambulante, de apellidos ignorados",
+    "- la ficha doble puede venir de dos copias del anuncio"
+   ],
+   "page": "1"
+  },
+  {
+   "subject": "P-69d1e0fa7490",
+   "predicate": "possibly_same",
+   "object": "P-ef1ba0d553ad",
+   "source": "s114",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 68,
+   "arguments": [
+    "+ la madre de Julián Aránguez Lozano, de Casla (Segovia), se llama Marcelina, y el segundo apellido de él es Lozano",
+    "+ Marcelina Lozano era quinquillera de la misma provincia, y nació hacia 1838",
+    "- de la madre solo se sabe el nombre",
+    "- Marcelina Lozano sale en 1877, y la madre en 1902"
+   ],
+   "page": "230"
+  }
+ ],
+ "corrections": [],
+ "discarded": [
+  {
+   "what": "Margarita y Enriqueta Martín Ceñudo (Gaceta de Madrid, 1899/306) como hermanas",
+   "reason": "El anuncio da a Margarita por hija de Domingo y Damiana, y a Enriqueta por hija de padres desconocidos."
+  },
+  {
+   "what": "María y Enriqueta de la Cruz Expósito, y las demás personas apellidadas Expósito, como hermanos",
+   "reason": "Era el apellido de los niños abandonados: compartirlo no indica familia."
+  },
+  {
+   "what": "Joaquín Collado y Rubio con Nicanora y Santiago Collado Rubio",
+   "reason": "Nació en Alcázar de San Juan, sus padres se ignoran y también dijo llamarse Juan Maroto Manzanares."
+  },
+  {
+   "what": "Santiago Collado y Rubio con Joaquín Collado Cruz",
+   "reason": "Los dos son hijos de Felipe y Micaela, pero el segundo apellido es distinto. Queda como pista."
+  },
+  {
+   "what": "Las parejas que solo comparten un apellido: Notario, Quesada, Blanco, Demetrio, Lara, Robles, Moreno",
+   "reason": "Un solo apellido corriente no indica familia."
+  },
+  {
+   "what": "Las personas de apellidos muy corrientes sin otro dato común: Pérez García, Moreno Sanz, López García, Sánchez Sánchez, Pérez Fernández, Fernández García, González Martínez",
+   "reason": "Por azar se esperan varias con esos mismos dos apellidos."
+  },
+  {
+   "what": "Los Valdés o Baldes Echeverría como una sola familia",
+   "reason": "Hay al menos tres parejas de padres distintas."
+  },
+  {
+   "what": "Andrés Mateo Mateos (1892) con los hermanos Mateo Mateo (1886)",
+   "reason": "Se le creía de Lorca o de la Casa Cuna de Murcia, y puede ser el mismo Andrés de 1886."
+  },
+  {
+   "what": "María Fonte y Andrés de Alcolá como pareja",
+   "reason": "Él era su dueño y el padre de su hijo. No es una pareja, y la ficha ya lo dice con esas palabras."
+  }
+ ],
+ "leads": [
+  {
+   "what": "¿Son hermanos Santiago Collado y Rubio (1893) y Joaquín Collado Cruz (1907)? Los padres de los dos se llaman Felipe y Micaela.",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "seen_in": "Gaceta de Madrid, 1893/024 y 1907/236"
+  }
+ ]
+}
