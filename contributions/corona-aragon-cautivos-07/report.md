@@ -27,9 +27,9 @@ Sixteen letters of register 3974 of the chancery of the Crown of Aragon. The emp
 
 ## What was not read
 
-- Register 3974 was not read whole. The handwriting search and the pages seen show about twenty-five more letters of this kind: pages 41, 51-52, 63-65, 69, 80, 81, 85, 105, 125-126, 128, 130-131, 148, 150, 176, 186, 209, 220-222, 240-241, 246, 254-255, 257-260, 312, 326, 350-351, 360-361, 391, 392-393 and 458. They go in a later batch.
+- Register 3974 was not read whole. The handwriting search and the pages seen gave thirty-four more letters of this kind. They are in the batches corona-aragon-cautivos-08 and corona-aragon-cautivos-09. There may be others.
 - The ordinary clauses of the letters were not copied. They are marked with […].
-- The licence of Diego Fernández, which other letters of the register give as their model, was not found. Pages 9 to 12 and 15 to 24 do not have it. The archive says that the register has several cancelled foliations. The report of the batch corona-aragon-cautivos-06 says folio 8: the number may also be read 9.
+- The licence of Diego Fernández, which other letters of the register give as their model, is on pages 219-221. It is in the batch corona-aragon-cautivos-09 (B).
 - The papers that the petitioners showed, and any later news of the captives, were not looked for.
 - No printed edition or study of these letters was looked for.
 
