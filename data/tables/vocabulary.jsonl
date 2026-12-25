@@ -2,6 +2,41 @@
 {"vocabulary": "access", "code": "image", "label_en": "image", "label_es": "imagen", "definition_en": "We read the image of at least part of it"}
 {"vocabulary": "access", "code": "text", "label_en": "text", "label_es": "texto", "definition_en": "We read an automatic transcription or OCR"}
 {"vocabulary": "access", "code": "through_study", "label_en": "through study", "label_es": "a través de un estudio", "definition_en": "We know it from an edition or study"}
+{"vocabulary": "argument_act", "code": "asks", "label_en": "asks", "label_es": "pide"}
+{"vocabulary": "argument_act", "code": "doubts", "label_en": "doubts", "label_es": "duda"}
+{"vocabulary": "argument_act", "code": "orders", "label_en": "orders", "label_es": "manda"}
+{"vocabulary": "argument_act", "code": "states", "label_en": "states", "label_es": "afirma o niega", "definition_en": "It says that something is so, or that it is not"}
+{"vocabulary": "argument_kind", "code": "character", "label_en": "character", "label_es": "carácter o costumbres", "definition_en": "Habits, language, way of living"}
+{"vocabulary": "argument_kind", "code": "comparison", "label_en": "comparison", "label_es": "comparación"}
+{"vocabulary": "argument_kind", "code": "harm", "label_en": "harm", "label_es": "daño o peligro", "definition_en": "Danger or damage, to them or by them"}
+{"vocabulary": "argument_kind", "code": "measure", "label_en": "measure", "label_es": "medida", "definition_en": "What should be done"}
+{"vocabulary": "argument_kind", "code": "motive", "label_en": "motive", "label_es": "motivo", "definition_en": "Why somebody does it"}
+{"vocabulary": "argument_kind", "code": "origin", "label_en": "origin", "label_es": "origen", "definition_en": "Birth, descent, homeland"}
+{"vocabulary": "argument_kind", "code": "right", "label_en": "right", "label_es": "derecho", "definition_en": "Custom, possession, title, proof, law"}
+{"vocabulary": "argument_kind", "code": "status", "label_en": "status", "label_es": "condición", "definition_en": "Free, enslaved, resident, a body or not"}
+{"vocabulary": "argument_kind", "code": "worth", "label_en": "worth", "label_es": "valía", "definition_en": "Honour, religion as merit"}
+{"vocabulary": "argument_link_basis", "code": "inferred", "label_en": "inferred", "label_es": "lo deduce un lector", "definition_en": "A reader saw it"}
+{"vocabulary": "argument_link_basis", "code": "stated", "label_en": "stated", "label_es": "lo dice el documento", "definition_en": "The document itself says that one replies to the other"}
+{"vocabulary": "argument_link_kind", "code": "answers", "label_en": "answers", "label_es": "contesta", "definition_en": "It replies on the same point"}
+{"vocabulary": "argument_link_kind", "code": "decides_on", "label_en": "decides on", "label_es": "decide sobre", "definition_en": "A ruling or an order settles it"}
+{"vocabulary": "argument_link_kind", "code": "takes_up", "label_en": "takes up", "label_es": "retoma", "definition_en": "It gives the same reason again, or relies on it"}
+{"vocabulary": "argument_side", "code": "against", "label_en": "against", "label_es": "en contra", "definition_en": "Against those to whom the name is applied"}
+{"vocabulary": "argument_side", "code": "for", "label_en": "for", "label_es": "a favor", "definition_en": "Of those to whom the name is applied"}
+{"vocabulary": "argument_side", "code": "neither", "label_en": "neither", "label_es": "ni a favor ni en contra"}
+{"vocabulary": "argument_side", "code": "unclear", "label_en": "unclear", "label_es": "no está claro"}
+{"vocabulary": "argument_text_kind", "code": "answer", "label_en": "answer", "label_es": "contestación"}
+{"vocabulary": "argument_text_kind", "code": "appeal", "label_en": "appeal", "label_es": "recurso"}
+{"vocabulary": "argument_text_kind", "code": "claim", "label_en": "claim", "label_es": "demanda"}
+{"vocabulary": "argument_text_kind", "code": "deed", "label_en": "deed", "label_es": "escritura"}
+{"vocabulary": "argument_text_kind", "code": "letter", "label_en": "letter", "label_es": "carta"}
+{"vocabulary": "argument_text_kind", "code": "order", "label_en": "order", "label_es": "orden"}
+{"vocabulary": "argument_text_kind", "code": "petition", "label_en": "petition", "label_es": "petición"}
+{"vocabulary": "argument_text_kind", "code": "power_of_attorney", "label_en": "power of attorney", "label_es": "poder"}
+{"vocabulary": "argument_text_kind", "code": "reply", "label_en": "reply", "label_es": "réplica"}
+{"vocabulary": "argument_text_kind", "code": "report", "label_en": "report", "label_es": "informe"}
+{"vocabulary": "argument_text_kind", "code": "ruling", "label_en": "ruling", "label_es": "sentencia"}
+{"vocabulary": "argument_text_kind", "code": "statement", "label_en": "statement", "label_es": "declaración"}
+{"vocabulary": "argument_text_kind", "code": "testament", "label_en": "testament", "label_es": "testamento"}
 {"vocabulary": "aspect", "code": "affected", "label_en": "affected", "label_es": "afectados", "definition_en": "touched by it, and the speaker does not say how. Use a more exact code when you can"}
 {"vocabulary": "aspect", "code": "captured", "label_en": "captured", "label_es": "cautivados"}
 {"vocabulary": "aspect", "code": "convicted", "label_en": "convicted", "label_es": "condenados"}
@@ -142,6 +177,10 @@
 {"vocabulary": "collective_type", "code": "town_council", "label_en": "town council", "label_es": "concejo"}
 {"vocabulary": "collective_type", "code": "trade", "label_en": "trade", "label_es": "oficio"}
 {"vocabulary": "collective_type", "code": "work_crew", "label_en": "work crew", "label_es": "cuadrilla de trabajo"}
+{"vocabulary": "composed_by", "code": "authority", "label_en": "authority", "label_es": "una autoridad"}
+{"vocabulary": "composed_by", "code": "lawyer", "label_en": "lawyer", "label_es": "un letrado o procurador"}
+{"vocabulary": "composed_by", "code": "not_stated", "label_en": "not stated", "label_es": "no consta"}
+{"vocabulary": "composed_by", "code": "party", "label_en": "party", "label_es": "la persona interesada", "definition_en": "The person concerned chose the words, also through a notary"}
 {"vocabulary": "concerns", "code": "life", "label_en": "life", "label_es": "vida", "definition_en": "None of those is recorded. There may be another charge, such as theft or killing"}
 {"vocabulary": "concerns", "code": "marginalisation", "label_en": "marginalisation", "label_es": "marginación", "definition_en": "A group name, a measure against a group, or a charge for what people believed, were or how they lived (17 codes) stands behind the event. Worked out by the program, never entered"}
 {"vocabulary": "correction_cause", "code": "already_published", "label_en": "already published", "label_es": "ya publicado"}
@@ -663,6 +702,9 @@
 {"vocabulary": "presence", "code": "present", "label_en": "present", "label_es": "estuvo allí", "definition_en": "The source places them there and says nothing about arriving or leaving"}
 {"vocabulary": "presence", "code": "sent_to", "label_en": "sent to", "label_es": "enviado allí", "definition_en": "By an order. Nobody says that they arrived"}
 {"vocabulary": "presence", "code": "sought_in", "label_en": "sought in", "label_es": "buscado allí", "definition_en": "An authority looked for them there. It does not place them there"}
+{"vocabulary": "reaches_us", "code": "copied", "label_en": "copied", "label_es": "copiado", "definition_en": "The text itself is there"}
+{"vocabulary": "reaches_us", "code": "not_stated", "label_en": "not stated", "label_es": "no consta"}
+{"vocabulary": "reaches_us", "code": "retold", "label_en": "retold", "label_es": "contado por otro", "definition_en": "Somebody else reports it: \"he said that…\""}
 {"vocabulary": "read_from", "code": "catalogue", "label_en": "catalogue", "label_es": "catálogo"}
 {"vocabulary": "read_from", "code": "edition_or_study", "label_en": "edition or study", "label_es": "edición o estudio"}
 {"vocabulary": "read_from", "code": "htr", "label_en": "htr", "label_es": "HTR", "definition_en": "Automatic reading of handwriting"}
@@ -675,6 +717,12 @@
 {"vocabulary": "reader", "code": "archive_staff", "label_en": "archive staff", "label_es": "personal del archivo"}
 {"vocabulary": "reader", "code": "ocr_software", "label_en": "ocr software", "label_es": "programa de OCR"}
 {"vocabulary": "reader", "code": "person", "label_en": "person", "label_es": "persona"}
+{"vocabulary": "reading_level", "code": "cannot_tell", "label_en": "cannot tell", "label_es": "no se puede saber", "definition_en": "What we have read does not tell"}
+{"vocabulary": "reading_level", "code": "document_tells", "label_en": "document tells", "label_es": "lo cuenta el documento", "definition_en": "The document tells what was done with the word"}
+{"vocabulary": "reading_level", "code": "words_show", "label_en": "words show", "label_es": "lo muestran las palabras", "definition_en": "The words themselves show it"}
+{"vocabulary": "reading_state", "code": "accepted", "label_en": "accepted", "label_es": "aceptada", "definition_en": "A person has accepted it"}
+{"vocabulary": "reading_state", "code": "proposal", "label_en": "proposal", "label_es": "propuesta", "definition_en": "Nobody has accepted it yet"}
+{"vocabulary": "reading_state", "code": "rejected", "label_en": "rejected", "label_es": "rechazada", "definition_en": "A person has rejected it"}
 {"vocabulary": "reality", "code": "absence", "label_en": "absence", "label_es": "ausencia", "definition_en": "The source says that this was NOT there or did not happen (\"there are no gitanos here\"). Left out of counts and maps"}
 {"vocabulary": "reality", "code": "alleged", "label_en": "alleged", "label_es": "alegado"}
 {"vocabulary": "reality", "code": "attempted", "label_en": "attempted", "label_es": "intentado"}
@@ -682,6 +730,8 @@
 {"vocabulary": "reality", "code": "established", "label_en": "established", "label_es": "constatado"}
 {"vocabulary": "reality", "code": "ordered", "label_en": "ordered", "label_es": "ordenado", "definition_en": "Ordered; it may not have been done"}
 {"vocabulary": "reality", "code": "versions_differ", "label_en": "versions differ", "label_es": "las versiones difieren", "definition_en": "Only in the summary of an event: its sources disagree. Read the claims reality_is"}
+{"vocabulary": "reasons_given", "code": "given", "label_en": "given", "label_es": "las da", "definition_en": "The decision gives its reasons"}
+{"vocabulary": "reasons_given", "code": "none_given", "label_en": "none given", "label_es": "no da ninguna", "definition_en": "The decision was read whole and gives no reason"}
 {"vocabulary": "relation", "code": "contradicts", "label_en": "contradicts", "label_es": "contradice"}
 {"vocabulary": "relation", "code": "not_judged", "label_en": "not judged", "label_es": "sin comprobar", "definition_en": "The words come from the same place in the document. Nobody has checked that they say what the claim says"}
 {"vocabulary": "relation", "code": "supports", "label_en": "supports", "label_es": "apoya", "definition_en": "The words say what the claim says: a reader judged it, or the words of the claim stand in them"}
@@ -1178,6 +1228,7 @@
 {"vocabulary": "voice", "code": "ours", "label_en": "ours", "label_es": "nuestra", "definition_en": "It is our own reading"}
 {"vocabulary": "voice", "code": "period", "label_en": "period", "label_es": "de la época", "definition_en": "Somebody of the time says it, in the document itself"}
 {"vocabulary": "voice", "code": "period_as_reported", "label_en": "period as reported", "label_es": "de la época, según otro", "definition_en": "Somebody of the time says it, but we have it through a catalogue, an index or a study"}
+{"vocabulary": "withdrawal", "code": "misread", "label_en": "misread", "label_es": "mal leído", "definition_en": "A second look at the document reads other words, and the first reading changed the meaning. The new reading is another passage"}
 {"vocabulary": "withdrawal", "code": "not_in_quotation_marks", "label_en": "not in quotation marks", "label_es": "sin comillas", "definition_en": "Whole block taken without a reader saying that all of it is the document"}
 {"vocabulary": "withdrawal", "code": "our_words", "label_en": "our words", "label_es": "palabras nuestras", "definition_en": "Holds words that are not in the document"}
 {"vocabulary": "withdrawal", "code": "several_documents", "label_en": "several documents", "label_es": "varios documentos", "definition_en": "Joined words of more than one document"}

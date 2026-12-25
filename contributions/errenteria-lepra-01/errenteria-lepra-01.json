@@ -1,0 +1,3334 @@
+{
+ "schema": 3,
+ "batch": "errenteria-lepra-01",
+ "study": "conversos_lepers",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "errenteria-lepra-01/report.md"
+ ],
+ "sources": {
+  "l8": {
+   "id": "F-990add5d6150",
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 8",
+   "type": "catalogue",
+   "date": "1561",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3270076",
+   "method": "image"
+  },
+  "e17": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 9, 0003R-0005R",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1565-01-17",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3269902",
+   "method": "image"
+  },
+  "e24": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 9, 0005V-0008R",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1565-01-24",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3269904",
+   "method": "image"
+  },
+  "f15": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 9, 0011R-0011V",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1565-02-15",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3269996",
+   "method": "image"
+  },
+  "f21": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 9, 0012R-0013R",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1565-02-21",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3270086",
+   "method": "image"
+  },
+  "f28": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 9, 0013R-0013V",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1565-02-28",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3270088",
+   "method": "image"
+  },
+  "s12": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 9, 0033R-0033V",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1565-09-12",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3269260",
+   "method": "image"
+  },
+  "m66": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 9, 0054V-0055R",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1566-05-22",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3269999",
+   "method": "image"
+  },
+  "m67": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 9, 0077V-0078R",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1567-05-24",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3269441",
+   "method": "image"
+  },
+  "o69": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 9, 0149R-0149R",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1569-10-28",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3270470",
+   "method": "image"
+  },
+  "n69": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 9, 0149V-0150R",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1569-11-04",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3269107",
+   "method": "image"
+  },
+  "m70": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 9, 0164V-0165R",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1570-05-17",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3269645",
+   "method": "image"
+  },
+  "j07": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 9, 0165V-0166R",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1570-06-07",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3269647",
+   "method": "image"
+  },
+  "j21": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 9, 0166R-0166V",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1570-06-21",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3269648",
+   "method": "image"
+  },
+  "l02": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 9, 0166V-0166V",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1570-07-02",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3269649",
+   "method": "image"
+  },
+  "l05": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 9, 0166V-0167R",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1570-07-05",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3269738",
+   "method": "image"
+  },
+  "l19": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 9, 0168R-0168V",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1570-07-19",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3269740",
+   "method": "image"
+  },
+  "x09": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 12, 0058V-0060R",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1609-06-17",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3270134",
+   "method": "image"
+  },
+  "x10": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 12, 0106V-0108V",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1610-10-20",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3271023",
+   "method": "image"
+  },
+  "x11": {
+   "shelfmark": "Archivo Municipal de Errenteria, A/1, Lib. 12, 0138V-0140R",
+   "title": "Actas del concejo de Rentería",
+   "type": "register",
+   "date": "1611-04-06",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3271509",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "lop": {
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Preboste, portero y carcelero de Rentería. En 1609 el médico lo declaró leproso: perdió el oficio y lo llevaron en procesión al hospital de la Magdalena. En 1610 fue a Pamplona, y a la vuelta la serora no quiso abrirle. En 1611 dijo que estaba curado y volvió a casa con su mujer y sus hijos.",
+   "spellings": [
+    "Lope de Amasorrain",
+    "Lope de Amasorrarayn",
+    "Lope de Amasorrarain"
+   ],
+   "name": "Lope de Amasorrarain"
+  },
+  "mju": {
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Mujer de Lope de Amasorrarain, de Rentería. En 1609 pidió al concejo que recibieran a su marido, enfermo de lepra, en la Magdalena, y que lo sustentaran con la limosna del hospital.",
+   "spellings": [
+    "Maria Juan de Yradi",
+    "Mari Juan de Yradi"
+   ],
+   "name": "María Juan de Iradi"
+  },
+  "vgf": {
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Licenciado, médico asalariado de Rentería. En 1609 declaró que Lope de Amasorrarain tenía lepra. En 1610 un alcalde quiso despedirlo.",
+   "spellings": [
+    "Basco Gomez Freire",
+    "Gomes Freire"
+   ],
+   "name": "Vasco Gómez Freire"
+  },
+  "mag": {
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Cirujano de Rentería. En 1609 reconoció a Lope de Amasorrarain y juró que tenía lepra.",
+   "name": "Martín de Aguinaga"
+  },
+  "jeg": {
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Vecino de Rentería. En 1609 lo nombraron preboste en lugar de Lope de Amasorrarain, con la mitad del salario.",
+   "name": "Juanes de Eguiniz"
+  },
+  "jlc": {
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Regidor de Rentería y mayordomo de la Magdalena en 1610. Le mandaron volver a poner a Lope de Amasorrarain en su aposento.",
+   "spellings": [
+    "Joan Lopez de Çelayandia"
+   ],
+   "name": "Joan López de Celayandia"
+  },
+  "mca": {
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Mayordomo de la Magdalena de Rentería en 1609, cuando ingresó Lope de Amasorrarain. En 1611 era regidor. La lectura de su apellido es dudosa.",
+   "name": "Martín de Cascarraga"
+  },
+  "ser": {
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Cuidaba del hospital de leprosos de Rentería. En 1610 no quiso recibir de nuevo a Lope de Amasorrarain. En 1611 le mandaron devolverle su cama.",
+   "descriptor": "[serora de la Magdalena de Rentería, 1610]"
+  },
+  "msu": {
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Capitán, alcalde de Rentería en 1610 y 1611. Le encargaron escribir a la Inquisición sobre los brujos de la villa llevados a Logroño.",
+   "name": "Miguel Suárez"
+  },
+  "ver": {
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Hija de unos vecinos de Bera, en Navarra. En enero de 1565 su pueblo pidió que la recogieran en la Magdalena de Rentería. El concejo aceptó, si el médico confirmaba la lepra. No consta si ingresó entonces.",
+   "descriptor": "[muchacha de Bera, enferma de lepra, 1565]"
+  },
+  "mve": {
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Ella y sus parientes querían que entrara en la Magdalena de Rentería, con treinta ducados y sus camas. El concejo la admitió en mayo de 1566. En julio de 1570 el médico dijo que una moza de Bera que estaba allí ya estaba sana.",
+   "descriptor": "[moza de Bera, enferma de lepra, 1566-1570]"
+  },
+  "moz": {
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Mozo enfermo que estaba en el hospital de leprosos de Rentería. En julio de 1570 el médico dijo que estaba «sano y bueno».",
+   "descriptor": "[mozo del pastor, ingresado en la Magdalena de Rentería, 1570]"
+  },
+  "mon": {
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "El concejo de Rentería no quiso recibirla en la Magdalena en 1567, porque la casa era pobre y ella no traía con qué mantenerse.",
+   "descriptor": "[monja de Alkiza, enferma de lepra, 1567]"
+  },
+  "ber": {
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Casero de un caserío de Rentería, natural del valle de Oiartzun. En noviembre de 1569 el médico lo declaró leproso, y el concejo lo echó con su mujer y su hijo en tres días.",
+   "spellings": [
+    "Martin de Berdabio",
+    "Martin de Berdavyo",
+    "Martin de Verdavyo"
+   ],
+   "name": "Martín de Berdabio"
+  },
+  "bmu": {
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Casera de un caserío de Rentería, natural del valle de Oiartzun. En noviembre de 1569 el concejo la echó de la villa con su marido y su hijo, por leprosa.",
+   "descriptor": "[mujer de Martín de Berdabio, enferma de lepra, 1569]"
+  },
+  "bhi": {
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "No quiso dejarse ver por el médico. Decían que tenía lepra. En noviembre de 1569 lo echaron de Rentería con sus padres.",
+   "descriptor": "[hijo de Martín de Berdabio, 1569]"
+  },
+  "myh": {
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Tenía el caserío donde vivían Martín de Berdabio y su familia. En 1569 el concejo de Rentería le mandó echarlos, so pena de tres mil maravedís.",
+   "spellings": [
+    "Madalena de Yhalar"
+   ],
+   "name": "Madalena de Ihalar"
+  },
+  "mma": {
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Vecina de Rentería, enferma de lepra en 1570. Su yerno pidió que la llevaran a la Magdalena. El concejo dijo que solo si tenía bienes, y él ofreció doce ducados. El 19 de julio aún no la habían admitido.",
+   "spellings": [
+    "Mari Martin de Ayet",
+    "Mari Martin de Ayerdi"
+   ],
+   "name": "Mari Martín de Ayerdi"
+  },
+  "msa": {
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Vecino de Rentería. En 1570 pidió tres veces que su suegra, enferma de lepra, saliera de su casa y entrara en la Magdalena. Ofreció doce ducados para mantenerla.",
+   "name": "Miguel de Sara"
+  },
+  "mre": {
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Mujer de Miguel de Sara, de Rentería. En julio de 1570 pidió al concejo que su madre, enferma de lepra, entrara en la Magdalena.",
+   "spellings": [
+    "Maria Ruiz de Elorbide"
+   ],
+   "name": "María Ruiz de Elorbide"
+  },
+  "mlo": {
+   "sex": "female",
+   "level": "background",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Monja del hospital de la Magdalena de Rentería en 1570. La llamaron cuando el médico dijo que dos enfermos ya estaban sanos.",
+   "spellings": [
+    "Mari Lopez de Lasao"
+   ],
+   "name": "Mari López de Lasao"
+  },
+  "mye": {
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Cirujano de Rentería. En 1570 visitó dos veces con el médico a una moza enferma ingresada en la Magdalena.",
+   "not_to_confuse_with": "El cirujano de 1570; hay un regidor del mismo nombre en 1565 y otro en 1609",
+   "name": "Miguel de Yerobi"
+  },
+  "yri": {
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "conversos_lepers"
+   ],
+   "summary_es": "Notario y vecino de Bera, en Navarra. En 1565 y 1566 escribió a Rentería para que recogieran a una enferma de lepra de su pueblo.",
+   "spellings": [
+    "Martin de Yribarren"
+   ],
+   "name": "Martín de Yribarren"
+  }
+ },
+ "events": {
+  "cat": {
+   "title_es": "Rentería manda llevar a Catalina a la Magdalena, por leprosa, después de las completas",
+   "type": "MEASURE",
+   "date": "1561-03",
+   "description_es": "El médico Enciso juró que tenía la enfermedad de San Lázaro. El concejo mandó a los mayordomos y a la monja del hospital recibirla al día siguiente, «dia de San Lazaro», «con la pompa acostumbrada», y avisar al pueblo en la misa mayor. El papel está roto y el día no se lee.",
+   "source": "l8",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 1r y 1v",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "response": "granted",
+   "places_affected": [
+    {
+     "place": "Rentería (Gipuzkoa)"
+    }
+   ]
+  },
+  "vac": {
+   "title_es": "Rentería acepta en la Magdalena a una muchacha de Bera con lepra",
+   "type": "RELIEF",
+   "date": "1565-01-24",
+   "description_es": "Bera, en Navarra, lo pidió por carta el 17 de enero. Ofreció una limosna de sus parientes y cuidar de la que se recogía para el hospital. Lo votaron todos los vecinos en la iglesia. Antes la tenía que ver el médico.",
+   "source": "e24",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 5v",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "places_affected": [
+    {
+     "place": "Bera (Navarra)"
+    }
+   ],
+   "response": "granted"
+  },
+  "pob": {
+   "title_es": "Rentería manda traer veinticuatro fanegas para repartir entre los pobres",
+   "type": "RELIEF",
+   "date": "1565-02-15",
+   "description_es": "Muchos pasaban trabajo y hambre por el mal tiempo, y pidieron ayuda. El concejo general acordó, por unanimidad, traerlas de San Sebastián. El acta no dice de qué grano; la ficha del archivo dice que era trigo.",
+   "source": "f15",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 11",
+   "groups": [
+    "POV.POOR"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "response": "granted",
+   "places_affected": [
+    {
+     "place": "Rentería (Gipuzkoa)"
+    }
+   ]
+  },
+  "vis": {
+   "title_es": "Rentería manda que el médico vea a Madalenxo, por si tiene lepra",
+   "type": "MEASURE",
+   "date": "1565-02-15",
+   "description_es": "Había llegado a los oídos del concejo que estaba enferma y se recelaba que era lepra. Si lo era, la villa tenía «para los tales» el hospital de la Magdalena.",
+   "source": "f15",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 11",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "places_affected": [
+    {
+     "place": "Rentería (Gipuzkoa)"
+    }
+   ]
+  },
+  "lle": {
+   "title_es": "Rentería decide llevar a Madalenxo a la Magdalena el domingo",
+   "type": "MEASURE",
+   "date": "1565-02-28",
+   "description_es": "El médico había dicho que estaba muy enferma de lepra y que convenía encerrarla. El concejo mandó hablarlo con los vecinos al día siguiente y llevarla «antes que a alguno sea pegado», «con la solenidad que se rrequiere». No consta que se hiciera.",
+   "source": "f28",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 13r y 13v",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "places_affected": [
+    {
+     "place": "Rentería (Gipuzkoa)"
+    }
+   ]
+  },
+  "v66": {
+   "title_es": "Rentería admite en la Magdalena a una moza de Bera con lepra",
+   "type": "RELIEF",
+   "date": "1566-05-22",
+   "description_es": "Ella y sus parientes querían que entrara, según la carta de Martín de Yribarren. Traería treinta ducados y sus camas. El concejo mandó recibirla.",
+   "source": "m66",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 54v y 55r",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "places_affected": [
+    {
+     "place": "Bera (Navarra)"
+    }
+   ],
+   "response": "granted"
+  },
+  "alk": {
+   "title_es": "Rentería no acepta en la Magdalena a una monja de Alkiza con lepra",
+   "type": "MEASURE",
+   "date": "1567-05-24",
+   "description_es": "Lo pidió su pueblo por carta. Los vecinos, juntos en concejo general, dijeron que no: la casa era pobre, no tenía renta, y ella no traía con qué mantenerse.",
+   "source": "m67",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 77v y 78r",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "places_affected": [
+    {
+     "place": "Alkiza (Gipuzkoa)"
+    }
+   ],
+   "response": "denied"
+  },
+  "cg9": {
+   "title_es": "Los vecinos de Rentería dejan al regimiento decidir sobre Martín de Berdabio y su mujer",
+   "type": "MEASURE",
+   "date": "1569-10-28",
+   "description_es": "Se decía que tenían lepra. El concejo general trató de si debía verlos el médico y si se les debía admitir en la Magdalena, «como otros pobres».",
+   "source": "o69",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 149r",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "places_affected": [
+    {
+     "place": "Rentería (Gipuzkoa)"
+    }
+   ]
+  },
+  "exp": {
+   "title_es": "Rentería echa a Martín de Berdabio, a su mujer y a su hijo por leprosos",
+   "type": "MEASURE",
+   "date": "1569-11-04",
+   "description_es": "El médico declaró enfermos al matrimonio. El hijo no se dejó ver. El concejo les dio tres días para irse, porque eran de Oiartzun, que tenía su propia Magdalena, y la de Rentería no podía mantener a los que ya estaban. Prohibió a todos tratar con ellos. Pena: tres mil maravedís.",
+   "source": "n69",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 149v y 150r",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "places_affected": [
+    {
+     "place": "Oiartzun (Gipuzkoa)"
+    }
+   ]
+  },
+  "ncu": {
+   "title_es": "El médico dice que una enferma de la Magdalena de Rentería no está curada",
+   "type": "EVERYDAY",
+   "date": "1570-06-07",
+   "description_es": "El concejo le había mandado visitarla el 17 de mayo. La vio una o dos veces. No se sabe su nombre. Quizá era la moza de Bera que en julio dio por sana.",
+   "source": "j07",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 165v y 166r",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "places_affected": [
+    {
+     "place": "Rentería (Gipuzkoa)"
+    }
+   ]
+  },
+  "ped": {
+   "title_es": "Miguel de Sara pide que lleven a su suegra a la Magdalena de Rentería",
+   "type": "MEASURE",
+   "date": "1570-06-21",
+   "description_es": "Dijo que tenía lepra y que convenía apartarla de la gente de su casa. Era vecina de la villa. El concejo contestó que lo trataría con el pueblo y los clérigos.",
+   "source": "j21",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 166r",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "response": "referred",
+   "places_affected": [
+    {
+     "place": "Rentería (Gipuzkoa)"
+    }
+   ]
+  },
+  "bie": {
+   "title_es": "Rentería solo admitirá a Mari Martín de Ayerdi en la Magdalena si tiene bienes",
+   "type": "MEASURE",
+   "date": "1570-07-02",
+   "description_es": "Lo dijeron algunos vecinos en el concejo general: si tenía bienes para llevar al hospital, que entrara, «y sino, que no», porque la casa no tenía con qué mantenerla.",
+   "source": "l02",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 166v",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "response": "partial",
+   "places_affected": [
+    {
+     "place": "Rentería (Gipuzkoa)"
+    }
+   ]
+  },
+  "doc": {
+   "title_es": "Miguel de Sara ofrece doce ducados para que admitan a su suegra en la Magdalena",
+   "type": "OWN_ACTION",
+   "date": "1570-07-05",
+   "description_es": "Eran para mantenerla. El concejo dijo que lo vería. El 19 de julio su mujer, María Ruiz de Elorbide, volvió a pedirlo, y le contestaron que se hablaría con el pueblo.",
+   "source": "l05",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 166v y 167r",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "response": "referred",
+   "places_affected": [
+    {
+     "place": "Rentería (Gipuzkoa)"
+    }
+   ]
+  },
+  "san": {
+   "title_es": "El médico da por sanos a una moza de Bera y a un mozo que estaban en la Magdalena de Rentería",
+   "type": "MEASURE",
+   "date": "1570-07-19",
+   "description_es": "La moza la había visto dos veces, con el cirujano Miguel de Yerobi. El concejo llamó a la monja del hospital y mandó hablarlo con el pueblo. No consta si salieron.",
+   "source": "l19",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 168v",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "places_affected": [
+    {
+     "place": "Rentería (Gipuzkoa)"
+    }
+   ]
+  },
+  "lpe": {
+   "title_es": "María Juan de Iradi pide que reciban a su marido leproso en la Magdalena",
+   "type": "RELIEF",
+   "date": "1609-06-17",
+   "description_es": "Lope de Amasorrarain no podía valerse. Ella pidió que lo mantuvieran con la limosna del hospital. El concejo mandó que lo vieran el médico y el cirujano.",
+   "source": "x09",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 58v, 59r y 59v",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "response": "granted",
+   "places_affected": [
+    {
+     "place": "Rentería (Gipuzkoa)"
+    }
+   ]
+  },
+  "lof": {
+   "title_es": "Lope de Amasorrarain pierde el oficio de preboste de Rentería por leproso",
+   "type": "MEASURE",
+   "date": "1609-06-17",
+   "description_es": "Era también portero y carcelero. El concejo dijo que ya no podía servir el oficio y nombró a Juanes de Eguiniz, con la mitad del salario, porque Lope había servido hasta entonces.",
+   "source": "x09",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 58v, 59r y 59v",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "places_affected": [
+    {
+     "place": "Rentería (Gipuzkoa)"
+    }
+   ]
+  },
+  "lin": {
+   "title_es": "Rentería manda llevar a Lope de Amasorrarain en procesión a la Magdalena",
+   "type": "MEASURE",
+   "date": "1609-06-17",
+   "description_es": "El médico y el cirujano juraron que tenía lepra. Todos los vecinos y los clérigos debían acompañarlo el domingo, después de vísperas. Para mantenerlo, devolvieron al hospital la renta de la cuarta parte de un molino, que el concejo le había quitado porque llevaba años sin enfermos.",
+   "source": "x09",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 58v, 59r y 59v",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "places_affected": [
+    {
+     "place": "Rentería (Gipuzkoa)"
+    }
+   ]
+  },
+  "lpa": {
+   "title_es": "Lope de Amasorrarain sale de la Magdalena y va a Pamplona a ganar el jubileo",
+   "type": "OWN_ACTION",
+   "date": "..1610-10-20",
+   "description_es": "De camino entró en el hospital de Pamplona. Allí le hicieron algunas curas, y volvió igual de enfermo. No consta la fecha.",
+   "source": "x10",
+   "reality": "established",
+   "level": "main",
+   "place": "Pamplona (Navarra)",
+   "place_role": "happened",
+   "page": "ff. 106v y 108v",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "date_kind": "within"
+  },
+  "lre": {
+   "title_es": "Rentería manda que vuelvan a dar a Lope de Amasorrarain su aposento en la Magdalena",
+   "type": "MEASURE",
+   "date": "1610-10-20",
+   "description_es": "Había vuelto de Pamplona y la serora no quiso recibirlo. El concejo mandó ponerlo ese mismo día donde estaba antes, y que el médico lo viera otra vez.",
+   "source": "x10",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 106v y 108v",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "response": "granted",
+   "places_affected": [
+    {
+     "place": "Rentería (Gipuzkoa)"
+    }
+   ]
+  },
+  "lcu": {
+   "title_es": "Lope de Amasorrarain dice que está curado y vuelve a su casa",
+   "type": "GRACE",
+   "date": "1611-04-06",
+   "description_es": "Dijo que Dios y la Magdalena le habían dado salud entera, y pidió permiso para volver a vivir con su mujer y sus hijos. El concejo se lo dio y mandó que la serora le devolviera su cama. No consta que lo viera un médico.",
+   "source": "x11",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 138v y 139r",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "response": "granted",
+   "places_affected": [
+    {
+     "place": "Rentería (Gipuzkoa)"
+    }
+   ]
+  },
+  "bpe": {
+   "title_es": "Rentería quiere que la Inquisición castigue en la villa a los brujos que llevó a Logroño",
+   "type": "MEASURE",
+   "date": "1610-10-20",
+   "description_es": "El concejo lo habló con el vicario. Encargó al alcalde Miguel Suárez escribir a los inquisidores y al licenciado Amasa, y llevar las cartas en persona si le parecía. El acta no da ningún nombre.",
+   "source": "x10",
+   "reality": "established",
+   "level": "main",
+   "place": "Rentería (Gipuzkoa)",
+   "place_role": "decided",
+   "page": "ff. 106v y 108v",
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "offences": [
+    "witchcraft"
+   ],
+   "places_affected": [
+    {
+     "place": "Logroño (La Rioja)"
+    }
+   ],
+   "response": "no_known_answer"
+  }
+ },
+ "collectives": {
+  "cas": {
+   "description_es": "Casa y hospital de la Magdalena de Rentería, para enfermos de lepra",
+   "type": "leper_house",
+   "place": "Rentería (Gipuzkoa)",
+   "date": "1561..1611",
+   "groups": [
+    "HEA.LEPROSY",
+    "HEA.HOSPITALISED"
+   ],
+   "level": "main",
+   "source": "m67",
+   "page": "ff. 77v y 78r",
+   "speaker": "administration"
+  },
+  "mal": {
+   "description_es": "Enfermas de la Magdalena de Rentería en 1570",
+   "type": "people_named_together",
+   "sex": "female",
+   "place": "Rentería (Gipuzkoa)",
+   "date": "1570-07-05",
+   "groups": [
+    "HEA.LEPROSY",
+    "HEA.HOSPITALISED"
+   ],
+   "level": "main",
+   "source": "l05",
+   "page": "ff. 166v y 167r",
+   "speaker": "administration"
+  },
+  "bru": {
+   "description_es": "Vecinos de Rentería acusados de brujería y llevados a la Inquisición de Logroño, antes de octubre de 1610",
+   "type": "people_named_together",
+   "place": "Rentería (Gipuzkoa)",
+   "date": "..1610-10-20",
+   "level": "main",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "speaker": "administration"
+  },
+  "cur": {
+   "description_es": "Vecinos pobres de Rentería en febrero de 1565",
+   "type": "people_named_together",
+   "place": "Rentería (Gipuzkoa)",
+   "date": "1565-02-15",
+   "groups": [
+    "POV.POOR"
+   ],
+   "level": "main",
+   "source": "f15",
+   "page": "ff. 11",
+   "speaker": "administration"
+  }
+ },
+ "claims": [
+  {
+   "subject": "P-e0daf719ac37",
+   "predicate": "takes_part_in",
+   "source": "l8",
+   "page": "ff. 1r y 1v",
+   "object": "cat",
+   "value": "affected",
+   "sequence": 2,
+   "harms": [
+    {
+     "code": "confinement"
+    }
+   ],
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-838d45f6b563",
+   "predicate": "takes_part_in",
+   "source": "l8",
+   "page": "ff. 1r y 1v",
+   "object": "cat",
+   "value": "petitioner"
+  },
+  {
+   "subject": "P-b36798d16896",
+   "predicate": "takes_part_in",
+   "source": "l8",
+   "page": "ff. 1r y 1v",
+   "object": "cat",
+   "value": "witness",
+   "quote": "estava tocada de la dicha emfermedad"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "l8",
+   "page": "ff. 1r y 1v",
+   "object": "cat",
+   "value": "author",
+   "quote": "con la pompa acostumbrada"
+  },
+  {
+   "subject": "P-e0daf719ac37",
+   "predicate": "group",
+   "source": "l8",
+   "page": "ff. 1r y 1v",
+   "value": "HEA.LEPROSY",
+   "term": "tocada de la",
+   "stance": "affirms",
+   "speaker": "physician",
+   "modality": "recorded",
+   "quote": "estava tocada de la dicha emfermedad",
+   "date": "1561-03"
+  },
+  {
+   "subject": "P-b36798d16896",
+   "predicate": "signature",
+   "source": "l8",
+   "page": "ff. 1r y 1v",
+   "value": "Firma como «Llicendo Enciso»",
+   "date": "1561-03"
+  },
+  {
+   "subject": "cat",
+   "predicate": "follows",
+   "source": "l8",
+   "page": "ff. 1r y 1v",
+   "object": "E-a3c5f8796816"
+  },
+  {
+   "subject": "ver",
+   "predicate": "takes_part_in",
+   "source": "e24",
+   "page": "ff. 5v",
+   "object": "vac",
+   "value": "beneficiary",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "e24",
+   "page": "ff. 5v",
+   "object": "vac",
+   "value": "author",
+   "quote": "todos en conformidad dixieron que se recebiese"
+  },
+  {
+   "subject": "yri",
+   "predicate": "takes_part_in",
+   "source": "e17",
+   "page": "ff. 3r, 4v y 5r",
+   "object": "vac",
+   "value": "petitioner",
+   "quote": "biene firmada de Martin de Yribarren, notario"
+  },
+  {
+   "subject": "ver",
+   "predicate": "group",
+   "source": "e17",
+   "page": "ff. 3r, 4v y 5r",
+   "value": "HEA.LEPROSY",
+   "term": "del mal de San Lazaro",
+   "stance": "affirms",
+   "speaker": "administration",
+   "modality": "alleged",
+   "date": "1565-01-17"
+  },
+  {
+   "subject": "ver",
+   "predicate": "resides_in",
+   "source": "e17",
+   "page": "ff. 3r, 4v y 5r",
+   "value": "Bera (Navarra)",
+   "place": "Bera (Navarra)",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1565-01-17"
+  },
+  {
+   "subject": "yri",
+   "predicate": "occupation",
+   "source": "e17",
+   "page": "ff. 3r, 4v y 5r",
+   "value": "notario",
+   "term": "notario",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1565-01-17"
+  },
+  {
+   "subject": "yri",
+   "predicate": "vecino_of",
+   "source": "m66",
+   "page": "ff. 54v y 55r",
+   "value": "Bera (Navarra)",
+   "place": "Bera (Navarra)",
+   "quote": "Martin de Yribarren, vezino de Bera",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1566-05-22"
+  },
+  {
+   "subject": "mve",
+   "predicate": "takes_part_in",
+   "source": "m66",
+   "page": "ff. 54v y 55r",
+   "object": "v66",
+   "value": "beneficiary",
+   "sequence": 1,
+   "quote": "hera su voluntad della e de sus parientes de benir a la yglesia e ospital de la Madalena",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "m66",
+   "page": "ff. 54v y 55r",
+   "object": "v66",
+   "value": "author"
+  },
+  {
+   "subject": "yri",
+   "predicate": "takes_part_in",
+   "source": "m66",
+   "page": "ff. 54v y 55r",
+   "object": "v66",
+   "value": "petitioner"
+  },
+  {
+   "subject": "mve",
+   "predicate": "group",
+   "source": "m66",
+   "page": "ff. 54v y 55r",
+   "value": "HEA.LEPROSY",
+   "term": "emfermedad de lepra",
+   "stance": "affirms",
+   "speaker": "administration",
+   "modality": "alleged",
+   "quote": "vna malata moça de emfermedad de lepra e mal contagioso",
+   "date": "1566-05-22"
+  },
+  {
+   "subject": "mve",
+   "predicate": "resides_in",
+   "source": "m66",
+   "page": "ff. 54v y 55r",
+   "value": "Bera (Navarra)",
+   "place": "Bera (Navarra)",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1566-05-22"
+  },
+  {
+   "subject": "mve",
+   "predicate": "property",
+   "source": "m66",
+   "page": "ff. 54v y 55r",
+   "value": "Traería treinta ducados y sus camas",
+   "quote": "traeria en dineros treynta ducados e sus camas",
+   "money": [
+    {
+     "kind": "alms",
+     "amount": "30 ducado",
+     "system": "CAS",
+     "system_inferred": true,
+     "words": "treynta ducados"
+    }
+   ],
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1566-05-22"
+  },
+  {
+   "subject": "ver",
+   "predicate": "possibly_same",
+   "source": "m66",
+   "page": "ff. 54v y 55r",
+   "object": "mve",
+   "probability": 45,
+   "arguments": [
+    "+ las dos son mozas de Bera con lepra",
+    "+ la misma persona escribe las dos cartas",
+    "+ las dos van a la Magdalena de Rentería",
+    "- en mayo de 1566 se pide de nuevo la entrada, como si no se hubiera hablado antes de ella",
+    "- en 1565 ya la habían aceptado",
+    "- la carta de 1566 ofrece otra cosa y no habla de la anterior"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced"
+  },
+  {
+   "subject": "cur",
+   "predicate": "takes_part_in",
+   "source": "f15",
+   "page": "ff. 11",
+   "object": "pob",
+   "value": "beneficiary",
+   "quote": "padesçian arto trabajo y anbre"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "f15",
+   "page": "ff. 11",
+   "object": "pob",
+   "value": "author"
+  },
+  {
+   "subject": "P-5b64910f9d2a",
+   "predicate": "takes_part_in",
+   "source": "f15",
+   "page": "ff. 11",
+   "object": "vis",
+   "value": "affected",
+   "sequence": 1,
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "f15",
+   "page": "ff. 11",
+   "object": "vis",
+   "value": "author"
+  },
+  {
+   "subject": "P-b36798d16896",
+   "predicate": "takes_part_in",
+   "source": "f15",
+   "page": "ff. 11",
+   "object": "vis",
+   "value": "mentioned"
+  },
+  {
+   "subject": "P-5b64910f9d2a",
+   "predicate": "partner_of",
+   "source": "f15",
+   "page": "ff. 11",
+   "object": "P-ff6331376032",
+   "quote": "en tienpo amiga de Hernaot de Burdano",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1565-02-15"
+  },
+  {
+   "subject": "P-5b64910f9d2a",
+   "predicate": "called",
+   "source": "f15",
+   "page": "ff. 11",
+   "value": "Maxalen",
+   "term": "Maxalen",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1565-02-15"
+  },
+  {
+   "subject": "P-5b64910f9d2a",
+   "predicate": "takes_part_in",
+   "source": "f28",
+   "page": "ff. 13r y 13v",
+   "object": "lle",
+   "value": "affected",
+   "sequence": 3,
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "f28",
+   "page": "ff. 13r y 13v",
+   "object": "lle",
+   "value": "author",
+   "quote": "llebarle el domingo primero benidero con la solenidad que se rrequiere"
+  },
+  {
+   "subject": "P-b36798d16896",
+   "predicate": "takes_part_in",
+   "source": "f28",
+   "page": "ff. 13r y 13v",
+   "object": "lle",
+   "value": "witness"
+  },
+  {
+   "subject": "lle",
+   "predicate": "follows",
+   "source": "f28",
+   "page": "ff. 13r y 13v",
+   "object": "E-d0c3db291e0f"
+  },
+  {
+   "subject": "E-d0c3db291e0f",
+   "predicate": "follows",
+   "source": "f21",
+   "page": "ff. 12r",
+   "object": "vis"
+  },
+  {
+   "subject": "P-5b64910f9d2a",
+   "predicate": "other",
+   "source": "f21",
+   "page": "ff. 12r",
+   "value": "Vivía en las casas del difunto Rodrigo de Oluyz (lectura dudosa)",
+   "quote": "bibia en las casas de Rrodrigo de Oluyz",
+   "reading_confidence": 60,
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1565-02-21"
+  },
+  {
+   "subject": "P-5b64910f9d2a",
+   "predicate": "group",
+   "source": "f21",
+   "page": "ff. 12r",
+   "value": "HEA.LEPROSY",
+   "term": "enfermedad de lepra",
+   "stance": "affirms",
+   "speaker": "physician",
+   "modality": "recorded",
+   "quote": "porque es enfermedad pegajosa",
+   "date": "1565-02-21"
+  },
+  {
+   "subject": "E-d0c3db291e0f",
+   "predicate": "occurred_on",
+   "source": "f21",
+   "page": "ff. 12r",
+   "value": "1565-02-21",
+   "date": "1565-02-21"
+  },
+  {
+   "subject": "E-7a05ccfc07f0",
+   "predicate": "occurred_on",
+   "source": "s12",
+   "page": "ff. 33",
+   "value": "1565-09-12",
+   "date": "1565-09-12"
+  },
+  {
+   "subject": "P-fa66ed56dbf3",
+   "predicate": "health",
+   "source": "f21",
+   "page": "ff. 12r",
+   "value": "sana",
+   "term": "sana",
+   "quote": "asta agora estaba sana",
+   "speaker": "physician",
+   "modality": "recorded",
+   "date": "1565-02-21"
+  },
+  {
+   "subject": "mon",
+   "predicate": "takes_part_in",
+   "source": "m67",
+   "page": "ff. 77v y 78r",
+   "object": "alk",
+   "value": "affected",
+   "harms": [
+    {
+     "code": "exclusion"
+    }
+   ],
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "m67",
+   "page": "ff. 77v y 78r",
+   "object": "alk",
+   "value": "author",
+   "quote": "la casa es pobre y no tiene rrenta ni sustento"
+  },
+  {
+   "subject": "mon",
+   "predicate": "group",
+   "source": "m67",
+   "page": "ff. 77v y 78r",
+   "value": "HEA.LEPROSY",
+   "term": "malata",
+   "stance": "affirms",
+   "speaker": "administration",
+   "modality": "alleged",
+   "quote": "esta malata, tocada de la enfermedad de San Lazaro",
+   "date": "1567-05-24"
+  },
+  {
+   "subject": "mon",
+   "predicate": "resides_in",
+   "source": "m67",
+   "page": "ff. 77v y 78r",
+   "value": "Alkiza (Gipuzkoa)",
+   "place": "Alkiza (Gipuzkoa)",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1567-05-24"
+  },
+  {
+   "subject": "mon",
+   "predicate": "other",
+   "source": "m67",
+   "page": "ff. 77v y 78r",
+   "value": "El acta la llama «monja del dicho pueblo». Puede ser una serora, que cuida una iglesia, y no una religiosa de convento",
+   "term": "monja",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1567-05-24"
+  },
+  {
+   "subject": "ber",
+   "predicate": "takes_part_in",
+   "source": "o69",
+   "page": "ff. 149r",
+   "object": "cg9",
+   "value": "affected",
+   "sequence": 1,
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ber",
+   "predicate": "group",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "value": "HEA.LEPROSY",
+   "term": "mal de San Lazaro",
+   "stance": "affirms",
+   "speaker": "physician",
+   "modality": "recorded",
+   "quote": "estaban tocados del dicho mal de San Lazaro",
+   "date": "1569-11-04"
+  },
+  {
+   "subject": "bmu",
+   "predicate": "takes_part_in",
+   "source": "o69",
+   "page": "ff. 149r",
+   "object": "cg9",
+   "value": "affected",
+   "sequence": 1,
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bmu",
+   "predicate": "group",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "value": "HEA.LEPROSY",
+   "term": "mal de San Lazaro",
+   "stance": "affirms",
+   "speaker": "physician",
+   "modality": "recorded",
+   "quote": "estaban tocados del dicho mal de San Lazaro",
+   "date": "1569-11-04"
+  },
+  {
+   "subject": "ber",
+   "predicate": "takes_part_in",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "object": "exp",
+   "value": "affected",
+   "sequence": 2,
+   "harms": [
+    {
+     "code": "expulsion"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "banishment",
+     "state": "ordered"
+    }
+   ],
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ber",
+   "predicate": "native_of",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "value": "Oiartzun (Gipuzkoa)",
+   "place": "Oiartzun (Gipuzkoa)",
+   "quote": "heran naturales de la tierra e valle de Oyarçun",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1569-11-04"
+  },
+  {
+   "subject": "ber",
+   "predicate": "occupation",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "value": "casero de los herederos de Juan Martínez de Ariçabalo",
+   "term": "caseros",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1569-11-04"
+  },
+  {
+   "subject": "bmu",
+   "predicate": "takes_part_in",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "object": "exp",
+   "value": "affected",
+   "sequence": 2,
+   "harms": [
+    {
+     "code": "expulsion"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "banishment",
+     "state": "ordered"
+    }
+   ],
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bmu",
+   "predicate": "native_of",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "value": "Oiartzun (Gipuzkoa)",
+   "place": "Oiartzun (Gipuzkoa)",
+   "quote": "heran naturales de la tierra e valle de Oyarçun",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1569-11-04"
+  },
+  {
+   "subject": "bmu",
+   "predicate": "occupation",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "value": "casera de los herederos de Juan Martínez de Ariçabalo",
+   "term": "caseros",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1569-11-04"
+  },
+  {
+   "subject": "bhi",
+   "predicate": "takes_part_in",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "object": "exp",
+   "value": "affected",
+   "sequence": 2,
+   "harms": [
+    {
+     "code": "expulsion"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "banishment",
+     "state": "ordered"
+    }
+   ],
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bhi",
+   "predicate": "group",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "value": "HEA.LEPROSY",
+   "term": "tocado",
+   "stance": "affirms",
+   "speaker": "rumour",
+   "modality": "alleged",
+   "quote": "no se avia querido dexar ver, mas de que dezian estaba tocado",
+   "date": "1569-11-04"
+  },
+  {
+   "subject": "ber",
+   "predicate": "spouse_of",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "object": "bmu",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1569-11-04"
+  },
+  {
+   "subject": "ber",
+   "predicate": "father_of",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "object": "bhi",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1569-11-04"
+  },
+  {
+   "subject": "bmu",
+   "predicate": "mother_of",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "object": "bhi",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1569-11-04"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "o69",
+   "page": "ff. 149r",
+   "object": "cg9",
+   "value": "author"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "object": "exp",
+   "value": "author",
+   "quote": "dentro del terçero dia primeros seguientes salgan de la jurisdiçion"
+  },
+  {
+   "subject": "P-b36798d16896",
+   "predicate": "takes_part_in",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "object": "exp",
+   "value": "witness"
+  },
+  {
+   "subject": "myh",
+   "predicate": "takes_part_in",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "object": "exp",
+   "value": "enforcer",
+   "quote": "los saque y mande sacar de su caseria"
+  },
+  {
+   "subject": "exp",
+   "predicate": "follows",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "object": "cg9"
+  },
+  {
+   "subject": "mve",
+   "predicate": "takes_part_in",
+   "source": "l19",
+   "page": "ff. 168v",
+   "object": "san",
+   "value": "affected",
+   "sequence": 2,
+   "interpretation_confidence": 70,
+   "speaker": "physician",
+   "modality": "recorded"
+  },
+  {
+   "subject": "moz",
+   "predicate": "takes_part_in",
+   "source": "l19",
+   "page": "ff. 168v",
+   "object": "san",
+   "value": "affected",
+   "speaker": "physician",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-b36798d16896",
+   "predicate": "takes_part_in",
+   "source": "l19",
+   "page": "ff. 168v",
+   "object": "san",
+   "value": "author"
+  },
+  {
+   "subject": "mye",
+   "predicate": "takes_part_in",
+   "source": "l19",
+   "page": "ff. 168v",
+   "object": "san",
+   "value": "witness"
+  },
+  {
+   "subject": "mlo",
+   "predicate": "takes_part_in",
+   "source": "l19",
+   "page": "ff. 168v",
+   "object": "san",
+   "value": "witness"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "l19",
+   "page": "ff. 168v",
+   "object": "san",
+   "value": "enforcer"
+  },
+  {
+   "subject": "mve",
+   "predicate": "health",
+   "source": "l19",
+   "page": "ff. 168v",
+   "value": "El médico dice que ya está sana",
+   "term": "sana",
+   "quote": "la dicha moça esta sana de la dicha enfermedad",
+   "interpretation_confidence": 70,
+   "speaker": "physician",
+   "modality": "recorded",
+   "date": "1570-07-19"
+  },
+  {
+   "subject": "moz",
+   "predicate": "health",
+   "source": "l19",
+   "page": "ff. 168v",
+   "value": "El médico dice que está sano",
+   "term": "sano y bueno",
+   "quote": "esta sano y bueno",
+   "speaker": "physician",
+   "modality": "recorded",
+   "date": "1570-07-19"
+  },
+  {
+   "subject": "moz",
+   "predicate": "group",
+   "source": "l19",
+   "page": "ff. 168v",
+   "value": "HEA.LEPROSY",
+   "term": "malato",
+   "stance": "affirms",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1570-07-19"
+  },
+  {
+   "subject": "mve",
+   "predicate": "stays_in",
+   "source": "l19",
+   "page": "ff. 168v",
+   "value": "patient",
+   "object": "cas",
+   "quote": "la moça malata que esta en el ospital de la Madalena",
+   "interpretation_confidence": 70,
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1570-07-19"
+  },
+  {
+   "subject": "moz",
+   "predicate": "stays_in",
+   "source": "l19",
+   "page": "ff. 168v",
+   "value": "patient",
+   "object": "cas",
+   "interpretation_confidence": 75,
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1570-07-19"
+  },
+  {
+   "subject": "P-b36798d16896",
+   "predicate": "takes_part_in",
+   "source": "j07",
+   "page": "ff. 165v y 166r",
+   "object": "ncu",
+   "value": "author",
+   "quote": "asta agora no estava libre de la dicha enfermedad"
+  },
+  {
+   "subject": "mve",
+   "predicate": "takes_part_in",
+   "source": "j07",
+   "page": "ff. 165v y 166r",
+   "object": "ncu",
+   "value": "affected",
+   "interpretation_confidence": 55,
+   "quote": "la malata que esta en el ospital de la Madalena",
+   "speaker": "physician",
+   "modality": "recorded"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "j07",
+   "page": "ff. 165v y 166r",
+   "object": "ncu",
+   "value": "mentioned"
+  },
+  {
+   "subject": "mma",
+   "predicate": "takes_part_in",
+   "source": "j21",
+   "page": "ff. 166r",
+   "object": "ped",
+   "value": "affected",
+   "sequence": 1,
+   "speaker": "family",
+   "modality": "alleged"
+  },
+  {
+   "subject": "msa",
+   "predicate": "takes_part_in",
+   "source": "j21",
+   "page": "ff. 166r",
+   "object": "ped",
+   "value": "petitioner",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "j21",
+   "page": "ff. 166r",
+   "object": "ped",
+   "value": "judge"
+  },
+  {
+   "subject": "mma",
+   "predicate": "group",
+   "source": "j21",
+   "page": "ff. 166r",
+   "value": "HEA.LEPROSY",
+   "term": "emfermedad de lepra",
+   "stance": "affirms",
+   "speaker": "family",
+   "modality": "alleged",
+   "quote": "darle emfermedad de lepra a Mari Martin de Ayet",
+   "date": "1570-06-21"
+  },
+  {
+   "subject": "mma",
+   "predicate": "vecino_of",
+   "source": "j21",
+   "page": "ff. 166r",
+   "value": "Rentería (Gipuzkoa)",
+   "place": "Rentería (Gipuzkoa)",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1570-06-21"
+  },
+  {
+   "subject": "msa",
+   "predicate": "vecino_of",
+   "source": "j21",
+   "page": "ff. 166r",
+   "value": "Rentería (Gipuzkoa)",
+   "place": "Rentería (Gipuzkoa)",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1570-06-21"
+  },
+  {
+   "subject": "msa",
+   "predicate": "testimony",
+   "source": "j21",
+   "page": "ff. 166r",
+   "value": "Dice que hay que apartar a su suegra de la gente de su casa para que no enfermen",
+   "quote": "combenia se apartase de la combersaçion de las gentes de su casa donde moraba",
+   "speaker": "self",
+   "modality": "alleged",
+   "date": "1570-06-21"
+  },
+  {
+   "subject": "mma",
+   "predicate": "takes_part_in",
+   "source": "l02",
+   "page": "ff. 166v",
+   "object": "bie",
+   "value": "affected",
+   "sequence": 2,
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "l02",
+   "page": "ff. 166v",
+   "object": "bie",
+   "value": "author",
+   "quote": "por no tener el dicho ospital de que sustentar"
+  },
+  {
+   "subject": "mma",
+   "predicate": "takes_part_in",
+   "source": "l05",
+   "page": "ff. 166v y 167r",
+   "object": "doc",
+   "value": "beneficiary",
+   "sequence": 3,
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "msa",
+   "predicate": "takes_part_in",
+   "source": "l05",
+   "page": "ff. 166v y 167r",
+   "object": "doc",
+   "value": "author",
+   "quote": "doze ducados"
+  },
+  {
+   "subject": "mre",
+   "predicate": "takes_part_in",
+   "source": "l19",
+   "page": "ff. 168v",
+   "object": "doc",
+   "value": "petitioner"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "l05",
+   "page": "ff. 166v y 167r",
+   "object": "doc",
+   "value": "judge"
+  },
+  {
+   "subject": "msa",
+   "predicate": "spouse_of",
+   "source": "l19",
+   "page": "ff. 168v",
+   "object": "mre",
+   "quote": "Maria Ruiz de Elorbide, muger de Miguel de Sara",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1570-07-19"
+  },
+  {
+   "subject": "mma",
+   "predicate": "mother_of",
+   "source": "l19",
+   "page": "ff. 168v",
+   "object": "mre",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1570-07-19"
+  },
+  {
+   "subject": "bie",
+   "predicate": "follows",
+   "source": "l02",
+   "page": "ff. 166v",
+   "object": "ped"
+  },
+  {
+   "subject": "doc",
+   "predicate": "follows",
+   "source": "l05",
+   "page": "ff. 166v y 167r",
+   "object": "bie"
+  },
+  {
+   "subject": "mlo",
+   "predicate": "occupation",
+   "source": "l19",
+   "page": "ff. 168v",
+   "value": "monja del hospital de la Magdalena",
+   "term": "monja del dicho ospital de la Madalena",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1570-07-19"
+  },
+  {
+   "subject": "mye",
+   "predicate": "occupation",
+   "source": "l19",
+   "page": "ff. 168v",
+   "value": "cirujano",
+   "term": "çurujano",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1570-07-19"
+  },
+  {
+   "subject": "mal",
+   "predicate": "health",
+   "source": "l05",
+   "page": "ff. 166v y 167r",
+   "value": "El concejo manda al médico curar a las que le parezca, con ayuda de otro si quiere",
+   "quote": "curasse aquellas que a el paresçiese",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1570-07-05"
+  },
+  {
+   "subject": "lop",
+   "predicate": "takes_part_in",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "object": "lpe",
+   "value": "beneficiary",
+   "sequence": 1,
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mju",
+   "predicate": "takes_part_in",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "object": "lpe",
+   "value": "petitioner",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "object": "lpe",
+   "value": "judge"
+  },
+  {
+   "subject": "lop",
+   "predicate": "takes_part_in",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "object": "lof",
+   "value": "affected",
+   "sequence": 2,
+   "penalties": [
+    {
+     "kind": "loss_of_office",
+     "state": "ordered"
+    }
+   ],
+   "quote": "no puede en ninguna manera servir el dicho ofiçio",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jeg",
+   "predicate": "takes_part_in",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "object": "lof",
+   "value": "beneficiary"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "object": "lof",
+   "value": "author"
+  },
+  {
+   "subject": "lop",
+   "predicate": "takes_part_in",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "object": "lin",
+   "value": "affected",
+   "sequence": 3,
+   "harms": [
+    {
+     "code": "confinement"
+    }
+   ],
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vgf",
+   "predicate": "takes_part_in",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "object": "lin",
+   "value": "witness"
+  },
+  {
+   "subject": "mag",
+   "predicate": "takes_part_in",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "object": "lin",
+   "value": "witness"
+  },
+  {
+   "subject": "mca",
+   "predicate": "takes_part_in",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "object": "lin",
+   "value": "enforcer",
+   "reading_confidence": 60
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "object": "lin",
+   "value": "author",
+   "quote": "para que con ella se llebe el dicho enfermo"
+  },
+  {
+   "subject": "lop",
+   "predicate": "takes_part_in",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "object": "lpa",
+   "value": "author",
+   "presence": "present",
+   "sequence": 4,
+   "quote": "se fue a Panplona a reçevir el santo jubileo",
+   "speaker": "administration",
+   "modality": "alleged"
+  },
+  {
+   "subject": "lop",
+   "predicate": "takes_part_in",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "object": "lre",
+   "value": "beneficiary",
+   "sequence": 5,
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ser",
+   "predicate": "takes_part_in",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "object": "lre",
+   "value": "mentioned",
+   "quote": "no le a querido reçevir la serora della"
+  },
+  {
+   "subject": "jlc",
+   "predicate": "takes_part_in",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "object": "lre",
+   "value": "enforcer"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "object": "lre",
+   "value": "author"
+  },
+  {
+   "subject": "msu",
+   "predicate": "takes_part_in",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "object": "lre",
+   "value": "author"
+  },
+  {
+   "subject": "lop",
+   "predicate": "takes_part_in",
+   "source": "x11",
+   "page": "ff. 138v y 139r",
+   "object": "lcu",
+   "value": "petitioner",
+   "sequence": 6,
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "mju",
+   "predicate": "takes_part_in",
+   "source": "x11",
+   "page": "ff. 138v y 139r",
+   "object": "lcu",
+   "value": "mentioned"
+  },
+  {
+   "subject": "ser",
+   "predicate": "takes_part_in",
+   "source": "x11",
+   "page": "ff. 138v y 139r",
+   "object": "lcu",
+   "value": "mentioned"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "x11",
+   "page": "ff. 138v y 139r",
+   "object": "lcu",
+   "value": "author",
+   "quote": "se le den graçias a nuestro Señor Dios por tan buena obra de caridad"
+  },
+  {
+   "subject": "lop",
+   "predicate": "group",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "value": "HEA.LEPROSY",
+   "term": "enfermedad de lepra",
+   "stance": "affirms",
+   "speaker": "physician",
+   "modality": "recorded",
+   "quote": "la qual enfermedad es confirmada y por tal la reconoçieron",
+   "date": "1609-06-17"
+  },
+  {
+   "subject": "lop",
+   "predicate": "group",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "value": "HEA.LEPROSY",
+   "term": "lepra conozida",
+   "stance": "affirms",
+   "speaker": "administration",
+   "modality": "alleged",
+   "date": "1610-10-20"
+  },
+  {
+   "subject": "lop",
+   "predicate": "health",
+   "source": "x11",
+   "page": "ff. 138v y 139r",
+   "value": "Dice que está curado, con salud entera",
+   "term": "salud entera",
+   "quote": "le avia dado salud entera en su persona",
+   "speaker": "self",
+   "modality": "alleged",
+   "date": "1611-04-06"
+  },
+  {
+   "subject": "lop",
+   "predicate": "occupation",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "value": "preboste, portero y carcelero de Rentería",
+   "term": "preboste",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1609-06-17"
+  },
+  {
+   "subject": "jeg",
+   "predicate": "occupation",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "value": "preboste de Rentería",
+   "term": "preboste",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1609-06-17"
+  },
+  {
+   "subject": "lop",
+   "predicate": "spouse_of",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "object": "mju",
+   "quote": "muger legitima de Lope de Amasorrarain",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1609-06-17"
+  },
+  {
+   "subject": "lop",
+   "predicate": "vecino_of",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "value": "Rentería (Gipuzkoa)",
+   "place": "Rentería (Gipuzkoa)",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1610-10-20"
+  },
+  {
+   "subject": "lop",
+   "predicate": "other",
+   "source": "x11",
+   "page": "ff. 138v y 139r",
+   "value": "Tenía hijos en 1611",
+   "quote": "con su muger e hijos",
+   "speaker": "self",
+   "modality": "alleged",
+   "date": "1611-04-06"
+  },
+  {
+   "subject": "lop",
+   "predicate": "other",
+   "source": "x11",
+   "page": "ff. 138v y 139r",
+   "value": "Se llevó su propia cama al hospital, y mandan que se la devuelvan",
+   "quote": "le entregue su cama que llevo para su serviçio",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1611-04-06"
+  },
+  {
+   "subject": "lop",
+   "predicate": "stays_in",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "value": "patient",
+   "object": "cas",
+   "quote": "estaba puesto en la Madalena desta villa por enfermo de lepra",
+   "date": "1609-06-17..1610-10-20",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date_kind": "within"
+  },
+  {
+   "subject": "vgf",
+   "predicate": "occupation",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "value": "médico asalariado de Rentería",
+   "term": "medico salariado",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1609-06-17"
+  },
+  {
+   "subject": "mag",
+   "predicate": "occupation",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "value": "cirujano",
+   "term": "çirujano",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1609-06-17"
+  },
+  {
+   "subject": "msu",
+   "predicate": "occupation",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "value": "alcalde de Rentería, capitán",
+   "term": "capitan",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1610-10-20"
+  },
+  {
+   "subject": "jlc",
+   "predicate": "occupation",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "value": "regidor de Rentería y mayordomo de la Magdalena",
+   "term": "mayordomo de la dicha basilica",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1610-10-20"
+  },
+  {
+   "subject": "ser",
+   "predicate": "occupation",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "value": "serora de la Magdalena",
+   "term": "serora",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1610-10-20"
+  },
+  {
+   "subject": "mca",
+   "predicate": "occupation",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "value": "mayordomo de la Magdalena",
+   "term": "mayordomo de la basilica de la Madalena",
+   "reading_confidence": 60,
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1609-06-17"
+  },
+  {
+   "subject": "lof",
+   "predicate": "follows",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "object": "lpe"
+  },
+  {
+   "subject": "lin",
+   "predicate": "follows",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "object": "lof"
+  },
+  {
+   "subject": "lpa",
+   "predicate": "follows",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "object": "lin"
+  },
+  {
+   "subject": "lre",
+   "predicate": "follows",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "object": "lpa"
+  },
+  {
+   "subject": "lcu",
+   "predicate": "follows",
+   "source": "x11",
+   "page": "ff. 138v y 139r",
+   "object": "lre"
+  },
+  {
+   "subject": "bru",
+   "predicate": "takes_part_in",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "object": "bpe",
+   "value": "affected",
+   "quote": "los bruxos que se llevaron desta villa a Logroño",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "C-20d060237632",
+   "predicate": "takes_part_in",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "object": "bpe",
+   "value": "author"
+  },
+  {
+   "subject": "msu",
+   "predicate": "takes_part_in",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "object": "bpe",
+   "value": "enforcer"
+  },
+  {
+   "subject": "bru",
+   "predicate": "charged_with",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "value": "brujería",
+   "offences": [
+    {
+     "code": "witchcraft"
+    }
+   ],
+   "term": "bruxos",
+   "date": "..1610-10-20",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date_kind": "within"
+  },
+  {
+   "subject": "cas",
+   "predicate": "other",
+   "source": "m67",
+   "page": "ff. 77v y 78r",
+   "value": "No tenía renta ni con qué mantener a los enfermos, según los vecinos",
+   "quote": "la casa es pobre y no tiene rrenta ni sustento",
+   "speaker": "administration",
+   "modality": "alleged",
+   "date": "1567-05-24"
+  },
+  {
+   "subject": "cas",
+   "predicate": "other",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "value": "Tenía la renta de la cuarta parte de un molino para sustentar a los enfermos. El concejo se la había quitado porque no había ninguno, y la devolvió",
+   "quote": "por no aver avido ningunos los años pasado se quito a la dicha vasilica por el conçejo desta villa",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1609-06-17"
+  }
+ ],
+ "passages": [
+  {
+   "key": "l8p0",
+   "source": "l8",
+   "page": "ff. 1r y 1v",
+   "text": "En la billa de la rrenteria a [...] de março año del señor [...] sesenta e vno se [...] campana tan[ida ...] costumbre los señores [...] Juan de Licardi al[caldes ...] Bartholome de Y[...] e Pedro de Ysas[ti ...] en las cosas cumpl[ideras ...] y de la magestad real y b[...]",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "l8p1",
+   "source": "l8",
+   "page": "ff. 1r y 1v",
+   "text": "Este dia en el dicho re[gi]miento Remon del Bru[el ...] e dixo a sus merçedes [...] bezina desta villa e[...] de la enfermedad d[...] villa tenia ynst[...] donde se recogiesen [...] dicha enfermedad, pid[...]des que conforme a la [...] dicha villa thenia con [...] le mandasen resç[...] sus merçedes ma[...] dicho regimiento al liç[ençiado ...] por esta dicha villa [... visi]tase la dicha Catalin[a ...] la emfermedad [...] le avia visto y bis[...] estava tocada de la dich[a ...] San Lazaro, y los dichos se[ñores ...] mayor justificaçion tho[maron ...]",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "l8p2",
+   "source": "l8",
+   "page": "ff. 1r y 1v",
+   "text": "[...] en forma devida de derecho del dicho liçençia[do ...] so cargo del dixo y declaro que la dicha [Catal]ina estava tocada de la dicha emfermedad de San [Lazaro], y questo hera [la] verdad por el juramento que fecho avia, [e fir]mo de su nonbre, siendo testigos Pedro de Muru [?] y Ano[...] de [...] vezino y estante en la dicha villa. Llicendo Enciso.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "l8p3",
+   "source": "l8",
+   "page": "ff. 1r y 1v",
+   "text": "[...] dicho dia los dichos señores del regimiento, visto el [pedimi]ento fecho por el dicho Remon del Bruel y el juramento [y declar]açion fecha por el dicho liçençiado Ençiso, y [... con]stava por el estar la dicha Catalina tocada [de la] emfermedad, dixeron que mandavan e man[daron a l]os mayordomos y monja de la dicha yglezia e [ospital] de la Madalena que mañana, dia de San Lazaro, [...] en el dicho ospital y casa con la pompa acostumbrada, y se haga saver para el [resçi]bimiento al pueblo en misa mayor de como [...] las completas se hara el dicho res[çibimiento].",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "e17p0",
+   "source": "e17",
+   "page": "ff. 3r, 4v y 5r",
+   "text": "En la villa de la Renteria, a diez y siete dias del mes de henero año del Señor de mill e quinientos e sesenta e çinco, se juntaron en rregimiento, a canpana tanida, segun que lo han de vso y costunbre, los señores del rregimiento, es a saber el capitan Gaspar de Pontica e Juan de Veraun, alcaldes, e Juanes [...]",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "e17p1",
+   "source": "e17",
+   "page": "ff. 3r, 4v y 5r",
+   "text": "Este dia pareçio ante sus merçedes, y en presençia de mi el dicho escribano, Xpobal [?] de Yeregui, mayordomo menor de la Madalena desta villa, y truxo vn carta dirigida a sus merçedes del conçejo y regimiento de la tierra de Vera, que biene firmada de Martin de Yribarren, notario, en la qual contiene como en aquel pueblo esta vna muchacha hija de vezinos del, que esta t[ocada] del mal de San Lazaro, y suplican a sus merçedes sean seruidos de la recoger en la Madalena desta villa, y que sus parientes daran juntamente con ella alguna limosna, y en ello rresceviran merçed, y los obligaran de tener particular cuydado de la limosna cotidiana que se coje en la yglesia de aquel pueblo para la dicha Madalena. Sus merçedes mandaron que desto se de notiçia en conçejo general desta villa, para que lo que en el acordaren se les rresponda.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "e24p0",
+   "source": "e24",
+   "page": "ff. 5v",
+   "text": "[En l]a villa de la Renteria, a veinte e quatro dias del mes de henero, año del Señor de mill e quinientos e sesenta e çinco, se juntaron los señores del regimiento, es a saber el cappitan Gaspar de Pontica, alcalde, y Juanes de Yrun e Miguel de Lesaca, jurados mayores, e maese Juan de Galatas e Miguel de Yerobi, rregidores, para entender en las cosas cumplideras al seruiçio de Dios y de su magestad y procomun de la republica desta dicha villa.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "e24p1",
+   "source": "e24",
+   "page": "ff. 5v",
+   "text": "Este dia sus merçedes dixieron que, por quanto el domingo passado mandaron juntar consejo general y en el lo platicaron y dieron parte a todos los vezinos que se hallaron en la iglesia de como la tierra de Vera hauia enbiado a suplicar a esta villa y regimiento della si son seruidos de rresçebir vna henferma tocada de la enfermedad de San Lazaro, y en el dicho conçejo todos en conformidad dixieron que se recebiese, haziendo la solenidad acostumbrada; y asi sus merçedes mandaron se le escriba a la dicha tierra de Bera para que traigan la dicha enferma y el medico la bea, y visto si se hallare ser tocada de la dicha enfermedad se resçiba.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "f15p0",
+   "source": "f15",
+   "page": "ff. 11",
+   "text": "En la villa de la Rrenteria, a quinze dias del mes de hebrero, año del Señor de mill e quinientos e sesenta e çinco, en presençia de mi el dicho Juan [?] se juntaron en rregimiento, a canpana tanida, los señores el capitan Gaspar de Pontica e Juan de Beraun, alcaldes, e Miguel de Lesaca e Juanes de Yrun, jurados mayores, e Miguel de Yherovi, rregidor, para entender en las cosas conplideras al seruiçio de Dios nuestro Señor e de la magestad rreal e procomun de la dicha villa, vezinos y moradores della.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "f15p1",
+   "source": "f15",
+   "page": "ff. 11",
+   "text": "[...] sobre que en la dicha villa avia muchos pobres nesçesitados, y por los rrezios tienpo que hazia padesçian arto trabajo y anbre, y muchos dellos pedian fabor al dicho conçejo para que les fabresçiesen de alguna limosna [...] vnanimes y en conformidad dixieron que, por quanto les hera notorio avia en la dicha villa muchos pobres nesçesitados que no se podian baler de sus personas, para los quales mandaron se hiziese vna limosna que fuese onesta para rrepartir entre los tales pobres, y se rresumieron a que se hiziese traer desde la villa de San Sebastian veynte e quatro anegas para hazer la dicha rreparticion.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "f15p2",
+   "source": "f15",
+   "page": "ff. 11",
+   "text": "Este dia sus merçedes dixieron que por quanto a su notiçia dellos avia benido que vna muger que llamavan Maxalen, en tienpo amiga de Hernaot de Burdano, solia estar enferma, y se rreçelaban hera tocado del mal y lepra de Sa Lazaro, y que convenia biese el medico de la dicha villa su enfermedad, y visto si hera el mal que algunas personas se rreçelaban, por ser contagiosa, se le diese el rremedio que conbenia, pues tenia la dicha villa para los tales el ospital de la Madalena.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "f21p0",
+   "source": "f21",
+   "page": "ff. 12r",
+   "text": "En la villa de la Rrenteria, dentro en las casas de los herederos del capitan Gregorio de la Rrenteria, a veynte e vn dias del mes de hebrero, año del Señor de mill e quinientos e sesenta e çinco, se juntaron en rregimiento, a canpana tanida, los señores el capitan Gaspar de Pontica e Juan de Beraun, alcaldes, e Miguel de Lesaca e Juanes de Yrun, jurados mayores, e maestre Juan de Galatas e Miguel de Yherovi e Martin Nunez [?] de Aranibar, rregidores [...]",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "f21p1",
+   "source": "f21",
+   "page": "ff. 12r",
+   "text": "Este dia paresçio en el dicho rregimiento Diego Martinez de Ençiso, medico desta dicha villa, e dixo [a] sus merçedes que por quanto por mandado de sus merçedes el avia bisitado [a Ma]dalenxo, que bibia en las casas de Rrodrigo de Oluyz [?], defunto, a ver si tenia alg[una] enfermedad contagiosa, la qual estaba enferma de enfermedad de lepra, que [...] manos [?] de la Madalena, y que sus merçedes manden poner rremedio en ello, porque es enfermedad que podia rredundar daño, porque es enfermedad pegajosa; y asi mismo avia bisitado vna hija suya y de Hernaot de Burdanao, la qual asta agora estaba sana, pero que conbiene que sea apartada de la dicha su madre. Sus merçedes mandaron dar notiçia dello a algunos prinçipales de la villa que oy se hallaren en la plaça, para que mediante su paresçer se de horden como ella sea rreclusa en la Madalena desta dicha villa; y al dicho Hernaot le mandaron que rresçiba la dicha su hija y le de cobro, lo qual mandaron notificar al dicho Hernaot, para que luego sin ninguna dilaçion la rresçiba. El liçençiado Ençiso.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "f28p0",
+   "source": "f28",
+   "page": "ff. 13r y 13v",
+   "text": "En la villa de la Rrenteria, a veynte e ocho dias del mes de hebrero, año del Señor de mill e quinientos e sesenta e çinco, se juntaron en rregimiento a canpana tanida [...]",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "f28p1",
+   "source": "f28",
+   "page": "ff. 13r y 13v",
+   "text": "Este dia sus merçedes trataron e platicaron de como los dias pasados el medico desta dicha villa por su mandado avia sido a ver a vna muger que llaman Maxalen, abitante en esta villa, por la ynformaçion que tenian que estaba tocado de la enfermedad de lepra, el qual visto avia dado su paresçer, en que por ella avia sinificado estaba muy mala de la dicha enfermedad y conbenia fuese reclusa en la yglesia de la Madalena, por ser como hera enfermedad contagiosa, y para llebarla a la dicha Madalena conbenia comunicar con algunos prinçipales de la villa; y mandaron que mayñana, dia de San Leon, se le de parte a los vezinos de la dicha villa, para que tratado con ellos se de la mejor orden que ser pudiere, antes que a alguno sea pegado, y llebarle el domingo primero benidero con la solenidad que se rrequiere.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "s12p0",
+   "source": "s12",
+   "page": "ff. 33",
+   "text": "En la villa de la Renteria, a doze dias [tachado] del mes de setiembre, año del Señor de mill e quinientos y sesenta y çinco, en presençia de mi el escribano fiel se juntaron en regimiento los muy magnificos señores el cappitan Gaspar de Pontica e Juan Martinez de Ysasti, alcaldes, y Juanes de Yrun e Miguel de Lesaca, jurados mayores, e Martin de Murua, regidor, para entender en las cosas tocantes y cumplideras al seruiçio de Dios y procomun y bien desta republica.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "s12p1",
+   "source": "s12",
+   "page": "ff. 33",
+   "text": "Este dia paresçio don Guilen de Tolosa, bicario de la yglesia mayor desta dicha villa, e dixo que a su notiçia hauia venido que la muger de Romon y la hermana della y su hija estaban enfermas de lepra, y convenia poner remedio; por tanto pedia e requeria a sus merçedes mandassen al liçençiado Ençisso, medico desta villa, las visitase, y allandose ser tales las dichas enfermas, o qualquier dellas, las apartassen a la casa y obspital de la Madalena desta villa. Sus merçedes mandaron llamar al liçençiado Ençiso, medico, al qual le encargaron las visitase, e visitadas diesse su paresçer sobre lo suso dicho, para que con ello pussiessen el remedio conbenible.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "s12p2",
+   "source": "s12",
+   "page": "ff. 33",
+   "text": "Este dia sus merçedes tractaron sobre las guardas que estaban puestas por esta villa por la enfermedad que ay en Bictoria y en Burgos y otras partes, y que la guarda que esta en el obspital desta villa, ques hazia Oyarçun, Yrun y Fuenterrabia, estaba por demas, por hauer salud por estas partes de Françia y Nabarra, de donde pudieran venir por el dicho camino. Acordaron, por ebitar costa, de oy en adelante no estubiese la dicha guarda, saluo la que esta en la Madalena, la qual mandaron que hasta que otra cosa se sepa resida y haga buena guardia y custodia.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "m66p0",
+   "source": "m66",
+   "page": "ff. 54v y 55r",
+   "text": "En la billa de la Rrenteria, a veynte e dos dias del mes de mayo, año del Señor de mill e quinientos e sesenta e seys, se juntaron en rregimiento, a campana tanida, segun que lo abian de huso e costumbre, los señores Martin Perez de Sara e Jhoan Martinez de Ysasti, alcaldes, e Grabiel de Arangiubel e Pedro de Leço, jurados mayores, e Estevan de Ysasti e Martin de Murua, rregidores [...]",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "m66p1",
+   "source": "m66",
+   "page": "ff. 54v y 55r",
+   "text": "Este dia en el dicho rregimiento sinifico Jhoan Martinez de Ysasti, alcalde, de como avia rresçebido vna carta de Martin de Yribarren, vezino de Bera, que mostro e leyo en el dicho rregimiento, en que escribe de como avia en la dicha Bera vna malata moça de emfermedad de lepra e mal contagioso, y hera su voluntad della e de sus parientes de benir a la yglesia e ospital de la Madalena desta dicha villa, si sus merçedes fuesen serbidos, e que traeria en dineros treynta ducados e sus camas. Sus merçedes dixeron que, vista la emfermedad e conosçida la que llamandaron [?], se rresçiba la dicha malata.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "m67p0",
+   "source": "m67",
+   "page": "ff. 77v y 78r",
+   "text": "En la villa de la Rrenteria, a veynte e quatro dias del mes de mayo, año del Señor de mill e quinientos e sesenta e siete, se juntaron en conçejo general e rregimiento los señores Martin de Yricar e Martin de Acorda, alcaldes, e Jhoan Perez de Darieta y Juan Martin [Martinez] de Sara, jurados mayores, e de los vezinos de la dicha villa Martin Perez de Sara, Jhoan Martinez de Ysasti, e Martin de Berrobi, y Martin de Murua, e Domingo de Ysasti, Miguel de Lesaca, Juan de Amasa, Françisco de Lasao, Grabiel de Aranguibel, Juanes de Arano, Jhoanes de Acarayn, Gregorio de Leçinan [?], Tomas de Leyça, Juan Martinez de Mileo, Jhoanes de Elorbide, Juanes de Yhalar, Miguel de Sara. E asi todos juntos se trato e platico largo de como se avia rresçebido vna carta del pueblo de Alquiça, en que por ella sinifican de como vna monja del dicho pueblo esta malata, tocada de la enfermedad de San Lazaro, e que suplican sean serbidos de tomar en la yglesia y ospital de la Madalena desta dicha villa. Y asi platicado largo, se rresumieron todos que no se puede rresçebir en la dicha yglesia la dicha malata, atento que la casa es pobre y no tiene rrenta ni sustento, y la dicha monja no trae sustento alguno.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "o69p0",
+   "source": "o69",
+   "page": "ff. 149r",
+   "text": "[En la] villa de la Rrenteria, a veynte e ocho dias del mes de otubre, año del Señor de mill e quinientos y sesenta e nueve, se juntaron en conçejo general los señores Guillen de Leço y Juan Martinez de Ysascarate, alcaldes hordinarios de la dicha villa, y Jhoan Hurtiz de Aguirre, jurado mayor, e Juan de Durango y Juanes de Cubicar [?] e maestre Juan de Yereta, rregidores, y el capitan Pontica, Juan de Amasa, maestre Juan de Galatas, Sebastian de Cubieta, Domingo de Ysasti, Miguel de Yerobi, Juan Perez de Darieta, Juan Perez de Arronamendi, Petri Sanz de Acarayn, Juanes de Yn Pares [?], Anton de Arizmendi, Jhoanes de Yhalar, Martin de Lesaca, Simon de Arizmendi [?], Martin de Gamon, Petri de Alcasteegui [?], Estevan de Ynchorrayn [?], Martin Perez de Yradi, Juan Martinez de Mileo, Domingo de Celayn, Jhoanes de Ayzpuru, Martin de Arrieta, Miguel de Çamora, [...] de Arizfurn [?], Juan Martinez de Alquiça e Grabiel de Aranguibel, todos vezinos desta dicha villa. Y asi todos juntos platicaron largo de como Martin de Berdabio y su muger avia ynformaçion y notiçia que estavan tocados de enfermedad de San Lazaro de la Madalena, y que se devia declarar y hazer bisita de medico si estavan tocados de la dicha enfermedad, e visto que estabiesen, si se devian admiter en la yglesia y ospital de la Madalena desta dicha villa como otros pobres tocados de la dicha enfermedad. Rremitian a los señores del rregimiento desta dicha villa, y todos de vna misma conformidad dixeron que asi lo dezian, y que estarian por lo que los dichos señores del rregimiento hiziesen.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "o69p1",
+   "source": "o69",
+   "page": "ff. 149r",
+   "text": "Otro si sus merçedes de vna misma conformidad dixeron que nonbraban y nonbraron a Sebastian de Cubieta y al capitan Pontica por diputados para que bean la nesçesidad que tenia la dicha casa y ospital de la Madalena y que den sobre ello horden de como puede ser lo nesçesario, y entendiese por quanto en este año no avia avido la rrenta de la quarta parte de los molinos de Baxo por aver estado parado, y que por ello puedan dar horden de como se le rrecompense a la dicha yglesia el daño que a rresçibido.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "n69p0",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "text": "En la villa de la Rrenteria, a quatro dias del mes de nobienbre, año del Señor de mill e quinientos e sesenta y nuebe, se juntaron en rregimiento, a canpana tanida, segund que lo han de vso y costunbre, los señores Juan Martinez de Ysascarate, alcalde, e Juan Vrtiz de Aguirre e maestre Pedro de Leço, jurados, e Juan de Durango e Juanes de Yhalar e Juanes de Yhereta, rregidores, para entender en las cosas cunplideras al seruiçio de Dios nuestro Señor e de la magestad rreal e procomun de la rrepublica de la dicha villa.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "n69p1",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "text": "Este dia sus merçedes trataron e platicaron sobre que por el vltimo conçejo general se avia tratado como Martin de Verdavyo y su muger, caseros de la caseria de los herederos de Juan Martinez de Ariçabalo, estaban tocados de la enfermedad de San Lazaro, y seria nesçesario comunicar sobre si se avian de amitir en la yglesia y ospital de la Madalena desta villa, sobre lo qual se avian rresumido que los señores del dicho rregimiento determinasen de lo que en el caso se podra hazer. Y que asi ellos se avian encargado al liçençiado Ençiso, medico, para que fuese a hazer vista e a curar [?]; al qual hizieron llamar y ante sus merçedes [?], y le preguntaron lo que sentia [?] del dicho Martin de Berdavyo y su muger e familia. El qual dixo que el dicho Martin de Berdavyo e su muger ellos avia visto, y sobre su conçiençia el dicho Martin e su muger estaban tocados del dicho mal de San Lazaro, y que los demas de la casa no estaban ynfiçionados, ni en ellos avia tal enfermedad ni sospecha, y que libremente pudieran conversar, eçepto los bejes [?] e vn hijo que tenian, el qual no se avia querido dexar ver, mas de que dezian estaba tocado. Pidio y suplico a sus merçedes el dicho medico diesen rremedio sobre ello, de suerte que ninguno se pueda ynfiçionar.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "n69p2",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "text": "Sus merçedes, tratado y platicado largo sobre ello, y teniendo consideraçion que los dichos Martin de Berdavyo e su muger heran naturales de la tierra e valle de Oyarçun, donde tenian la yglesia de la Madalena para acojer los pobres que se tocaren de la dicha enfermedad, y para que el ospital de la Madalena desta dicha villa no tenia rrenta con que sustentar a los pobres que de antes estaban en el dicho ospital, y que mandaban e mandaron que dentro del terçero dia primeros seguientes salgan de la jurisdiçion desta dicha villa asi el dicho Martin de Berdavyo e su muger como su hijo, y que ningun casero ni vezino desta dicha villa no comuniquen ni traten con ellos en ninguna manera, so pena y con aperçiuimiento que se les hazia seran espelidos y sacados de la jurisdiçion desta dicha villa y seran executados so pena [?] cada tres mill maravedis cada vno dellos, aplicados la mitad para la camara e fisco de su magestad, la otra mitad para obras pias. Y que tanbien mandaban a Madalena de Yhalar que luego que fuere rrequerido los saque y mande sacar de su caseria a los sobre dichos, so la dicha pena.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "n69p3",
+   "source": "n69",
+   "page": "ff. 149v y 150r",
+   "text": "Este dia paresçieron en el dicho rregimiento el capitan Gaspar de Pontica e Sebastian de Cubieta, e dixeron que a rrequesta y [...] de la monja de la Madalena [...] general para que [...] de daño y quiebra que avia tenido de la quarta parte de los molinos de Baxo, que estaba rremitido y dado para el sustento de los pobres de la dicha yglesia, por aver se estado parado y descalabrado el dicho molino [...] atento que el dicho molino avia estado parado en todo el año y no se avian probechado los dichos pobres de la rrenta, y teniendo consideraçion a la gran nesçesidad que la dicha yglesia e hospital tenia, mandaban que se le diese por este año el balor de la quarta parte del molino de Gaviri Errota [...] con que para adelante lleve [?] la dicha rrenta de la dicha quarta parte del dicho molino de Baxo.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "m70p0",
+   "source": "m70",
+   "page": "ff. 164v",
+   "text": "Este dia sus merçedes mandaron al liçençiado Ençisso, medico desta dicha villa, que haga visita a los enfermos de la Madalena e a vna moça que esta en la dicha casa.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "j07p0",
+   "source": "j07",
+   "page": "ff. 165v y 166r",
+   "text": "Este dia en el dicho rregimiento comparesçio el liçençiado Ençisso, medico de la dicha villa, el qual dixo que en cunplimiento de lo que sus merçedes le mandaron bisitase la malata que esta en el ospital de la Madalena, havia echo bisita vna y dos bezes, e que sobre su conçiençia, y segun lo que entendia, segun mediçina, asta agora no estava libre de la dicha enfermedad, y questo rrespondia y dava por su paresçer.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "j07p1",
+   "source": "j07",
+   "page": "ff. 165v y 166r",
+   "text": "Este dia nonbraron por mayordomo del ospital de la Madalena de la dicha villa, en lugar de Juan de Amasa, a Juan Martinez de Ysascarate, y açepte el dicho cargo so pena de diez mill maravedis para la camara de su magestad, y mandaron a mi el dicho escriuano notifique al dicho Ysascarate, y el dicho Juan de Amassa benga a dar su descargo dentro de tres dias primeros seguientes. E por mayordomo menor a Juanes de Yribarren, çapatero, el qual mandaron açete.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "j21p0",
+   "source": "j21",
+   "page": "ff. 166r",
+   "text": "Este dia en el dicho rregimiento conpareçio Miguel de Sara, vezino desta dicha villa, el qual dixo que por quanto Dios nuestro Señor avia sido serbido de tocarle con su mano y darle emfermedad de lepra a Mari Martin de Ayet, su suegra, vezina otro si desta dicha villa, la qual, como a sus merçedes les hera notorio, combenia se apartase de la combersaçion de las gentes de su casa donde moraba, porque no se ynfiçionasen del dicho mal, asi los de su casa como otras personas con quien ella combersaba; y pues ella hera vezina desta dicha villa, le pusiesen en el ospital de San Lazaro de la Madalena desta dicha villa. Por tanto, que pidia y suplicava a sus merçedes que, sabida la verdad de lo suso dicho y ser la dicha Mari Martin tocada de la dicha enfermedad, le amitiesen en el dicho ospital y en el la pusiesen con la solenidad y limosna acostumbrada, que en ello serbirian a Dios y harian lo que heran obligados para conserbaçion de la salud y vtilidad de la rrepublica desta dicha villa. Sus merçedes dixeron que en conçejo general se trataria con el pueblo y clerezia desta dicha villa, donde tratado proberian lo que en ello se debia de hazer, siendo testigos Jhoan Miguel de Acorda y Jhoanes de Goycueta, vezinos desta dicha villa.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "l02p0",
+   "source": "l02",
+   "page": "ff. 166v",
+   "text": "En la villa de la Rrenteria, a dos dias del mes de jullio, año del Señor de mill e quinientos y setenta, se juntaron en conçejo general y rregimiento los señores Martin de Acorda y Martin de Cubieta, alcaldes, y Domingo de Cubieta, jurado mayor, e Petri Sanz de Acarayn y Martin de Murua y Domingo de Celayn, rregidores, y de los vezinos desta dicha villa el capitan Gaspar de Pontica, y Martin de Yricar, Juan Martinez de Ysasti, Sebastian de Cubieta, Guillen de Leço, Françisco de Lasao, Jhoan Miguel de Acorda, Jhoan de Amasa, Miguel de Çamora, San Juan de Olaçabal, maestre Juan de Galatas, Martin de Goycueta, maestre Juan de Arano, Juan Hurtiz de Aguirre, Gregorio de Al[...] [...], Martin de Lesaca, Laurenz de Gaza [?], maestre Jhoan de Yereta, Laurenz de Sara, maestre Miguel de Yerobi, Juan Martinez de Sarga [?], Estevan de Ysasti, menor, Sebastian de Rrecalde, Pedro de Arzac e Juanes de Yn Pares [?], todos vezinos desta dicha villa. Y asi juntos se trato e platico sobre la enfermedad que se le avia benido a Mari Martin de Ayet, vezina desta dicha villa, que hera el mal de San Lazaro, y que si ella se avia de amitir o no. Y se trato en el dicho conçejo general, e se sinifico por algunos vezinos de la dicha villa que la dicha Mari Martin, teniendo bienes para traer a la yglesia y ospital de la dicha Madalena desta dicha villa, de amitirse; y sino, que no, por no tener el dicho ospital de que sustentar.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "l05p0",
+   "source": "l05",
+   "page": "ff. 166v y 167r",
+   "text": "Este dia pareçio Miguel de Sara e dixo que para el subtento de Mari Martin de Ayerdi, su suegra, que esta mala de la enfermedad de San Lazaro, diera para el ospital de la dicha Madalena y su subtento della doze ducados. Sus merçedes dixeron que, visto, proberan justiçia.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "l05p1",
+   "source": "l05",
+   "page": "ff. 166v y 167r",
+   "text": "Este dia mandaron al medico de la villa que visitase a las malatas de la Madalena, y curasse aquellas que a el paresçiese; y si quisiese, tomase aconpañado.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "l05p2",
+   "source": "l05",
+   "page": "ff. 166v y 167r",
+   "text": "Este dia conpareçio Juan de Amasa, mayordomo que fue del ospital de la Madalena, e presento el libro del dicho ospital con los cargos y descargos que tiene el dicho ospital. Sus merçedes reçivieron el dicho libro e mandaron entregar el dicho libro a Juan Martinez de Ysascarate, mayordomo presente.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "l19p0",
+   "source": "l19",
+   "page": "ff. 168v",
+   "text": "Este dia hizieron comparesçer en el dicho rregimiento al liçençiado Ençisso, medico de la dicha villa, a que diese su paresçer sobre la moça malata que esta en el ospital de la Madalena de su enfermedad. El que el dicho liçençiado Ençisso dixo que el avia bisitado la dicha moça en vno con maese Miguel de Yerobi, çurujano, por dos vezes; el qual dixo que de presente la dicha moça esta sana de la dicha enfermedad. Asi mesmo dixo el dicho liçençiado quel moço malato questa del pastor esta sano y bueno. E luego hizieron llamar y comparesçer en el dicho rregimiento a Mari Lopez de Lasao, monja del dicho ospital de la Madalena, e dieron rrelaçion de todo lo suso dicho. Sus merçedes dixieron que mandaban e mandaron dar parte al pueblo, para que, tratado con ellos, sobre ello se de horden.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "l19p1",
+   "source": "l19",
+   "page": "ff. 168v",
+   "text": "Este dia pareçio en el dicho rregimiento Maria Ruiz de Elorbide, muger de Miguel de Sara, en nonbre de su madre, para que sus merçedes fuesen serbidos de mandar dar horden, pues ella estava enferma de la enfermedad de San Lazaro, fuese admitida en el ospital de la Madalena. Sus merçedes dixieron que se daria parte al pueblo.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "x09p0",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "text": "En las casas de ayuntamiento de la noble villa de Renteria, en diez y siete dias del mes de junio de mill y seisçientos y nuebe años, a son de canpana tañida, segun costumbre, se juntaron los señores capitan Domingo de Goicueta y Favian de Cuaznabar, alcaldes, y Pedro de Yturriaga y Françisco de Leço, jurados mayores, y Miguel de Osarin y Miguel de Yerobi y Juanes de Soroa, regidores, justiçia, regimiento de la dicha villa, en presençia de mi Françisco de Arano [...]",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "x09p1",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "text": "Este dia conpareçio en el dicho regimiento Maria Juan de Yradi, muger legitima de Lope de Amasorrarain, y dixo que el dicho su marido esta enfermo de San Lazaro, de manera que no se puede valer; y pues la vasilica de la Madalena esta situada para que se recojan en ella semejantes enfermos, suplico a sus merçedes manden se reçiba en la dicha vasilica y se acuda a ella con la limosna situada para el sustento de los tales enfermos. Sus merçedes mandaron que el liçençiado Basco Gomez Freire, medico de esta villa, y Martin de Aguinaga, çirujano, visiten al dicho Lope de Amasorrain y agan relaçion de su enfermedad, y probeeran justiçia.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "x09p2",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "text": "Este dia los dichos señores dixieron que Lope de Amasorrain, preboste desta villa, esta enfermo de San Lazaro, y de manera que no puede en ninguna manera servir el dicho ofiçio, y de portero desta villa y carçelero della; por lo qual, en su lugar, dixieron que nombraban e nombraron por preboste desta villa a Juanes de Eguiniz, vezino desta villa, con la mitad del salario hordinario, atento que el dicho Lope de Amasorrain a servido asta agora.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "x09p3",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "text": "Este dia conpareçieron ante sus merçedes el liçençiado Basco Gomez Freire, medico salariado desta villa, y Martin de Aguinaga, çirujano, y dixieron que ellos, como por sus merçedes se les a mandado, an visitado a Lope de Amasorrain, el qual esta enfermo con enfermedad de lepra, que se dize del mal del señor San Lazaro, la qual enfermedad es confirmada y por tal la reconoçieron, por averle visitado antes de agora muchas vezes y espirementado las señales de la dicha enfermedad, y esto dellaraban y, siendo neçesario, lo juraban. El licendo Gomes Freire. Martin de Aguinaga.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "x09p4",
+   "source": "x09",
+   "page": "ff. 58v, 59r y 59v",
+   "text": "Por sus merçedes, vista la dicha dellaraçion echa por los dichos medico y çirujano, mandaron a Martin de Cascarraga [?], mayordomo de la basilica de la Madalena, reçiba en ella al dicho Lope de Amasorrain para que en ella resida durante el tienpo que tubiere la dicha enfermedad, para que se cure della; y para que se llebe al dicho espital con la solenidad acostumbrada con semejantes enfermos [...] en la parroquial desta villa para que el domingo primero se allen todos los vezinos desta villa en el aconpañamiento despues de visperas; y para que esto se consiga se de parte al vicario y benefiçiados, y se les pida agan proçesion a la dicha vasilica el dicho dia domingo, para que con ella se llebe el dicho enfermo. Y para el sustento del dicho enfermo mandaron se restituya a la dicha vasilica la maquila de la quarta parte del molino de Bengoerrota, atento que es limosna dedicada y señalada para semejantes enfermos, y por no aver avido ningunos los años pasado se quito a la dicha vasilica por el conçejo desta villa.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "x10p0",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "text": "En las casas del conçejo de la noble villa de Renteria, a veinte dias del mes de otubre de mill y seisçientos y diez años, por presençia de mi el escrivano, se juntaron en su regimiento hordinario los señores el capitan Miguel Suarez y Ramus de Yraçeçaval, alcaldes, e Thomas de Olaiçola e Jacove de Beraun, jurados, e Joan Lopez de Çelayandia, Santiago de Arpide e Joan Perez de Atorrasagasti, regidores, todos justiçia y regimiento de la dicha villa, a canpana tañida segun que lo an de huso y costumbre.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "x10p1",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "text": "Este dia dixieron sus merçedes que a su notiçia es benido que Lope de Amasorrarayn, vezino desta villa, que estaba puesto en la Madalena desta villa por enfermo de lepra, se fue a Panplona a reçevir el santo jubileo, y de camyno se entro en el ospital de la dicha çiudad, adonde, avnque se le an echo algunos benefiçios de curaçion, a buelto con su misma enfermedad y lepra conozida; y que aviendo tornado a la dicha basilica, no le a querido reçevir la serora della. Para cuyo rremedio mandaron sus merçedes que el dicho Joan Lopez de Çelayandia, mayordomo de la dicha basilica, le ponga oy en su aposiento donde primero estaba, y lo aga mirar y declarar al medico della, para que aga su declaraçion, sin enbargo de la que hizo primero, y de notiçia dello a sus merçedes.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "x10p2",
+   "source": "x10",
+   "page": "ff. 106v y 108v",
+   "text": "Este dia, aviendo comunicado sus merçedes con el vicario desta villa sobre las cosas de la Ynquisiçion y de los bruxos que se llevaron desta villa a Logroño, y [...] que seria conbeniente que los señores ynquisidores rremitiesen el castigo dellos, digo su exsecuçion, a esta villa, y otras cosas dependientes de lo suso dicho, hordenaron que se escrivan las cartas que pareçieren al dicho alcalde capitan Miguel Suarez para los dichos señores ynquisidores y para el liçençiado Amasa, en nombre de la dicha villa, y que pareçiendole los lleve en persona en vno con el dicho vicario, o como quisieren.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "x11p0",
+   "source": "x11",
+   "page": "ff. 138v y 139r",
+   "text": "Dentro de las casas del conçejo de la noble villa de Renteria, a seis dias del mes de abrill de mill y seisçientos y onze años, por presençia de mi el escrivano, se juntaron en rregimiento hordinario los señores el capitan Miguel Suarez y Estevan de Alduncin, alcaldes hordinarios, e Pedro de Salaverria, jurado mayor, e Martin de Cascarraga [?] e Joanes de Arano e Joanes de Salaverria, regidores.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "x11p1",
+   "source": "x11",
+   "page": "ff. 138v y 139r",
+   "text": "Este dia dieron por escusado a Martin de Aguinaga, jurado mayor, respeto de la gravedad de la enfermedad de su muger, que esta muy mala, y le asiste en su casa.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "x11p2",
+   "source": "x11",
+   "page": "ff. 138v y 139r",
+   "text": "Este dia pareçio en rregimyento ante sus merçedes Lope de Amasorrarayn, y dixo que abra dos años, como pareze por diferentes decrettos deste rregistro, se presento ante los del govierno desta villa que fueron el dicho tienpo por enfermo de San Lazaro, y pidio le rreçeviesen en su basilica de la Madalena, como a otros enfermos de la dicha enfermedad; y porque de presente nuestro Señor y la santa Maria Madalena le avia dado salud entera en su persona, por allarse con fuerças, por lo qual deseava bolver a su casa a bibir en ella con su muger e hijos, pedia y suplicaba a sus merçedes fuesen servidos de darle liçençia para el dicho hefecto. Y los dichos señores mandaron consiga en ello su boluntad, y se le den graçias a nuestro Señor Dios por tan buena obra de caridad, y que la serora de la Madalena le entregue su cama que llevo para su serviçio.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  }
+ ],
+ "readings": [
+  {
+   "source": "l8",
+   "images_read": "Imágenes 1, 2 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "e17",
+   "images_read": "Imágenes 5, 8, 9 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "e24",
+   "images_read": "Imágenes 10 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "f15",
+   "images_read": "Imágenes 21, 22 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "f21",
+   "images_read": "Imágenes 23 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "f28",
+   "images_read": "Imágenes 25, 26 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "s12",
+   "images_read": "Imágenes 65, 66 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "m66",
+   "images_read": "Imágenes 108, 109 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "m67",
+   "images_read": "Imágenes 154, 155 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "o69",
+   "images_read": "Imágenes 297 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "n69",
+   "images_read": "Imágenes 298, 299 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "m70",
+   "images_read": "Imágenes 328 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "j07",
+   "images_read": "Imágenes 330, 331 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "j21",
+   "images_read": "Imágenes 331 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "l02",
+   "images_read": "Imágenes 332 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "l05",
+   "images_read": "Imágenes 332, 333 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "l19",
+   "images_read": "Imágenes 336 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "x09",
+   "images_read": "Imágenes 116, 117, 118 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "x10",
+   "images_read": "Imágenes 212, 216 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "x11",
+   "images_read": "Imágenes 276, 277 del libro en Dokuklik; de la sesión, lo que toca a estos asuntos",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "E-a3c5f8796816",
+   "what": "title_es",
+   "before": "Remón del Bruel presenta una solicitud sobre Catalina, enferma de lepra",
+   "after": "Remón del Bruel pide que recojan a Catalina, enferma de lepra, en la Magdalena de Rentería",
+   "cause": "omitted_context",
+   "reason": "Solo se conocía la ficha. Se ha leído la imagen del acta."
+  },
+  {
+   "about": "E-a3c5f8796816",
+   "what": "description_es",
+   "before": "Se pide consejo a Enciso y se promueve una procesión el día de San Lázaro. Solo ficha de catálogo.",
+   "after": "Dijo que la villa tenía un hospital para los que tenían esa enfermedad. El concejo mandó al médico Enciso que la visitara, y él lo juró: estaba «tocada» de San Lázaro. La ficha del archivo habla de una procesión el día de San Lázaro. El acta dice que la llevarían ese día al hospital, avisando al pueblo. Es de marzo de 1561; el día se ha perdido.",
+   "cause": "omitted_context",
+   "reason": "Solo se conocía la ficha. Antes decía: «Se pide consejo a Enciso y se promueve una procesión el día de San Lázaro. Solo ficha de catálogo.». Se ha leído la imagen del acta."
+  },
+  {
+   "about": "P-e0daf719ac37",
+   "what": "summary_es",
+   "before": "Mujer con lepra de Rentería. En 1561 se pidió consejo sobre ella al médico Enciso.",
+   "after": "Vecina de Rentería, enferma de lepra. En marzo de 1561 Remón del Bruel pidió que la recogieran en la Magdalena. El médico Enciso juró que estaba enferma, y el concejo mandó llevarla al día siguiente, avisando al pueblo.",
+   "cause": "omitted_context",
+   "reason": "Solo se conocía la ficha. Antes decía: «Mujer con lepra de Rentería. En 1561 se pidió consejo sobre ella al médico Enciso.». Se ha leído la imagen del acta."
+  },
+  {
+   "about": "P-838d45f6b563",
+   "what": "summary_es",
+   "before": "Presentó en 1561 una solicitud sobre Catalina, enferma de lepra.",
+   "after": "En marzo de 1561 pidió al concejo de Rentería que recogiera en la Magdalena a Catalina, vecina enferma de lepra. El acta conservada no dice qué los unía.",
+   "cause": "omitted_context",
+   "reason": "Solo se conocía la ficha. Antes decía: «Presentó en 1561 una solicitud sobre Catalina, enferma de lepra.». Se ha leído la imagen del acta."
+  },
+  {
+   "about": "E-d0c3db291e0f",
+   "what": "description_es",
+   "before": "El concejo consulta cómo encerrarla en la Magdalena y manda al padre recoger a la niña. No consta el ingreso.",
+   "after": "Lo dijo ante el concejo, que le había mandado verla. El concejo consultó a los principales de la villa cómo encerrarla en la Magdalena, y mandó al padre recoger a la niña. Una semana después decidió llevarla el domingo siguiente. No consta el ingreso.",
+   "cause": "omitted_context",
+   "reason": "La sesión del 28 de febrero añade lo que se decidió después. Antes decía: «El concejo consulta cómo encerrarla en la Magdalena y manda al padre recoger a la niña. No consta el ingreso.». Se ha leído la imagen del acta."
+  },
+  {
+   "about": "E-7a05ccfc07f0",
+   "what": "description_es",
+   "before": "El concejo encarga al médico Enciso que las visite. No se conoce el diagnóstico. La fecha es de la primera lectura; en la relectura no se veía.",
+   "after": "El concejo encarga al médico Enciso que las visite. No se conoce el diagnóstico. La primera lectura daba la fecha, y en la segunda no se veía: en la imagen se lee, y es el 12 de septiembre.",
+   "cause": "omitted_context",
+   "reason": "La fecha se lee en la imagen. Antes decía: «El concejo encarga al médico Enciso que las visite. No se conoce el diagnóstico. La fecha es de la primera lectura; en la relectura no se veía.». Se ha leído la imagen del acta."
+  },
+  {
+   "about": "P-5b64910f9d2a",
+   "what": "life_story_es",
+   "before": "Vivía en Rentería, en casa de un difunto. En febrero de 1565 la examinó el médico Diego Martínez de Enciso, por orden del concejo: tenía lepra. Dijo que era enfermedad que se pegaba y que convenía apartar de ella a su hija, que «asta agora estaba sana». El concejo decidió consultar a los principales de la villa para que «ella sea reclusa en la Madalena», el hospital de leprosos. Al padre de la niña, Hernaot de Burdanao, le mandaron recogerla. No consta que el encierro llegara a hacerse.",
+   "after": "Vivía en Rentería, en casa de un difunto. En febrero de 1565 la examinó el médico Diego Martínez de Enciso, por orden del concejo: tenía lepra. Dijo que era enfermedad que se pegaba y que convenía apartar de ella a su hija, que «asta agora estaba sana». El concejo decidió consultar a los principales de la villa para que «ella sea reclusa en la Madalena», el hospital de leprosos. Al padre de la niña, Hernaot de Burdanao, le mandaron recogerla. Una semana después, el 28 de febrero, el concejo mandó llevarla el domingo siguiente, «con la solenidad que se rrequiere». No consta que llegara a hacerse.",
+   "cause": "omitted_context",
+   "reason": "Se añade la decisión del 28 de febrero de 1565, leída en la imagen del folio 13. Antes acababa: «No consta que el encierro llegara a hacerse»."
+  }
+ ]
+}

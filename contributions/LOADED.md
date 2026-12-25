@@ -99,3 +99,17 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [inquisicion-girona-02](inquisicion-girona-02/report.md) | 6.0.40 | Inquisition in Girona, 1495 |
 | [vaqueros-conde-luna-1527-1557-01](vaqueros-conde-luna-1527-1557-01/report.md) | 6.0.40 | The vaqueiros of Asturias against the Count of Luna, 1527 to 1557, the whole lawsuit |
 | [vaqueiros-acebadal-17](vaqueiros-acebadal-17/report.md) | 6.0.40 | The original papers of El Acebadal, 1583 and 1584 |
+| [esclavos-barcelona-inquisicion-01](esclavos-barcelona-inquisicion-01/report.md) | 6.0.41 | Enslaved people freed for the heresy of their owners, Barcelona 1492-1501 |
+| [inquisicion-barcelona-18](inquisicion-barcelona-18/report.md) | 6.0.41 | Angelina Vilella, Barcelona |
+| [vaqueiros-prensa-18](vaqueiros-prensa-18/report.md) | 6.0.41 | Twenty press pieces on the vaqueiros, 1882-1936 |
+| [inquisicion-balaguer-01](inquisicion-balaguer-01/report.md) | 6.0.41 | Inquisition in Balaguer and Lleida |
+| [inquisicion-balaguer-02](inquisicion-balaguer-02/report.md) | 6.0.41 | Inquisition in Balaguer, 1493 |
+| [inquisicion-barcelona-17](inquisicion-barcelona-17/report.md) | 6.0.41 | Inquisition in Barcelona |
+| [inquisicion-barcelona-19](inquisicion-barcelona-19/report.md) | 6.0.41 | Inquisition in Barcelona |
+| [inquisicion-barcelona-20](inquisicion-barcelona-20/report.md) | 6.0.41 | Inquisition in Barcelona |
+| [inquisicion-barcelona-21](inquisicion-barcelona-21/report.md) | 6.0.41 | Inquisition in Barcelona |
+| [inquisicion-barcelona-22](inquisicion-barcelona-22/report.md) | 6.0.41 | Inquisition in Barcelona |
+| [benito-garcia-la-guardia-1491-01](benito-garcia-la-guardia-1491-01/report.md) | 6.0.41 | Sentence of Benito García, wool carder of La Guardia, 1491 |
+| [errenteria-lepra-01](errenteria-lepra-01/report.md) | 6.0.41 | The leper house of Errenteria in its council books, 1561-1611 |
+| [argumentos-ocho-documentos-01](argumentos-ocho-documentos-01/report.md) | 6.0.41 | Arguments of eight documents, 1511-1655 |
+| [vaqueros-conde-luna-1527-1557-02](vaqueros-conde-luna-1527-1557-02/report.md) | 6.0.41 | Second reading of image 10 of the lawsuit against the Count of Luna, and its arguments |
