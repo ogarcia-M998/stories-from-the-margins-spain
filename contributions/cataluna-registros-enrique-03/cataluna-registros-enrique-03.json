@@ -1,0 +1,407 @@
+{
+ "schema": 3,
+ "batch": "cataluna-registros-enrique-03",
+ "study": "several",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "cataluna-registros-enrique-03/report.md"
+ ],
+ "sources": {
+  "r": {
+   "id": "F-daed1b60b39a",
+   "shelfmark": "ACA, Cancillería, reg. 3802",
+   "type": "register",
+   "date": "1485..1492",
+   "pares_id": "2566587",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2566587",
+   "method": "image",
+   "note": "Carta leída: aljama de los judíos de Cervera, ff. 56v-57v (imgs 125-127)."
+  }
+ },
+ "persons": {
+  "samuel": {
+   "name": "Samuel Cavaller",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Médico judío de Cervera. En 1485 pidió él solo, según el infante Enrique, unas reglas nuevas para elegir a los que gobernaban su aljama. La aljama se opuso y se anularon en 1486.",
+   "life_story_es": "Maestre Samuel Cavaller era médico y uno de los judíos que vivían en la aljama de Cervera. En 1485 pidió al regente de la Gobernación de Cataluña que cambiara la forma de elegir a los secretarios. El regente ordenó que hicieran falta siete votos y que un padre, un hijo o un hermano no pudieran gobernar en el mismo año. Las reglas se leyeron a los judíos de la villa el 7 de octubre de 1485. La aljama protestó, y el 20 de junio de 1486 el infante Enrique las anuló. El documento no dice por qué las pidió Cavaller.",
+   "not_to_confuse_with": "Juceff Cavaller, judío que actuaba como procurador en 1482: solo coincide el apellido"
+  },
+  "reg": {
+   "descriptor": "[regente de la Gobernación de Cataluña en 1485]",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Regente de la Gobernación de Cataluña en 1485. Cambió las reglas de elección de la aljama de Cervera, y el infante Enrique anuló lo que hizo."
+  }
+ },
+ "events": {
+  "p1453": {
+   "title_es": "Alfonso el Magnánimo da a los judíos de Cervera reglas para gobernar su aljama",
+   "type": "GRACE",
+   "date": "1453-09-01",
+   "description_es": "Los dos secretarios que salen se juntan cada año con ocho del consejo y otros tres judíos de los de más hacienda, y quienes elija la mayor parte son secretarios y regidores de ese año. Se da en el campamento real, junto a «la fontana del chopo». Se conoce por la carta de 1486, que lo vio en forma auténtica; aquí no se ha visto el original.",
+   "source": "r",
+   "reality": "established",
+   "level": "main",
+   "page": "ff. 56v-57r",
+   "response": "granted",
+   "reading_confidence": 88,
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text"
+    }
+   ],
+   "groups": [
+    "REL.JEW"
+   ],
+   "interpretation_confidence": 88
+  },
+  "p1479": {
+   "title_es": "El rey Fernando confirma los privilegios de los judíos de Cervera",
+   "type": "GRACE",
+   "date": "1479-08-27",
+   "description_es": "Confirma el privilegio de 1453 y los demás que tuviera la aljama, tal como los venía usando. Se conoce por la carta de 1486.",
+   "source": "r",
+   "reality": "established",
+   "level": "main",
+   "place": "Cervera (Lleida)",
+   "place_role": "decided",
+   "page": "f. 57r",
+   "response": "granted",
+   "reading_confidence": 88,
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "maintains",
+     "mechanism": "recognise",
+     "basis": "text"
+    }
+   ],
+   "groups": [
+    "REL.JEW"
+   ],
+   "interpretation_confidence": 88
+  },
+  "o1485": {
+   "title_es": "El regente de la Gobernación cambia cómo eligen los judíos de Cervera a sus secretarios",
+   "type": "RULE",
+   "date": "1485-10-07",
+   "description_es": "Manda que solo sea secretario quien tenga siete votos, y que no gobiernen en el mismo año padre, hijo ni hermanos. Lo pidió solo maestre Samuel Cavaller, médico, y la aljama se opuso. La fecha es la del día en que se leyó a los judíos de la villa.",
+   "source": "r",
+   "reality": "established",
+   "level": "main",
+   "place": "Cervera (Lleida)",
+   "place_role": "published",
+   "page": "ff. 56v-57v",
+   "reading_confidence": 88,
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text"
+    }
+   ],
+   "groups": [
+    "REL.JEW"
+   ],
+   "interpretation_confidence": 88
+  },
+  "r1486": {
+   "title_es": "El infante Enrique devuelve a los judíos de Cervera su forma de elegir a los secretarios",
+   "type": "GRACE",
+   "date": "1486-06-20",
+   "description_es": "La aljama alega que con siete votos podría no salir nadie, y que el privilegio no deja fuera a parientes. Dice que tampoco se hacía cuando había muchos judíos, y menos ahora que son pocos por la guerra, las mortandades y otros daños. El infante contesta que solo el rey o él pueden cambiar privilegios. Anula las reglas de 1485 y manda guardar las antiguas.",
+   "source": "r",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "page": "ff. 56v-57v",
+   "response": "granted",
+   "reading_confidence": 88,
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text"
+    }
+   ],
+   "groups": [
+    "REL.JEW"
+   ],
+   "interpretation_confidence": 88
+  }
+ },
+ "claims": [
+  {
+   "subject": "p1479",
+   "predicate": "follows",
+   "source": "r",
+   "object": "p1453",
+   "speaker": "administration",
+   "page": "f. 57r",
+   "quote": "conferma loa e aproua lo prop kalendat priuilegi"
+  },
+  {
+   "subject": "r1486",
+   "predicate": "revokes",
+   "source": "r",
+   "object": "o1485",
+   "value": "whole",
+   "page": "f. 57v",
+   "quote": "les tolem reuocam e anullam",
+   "speaker": "administration"
+  },
+  {
+   "subject": "r1486",
+   "predicate": "cites",
+   "source": "r",
+   "object": "p1453",
+   "page": "f. 57r",
+   "speaker": "administration"
+  },
+  {
+   "subject": "r1486",
+   "predicate": "cites",
+   "source": "r",
+   "object": "p1479",
+   "page": "f. 57r",
+   "speaker": "administration"
+  },
+  {
+   "subject": "C-4400d44519da",
+   "predicate": "takes_part_in",
+   "source": "r",
+   "object": "p1453",
+   "value": "beneficiary",
+   "page": "f. 56v"
+  },
+  {
+   "subject": "C-4400d44519da",
+   "predicate": "takes_part_in",
+   "source": "r",
+   "object": "p1479",
+   "value": "beneficiary",
+   "page": "f. 57r"
+  },
+  {
+   "subject": "samuel",
+   "predicate": "takes_part_in",
+   "source": "r",
+   "object": "o1485",
+   "value": "petitioner",
+   "page": "f. 57v",
+   "quote": "a supplicacio sols de mestre Samuel caualler fisich hu dells habitants e poblats en la Aliama dels Jueus de ceruera",
+   "outcomes": [
+    {
+     "code": "claim_won",
+     "date": "1485-10-07"
+    },
+    {
+     "code": "revoked",
+     "date": "1486-06-20"
+    }
+   ]
+  },
+  {
+   "subject": "reg",
+   "predicate": "takes_part_in",
+   "source": "r",
+   "object": "o1485",
+   "value": "author",
+   "page": "f. 56v"
+  },
+  {
+   "subject": "C-4400d44519da",
+   "predicate": "takes_part_in",
+   "source": "r",
+   "object": "o1485",
+   "value": "affected",
+   "page": "f. 57r",
+   "quote": "ans aquella contradient fou per vos dit Regent la Gouernacio publicada"
+  },
+  {
+   "subject": "C-4400d44519da",
+   "predicate": "takes_part_in",
+   "source": "r",
+   "object": "r1486",
+   "value": "petitioner",
+   "page": "f. 56v",
+   "outcomes": [
+    {
+     "code": "claim_won",
+     "date": "1486-06-20"
+    }
+   ]
+  },
+  {
+   "subject": "samuel",
+   "predicate": "takes_part_in",
+   "source": "r",
+   "object": "r1486",
+   "value": "affected",
+   "page": "f. 57v"
+  },
+  {
+   "subject": "reg",
+   "predicate": "takes_part_in",
+   "source": "r",
+   "object": "r1486",
+   "value": "affected",
+   "page": "f. 57v"
+  },
+  {
+   "subject": "P-0579dc75b14b",
+   "predicate": "takes_part_in",
+   "source": "r",
+   "object": "r1486",
+   "value": "author",
+   "page": "f. 57v"
+  },
+  {
+   "subject": "C-4400d44519da",
+   "predicate": "group",
+   "source": "r",
+   "value": "REL.JEW",
+   "term": "Aliama dels Jueus de ceruera",
+   "stance": "affirms",
+   "date": "1486-06-20",
+   "page": "f. 56v",
+   "speaker": "administration"
+  },
+  {
+   "subject": "samuel",
+   "predicate": "group",
+   "source": "r",
+   "value": "REL.JEW",
+   "term": "hu dells habitants e poblats en la Aliama dels Jueus de ceruera",
+   "stance": "affirms",
+   "date": "1486-06-20",
+   "page": "f. 57v",
+   "speaker": "administration"
+  },
+  {
+   "subject": "samuel",
+   "predicate": "occupation",
+   "source": "r",
+   "value": "médico",
+   "term": "fisich",
+   "date": "1486-06-20",
+   "page": "f. 57v",
+   "speaker": "administration"
+  },
+  {
+   "subject": "samuel",
+   "predicate": "resides_in",
+   "source": "r",
+   "value": "Cervera (Lleida)",
+   "date": "1485",
+   "page": "f. 57v",
+   "quote": "habitants e poblats en la Aliama dels Jueus de ceruera",
+   "speaker": "administration"
+  },
+  {
+   "subject": "samuel",
+   "predicate": "member_of",
+   "source": "r",
+   "object": "C-4400d44519da",
+   "date": "1485",
+   "page": "f. 57v",
+   "speaker": "administration"
+  },
+  {
+   "subject": "C-4400d44519da",
+   "predicate": "testimony",
+   "source": "r",
+   "value": "Son muchos menos que antes, por la guerra pasada, las mortandades y otros daños",
+   "speaker": "self",
+   "modality": "alleged",
+   "said_in": "r1486",
+   "page": "f. 57r",
+   "quote": "seguida tanta diminucio en la dita Aliama axi per les turbacions passades com per mortaldats e altres destructions"
+  },
+  {
+   "subject": "C-4400d44519da",
+   "predicate": "testimony",
+   "source": "r",
+   "value": "Dejar fuera a los parientes no tiene sentido ahora que son pocos: no se hacía cuando eran muchos",
+   "speaker": "self",
+   "modality": "alleged",
+   "said_in": "r1486",
+   "page": "f. 57r",
+   "quote": "en temps en lo qual la dita Aliama habundaua de molts Juheus no era feta excepcio de persones"
+  },
+  {
+   "subject": "C-4400d44519da",
+   "predicate": "custom",
+   "source": "r",
+   "value": "Cada año los dos secretarios salientes, ocho del consejo y tres de los judíos más ricos eligen por mayoría a los secretarios y regidores",
+   "speaker": "self",
+   "modality": "alleged",
+   "page": "f. 56v",
+   "quote": "se aiusten los dos secretaris antichs ab vuyt del consell e tres altres Jueus fora del dit consell qui sien de maiors facultats"
+  },
+  {
+   "subject": "r1486",
+   "predicate": "threatens",
+   "source": "r",
+   "value": "La ira del rey y las penas que ponen los privilegios, sin decir cuáles",
+   "page": "f. 57v",
+   "penalties": [
+    {
+     "kind": "other",
+     "state": "threatened",
+     "our_words": "las penas contenidas en los privilegios"
+    }
+   ],
+   "speaker": "administration"
+  }
+ ],
+ "readings": [
+  {
+   "source": "r",
+   "images_read": "125-127",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Privilegio de Alfonso el Magnánimo a la aljama de los judíos de Cervera, 1 de septiembre de 1453",
+   "seen_in": "ACA, Cancillería, reg. 3802, ff. 57r-v, que lo cita",
+   "date": "1453-09-01",
+   "place": "Cervera (Lleida)",
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  {
+   "what": "Confirmación de Fernando II a la aljama de los judíos de Cervera, 27 de agosto de 1479",
+   "seen_in": "ACA, Cancillería, reg. 3802, ff. 57r-v, que lo cita",
+   "date": "1479-08-27",
+   "place": "Cervera (Lleida)",
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  {
+   "what": "Ordenanzas del regente de la Gobernación de Cataluña para la aljama de Cervera, leídas el 7 de octubre de 1485",
+   "seen_in": "ACA, Cancillería, reg. 3802, ff. 57r-v, que lo cita",
+   "date": "1485-10-07",
+   "place": "Cervera (Lleida)",
+   "groups": [
+    "REL.JEW"
+   ]
+  }
+ ]
+}
