@@ -27,3 +27,5 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [corona-aragon-mudejares-02](corona-aragon-mudejares-02/report.md) | 6.0.17 | The Muslim quarters of Valencia and Aragon, 1468-1517 |
 | [corona-aragon-mudejares-03](corona-aragon-mudejares-03/report.md) | 6.0.18 | The Muslims of Tortosa, Benifallet, Daroca and Zaragoza, 1452-1497 |
 | [gitanos-siglo-xv-03](gitanos-siglo-xv-03/report.md) | 6.0.19 | Count Tomás of Little Egypt from Amiens (1427) to Millau (1457), Monzón (1510), María Cabrera and Martín de Mendoza |
+| [canarias-gomeros-01](canarias-gomeros-01/report.md) | 6.0.20 | people of La Gomera and Gran Canaria sold as slaves and declared free, 1490-1492 |
+| [quincalleros-cerda-01](quincalleros-cerda-01/report.md) | 6.0.20 | the Inquisition case of Manuel Cerdá of Agres, eighteenth century |

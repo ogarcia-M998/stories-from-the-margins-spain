@@ -1,0 +1,534 @@
+{
+ "schema": 3,
+ "batch": "quincalleros-cerda-01",
+ "study": "quinquis",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "quincalleros-cerda-01/report.md"
+ ],
+ "sources": {
+  "s": {
+   "id": "F-5306522c4cd1",
+   "shelfmark": "AHN, Inquisición, 3725, Exp.208",
+   "type": "case_file",
+   "method": "image"
+  }
+ },
+ "collectives": {
+  "cons": {
+   "description_es": "Consejo de la Suprema y General Inquisición",
+   "type": "office",
+   "source": "s"
+  }
+ },
+ "events": {
+  "dicho": {
+   "speaker": "witness",
+   "speaker_id": "P-cfbe593ffdc0",
+   "title_es": "Manuel Cerdá habla de la virginidad de María en casa de un jornalero",
+   "type": "EVERYDAY",
+   "date": "1701..1800",
+   "date_kind": "within",
+   "place_role": "unknown",
+   "reality": "alleged",
+   "level": "main",
+   "source": "s",
+   "page": "img 1",
+   "description_es": "Hablan de la doctrina cristiana Manuel Cerdá, el quinquillero Mateo Molina y el dueño de la casa, el jornalero Miguel de la Fuente. Según De la Fuente, Cerdá dijo que no podía ser ni quería creer que María hubiera concebido y parido sin conocer varón, y lo repitió cada vez que él le pidió que creyera. Cerdá reconoció después otra frase, dicha en broma: que María era mujer como las demás. No se dice en qué pueblo fue.",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "offences": [
+    "propositions"
+   ]
+  },
+  "denuncia": {
+   "title_es": "Miguel de la Fuente denuncia a Manuel Cerdá ante el comisario de Callosa",
+   "type": "PROSECUTION",
+   "date": "1701..1800",
+   "date_kind": "within",
+   "place": "Callosa de Segura (Alicante)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "s",
+   "page": "img 1",
+   "description_es": "Se presenta por su voluntad. Dice que avisó a Cerdá de que lo castigaría el Santo Oficio y que Cerdá estaba en su sano juicio. El papel escribe solo «Callosa». Entendemos Callosa de Segura porque el caso lo llevó primero Murcia.",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "offences": [
+    "propositions"
+   ],
+   "place_words": "Callosa",
+   "place_confidence": 90
+  },
+  "murcia": {
+   "title_es": "El tribunal de Murcia abre causa a Manuel Cerdá y vota que comparezca",
+   "type": "PROSECUTION",
+   "date": "1701..1800",
+   "date_kind": "within",
+   "place": "Murcia",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "source": "s",
+   "page": "img 1",
+   "description_es": "Forma la sumaria con dos testigos. Tres calificadores dan la frase por herética y a él por hereje formal. Los dos inquisidores votan que comparezca, que se le señale carcelería y que se vuelva a votar. Como supieron que estaba en Valencia, mandaron allí la sumaria para que se cumpliera. No lo consultaron con el Consejo.",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "offences": [
+    "propositions"
+   ],
+   "places_affected": [
+    {
+     "place": "Valencia"
+    }
+   ]
+  },
+  "consejo": {
+   "title_es": "El Consejo de la Inquisición manda prender a Manuel Cerdá con secuestro de bienes",
+   "type": "PROSECUTION",
+   "date": "1701..1800",
+   "date_kind": "within",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "source": "s",
+   "page": "img 1",
+   "description_es": "La sumaria llega al Consejo porque la pidió el fiscal de Valencia. Un 1 de diciembre, sin año en el papel, el Consejo manda que esté preso en cárceles secretas, con secuestro de bienes, hasta la sentencia definitiva.",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "offences": [
+    "propositions"
+   ],
+   "places_affected": [
+    {
+     "place": "Valencia"
+    }
+   ]
+  },
+  "acordados": {
+   "title_es": "El Consejo de la Inquisición reprende a los tribunales de Valencia y de Murcia por el caso de Manuel Cerdá",
+   "type": "JURISDICTION",
+   "date": "1701..1800",
+   "date_kind": "within",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "source": "s",
+   "page": "img 1",
+   "description_es": "A Valencia, por no haber cumplido el voto de Murcia, como debía por buena correspondencia. A Murcia, porque no debió mandar la sumaria, sino escribir que lo prendieran y esperar a que Valencia la pidiera.",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "places_affected": [
+    {
+     "place": "Valencia"
+    },
+    {
+     "place": "Murcia"
+    }
+   ]
+  },
+  "calif": {
+   "title_es": "Cuatro calificadores dejan a Manuel Cerdá en sospechoso leve",
+   "type": "PROSECUTION",
+   "date": "1701..1800",
+   "date_kind": "within",
+   "place": "Valencia",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "s",
+   "page": "img 1",
+   "description_es": "Ven el proceso después de su defensa. Dicen que la censura de la sumaria quedaba deshecha en su mayor parte y lo dan por sospechoso «de levi». Antes, en Murcia, otros tres lo habían dado por hereje formal. Después se votó, al folio 77 del proceso. El papel no dice qué.",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "offences": [
+    "propositions"
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "dicho",
+   "predicate": "part_of",
+   "source": "s",
+   "page": "img 1",
+   "object": "E-1e3c0da6ef9e"
+  },
+  {
+   "subject": "denuncia",
+   "predicate": "part_of",
+   "source": "s",
+   "page": "img 1",
+   "object": "E-1e3c0da6ef9e"
+  },
+  {
+   "subject": "murcia",
+   "predicate": "part_of",
+   "source": "s",
+   "page": "img 1",
+   "object": "E-1e3c0da6ef9e"
+  },
+  {
+   "subject": "consejo",
+   "predicate": "part_of",
+   "source": "s",
+   "page": "img 1",
+   "object": "E-1e3c0da6ef9e"
+  },
+  {
+   "subject": "acordados",
+   "predicate": "part_of",
+   "source": "s",
+   "page": "img 1",
+   "object": "E-1e3c0da6ef9e"
+  },
+  {
+   "subject": "calif",
+   "predicate": "part_of",
+   "source": "s",
+   "page": "img 1",
+   "object": "E-1e3c0da6ef9e"
+  },
+  {
+   "subject": "denuncia",
+   "predicate": "follows",
+   "source": "s",
+   "page": "img 1",
+   "object": "dicho"
+  },
+  {
+   "subject": "murcia",
+   "predicate": "follows",
+   "source": "s",
+   "page": "img 1",
+   "object": "denuncia"
+  },
+  {
+   "subject": "consejo",
+   "predicate": "follows",
+   "source": "s",
+   "page": "img 1",
+   "object": "murcia"
+  },
+  {
+   "subject": "E-062d2a3cfdb2",
+   "predicate": "carries_out",
+   "source": "s",
+   "page": "img 1",
+   "object": "consejo"
+  },
+  {
+   "subject": "calif",
+   "predicate": "follows",
+   "source": "s",
+   "page": "img 1",
+   "object": "E-062d2a3cfdb2"
+  },
+  {
+   "subject": "P-40d05a860a9a",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img 1",
+   "object": "dicho",
+   "value": "accused",
+   "presence": "present",
+   "speaker": "witness",
+   "speaker_id": "P-cfbe593ffdc0",
+   "modality": "alleged",
+   "quote": "dijo este reo que no podia ser, ni queria creer, q(ue) Maria SS.ma concibiesse à Jesu Christo ni parirle sin aver conocido varon",
+   "offences": [
+    {
+     "code": "propositions",
+     "our_words": "negar la virginidad de María"
+    }
+   ]
+  },
+  {
+   "subject": "P-cfbe593ffdc0",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img 1",
+   "object": "dicho",
+   "value": "witness",
+   "presence": "present",
+   "speaker": "self",
+   "modality": "alleged",
+   "quote": "q(ue) estando en casa del declar(an)te con el reo, y Matheo Molina"
+  },
+  {
+   "subject": "P-c0eac4a529e3",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img 1",
+   "object": "dicho",
+   "value": "witness",
+   "presence": "present",
+   "speaker": "witness",
+   "speaker_id": "P-cfbe593ffdc0",
+   "modality": "alleged",
+   "quote": "q(ue) estando en casa del declar(an)te con el reo, y Matheo Molina"
+  },
+  {
+   "subject": "P-cfbe593ffdc0",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img 1",
+   "object": "denuncia",
+   "value": "complainant",
+   "presence": "present",
+   "quote": "comparecido de su voluntad ante el com(isa)rio de Callosa"
+  },
+  {
+   "subject": "P-40d05a860a9a",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img 1",
+   "object": "denuncia",
+   "value": "accused"
+  },
+  {
+   "subject": "P-cfbe593ffdc0",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img 1",
+   "object": "murcia",
+   "value": "witness",
+   "quote": "el antec(eden)te se ratifico ad perpetuam, y en plenario"
+  },
+  {
+   "subject": "P-c0eac4a529e3",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img 1",
+   "object": "murcia",
+   "value": "witness",
+   "quote": "Este no se ratifico en plenario, aunq(ue) esta ad perpetuam"
+  },
+  {
+   "subject": "P-40d05a860a9a",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img 1",
+   "object": "murcia",
+   "value": "accused"
+  },
+  {
+   "subject": "P-40d05a860a9a",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img 1",
+   "object": "consejo",
+   "value": "accused"
+  },
+  {
+   "subject": "P-40d05a860a9a",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img 1",
+   "object": "calif",
+   "value": "accused"
+  },
+  {
+   "subject": "C-7f8c97d4310f",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img 1",
+   "object": "murcia",
+   "value": "judge"
+  },
+  {
+   "subject": "cons",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img 1",
+   "object": "consejo",
+   "value": "judge"
+  },
+  {
+   "subject": "cons",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img 1",
+   "object": "acordados",
+   "value": "judge"
+  },
+  {
+   "subject": "C-7f8c97d4310f",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img 1",
+   "object": "acordados",
+   "value": "affected"
+  },
+  {
+   "subject": "C-6a50ab2dd672",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img 1",
+   "object": "acordados",
+   "value": "affected"
+  },
+  {
+   "subject": "P-40d05a860a9a",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img 1",
+   "object": "acordados",
+   "value": "mentioned"
+  },
+  {
+   "subject": "P-cfbe593ffdc0",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "img 1",
+   "value": "avisó a Cerdá de que el Santo Oficio lo castigaría y le rogó por María que creyera",
+   "object": "P-40d05a860a9a",
+   "speaker": "self",
+   "modality": "alleged",
+   "quote": "le insto diciendo lo castigaria el S(an)to oficio, no lo hizo"
+  },
+  {
+   "subject": "P-cfbe593ffdc0",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "img 1",
+   "value": "dice que Cerdá estaba en su sano juicio",
+   "object": "P-40d05a860a9a",
+   "speaker": "self",
+   "modality": "alleged",
+   "quote": "q(ue) quando profirio d(ic)ha proposicion estaba en su sano juicio"
+  },
+  {
+   "subject": "P-c0eac4a529e3",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "img 1",
+   "value": "dice que nunca ha visto borracho a Cerdá",
+   "object": "P-40d05a860a9a",
+   "speaker": "self",
+   "modality": "alleged",
+   "quote": "q(ue) jamas ha visto embriagado à este reo"
+  },
+  {
+   "subject": "P-40d05a860a9a",
+   "predicate": "charged_with",
+   "source": "s",
+   "page": "img 1",
+   "speaker": "self",
+   "modality": "alleged",
+   "stance": "denies",
+   "quote": "en sus tres audiencias ordinarias, y acusacion del fiscal estubo del todo negatibo",
+   "offences": [
+    {
+     "code": "propositions",
+     "our_words": "negar la virginidad de María"
+    }
+   ]
+  },
+  {
+   "subject": "P-40d05a860a9a",
+   "predicate": "charged_with",
+   "source": "s",
+   "page": "img 1",
+   "speaker": "inquisition",
+   "speaker_id": "C-7f8c97d4310f",
+   "modality": "ruled",
+   "stance": "affirms",
+   "quote": "de herege formal",
+   "offences": [
+    {
+     "code": "heresy_other",
+     "our_words": "hereje formal"
+    }
+   ],
+   "note": "Opinión de tres calificadores, no una sentencia."
+  },
+  {
+   "subject": "P-40d05a860a9a",
+   "predicate": "charged_with",
+   "source": "s",
+   "page": "img 1",
+   "speaker": "inquisition",
+   "speaker_id": "C-6a50ab2dd672",
+   "modality": "ruled",
+   "stance": "affirms",
+   "quote": "y al reo por sospechoso de levi",
+   "offences": [
+    {
+     "code": "heresy_other",
+     "our_words": "sospechoso de levi"
+    }
+   ],
+   "note": "Opinión de cuatro calificadores después de su defensa, no una sentencia. Es el grado menor de sospecha."
+  },
+  {
+   "subject": "P-40d05a860a9a",
+   "predicate": "called",
+   "source": "s",
+   "page": "img 1",
+   "value": "de mala fama en Agres",
+   "term": "de mala fama",
+   "speaker": "inquisition",
+   "speaker_id": "C-6a50ab2dd672",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "P-40d05a860a9a",
+   "predicate": "was_in",
+   "source": "s",
+   "page": "img 1",
+   "value": "Valencia",
+   "presence": "present",
+   "speaker": "inquisition",
+   "speaker_id": "C-7f8c97d4310f",
+   "modality": "recorded",
+   "quote": "Como tenian noticia q(ue) este reo se allaba en Valencia",
+   "note": "Antes de que lo prendieran."
+  }
+ ],
+ "corrections": [
+  {
+   "about": "E-062d2a3cfdb2",
+   "what": "description_es",
+   "before": "Con secuestro de bienes. Niega y luego lo atribuye a una broma. Los calificadores lo dejan en sospechoso leve. Sin año ni sentencia.",
+   "after": "Lo prenden en Valencia, en las cárceles secretas y con secuestro de bienes, por orden del Consejo de la Inquisición. En sus tres audiencias y ante la acusación del fiscal lo niega todo. Luego pide audiencia y lo atribuye a una broma: dijo que María era mujer como las demás, estaba malo de la cabeza y no recuerda haber dicho otra cosa. Repite lo mismo cuando le leen los testigos. Los calificadores lo dejan en sospechoso leve. El papel no da el año ni la sentencia.",
+   "cause": "omitted_context",
+   "reason": "Leído entero sobre la imagen el 25 de diciembre de 2026."
+  },
+  {
+   "about": "P-40d05a860a9a",
+   "what": "life_story_es",
+   "before": "Manuel Cerdá habló de religión en casa del jornalero Miguel de la Fuente, delante de este y del quinquillero Mateo Molina. Los dos declararon que negó que la Virgen hubiera concebido y parido sin conocer varón. Lo buscaron por Murcia, pero estaba en Valencia. Lo prendieron con embargo de bienes.\n\nPrimero lo negó. Luego dijo que, por broma, había dicho que María era mujer como las demás, y que estaba mal de la cabeza. Los calificadores lo dejaron en sospechoso leve. Un informe entre tribunales decía que tenía mala fama en Agres, donde su padre era alcalde. El papel no lleva año ni copia la sentencia.",
+   "after": "Manuel Cerdá, quinquillero de Agres, donde su padre era alcalde, habló de religión en casa del jornalero Miguel de la Fuente, delante de este y del quinquillero Mateo Molina. De la Fuente fue por su voluntad al comisario de Callosa. Contó que Cerdá negó que la Virgen hubiera concebido y parido sin conocer varón, y que lo repitió cada vez que él le rogó que creyera. Molina declaró lo mismo, y dijo que nunca lo había visto borracho.\n\nEl tribunal de Murcia abrió la causa. Tres calificadores lo dieron por hereje formal. Valencia informó de que tenía mala fama en Agres y era desobediente. Murcia votó que compareciera y, como supo que estaba en Valencia, mandó allí los papeles. Un 1 de diciembre, sin año en el papel, el Consejo de la Inquisición mandó prenderlo en cárceles secretas con embargo de bienes.\n\nPrimero lo negó todo. Luego pidió audiencia y dijo que, por broma, había dicho que María era mujer como las demás, que estaba mal de la cabeza y que no recordaba otra cosa. Otros cuatro calificadores lo dejaron en sospechoso leve. Después se votó su causa, pero el papel no lleva año ni copia la sentencia.",
+   "cause": "misreading",
+   "reason": "El tribunal de Murcia no lo buscó por Murcia: abrió la causa y supo que estaba en Valencia. Se añade lo que faltaba. Leído entero sobre la imagen."
+  },
+  {
+   "about": "P-c0eac4a529e3",
+   "what": "summary_es",
+   "before": "Quinquillero de 38 años. Declaró ante la Inquisición de Valencia contra Manuel Cerdá.",
+   "after": "Quinquillero de 38 años. Declaró contra Manuel Cerdá en la causa que abrió la Inquisición de Murcia y que siguió la de Valencia. No se ratificó en plenario.",
+   "cause": "misreading",
+   "reason": "La sumaria con los dos testigos se formó «En el tribu(nal) de Murcia», y en el plenario de Valencia no se ratificó."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s",
+   "images_read": "1-2",
+   "images_not_read": "ninguna",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}
