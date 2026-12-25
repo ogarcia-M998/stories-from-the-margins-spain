@@ -1,0 +1,3089 @@
+{
+ "schema": 3,
+ "batch": "vaqueiros-prensa-02",
+ "study": "vaqueiros",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vaqueiros-prensa-02/report.md"
+ ],
+ "sources": {
+  "ca": {
+   "shelfmark": "La Ilustración cantábrica, 28 de abril de 1882, sesión de la Sociedad Demológica sobre los vaqueros de alzada",
+   "type": "press",
+   "date": "1882-04-28",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=4084209&idImagen=40555841",
+   "method": "image"
+  },
+  "dm3": {
+   "shelfmark": "Diario de la Marina (La Habana), 13 de enero de 1903, edición de la tarde",
+   "type": "press",
+   "date": "1903-01-13",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=2001033309&idImagen=2008472779",
+   "method": "ocr"
+  },
+  "dm8": {
+   "shelfmark": "Diario de la Marina (La Habana), 12 de agosto de 1908, edición de la tarde",
+   "type": "press",
+   "date": "1908-08-12",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=2001036706&idImagen=2008497254",
+   "method": "ocr"
+  },
+  "gp": {
+   "shelfmark": "E. García de Paredes, carta sobre la fiesta de Oviedo (Diario de la Marina, La Habana, 15 de octubre de 1909)",
+   "type": "press",
+   "date": "1909-10-15",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=2001037382&idImagen=2008502926",
+   "method": "image"
+  },
+  "bg": {
+   "shelfmark": "Boletín de la Real Sociedad Geográfica, tomo LIX, 1917, Divisiones tradicionales de España",
+   "type": "article",
+   "date": "1917",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=1000014616&idImagen=1000142074",
+   "method": "ocr"
+  },
+  "ur": {
+   "shelfmark": "J. Uría Ríu, Algunas supersticiones y leyendas relativas a los animales entre los vaqueiros de alzada (Actas y memorias, tomo 3, 1924)",
+   "type": "article",
+   "date": "1924",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=1000338643&idImagen=1002451815",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "va24": {
+   "shelfmark": "La Voz de Asturias, 30 de abril de 1924, Una excursión por Belmonte",
+   "type": "press",
+   "date": "1924-04-30",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=1000249628&idImagen=1001893255",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "cab": {
+   "shelfmark": "C. Cabal, El enigma «vaqueiro» (Diario de la Marina, La Habana, 13 de agosto de 1924)",
+   "type": "press",
+   "date": "1924-08-13",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=2001046593&idImagen=2008623721",
+   "method": "image",
+   "reuse": "unknown"
+  },
+  "cie": {
+   "shelfmark": "C. Cienfuegos, De las Asturias de Occidente (Región, Oviedo, 29 de mayo de 1926)",
+   "type": "press",
+   "date": "1926-05-29",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=1000252015&idImagen=1001912543",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "va25": {
+   "shelfmark": "La Voz de Asturias, 28 de agosto de 1925, visita del Príncipe de Asturias a Luarca",
+   "type": "press",
+   "date": "1925-08-28",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=1000251414&idImagen=1001907553",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "va32": {
+   "shelfmark": "La Voz de Asturias, 7 de abril de 1932, grupos asturianos para el aniversario de la República",
+   "type": "press",
+   "date": "1932-04-07",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=1000251292&idImagen=1001906577",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "va32b": {
+   "shelfmark": "La Voz de Asturias, 21 de abril de 1932, los grupos asturianos en Madrid",
+   "type": "press",
+   "date": "1932-04-21",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=1000251304&idImagen=1001906671",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "rg32": {
+   "shelfmark": "Región (Oviedo), 27 de diciembre de 1932, los pastos de los puertos",
+   "type": "press",
+   "date": "1932-12-27",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=1000253827&idImagen=1001941268",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "rg34": {
+   "shelfmark": "Región (Oviedo), 30 de mayo de 1934, los vaqueiros y la trashumancia",
+   "type": "press",
+   "date": "1934-05-30",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=1000254396&idImagen=1001950429",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "mag": {
+   "shelfmark": "El magisterio español, 29 de marzo de 1934, Pueblos que viven en España",
+   "type": "press",
+   "date": "1934-03-29",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=1000306479&idImagen=1002236186",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "bur": {
+   "shelfmark": "Diario de Burgos, 5 de marzo de 1935, el alud de Perlunes",
+   "type": "press",
+   "date": "1935-03-05",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=1000447176&idImagen=1003307275",
+   "method": "image",
+   "reuse": "unknown"
+  },
+  "sor": {
+   "shelfmark": "Noticiero de Soria, 7 de marzo de 1935, el alud de Perlunes",
+   "type": "press",
+   "date": "1935-03-07",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=3029487&idImagen=30141447",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "p43": {
+   "shelfmark": "Pueblo (Madrid), 30 de junio de 1943, festival hispanoalemán en el Retiro",
+   "type": "press",
+   "date": "1943-06-30",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=569022&idImagen=2011713595",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "p43b": {
+   "shelfmark": "Pueblo (Madrid), 2 de julio de 1943, la Masa Coral de Asturias en la fábrica Gal",
+   "type": "press",
+   "date": "1943-07-02",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=569024&idImagen=2011713610",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "ve1": {
+   "shelfmark": "L. A. de Vega, Las razas aisladas. Marnuetos (El Español, 21 de abril de 1945)",
+   "type": "press",
+   "date": "1945-04-21",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=739683&idImagen=2012970325",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "ve2": {
+   "shelfmark": "L. A. de Vega, Las razas aisladas, la braña de Modreros (El Español, 28 de abril de 1945)",
+   "type": "press",
+   "date": "1945-04-28",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=739684&idImagen=2012970350",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "ve3": {
+   "shelfmark": "L. A. de Vega, Las razas aisladas, La Cuerva (El Español, 5 de mayo de 1945)",
+   "type": "press",
+   "date": "1945-05-05",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=739685&idImagen=2012970365",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "dp57": {
+   "shelfmark": "M. Gómez Santos, sobre los vaqueiros de alzada (El Diario Palentino, 17 de octubre de 1957)",
+   "type": "press",
+   "date": "1957-10-17",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=985301&idImagen=2014669872",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "dp62": {
+   "shelfmark": "El Diario Palentino, 18 de agosto de 1962, reportaje de Europa Press sobre los vaqueiros",
+   "type": "press",
+   "date": "1962-08-18",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=988200&idImagen=2014691128",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "p64": {
+   "shelfmark": "Pueblo (Madrid), 27 de junio de 1964, Los vaqueiros de Alzada, en Madrid",
+   "type": "press",
+   "date": "1964-06-27",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=570137&idImagen=2011727636",
+   "method": "image",
+   "reuse": "unknown"
+  },
+  "p65": {
+   "shelfmark": "Pueblo (Madrid), 1 de junio de 1965, Fiestas de Interés Turístico",
+   "type": "press",
+   "date": "1965-06-01",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=570420&idImagen=2011736953",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "p68": {
+   "shelfmark": "Pueblo (Madrid), 27 de enero de 1968, 24 horas con «los esquimales» de Asturias",
+   "type": "press",
+   "date": "1968-01-27",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=571229&idImagen=2011766857",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "hl": {
+   "shelfmark": "Hoja Oficial del Lunes (Madrid), 18 de mayo de 1981, conferencia sobre los vaqueiros de alzada",
+   "type": "press",
+   "date": "1981-05-18",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=7155703&idImagen=70891555",
+   "method": "ocr",
+   "reuse": "unknown"
+  }
+ },
+ "persons": {
+  "jmp": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "En 1882 habló en Madrid de las costumbres de los vaqueros de alzada. Negó que vinieran de moriscos o leprosos y los creyó descendientes de los antiguos cántabros.",
+   "name": "Juan Menéndez Pidal",
+   "spellings": [
+    "Juan Menendez Pidal"
+   ]
+  },
+  "amb": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Médico que trabajó en la tierra de los vaqueros de alzada. En 1882 dijo en Madrid que descendían de moriscos y que alguna vez les habían quemado las cabañas.",
+   "name": "Ambrosio Rodríguez",
+   "spellings": [
+    "Rodriguez (D. Ambrosio)"
+   ]
+  },
+  "gayo": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Dirigió a los vaqueiros de alzada que bailaron en Oviedo en 1909. Era de la braña de Aristébano. El periódico la llama «Da. Rogelio»: quizá se llamaba Rogelia.",
+   "name": "Rogelio Gayo",
+   "spellings": [
+    "Rogelia Gayo"
+   ],
+   "reason": "El periódico escribe «Directora y Jefe: Da. Rogelio Gayo». El tratamiento es de mujer y el nombre, de hombre. Puede ser una errata por Rogelia."
+  },
+  "barb": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Vaqueira de alzada de Caborno. Tocó en la fiesta de Oviedo de 1909.",
+   "name": "Bárbara Rodruello",
+   "spellings": [
+    "Bárbara Redruello"
+   ],
+   "reason": "En la misma lista otra mujer de Caborno se apellida Redruello."
+  },
+  "balb": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Vaqueira de alzada de Aristébano. Tocó en la fiesta de Oviedo de 1909.",
+   "name": "Balbina Barrero Gancedo"
+  },
+  "rred": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Vaqueira de alzada de Caborno. Bailó en la fiesta de Oviedo de 1909.",
+   "name": "Rogelia Redruello Acero"
+  },
+  "tere": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Vaqueira de alzada de Caborno. Bailó en la fiesta de Oviedo de 1909.",
+   "name": "Teresa Feito Gayo"
+  },
+  "manu": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Vaqueira de alzada de Caborno. Bailó en la fiesta de Oviedo de 1909.",
+   "name": "Manuela Feito Gayo"
+  },
+  "fver": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaqueiro de alzada de Aristébano. Bailó en la fiesta de Oviedo de 1909.",
+   "name": "Francisco Verdasco"
+  },
+  "cver": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaqueiro de alzada de Aristébano. Bailó en la fiesta de Oviedo de 1909.",
+   "name": "Ceferino García Verdasco"
+  },
+  "barr": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaqueiro de alzada del concejo de Valdés. Bailó en la fiesta de Oviedo de 1909.",
+   "name": "Manuel Barroso"
+  },
+  "gpar": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Mandó a un periódico de La Habana la crónica de la fiesta de Oviedo de 1909, con los nombres de los vaqueiros que bailaron.",
+   "name": "Emilio García de Paredes"
+  },
+  "leon": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaqueiro de la braña de Sapinas, del concejo de Valdés. En 1912 contó a Juan Uría el cuento de una vaqueira que pidió ayuda contra unos ladrones con un cuerno.",
+   "name": "Leonardo Ardura"
+  },
+  "mfer": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaqueiro de la braña de Busantiane, del concejo de Valdés. En 1917 contó a Juan Uría la leyenda de una vaca blanca que llevó a unos vaqueiros hasta el Bierzo.",
+   "name": "Manuel Fernández",
+   "spellings": [
+    "Manuel Fernandez"
+   ]
+  },
+  "marq": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaqueiro pobre. Un médico contó en 1924 que había borrado poco a poco, con la punta de un bastón, el «no» del letrero que apartaba a los suyos en la iglesia de San Martín de Luiña.",
+   "name": "El Marquesito"
+  },
+  "llan": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Médico de Cudillero. En 1924 contó a Constantino Cabal cómo un vaqueiro había borrado parte del letrero de la iglesia de San Martín de Luiña.",
+   "name": "Cástor Llanio López"
+  },
+  "cabal": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Escritor que publicó en un periódico de La Habana varios artículos sobre los vaqueiros. Pensaba que muchas de sus costumbres eran de toda Asturias.",
+   "name": "C. Cabal"
+  },
+  "hig": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hacía madreñas, los zapatos de madera. En marzo de 1935 estaba trabajando fuera cuando un alud mató a su mujer y a cinco de sus hijos en Perlunes.",
+   "name": "Higinio Feito Rubio"
+  },
+  "conc": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Murió con cinco de sus hijos en marzo de 1935, cuando un alud enterró su casa de Perlunes mientras dormían.",
+   "name": "Concepción Feito Moreno"
+  },
+  "kf": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Murió a los 12 años en marzo de 1935, con su madre y cuatro hermanos, cuando un alud enterró su casa de Perlunes.",
+   "name": "Francisco"
+  },
+  "ka": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Murió a los 10 años en marzo de 1935, con su madre y cuatro hermanos, cuando un alud enterró su casa de Perlunes.",
+   "name": "Anselmo"
+  },
+  "km": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Murió a los 8 años en marzo de 1935, con su madre y cuatro hermanos, cuando un alud enterró su casa de Perlunes.",
+   "name": "María"
+  },
+  "kn": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Murió a los 6 años en marzo de 1935, con su madre y cuatro hermanos, cuando un alud enterró su casa de Perlunes.",
+   "name": "Nieves"
+  },
+  "kl": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Murió a los 4 años en marzo de 1935, con su madre y cuatro hermanos, cuando un alud enterró su casa de Perlunes.",
+   "name": "Leonardo"
+  },
+  "salv": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hijo de Higinio Feito y Concepción Feito. Se salvó del alud de Perlunes de 1935 porque su cama estaba bajo una viga. El periódico no da su nombre.",
+   "descriptor": "Hijo de Higinio Feito que se salvó del alud"
+  },
+  "cuer": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "La mujer más vieja de la braña de Modreros en 1945. Tocaba la sartén con una llave para los bailes. A un periodista que le preguntó por la historia de los suyos no le contó nada.",
+   "name": "La Cuerva"
+  },
+  "nuer": {
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Tocaba el pandero cuadrado en los bailes de Modreros en 1945, junto a su suegra, La Cuerva. El periodista no da su nombre.",
+   "descriptor": "Nuera de La Cuerva"
+  },
+  "mgc": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Conocedor de los vaqueiros de alzada. En 1962 explicó a un periodista cómo vivían en las brañas.",
+   "name": "Modesto González Cobas"
+  },
+  "juli": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Vaqueira anciana de Aristébano. Tocaba la sartén con una llave y enseñaba a las jóvenes. En junio de 1964 dirigió al grupo que bailó en Madrid.",
+   "name": "Julia Segurola"
+  },
+  "jbue": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaqueiro mayor del grupo de Aristébano que bailó en Madrid en junio de 1964.",
+   "name": "José Bueno"
+  },
+  "vlor": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Pasó el invierno de 1967 a 1968 cuidando las casas vacías de Santa María del Puerto, en Somiedo, con Nicolás Moreno, una mujer y una niña.",
+   "name": "Vicente Lorences"
+  },
+  "nmor": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Soltero, de más de sesenta años y enfermo del corazón. Pasó el invierno de 1967 a 1968 cuidando las casas vacías de Santa María del Puerto, en Somiedo. Cuando le daba un ataque, su compañero le ponía una inyección.",
+   "name": "Nicolás Moreno"
+  },
+  "mujl": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Pasó el invierno de 1967 a 1968 aislada por la nieve en Santa María del Puerto, con su marido, otro hombre y una niña de tres años. El periódico no da su nombre.",
+   "descriptor": "Mujer de uno de los guardas de Santa María del Puerto"
+  },
+  "nina": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Tenía tres años cuando pasó el invierno de 1967 a 1968 aislada por la nieve en Santa María del Puerto. El periódico no da su nombre ni dice de quién era hija.",
+   "descriptor": "Niña de tres años en Santa María del Puerto"
+  },
+  "muer": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Uno de los dos guardas de invierno de Santa María del Puerto. Murió hacia 1962 o 1963, y su compañero guardó el cuerpo en la nieve diez días, hasta que pudo salir de allí.",
+   "descriptor": "Guarda de invierno que murió en Santa María del Puerto"
+  },
+  "pilar": {
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Dio en 1981 una conferencia en Madrid sobre la marginación de los vaqueiros de alzada.",
+   "name": "Pilar Álvarez Fernández"
+  }
+ },
+ "collectives": {
+  "v82": {
+   "description_es": "Vaqueros de alzada de Asturias, según la Sociedad Demológica en 1882",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Principado de Asturias",
+   "level": "main",
+   "source": "ca",
+   "page": "p. 141"
+  },
+  "carr": {
+   "description_es": "Vaqueiros de alzada de Carricedo",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Carricedo (Belmonte de Miranda, Asturias)",
+   "level": "main",
+   "source": "va24",
+   "page": "p. 8"
+  },
+  "luina": {
+   "description_es": "Vaqueiros de las brañas de la parroquia de San Martín de Luiña",
+   "type": "community",
+   "sex": "mixed",
+   "place": "San Martín de Luiña (Cudillero, Asturias)",
+   "level": "main",
+   "source": "cab",
+   "page": "p. 3"
+  },
+  "gl": {
+   "description_es": "Grupo de vaqueiros de alzada de las brañas de Luarca que canta y baila en fiestas",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Luarca (Asturias)",
+   "level": "main",
+   "source": "va25",
+   "page": "p. 8"
+  },
+  "perl": {
+   "description_es": "Vecinos de Perlunes",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Perlunes (Somiedo, Asturias)",
+   "level": "main",
+   "source": "bur",
+   "page": "p. 3"
+  },
+  "nav": {
+   "description_es": "Vaqueiros del concejo de Navia que pidieron ser vecinos",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Navia (Asturias)",
+   "level": "main",
+   "source": "ve1",
+   "page": "imagen única"
+  },
+  "modr": {
+   "description_es": "Vaqueiros de alzada de la braña de Modreros",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Modreros (Belmonte de Miranda, Asturias)",
+   "level": "main",
+   "source": "ve2",
+   "page": "imagen única"
+  },
+  "vqas": {
+   "description_es": "Vaqueiras que pasaban de la viga en las iglesias de Asturias",
+   "type": "community",
+   "sex": "female",
+   "place": "Principado de Asturias",
+   "level": "main",
+   "source": "dp57",
+   "page": "p. 4"
+  },
+  "puer": {
+   "description_es": "Vecinos de Santa María del Puerto de Somiedo",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Santa María del Puerto (Somiedo, Asturias)",
+   "level": "main",
+   "source": "p68",
+   "page": "pp. 22-23"
+  }
+ },
+ "events": {
+  "demo": {
+   "title_es": "En Madrid discuten si los vaqueros de alzada vienen de moriscos, de leprosos o de cántabros",
+   "type": "EVERYDAY",
+   "date": "1882-04-18",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "ca",
+   "page": "p. 141",
+   "description_es": "Hablan Bernardo Acevedo, Juan Menéndez Pidal y el médico Ambrosio Rodríguez en la Sociedad Demológica. Menéndez Pidal niega el origen morisco. Rodríguez lo defiende. No consta que hablara ningún vaquero.",
+   "places_affected": [
+    {
+     "place": "Principado de Asturias"
+    }
+   ]
+  },
+  "quema": {
+   "title_es": "Alguna vez queman las cabañas de los vaqueros cuando se van a otras tierras",
+   "type": "VIOLENCE",
+   "date": "..1882-04-18",
+   "place": "Principado de Asturias",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "ca",
+   "page": "p. 141",
+   "description_es": "Lo dijo el médico Ambrosio Rodríguez en 1882. No dice dónde, ni cuándo, ni quién las quemó.",
+   "speaker": "scholar",
+   "speaker_id": "amb",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "attack",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "date_kind": "unknown"
+  },
+  "carr24": {
+   "title_es": "Los vaqueiros de Carricedo se marchan en abril a sus pueblos de Somiedo",
+   "type": "EVERYDAY",
+   "date": "1924-04",
+   "place": "Carricedo (Belmonte de Miranda, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "va24",
+   "page": "p. 8",
+   "description_es": "Pasan allí el invierno. Cuando llegan unos excursionistas quedan solo dos familias, que los invitan a leche, sidra y jamón. Una se va al día siguiente a La Peral. Otro grupo iba ya de camino con sus muebles y su ganado.",
+   "places_affected": [
+    {
+     "place": "Somiedo (Asturias)"
+    }
+   ],
+   "date_kind": "within",
+   "speaker": "press"
+  },
+  "letra": {
+   "title_es": "Un letrero en el suelo de la iglesia de San Martín de Luiña prohíbe pasar a los vaqueiros",
+   "type": "EVERYDAY",
+   "date": "..1924-08-13",
+   "place": "San Martín de Luiña (Cudillero, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "cab",
+   "page": "p. 3",
+   "description_es": "Cruza la iglesia de lado a lado. La puerta lleva el año 1726, pero no se sabe de cuándo es el letrero. Constantino Cabal copia la frase en 1924. Dos años después otro periodista lee varias frases, que repartían el sitio entre vaqueiros, forasteros, gente del pueblo y nobles.",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "separate",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "cabal",
+   "date_kind": "unknown"
+  },
+  "borra": {
+   "title_es": "Un vaqueiro borra poco a poco el «no» del letrero de la iglesia",
+   "type": "OWN_ACTION",
+   "date": "..1924-08-13",
+   "place": "San Martín de Luiña (Cudillero, Asturias)",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "cab",
+   "page": "p. 3",
+   "description_es": "Usó la punta de un bastón y tardó muchos años, sin que lo notaran. Sin esa palabra, el letrero decía que los vaqueiros sí pasarían. Lo contó el médico de Cudillero. No dice cuándo fue.",
+   "speaker": "witness",
+   "speaker_id": "llan",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "date_kind": "unknown"
+  },
+  "prin25": {
+   "title_es": "Los vaqueiros bailan ante el Príncipe de Asturias en el teatro de Luarca",
+   "type": "EVERYDAY",
+   "date": "1925-08-27",
+   "place": "Luarca (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "va25",
+   "page": "p. 8",
+   "description_es": "Fue en una función de gala en su honor. Actuaron con sus trajes la misma noche que una compañía de teatro.",
+   "note": "El periódico es del 28 y dice «la noche de hoy»: lo escribió el 27.",
+   "speaker": "press",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "rep32": {
+   "title_es": "Quince vaqueiros de Luarca bailan en Madrid por el aniversario de la República",
+   "type": "EVERYDAY",
+   "date": "1932-04",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "va32b",
+   "page": "p. 6",
+   "description_es": "Los eligieron con otros tres grupos de Asturias. Bailaron también en una recepción a la que fue la familia de Álvaro de Albornoz.",
+   "speaker": "press",
+   "date_kind": "within",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "fin34": {
+   "title_es": "Los vaqueiros van dejando las brañas de verano y se casan ya con gente de los pueblos",
+   "type": "EVERYDAY",
+   "date": "1932-12-27..1934-05-30",
+   "place": "Principado de Asturias",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "rg34",
+   "page": "p. 16",
+   "description_es": "Las cabañas y los cercados se arruinan. Hay menos pasto y las vacas, mejores que antes, aguantan peor el camino. A finales de mayo de 1934 los rebaños todavía no habían pasado. Un periodista de Cangas se pregunta si la trashumancia acabará pronto.",
+   "speaker": "press",
+   "impacts": [
+    {
+     "domain": "family",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "date_kind": "unknown"
+  },
+  "alud": {
+   "title_es": "Un alud entierra una casa de Perlunes y mata a una mujer y a cinco de sus hijos",
+   "type": "CATASTROPHE",
+   "date": "1935-03-02",
+   "place": "Perlunes (Somiedo, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "bur",
+   "page": "p. 3",
+   "description_es": "Cayó a medianoche, mientras dormían. Los vecinos los sacaron de entre el hielo, y un sexto hijo se salvó bajo una viga. El padre estaba trabajando en Tuiza. Hubo que romper el hielo del cementerio para enterrarlos. El periódico dice que eran vaqueiros de alzada por sus apellidos, y eso no basta para saberlo.",
+   "note": "El periódico es del martes 5 de marzo y dice que fue la noche del sábado.",
+   "speaker": "press",
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "disaster",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "ret43": {
+   "title_es": "Los vaqueiros bailan en Madrid en una fiesta con las Juventudes Hitlerianas",
+   "type": "EVERYDAY",
+   "date": "1943-06",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "p43",
+   "page": "p. 1 de la imagen",
+   "description_es": "La organizaron el sindicato oficial de Franco y su equivalente alemán, con el embajador de Alemania. Bailaron también grupos de Aragón y de Galicia. Unos días después actuaron para los obreros de la fábrica Gal.",
+   "speaker": "press",
+   "date_kind": "within"
+  },
+  "nav20": {
+   "title_es": "Unos vaqueiros consiguen que los reconozcan como vecinos en Navia, y un escrito protesta",
+   "type": "LAWSUIT",
+   "date": "..1720",
+   "place": "Navia (Asturias)",
+   "place_role": "took_effect",
+   "reality": "alleged",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "ve1",
+   "page": "imagen única",
+   "description_es": "Eran seis o siete. Se lo concedió el regente. El escrito, de 1720, dice que los demás habían pagado mucho dinero en 1610 por elegir a sus regidores. Teme que los vaqueiros se queden con los pastos y ya no se puedan ir. Lo cuenta un periodista en 1945. No hemos visto el escrito.",
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "mixed",
+     "mechanism": "admit",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO",
+     "grounds": [
+      "residence"
+     ]
+    }
+   ],
+   "speaker": "press",
+   "date_kind": "unknown"
+  },
+  "sayas": {
+   "title_es": "En la iglesia, las mujeres del pueblo cortan o cosen las faldas a las vaqueiras",
+   "type": "VIOLENCE",
+   "date": "..1945-04-28",
+   "place": "Principado de Asturias",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "dp57",
+   "page": "p. 4",
+   "description_es": "Lo hacían cuando las vaqueiras pasaban de la viga que las separaba. Dos periodistas lo cuentan sin fecha ni lugar: uno, en 1945, dice que les cosían las faldas mientras rezaban; otro, en 1957, que se las cortaban con navajas.",
+   "speaker": "press",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "insult",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    },
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "attack",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "date_kind": "unknown"
+  },
+  "gera": {
+   "title_es": "En la feria de Gera los vaqueiros contratan a maestros sin título para el invierno",
+   "type": "EVERYDAY",
+   "date": "1962-08-18",
+   "place": "Gera (Tineo, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "dp62",
+   "page": "p. 8",
+   "description_es": "Son campesinos que apenas saben las cuatro reglas. Les pagan poco, con la comida, y enseñan a leer a niños y mayores. Los maestros de verdad no subían a las brañas. Lo contó Modesto González Cobas a un periodista.",
+   "speaker": "witness",
+   "speaker_id": "mgc",
+   "note": "Es el día del periódico. La feria era cada año."
+  },
+  "bollu64": {
+   "title_es": "Once vaqueiros de Aristébano bailan en la fiesta de los asturianos de Madrid",
+   "type": "EVERYDAY",
+   "date": "1964-06-28",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "p64",
+   "page": "p. 1 de la imagen",
+   "description_es": "Fueron en tren: tres parejas de baile y dos mujeres que tocaban, con Julia Segurola al frente. Los invitó el Centro Asturiano.",
+   "speaker": "press",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "tur65": {
+   "title_es": "El gobierno declara de interés turístico la fiesta de los vaqueiros de Luarca",
+   "type": "MEASURE",
+   "date": "1965-06-01",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "p65",
+   "page": "p. 1 de la imagen",
+   "description_es": "La nombra el Ministerio de Información y Turismo con otras fiestas de España.",
+   "places_affected": [
+    {
+     "place": "Luarca (Asturias)"
+    }
+   ],
+   "note": "Es el día en que salió en el Boletín Oficial del Estado.",
+   "speaker": "press",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "inv68": {
+   "title_es": "Dos hombres, una mujer y una niña cuidan un pueblo vacío en la nieve durante seis meses",
+   "type": "EVERYDAY",
+   "date": "1967-10-30..1968-04-30",
+   "place": "Santa María del Puerto (Somiedo, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "p68",
+   "page": "pp. 22-23",
+   "description_es": "Los más de cincuenta vecinos bajan al valle con su ganado. En septiembre se subasta el puesto de guarda: se quedan los dos que piden menos dinero. Tocan la campana tres veces al día para que sepan que siguen vivos. No tienen luz ni teléfono ni médico.",
+   "speaker": "press",
+   "date_kind": "unknown",
+   "note": "Las fechas son las de cada año. El periódico es del 27 de enero de 1968."
+  },
+  "muer62": {
+   "title_es": "Muere uno de los guardas de invierno y el otro guarda su cuerpo en la nieve diez días",
+   "type": "EVERYDAY",
+   "date": "1962..1963",
+   "place": "Santa María del Puerto (Somiedo, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "p68",
+   "page": "p. 23",
+   "description_es": "Estaban incomunicados. Lo cuenta un periódico en 1968: había pasado cinco o seis años antes.",
+   "speaker": "press",
+   "date_kind": "within"
+  },
+  "conf81": {
+   "title_es": "El Centro Asturiano de Madrid dedica una conferencia a la marginación de los vaqueiros",
+   "type": "EVERYDAY",
+   "date": "1981-05-18",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "hl",
+   "page": "p. 4",
+   "description_es": "La dio Pilar Álvarez Fernández, en un ciclo sobre marginación social.",
+   "note": "Sale del anuncio del mismo día. No sabemos cómo fue.",
+   "speaker": "press",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "v82",
+   "predicate": "group",
+   "source": "ca",
+   "page": "p. 141",
+   "value": "COM.VAQUEIRO",
+   "term": "Vaqueros de alzada",
+   "stance": "affirms",
+   "date": "1882-04-18",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "jmp",
+   "predicate": "takes_part_in",
+   "source": "ca",
+   "page": "p. 141",
+   "object": "demo",
+   "value": "mentioned",
+   "quote": "Rechazó los pretendidos orígenes de moriscos y leprosos"
+  },
+  {
+   "subject": "amb",
+   "predicate": "takes_part_in",
+   "source": "ca",
+   "page": "p. 141",
+   "object": "demo",
+   "value": "mentioned",
+   "quote": "concluyó diciendo que descienden de los moriscos de las Alpujarras"
+  },
+  {
+   "subject": "P-1a535c6eaac6",
+   "predicate": "takes_part_in",
+   "source": "ca",
+   "page": "p. 141",
+   "object": "demo",
+   "value": "mentioned",
+   "quote": "haciendo uso de la palabra el Sr. Acevedo y Huelves para rectificar"
+  },
+  {
+   "subject": "v82",
+   "predicate": "takes_part_in",
+   "source": "ca",
+   "page": "p. 141",
+   "object": "demo",
+   "value": "affected"
+  },
+  {
+   "subject": "amb",
+   "predicate": "occupation",
+   "source": "ca",
+   "page": "p. 141",
+   "value": "Médico",
+   "term": "médico",
+   "date": "1882-04-18",
+   "quote": "médico que ejerció su profesion en aquel país"
+  },
+  {
+   "subject": "v82",
+   "predicate": "group",
+   "source": "ca",
+   "page": "p. 141",
+   "value": "REL.MORISCO",
+   "term": "moriscos",
+   "stance": "affirms",
+   "date": "1882-04-18",
+   "speaker": "scholar",
+   "speaker_id": "amb",
+   "grounds": [
+    "descent"
+   ],
+   "modality": "alleged",
+   "quote": "concluyó diciendo que descienden de los moriscos de las Alpujarras",
+   "note": "Es la opinión de un médico, sin pruebas. Menéndez Pidal la rechazó en la misma sesión."
+  },
+  {
+   "subject": "v82",
+   "predicate": "group",
+   "source": "ca",
+   "page": "p. 141",
+   "value": "REL.MORISCO",
+   "term": "moriscos",
+   "stance": "denies",
+   "date": "1882-04-18",
+   "speaker": "scholar",
+   "speaker_id": "jmp",
+   "grounds": [
+    "descent"
+   ],
+   "quote": "Rechazó los pretendidos orígenes de moriscos y leprosos"
+  },
+  {
+   "subject": "v82",
+   "predicate": "takes_part_in",
+   "source": "ca",
+   "page": "p. 141",
+   "object": "quema",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "dispossession",
+     "our_words": "cabañas quemadas"
+    }
+   ],
+   "speaker": "scholar",
+   "speaker_id": "amb",
+   "modality": "alleged",
+   "quote": "Otras veces han sido incendiadas sus cabañas por consecuencia de sus emigraciones á otras tierras"
+  },
+  {
+   "subject": "v82",
+   "predicate": "other",
+   "source": "ca",
+   "page": "p. 141",
+   "value": "En el siglo XVIII nadie cogía el dinero de su mano: tenían que dejarlo sobre una piedra",
+   "date": "1882-04-18",
+   "speaker": "scholar",
+   "speaker_id": "jmp",
+   "quote": "nadie recibía de su mano el precio de las compras en los mercados, viéndose precisados á dejarlo sobre una piedra",
+   "note": "Menéndez Pidal habla sobre todo del siglo XVIII."
+  },
+  {
+   "subject": "v82",
+   "predicate": "other",
+   "source": "ca",
+   "page": "p. 141",
+   "value": "En la iglesia y en el cementerio estaban separados de los demás",
+   "date": "1882-04-18",
+   "speaker": "scholar",
+   "speaker_id": "jmp",
+   "quote": "en las iglesias estaban separados de los demas fieles, y que tampoco se enterraban con ellos",
+   "note": "Menéndez Pidal habla sobre todo del siglo XVIII."
+  },
+  {
+   "subject": "v82",
+   "predicate": "custom",
+   "source": "ca",
+   "page": "p. 141",
+   "value": "Antes de salir hacia los puertos echan cera de las velas de Semana Santa en las orejas del ganado",
+   "date": "1882-04-18",
+   "speaker": "scholar",
+   "speaker_id": "jmp",
+   "quote": "al comenzar éstas echan gotas de cera del tenebrario en las orejas de los ganados"
+  },
+  {
+   "subject": "v82",
+   "predicate": "custom",
+   "source": "ca",
+   "page": "p. 141",
+   "value": "Ponen a los niños un amuleto contra el mal de ojo",
+   "date": "1882-04-18",
+   "speaker": "scholar",
+   "speaker_id": "jmp",
+   "quote": "la cigua que ponen á los niños como preservativo del mal de ojo"
+  },
+  {
+   "subject": "v82",
+   "predicate": "custom",
+   "source": "ca",
+   "page": "p. 141",
+   "value": "Llaman marnuetos y chuetas a los que no son vaqueros",
+   "date": "1882-04-18",
+   "speaker": "scholar",
+   "speaker_id": "jmp",
+   "quote": "ellos llamaban chuetas á los demas"
+  },
+  {
+   "subject": "v82",
+   "predicate": "other",
+   "source": "ca",
+   "page": "p. 141",
+   "value": "Pagaron tributos a los condes de Miranda, de Peñalba y a otros",
+   "date": "1882-04-18",
+   "speaker": "scholar",
+   "speaker_id": "amb",
+   "quote": "las atempas ó tributos que hubieron de pagar los vaqueros á los condes de Miranda, Peñalba y otros"
+  },
+  {
+   "subject": "v82",
+   "predicate": "custom",
+   "source": "ca",
+   "page": "p. 141",
+   "value": "Usan remedios propios: mercurio para el ganado, hollín de la chimenea y genciana",
+   "date": "1882-04-18",
+   "speaker": "scholar",
+   "speaker_id": "amb",
+   "quote": "el mercurio para combatir ciertas enfermedades de los ganados, el hollin de las chimeneas, y la gentiana lutea"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "dm3",
+   "page": "p. 4",
+   "value": "Hasta pocos años antes de 1903 no podían montar en un caballo con silla, llevar los santos en procesión ni casarse con la gente de los valles",
+   "date": "..1903-01-13",
+   "speaker": "press",
+   "quote": "no podía lícitamente montar en caballo ensillado, ni llevar santos en andas, ni casar con los astures de los valles",
+   "note": "Lo dice un periódico de La Habana, sin decir de dónde lo toma."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "dm8",
+   "page": "p. 3",
+   "value": "Tocan un pandero de piel de oveja y le cantan",
+   "date": "1908-08-12",
+   "speaker": "press",
+   "quote": "Esti pandeiru que toco / ya de peyechu de ubecha"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "bg",
+   "page": "p. 113",
+   "value": "Suben a los pastos de verano en la segunda mitad de mayo y vuelven en la primera mitad de octubre",
+   "date": "1917",
+   "speaker": "scholar",
+   "quote": "en la segunda quincena de Mayo van con su ajuar y sus ganados á la veraniza"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "bg",
+   "page": "p. 113",
+   "value": "Llaman xaldos a los de la montaña y marnuetos a los de la costa, y desconfían de unos y otros",
+   "date": "1917",
+   "speaker": "scholar",
+   "quote": "Lu que venga del marnueto, / ya lu que venga del xaldo / pa la braña del vaqueiro, / la mía parte dóula al diaño."
+  },
+  {
+   "subject": "gayo",
+   "predicate": "takes_part_in",
+   "source": "gp",
+   "page": "p. 9",
+   "object": "E-d9742fa9f336",
+   "value": "beneficiary",
+   "speaker": "press",
+   "quote": "Directora y Jefe: Da. Rogelio Gayo, de la Braña de Cristébano"
+  },
+  {
+   "subject": "gayo",
+   "predicate": "group",
+   "source": "gp",
+   "page": "p. 9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1909-09-26",
+   "speaker": "press"
+  },
+  {
+   "subject": "gayo",
+   "predicate": "resides_in",
+   "source": "gp",
+   "page": "p. 9",
+   "value": "Aristébano (Valdés, Asturias)",
+   "date": "1909-09-26",
+   "speaker": "press",
+   "quote": "Directora y Jefe: Da. Rogelio Gayo, de la Braña de Cristébano",
+   "modality": "deduced",
+   "note": "El periódico escribe el nombre del pueblo con una errata."
+  },
+  {
+   "subject": "barb",
+   "predicate": "takes_part_in",
+   "source": "gp",
+   "page": "p. 9",
+   "object": "E-d9742fa9f336",
+   "value": "beneficiary",
+   "speaker": "press",
+   "quote": "Tocadoras: Da. Bárbara Rodruello, de Caborruo"
+  },
+  {
+   "subject": "barb",
+   "predicate": "group",
+   "source": "gp",
+   "page": "p. 9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1909-09-26",
+   "speaker": "press"
+  },
+  {
+   "subject": "barb",
+   "predicate": "resides_in",
+   "source": "gp",
+   "page": "p. 9",
+   "value": "Caborno (Valdés, Asturias)",
+   "date": "1909-09-26",
+   "speaker": "press",
+   "quote": "Tocadoras: Da. Bárbara Rodruello, de Caborruo",
+   "modality": "deduced",
+   "note": "El periódico escribe el nombre del pueblo con una errata."
+  },
+  {
+   "subject": "balb",
+   "predicate": "takes_part_in",
+   "source": "gp",
+   "page": "p. 9",
+   "object": "E-d9742fa9f336",
+   "value": "beneficiary",
+   "speaker": "press",
+   "quote": "doña Balbina Barrero Gancedo, de Aristébano"
+  },
+  {
+   "subject": "balb",
+   "predicate": "group",
+   "source": "gp",
+   "page": "p. 9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1909-09-26",
+   "speaker": "press"
+  },
+  {
+   "subject": "balb",
+   "predicate": "resides_in",
+   "source": "gp",
+   "page": "p. 9",
+   "value": "Aristébano (Valdés, Asturias)",
+   "date": "1909-09-26",
+   "speaker": "press",
+   "quote": "doña Balbina Barrero Gancedo, de Aristébano"
+  },
+  {
+   "subject": "rred",
+   "predicate": "takes_part_in",
+   "source": "gp",
+   "page": "p. 9",
+   "object": "E-d9742fa9f336",
+   "value": "beneficiary",
+   "speaker": "press",
+   "quote": "Bailadoras: Da. Rogelia Redruello Acero, de Caborno"
+  },
+  {
+   "subject": "rred",
+   "predicate": "group",
+   "source": "gp",
+   "page": "p. 9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1909-09-26",
+   "speaker": "press"
+  },
+  {
+   "subject": "rred",
+   "predicate": "resides_in",
+   "source": "gp",
+   "page": "p. 9",
+   "value": "Caborno (Valdés, Asturias)",
+   "date": "1909-09-26",
+   "speaker": "press",
+   "quote": "Bailadoras: Da. Rogelia Redruello Acero, de Caborno"
+  },
+  {
+   "subject": "tere",
+   "predicate": "takes_part_in",
+   "source": "gp",
+   "page": "p. 9",
+   "object": "E-d9742fa9f336",
+   "value": "beneficiary",
+   "speaker": "press",
+   "quote": "doña Teresa Feito Gayo, de idem"
+  },
+  {
+   "subject": "tere",
+   "predicate": "group",
+   "source": "gp",
+   "page": "p. 9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1909-09-26",
+   "speaker": "press"
+  },
+  {
+   "subject": "tere",
+   "predicate": "resides_in",
+   "source": "gp",
+   "page": "p. 9",
+   "value": "Caborno (Valdés, Asturias)",
+   "date": "1909-09-26",
+   "speaker": "press",
+   "quote": "doña Teresa Feito Gayo, de idem"
+  },
+  {
+   "subject": "manu",
+   "predicate": "takes_part_in",
+   "source": "gp",
+   "page": "p. 9",
+   "object": "E-d9742fa9f336",
+   "value": "beneficiary",
+   "speaker": "press",
+   "quote": "doña Manuela Feito Gayo, de idem"
+  },
+  {
+   "subject": "manu",
+   "predicate": "group",
+   "source": "gp",
+   "page": "p. 9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1909-09-26",
+   "speaker": "press"
+  },
+  {
+   "subject": "manu",
+   "predicate": "resides_in",
+   "source": "gp",
+   "page": "p. 9",
+   "value": "Caborno (Valdés, Asturias)",
+   "date": "1909-09-26",
+   "speaker": "press",
+   "quote": "doña Manuela Feito Gayo, de idem"
+  },
+  {
+   "subject": "fver",
+   "predicate": "takes_part_in",
+   "source": "gp",
+   "page": "p. 9",
+   "object": "E-d9742fa9f336",
+   "value": "beneficiary",
+   "speaker": "press",
+   "quote": "D. Francisco Verdasco, de Aristébano"
+  },
+  {
+   "subject": "fver",
+   "predicate": "group",
+   "source": "gp",
+   "page": "p. 9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1909-09-26",
+   "speaker": "press"
+  },
+  {
+   "subject": "fver",
+   "predicate": "resides_in",
+   "source": "gp",
+   "page": "p. 9",
+   "value": "Aristébano (Valdés, Asturias)",
+   "date": "1909-09-26",
+   "speaker": "press",
+   "quote": "D. Francisco Verdasco, de Aristébano"
+  },
+  {
+   "subject": "cver",
+   "predicate": "takes_part_in",
+   "source": "gp",
+   "page": "p. 9",
+   "object": "E-d9742fa9f336",
+   "value": "beneficiary",
+   "speaker": "press",
+   "quote": "don Ceferino García Verdasco, de idem"
+  },
+  {
+   "subject": "cver",
+   "predicate": "group",
+   "source": "gp",
+   "page": "p. 9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1909-09-26",
+   "speaker": "press"
+  },
+  {
+   "subject": "cver",
+   "predicate": "resides_in",
+   "source": "gp",
+   "page": "p. 9",
+   "value": "Aristébano (Valdés, Asturias)",
+   "date": "1909-09-26",
+   "speaker": "press",
+   "quote": "don Ceferino García Verdasco, de idem"
+  },
+  {
+   "subject": "barr",
+   "predicate": "takes_part_in",
+   "source": "gp",
+   "page": "p. 9",
+   "object": "E-d9742fa9f336",
+   "value": "beneficiary",
+   "speaker": "press",
+   "quote": "don Manuel Barroso"
+  },
+  {
+   "subject": "barr",
+   "predicate": "group",
+   "source": "gp",
+   "page": "p. 9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1909-09-26",
+   "speaker": "press"
+  },
+  {
+   "subject": "gpar",
+   "predicate": "takes_part_in",
+   "source": "gp",
+   "page": "p. 9",
+   "object": "E-d9742fa9f336",
+   "value": "witness",
+   "speaker": "self"
+  },
+  {
+   "subject": "gpar",
+   "predicate": "testimony",
+   "source": "gp",
+   "page": "p. 9",
+   "object": "E-d9742fa9f336",
+   "date": "1909-09",
+   "value": "Dice que la mayor ovación de la fiesta fue para los vaqueiros",
+   "speaker": "self",
+   "quote": "Fué la tributada á estos cantadores y bailadores la más entusiástica de las ovaciones prodigadas"
+  },
+  {
+   "subject": "leon",
+   "predicate": "group",
+   "source": "ur",
+   "page": "p. 110 de la imagen",
+   "value": "COM.VAQUEIRO",
+   "term": "vaquero",
+   "stance": "affirms",
+   "date": "1912",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "leon",
+   "predicate": "resides_in",
+   "source": "ur",
+   "page": "p. 110 de la imagen",
+   "value": "Braña de Sapinas",
+   "date": "1912",
+   "speaker": "scholar",
+   "quote": "Relación de Leonardo Ardura vaquero de la Braña de Sapinas"
+  },
+  {
+   "subject": "leon",
+   "predicate": "testimony",
+   "source": "ur",
+   "page": "p. 110 de la imagen",
+   "value": "Cuenta que una mujer sola en la braña, robada por unos ladrones, avisó en verso con un cuerno, y otra vaqueira la entendió",
+   "date": "1912",
+   "speaker": "self",
+   "note": "Es un cuento o una leyenda."
+  },
+  {
+   "subject": "mfer",
+   "predicate": "group",
+   "source": "ur",
+   "page": "p. 115 de la imagen",
+   "value": "COM.VAQUEIRO",
+   "term": "vaquero",
+   "stance": "affirms",
+   "date": "1917",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mfer",
+   "predicate": "resides_in",
+   "source": "ur",
+   "page": "p. 115 de la imagen",
+   "value": "Busantiane (Valdés, Asturias)",
+   "date": "1917",
+   "speaker": "scholar",
+   "quote": "Relación de Manuel Fernandez vaquero de la braña de Busantiane"
+  },
+  {
+   "subject": "mfer",
+   "predicate": "testimony",
+   "source": "ur",
+   "page": "p. 115 de la imagen",
+   "value": "Cuenta que unos vaqueiros de Valdeprado, en León, siguieron a una vaca blanca y fundaron Villafranca del Bierzo",
+   "date": "1917",
+   "speaker": "self",
+   "note": "Es un cuento o una leyenda."
+  },
+  {
+   "subject": "carr",
+   "predicate": "takes_part_in",
+   "source": "va24",
+   "page": "p. 8",
+   "object": "carr24",
+   "value": "affected",
+   "speaker": "press",
+   "quote": "iremos mañana para la Peral"
+  },
+  {
+   "subject": "carr",
+   "predicate": "group",
+   "source": "va24",
+   "page": "p. 8",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1924-04",
+   "speaker": "press",
+   "date_kind": "within"
+  },
+  {
+   "subject": "luina",
+   "predicate": "takes_part_in",
+   "source": "cab",
+   "page": "p. 3",
+   "object": "letra",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "exclusion",
+     "our_words": "no pueden pasar de la mitad de la iglesia"
+    }
+   ],
+   "speaker": "witness",
+   "speaker_id": "cabal",
+   "quote": "De aquí a oir misa no pasarán los baqueros"
+  },
+  {
+   "subject": "marq",
+   "predicate": "takes_part_in",
+   "source": "cab",
+   "page": "p. 3",
+   "object": "borra",
+   "value": "author",
+   "speaker": "witness",
+   "speaker_id": "llan",
+   "modality": "alleged",
+   "quote": "Lo borró un pobre vaqueiro, el Marquesito, que empleaba en la faena el regatón de un bastón"
+  },
+  {
+   "subject": "borra",
+   "predicate": "follows",
+   "source": "cab",
+   "page": "p. 3",
+   "object": "letra"
+  },
+  {
+   "subject": "luina",
+   "predicate": "takes_part_in",
+   "source": "cab",
+   "page": "p. 3",
+   "object": "borra",
+   "value": "beneficiary",
+   "speaker": "witness",
+   "speaker_id": "llan",
+   "modality": "alleged"
+  },
+  {
+   "subject": "marq",
+   "predicate": "group",
+   "source": "cab",
+   "page": "p. 3",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiro",
+   "stance": "affirms",
+   "date": "..1924-08-13",
+   "speaker": "witness",
+   "speaker_id": "llan"
+  },
+  {
+   "subject": "luina",
+   "predicate": "group",
+   "source": "cab",
+   "page": "p. 3",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1924-08-13",
+   "speaker": "witness",
+   "speaker_id": "cabal"
+  },
+  {
+   "subject": "llan",
+   "predicate": "was_in",
+   "source": "cab",
+   "page": "p. 3",
+   "value": "San Martín de Luiña (Cudillero, Asturias)",
+   "presence": "present",
+   "date": "1924",
+   "date_kind": "within"
+  },
+  {
+   "subject": "llan",
+   "predicate": "occupation",
+   "source": "cab",
+   "page": "p. 3",
+   "value": "Médico de Cudillero",
+   "term": "médico de Cudillero",
+   "date": "1924-08-13"
+  },
+  {
+   "subject": "llan",
+   "predicate": "testimony",
+   "source": "cab",
+   "page": "p. 3",
+   "object": "borra",
+   "value": "Cuenta quién borró el «no» y cómo",
+   "date": "1924-08-13",
+   "speaker": "self",
+   "quote": "Fíjese usted: han borrado el \"no\"."
+  },
+  {
+   "subject": "cabal",
+   "predicate": "testimony",
+   "source": "cab",
+   "page": "p. 3",
+   "object": "letra",
+   "value": "Copia el letrero de la iglesia",
+   "date": "1924-08-13",
+   "speaker": "self",
+   "quote": "De aquí a oir misa no pasarán los baqueros"
+  },
+  {
+   "subject": "cabal",
+   "predicate": "was_in",
+   "source": "cab",
+   "page": "p. 3",
+   "value": "San Martín de Luiña (Cudillero, Asturias)",
+   "presence": "present",
+   "date": "1924",
+   "date_kind": "within"
+  },
+  {
+   "subject": "luina",
+   "predicate": "other",
+   "source": "cie",
+   "page": "p. 15",
+   "value": "Según Cienfuegos, los letreros solo señalaban el sitio de cada grupo y no eran un insulto. El de los forasteros quedaba detrás del de los vaqueiros",
+   "date": "1926-05-29",
+   "speaker": "press",
+   "quote": "hasta aquí llegarán los vaqueiros",
+   "note": "No coincide con la frase que copió Cabal en 1924. Habría que ver la piedra."
+  },
+  {
+   "subject": "gl",
+   "predicate": "group",
+   "source": "va25",
+   "page": "p. 8",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de Alzada",
+   "stance": "affirms",
+   "date": "1925-08-27",
+   "speaker": "press"
+  },
+  {
+   "subject": "gl",
+   "predicate": "takes_part_in",
+   "source": "va25",
+   "page": "p. 8",
+   "object": "prin25",
+   "value": "beneficiary",
+   "speaker": "press",
+   "quote": "con sus trajes, cantos y bailes dieron la nota típica"
+  },
+  {
+   "subject": "gl",
+   "predicate": "takes_part_in",
+   "source": "va32",
+   "page": "p. 8",
+   "object": "rep32",
+   "value": "beneficiary",
+   "speaker": "press",
+   "quote": "los \"Vaqueiros de Alzada\", de Luarca, que son quince"
+  },
+  {
+   "subject": "rep32",
+   "predicate": "size",
+   "source": "va32",
+   "page": "p. 8",
+   "value": "15 vaqueiros",
+   "date": "1932-04",
+   "date_kind": "within",
+   "speaker": "press",
+   "measures": [
+    {
+     "aspect": "affected",
+     "amount": "15 person",
+     "origin": "stated"
+    }
+   ]
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "rg34",
+   "page": "p. 16",
+   "object": "fin34",
+   "value": "affected",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "rg32",
+   "page": "p. 18",
+   "value": "Han mejorado su ganado, y los aldeanos que antes se reían de sus vacas suben ahora a la braña a comprarlas",
+   "date": "1932-12-27",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "mag",
+   "page": "p. 14",
+   "value": "Una revista para maestros los describe como gente poco inteligente y de vida casi salvaje. Copia libros antiguos",
+   "date": "1934-03-29",
+   "speaker": "press",
+   "quote": "La expresión de su rostro revela una inteligencia limitada",
+   "note": "Es un prejuicio impreso, no un dato sobre los vaqueiros."
+  },
+  {
+   "subject": "perl",
+   "predicate": "group",
+   "source": "sor",
+   "page": "p. 3",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de Alzada",
+   "stance": "affirms",
+   "date": "1935-03-07",
+   "speaker": "press",
+   "modality": "alleged",
+   "grounds": [
+    "descent"
+   ],
+   "note": "El periódico lo deduce de los apellidos de los muertos. Un apellido no lo prueba."
+  },
+  {
+   "subject": "conc",
+   "predicate": "takes_part_in",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "alud",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity",
+     "our_words": "muere enterrada por la nieve"
+    }
+   ],
+   "speaker": "press",
+   "quote": "extrajeron los cadáveres de Concepción Feito Moreno, esposa de Higinio, y los de sus hijos, Francisco, Anselmo, María, Nieves y Leonardo"
+  },
+  {
+   "subject": "kf",
+   "predicate": "takes_part_in",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "alud",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity",
+     "our_words": "muere enterrado por la nieve"
+    }
+   ],
+   "speaker": "press",
+   "quote": "los de sus hijos, Francisco, Anselmo, María, Nieves y Leonardo, de doce, diez, ocho, seis y cuatro años"
+  },
+  {
+   "subject": "ka",
+   "predicate": "takes_part_in",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "alud",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity",
+     "our_words": "muere enterrado por la nieve"
+    }
+   ],
+   "speaker": "press",
+   "quote": "los de sus hijos, Francisco, Anselmo, María, Nieves y Leonardo, de doce, diez, ocho, seis y cuatro años"
+  },
+  {
+   "subject": "km",
+   "predicate": "takes_part_in",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "alud",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity",
+     "our_words": "muere enterrado por la nieve"
+    }
+   ],
+   "speaker": "press",
+   "quote": "los de sus hijos, Francisco, Anselmo, María, Nieves y Leonardo, de doce, diez, ocho, seis y cuatro años"
+  },
+  {
+   "subject": "kn",
+   "predicate": "takes_part_in",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "alud",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity",
+     "our_words": "muere enterrado por la nieve"
+    }
+   ],
+   "speaker": "press",
+   "quote": "los de sus hijos, Francisco, Anselmo, María, Nieves y Leonardo, de doce, diez, ocho, seis y cuatro años"
+  },
+  {
+   "subject": "kl",
+   "predicate": "takes_part_in",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "alud",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity",
+     "our_words": "muere enterrado por la nieve"
+    }
+   ],
+   "speaker": "press",
+   "quote": "los de sus hijos, Francisco, Anselmo, María, Nieves y Leonardo, de doce, diez, ocho, seis y cuatro años"
+  },
+  {
+   "subject": "salv",
+   "predicate": "takes_part_in",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "alud",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity",
+     "our_words": "queda atrapado entre el hielo y pierde a su familia"
+    }
+   ],
+   "speaker": "press",
+   "quote": "Otro hijo del matrimonio logró salvar la vida merced a que su lecho se hallaba bajo una viga"
+  },
+  {
+   "subject": "hig",
+   "predicate": "takes_part_in",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "alud",
+   "value": "affected",
+   "speaker": "press",
+   "quote": "Higinio, que es madreñero, se hallaba en el pueblo de Tuiza"
+  },
+  {
+   "subject": "perl",
+   "predicate": "takes_part_in",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "alud",
+   "value": "affected",
+   "speaker": "press"
+  },
+  {
+   "subject": "conc",
+   "predicate": "spouse_of",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "hig",
+   "date": "1935-03-02",
+   "quote": "Concepción Feito Moreno, esposa de Higinio"
+  },
+  {
+   "subject": "conc",
+   "predicate": "mother_of",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "kf",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "hig",
+   "predicate": "father_of",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "kf",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "kf",
+   "predicate": "age",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "12",
+   "date": "1935-03-02",
+   "quote": "de doce, diez, ocho, seis y cuatro años, respectivamente"
+  },
+  {
+   "subject": "conc",
+   "predicate": "mother_of",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "ka",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "hig",
+   "predicate": "father_of",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "ka",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "ka",
+   "predicate": "age",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "10",
+   "date": "1935-03-02",
+   "quote": "de doce, diez, ocho, seis y cuatro años, respectivamente"
+  },
+  {
+   "subject": "conc",
+   "predicate": "mother_of",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "km",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "hig",
+   "predicate": "father_of",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "km",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "km",
+   "predicate": "age",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "8",
+   "date": "1935-03-02",
+   "quote": "de doce, diez, ocho, seis y cuatro años, respectivamente"
+  },
+  {
+   "subject": "conc",
+   "predicate": "mother_of",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "kn",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "hig",
+   "predicate": "father_of",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "kn",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "kn",
+   "predicate": "age",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "6",
+   "date": "1935-03-02",
+   "quote": "de doce, diez, ocho, seis y cuatro años, respectivamente"
+  },
+  {
+   "subject": "conc",
+   "predicate": "mother_of",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "kl",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "hig",
+   "predicate": "father_of",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "kl",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "kl",
+   "predicate": "age",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "4",
+   "date": "1935-03-02",
+   "quote": "de doce, diez, ocho, seis y cuatro años, respectivamente"
+  },
+  {
+   "subject": "conc",
+   "predicate": "mother_of",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "salv",
+   "tie_kind": "birth",
+   "note": "El texto dice «hijo del matrimonio»."
+  },
+  {
+   "subject": "hig",
+   "predicate": "father_of",
+   "source": "bur",
+   "page": "p. 3",
+   "object": "salv",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "conc",
+   "predicate": "burial",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "Perlunes (Somiedo, Asturias)",
+   "date": "1935-03",
+   "date_kind": "within"
+  },
+  {
+   "subject": "conc",
+   "predicate": "resides_in",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "Perlunes (Somiedo, Asturias)",
+   "date": "1935-03-02",
+   "speaker": "press"
+  },
+  {
+   "subject": "kf",
+   "predicate": "burial",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "Perlunes (Somiedo, Asturias)",
+   "date": "1935-03",
+   "date_kind": "within"
+  },
+  {
+   "subject": "kf",
+   "predicate": "resides_in",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "Perlunes (Somiedo, Asturias)",
+   "date": "1935-03-02",
+   "speaker": "press"
+  },
+  {
+   "subject": "ka",
+   "predicate": "burial",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "Perlunes (Somiedo, Asturias)",
+   "date": "1935-03",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ka",
+   "predicate": "resides_in",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "Perlunes (Somiedo, Asturias)",
+   "date": "1935-03-02",
+   "speaker": "press"
+  },
+  {
+   "subject": "km",
+   "predicate": "burial",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "Perlunes (Somiedo, Asturias)",
+   "date": "1935-03",
+   "date_kind": "within"
+  },
+  {
+   "subject": "km",
+   "predicate": "resides_in",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "Perlunes (Somiedo, Asturias)",
+   "date": "1935-03-02",
+   "speaker": "press"
+  },
+  {
+   "subject": "kn",
+   "predicate": "burial",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "Perlunes (Somiedo, Asturias)",
+   "date": "1935-03",
+   "date_kind": "within"
+  },
+  {
+   "subject": "kn",
+   "predicate": "resides_in",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "Perlunes (Somiedo, Asturias)",
+   "date": "1935-03-02",
+   "speaker": "press"
+  },
+  {
+   "subject": "kl",
+   "predicate": "burial",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "Perlunes (Somiedo, Asturias)",
+   "date": "1935-03",
+   "date_kind": "within"
+  },
+  {
+   "subject": "kl",
+   "predicate": "resides_in",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "Perlunes (Somiedo, Asturias)",
+   "date": "1935-03-02",
+   "speaker": "press"
+  },
+  {
+   "subject": "hig",
+   "predicate": "resides_in",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "Perlunes (Somiedo, Asturias)",
+   "date": "1935-03-02",
+   "speaker": "press",
+   "quote": "En el domicilio de Higinio Feito Rubio"
+  },
+  {
+   "subject": "hig",
+   "predicate": "was_in",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "Tuiza (Lena, Asturias)",
+   "presence": "present",
+   "date": "1935-03-02",
+   "quote": "se hallaba en el pueblo de Tuiza"
+  },
+  {
+   "subject": "hig",
+   "predicate": "occupation",
+   "source": "bur",
+   "page": "p. 3",
+   "value": "Hace madreñas (zapatos de madera)",
+   "term": "madreñero",
+   "date": "1935-03-02",
+   "quote": "Higinio, que es madreñero"
+  },
+  {
+   "subject": "gl",
+   "predicate": "takes_part_in",
+   "source": "p43",
+   "page": "p. 1 de la imagen",
+   "object": "ret43",
+   "value": "affected",
+   "speaker": "press",
+   "quote": "Los vaqueiros de alzada"
+  },
+  {
+   "subject": "gl",
+   "predicate": "other",
+   "source": "p43b",
+   "page": "p. 1 de la imagen",
+   "value": "Bailan para los obreros en la sala de máquinas de la fábrica Gal de Madrid",
+   "date": "1943-07",
+   "date_kind": "within",
+   "speaker": "press",
+   "quote": "de las Brañas, de Luarca"
+  },
+  {
+   "subject": "nav",
+   "predicate": "takes_part_in",
+   "source": "ve1",
+   "page": "imagen única",
+   "object": "nav20",
+   "value": "petitioner",
+   "speaker": "press",
+   "modality": "alleged",
+   "quote": "seis o siete brañeros"
+  },
+  {
+   "subject": "nav",
+   "predicate": "group",
+   "source": "ve1",
+   "page": "imagen única",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "..1720",
+   "speaker": "press"
+  },
+  {
+   "subject": "modr",
+   "predicate": "group",
+   "source": "ve2",
+   "page": "imagen única",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1945-03",
+   "speaker": "press",
+   "date_kind": "within"
+  },
+  {
+   "subject": "modr",
+   "predicate": "size",
+   "source": "ve2",
+   "page": "imagen única",
+   "value": "40 casas",
+   "date": "1945-03",
+   "date_kind": "within",
+   "speaker": "press",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "40 house",
+     "origin": "stated"
+    }
+   ]
+  },
+  {
+   "subject": "modr",
+   "predicate": "custom",
+   "source": "ve2",
+   "page": "imagen única",
+   "value": "Viven allí ocho meses y luego se van con todo a los montes de León. Venden mantequilla, requesón y carne",
+   "date": "1945-03",
+   "date_kind": "within",
+   "speaker": "press"
+  },
+  {
+   "subject": "cuer",
+   "predicate": "group",
+   "source": "ve3",
+   "page": "imagen única",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1945-03",
+   "date_kind": "within",
+   "speaker": "press"
+  },
+  {
+   "subject": "cuer",
+   "predicate": "resides_in",
+   "source": "ve3",
+   "page": "imagen única",
+   "value": "Modreros (Belmonte de Miranda, Asturias)",
+   "date": "1945-03",
+   "date_kind": "within",
+   "speaker": "press"
+  },
+  {
+   "subject": "nuer",
+   "predicate": "group",
+   "source": "ve3",
+   "page": "imagen única",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1945-03",
+   "date_kind": "within",
+   "speaker": "press"
+  },
+  {
+   "subject": "nuer",
+   "predicate": "resides_in",
+   "source": "ve3",
+   "page": "imagen única",
+   "value": "Modreros (Belmonte de Miranda, Asturias)",
+   "date": "1945-03",
+   "date_kind": "within",
+   "speaker": "press"
+  },
+  {
+   "subject": "cuer",
+   "predicate": "testimony",
+   "source": "ve3",
+   "page": "imagen única",
+   "value": "Dice que pronto se irá por el mundo con su sartén y su llave",
+   "date": "1945-03",
+   "date_kind": "within",
+   "speaker": "self",
+   "quote": "yo cojo mi sartén y mi llave, y andando por el mundo"
+  },
+  {
+   "subject": "cuer",
+   "predicate": "tied_to",
+   "source": "ve3",
+   "page": "imagen única",
+   "object": "nuer",
+   "value": "Suegra y nuera",
+   "tie_kind": "kin"
+  },
+  {
+   "subject": "modr",
+   "predicate": "other",
+   "source": "ve3",
+   "page": "imagen única",
+   "value": "En las fiestas de Belmonte cada uno baila ya donde quiere. Hasta hacía poco los del pueblo y los vaqueiros bailaban separados",
+   "date": "1945",
+   "speaker": "press"
+  },
+  {
+   "subject": "vqas",
+   "predicate": "takes_part_in",
+   "source": "dp57",
+   "page": "p. 4",
+   "object": "sayas",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "insult",
+     "our_words": "les cortan o cosen las faldas en la iglesia"
+    }
+   ],
+   "speaker": "press",
+   "modality": "alleged",
+   "quote": "unidas, cortaban las sayas de las vaqueiras con navajas"
+  },
+  {
+   "subject": "vqas",
+   "predicate": "group",
+   "source": "dp57",
+   "page": "p. 4",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiras",
+   "stance": "affirms",
+   "date": "..1945-04-28",
+   "speaker": "press"
+  },
+  {
+   "subject": "vqas",
+   "predicate": "takes_part_in",
+   "source": "ve2",
+   "page": "imagen única",
+   "object": "sayas",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "insult",
+     "our_words": "les cosen las faldas en la iglesia"
+    }
+   ],
+   "speaker": "press",
+   "modality": "alleged"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "dp57",
+   "page": "p. 4",
+   "value": "Ya viven entre los demás y se casan con quien quieren. Solo el pastor sube al monte con el ganado. Muchos no saben que descienden de vaqueiros",
+   "date": "1957-10-17",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "dp57",
+   "page": "p. 4",
+   "value": "En alguna iglesia todavía se lee el letrero que les mandaba no pasar",
+   "date": "1957-10-17",
+   "speaker": "press",
+   "quote": "En alguna iglesia asturiana permanece aún escrito"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "size",
+   "source": "dp62",
+   "page": "p. 8",
+   "value": "Unos 57 pueblos de 18 o 20 vecinos cada uno",
+   "date": "1962-08-18",
+   "speaker": "witness",
+   "speaker_id": "mgc",
+   "measures": [
+    {
+     "aspect": "other",
+     "amount": "57 place",
+     "origin": "stated",
+     "our_words": "pueblos de vaqueiros"
+    }
+   ]
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "dp62",
+   "page": "p. 8",
+   "value": "Muchas brañas siguen sin luz. En algunas ya han colgado las bombillas y esperan la corriente",
+   "date": "1962-08-18",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "dp62",
+   "page": "p. 8",
+   "value": "Se casan solo entre ellos",
+   "date": "1962-08-18",
+   "speaker": "press",
+   "note": "Otro periodista decía lo contrario en 1957."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "dp62",
+   "page": "p. 8",
+   "object": "gera",
+   "value": "affected",
+   "speaker": "witness",
+   "speaker_id": "mgc"
+  },
+  {
+   "subject": "mgc",
+   "predicate": "testimony",
+   "source": "dp62",
+   "page": "p. 8",
+   "object": "gera",
+   "value": "Explica quiénes eran los maestros de la feria",
+   "date": "1962-08-18",
+   "speaker": "self"
+  },
+  {
+   "subject": "juli",
+   "predicate": "takes_part_in",
+   "source": "p64",
+   "page": "p. 1 de la imagen",
+   "object": "bollu64",
+   "value": "beneficiary",
+   "speaker": "press",
+   "quote": "una típica anciana asturiana"
+  },
+  {
+   "subject": "jbue",
+   "predicate": "takes_part_in",
+   "source": "p64",
+   "page": "p. 1 de la imagen",
+   "object": "bollu64",
+   "value": "beneficiary",
+   "speaker": "press",
+   "quote": "También viene con el grupo José Bueno, vaqueiro mayor"
+  },
+  {
+   "subject": "juli",
+   "predicate": "testimony",
+   "source": "p64",
+   "page": "p. 1 de la imagen",
+   "value": "Enseña a tocar la sartén a las jóvenes para que no se pierda la costumbre",
+   "date": "1964-06",
+   "date_kind": "within",
+   "speaker": "self",
+   "quote": "enseño a tocar la «payecha» a las chicas jóvenes porque no quiero que se pierda la tradición"
+  },
+  {
+   "subject": "juli",
+   "predicate": "group",
+   "source": "p64",
+   "page": "p. 1 de la imagen",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de Alzada",
+   "stance": "affirms",
+   "date": "1964-06",
+   "date_kind": "within",
+   "speaker": "press"
+  },
+  {
+   "subject": "jbue",
+   "predicate": "group",
+   "source": "p64",
+   "page": "p. 1 de la imagen",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de Alzada",
+   "stance": "affirms",
+   "date": "1964-06",
+   "date_kind": "within",
+   "speaker": "press"
+  },
+  {
+   "subject": "juli",
+   "predicate": "resides_in",
+   "source": "p64",
+   "page": "p. 1 de la imagen",
+   "value": "Aristébano (Valdés, Asturias)",
+   "date": "1964-06",
+   "date_kind": "within",
+   "speaker": "self"
+  },
+  {
+   "subject": "jbue",
+   "predicate": "resides_in",
+   "source": "p64",
+   "page": "p. 1 de la imagen",
+   "value": "Aristébano (Valdés, Asturias)",
+   "date": "1964-06",
+   "date_kind": "within",
+   "speaker": "press",
+   "modality": "deduced",
+   "note": "Es el pueblo del grupo. El periódico no dice dónde vivía él."
+  },
+  {
+   "subject": "bollu64",
+   "predicate": "size",
+   "source": "p64",
+   "page": "p. 1 de la imagen",
+   "value": "11 vaqueiros",
+   "date": "1964-06-28",
+   "speaker": "press",
+   "measures": [
+    {
+     "aspect": "affected",
+     "amount": "11 person",
+     "origin": "stated"
+    }
+   ]
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "p65",
+   "page": "p. 1 de la imagen",
+   "object": "tur65",
+   "value": "affected",
+   "speaker": "press",
+   "quote": "fiesta de los Vaqueros de Alzada, de Luarca (Asturias)"
+  },
+  {
+   "subject": "vlor",
+   "predicate": "group",
+   "source": "p68",
+   "page": "p. 22",
+   "value": "COM.VAQUEIRO",
+   "term": "los hijos de los antiguos vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1968-01-27",
+   "speaker": "press",
+   "modality": "alleged",
+   "note": "El periódico los llama hijos de los antiguos vaqueiros de alzada."
+  },
+  {
+   "subject": "nmor",
+   "predicate": "group",
+   "source": "p68",
+   "page": "p. 22",
+   "value": "COM.VAQUEIRO",
+   "term": "los hijos de los antiguos vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1968-01-27",
+   "speaker": "press",
+   "modality": "alleged",
+   "note": "El periódico los llama hijos de los antiguos vaqueiros de alzada."
+  },
+  {
+   "subject": "puer",
+   "predicate": "group",
+   "source": "p68",
+   "page": "p. 22",
+   "value": "COM.VAQUEIRO",
+   "term": "los hijos de los antiguos vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1968-01-27",
+   "speaker": "press",
+   "modality": "alleged",
+   "note": "El periódico los llama hijos de los antiguos vaqueiros de alzada."
+  },
+  {
+   "subject": "vlor",
+   "predicate": "takes_part_in",
+   "source": "p68",
+   "page": "pp. 22-23",
+   "object": "inv68",
+   "value": "affected",
+   "speaker": "press"
+  },
+  {
+   "subject": "nmor",
+   "predicate": "takes_part_in",
+   "source": "p68",
+   "page": "pp. 22-23",
+   "object": "inv68",
+   "value": "affected",
+   "speaker": "press"
+  },
+  {
+   "subject": "mujl",
+   "predicate": "takes_part_in",
+   "source": "p68",
+   "page": "pp. 22-23",
+   "object": "inv68",
+   "value": "affected",
+   "speaker": "press"
+  },
+  {
+   "subject": "nina",
+   "predicate": "takes_part_in",
+   "source": "p68",
+   "page": "pp. 22-23",
+   "object": "inv68",
+   "value": "affected",
+   "speaker": "press"
+  },
+  {
+   "subject": "puer",
+   "predicate": "takes_part_in",
+   "source": "p68",
+   "page": "pp. 22-23",
+   "object": "inv68",
+   "value": "affected",
+   "speaker": "press"
+  },
+  {
+   "subject": "inv68",
+   "predicate": "other",
+   "source": "p68",
+   "page": "p. 23",
+   "value": "Cobran 20.000 pesetas entre los dos por todo el invierno: la mitad de la Diputación y la mitad de los vecinos",
+   "date": "1968-01-27",
+   "speaker": "press"
+  },
+  {
+   "subject": "mujl",
+   "predicate": "spouse_of",
+   "source": "p68",
+   "page": "p. 22",
+   "object": "vlor",
+   "modality": "deduced",
+   "note": "El texto dice que es la mujer de uno de los dos, y que Nicolás es soltero.",
+   "date": "1968-01-27"
+  },
+  {
+   "subject": "nmor",
+   "predicate": "other",
+   "source": "p68",
+   "page": "p. 22",
+   "value": "Enfermo del corazón, sin médico cerca",
+   "date": "1968-01-27",
+   "speaker": "press"
+  },
+  {
+   "subject": "nina",
+   "predicate": "age",
+   "source": "p68",
+   "page": "p. 22",
+   "value": "3",
+   "date": "1968-01-27"
+  },
+  {
+   "subject": "vlor",
+   "predicate": "was_in",
+   "source": "p68",
+   "page": "p. 22",
+   "value": "Santa María del Puerto (Somiedo, Asturias)",
+   "presence": "present",
+   "date": "1968-01-27",
+   "speaker": "press"
+  },
+  {
+   "subject": "nmor",
+   "predicate": "was_in",
+   "source": "p68",
+   "page": "p. 22",
+   "value": "Santa María del Puerto (Somiedo, Asturias)",
+   "presence": "present",
+   "date": "1968-01-27",
+   "speaker": "press"
+  },
+  {
+   "subject": "mujl",
+   "predicate": "was_in",
+   "source": "p68",
+   "page": "p. 22",
+   "value": "Santa María del Puerto (Somiedo, Asturias)",
+   "presence": "present",
+   "date": "1968-01-27",
+   "speaker": "press"
+  },
+  {
+   "subject": "nina",
+   "predicate": "was_in",
+   "source": "p68",
+   "page": "p. 22",
+   "value": "Santa María del Puerto (Somiedo, Asturias)",
+   "presence": "present",
+   "date": "1968-01-27",
+   "speaker": "press"
+  },
+  {
+   "subject": "muer",
+   "predicate": "takes_part_in",
+   "source": "p68",
+   "page": "p. 23",
+   "object": "muer62",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity",
+     "our_words": "muere aislado por la nieve"
+    }
+   ],
+   "speaker": "press"
+  },
+  {
+   "subject": "muer",
+   "predicate": "group",
+   "source": "p68",
+   "page": "p. 23",
+   "value": "COM.VAQUEIRO",
+   "term": "los hijos de los antiguos vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1962..1963",
+   "speaker": "press",
+   "date_kind": "within",
+   "modality": "alleged",
+   "note": "El periódico los llama hijos de los antiguos vaqueiros de alzada."
+  },
+  {
+   "subject": "pilar",
+   "predicate": "takes_part_in",
+   "source": "hl",
+   "page": "p. 4",
+   "object": "conf81",
+   "value": "author",
+   "speaker": "press",
+   "quote": "La marginación racial: los vaqueiros de Alzada"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "hl",
+   "page": "p. 4",
+   "object": "conf81",
+   "value": "affected",
+   "speaker": "press"
+  }
+ ],
+ "primary_sources": [
+  {
+   "event": "nav20",
+   "source": "ve1",
+   "reference": "Escrito de 1720 contra que los vaqueiros fueran vecinos en Navia, citado por Acevedo",
+   "page": "imagen única",
+   "stated_by": "press",
+   "note": "El artículo lo atribuye a José Salas en un sitio y nombra a José Fuertes de Sierra en otro."
+  },
+  {
+   "event": "tur65",
+   "source": "p65",
+   "reference": "Boletín Oficial del Estado, 1 de junio de 1965, resolución del Ministerio de Información y Turismo",
+   "page": "p. 1 de la imagen",
+   "stated_by": "press"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Escrito de 1720 contra que los vaqueiros fueran vecinos del concejo de Navia, y la concesión del regente",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Navia (Asturias)",
+   "seen_in": "L. A. de Vega, El Español, 21 de abril de 1945, que lo toma de Acevedo"
+  },
+  {
+   "what": "El letrero del suelo de la iglesia de San Martín de Luiña: ver la piedra o una fotografía",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "San Martín de Luiña (Cudillero, Asturias)",
+   "seen_in": "C. Cabal, Diario de la Marina, 13 de agosto de 1924; C. Cienfuegos, Región, 29 de mayo de 1926"
+  },
+  {
+   "what": "Juan Uría Ríu, Origen probable de la tradición que atribuye ascendencia morisca a los vaqueros de alzada, 1930, con dos documentos de Simancas sobre un reparto de moriscos para Asturias",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Principado de Asturias",
+   "seen_in": "La Voz de Asturias, 20 de agosto de 1931, p. 6"
+  },
+  {
+   "what": "Registro civil o juzgado de Belmonte, marzo de 1935: muertes de Perlunes",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Perlunes (Somiedo, Asturias)",
+   "seen_in": "Diario de Burgos, 5 de marzo de 1935, p. 3"
+  },
+  {
+   "what": "Libro de Constantino Cabal o de Acevedo con la sentencia del licenciado Zorita del archivo de la catedral de Oviedo sobre el sitio en la iglesia",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Oviedo (Asturias)",
+   "seen_in": "C. Cabal, Diario de la Marina, 26 de septiembre de 1924, p. 7"
+  }
+ ],
+ "readings": [
+  {
+   "source": "ca",
+   "images_read": "el pasaje entero de la p. 141, en la imagen",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "dm3",
+   "images_read": "el pasaje de la p. 4",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "dm8",
+   "images_read": "la nota de la p. 3",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "gp",
+   "images_read": "el pasaje de la p. 9, en la imagen",
+   "images_not_read": "el principio de la carta y el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "bg",
+   "images_read": "p. 113",
+   "images_not_read": "el resto del artículo",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "ur",
+   "images_read": "pp. 110, 111 y 115 de la imagen",
+   "images_not_read": "pp. 112-114",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "va24",
+   "images_read": "el artículo entero",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "cab",
+   "images_read": "el pasaje de la iglesia en la imagen; el resto en el texto automático",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "cie",
+   "images_read": "la parte de San Martín de Luiña",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "va25",
+   "images_read": "el pasaje del teatro",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "va32",
+   "images_read": "el pasaje de los grupos",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "va32b",
+   "images_read": "el pasaje de los grupos",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rg32",
+   "images_read": "el pasaje de los vaqueiros",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rg34",
+   "images_read": "el artículo, casi entero",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "mag",
+   "images_read": "el pasaje de los vaqueros",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "bur",
+   "images_read": "la noticia, casi entera en la imagen",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "sor",
+   "images_read": "el final de la noticia",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "p43",
+   "images_read": "el pasaje de la fiesta",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "p43b",
+   "images_read": "el pasaje de la fábrica",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "ve1",
+   "images_read": "en parte: el texto automático mezcla las columnas",
+   "images_not_read": "las columnas mezcladas",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "ve2",
+   "images_read": "en parte: el texto automático mezcla las columnas",
+   "images_not_read": "las columnas mezcladas",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "ve3",
+   "images_read": "en parte: el texto automático mezcla las columnas",
+   "images_not_read": "las columnas mezcladas",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "dp57",
+   "images_read": "el artículo entero",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "dp62",
+   "images_read": "el artículo, casi entero",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "p64",
+   "images_read": "el texto entero, en la imagen",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "p65",
+   "images_read": "la noticia",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "p68",
+   "images_read": "las dos páginas enteras",
+   "images_not_read": "ninguna",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "hl",
+   "images_read": "el anuncio",
+   "images_not_read": "el resto de la página",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}
