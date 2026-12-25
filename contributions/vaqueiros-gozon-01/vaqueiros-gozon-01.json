@@ -1,0 +1,4210 @@
+{
+ "schema": 3,
+ "batch": "vaqueiros-gozon-01",
+ "study": "vaqueiros",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vaqueiros-gozon-01/report.md"
+ ],
+ "sources": {
+  "poder": {
+   "shelfmark": "AHA, Protocolos notariales, poder de Pedro Álvarez Argüelles, Oviedo, 15-5-1793",
+   "title": "Poder de Pedro Álvarez Argüelles para querellarse por el entierro de su mujer",
+   "type": "case_file",
+   "date": "1793-05-15",
+   "url": "https://milentahistories.blogspot.com/2020/02/1793-sucedio-en-la-iglesia-de-verdicio.html",
+   "method": "study",
+   "note": "Leído entero en la transcripción de Pedro Busto. La página no da el número de la caja. No hemos visto el papel."
+  },
+  "blog": {
+   "shelfmark": "P. Busto, Milenta Histories, 2020: 1793 - Sucedió en la iglesia de Verdicio",
+   "type": "other",
+   "date": "2020-02-11",
+   "url": "https://milentahistories.blogspot.com/2020/02/1793-sucedio-en-la-iglesia-de-verdicio.html",
+   "method": "study",
+   "reuse": "unknown",
+   "note": "Página web. Además del documento de 1793 recoge recuerdos de vecinos sobre el siglo XX."
+  },
+  "eria": {
+   "shelfmark": "M. Hernández Barrios, Los vaqueros de alzada de las brañas de invierno de Gozón (Ería, 2025-1)",
+   "type": "article",
+   "date": "2025",
+   "url": "https://reunido.uniovi.es/index.php/RCG/article/view/21915/16948",
+   "method": "study",
+   "reuse": "unknown"
+  },
+  "hid": {
+   "shelfmark": "ARCHV, Sala de Hijosdalgo, caja 1146,16",
+   "title": "Pleito de Pedro Álvarez, vecino de Saliencia, concejo de Somiedo (Asturias) y residente en el de Gozón (Asturias).",
+   "type": "case_file",
+   "date": "1773..1775",
+   "pares_id": "472002",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/472002",
+   "method": "catalogue"
+  }
+ },
+ "persons": {
+  "pedro": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada y noble por sentencia, vecino de Verdicio, en Gozón. En 1793 dos jóvenes le impidieron por la fuerza enterrar a su mujer donde había dicho el cura.",
+   "name": "Pedro Álvarez Argüelles",
+   "spellings": [
+    "Pedro Álvarez-Argüelles",
+    "Pedro Álvarez"
+   ],
+   "reason": "El estudio de Hernández Barrios trata como uno solo al que probó su nobleza en 1773, al que arrendaba en Las Cabañas y al viudo de 1793.",
+   "life_story_es": "Pedro Álvarez Argüelles nació en 1727. Vivía en verano en Saliencia, en la montaña de Somiedo, y tenía casa en Las Cabañas, junto al mar, en Gozón. Hijo de Miguel Álvarez y de Antonia Blanco, probó su nobleza en Valladolid entre 1773 y 1775, porque en Gozón dudaban de su origen. Su mujer murió en abril de 1793. El cura señaló para ella una sepultura junto a la capilla mayor de Verdicio. José García y Manuel Martínez lo impidieron con amenazas, y hubo que enterrarla más abajo. Él dijo que los demás los despreciaban y los llamaban vaqueros solo porque llevaban el ganado a los puertos. En mayo dio poder para denunciarlos en Oviedo. No firmó, porque no sabía. Cinco días después se falló que cualquier vecino podía enterrarse en cualquier sitio de la iglesia. En 1798 compró un prado por 18.000 reales."
+  },
+  "mujer": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Mujer de Pedro Álvarez Argüelles, muerta en abril de 1793. Dos jóvenes impidieron enterrarla en la sepultura que había señalado el cura de Verdicio. El documento no dice su nombre.",
+   "descriptor": "Mujer de Pedro Álvarez Argüelles, de Verdicio"
+  },
+  "garcia": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Joven noble de Verdicio, llamado el Pumariño. En 1793 mandó que no se cavara la sepultura de la mujer de un vaquero y comparó a los vaqueros con judíos.",
+   "name": "José García",
+   "spellings": [
+    "José Pumariño"
+   ],
+   "names": [
+    {
+     "wording": "José García",
+     "type": "main",
+     "source": "poder"
+    },
+    {
+     "wording": "el Pumariño",
+     "type": "nickname",
+     "source": "poder"
+    }
+   ]
+  },
+  "martinez": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de Verdicio. En 1793, con un palo en la mano, ayudó a José García a impedir el entierro de la mujer de un vaquero.",
+   "name": "Manuel Martínez"
+  },
+  "cura93": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Párroco de Verdicio en 1793. Señaló una buena sepultura para la mujer de un vaquero y defendió que eran cristianos como los demás. El documento no dice su nombre.",
+   "descriptor": "Párroco de Verdicio en 1793"
+  },
+  "pintado": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Procurador de la Audiencia de Oviedo. En 1793 Pedro Álvarez Argüelles le dio poder para denunciar a los que impidieron el entierro de su mujer.",
+   "name": "Tomás Antonio Pintado",
+   "spellings": [
+    "Thomas Antonio Pintado"
+   ]
+  },
+  "miguel": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Padre de Pedro Álvarez Argüelles. Nació en 1688 y se casó en Éndriga, en Somiedo, en 1711.",
+   "name": "Miguel Álvarez Argüelles",
+   "spellings": [
+    "Miguel Álvarez"
+   ]
+  },
+  "antonia": {
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Madre de Pedro Álvarez Argüelles. Se casó en Éndriga, en Somiedo, en 1711.",
+   "name": "Antonia Blanco"
+  },
+  "abuelo": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Abuelo de Pedro Álvarez Argüelles y vecino de Torrestío, en León. Aparece como noble en los padrones desde 1674.",
+   "name": "Miguel Álvarez Argüelles",
+   "spellings": [
+    "Miguel Álvarez"
+   ]
+  },
+  "friesgo": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Gozón. Estuvo preso en Luanco por deudas en 1716 y como supuesto desertor en 1726.",
+   "name": "Francisco Riesgo",
+   "note": "El estudio no dice si el preso de 1716 y el de 1726 son la misma persona. El fiador de 1726 es el señor de La Cabrera."
+  },
+  "dlor": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada y arriero. En 1716 salió fiador de su yerno y en 1739 compró la finca de Cariello, en Vioño, por 3.300 reales y dos bueyes.",
+   "name": "Domingo Lorenzo",
+   "note": "El estudio no dice si el suegro de 1716 y el comprador de 1739 son la misma persona."
+  },
+  "leonor": {
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Señora de la casa de Manzaneda, dueña de las tierras de La Cabrera. En 1720 pagó un préstamo con las rentas de los vaqueros.",
+   "name": "Leonor Valdés Coalla"
+  },
+  "brache": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de Luanco. En 1720 prestó 2.200 reales a la casa de Manzaneda y cobró parte de las rentas de los vaqueros.",
+   "name": "Alejandro Brache"
+  },
+  "benito": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Señor de la casa de Manzaneda. En 1726 salió fiador de un vaquero preso como supuesto desertor.",
+   "name": "Benito Antonio de la Riva Valdés Coalla"
+  },
+  "ferrero": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Regidor de Avilés, nacido en Gozón. En 1734 tenía ganado cedido a medias a doce vaqueros de Las Cabañas.",
+   "name": "Pedro Antonio García del Ferrero"
+  },
+  "jnieto": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Las Cabañas, en Gozón. En 1734 cuidaba a medias animales de un regidor de Avilés: una vaca y dos terneros.",
+   "name": "Juan Nieto"
+  },
+  "bnieto": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Las Cabañas, en Gozón. En 1734 cuidaba a medias animales de un regidor de Avilés: una vaca y un ternero.",
+   "name": "Baltasar Nieto"
+  },
+  "malv": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Vaquera de alzada de Las Cabañas, en Gozón. En 1734 cuidaba a medias animales de un regidor de Avilés: cinco vacas, una novilla y una ternera.",
+   "name": "Mariana Álvarez"
+  },
+  "mnieto": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Las Cabañas, en Gozón. En 1734 cuidaba a medias animales de un regidor de Avilés: cinco vacas y dos terneros.",
+   "name": "Martín Nieto"
+  },
+  "cazan": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Las Cabañas, en Gozón. En 1734 cuidaba a medias animales de un regidor de Avilés: un buey, cinco vacas, tres terneros, una yegua y un potro.",
+   "name": "Marcos Cazán"
+  },
+  "tlor34": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Las Cabañas, en Gozón. En 1734 cuidaba a medias animales de un regidor de Avilés: tres vacas y cinco terneros.",
+   "name": "Torivio Lorenzo"
+  },
+  "plop": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Las Cabañas, en Gozón. En 1734 cuidaba a medias animales de un regidor de Avilés: dos vacas y dos terneros.",
+   "name": "Pedro López"
+  },
+  "jlop": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Las Cabañas, en Gozón. En 1734 cuidaba a medias animales de un regidor de Avilés: cuatro vacas y dos terneros.",
+   "name": "Juan López"
+  },
+  "mlop": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Las Cabañas, en Gozón. En 1734 cuidaba a medias animales de un regidor de Avilés: dos bueyes, una vaca y un ternero.",
+   "name": "Marcos López"
+  },
+  "blas": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Las Cabañas, en Gozón. En 1734 cuidaba a medias animales de un regidor de Avilés: seis vacas y once terneros.",
+   "name": "Blas Riesgo"
+  },
+  "jalv": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Las Cabañas, en Gozón. En 1734 cuidaba a medias animales de un regidor de Avilés: dos bueyes, dos vacas y una novilla.",
+   "name": "Juan Álvarez"
+  },
+  "aalv": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Las Cabañas, en Gozón. En 1734 cuidaba a medias animales de un regidor de Avilés: un potro.",
+   "name": "Antonio Álvarez"
+  },
+  "tlor": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de La Cabrera, en Gozón, y vecino de Somiedo. En 1706 recibió una casa y tierras de la casa de Manzaneda. Llegó a tener nueve animales de carga.",
+   "name": "Torivio Lorenzo",
+   "spellings": [
+    "Thorivio Lorenzo"
+   ],
+   "not_to_confuse_with": "Otros Torivio Lorenzo de Las Cabañas (1734) y de Nembro (muerto antes de julio de 1770). El estudio no aclara cuántos son."
+  },
+  "flor": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de La Cabrera, en Gozón. En 1737 él y su mujer, Manuela Calvo, recibieron de por vida la finca en que vivían.",
+   "name": "Fernando Lorenzo"
+  },
+  "calvo": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Vaquera de alzada con casa en La Cabrera y en Saliencia. Viuda en 1742, compró una finca por 825 reales y hacia 1753 cedía sus animales a otros.",
+   "name": "Manuela Calvo"
+  },
+  "friva": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Señor de la casa de Manzaneda e hijo de Leonor Valdés Coalla. En 1737 dio a dos vaqueros de por vida la finca en que vivían.",
+   "name": "Francisco Antonio de la Riva Valdés Coalla"
+  },
+  "pola": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Noble de Gozón. En 1739 vendió con otro la finca de Cariello a un arriero vaquero.",
+   "name": "Pedro González Pola"
+  },
+  "pumarino": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Noble de Gozón. En 1739 vendió con otro la finca de Cariello a un arriero vaquero.",
+   "name": "Pedro Antonio García Pumarino"
+  },
+  "feita": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Viuda de Domingo Lorenzo, de Cariello, en Vioño. En 1758 declaró que casi todo lo habían comprado durante el matrimonio.",
+   "name": "Magdalena Feita"
+  },
+  "clara": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Vaquera de alzada de Vioño, en Gozón. En su testamento de 1748 dijo que hacía más de treinta años que no subía al puerto.",
+   "name": "Clara Rodríguez"
+  },
+  "fgar": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada, arriero y comerciante. En 1752 compró el uso de una finca en Cardo, en Gozón, y tuvo que pagar más al vendedor y al cura.",
+   "name": "Francisco García"
+  },
+  "muniz": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Llevaba la finca de Posadorio, en Cardo, y en 1752 vendió su uso a un vaquero de alzada.",
+   "name": "Rodrigo Muñiz Carreño"
+  },
+  "velasco": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Cura de Cardo, en Gozón. En 1752 discutió la compra de un vaquero, y en 1780 mandó levantar casas para vaqueros en un monte suyo.",
+   "name": "Domingo Antonio González de la Vega Velasco"
+  },
+  "joslor": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada y arriero. Se casó en 1757 con María Riesgo y llevó al matrimonio dos animales de carga.",
+   "name": "Joseph Lorenzo"
+  },
+  "mriesgo": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Vaquera de alzada. Se casó en 1757 con Joseph Lorenzo y llevó al matrimonio una vaca, un ternero, un cabrito y un lechón.",
+   "name": "María Riesgo"
+  },
+  "slor": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada y labrador de Las Cabañas, en Gozón. En 1762 la leva se lo llevó con otro mozo de la misma braña.",
+   "name": "Santiago Lorenzo"
+  },
+  "maurin": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada y labrador de Las Cabañas, en Gozón, hijo de una viuda. En 1762 la leva se lo llevó con otro mozo de la misma braña.",
+   "name": "Baltasar Fernández Maurín"
+  },
+  "antlor": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada y noble, vecino de Saliencia. En 1765 tuvo que reclamar para que no sortearan a sus dos hijos para el servicio militar.",
+   "name": "Antonio Lorenzo"
+  },
+  "miglor": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hijo soltero de Antonio Lorenzo, vaquero de alzada de Saliencia. En 1765 lo querían incluir en el sorteo militar de Gozón.",
+   "name": "Miguel Lorenzo"
+  },
+  "thlor": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hijo soltero de Antonio Lorenzo, vaquero de alzada de Saliencia. En 1765 lo querían incluir en el sorteo militar de Gozón.",
+   "name": "Thorivio Lorenzo",
+   "spellings": [
+    "Torivio Lorenzo"
+   ]
+  },
+  "tlor70": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Nembro, en Gozón, muerto antes de julio de 1770. El cura de Nembro reclamó a sus hijos el pago de su funeral y el de su mujer.",
+   "name": "Torivio Lorenzo",
+   "spellings": [
+    "Thorivio Lorenzo"
+   ],
+   "not_to_confuse_with": "Torivio Lorenzo de La Cabrera (1706) y Torivio Lorenzo de Las Cabañas (1734). El estudio no aclara si son el mismo."
+  },
+  "cuervo": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Cura de Santa Eulalia de Nembro, en Gozón. En 1770 reclamó a los hijos de un vaquero los funerales de sus padres.",
+   "name": "Joseph Antonio Cuervo Arango"
+  },
+  "malor": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Las Cabañas, en Gozón. En 1774 el ayuntamiento anotó que había cercado dos días de bueyes de tierra común.",
+   "name": "Manuel Antonio Lorenzo"
+  },
+  "frlor": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Las Cabañas, en Gozón. Cercó un día de bueyes de tierra común, que en 1774 usaba Pedro Álvarez.",
+   "name": "Francisco Lorenzo"
+  },
+  "fsirgo": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Las Cabañas, en Gozón. En 1774 el ayuntamiento anotó que había cercado un día de bueyes de tierra común.",
+   "name": "Francisco Sirgo"
+  },
+  "slor74": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Las Cabañas, en Gozón. En 1774 el ayuntamiento anotó que había cercado dos días de bueyes de tierra común.",
+   "name": "Santiago Lorenzo",
+   "not_to_confuse_with": "El Santiago Lorenzo que se llevó la leva en 1762, de la misma braña. No sabemos si es el mismo."
+  },
+  "rosa": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Vaquera de alzada de Gozón. En 1785 iba a casarse con un hombre de Luanco, pero su padre y sus hermanos se opusieron.",
+   "name": "Rosa Alonso"
+  },
+  "thmenor": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada establecido en Gozón. El concejo no quiso reconocerlo como noble y su familia acudió a la Chancillería de Valladolid.",
+   "name": "Thorivio Lorenzo, menor",
+   "spellings": [
+    "Torivio Lorenzo"
+   ],
+   "not_to_confuse_with": "Otros Torivio Lorenzo de Gozón en el siglo XVIII. No sabemos si es el hijo de Antonio Lorenzo que aparece en 1765."
+  },
+  "josefa": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Vaquera de alzada de La Cabrera, viuda de Francisco Colado. En 1794 dio media finca a su hijo mayor, y en 1795 pidió que reconocieran a sus hijos como nobles.",
+   "name": "Josefa Riesgo",
+   "reason": "El estudio no dice que la viuda de 1794 y la de 1795 sean la misma. Coinciden el nombre, el estado y la tutela de un hijo menor."
+  },
+  "fcolado": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Marido de Josefa Riesgo, vaquera de alzada de Gozón. Había muerto antes de marzo de 1795.",
+   "name": "Francisco Colado"
+  },
+  "msirgo": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Nembro, en Gozón. En 1796 entró de aprendiz con un carpintero de barcos de Luanco por cuatro años.",
+   "name": "Manuel Sirgo"
+  },
+  "mgsirgo": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de Nembro, en Gozón. En 1796 pagó 240 reales para que su hijo aprendiera a construir barcos.",
+   "name": "Miguel Sirgo"
+  },
+  "piedra": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Maestro carpintero de barcos de Luanco. En 1796 tomó de aprendiz por cuatro años al hijo de un vaquero de alzada.",
+   "name": "Joseph Menéndez Piedra"
+  },
+  "villa": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Cura de Verdicio, en Gozón, hacia 1721. En los libros de bautismo apuntaba como baqueros a los niños de ciertas familias.",
+   "name": "Francisco Menéndez Villa"
+  }
+ },
+ "collectives": {
+  "cab": {
+   "description_es": "Vecinos de Las Cabañas, barrio de vaqueros de alzada en Verdicio y Nembro, en Gozón",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Las Cabañas (Gozón, Asturias)",
+   "level": "main",
+   "source": "eria",
+   "page": "pp. 8-13"
+  },
+  "cabrera": {
+   "description_es": "Vaqueros de alzada de la braña de La Cabrera, en Manzaneda y Vioño, en Gozón",
+   "type": "community",
+   "sex": "mixed",
+   "place": "La Cabrera (Gozón, Asturias)",
+   "level": "main",
+   "source": "eria",
+   "page": "pp. 13-15"
+  },
+  "invernan": {
+   "description_es": "Vaqueros que pasan el invierno en la parroquia de San Esteban de Vioño, en Gozón",
+   "type": "community",
+   "place": "Vioño (Gozón, Asturias)",
+   "date": "1765",
+   "level": "main",
+   "source": "eria",
+   "page": "p. 27"
+  },
+  "hijos70": {
+   "description_es": "Hijos y herederos de Torivio Lorenzo, vaquero de alzada de Nembro",
+   "type": "family",
+   "place": "Nembro (Gozón, Asturias)",
+   "date": "1770",
+   "level": "main",
+   "source": "eria",
+   "page": "p. 21"
+  },
+  "goz": {
+   "description_es": "Vaqueros de alzada que pasan el invierno en el concejo de Gozón y el verano en Somiedo",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Gozón (Asturias)",
+   "date": "1783",
+   "level": "main",
+   "source": "eria",
+   "page": "p. 21"
+  },
+  "seis": {
+   "description_es": "Seis jóvenes vaqueros de Las Cabañas y La Cabrera que se pelearon en 1791",
+   "type": "people_named_together",
+   "place": "Gozón (Asturias)",
+   "date": "1791",
+   "level": "main",
+   "source": "eria",
+   "page": "p. 29"
+  }
+ },
+ "events": {
+  "capilla": {
+   "title_es": "Quieren dejar a los vaqueros de Verdicio sin pagar la capilla para no enterrarlos en la iglesia",
+   "type": "LAWSUIT",
+   "date": "..1793-04-29",
+   "place": "Verdicio (Gozón, Asturias)",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "poder",
+   "page": "transcripción, párrafo 3",
+   "description_es": "Al rehacer la capilla mayor, los otros vecinos quisieron librar del pago a Pedro Álvarez y a los de su aldea. Suponían que no debían entrar en ella ni enterrarse sino en un sitio separado. Hubo pleito, y se falló que todos debían pagar como miembros de un mismo cuerpo. Lo cuenta Pedro Álvarez.",
+   "date_kind": "within",
+   "speaker": "self",
+   "speaker_id": "pedro",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "separate",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "entierro": {
+   "title_es": "Impiden enterrar a la mujer de un vaquero en la sepultura que señaló el cura",
+   "type": "VIOLENCE",
+   "date": "1793-04-29",
+   "place": "Verdicio (Gozón, Asturias)",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "poder",
+   "page": "transcripción, párrafos 4 a 7",
+   "description_es": "El cura mandó cavar junto al arco de la capilla mayor de Verdicio. José García lo prohibió y dijo que no se sabía de qué casta ni raza eran aquellos vecinos. El cura contestó que eran cristianos bautizados en la misma pila. García respondió que en Francia había visto a muchos así, que resultaban ser judíos. Por miedo a una pelea, la enterraron más abajo. Lo cuenta el viudo.",
+   "speaker": "self",
+   "speaker_id": "pedro",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "separate",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO",
+     "grounds": [
+      "descent"
+     ]
+    },
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "insult",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO",
+     "grounds": [
+      "descent",
+      "religion"
+     ]
+    }
+   ]
+  },
+  "poder93": {
+   "title_es": "Un vaquero da poder para denunciar a quienes impidieron el entierro de su mujer",
+   "type": "LAWSUIT",
+   "date": "1793-05-15",
+   "place": "Oviedo (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "poder",
+   "page": "transcripción, párrafos 1 a 12",
+   "description_es": "Pedro Álvarez Argüelles pide a la Audiencia prisión y embargo para los dos jóvenes y que pasen el cuerpo a la sepultura señalada. No acude a la justicia de Gozón porque está unida a los acusados y todos temen a uno de ellos. Dice que, si no se remedia, nadie querrá casarse con sus hijos.",
+   "places_affected": [
+    {
+     "place": "Verdicio (Gozón, Asturias)"
+    }
+   ]
+  },
+  "fallo93": {
+   "title_es": "Se falla que cualquier vecino de Verdicio puede enterrarse y sentarse donde quiera en la iglesia",
+   "type": "LAWSUIT",
+   "date": "1793-05-20",
+   "place": "Verdicio (Gozón, Asturias)",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 32, n. 82",
+   "description_es": "Llega cinco días después de la denuncia de Pedro Álvarez Argüelles. Nadie podrá estorbarlo con ningún pretexto. El estudio no dice qué juez lo dio, ni si trasladaron el cuerpo, ni si castigaron a los dos jóvenes.",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "noble73": {
+   "title_es": "Pedro Álvarez tiene que probar que es noble porque en Gozón dudan de su origen",
+   "type": "LAWSUIT",
+   "date": "1773-07-23..1775-04-26",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 30, n. 76",
+   "description_es": "Se había ido a vivir a Gozón, donde tenía bienes. Pidió a la Chancillería que reconociera su nobleza y empezó el 23 de julio de 1773. La nieve cerró el paso al escribano a finales de abril de 1774. La orden de la Chancillería es del 26 de abril de 1775. En 1793 decía tener la nobleza por sentencia.",
+   "places_affected": [
+    {
+     "place": "Gozón (Asturias)"
+    }
+   ],
+   "date_kind": "duration",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "mixed",
+     "mechanism": "demand_proof",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO",
+     "grounds": [
+      "birthplace"
+     ]
+    }
+   ]
+  },
+  "deuda16": {
+   "title_es": "Encarcelan a un vaquero por deudas y su suegro sale fiador",
+   "type": "PROSECUTION",
+   "date": "1716",
+   "place": "Luanco (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 26, n. 56",
+   "description_es": "Francisco Riesgo está en la cárcel pública de Luanco. Su suegro, Domingo Lorenzo, se obliga con él a pagar cuando acaben los plazos del viaje a Castilla. El estudio explica que los arrieros compraban el pescado al fiado y pedían dinero para llevarlo a vender.",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "multa17": {
+   "title_es": "El señor de La Cabrera multa a los vaqueros que riñen",
+   "type": "RULE",
+   "date": "1717-10-19",
+   "place": "La Cabrera (Gozón, Asturias)",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 29, n. 71",
+   "description_es": "Cuando los vaqueros de la braña se denunciaban por riñas, el señor de Manzaneda añadía a la pena del juez una multa para las luces de la iglesia. La segunda vez era el doble. El estudio no copia el documento.",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "rentas20": {
+   "title_es": "Las rentas de los vaqueros pagan un préstamo de la casa de Manzaneda",
+   "type": "EVERYDAY",
+   "date": "1720-05-09",
+   "place": "Gozón (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 13, n. 20",
+   "description_es": "Leonor Valdés Coalla pide 2.200 reales a Alejandro Brache para un funeral, los estudios de sus nietos y otras deudas. A cambio le traspasa 350 reales de lo que pagan los vaqueros de La Cabrera.",
+   "places_affected": [
+    {
+     "place": "La Cabrera (Gozón, Asturias)"
+    }
+   ]
+  },
+  "desertor26": {
+   "title_es": "Encarcelan a un vaquero como desertor por noticias vagas",
+   "type": "PROSECUTION",
+   "date": "1726-10-30",
+   "place": "Luanco (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 28, n. 68",
+   "description_es": "Una orden real mandaba buscar desertores. El juez encierra a Francisco Riesgo porque ha oído que fue soldado. Él contesta que ni sirvió al rey ni desertó, y que solo trabajó donde le pareció. Benito Antonio de la Riva, de la casa de Manzaneda, sale fiador. No sabemos cómo acabó.",
+   "offences": [
+    "desertion"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "comuna34": {
+   "title_es": "Doce vaqueros de Las Cabañas cuidan a medias el ganado de un regidor de Avilés",
+   "type": "EVERYDAY",
+   "date": "1734",
+   "place": "Las Cabañas (Gozón, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "pp. 8-9, n. 4",
+   "description_es": "Pedro Antonio García del Ferrero les tiene cedidos animales en comuña, es decir, a medias. El estudio cuenta 47 vacas y terneros, cinco caballos y cinco bueyes de trabajo. Algunos de estos vaqueros vivían en chozas cubiertas de tojo y brezo."
+  },
+  "foro37": {
+   "title_es": "Una pareja de vaqueros recibe de por vida su finca y debe un viaje a por vino",
+   "type": "EVERYDAY",
+   "date": "1737",
+   "place": "La Cabrera (Gozón, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 14, n. 23",
+   "description_es": "Francisco Antonio de la Riva se la da a Fernando Lorenzo y Manuela Calvo. Cada año pagan 66 reales, manteca y vino, y ponen un animal de carga para un viaje a Cangas de Tineo. Pueden cortar leña y madera para la casa."
+  },
+  "cariello39": {
+   "title_es": "Un arriero vaquero compra la finca de Cariello a dos nobles",
+   "type": "EVERYDAY",
+   "date": "1739-01-24",
+   "place": "Vioño (Gozón, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "pp. 15-16, n. 29",
+   "description_es": "Domingo Lorenzo paga 3.300 reales y dos bueyes a Pedro González Pola y a Pedro Antonio García Pumarino. Otra página del estudio dice 3.564 reales. En 1765 los bienes de la finca valían 15.325 reales."
+  },
+  "posadorio52": {
+   "title_es": "Un vaquero compra una finca, y el vendedor y el cura le piden más",
+   "type": "EVERYDAY",
+   "date": "1752-01-17",
+   "place": "Cardo (Gozón, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 16, n. 35",
+   "description_es": "Francisco García da 24 ducados a Rodrigo Muñiz Carreño por el uso de la finca de Posadorio. El vendedor reclama después el precio justo y recibe otros 12. El cura, dueño de la tierra, dice que podía comprarla antes que él, y se conforma con más manteca."
+  },
+  "albergues80": {
+   "title_es": "Un cura deja mandado levantar casas para vaqueros en un monte",
+   "type": "RELIEF",
+   "date": "1780",
+   "place": "Cardo (Gozón, Asturias)",
+   "place_role": "took_effect",
+   "reality": "ordered",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 16, n. 36",
+   "description_es": "Lo pide en su testamento Domingo Antonio González de la Vega Velasco, cura de Cardo. El monte, La Carcavada, tenía 30 días de bueyes. No sabemos si las casas se hicieron. El estudio señala que allí queda el nombre de Brañanueva.",
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "leva62": {
+   "title_es": "La leva solo se lleva a dos mozos de la braña de Las Cabañas",
+   "type": "MEASURE",
+   "date": "1762-05-02",
+   "place": "Gozón (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "pp. 28-29, n. 69",
+   "description_es": "Una orden real llama a los solteros de 16 a 40 años. Las autoridades contestan que en Gozón todos son nobles, salvo los que se diga. Los dos que se llevan son vaqueros: Santiago Lorenzo y Baltasar Fernández Maurín, hijo de una viuda. El estudio lo da como ejemplo de trato arbitrario.",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "milicia65": {
+   "title_es": "Un vaquero noble reclama para que no sorteen a sus hijos para la milicia",
+   "type": "OWN_ACTION",
+   "date": "1765-06-29",
+   "place": "Gozón (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 29, n. 73",
+   "description_es": "Los nobles no entraban en el sorteo. Antonio Lorenzo tiene que recurrir para que respeten a sus hijos solteros, Miguel y Thorivio. No sabemos qué le contestaron.",
+   "response": "no_known_answer",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "demand_proof",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "alcabala65": {
+   "title_es": "Vecinos de Vioño se quejan de que los vaqueros no pagan su impuesto",
+   "type": "OWN_ACTION",
+   "date": "1765",
+   "place": "Vioño (Gozón, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 27, n. 65",
+   "description_es": "Se trata de la alcabala, el impuesto sobre lo que se vende. Dicen que desde hace tres años no se declara lo que deben los vaqueros que pasan allí el invierno.",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "funeral70": {
+   "title_es": "El cura de Nembro reclama los funerales de dos vaqueros que decían ser de otra parroquia",
+   "type": "LAWSUIT",
+   "date": "1770-07-20",
+   "place": "Nembro (Gozón, Asturias)",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "pp. 21 y 28, n. 48 y 67",
+   "description_es": "Los hijos de Torivio Lorenzo decían que sus padres eran vecinos de Éndriga, en la montaña. El cura responde que solo se llamaban vecinos de allí para usar los pastos, que en verano subía una sola persona con el ganado, y que la familia nunca se marchaba de Nembro. No sabemos cómo acabó.",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO",
+     "grounds": [
+      "residence"
+     ]
+    }
+   ]
+  },
+  "cierros74": {
+   "title_es": "El ayuntamiento anota las tierras comunes que han cercado cuatro vaqueros",
+   "type": "MEASURE",
+   "date": "1774-05-24",
+   "place": "Las Cabañas (Gozón, Asturias)",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 28, n. 66",
+   "description_es": "Es la respuesta de Gozón a una orden real de 1770. Llama intrusión a lo que habían cercado y cultivado catorce o quince años antes. El resto del terreno seguía abierto para el ganado de todos. Los días de bueyes son una medida de tierra.",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "register",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "partir77": {
+   "title_es": "Prohíben a tres familias de Las Cabañas partir la finca con los hijos que se casan",
+   "type": "RULE",
+   "date": "1777-04-18",
+   "place": "Las Cabañas (Gozón, Asturias)",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 11, n. 15",
+   "description_es": "El administrador del conde de Peñalva lo advierte al renovar los arriendos. Dice que haberlo tolerado ha traído muchas consecuencias. El estudio no nombra a los tres.",
+   "impacts": [
+    {
+     "domain": "family",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "suben83": {
+   "title_es": "El ayuntamiento de Gozón dice que solo los vaqueros de alzada suben el ganado al puerto",
+   "type": "EVERYDAY",
+   "date": "1783-08-31",
+   "place": "Gozón (Asturias)",
+   "place_role": "lived_there",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 21, n. 47",
+   "description_es": "Contesta así a unas preguntas para nuevas ordenanzas. Los pocos vaqueros de alzada llevan el ganado a la montaña los cuatro meses de verano y luego vuelven. Los demás vecinos no salen."
+  },
+  "boda85": {
+   "title_es": "La familia de una vaquera impide su boda con un hombre de Luanco",
+   "type": "EVERYDAY",
+   "date": "1785",
+   "place": "Luanco (Asturias)",
+   "place_role": "unknown",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 30, n. 79",
+   "description_es": "Rosa Alonso ya estaba prometida y el cura había anunciado la boda tres veces. Se opusieron su padre y sus hermanos. No se conocen las causas, y el novio no tiene nombre en el estudio."
+  },
+  "rina91": {
+   "title_es": "Seis jóvenes de las dos brañas van presos por una pelea tras un juego",
+   "type": "PROSECUTION",
+   "date": "1791-03-16",
+   "place": "Gozón (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 29, n. 72",
+   "description_es": "Salieron a jugar a la avellana y al pan y acabaron a palos. A cada uno le pusieron cuatro días de cárcel y seis ducados. En 1776 se habían prohibido los juegos de azar. El estudio no da sus nombres."
+  },
+  "hidalgos94": {
+   "title_es": "Los hijos de Torivio Lorenzo piden que Gozón respete su nobleza",
+   "type": "LAWSUIT",
+   "date": "1794-06-18",
+   "place": "Gozón (Asturias)",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 29, n. 74",
+   "description_es": "Gozón no quería reconocer como noble a Thorivio Lorenzo el menor, que se había ido a vivir allí. La familia acudió a la Chancillería de Valladolid y ganó una sentencia. En 1794 los hijos piden que se cumpla.",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "josefa95": {
+   "title_es": "Una viuda pide que sus hijos figuren como nobles y no como pecheros",
+   "type": "OWN_ACTION",
+   "date": "1795-03-06",
+   "place": "Gozón (Asturias)",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "p. 30, n. 77",
+   "description_es": "Los pecheros eran los que pagaban impuestos por no ser nobles. Josefa Riesgo alega que en las listas anteriores aparecían como forasteros, y que solo desde el año anterior los ponían como pecheros. No sabemos qué le contestaron.",
+   "response": "no_known_answer",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "demand_proof",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "aprendiz96": {
+   "title_es": "El hijo de un vaquero entra de aprendiz con un carpintero de barcos",
+   "type": "EVERYDAY",
+   "date": "1796-05-01",
+   "place": "Luanco (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "eria",
+   "page": "pp. 30-31, n. 81",
+   "description_es": "Manuel Sirgo aprenderá cuatro años con Joseph Menéndez Piedra. Su padre paga 240 reales en dos veces. El estudio señala que el oficio libraba de las levas."
+  },
+  "libros21": {
+   "title_es": "Un cura apunta como «baquero» a los niños de ciertas familias al bautizarlos",
+   "type": "MEASURE",
+   "date": "1721",
+   "place": "Verdicio (Gozón, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "blog",
+   "page": "web, sobre los libros parroquiales",
+   "description_es": "Francisco Menéndez Villa lo escribe en los libros más antiguos que se conservan de Verdicio. Las familias se llaman Alba, Álvarez, Blanco, Carril, Calvo, Cano, Cazán, Feito, Rodríguez y Sirgo, entre otras. Lo cuenta el autor de la página; no hemos visto los libros.",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "register",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "puerta20": {
+   "title_es": "Los vecinos de Las Cabañas entran por otra puerta de la iglesia y se sientan al fondo",
+   "type": "EVERYDAY",
+   "date": "1901..1936",
+   "place": "Verdicio (Gozón, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "blog",
+   "page": "web, recuerdos de vecinos",
+   "description_es": "Entraban por la puerta norte y se quedaban detrás de un arco o una viga. Si la pasaban, los pinchaban con agujas y alfileres. Tampoco podían llevar el estandarte de la Virgen del Rosario. Son recuerdos de vecinos, que no coinciden sobre el arco o la viga. Duró hasta antes de la Guerra Civil.",
+   "date_kind": "within",
+   "speaker": "not_recorded",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "separate",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "insulto80": {
+   "title_es": "Tras unas averías del agua vuelven a llamar «vaqueros» con desprecio a los de Las Cabañas",
+   "type": "EVERYDAY",
+   "date": "1986..1989",
+   "place": "Verdicio (Gozón, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "blog",
+   "page": "web, recuerdos de vecinos",
+   "description_es": "Lo vivió de niño el historiador Julio César Zapico, de familia de Verdicio. Nadie sabía explicar de dónde venía la palabra. Los mayores recordaron entonces cómo se los trataba antes.",
+   "date_kind": "within",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "insult",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "pedro",
+   "predicate": "takes_part_in",
+   "source": "poder",
+   "page": "transcripción, párrafo 3",
+   "object": "capilla",
+   "value": "affected",
+   "speaker": "self"
+  },
+  {
+   "subject": "cab",
+   "predicate": "takes_part_in",
+   "source": "poder",
+   "page": "transcripción, párrafo 3",
+   "object": "capilla",
+   "value": "affected",
+   "speaker": "self",
+   "speaker_id": "pedro",
+   "quote": "quisieron eximir al otorgante, y más vecinos de su aldea, del repartimiento que se debió hacer para su costo, suponiendo que no debían tener entrada en ella, ni poder sepultarse, sino en un sitio separado de la iglesia"
+  },
+  {
+   "subject": "pedro",
+   "predicate": "takes_part_in",
+   "source": "poder",
+   "page": "transcripción, párrafos 4 a 7",
+   "object": "entierro",
+   "value": "victim",
+   "speaker": "self",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "exclusion",
+     "our_words": "impiden el entierro de su mujer"
+    },
+    {
+     "code": "insult",
+     "our_words": "dudan de su casta y lo comparan con judíos"
+    },
+    {
+     "code": "threat",
+     "our_words": "amenazas y un palo"
+    }
+   ],
+   "quote": "que no se sabía de qué casta ni raza eran el otorgante y sus vecinos"
+  },
+  {
+   "subject": "mujer",
+   "predicate": "takes_part_in",
+   "source": "poder",
+   "page": "transcripción, párrafos 4 a 7",
+   "object": "entierro",
+   "value": "victim",
+   "speaker": "family",
+   "speaker_id": "pedro",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "exclusion",
+     "our_words": "no la dejan enterrar en la sepultura señalada"
+    }
+   ],
+   "quote": "cedieron a la fuerza, mandando romper la sepultura un trozo más abajo de la que estaba señalado"
+  },
+  {
+   "subject": "garcia",
+   "predicate": "takes_part_in",
+   "source": "poder",
+   "page": "transcripción, párrafos 4 a 7",
+   "object": "entierro",
+   "value": "author",
+   "speaker": "complainant",
+   "speaker_id": "pedro",
+   "modality": "alleged",
+   "quote": "contestó, diciendo, no lo permitía de ningún modo o habría una ruina, de modo que en tres años no se celebrase en aquella iglesia"
+  },
+  {
+   "subject": "martinez",
+   "predicate": "takes_part_in",
+   "source": "poder",
+   "page": "transcripción, párrafos 4 a 7",
+   "object": "entierro",
+   "value": "author",
+   "speaker": "complainant",
+   "speaker_id": "pedro",
+   "modality": "alleged",
+   "quote": "Manuel Martínez, de la misma vecindad, con el propio empeño, jurando y blasfemando con un palo en la mano"
+  },
+  {
+   "subject": "cura93",
+   "predicate": "takes_part_in",
+   "source": "poder",
+   "page": "transcripción, párrafos 4 a 7",
+   "object": "entierro",
+   "value": "protector",
+   "speaker": "complainant",
+   "speaker_id": "pedro",
+   "quote": "mirando que eran cristianos bautizados en la propia pila como él y recibía los mismos Santos Sacramentos"
+  },
+  {
+   "subject": "pedro",
+   "predicate": "takes_part_in",
+   "source": "poder",
+   "page": "transcripción, párrafos 1 a 12",
+   "object": "poder93",
+   "value": "complainant"
+  },
+  {
+   "subject": "garcia",
+   "predicate": "takes_part_in",
+   "source": "poder",
+   "page": "transcripción, párrafos 1 a 12",
+   "object": "poder93",
+   "value": "accused",
+   "speaker": "complainant",
+   "speaker_id": "pedro",
+   "modality": "alleged"
+  },
+  {
+   "subject": "martinez",
+   "predicate": "takes_part_in",
+   "source": "poder",
+   "page": "transcripción, párrafos 1 a 12",
+   "object": "poder93",
+   "value": "accused",
+   "speaker": "complainant",
+   "speaker_id": "pedro",
+   "modality": "alleged"
+  },
+  {
+   "subject": "pintado",
+   "predicate": "takes_part_in",
+   "source": "poder",
+   "page": "transcripción, párrafos 1 a 12",
+   "object": "poder93",
+   "value": "mentioned"
+  },
+  {
+   "subject": "pedro",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 32, n. 82",
+   "object": "fallo93",
+   "value": "beneficiary",
+   "modality": "deduced",
+   "note": "El fallo habla de cualquier vecino. El estudio lo une al entierro de la mujer de Pedro Álvarez.",
+   "quote": "que cualquiera vecino de dicha parroquia se pueda enterrar en cualesquiera sitio de la expresada iglesia sin que se les pueda estorbar con pretexto alguno y lo mismo se ha de observar en los asientos"
+  },
+  {
+   "subject": "cab",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 32, n. 82",
+   "object": "fallo93",
+   "value": "beneficiary",
+   "modality": "deduced",
+   "note": "El fallo habla de cualquier vecino. El estudio lo une al entierro de la mujer de Pedro Álvarez.",
+   "quote": "que cualquiera vecino de dicha parroquia se pueda enterrar en cualesquiera sitio de la expresada iglesia sin que se les pueda estorbar con pretexto alguno y lo mismo se ha de observar en los asientos"
+  },
+  {
+   "subject": "garcia",
+   "predicate": "testimony",
+   "source": "poder",
+   "page": "transcripción, párrafo 6",
+   "value": "Compara a los vaqueros con gente que vio en Francia y que resultaban ser judíos",
+   "quote": "que también estuviera en Francia y había visto muchos a este modo, que resultaban ser judíos",
+   "date": "1793-04-29",
+   "speaker": "complainant",
+   "speaker_id": "pedro",
+   "modality": "alleged",
+   "object": "entierro"
+  },
+  {
+   "subject": "garcia",
+   "predicate": "was_in",
+   "source": "poder",
+   "page": "transcripción, párrafo 6",
+   "value": "Francia",
+   "presence": "present",
+   "date": "..1793-04-29",
+   "speaker": "complainant",
+   "speaker_id": "pedro",
+   "modality": "alleged",
+   "quote": "que también estuviera en Francia"
+  },
+  {
+   "subject": "pedro",
+   "predicate": "group",
+   "source": "poder",
+   "page": "transcripción, párrafo 2",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "reports",
+   "date": "1793-05-15",
+   "speaker": "self",
+   "speaker_id": "pedro",
+   "grounds": [
+    "way_of_life"
+   ],
+   "quote": "sin otro motivo que el de acostumbrar sus vecinos llevar los ganados a pastar a los puertos de Somiedo de este Principado, tuvo la desgracia de incurrir en un sumo desprecio de los demás confeligreses, que los distinguen con el renombre de “vaqueros”, y otros apodos arbitrarios, que allí se conceptúan injuriosos"
+  },
+  {
+   "subject": "cab",
+   "predicate": "group",
+   "source": "poder",
+   "page": "transcripción, párrafo 2",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "reports",
+   "date": "1793-05-15",
+   "speaker": "self",
+   "speaker_id": "pedro",
+   "grounds": [
+    "way_of_life"
+   ],
+   "quote": "sin otro motivo que el de acostumbrar sus vecinos llevar los ganados a pastar a los puertos de Somiedo de este Principado, tuvo la desgracia de incurrir en un sumo desprecio de los demás confeligreses, que los distinguen con el renombre de “vaqueros”, y otros apodos arbitrarios, que allí se conceptúan injuriosos"
+  },
+  {
+   "subject": "cab",
+   "predicate": "custom",
+   "source": "poder",
+   "page": "transcripción, párrafo 2",
+   "value": "Llevan los ganados a pastar a los puertos de Somiedo",
+   "date": "1793-05-15",
+   "speaker": "self",
+   "speaker_id": "pedro",
+   "quote": "acostumbrar sus vecinos llevar los ganados a pastar a los puertos de Somiedo"
+  },
+  {
+   "subject": "cab",
+   "predicate": "testimony",
+   "source": "poder",
+   "page": "transcripción, párrafo 8",
+   "value": "Pedro Álvarez teme que nadie quiera casarse con ellos mientras se les niegue la sepultura",
+   "date": "1793-05-15",
+   "speaker": "self",
+   "speaker_id": "pedro",
+   "object": "poder93",
+   "quote": "Ya se ven que en adelante nadie querrá enlazarse con unas gentes vilipendiadas públicamente en materia de honor y religión"
+  },
+  {
+   "subject": "pedro",
+   "predicate": "testimony",
+   "source": "poder",
+   "page": "transcripción, párrafo 9",
+   "value": "Defiende que los vasallos de un mismo rey, bajo una misma ley, deben ser iguales",
+   "date": "1793-05-15",
+   "speaker": "self",
+   "object": "poder93",
+   "quote": "Si la justicia y la equidad política persuaden la igualdad entre los vasallos de un mismo príncipe, gobernados por una misma ley, cuánto más igual deberá ser el otorgante a los demás vecinos"
+  },
+  {
+   "subject": "pedro",
+   "predicate": "signature",
+   "source": "poder",
+   "page": "transcripción, párrafo 12",
+   "value": "No firma porque dice que no sabe",
+   "codes": [
+    {
+     "code": "literacy.cannot_write",
+     "words": "No lo firmó, que dijo no saber"
+    }
+   ],
+   "date": "1793-05-15",
+   "quote": "No lo firmó, que dijo no saber",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "pedro",
+   "predicate": "vecino_of",
+   "source": "poder",
+   "page": "transcripción, párrafo 1",
+   "value": "Verdicio (Gozón, Asturias)",
+   "date": "1793-05-15",
+   "quote": "vecino de la parroquia de Berdicio, concejo de Gozón"
+  },
+  {
+   "subject": "pedro",
+   "predicate": "spouse_of",
+   "source": "poder",
+   "page": "transcripción, párrafo 4",
+   "object": "mujer",
+   "date": "..1793-04-29"
+  },
+  {
+   "subject": "mujer",
+   "predicate": "burial",
+   "source": "poder",
+   "page": "transcripción, párrafo 7",
+   "value": "Verdicio (Gozón, Asturias)",
+   "date": "1793-04-29",
+   "speaker": "family",
+   "speaker_id": "pedro"
+  },
+  {
+   "subject": "mujer",
+   "predicate": "death",
+   "source": "poder",
+   "page": "transcripción, párrafo 4",
+   "date": "..1793-04-29",
+   "speaker": "family",
+   "speaker_id": "pedro"
+  },
+  {
+   "subject": "mujer",
+   "predicate": "resides_in",
+   "source": "poder",
+   "page": "transcripción, párrafo 4",
+   "value": "Verdicio (Gozón, Asturias)",
+   "date": "..1793-04-29",
+   "modality": "deduced",
+   "note": "El documento la pone solo como mujer de un vecino de Verdicio."
+  },
+  {
+   "subject": "garcia",
+   "predicate": "resides_in",
+   "source": "poder",
+   "page": "transcripción, párrafo 5 y 6",
+   "value": "Verdicio (Gozón, Asturias)",
+   "date": "1793-04-29",
+   "speaker": "complainant",
+   "speaker_id": "pedro",
+   "modality": "deduced"
+  },
+  {
+   "subject": "martinez",
+   "predicate": "resides_in",
+   "source": "poder",
+   "page": "transcripción, párrafo 5 y 6",
+   "value": "Verdicio (Gozón, Asturias)",
+   "date": "1793-04-29",
+   "speaker": "complainant",
+   "speaker_id": "pedro"
+  },
+  {
+   "subject": "cura93",
+   "predicate": "resides_in",
+   "source": "poder",
+   "page": "transcripción, párrafo 5 y 6",
+   "value": "Verdicio (Gozón, Asturias)",
+   "date": "1793-04-29",
+   "speaker": "complainant",
+   "speaker_id": "pedro",
+   "modality": "deduced"
+  },
+  {
+   "subject": "cura93",
+   "predicate": "occupation",
+   "source": "poder",
+   "page": "transcripción, párrafo 4",
+   "value": "Párroco de Verdicio",
+   "term": "párroco",
+   "date": "1793-04-29"
+  },
+  {
+   "subject": "pintado",
+   "predicate": "occupation",
+   "source": "poder",
+   "page": "transcripción, párrafo 11",
+   "value": "Procurador de la Audiencia de Oviedo",
+   "term": "procurador de número de la Real Audiencia",
+   "date": "1793-05-15"
+  },
+  {
+   "subject": "pintado",
+   "predicate": "resides_in",
+   "source": "poder",
+   "page": "transcripción, párrafo 11",
+   "value": "Oviedo (Asturias)",
+   "date": "1793-05-15",
+   "modality": "deduced"
+  },
+  {
+   "subject": "entierro",
+   "predicate": "follows",
+   "source": "poder",
+   "page": "transcripción, párrafo 4",
+   "object": "capilla"
+  },
+  {
+   "subject": "poder93",
+   "predicate": "follows",
+   "source": "poder",
+   "page": "transcripción, párrafo 4",
+   "object": "entierro"
+  },
+  {
+   "subject": "fallo93",
+   "predicate": "follows",
+   "source": "eria",
+   "page": "p. 32",
+   "object": "poder93",
+   "modality": "deduced"
+  },
+  {
+   "subject": "pedro",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 30, n. 76",
+   "object": "noble73",
+   "value": "claimant",
+   "quote": "con el motivo de haberse pasado a residir al concejo de Gozón en donde tiene bienes raíces y se duda de su calidad y origen"
+  },
+  {
+   "subject": "noble73",
+   "predicate": "occurred_on",
+   "source": "hid",
+   "page": "entrada del catálogo",
+   "date": "1773-07-23..1775-04-26",
+   "date_kind": "duration",
+   "quote": "Inicia juicio el 23 de julio de 1773; Real Provisión de 26 de abril de 1775",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "pedro",
+   "predicate": "birth",
+   "source": "hid",
+   "page": "entrada del catálogo",
+   "date": "1727-10-22",
+   "place_words": "Lezcana",
+   "speaker": "cataloguer",
+   "quote": "Nació en Lezcana, 22 de octubre de 1727",
+   "note": "Lezcana está sin identificar. El índice del catálogo la lee como Lazkao, en Gipuzkoa, sin que nada en la entrada lo apoye."
+  },
+  {
+   "subject": "miguel",
+   "predicate": "father_of",
+   "source": "hid",
+   "page": "entrada del catálogo",
+   "object": "pedro",
+   "tie_kind": "birth",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "antonia",
+   "predicate": "mother_of",
+   "source": "hid",
+   "page": "entrada del catálogo",
+   "object": "pedro",
+   "tie_kind": "birth",
+   "speaker": "cataloguer",
+   "modality": "deduced"
+  },
+  {
+   "subject": "abuelo",
+   "predicate": "father_of",
+   "source": "hid",
+   "page": "entrada del catálogo",
+   "object": "miguel",
+   "tie_kind": "birth",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "miguel",
+   "predicate": "marriage",
+   "source": "hid",
+   "page": "entrada del catálogo",
+   "object": "antonia",
+   "date": "1711-10-13",
+   "place": "Éndriga (Somiedo, Asturias)",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "miguel",
+   "predicate": "birth",
+   "source": "hid",
+   "page": "entrada del catálogo",
+   "date": "1688-01-14",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "abuelo",
+   "predicate": "vecino_of",
+   "source": "hid",
+   "page": "entrada del catálogo",
+   "value": "Torrestío (León)",
+   "date": "1674",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "pedro",
+   "predicate": "vecino_of",
+   "source": "hid",
+   "page": "entrada del catálogo",
+   "value": "Saliencia (Asturias)",
+   "date": "1773",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "pedro",
+   "predicate": "resides_in",
+   "source": "hid",
+   "page": "entrada del catálogo",
+   "value": "Gozón (Asturias)",
+   "date": "1773",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "miguel",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 30, n. 76",
+   "value": "Saliencia (Asturias)",
+   "date": "1711..",
+   "speaker": "family",
+   "speaker_id": "pedro"
+  },
+  {
+   "subject": "pedro",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "pp. 9-10",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1777",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "pedro",
+   "predicate": "condition",
+   "source": "eria",
+   "page": "p. 10, n. 9",
+   "value": "Arrienda casa y tierras al conde de Peñalva",
+   "codes": [
+    {
+     "code": "housing.rented"
+    }
+   ],
+   "date": "1777-05-18",
+   "money": [
+    {
+     "kind": "rent",
+     "amount": "110 real",
+     "system": "CAS.VELLON",
+     "direction": "out",
+     "per": "year"
+    }
+   ]
+  },
+  {
+   "subject": "pedro",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 20",
+   "value": "Compra el prado de La Pumariega, en Nembro",
+   "date": "1798",
+   "money": [
+    {
+     "kind": "price",
+     "amount": "18000 real",
+     "system": "CAS",
+     "system_inferred": true,
+     "direction": "out",
+     "asset": "land"
+    }
+   ]
+  },
+  {
+   "subject": "friesgo",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 28",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1726-10-30",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "dlor",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 15-16",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1739-01-24",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "friesgo",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 26, n. 56",
+   "object": "deuda16",
+   "value": "accused",
+   "outcomes": [
+    {
+     "code": "bailed"
+    }
+   ],
+   "quote": "los dos, de mancomunidad, a que, corridos los términos de la vía de Castilla, pagarán la cantidad"
+  },
+  {
+   "subject": "dlor",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 26, n. 56",
+   "object": "deuda16",
+   "value": "protector"
+  },
+  {
+   "subject": "dlor",
+   "predicate": "relative_of",
+   "source": "eria",
+   "page": "p. 26",
+   "object": "friesgo",
+   "value": "suegro",
+   "date": "1716"
+  },
+  {
+   "subject": "cabrera",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 29, n. 71",
+   "object": "multa17",
+   "value": "affected"
+  },
+  {
+   "subject": "leonor",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 13, n. 20",
+   "object": "rentas20",
+   "value": "signatory"
+  },
+  {
+   "subject": "brache",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 13, n. 20",
+   "object": "rentas20",
+   "value": "signatory"
+  },
+  {
+   "subject": "cabrera",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 13, n. 20",
+   "object": "rentas20",
+   "value": "affected"
+  },
+  {
+   "subject": "brache",
+   "predicate": "vecino_of",
+   "source": "eria",
+   "page": "p. 13",
+   "value": "Luanco (Asturias)",
+   "date": "1720-05-09"
+  },
+  {
+   "subject": "leonor",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 13, n. 20",
+   "value": "Préstamo de Alejandro Brache",
+   "date": "1720-05-09",
+   "money": [
+    {
+     "kind": "loan",
+     "amount": "2200 real",
+     "system": "CAS.VELLON",
+     "direction": "in",
+     "counterpart": "brache"
+    }
+   ]
+  },
+  {
+   "subject": "cabrera",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 13, n. 20",
+   "value": "Parte de sus rentas pasa al prestamista de la casa de Manzaneda",
+   "date": "1720-05-09",
+   "money": [
+    {
+     "kind": "rent",
+     "amount": "350 real",
+     "system": "CAS.VELLON",
+     "direction": "out",
+     "counterpart": "brache",
+     "part": true
+    }
+   ]
+  },
+  {
+   "subject": "friesgo",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 28, n. 68",
+   "object": "desertor26",
+   "value": "accused",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "desertion",
+     "our_words": "haber sido soldado y desertar"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "bailed"
+    }
+   ],
+   "quote": "por noticias vagas que tuvo de haber sido soldado veterano"
+  },
+  {
+   "subject": "friesgo",
+   "predicate": "testimony",
+   "source": "eria",
+   "page": "p. 28, n. 68",
+   "object": "desertor26",
+   "value": "Niega haber servido al rey y haber desertado",
+   "date": "1726-10-30",
+   "speaker": "self",
+   "quote": "no haber servido por este pretexto a S. M. ni desertado plaza de soldado forzoso"
+  },
+  {
+   "subject": "benito",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 28, n. 68",
+   "object": "desertor26",
+   "value": "protector"
+  },
+  {
+   "subject": "ferrero",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 8-9, n. 4",
+   "object": "comuna34",
+   "value": "signatory"
+  },
+  {
+   "subject": "ferrero",
+   "predicate": "vecino_of",
+   "source": "eria",
+   "page": "p. 9, n. 4",
+   "value": "Avilés (Asturias)",
+   "date": "1734"
+  },
+  {
+   "subject": "ferrero",
+   "predicate": "native_of",
+   "source": "eria",
+   "page": "p. 9, n. 4",
+   "value": "Gozón (Asturias)"
+  },
+  {
+   "subject": "jnieto",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1734",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "jnieto",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 8-9, n. 4",
+   "object": "comuna34",
+   "value": "signatory"
+  },
+  {
+   "subject": "jnieto",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1734",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "jnieto",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 9, n. 4",
+   "value": "Lleva a medias, de Pedro Antonio García del Ferrero, una vaca y dos terneros",
+   "date": "1734"
+  },
+  {
+   "subject": "bnieto",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1734",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "bnieto",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 8-9, n. 4",
+   "object": "comuna34",
+   "value": "signatory"
+  },
+  {
+   "subject": "bnieto",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1734",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "bnieto",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 9, n. 4",
+   "value": "Lleva a medias, de Pedro Antonio García del Ferrero, una vaca y un ternero",
+   "date": "1734"
+  },
+  {
+   "subject": "malv",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1734",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "malv",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 8-9, n. 4",
+   "object": "comuna34",
+   "value": "signatory"
+  },
+  {
+   "subject": "malv",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1734",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "malv",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 9, n. 4",
+   "value": "Lleva a medias, de Pedro Antonio García del Ferrero, cinco vacas, una novilla y una ternera",
+   "date": "1734"
+  },
+  {
+   "subject": "mnieto",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1734",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "mnieto",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 8-9, n. 4",
+   "object": "comuna34",
+   "value": "signatory"
+  },
+  {
+   "subject": "mnieto",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1734",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mnieto",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 9, n. 4",
+   "value": "Lleva a medias, de Pedro Antonio García del Ferrero, cinco vacas y dos terneros",
+   "date": "1734"
+  },
+  {
+   "subject": "cazan",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1734",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "cazan",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 8-9, n. 4",
+   "object": "comuna34",
+   "value": "signatory"
+  },
+  {
+   "subject": "cazan",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1734",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "cazan",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 9, n. 4",
+   "value": "Lleva a medias, de Pedro Antonio García del Ferrero, un buey, cinco vacas, tres terneros, una yegua y un potro",
+   "date": "1734"
+  },
+  {
+   "subject": "tlor34",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1734",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "tlor34",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 8-9, n. 4",
+   "object": "comuna34",
+   "value": "signatory"
+  },
+  {
+   "subject": "tlor34",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1734",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "tlor34",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 9, n. 4",
+   "value": "Lleva a medias, de Pedro Antonio García del Ferrero, tres vacas y cinco terneros",
+   "date": "1734"
+  },
+  {
+   "subject": "plop",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1734",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "plop",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 8-9, n. 4",
+   "object": "comuna34",
+   "value": "signatory"
+  },
+  {
+   "subject": "plop",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1734",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "plop",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 9, n. 4",
+   "value": "Lleva a medias, de Pedro Antonio García del Ferrero, dos vacas y dos terneros",
+   "date": "1734"
+  },
+  {
+   "subject": "jlop",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1734",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "jlop",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 8-9, n. 4",
+   "object": "comuna34",
+   "value": "signatory"
+  },
+  {
+   "subject": "jlop",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1734",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "jlop",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 9, n. 4",
+   "value": "Lleva a medias, de Pedro Antonio García del Ferrero, cuatro vacas y dos terneros",
+   "date": "1734"
+  },
+  {
+   "subject": "mlop",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1734",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "mlop",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 8-9, n. 4",
+   "object": "comuna34",
+   "value": "signatory"
+  },
+  {
+   "subject": "mlop",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1734",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mlop",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 9, n. 4",
+   "value": "Lleva a medias, de Pedro Antonio García del Ferrero, dos bueyes, una vaca y un ternero",
+   "date": "1734"
+  },
+  {
+   "subject": "blas",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1734",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "blas",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 8-9, n. 4",
+   "object": "comuna34",
+   "value": "signatory"
+  },
+  {
+   "subject": "blas",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1734",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "blas",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 9, n. 4",
+   "value": "Lleva a medias, de Pedro Antonio García del Ferrero, seis vacas y once terneros",
+   "date": "1734"
+  },
+  {
+   "subject": "jalv",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1734",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "jalv",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 8-9, n. 4",
+   "object": "comuna34",
+   "value": "signatory"
+  },
+  {
+   "subject": "jalv",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1734",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "jalv",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 9, n. 4",
+   "value": "Lleva a medias, de Pedro Antonio García del Ferrero, dos bueyes, dos vacas y una novilla",
+   "date": "1734"
+  },
+  {
+   "subject": "aalv",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1734",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "aalv",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 8-9, n. 4",
+   "object": "comuna34",
+   "value": "signatory"
+  },
+  {
+   "subject": "aalv",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "pp. 8-9",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1734",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "aalv",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 9, n. 4",
+   "value": "Lleva a medias, de Pedro Antonio García del Ferrero, un potro",
+   "date": "1734"
+  },
+  {
+   "subject": "tlor",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 13-14",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1706-01-05",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "tlor",
+   "predicate": "property",
+   "source": "eria",
+   "page": "pp. 13-14, n. 22",
+   "value": "Recibe de Diego Valdés Coalla, por largo plazo, una casa de piedra y madera, chozas y un campo. Paga además una medida de manteca al año",
+   "date": "1706-01-05",
+   "money": [
+    {
+     "kind": "rent",
+     "amount": "60 real",
+     "system": "CAS.VELLON",
+     "direction": "out",
+     "per": "year"
+    }
+   ],
+   "note": "El texto del estudio dice 1702 y la nota, 5 de enero de 1706."
+  },
+  {
+   "subject": "tlor",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "pp. 13-14",
+   "value": "La Cabrera (Gozón, Asturias)",
+   "date": "1706-01-05"
+  },
+  {
+   "subject": "tlor",
+   "predicate": "vecino_of",
+   "source": "eria",
+   "page": "p. 13",
+   "value": "Somiedo (Asturias)",
+   "date": "1706-01-05"
+  },
+  {
+   "subject": "flor",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 14",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1737",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "calvo",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 24, n. 53",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1753",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "flor",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 14, n. 23",
+   "object": "foro37",
+   "value": "signatory"
+  },
+  {
+   "subject": "calvo",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 14, n. 23",
+   "object": "foro37",
+   "value": "signatory"
+  },
+  {
+   "subject": "friva",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 14, n. 23",
+   "object": "foro37",
+   "value": "signatory"
+  },
+  {
+   "subject": "leonor",
+   "predicate": "mother_of",
+   "source": "eria",
+   "page": "p. 13",
+   "object": "friva",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "flor",
+   "predicate": "spouse_of",
+   "source": "eria",
+   "page": "p. 14",
+   "object": "calvo",
+   "date": "1737"
+  },
+  {
+   "subject": "flor",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 14",
+   "value": "La Cabrera (Gozón, Asturias)",
+   "date": "1737"
+  },
+  {
+   "subject": "calvo",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 14",
+   "value": "La Cabrera (Gozón, Asturias)",
+   "date": "1737"
+  },
+  {
+   "subject": "flor",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 14, n. 23",
+   "value": "Renta de la finca de La Cabrera, con manteca, vino y un viaje a Cangas de Tineo",
+   "date": "1737",
+   "money": [
+    {
+     "kind": "rent",
+     "amount": "66 real",
+     "system": "CAS.VELLON",
+     "direction": "out",
+     "per": "year",
+     "counterpart": "friva",
+     "joint": "con su mujer, Manuela Calvo"
+    }
+   ]
+  },
+  {
+   "subject": "calvo",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 15, n. 28",
+   "value": "Compra una finca en La Cabrera a un vecino de Ambiedes",
+   "date": "1742-11-05",
+   "money": [
+    {
+     "kind": "price",
+     "amount": "825 real",
+     "system": "CAS",
+     "system_inferred": true,
+     "direction": "out",
+     "asset": "land"
+    }
+   ]
+  },
+  {
+   "subject": "calvo",
+   "predicate": "marital_status",
+   "source": "eria",
+   "page": "p. 15",
+   "value": "Viuda de Fernando Lorenzo",
+   "date": "1742-11-05"
+  },
+  {
+   "subject": "calvo",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 24, n. 53",
+   "value": "Tiene 2 bueyes, 9 vacas, 4 terneros, 2 animales de carga, 2 yeguas y 2 potros, que cede a medias a otros",
+   "date": "1753",
+   "note": "El catastro es de hacia 1753, fecha del cuadro I del estudio."
+  },
+  {
+   "subject": "calvo",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 24, n. 53",
+   "value": "Saliencia (Asturias)",
+   "date": "1753"
+  },
+  {
+   "subject": "dlor",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 15-16, n. 29",
+   "object": "cariello39",
+   "value": "signatory"
+  },
+  {
+   "subject": "pola",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 15-16, n. 29",
+   "object": "cariello39",
+   "value": "signatory"
+  },
+  {
+   "subject": "pumarino",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 15-16, n. 29",
+   "object": "cariello39",
+   "value": "signatory"
+  },
+  {
+   "subject": "dlor",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 15, n. 29",
+   "value": "Precio de la finca de Cariello, más dos bueyes",
+   "date": "1739-01-24",
+   "money": [
+    {
+     "kind": "price",
+     "amount": "3300 real",
+     "system": "CAS",
+     "system_inferred": true,
+     "direction": "out",
+     "asset": "land"
+    }
+   ],
+   "alternative_reading": "3564 reales, en la p. 20 del mismo estudio"
+  },
+  {
+   "subject": "dlor",
+   "predicate": "occupation",
+   "source": "eria",
+   "page": "p. 15",
+   "value": "Arriero",
+   "term_unconfirmed": "arriero",
+   "date": "1739-01-24"
+  },
+  {
+   "subject": "dlor",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "pp. 15-16",
+   "value": "Vioño (Gozón, Asturias)",
+   "date": "1739.."
+  },
+  {
+   "subject": "feita",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 20, n. 46",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1758-05-07",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "feita",
+   "predicate": "spouse_of",
+   "source": "eria",
+   "page": "p. 20, n. 46",
+   "object": "dlor",
+   "date": "..1758-05-07"
+  },
+  {
+   "subject": "feita",
+   "predicate": "vecino_of",
+   "source": "eria",
+   "page": "p. 20, n. 46",
+   "value": "Vioño (Gozón, Asturias)",
+   "date": "1758-05-07"
+  },
+  {
+   "subject": "feita",
+   "predicate": "property",
+   "source": "eria",
+   "page": "pp. 20-21, n. 46",
+   "value": "24 vacas, 6 caballos, 16 cabras, 14 ovejas y 6 cerdos; la casa de Cariello, media parte de dos hórreos y una casa de paja en Éndriga",
+   "date": "1758-05-07"
+  },
+  {
+   "subject": "clara",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 22",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1748",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "clara",
+   "predicate": "vecino_of",
+   "source": "eria",
+   "page": "p. 22, n. 49",
+   "value": "Vioño (Gozón, Asturias)",
+   "date": "1748",
+   "speaker": "self",
+   "quote": "soy vecina de este lugar y en el puerto no tengo vecindad, pues ha más de treinta años que no he asistido a ella"
+  },
+  {
+   "subject": "fgar",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 16",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1752-01-17",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "fgar",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 16, n. 35",
+   "object": "posadorio52",
+   "value": "signatory"
+  },
+  {
+   "subject": "muniz",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 16, n. 35",
+   "object": "posadorio52",
+   "value": "signatory"
+  },
+  {
+   "subject": "velasco",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 16, n. 35",
+   "object": "posadorio52",
+   "value": "signatory"
+  },
+  {
+   "subject": "fgar",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 16",
+   "value": "Cardo (Gozón, Asturias)",
+   "date": "1752"
+  },
+  {
+   "subject": "fgar",
+   "predicate": "occupation",
+   "source": "eria",
+   "page": "p. 16",
+   "value": "Vaquero, arriero y comerciante",
+   "term_unconfirmed": "vaquero, arriero y trajinante",
+   "date": "1752",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "fgar",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 16, n. 35",
+   "value": "Compra el uso de la finca de Posadorio",
+   "date": "1752-01-17",
+   "money": [
+    {
+     "kind": "price",
+     "amount": "24 ducado",
+     "system": "CAS",
+     "system_inferred": true,
+     "direction": "out",
+     "asset": "land",
+     "counterpart": "muniz"
+    },
+    {
+     "kind": "price",
+     "amount": "12 ducado",
+     "system": "CAS",
+     "system_inferred": true,
+     "direction": "out",
+     "asset": "land",
+     "counterpart": "muniz",
+     "our_words": "añadido después, por el precio justo"
+    }
+   ]
+  },
+  {
+   "subject": "velasco",
+   "predicate": "occupation",
+   "source": "eria",
+   "page": "p. 16",
+   "value": "Cura de San Martín de Cardo",
+   "term_unconfirmed": "cura",
+   "date": "1752"
+  },
+  {
+   "subject": "velasco",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 16",
+   "value": "Cardo (Gozón, Asturias)",
+   "date": "1752..1780",
+   "date_kind": "duration",
+   "modality": "deduced"
+  },
+  {
+   "subject": "velasco",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 16, n. 36",
+   "object": "albergues80",
+   "value": "author",
+   "quote": "levantasen las casas de albergues de vaqueros u otras que les pareciesen"
+  },
+  {
+   "subject": "joslor",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 17",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1757",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "mriesgo",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 17",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1757",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "joslor",
+   "predicate": "marriage",
+   "source": "eria",
+   "page": "p. 17, n. 37",
+   "object": "mriesgo",
+   "date": "1757",
+   "quote": "si no se les hace dicho establo, puedan los contrayentes vivir donde les pareciere",
+   "note": "Es la escritura de matrimonio. Pedían que les hicieran un establo antes de Navidad."
+  },
+  {
+   "subject": "slor",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 28-29",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1762-05-02",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "maurin",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 28-29",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1762-05-02",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "slor",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 28-29, n. 69",
+   "object": "leva62",
+   "value": "affected",
+   "quote": "su oficio labrador y del estado general"
+  },
+  {
+   "subject": "maurin",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 28-29, n. 69",
+   "object": "leva62",
+   "value": "affected",
+   "quote": "su oficio labrador y del estado general"
+  },
+  {
+   "subject": "slor",
+   "predicate": "vecino_of",
+   "source": "eria",
+   "page": "p. 29",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1762-05-02"
+  },
+  {
+   "subject": "slor",
+   "predicate": "occupation",
+   "source": "eria",
+   "page": "p. 29",
+   "value": "Labrador",
+   "term": "labrador",
+   "date": "1762-05-02"
+  },
+  {
+   "subject": "maurin",
+   "predicate": "vecino_of",
+   "source": "eria",
+   "page": "p. 29",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1762-05-02"
+  },
+  {
+   "subject": "maurin",
+   "predicate": "occupation",
+   "source": "eria",
+   "page": "p. 29",
+   "value": "Labrador",
+   "term": "labrador",
+   "date": "1762-05-02"
+  },
+  {
+   "subject": "antlor",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 29",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1765-06-29",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "miglor",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 29",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1765-06-29",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "thlor",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 29",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1765-06-29",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "antlor",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 29, n. 73",
+   "object": "milicia65",
+   "value": "petitioner"
+  },
+  {
+   "subject": "miglor",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 29, n. 73",
+   "object": "milicia65",
+   "value": "affected"
+  },
+  {
+   "subject": "thlor",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 29, n. 73",
+   "object": "milicia65",
+   "value": "affected"
+  },
+  {
+   "subject": "antlor",
+   "predicate": "father_of",
+   "source": "eria",
+   "page": "p. 29",
+   "object": "miglor",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "antlor",
+   "predicate": "father_of",
+   "source": "eria",
+   "page": "p. 29",
+   "object": "thlor",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "antlor",
+   "predicate": "vecino_of",
+   "source": "eria",
+   "page": "p. 29",
+   "value": "Saliencia (Asturias)",
+   "date": "1765-06-29"
+  },
+  {
+   "subject": "miglor",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 29",
+   "value": "Saliencia (Asturias)",
+   "date": "1765-06-29",
+   "modality": "deduced",
+   "note": "El estudio dice Saliencia del padre."
+  },
+  {
+   "subject": "thlor",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 29",
+   "value": "Saliencia (Asturias)",
+   "date": "1765-06-29",
+   "modality": "deduced",
+   "note": "El estudio dice Saliencia del padre."
+  },
+  {
+   "subject": "invernan",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 27, n. 65",
+   "object": "alcabala65",
+   "value": "accused",
+   "modality": "alleged",
+   "speaker": "neighbour",
+   "quote": "que la alcabala que deben pagar los vaqueros que vienen a invernar en esta parroquia se disimula en el memorial de tres años a esta parte"
+  },
+  {
+   "subject": "invernan",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 27, n. 65",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1765",
+   "speaker": "neighbour",
+   "quote": "los vaqueros que vienen a invernar en esta parroquia"
+  },
+  {
+   "subject": "tlor70",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 21",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "..1770-07-20",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "cuervo",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 21 y 28, n. 48 y 67",
+   "object": "funeral70",
+   "value": "claimant",
+   "speaker": "self",
+   "quote": "faltar a la verdad en negar la vecindad personal y real que los difuntos tenían en esta parroquia"
+  },
+  {
+   "subject": "hijos70",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 21 y 28, n. 48 y 67",
+   "object": "funeral70",
+   "value": "defendant"
+  },
+  {
+   "subject": "tlor70",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 21 y 28, n. 48 y 67",
+   "object": "funeral70",
+   "value": "mentioned"
+  },
+  {
+   "subject": "tlor70",
+   "predicate": "tied_to",
+   "source": "eria",
+   "page": "p. 21",
+   "object": "hijos70",
+   "value": "padre de",
+   "tie_kind": "kin"
+  },
+  {
+   "subject": "tlor70",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 21",
+   "value": "Nembro (Gozón, Asturias)",
+   "date": "..1770-07-20",
+   "speaker": "clergy",
+   "speaker_id": "cuervo"
+  },
+  {
+   "subject": "tlor70",
+   "predicate": "vecino_of",
+   "source": "eria",
+   "page": "p. 21",
+   "value": "Éndriga (Somiedo, Asturias)",
+   "date": "..1770-07-20",
+   "speaker": "family",
+   "speaker_id": "hijos70",
+   "modality": "alleged",
+   "note": "El cura lo niega."
+  },
+  {
+   "subject": "hijos70",
+   "predicate": "custom",
+   "source": "eria",
+   "page": "p. 21, n. 48",
+   "value": "Según el cura, solo una persona de la casa sube en verano con el ganado, algunos días",
+   "date": "1770-07-20",
+   "speaker": "clergy",
+   "speaker_id": "cuervo",
+   "modality": "alleged",
+   "quote": "los ganados que conducen a ella algunos días en el verano por una persona, la más excusada de la casa"
+  },
+  {
+   "subject": "cuervo",
+   "predicate": "occupation",
+   "source": "eria",
+   "page": "p. 21",
+   "value": "Cura de Santa Eulalia de Nembro",
+   "term_unconfirmed": "cura",
+   "date": "1770-07-20"
+  },
+  {
+   "subject": "cuervo",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 21",
+   "value": "Nembro (Gozón, Asturias)",
+   "date": "1770-07-20",
+   "modality": "deduced"
+  },
+  {
+   "subject": "malor",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 28, n. 66",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1774-05-24",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "frlor",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 28, n. 66",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1774-05-24",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "fsirgo",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 28, n. 66",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1774-05-24",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "slor74",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 28, n. 66",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1774-05-24",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "malor",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 28, n. 66",
+   "object": "cierros74",
+   "value": "affected",
+   "quote": "todo lo demás se halla en abertal, que solo sirve para el pasto común de los ganados, cuya intrusión la hicieron los referidos catorce a quince años a esta parte"
+  },
+  {
+   "subject": "frlor",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 28, n. 66",
+   "object": "cierros74",
+   "value": "affected",
+   "quote": "todo lo demás se halla en abertal, que solo sirve para el pasto común de los ganados, cuya intrusión la hicieron los referidos catorce a quince años a esta parte"
+  },
+  {
+   "subject": "fsirgo",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 28, n. 66",
+   "object": "cierros74",
+   "value": "affected",
+   "quote": "todo lo demás se halla en abertal, que solo sirve para el pasto común de los ganados, cuya intrusión la hicieron los referidos catorce a quince años a esta parte"
+  },
+  {
+   "subject": "slor74",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 28, n. 66",
+   "object": "cierros74",
+   "value": "affected",
+   "quote": "todo lo demás se halla en abertal, que solo sirve para el pasto común de los ganados, cuya intrusión la hicieron los referidos catorce a quince años a esta parte"
+  },
+  {
+   "subject": "pedro",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 28, n. 66",
+   "object": "cierros74",
+   "value": "mentioned",
+   "modality": "deduced",
+   "note": "El documento dice Pedro Álvarez, que usa entonces la tierra de Francisco Lorenzo."
+  },
+  {
+   "subject": "malor",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 28",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1774-05-24",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "frlor",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 28",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1774-05-24",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "fsirgo",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 28",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1774-05-24",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "slor74",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 28",
+   "value": "Las Cabañas (Gozón, Asturias)",
+   "date": "1774-05-24",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "cab",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 11, n. 15",
+   "object": "partir77",
+   "value": "affected",
+   "quote": "con el motivo de casamientos por las muchas consecuencias que se les han originado en la tolerancia de semejantes abusos"
+  },
+  {
+   "subject": "goz",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 21, n. 47",
+   "object": "suben83",
+   "value": "mentioned"
+  },
+  {
+   "subject": "goz",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 21, n. 47",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros de alzada",
+   "stance": "affirms",
+   "date": "1783-08-31",
+   "speaker": "administration",
+   "quote": "excepto el corto número de vaqueros de alzada que los conducen a ellos los cuatro meses de verano"
+  },
+  {
+   "subject": "cab",
+   "predicate": "part_of",
+   "source": "eria",
+   "page": "p. 6",
+   "object": "goz"
+  },
+  {
+   "subject": "cabrera",
+   "predicate": "part_of",
+   "source": "eria",
+   "page": "p. 6",
+   "object": "goz"
+  },
+  {
+   "subject": "cab",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 6-8",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1701..1800",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "cabrera",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 6-8",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1701..1800",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "rosa",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 30",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1785",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "rosa",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 30, n. 79",
+   "object": "boda85",
+   "value": "affected"
+  },
+  {
+   "subject": "seis",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 29, n. 72",
+   "object": "rina91",
+   "value": "convicted",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "prison",
+     "amount": "4 day",
+     "state": "ordered",
+     "each": true
+    },
+    {
+     "kind": "fine",
+     "amount": "6 ducado",
+     "state": "ordered",
+     "each": true
+    }
+   ],
+   "quote": "a divertirse un rato en un juego de avellana y pan"
+  },
+  {
+   "subject": "seis",
+   "predicate": "size",
+   "source": "eria",
+   "page": "p. 29",
+   "value": "6 jóvenes",
+   "speaker": "scholar",
+   "measures": [
+    {
+     "aspect": "convicted",
+     "amount": "6 person",
+     "origin": "stated"
+    }
+   ]
+  },
+  {
+   "subject": "thmenor",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 29",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "..1794-06-18",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "thmenor",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 29, n. 74",
+   "object": "hidalgos94",
+   "value": "affected",
+   "quote": "por no se lo querer dar a Thorivio Lorenzo, menor, en el concejo de Gozón, en el que se había establecido, acudieron a la Real Chancillería de Valladolid"
+  },
+  {
+   "subject": "thmenor",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 29",
+   "value": "Gozón (Asturias)",
+   "date": "..1794-06-18"
+  },
+  {
+   "subject": "josefa",
+   "predicate": "group",
+   "source": "eria",
+   "page": "p. 15",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1794-04-01",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "josefa",
+   "predicate": "spouse_of",
+   "source": "eria",
+   "page": "p. 30",
+   "object": "fcolado",
+   "date": "..1795-03-06"
+  },
+  {
+   "subject": "josefa",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 15, n. 27",
+   "value": "Arrienda casa y seis días de bueyes en La Cabrera, y da la mitad, una vaca y una novilla a su hijo recién casado",
+   "date": "1794-04-01",
+   "money": [
+    {
+     "kind": "rent",
+     "amount": "80 real",
+     "system": "CAS.VELLON",
+     "direction": "out",
+     "per": "year"
+    }
+   ]
+  },
+  {
+   "subject": "josefa",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 15",
+   "value": "La Cabrera (Gozón, Asturias)",
+   "date": "1794-04-01"
+  },
+  {
+   "subject": "josefa",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "p. 30, n. 77",
+   "object": "josefa95",
+   "value": "petitioner",
+   "quote": "alistado como forasteros, pero no por pecheros hasta el año pasado"
+  },
+  {
+   "subject": "msirgo",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 30-31",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1796-05-01",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "mgsirgo",
+   "predicate": "group",
+   "source": "eria",
+   "page": "pp. 30-31",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1796-05-01",
+   "speaker": "scholar",
+   "note": "El estudio lo cuenta entre los vaqueros de alzada de Gozón. No dice que el documento lo llame así."
+  },
+  {
+   "subject": "msirgo",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 30-31, n. 81",
+   "object": "aprendiz96",
+   "value": "signatory"
+  },
+  {
+   "subject": "mgsirgo",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 30-31, n. 81",
+   "object": "aprendiz96",
+   "value": "signatory"
+  },
+  {
+   "subject": "piedra",
+   "predicate": "takes_part_in",
+   "source": "eria",
+   "page": "pp. 30-31, n. 81",
+   "object": "aprendiz96",
+   "value": "signatory"
+  },
+  {
+   "subject": "mgsirgo",
+   "predicate": "father_of",
+   "source": "eria",
+   "page": "p. 30",
+   "object": "msirgo",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "mgsirgo",
+   "predicate": "property",
+   "source": "eria",
+   "page": "p. 30, n. 81",
+   "value": "Pago al maestro de su hijo, en dos plazos",
+   "date": "1796-05-01",
+   "money": [
+    {
+     "kind": "expense",
+     "amount": "240 real",
+     "system": "CAS.VELLON",
+     "direction": "out",
+     "counterpart": "piedra"
+    }
+   ]
+  },
+  {
+   "subject": "msirgo",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 30",
+   "value": "Nembro (Gozón, Asturias)",
+   "date": "1796-05-01"
+  },
+  {
+   "subject": "mgsirgo",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 30",
+   "value": "Nembro (Gozón, Asturias)",
+   "date": "1796-05-01",
+   "modality": "deduced"
+  },
+  {
+   "subject": "piedra",
+   "predicate": "teacher_of",
+   "source": "eria",
+   "page": "p. 30",
+   "object": "msirgo",
+   "date": "1796-05-01"
+  },
+  {
+   "subject": "piedra",
+   "predicate": "occupation",
+   "source": "eria",
+   "page": "p. 30",
+   "value": "Maestro carpintero de barcos",
+   "term_unconfirmed": "carpintero de ribera",
+   "date": "1796-05-01"
+  },
+  {
+   "subject": "piedra",
+   "predicate": "resides_in",
+   "source": "eria",
+   "page": "p. 30",
+   "value": "Luanco (Asturias)",
+   "date": "1796-05-01",
+   "modality": "deduced"
+  },
+  {
+   "subject": "cab",
+   "predicate": "size",
+   "source": "eria",
+   "page": "p. 32, n. 85",
+   "value": "16 familias en 1872",
+   "date": "1872",
+   "speaker": "scholar",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "16 family",
+     "origin": "stated"
+    }
+   ]
+  },
+  {
+   "subject": "cab",
+   "predicate": "size",
+   "source": "eria",
+   "page": "p. 32",
+   "value": "3 familias en 1917",
+   "date": "1917",
+   "speaker": "scholar",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "3 family",
+     "origin": "stated"
+    }
+   ]
+  },
+  {
+   "subject": "cabrera",
+   "predicate": "size",
+   "source": "eria",
+   "page": "p. 32, n. 86",
+   "value": "5 familias en 1870",
+   "date": "1870",
+   "speaker": "scholar",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "5 family",
+     "origin": "stated"
+    }
+   ]
+  },
+  {
+   "subject": "tlor",
+   "predicate": "possibly_same",
+   "source": "eria",
+   "page": "pp. 13-29",
+   "object": "tlor34",
+   "probability": 40,
+   "speaker": "researcher",
+   "arguments": [
+    "Mismo nombre en brañas vecinas, con 28 años de distancia"
+   ]
+  },
+  {
+   "subject": "tlor34",
+   "predicate": "possibly_same",
+   "source": "eria",
+   "page": "pp. 13-29",
+   "object": "tlor70",
+   "probability": 50,
+   "speaker": "researcher",
+   "arguments": [
+    "Mismo nombre y misma zona; el de 1770 había muerto ya"
+   ]
+  },
+  {
+   "subject": "tlor",
+   "predicate": "possibly_same",
+   "source": "eria",
+   "page": "pp. 13-29",
+   "object": "tlor70",
+   "probability": 30,
+   "speaker": "researcher",
+   "arguments": [
+    "Mismo nombre, con más de sesenta años de distancia"
+   ]
+  },
+  {
+   "subject": "slor",
+   "predicate": "possibly_same",
+   "source": "eria",
+   "page": "pp. 13-29",
+   "object": "slor74",
+   "probability": 70,
+   "speaker": "researcher",
+   "arguments": [
+    "Mismo nombre y misma braña, con doce años de distancia"
+   ]
+  },
+  {
+   "subject": "villa",
+   "predicate": "takes_part_in",
+   "source": "blog",
+   "page": "web, sobre los libros parroquiales",
+   "object": "libros21",
+   "value": "author"
+  },
+  {
+   "subject": "cab",
+   "predicate": "takes_part_in",
+   "source": "blog",
+   "page": "web, sobre los libros parroquiales",
+   "object": "libros21",
+   "value": "affected",
+   "modality": "deduced"
+  },
+  {
+   "subject": "villa",
+   "predicate": "occupation",
+   "source": "blog",
+   "page": "web",
+   "value": "Párroco de Verdicio",
+   "term_unconfirmed": "párroco",
+   "date": "1721"
+  },
+  {
+   "subject": "villa",
+   "predicate": "resides_in",
+   "source": "blog",
+   "page": "web",
+   "value": "Verdicio (Gozón, Asturias)",
+   "date": "1721",
+   "modality": "deduced"
+  },
+  {
+   "subject": "cab",
+   "predicate": "called",
+   "source": "blog",
+   "page": "web",
+   "value": "baquero",
+   "term": "baquero",
+   "date": "1721..",
+   "speaker": "clergy",
+   "speaker_id": "villa"
+  },
+  {
+   "subject": "cab",
+   "predicate": "takes_part_in",
+   "source": "blog",
+   "page": "web, recuerdos de vecinos",
+   "object": "puerta20",
+   "value": "victim",
+   "speaker": "not_recorded",
+   "harms": [
+    {
+     "code": "exclusion",
+     "our_words": "puerta y sitio aparte"
+    },
+    {
+     "code": "blows",
+     "words": "aguyes y enfileres"
+    }
+   ]
+  },
+  {
+   "subject": "cab",
+   "predicate": "takes_part_in",
+   "source": "blog",
+   "page": "web, recuerdos de vecinos",
+   "object": "insulto80",
+   "value": "affected"
+  },
+  {
+   "subject": "cab",
+   "predicate": "group",
+   "source": "blog",
+   "page": "web",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1986..1989",
+   "date_kind": "within",
+   "speaker": "neighbour",
+   "speaker_id": "vecinos de Verdicio"
+  }
+ ],
+ "passages": [
+  {
+   "key": "pp1",
+   "source": "poder",
+   "read_in_source": "blog",
+   "page": "transcripción, párrafo 1",
+   "text": "En la ciudad de Oviedo, a 15 días del mes de mayo de 1793, ante mí, escribano de número y testigos, presente D. Pedro Álvarez Argüelles, vecino de la parroquia de Berdicio, concejo de Gozón.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "pp2",
+   "source": "poder",
+   "read_in_source": "blog",
+   "page": "transcripción, párrafo 2",
+   "text": "Dijo, que la expresada feligresía está dividida en diferentes barrios y lugares, pero el del otorgante, sin otro motivo que el de acostumbrar sus vecinos llevar los ganados a pastar a los puertos de Somiedo de este Principado, tuvo la desgracia de incurrir en un sumo desprecio de los demás confeligreses, que los distinguen con el renombre de “vaqueros”, y otros apodos arbitrarios, que allí se conceptúan injuriosos, empeñándose en manifestar los efectos de esta preocupación en cuantos lances y ocasiones se han ofrecido por diversas maneras.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "pp3",
+   "source": "poder",
+   "read_in_source": "blog",
+   "page": "transcripción, párrafo 3",
+   "text": "Así fue que, al tiempo de reedificarse la Capilla Mayor de aquella iglesia, quisieron eximir al otorgante, y más vecinos de su aldea, del repartimiento que se debió hacer para su costo, suponiendo que no debían tener entrada en ella, ni poder sepultarse, sino en un sitio separado de la iglesia. Pero siguiéndose la instancia, se falló lo que correspondía y deber contribuir unos y otros como miembros de un mismo cuerpo, según lo hacen con los maravedís reales, fiestas sacramentales y más cargas públicas y concejiles.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "pp4",
+   "source": "poder",
+   "read_in_source": "blog",
+   "page": "transcripción, párrafo 4",
+   "text": "Sin embargo, no se desvaneció esta preocupación ridícula, odiosa e inveterada, porque habiendo muerto la mujer del otorgante y tratando enterrarla en el 29 del pasado, se dejó la elección de sepultura a discreción del párroco, que atendiendo a que mi parte es noble ejecutoriado y recibido como tal, que la difunta y su marido eligieron funeral mayor, dejando al mismo tiempo cierta fundación piadosa en la misma iglesia, consideró muy regular darla una sepultura decente, aunque no de las más superiores. Y en efecto, mandó cavarla junto al arco de la Capilla Mayor, donde quedaban otras muchas de mayor distinción para algunas otras personas, si se ofreciera.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "pp5",
+   "source": "poder",
+   "read_in_source": "blog",
+   "page": "transcripción, párrafo 5",
+   "text": "Pero esperándola arromper, se presentó inmediatamente D. José García, menor en días -de quien tiene bastante noticia el tribunal-, mandando que no cavasen allí. Y habiéndole dicho el cura -que se hallaba presente- lo había mandado él, por los justos motivos expresados, contestó, diciendo, no lo permitía de ningún modo o habría una ruina, de modo que en tres años no se celebrase en aquella iglesia.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "pp6",
+   "source": "poder",
+   "read_in_source": "blog",
+   "page": "transcripción, párrafo 6",
+   "text": "Y habiéndosele dicho que él no tenía allí, como no tiene, mas preeminencia que otro cualquier vecino, que además era hijo de familias y por lo mismo en ningún caso podía tener acción y voto en la materia, se presentó a su lado, entre algunos otros, Manuel Martínez, de la misma vecindad, con el propio empeño, jurando y blasfemando con un palo en la mano. Y como el otorgante les dijese que era noble y de igual calidad, respondió el Pumariño, que no se sabía de qué casta ni raza eran el otorgante y sus vecinos. El párroco, con su acostumbrada modestia y cualidad, propia en su carácter, le dijo, que se reportase, mirando que eran cristianos bautizados en la propia pila como él y recibía los mismos Santos Sacramentos, a que repuso el Pumariño que también estuviera en Francia y había visto muchos a este modo, que resultaban ser judíos.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "pp7",
+   "source": "poder",
+   "read_in_source": "blog",
+   "page": "transcripción, párrafo 7",
+   "text": "Y prosiguiendo con el Martínez en los mismos retos y demostraciones conminantes a ocasión, que ya el entierro se acercaba, añadieron que ya el cadáver no se enterraría allí y quedaría para escabeche, lo cual, entendido por los circunstantes y el otorgante -temerosos de una fatal reyerta- cedieron a la fuerza, mandando romper la sepultura un trozo más abajo de la que estaba señalado.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "pp8",
+   "source": "poder",
+   "read_in_source": "blog",
+   "page": "transcripción, párrafo 8",
+   "text": "Este acaecimiento, harto grave por las circunstancias de que se reviste, es de superior atención, considerando los antecedentes que hay en la materia y perjudicial trascendencia de preocupación semejante, hija de la barbarie de otros tiempos, pues influye directamente sobre las conveniencias de aquellos vecinos y mejor acomodo de sus hijos. Ya se ven que en adelante nadie querrá enlazarse con unas gentes vilipendiadas públicamente en materia de honor y religión, pues, aunque todo sea un error, mientras se califique con la odiosa exclusión de sepulturas, nunca se podrá disipar, produciendo perversas consecuencias.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "pp9",
+   "source": "poder",
+   "read_in_source": "blog",
+   "page": "transcripción, párrafo 9",
+   "text": "Si la justicia y la equidad política persuaden la igualdad entre los vasallos de un mismo príncipe, gobernados por una misma ley, cuánto más igual deberá ser el otorgante a los demás vecinos, teniendo como tiene ejecutoriada su nobleza y acreditada su conducta y honrado proceder, por manera que la injuria y baldón que se le ha hecho a vista de todo el vecindario es insigne por cualquier lado que se mire.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "pp10",
+   "source": "poder",
+   "read_in_source": "blog",
+   "page": "transcripción, párrafo 10",
+   "text": "En vano buscaría la satisfacción ante aquella justicia, porque sobre estar conexionada con los delincuentes y acaso poseída de igual preocupación y error, es tanto el miedo que todos tienen al D. José Pumariño por sus anteriores averías, que no se atreverán a dar un paso con acierto.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "pp11",
+   "source": "poder",
+   "read_in_source": "blog",
+   "page": "transcripción, párrafo 11",
+   "text": "Por tanto, otorga, que da todo su poder cumplido, el que de derecho se requiere y es necesario, a Thomas Antonio Pintado, procurador de número de la Real Audiencia, para que en ella, a su nombre, proponga la querella y acusación criminal correspondiente y hasta conseguir se le admita, por estar dentro de las cinco leguas y la gravedad del asunto, y que se mande que por receptor escribano requerido que pueda entrar de fuera, presente o persona del agrado de la sala, reciba al tenor de todo lo expuesto sumaria información. Y que, resultando lo bastante por derecho de dos o tres testigos, remitan dichos acusados, y más que resulten cómplices, al Real Castillo y Fortaleza de esta ciudad, embargando sus bienes, y prosiguiendo en la sumaria, compulse también el estado que goza el otorgante en los padrones del concejo, como el auto de la citada ejecutoria, y en vista de uno y otro, imponer a los reos las penas en que se hallan incursos con las costas. Y que a la suya, se traslade el cadáver a la sepultura que estaba señalada con las demás providencias capaces a desagraviar al otorgante, desvanecer aquel error y conformes a justicia",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "pp12",
+   "source": "poder",
+   "read_in_source": "blog",
+   "page": "transcripción, párrafo 12",
+   "text": "Así lo otorgó el otorgante, de que yo escribano doy fe. No lo firmó, que dijo no saber; hízolo a su ruego un testigo que juró conocerle. Y lo fueron, D. Antonio Fernández de Cuevas, D. José, su hermano, y D. José Antonio Pintado, todos vecinos de esta ciudad.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  }
+ ],
+ "primary_sources": [
+  {
+   "event": "fallo93",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 393/1, 20-5-1793",
+   "page": "p. 32, n. 82",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "noble73",
+   "source": "eria",
+   "reference": "ARCHV, Sala de Hijosdalgo, caja 1146,16",
+   "page": "p. 30, n. 76",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "deuda16",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 154/4, año 1716",
+   "page": "p. 26, n. 56",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "multa17",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 225/5, 19-10-1717",
+   "page": "p. 29, n. 71",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "rentas20",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 154/8, 9-5-1720",
+   "page": "p. 13, n. 20",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "desertor26",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 212/6, 30-10-1726",
+   "page": "p. 28, n. 68",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "comuna34",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 227/5, año 1734",
+   "page": "pp. 8-9, n. 4",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "foro37",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 258/1, año 1737",
+   "page": "p. 14, n. 23",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "cariello39",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 227/10, 24-1-1739",
+   "page": "pp. 15-16, n. 29",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "posadorio52",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 266/11, 17-1-1752",
+   "page": "p. 16, n. 35",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "albergues80",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 326/5, 1780",
+   "page": "p. 16, n. 36",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "leva62",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 220/05, 2-5-1762",
+   "page": "pp. 28-29, n. 69",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "milicia65",
+   "source": "eria",
+   "reference": "AMG, Libros de Actas del Ayuntamiento de Gozón, caja 5, exp. 5, acuerdo de 29-6-1765",
+   "page": "p. 29, n. 73",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "alcabala65",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 324/1, 1765",
+   "page": "p. 27, n. 65",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "funeral70",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 325/1, 20-7-1770",
+   "page": "pp. 21 y 28, n. 48 y 67",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "cierros74",
+   "source": "eria",
+   "reference": "AMG, Libros de Actas del Ayuntamiento de Gozón, caja 6, exp. 6, acuerdo de 24-5-1774",
+   "page": "p. 28, n. 66",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "partir77",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 319/5, 18-4-1777",
+   "page": "p. 11, n. 15",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "suben83",
+   "source": "eria",
+   "reference": "AMG, Libros de Actas del Ayuntamiento de Gozón, caja 6, exp. 13, acuerdo de 31-8-1783",
+   "page": "p. 21, n. 47",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "boda85",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 320/7, año 1785",
+   "page": "p. 30, n. 79",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "rina91",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 392/3, 16-3-1791",
+   "page": "p. 29, n. 72",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "hidalgos94",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 353/4, 18-6-1794",
+   "page": "p. 29, n. 74",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "josefa95",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 329/4, 6-3-1795",
+   "page": "p. 30, n. 77",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "aprendiz96",
+   "source": "eria",
+   "reference": "AHA, Protocolos notariales, caja 403/2, 1-5-1796",
+   "page": "pp. 30-31, n. 81",
+   "stated_by": "scholar"
+  },
+  {
+   "event": "libros21",
+   "source": "blog",
+   "reference": "Libros parroquiales de San Cristóbal de Verdicio, desde 1721",
+   "page": "web, sobre los libros parroquiales",
+   "stated_by": "scholar"
+  },
+  {
+   "source": "blog",
+   "primary_source": "poder",
+   "stated_by": "scholar"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Pleito de nobleza de Juan y Miguel Nieto (1745-1746, 48 imágenes), ARCHV, Sala de Hijosdalgo, caja 938,63. Familia de Saliencia o Éndriga, de donde bajaban los vaqueros de Gozón; el catálogo no los llama vaqueiros",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Saliencia (Asturias)",
+   "seen_in": "PARES, https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/461369"
+  },
+  {
+   "what": "Pleito de nobleza de Domingo, Francisco y Toribio Blanco (1745), ARCHV, Sala de Hijosdalgo, caja 936,68. Familia de Saliencia o Éndriga, de donde bajaban los vaqueros de Gozón; el catálogo no los llama vaqueiros",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Saliencia (Asturias)",
+   "seen_in": "PARES, https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/461268"
+  },
+  {
+   "what": "Pleito de nobleza de Francisco Alonso y sus hermanos (1752), ARCHV, Sala de Hijosdalgo, caja 946,77. Familia de Saliencia o Éndriga, de donde bajaban los vaqueros de Gozón; el catálogo no los llama vaqueiros",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Saliencia (Asturias)",
+   "seen_in": "PARES, https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/461802"
+  },
+  {
+   "what": "Pleito de nobleza de Toribio Lorenzo, ARCHV, Sala de Hijosdalgo, caja 945,51. Familia de Saliencia o Éndriga, de donde bajaban los vaqueros de Gozón; el catálogo no los llama vaqueiros",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Saliencia (Asturias)",
+   "seen_in": "PARES, https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/461716"
+  },
+  {
+   "what": "Pleito de nobleza de José, Juan y Toribio Riesco, ARCHV, Sala de Hijosdalgo, caja 1244,3. Familia de Saliencia o Éndriga, de donde bajaban los vaqueros de Gozón; el catálogo no los llama vaqueiros",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Saliencia (Asturias)",
+   "seen_in": "PARES, https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/477052"
+  },
+  {
+   "what": "Pleito de nobleza de Diego González (1763-1765), ARCHV, Sala de Hijosdalgo, caja 1131,45. Familia de Saliencia o Éndriga, de donde bajaban los vaqueros de Gozón; el catálogo no los llama vaqueiros",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Saliencia (Asturias)",
+   "seen_in": "PARES, https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/471060"
+  },
+  {
+   "what": "Pleito de nobleza de Jacinto Álvarez de Argüelles (1752-1753), hermano de Pedro según los padres, ARCHV, Sala de Hijosdalgo, caja 1111,55. Familia de Saliencia o Éndriga, de donde bajaban los vaqueros de Gozón; el catálogo no los llama vaqueiros",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Saliencia (Asturias)",
+   "seen_in": "PARES, https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/469587"
+  }
+ ],
+ "readings": [
+  {
+   "source": "poder",
+   "images_read": "la transcripción entera",
+   "images_not_read": "el papel",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "eria",
+   "images_read": "pp. 5-34, enteras",
+   "images_not_read": "ninguna",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}
