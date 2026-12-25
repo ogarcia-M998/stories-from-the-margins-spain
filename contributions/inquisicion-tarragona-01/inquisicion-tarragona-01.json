@@ -1,0 +1,4332 @@
+{
+ "schema": 3,
+ "batch": "inquisicion-tarragona-01",
+ "study": "several",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "inquisicion-tarragona-01/report.md"
+ ],
+ "sources": {
+  "r3684": {
+   "shelfmark": "ACA, Cancillería, reg. 3684",
+   "type": "register",
+   "date": "1501-03-19..1501-12-20",
+   "pares_id": "2561294",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2561294",
+   "method": "image",
+   "note": "Leído en este lote: págs. 329, 329-330, 330, 330, 330-331, 331 de la digitalización. La fecha es la de las cartas leídas.",
+   "id": "F-62a9cb70090c"
+  }
+ },
+ "persons": {
+  "gma": {
+   "name": "Gabriel March",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Mercader de Falset. La Inquisición lo condenó en Tarragona en 1501, cuando ya había muerto."
+  },
+  "lun": {
+   "name": "Gracia Lunella",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Madre de Blanquina, la mujer de Manuel Ribelles. La Inquisición la condenó en Tarragona en 1501, cuando ya había muerto."
+  },
+  "bri": {
+   "name": "Blanquina",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Tarragona, mujer del calcetero Manuel Ribelles. La Inquisición condenó a su madre, ya muerta, en 1501."
+  },
+  "fri": {
+   "name": "Francesc Ribelles",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Falset. La Inquisición lo condenó en Tarragona en 1501. Había huido.",
+   "spellings": [
+    "francesch Ribelles"
+   ]
+  },
+  "bla": {
+   "name": "Blanca",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Falset, mujer de Francesc Ribelles. La Inquisición la condenó en Tarragona en 1501. Había huido."
+  },
+  "sal": {
+   "name": "Na Salvada",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Falset, suegra de Francesc Ribelles. La Inquisición la condenó en Tarragona en 1501. Había huido."
+  },
+  "ism": {
+   "name": "Isabel March",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Falset, hija del mercader Gabriel March. La Inquisición la condenó en Tarragona en 1501. Había huido.",
+   "spellings": [
+    "Isabel"
+   ]
+  },
+  "vim": {
+   "name": "Violant March",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Falset, hija del mercader Gabriel March. La Inquisición la condenó en Tarragona en 1501. Había huido.",
+   "spellings": [
+    "Violant"
+   ]
+  },
+  "cap": {
+   "name": "Galceran Çaportella",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Montblanc. La Inquisición lo condenó en Tarragona en 1501. Había huido."
+  },
+  "ant": {
+   "name": "Antoni Calataiut",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Zapatero de Cambrils. La Inquisición lo condenó en Tarragona en 1501. Había huido.",
+   "spellings": [
+    "Antoni de Calatayut"
+   ]
+  },
+  "isc": {
+   "name": "Isabel",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Cambrils, mujer del zapatero Antoni Calataiut. La Inquisición la condenó en Tarragona en 1501. Había huido."
+  },
+  "mac": {
+   "name": "Maria",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Cambrils, madre del zapatero Antoni Calataiut. La Inquisición la condenó en Tarragona en 1501. Había huido."
+  },
+  "tec": {
+   "name": "Tecla Funes",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Riudoms, hija de Gabriel Funes y mujer de Miquel Muntfort. La Inquisición la condenó en Tarragona en 1501. Había huido.",
+   "spellings": [
+    "Tecla"
+   ]
+  },
+  "joa": {
+   "name": "Joan Alexandre",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Hijo de una viuda a la que ya habían condenado por hereje. La Inquisición lo condenó en Tarragona en 1501. Había huido."
+  },
+  "vid": {
+   "descriptor": "La viuda Alexandre, madre de Joan Alexandre",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Era viuda. La condenaron por hereje antes de marzo de 1501, y ese año condenaron también a su hijo Joan."
+  },
+  "lin": {
+   "name": "Linas",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Sastre de Tarragona. La Inquisición lo condenó en Tarragona en 1501. Había huido.",
+   "spellings": [
+    "En Linas"
+   ]
+  },
+  "lim": {
+   "descriptor": "Mujer del sastre Linas, de Tarragona",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "El libro no dice su nombre. La Inquisición la condenó en Tarragona en 1501. Había huido."
+  },
+  "lif": {
+   "descriptor": "Hijastro del sastre Linas, de Tarragona",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "El libro no dice su nombre. La Inquisición lo condenó en Tarragona en 1501. Había huido."
+  },
+  "fga": {
+   "name": "Francina",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Tarragona, mujer de Gabriel Garriga. La Inquisición la condenó en Tarragona en 1501. Había huido.",
+   "spellings": [
+    "francina"
+   ]
+  },
+  "tol": {
+   "name": "Loys Tolosa",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Tarragona, hermano de Gabriel Tolosa. La Inquisición lo condenó en Tarragona en 1501. Había huido."
+  },
+  "bto": {
+   "name": "Blanquina",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Tarragona, mujer de Loys Tolosa. La Inquisición la condenó en Tarragona en 1501. Había huido."
+  },
+  "bea": {
+   "name": "Beatriu",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Montblanc, mujer de Guillem Alenya. La Inquisición la condenó en Tarragona en 1501. Había huido."
+  },
+  "vga": {
+   "name": "Violant Garriga",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Mujer de Loys Ribelles y hermana de un cura de Tarragona. La Inquisición la condenó en Tarragona en 1501. Había huido.",
+   "spellings": [
+    "Violant"
+   ]
+  },
+  "sog": {
+   "descriptor": "Suegra del zapatero Antoni Calataiut, de Cambrils",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "El libro no dice su nombre. La Inquisición la condenó en Tarragona en 1501. Había huido."
+  },
+  "gni": {
+   "name": "Guillelmus Nicolai",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Tejedor de velos de Barcelona. La Inquisición lo reconcilió en Tarragona en 1501 y lo condenó a cárcel perpetua."
+  },
+  "cfa": {
+   "name": "Catharina Falcona",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Viuda de Pere Falcó, de Barcelona. La Inquisición la reconcilió en Tarragona en 1501 y la condenó a cárcel perpetua.",
+   "spellings": [
+    "Catharina falcona"
+   ]
+  },
+  "tux": {
+   "name": "Angelina Tuxones",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Barcelona. A su marido, Jacobus Tuxones, ya lo habían reconciliado. La Inquisición la reconcilió en Tarragona en 1501 y la condenó a cárcel perpetua."
+  },
+  "dor": {
+   "name": "Blanquina Dorla",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Mujer de Martinus Dorla, de Barcelona. La Inquisición la absolvió en Tarragona en 1501."
+  },
+  "bal": {
+   "name": "Gabriel Ballester",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Mercader de Barcelona. La Inquisición lo reconcilió en Tarragona en 1501 y lo condenó a cárcel perpetua.",
+   "spellings": [
+    "Gabriel ballester"
+   ]
+  },
+  "rem": {
+   "name": "Fray Thomas Remirez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Monje del monasterio de Poblet. La Inquisición lo reconcilió en Tarragona en 1501 y lo condenó a cárcel perpetua.",
+   "spellings": [
+    "Thomas remirez"
+   ]
+  },
+  "roi": {
+   "name": "Blanquina Roia",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Viuda, de Valls. La Inquisición la reconcilió en Tarragona en 1501 y la condenó a cárcel perpetua.",
+   "spellings": [
+    "Blanquina roia"
+   ]
+  },
+  "fan": {
+   "name": "Francina Fanera",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Viuda, de Falset. La Inquisición la reconcilió en Tarragona en 1501 y la condenó a cárcel perpetua.",
+   "spellings": [
+    "francina fanera"
+   ]
+  },
+  "gom": {
+   "name": "Elionor",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Montblanc, mujer de Joannes Gomis. La Inquisición la reconcilió en Tarragona en 1501 y la condenó a cárcel perpetua."
+  },
+  "gal": {
+   "name": "Gabriela Joanna Galtera",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Viuda, de Sarrià, que vivía en Tarragona. La Inquisición la reconcilió en Tarragona en 1501 y la condenó a cárcel perpetua."
+  },
+  "pfa": {
+   "name": "Paulus Falco",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Pellejero de Barcelona. La Inquisición lo condenó por hereje en Tarragona en 1501, ya muerto, y entregó su estatua.",
+   "spellings": [
+    "Paulus falco"
+   ]
+  },
+  "san": {
+   "name": "Gondissalvus de Sanctos",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Barcelona. La Inquisición lo condenó por hereje en Tarragona en 1501, ya muerto, y entregó su estatua."
+  },
+  "vdl": {
+   "name": "Michael Vidal",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Escribano del rey, de Barcelona. La Inquisición lo condenó por hereje en Tarragona en 1501, ya muerto, y entregó su estatua."
+  },
+  "ala": {
+   "name": "Lodovicus de Ala",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Mercader de Girona. La Inquisición lo condenó por hereje en Tarragona en 1501, ya muerto, y entregó su estatua."
+  },
+  "jse": {
+   "name": "Joannes Sever",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Barcelona, hijo de Bonanatus Sever. La Inquisición lo condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua."
+  },
+  "bse": {
+   "name": "Bonanatus Sever",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Barcelona, hijo de Michael Sever. La Inquisición lo condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua."
+  },
+  "dbe": {
+   "name": "Dalmatius Benet",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Barcelona. La Inquisición lo condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua."
+  },
+  "fbe": {
+   "name": "Francina",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Barcelona, mujer de Dalmatius Benet. La Inquisición la condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua.",
+   "spellings": [
+    "francina"
+   ]
+  },
+  "cas": {
+   "name": "Castello",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "El libro lo llama mallorquín. Vivía en Barcelona. La Inquisición lo condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua.",
+   "spellings": [
+    "En Castello"
+   ]
+  },
+  "pbo": {
+   "name": "Petrus Bosch",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Barcelona. La Inquisición lo condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua."
+  },
+  "cbo": {
+   "name": "Constancia",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Barcelona, mujer de Petrus Bosch. La Inquisición la condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua."
+  },
+  "cac": {
+   "name": "Cacam",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Mercader de Barcelona. La Inquisición lo condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua.",
+   "spellings": [
+    "En Cacam"
+   ]
+  },
+  "caw": {
+   "descriptor": "Mujer del mercader Cacam, de Barcelona",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "El libro no dice su nombre. La Inquisición la condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua."
+  },
+  "hug": {
+   "name": "Franciscus Huguet",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Barcelona. La Inquisición lo condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua.",
+   "spellings": [
+    "franciscus huguet"
+   ]
+  },
+  "huw": {
+   "descriptor": "Mujer de Franciscus Huguet, de Barcelona",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "El libro no dice su nombre. La Inquisición la condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua."
+  },
+  "sol": {
+   "name": "Petrus Soler",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Barcelona. La Inquisición lo condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua."
+  },
+  "sow": {
+   "descriptor": "Mujer de Petrus Soler, de Barcelona",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "El libro no dice su nombre. La Inquisición la condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua."
+  },
+  "mpl": {
+   "name": "Maria dez Pla",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Barcelona, hija de Franciscus dez Pla. La Inquisición la condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua.",
+   "spellings": [
+    "Maria"
+   ]
+  },
+  "man": {
+   "name": "Maria",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Criada o esclava de un mercader de Barcelona. La Inquisición la condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua."
+  },
+  "eca": {
+   "name": "Elionor",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Barcelona, mujer de Franciscus de Calataiut. La Inquisición la condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua."
+  },
+  "tor": {
+   "name": "Joanna Torrosella",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Barcelona. La llamaban también Libiana. La Inquisición la condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua.",
+   "spellings": [
+    "Joanna Torrosella alias Libiana"
+   ]
+  },
+  "brg": {
+   "name": "Brigida",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Barcelona, mujer de Berengarius Bosch. La Inquisición la condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua."
+  },
+  "dio": {
+   "name": "Dionysia Benedicta",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "De Barcelona, mujer de Dionysius Benedicti. La Inquisición la condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua."
+  },
+  "phi": {
+   "name": "Philippa",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Vivía en Barcelona. Estaba casada con un hombre de apellido Falco. La Inquisición la condenó por hereje en Tarragona en 1501. Estaba ausente, y entregaron su estatua."
+  },
+  "mga": {
+   "name": "Fray Manuel Galceran",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Monje de Poblet, de más de sesenta años. La Inquisición lo condenó por hereje en Tarragona en 1501 y lo entregó al tribunal seglar."
+  },
+  "cat": {
+   "name": "Catharina",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Mujer de un corredor de Barcelona, Joannes Ferrer. La Inquisición la condenó por hereje en Tarragona en 1501 y la entregó al tribunal seglar."
+  }
+ },
+ "events": {
+  "ea": {
+   "title_es": "La Inquisición condena en Tarragona a veintidós personas muertas o huidas",
+   "type": "PROSECUTION",
+   "date": "1501-03-19",
+   "description_es": "Dos habían muerto y veinte habían huido. Eran de Tarragona, Falset, Montblanc, Cambrils y Riudoms. El libro no dice de qué herejía los acusaban.",
+   "source": "r3684",
+   "reality": "established",
+   "level": "main",
+   "place": "Tarragona",
+   "place_role": "happened",
+   "page": "pág. 329",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los veintidós condenados",
+     "group_code": "REL.PENANCED"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Tarragona",
+     "confidence": 90,
+     "reason": "El libro dice que de allí eran condenados de esta lista"
+    },
+    {
+     "place": "Falset (Tarragona)",
+     "confidence": 90,
+     "reason": "El libro dice que de allí eran condenados de esta lista"
+    },
+    {
+     "place": "Montblanc (Tarragona)",
+     "confidence": 90,
+     "reason": "El libro dice que de allí eran condenados de esta lista"
+    },
+    {
+     "place": "Cambrils (Tarragona)",
+     "confidence": 90,
+     "reason": "El libro dice que de allí eran condenados de esta lista"
+    },
+    {
+     "place": "Riudoms (Tarragona)",
+     "confidence": 90,
+     "reason": "El libro dice que de allí eran condenados de esta lista"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "eb": {
+   "title_es": "La Inquisición reconcilia en Tarragona a tres vecinos de Barcelona y los condena a cárcel perpetua",
+   "type": "PROSECUTION",
+   "date": "1501-08-01",
+   "description_es": "Eran un tejedor de velos, una viuda y una mujer casada. A dos ya los habían reconciliado antes.",
+   "source": "r3684",
+   "reality": "established",
+   "level": "main",
+   "place": "Tarragona",
+   "place_role": "happened",
+   "page": "págs. 329-330",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "target": "Los tres reconciliados",
+     "group_code": "REL.PENANCED"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Barcelona",
+     "confidence": 90,
+     "reason": "El libro dice que de allí eran condenados de esta lista"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "ebl": {
+   "title_es": "La Inquisición absuelve en Tarragona a Blanquina Dorla",
+   "type": "PROSECUTION",
+   "date": "1501-08-01",
+   "description_es": "El mismo día reconciliaron a otras tres personas. No se sabe de qué la acusaban.",
+   "source": "r3684",
+   "reality": "established",
+   "level": "main",
+   "place": "Tarragona",
+   "place_role": "happened",
+   "page": "págs. 329-330",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "exempt",
+     "basis": "text",
+     "target": "Blanquina Dorla",
+     "group_code": "REL.PENANCED"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Barcelona",
+     "confidence": 90,
+     "reason": "El libro dice que de allí eran condenados de esta lista"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "ec": {
+   "title_es": "La Inquisición reconcilia en Tarragona a seis personas y las condena a cárcel perpetua",
+   "type": "PROSECUTION",
+   "date": "1501-12-20",
+   "description_es": "Entre ellas hay un monje de Poblet y tres viudas. A cuatro ya las habían reconciliado antes, y a un mercader lo habían absuelto.",
+   "source": "r3684",
+   "reality": "established",
+   "level": "main",
+   "place": "Tarragona",
+   "place_role": "happened",
+   "page": "pág. 330",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "target": "Los seis reconciliados",
+     "group_code": "REL.PENANCED"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Barcelona",
+     "confidence": 90,
+     "reason": "El libro dice que de allí eran condenados de esta lista"
+    },
+    {
+     "place": "Valls (Tarragona)",
+     "confidence": 90,
+     "reason": "El libro dice que de allí eran condenados de esta lista"
+    },
+    {
+     "place": "Falset (Tarragona)",
+     "confidence": 90,
+     "reason": "El libro dice que de allí eran condenados de esta lista"
+    },
+    {
+     "place": "Montblanc (Tarragona)",
+     "confidence": 90,
+     "reason": "El libro dice que de allí eran condenados de esta lista"
+    },
+    {
+     "place": "Tarragona",
+     "confidence": 90,
+     "reason": "El libro dice que de allí eran condenados de esta lista"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "ed": {
+   "title_es": "La Inquisición condena en Tarragona a cuatro muertos y entrega sus estatuas",
+   "type": "PROSECUTION",
+   "date": "1501-12-20",
+   "description_es": "Uno había sido escribano del rey. Las estatuas pasaron al tribunal seglar. El libro no dice qué hizo con ellas.",
+   "source": "r3684",
+   "reality": "established",
+   "level": "main",
+   "place": "Tarragona",
+   "place_role": "happened",
+   "page": "pág. 330",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los cuatro muertos",
+     "group_code": "REL.PENANCED"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Barcelona",
+     "confidence": 90,
+     "reason": "El libro dice que de allí eran condenados de esta lista"
+    },
+    {
+     "place": "Girona",
+     "confidence": 90,
+     "reason": "El libro dice que de allí eran condenados de esta lista"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "ee": {
+   "title_es": "La Inquisición condena en Tarragona a veinte ausentes de Barcelona y entrega sus estatuas",
+   "type": "PROSECUTION",
+   "date": "1501-12-20",
+   "description_es": "Hay varios matrimonios y una criada o esclava. Las estatuas pasaron al tribunal seglar. El libro no dice adónde habían ido.",
+   "source": "r3684",
+   "reality": "established",
+   "level": "main",
+   "place": "Tarragona",
+   "place_role": "happened",
+   "page": "págs. 330-331",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los veinte ausentes",
+     "group_code": "REL.PENANCED"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Barcelona",
+     "confidence": 90,
+     "reason": "El libro dice que de allí eran condenados de esta lista"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "ef": {
+   "title_es": "La Inquisición entrega al tribunal seglar a un monje de Poblet y a una mujer de Barcelona",
+   "type": "PROSECUTION",
+   "date": "1501-12-20",
+   "description_es": "Los condenó en persona como herejes, en Tarragona. El libro no dice qué pena les dieron después.",
+   "source": "r3684",
+   "reality": "established",
+   "level": "main",
+   "place": "Tarragona",
+   "place_role": "happened",
+   "page": "pág. 331",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Manuel Galceran y Catharina",
+     "group_code": "REL.PENANCED"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Barcelona",
+     "confidence": 90,
+     "reason": "El libro dice que de allí eran condenados de esta lista"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "gma",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "Gabriel March quondam Mercader de falcet",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gma",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gma",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Falset (Tarragona)",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "gma",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "mercader",
+   "term": "Mercader",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "lun",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "Gracia Lunella quondam de Tarragona",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lun",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lun",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Tarragona",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "lun",
+   "predicate": "mother_of",
+   "source": "r3684",
+   "object": "bri",
+   "page": "pág. 329",
+   "quote": "mare dena Blanquina muller den Manuel Ribelles Calçater de Tarragona",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bri",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Tarragona",
+   "quote": "muller den Manuel Ribelles Calçater de Tarragona",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "interpretation_confidence": 88
+  },
+  {
+   "subject": "bri",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "mentioned",
+   "page": "pág. 329"
+  },
+  {
+   "subject": "fri",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "francesch Ribelles",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fri",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fri",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Falset (Tarragona)",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "bla",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "Blanca sa muller",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bla",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bla",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Falset (Tarragona)",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "bla",
+   "predicate": "spouse_of",
+   "source": "r3684",
+   "object": "fri",
+   "page": "pág. 329",
+   "quote": "francesch Ribelles. Blanca sa muller",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sal",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "na Salvada sa sogra",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sal",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sal",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Falset (Tarragona)",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "sal",
+   "predicate": "relative_of",
+   "source": "r3684",
+   "object": "fri",
+   "page": "pág. 329",
+   "quote": "na Salvada sa sogra",
+   "speaker": "administration",
+   "value": "suegra"
+  },
+  {
+   "subject": "ism",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "Isabel e Violant filles den Gabriel March",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ism",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ism",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Falset (Tarragona)",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "vim",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "Isabel e Violant filles den Gabriel March",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vim",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vim",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Falset (Tarragona)",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "gma",
+   "predicate": "father_of",
+   "source": "r3684",
+   "object": "ism",
+   "page": "pág. 329",
+   "quote": "filles den Gabriel March",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gma",
+   "predicate": "father_of",
+   "source": "r3684",
+   "object": "vim",
+   "page": "pág. 329",
+   "quote": "filles den Gabriel March",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ism",
+   "predicate": "sibling_of",
+   "source": "r3684",
+   "object": "vim",
+   "page": "pág. 329",
+   "quote": "Isabel e Violant filles den Gabriel March",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cap",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "Galceran Çaportella dela vila de Muntblanch",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cap",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cap",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Montblanc (Tarragona)",
+   "quote": "dela vila de Muntblanch",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ant",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "Antoni Calataiut sabater",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ant",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ant",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Cambrils (Tarragona)",
+   "quote": "sabater de Cambrils",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ant",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "zapatero",
+   "term": "sabater",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "isc",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "Isabel sa muller",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "isc",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "isc",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Cambrils (Tarragona)",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "isc",
+   "predicate": "spouse_of",
+   "source": "r3684",
+   "object": "ant",
+   "page": "pág. 329",
+   "quote": "Antoni Calataiut sabater. Isabel sa muller",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mac",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "Maria mare del dit Antoni de Cambrils",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mac",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mac",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Cambrils (Tarragona)",
+   "quote": "de Cambrils",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "mac",
+   "predicate": "mother_of",
+   "source": "r3684",
+   "object": "ant",
+   "page": "pág. 329",
+   "quote": "Maria mare del dit Antoni",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tec",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "Tecla muller de Miquel Muntfort filla den Gabriel funes de Riudolms",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tec",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tec",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Riudoms (Tarragona)",
+   "quote": "de Riudolms",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown",
+   "interpretation_confidence": 80
+  },
+  {
+   "subject": "tec",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Mujer de Miquel Muntfort e hija de Gabriel Funes",
+   "quote": "Tecla muller de Miquel Muntfort filla den Gabriel funes de Riudolms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "joa",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "Joan Alexandre fill dela vidua Alexandre",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "joa",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vid",
+   "predicate": "mother_of",
+   "source": "r3684",
+   "object": "joa",
+   "page": "pág. 329",
+   "quote": "fill dela vidua Alexandre",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vid",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretica",
+   "stance": "affirms",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "vid",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Ya la habían condenado por hereje",
+   "quote": "per heretica condemnada",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vid",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "mentioned",
+   "page": "pág. 329"
+  },
+  {
+   "subject": "lin",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "En Linas Sastre",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lin",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lin",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Tarragona",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "lin",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "sastre",
+   "term": "Sastre",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "lim",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "En Linas Sastre e sa muller",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lim",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lim",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Tarragona",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "lim",
+   "predicate": "spouse_of",
+   "source": "r3684",
+   "object": "lin",
+   "page": "pág. 329",
+   "quote": "En Linas Sastre e sa muller",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lif",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "Lo fillastre de dit Linas",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lif",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lif",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Tarragona",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "lif",
+   "predicate": "relative_of",
+   "source": "r3684",
+   "object": "lin",
+   "page": "pág. 329",
+   "quote": "Lo fillastre de dit Linas",
+   "speaker": "administration",
+   "value": "hijastro"
+  },
+  {
+   "subject": "fga",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "francina muller de Gabriel Garriga",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fga",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fga",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Tarragona",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "fga",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Mujer de Gabriel Garriga",
+   "quote": "francina muller de Gabriel Garriga",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tol",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "Loys Tolosa germa de Gabriel Tolosa",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tol",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tol",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Tarragona",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "tol",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Hermano de Gabriel Tolosa",
+   "quote": "Loys Tolosa germa de Gabriel Tolosa",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bto",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "Blanquina muller del dit Loys Tolosa",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bto",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bto",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Tarragona",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "bto",
+   "predicate": "spouse_of",
+   "source": "r3684",
+   "object": "tol",
+   "page": "pág. 329",
+   "quote": "Blanquina muller del dit Loys Tolosa",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bea",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "Beatriu muller den Guillem Alenya de Muntblanch",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bea",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bea",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Montblanc (Tarragona)",
+   "quote": "Guillem Alenya de Muntblanch",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown",
+   "interpretation_confidence": 85
+  },
+  {
+   "subject": "bea",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Mujer de Guillem Alenya",
+   "quote": "Beatriu muller den Guillem Alenya de Muntblanch",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vga",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "Violant muller den Loys Ribelles germana de mossen Lois Garriga prevere de Tarragona",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vga",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vga",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Mujer de Loys Ribelles y hermana de mosén Lois Garriga, presbítero de Tarragona",
+   "quote": "Violant muller den Loys Ribelles germana de mossen Lois Garriga prevere de Tarragona",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sog",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ea",
+   "value": "convicted",
+   "page": "pág. 329",
+   "quote": "La Sogra de mestre Antoni de Calatayut sabater de Cambrils",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-03-19"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sog",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sog",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Cambrils (Tarragona)",
+   "date": "..1501-03-19",
+   "page": "pág. 329",
+   "speaker": "administration",
+   "date_kind": "unknown",
+   "interpretation_confidence": 75
+  },
+  {
+   "subject": "sog",
+   "predicate": "relative_of",
+   "source": "r3684",
+   "object": "ant",
+   "page": "pág. 329",
+   "quote": "La Sogra de mestre Antoni de Calatayut sabater de Cambrils",
+   "speaker": "administration",
+   "value": "suegra",
+   "interpretation_confidence": 92
+  },
+  {
+   "subject": "gni",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "eb",
+   "value": "convicted",
+   "page": "págs. 329-330",
+   "quote": "Guillelmus Nicolai textor velorum",
+   "outcomes": [
+    {
+     "code": "reconciled",
+     "date": "1501-08-01"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "prison",
+     "state": "ordered",
+     "our_words": "cárcel perpetua"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gni",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "reconciliati",
+   "stance": "affirms",
+   "date": "1501-08-01",
+   "page": "págs. 329-330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gni",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "date": "1501-08-01",
+   "page": "págs. 329-330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gni",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "tejedor de velos",
+   "term": "textor velorum",
+   "date": "1501-08-01",
+   "page": "págs. 329-330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gni",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "A esta persona ya la habían reconciliado antes",
+   "quote": "fuit iam alias reconciliatus",
+   "date": "..1501-08-01",
+   "page": "págs. 329-330",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cfa",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "eb",
+   "value": "convicted",
+   "page": "págs. 329-330",
+   "quote": "Catharina falcona vidua uxor petri falco quondam",
+   "outcomes": [
+    {
+     "code": "reconciled",
+     "date": "1501-08-01"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "prison",
+     "state": "ordered",
+     "our_words": "cárcel perpetua"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cfa",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "reconciliati",
+   "stance": "affirms",
+   "date": "1501-08-01",
+   "page": "págs. 329-330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cfa",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "date": "1501-08-01",
+   "page": "págs. 329-330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cfa",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "A esta persona ya la habían reconciliado antes",
+   "quote": "fuit iam reconciliata",
+   "date": "..1501-08-01",
+   "page": "págs. 329-330",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cfa",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Viuda de Petrus Falco",
+   "quote": "vidua uxor petri falco quondam",
+   "date": "1501-08-01",
+   "page": "págs. 329-330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tux",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "eb",
+   "value": "convicted",
+   "page": "págs. 329-330",
+   "quote": "Angelina Tuxones uxor jacobi Tuxones reconciliati",
+   "outcomes": [
+    {
+     "code": "reconciled",
+     "date": "1501-08-01"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "prison",
+     "state": "ordered",
+     "our_words": "cárcel perpetua"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tux",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "reconciliati",
+   "stance": "affirms",
+   "date": "1501-08-01",
+   "page": "págs. 329-330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tux",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "date": "1501-08-01",
+   "page": "págs. 329-330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tux",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Mujer de Jacobus Tuxones, a quien ya habían reconciliado",
+   "quote": "uxor jacobi Tuxones reconciliati",
+   "date": "1501-08-01",
+   "page": "págs. 329-330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dor",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ebl",
+   "value": "accused",
+   "page": "págs. 329-330",
+   "quote": "fuit absoluta simpliciter Blanquina Dorla",
+   "outcomes": [
+    {
+     "code": "acquitted",
+     "date": "1501-08-01"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dor",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Mujer de Martinus Dorla",
+   "quote": "uxor Martini Dorla quondam de Barcinone",
+   "date": "1501-08-01",
+   "page": "págs. 329-330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dor",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "de Barcinone",
+   "date": "..1501-08-01",
+   "page": "págs. 329-330",
+   "speaker": "administration",
+   "interpretation_confidence": 85
+  },
+  {
+   "subject": "bal",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ec",
+   "value": "convicted",
+   "page": "pág. 330",
+   "quote": "Gabriel ballester mercator Civitatis Barcinone",
+   "outcomes": [
+    {
+     "code": "reconciled",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "prison",
+     "state": "ordered",
+     "our_words": "cárcel perpetua"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bal",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "reconciliati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bal",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Civitatis Barcinone",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bal",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "mercader",
+   "term": "mercator",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bal",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Antes lo habían absuelto",
+   "quote": "fuerat prius absolutus",
+   "date": "..1501-12-20",
+   "page": "pág. 330",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rem",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ec",
+   "value": "convicted",
+   "page": "pág. 330",
+   "quote": "frater Thomas remirez Monachus Monasterii populeti",
+   "outcomes": [
+    {
+     "code": "reconciled",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "prison",
+     "state": "ordered",
+     "our_words": "cárcel perpetua"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rem",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "reconciliati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rem",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "monje del monasterio de Poblet",
+   "term": "Monachus",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rem",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "A esta persona ya la habían reconciliado antes",
+   "quote": "fuerat iam alias reconciliatus",
+   "date": "..1501-12-20",
+   "page": "pág. 330",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  },
+  {
+   "subject": "roi",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ec",
+   "value": "convicted",
+   "page": "pág. 330",
+   "quote": "Blanquina roia vidua ville de valls Campi Tarracon",
+   "outcomes": [
+    {
+     "code": "reconciled",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "prison",
+     "state": "ordered",
+     "our_words": "cárcel perpetua"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "roi",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "reconciliati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "roi",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Valls (Tarragona)",
+   "quote": "ville de valls Campi Tarracon",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fan",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ec",
+   "value": "convicted",
+   "page": "pág. 330",
+   "quote": "francina fanera vidua ville de falcet diocesis Tarracon",
+   "outcomes": [
+    {
+     "code": "reconciled",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "prison",
+     "state": "ordered",
+     "our_words": "cárcel perpetua"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fan",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "reconciliati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fan",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Falset (Tarragona)",
+   "quote": "ville de falcet diocesis Tarracon",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gom",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ec",
+   "value": "convicted",
+   "page": "pág. 330",
+   "quote": "Elionor uxor Joannis Gomis ville Montisalbi",
+   "outcomes": [
+    {
+     "code": "reconciled",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "prison",
+     "state": "ordered",
+     "our_words": "cárcel perpetua"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gom",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "reconciliati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gom",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Montblanc (Tarragona)",
+   "quote": "ville Montisalbi",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gom",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Mujer de Joannes Gomis",
+   "quote": "uxor Joannis Gomis",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "roi",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "A esta persona ya la habían reconciliado antes",
+   "quote": "fuerat iam alias reconciliata",
+   "date": "..1501-12-20",
+   "page": "pág. 330",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fan",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "A esta persona ya la habían reconciliado antes",
+   "quote": "fuerat iam alias reconciliata",
+   "date": "..1501-12-20",
+   "page": "pág. 330",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gom",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "A esta persona ya la habían reconciliado antes",
+   "quote": "fuerat iam alias reconciliata",
+   "date": "..1501-12-20",
+   "page": "pág. 330",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gal",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ec",
+   "value": "convicted",
+   "page": "pág. 330",
+   "quote": "Gabriela Joanna Galtera vidua de Sarria diocesis Barcinone habitatrix Tarracone",
+   "outcomes": [
+    {
+     "code": "reconciled",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "prison",
+     "state": "ordered",
+     "our_words": "cárcel perpetua"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gal",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "reconciliati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gal",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Tarragona",
+   "quote": "habitatrix Tarracone",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gal",
+   "predicate": "native_of",
+   "source": "r3684",
+   "value": "Sarrià (Barcelona)",
+   "quote": "de Sarria diocesis Barcinone",
+   "page": "pág. 330",
+   "speaker": "administration",
+   "interpretation_confidence": 80
+  },
+  {
+   "subject": "gal",
+   "predicate": "called",
+   "source": "r3684",
+   "value": "cristiana de nacimiento",
+   "term": "Christiana de natura",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "roi",
+   "predicate": "marital_status",
+   "source": "r3684",
+   "value": "viuda",
+   "quote": "vidua",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fan",
+   "predicate": "marital_status",
+   "source": "r3684",
+   "value": "viuda",
+   "quote": "vidua",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gal",
+   "predicate": "marital_status",
+   "source": "r3684",
+   "value": "viuda",
+   "quote": "vidua",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pfa",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ed",
+   "value": "convicted",
+   "page": "pág. 330",
+   "quote": "Paulus falco quondam pellerius Barcinone",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pfa",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pfa",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "hereticis",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pfa",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "date": "..1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "pfa",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "pellejero",
+   "term": "pellerius",
+   "date": "..1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "san",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ed",
+   "value": "convicted",
+   "page": "pág. 330",
+   "quote": "Gondissalvus de Sanctos quondam",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "san",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "san",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "hereticis",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "san",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "date": "..1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "vdl",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ed",
+   "value": "convicted",
+   "page": "pág. 330",
+   "quote": "Michael Vidal Scriba Regius",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vdl",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vdl",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "hereticis",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vdl",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "date": "..1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "vdl",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "escribano del rey",
+   "term": "Scriba Regius",
+   "date": "..1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ala",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ed",
+   "value": "convicted",
+   "page": "pág. 330",
+   "quote": "Lodovicus de Ala quondam mercator Gerunde",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ala",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ala",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "hereticis",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ala",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Girona",
+   "quote": "mercator Gerunde",
+   "date": "..1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ala",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "mercader",
+   "term": "mercator",
+   "date": "..1501-12-20",
+   "page": "pág. 330",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "jse",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "Joannes Sever filius Bonanati Sever quondam",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "jse",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "jse",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "jse",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "jse",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Hijo de Bonanatus Sever, ya muerto",
+   "quote": "filius Bonanati Sever quondam",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bse",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "Bonanatus Sever filius Michael Sever quondam",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bse",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bse",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bse",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "bse",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Hijo de Michael Sever",
+   "quote": "filius Michael Sever quondam",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dbe",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "Dalmatius Benet",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dbe",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dbe",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dbe",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "fbe",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "francina eius uxor",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fbe",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fbe",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fbe",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "fbe",
+   "predicate": "spouse_of",
+   "source": "r3684",
+   "object": "dbe",
+   "page": "págs. 330-331",
+   "quote": "Dalmatius Benet. francina eius uxor",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cas",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "En Castello Mallorqui",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cas",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cas",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cas",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "cas",
+   "predicate": "native_of",
+   "source": "r3684",
+   "value": "Mallorca",
+   "quote": "En Castello Mallorqui",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "interpretation_confidence": 80
+  },
+  {
+   "subject": "pbo",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "Petrus Bosch",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pbo",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pbo",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pbo",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "cbo",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "Constancia eius uxor",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cbo",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cbo",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cbo",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "cbo",
+   "predicate": "spouse_of",
+   "source": "r3684",
+   "object": "pbo",
+   "page": "págs. 330-331",
+   "quote": "Petrus Bosch. Constancia eius uxor",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cac",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "En Cacam mercader",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cac",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cac",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cac",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "cac",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "mercader",
+   "term": "mercader",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "caw",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "uxor ipsius Cacam",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "caw",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "caw",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "caw",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "caw",
+   "predicate": "spouse_of",
+   "source": "r3684",
+   "object": "cac",
+   "page": "págs. 330-331",
+   "quote": "uxor ipsius Cacam",
+   "speaker": "administration"
+  },
+  {
+   "subject": "hug",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "franciscus huguet",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "hug",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "hug",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "hug",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "huw",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "franciscus huguet. uxor ipsius",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "huw",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "huw",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "huw",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "huw",
+   "predicate": "spouse_of",
+   "source": "r3684",
+   "object": "hug",
+   "page": "págs. 330-331",
+   "quote": "franciscus huguet. uxor ipsius",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sol",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "Petrus Soler",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sol",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sol",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sol",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "sow",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "Petrus Soler. uxor eius",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sow",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sow",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sow",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "sow",
+   "predicate": "spouse_of",
+   "source": "r3684",
+   "object": "sol",
+   "page": "págs. 330-331",
+   "quote": "Petrus Soler. uxor eius",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mpl",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "Maria filia francisci dez pla",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mpl",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mpl",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mpl",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "mpl",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Hija de Franciscus dez Pla",
+   "quote": "Maria filia francisci dez pla",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "man",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "Maria ancilla Benedicti de ferreres mercatoris quondam",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "man",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "man",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "man",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "man",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "criada o esclava del mercader Benedictus de Ferreres; el libro no aclara cuál de las dos cosas",
+   "term": "ancilla",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "eca",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "Elionor uxor francisci de Calataiut",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "eca",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "eca",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "eca",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "eca",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Mujer de Franciscus de Calataiut",
+   "quote": "uxor francisci de Calataiut",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tor",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "Joanna Torrosella alias Libiana",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tor",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tor",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tor",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "brg",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "Brigida uxor Berengarii Bosch",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "brg",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "brg",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "brg",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "brg",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Mujer de Berengarius Bosch",
+   "quote": "uxor Berengarii Bosch",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dio",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "Dionysia Benedicta uxor Dionysii Benedicti",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dio",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dio",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dio",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "dio",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Mujer de Dionysius Benedicti",
+   "quote": "uxor Dionysii Benedicti",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "phi",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ee",
+   "value": "convicted",
+   "page": "págs. 330-331",
+   "quote": "Philippa uxor den falco de Gerona",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "effigy",
+     "state": "carried_out",
+     "our_words": "entregaron su estatua al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "phi",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "phi",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "phi",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Omnes Incole Barcinone",
+   "date": "..1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "phi",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Mujer de Falco de Girona y hermana de Francina, la mujer de Gabriel Benedicto",
+   "quote": "uxor den falco de Gerona soror francine uxoris Gabriel benedicto",
+   "date": "1501-12-20",
+   "page": "págs. 330-331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mga",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ef",
+   "value": "convicted",
+   "page": "pág. 331",
+   "quote": "frater Manuel Galceran Monachus Monasterii Populeti hereticus famosissimus",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "other",
+     "state": "ordered",
+     "our_words": "entregado en persona al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mga",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mga",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mga",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "monje del monasterio de Poblet",
+   "term": "Monachus",
+   "date": "1501-12-20",
+   "page": "pág. 331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mga",
+   "predicate": "age",
+   "source": "r3684",
+   "value": "más de 60 años",
+   "quote": "erat Sexagenarius et ultra",
+   "date": "1501-12-20",
+   "page": "pág. 331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mga",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Decía que llevaba cuarenta y siete años de monje",
+   "quote": "Iste dicebat quod erat xxxxvii Anni quod receperat habitum",
+   "date": "1501-12-20",
+   "page": "pág. 331",
+   "speaker": "self",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cat",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ef",
+   "value": "convicted",
+   "page": "pág. 331",
+   "quote": "Catharina uxor Joannis ferrer Curritoris Barcinone",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1501-12-20"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "other",
+     "state": "ordered",
+     "our_words": "entregado en persona al tribunal seglar"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cat",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "condemnati",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cat",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1501-12-20",
+   "page": "pág. 331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cat",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "date": "1501-12-20",
+   "page": "pág. 331",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cat",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Mujer del corredor Joannes Ferrer",
+   "quote": "uxor Joannis ferrer Curritoris Barcinone",
+   "date": "1501-12-20",
+   "page": "pág. 331",
+   "speaker": "administration"
+  }
+ ],
+ "readings": [
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 1 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 2 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 1 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 1 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 2 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 1 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}
