@@ -19,3 +19,4 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [corona-aragon-moriscos-03](corona-aragon-moriscos-03/report.md) | 6.0.10 | Moriscos of Aragon, Catalonia and Valencia in the chancery registers, 1529-1557 |
 | [corona-aragon-cautivos-02](corona-aragon-cautivos-02/report.md) | 6.0.11 | Captives and ransoms in the chancery registers of the Crown of Aragon, 1482-1516 |
 | [corona-aragon-cautivos-03](corona-aragon-cautivos-03/report.md) | 6.0.12 | Captives and slaves in the chancery registers of the Crown of Aragon, 1492-1555 |
+| [corona-aragon-ciutadella-1558-01](corona-aragon-ciutadella-1558-01/report.md) | 6.0.13 | The people of Ciutadella de Menorca carried off in 1558, and their ransoms |
