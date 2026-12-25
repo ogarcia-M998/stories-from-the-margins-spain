@@ -76,3 +76,6 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [inquisicion-barcelona-03](inquisicion-barcelona-03/report.md) | 6.0.37 | the Inquisition in Barcelona, August 1488: the condemned and the second procession |
 | [inquisicion-barcelona-04](inquisicion-barcelona-04/report.md) | 6.0.37 | the Inquisition in Barcelona, 1489 |
 | [vaqueiros-prensa-15](vaqueiros-prensa-15/report.md) | 6.0.37 | 23 press pieces on the vaqueiros de alzada, 1879-1935 |
+| [pleitos-libertad-segovia-1511-1632-01](pleitos-libertad-segovia-1511-1632-01/report.md) | 6.0.38 | two lawsuits for freedom, Isabel de Salamanca 1511 and Catalina González 1629-1632, whole text |
+| [inquisicion-barcelona-05](inquisicion-barcelona-05/report.md) | 6.0.38 | the Inquisition in Barcelona, 16 August 1488: women of the second procession |
+| [inquisicion-barcelona-06](inquisicion-barcelona-06/report.md) | 6.0.38 | the Inquisition in Barcelona: women of the second procession, 1488, and the condemned of October 1489 |
