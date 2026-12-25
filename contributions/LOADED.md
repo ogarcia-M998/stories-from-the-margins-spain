@@ -44,3 +44,7 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [pares-imagenes-01](pares-imagenes-01/report.md) | 6.0.27 | Three documents read whole in the images of PARES: Misol of Zamora 1487-1491, Miguel Diarte 1498, the women of the brothel of Medina del Campo 1489 |
 | [vaqueiros-navia-03](vaqueiros-navia-03/report.md) | 6.0.27 | The vaqueiros of Navia and their pastures of Busantiane and Caborno, 1485-1587 |
 | [corona-aragon-mudejares-05](corona-aragon-mudejares-05/report.md) | 6.0.27 | Twenty-two letters on Muslims, converts and enslaved people of the Crown of Aragon, 1480-1510 |
+| [corona-aragon-mudejares-06](corona-aragon-mudejares-06/report.md) | 6.0.28 | 16 letters on the Muslim quarters of the Crown of Aragon, 1479-1515 |
+| [vaqueiros-acevedo-04](vaqueiros-acevedo-04/report.md) | 6.0.28 | The vaqueiros in the documents copied by Bernardo Acevedo, 1893 |
+| [pares-imagenes-02](pares-imagenes-02/report.md) | 6.0.28 | Four Simancas letters read whole in the images of PARES: San Antón (1480), the belt-makers and pedlars and the sales tax (1491), the charcoal of Córdoba (1492), Juan de Acosta, Greek (1499) |
+| [pares-imagenes-03](pares-imagenes-03/report.md) | 6.0.28 | Eight documents read in the images of PARES: the expulsion of the gitanos of Valencia (1624), Teresa de Jesús (1762), María Hernández (1539), Rafaela Mendoza (1689), pilgrims, trades of Seville, tile-makers of Cazalla |
