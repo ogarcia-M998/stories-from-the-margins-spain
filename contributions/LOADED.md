@@ -17,3 +17,4 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [corona-aragon-nicolau-01](corona-aragon-nicolau-01/report.md) | 6.0.8 | The children of Bernat Nicolau of Ibiza against their father, 1506 |
 | [corona-aragon-moriscos-02](corona-aragon-moriscos-02/report.md) | 6.0.9 | "New converts": moriscos of Aragon, Catalonia and Valencia in the chancery registers, 1533-1559 |
 | [corona-aragon-moriscos-03](corona-aragon-moriscos-03/report.md) | 6.0.10 | Moriscos of Aragon, Catalonia and Valencia in the chancery registers, 1529-1557 |
+| [corona-aragon-cautivos-02](corona-aragon-cautivos-02/report.md) | 6.0.11 | Captives and ransoms in the chancery registers of the Crown of Aragon, 1482-1516 |
