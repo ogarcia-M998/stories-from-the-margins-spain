@@ -88,66 +88,66 @@
 
 ### sources
 
-Layer: sources. One document, book or notice, by its reference. Nothing here is a judgement of ours except where said. Rows today: 3,470.
+Layer: sources. One document, book or notice, by its reference. Nothing here is a judgement of ours except where said. Rows today: 3,502.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `id` 🔑 | text | yes | Identifier F-…. Given once and never changed, even if the reference is corrected |  | 100% | F-5912d4b37cd5 |
-| `shelfmark` | text |  | Archive reference |  | 92% | AHN, CONSEJOS, L.1407, Exp.116 |
-| `title` | text |  | Title. Often a description given by the archive or by us, not the document's own |  | 10% | F. Siles Guerrero, Takurunna 1 (2011) |
+| `id` 🔑 | text | yes | Identifier F-…. Given once and never changed, even if the reference is corrected |  | 100% | F-59471453e24d |
+| `shelfmark` | text |  | Archive reference |  | 92% | AHN, CONSEJOS, 8937, Exp.9 |
+| `title` | text |  | Title. Often a description given by the archive or by us, not the document's own |  | 9% | F. Siles Guerrero, Takurunna 1 (2011) |
 | `type` | text |  | Kind of source | codes: [source_type](#codes-source_type) | 99% | case_file |
-| `date` | text |  | Date; if readers date it differently, the range that holds them all |  | 89% | 1633-03-18 |
+| `date` | text |  | Date; if readers date it differently, the range that holds them all |  | 89% | 1636 |
 | `url` | text |  | Web address |  | 81% | https://navarra.archivoabierto.es/portalArchivo/ |
-| `pares_id` | text |  | Identifier in PARES, the portal of the Spanish archives |  | 31% | 2566585 |
+| `pares_id` | text |  | Identifier in PARES, the portal of the Spanish archives |  | 31% | 2566456 |
 | `variants` | JSON text |  | Other ways its reference has been written in our reports |  | <1% | ["AHN, Inquisición, 3725,Exp.208"] |
 | `reuse` | text | yes | On what terms its words may be published | codes: [reuse](#codes-reuse) | 100% | unknown |
 | `credit` | text |  | The credit line the archive or publisher asks for |  | — | — |
-| `found_by` | text |  | The search that led to it. Empty = nobody noted it | → [`searches`](#searches).`id` | 38% | quincalleros-gaceta-madrid |
+| `found_by` | text |  | The search that led to it. Empty = nobody noted it | → [`searches`](#searches).`id` | 37% | quincalleros-gaceta-madrid |
 
 ### readings
 
-Layer: sources. Which images of a source were read, which were not, and what was not found there. With this, a silence can count. Rows today: 319.
+Layer: sources. Which images of a source were read, which were not, and what was not found there. With this, a silence can count. Rows today: 368.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `source_id` | text | yes | Source | → [`sources`](#sources).`id` | 100% | F-71144bf2abb7 |
-| `images_read` | text |  | Images, folios or pages read |  | 100% | 29 |
-| `images_not_read` | text |  | Those left unread |  | 10% | imágenes de las páginas |
+| `source_id` | text | yes | Source | → [`sources`](#sources).`id` | 100% | F-70cbcd416910 |
+| `images_read` | text |  | Images, folios or pages read |  | 100% | 334-342 |
+| `images_not_read` | text |  | Those left unread |  | 16% | el resto de la página |
 | `not_found` | text |  | What was looked for and does not appear |  | — | — |
 | `reader` | text |  | Kind of reader | codes: [reader](#codes-reader) | 100% | ai_model |
 | `read_on` | text |  | Date |  | 100% | 2026-12-25 |
 | `report` | text |  | Report |  | — | — |
-| `batch` | text |  | Batch | → [`batches`](#batches).`batch` | 100% | corona-aragon-cautivos-07 |
+| `batch` | text |  | Batch | → [`batches`](#batches).`batch` | 100% | corona-aragon-cautivos-08 |
 
 ### passages
 
-Layer: passages. Words copied from a source, and nothing else: no summary, no score, no judgement. Never changed. A better reading is another passage; one that turns out to hold words of ours is withdrawn, with a reason, to the table withdrawn. Rows today: 6,968.
+Layer: passages. Words copied from a source, and nothing else: no summary, no score, no judgement. Never changed. A better reading is another passage; one that turns out to hold words of ours is withdrawn, with a reason, to the table withdrawn. Rows today: 7,046.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `id` 🔑 | text | yes | Identifier T-…; depends on the source and the words, so any change of a letter would give another |  | 100% | T-51ed0782d25e |
-| `source_id` | text | yes | The document the words belong to | → [`sources`](#sources).`id` | 100% | F-5aa1425c961a |
+| `id` 🔑 | text | yes | Identifier T-…; depends on the source and the words, so any change of a letter would give another |  | 100% | T-51d6161635ef |
+| `source_id` | text | yes | The document the words belong to | → [`sources`](#sources).`id` | 100% | F-5a81b1e8c83a |
 | `read_in_source_id` | text |  | The edition, study, catalogue or later file where we read them, if it was not the document itself | → [`sources`](#sources).`id` | <1% | F-b7150a085ace |
-| `text` | text | yes | The words, exactly as the reader wrote them down, with the reader's signs |  | 100% | de nacion Verberisco |
+| `text` | text | yes | The words, exactly as the reader wrote them down, with the reader's signs |  | 100% | de mas baxa esphera |
 | `languages` | JSON text |  | Languages (ISO codes); empty = not recorded |  | <1% | ["es"] |
 | `words_by` | text | yes | Whose words they are | codes: [words_by](#codes-words_by) | 100% | document |
 | `words_by_basis` | text | yes | Whether a rule or a reader decided whose words they are | codes: [decided_how](#codes-decided_how) | 100% | rule |
 | `read_from` | text |  | What was looked at to read them | codes: [read_from](#codes-read_from) | 100% | image |
-| `report` | text |  | Report in which the reading was first written down |  | 100% | economia-local/datos_alcala-rentas.csv |
+| `report` | text |  | Report in which the reading was first written down |  | 100% | economia-local/datos_alcala-despensa.csv |
 | `report_hash` | text | yes | Frozen copy of that report in data/frozen-reports/ |  | 100% | 40dd2e0c7a7b585c |
 | `recorded_on` | text |  | Date on which it entered this table |  | 100% | 2026-12-23 |
 
 ### passage_locations
 
-Layer: passages. Where in the document the words stand. The same words on two folios have two rows. Rows are only added. Rows today: 7,593.
+Layer: passages. Where in the document the words stand. The same words on two folios have two rows. Rows are only added. Rows today: 7,672.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-517fed9bba6b |
-| `page` | text |  | Place as cited by the reader |  | 87% | im. 3 |
-| `folio` | text |  | Folio or page, taken from it |  | 30% | 202 |
-| `image_from` | whole number |  | First image, taken from it |  | 36% | 9 |
-| `image_to` | whole number |  | Last image |  | 36% | 11 |
+| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-5166f2b4dc53 |
+| `page` | text |  | Place as cited by the reader |  | 87% | imagen 17 |
+| `folio` | text |  | Folio or page, taken from it |  | 31% | 200-201 |
+| `image_from` | whole number |  | First image, taken from it |  | 35% | 9 |
+| `image_to` | whole number |  | Last image |  | 35% | 11 |
 | `position` | text |  | Where on the page: body, margin… | codes: [position](#codes-position) | — | — |
 | `hand` | text |  | A different hand, as described by the reader |  | — | — |
 | `image_hash` | text |  | Fingerprint of the image, to find it again |  | — | — |
@@ -158,32 +158,32 @@ Layer: passages. Where in the document the words stand. The same words on two fo
 
 ### records
 
-Layer: statements. One person as found in one batch of reading, before joining. Kept so that every join can be undone, and as the list that leads from any old identifier to today's person. Rows today: 12,103.
+Layer: statements. One person as found in one batch of reading, before joining. Kept so that every join can be undone, and as the list that leads from any old identifier to today's person. Rows today: 12,408.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `id` 🔑 | text | yes | Identifier P-… of the record. Never changes |  | 100% | P-55b1920c307f |
-| `person_id` | text | yes | Person it belongs to today | → [`persons`](#persons).`id` | 100% | P-506743d746f8 |
-| `batch` | text | yes | Batch it came in | → [`batches`](#batches).`batch` | 100% | esclavitud-vidas-01 |
-| `local_key` | text | yes | Key inside the batch |  | 100% | antonio-mireles-palencia |
+| `id` 🔑 | text | yes | Identifier P-… of the record. Never changes |  | 100% | P-5565dd9a3a7d |
+| `person_id` | text | yes | Person it belongs to today | → [`persons`](#persons).`id` | 100% | P-5032789bdbaf |
+| `batch` | text | yes | Batch it came in | → [`batches`](#batches).`batch` | 100% | esclavitud-vidas-03 |
+| `local_key` | text | yes | Key inside the batch |  | 100% | archv-salas-caja-1725-2--maria-teresa-arsbet-reinarte |
 | `name` | text |  | Name in this record. A decision never writes over it |  | 91% | María Miró |
-| `descriptor` | text |  | Description used when there is no name |  | 9% | cura de Fonfría en 1760 |
+| `descriptor` | text |  | Description used when there is no name |  | 9% | cristiana vieja, mujer de Pedro Manzano |
 | `sex` | text |  | Sex as classed in this record | codes: [sex](#codes-sex) | 100% | male |
 | `level` | text | yes | Level given in this record | codes: [level](#codes-level) | 100% | connected |
-| `reason` | text |  | Why it was recorded |  | 35% | citado en la filiación o como cónyuge |
-| `summary_es` | text |  | Summary in Spanish |  | 80% | Familiar que entra en el Colegio el 20 de octubre de 1550. |
+| `reason` | text |  | Why it was recorded |  | 34% | citado en la filiación o como cónyuge |
+| `summary_es` | text |  | Summary in Spanish |  | 80% | Factor holandés, natural de Ámsterdam, en Tidore en 1606. |
 | `life_story_es` | text |  | Life story in Spanish |  | 4% | — |
-| `not_to_confuse_with` | text |  | Similar people who are someone else |  | 17% | entierro del 1686-01-01 |
-| `note` | text |  | Free note |  | 21% | OCR «Gruz Seríame», «Carboneros» |
+| `not_to_confuse_with` | text |  | Similar people who are someone else |  | 17% | entierro del 1665-01-23 |
+| `note` | text |  | Free note |  | 20% | OCR «Gruz Seríame», «Carboneros» |
 
 ### names
 
-Layer: statements. Every form of a name, for searching. Rows today: 13,719.
+Layer: statements. Every form of a name, for searching. Rows today: 14,057.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `record_id` | text | yes | Record that gives this form | → [`records`](#records).`id` | 100% | P-5553b49c8706 |
-| `person_id` | text | yes | Person | → [`persons`](#persons).`id` | 100% | P-4fb735115e40 |
+| `record_id` | text | yes | Record that gives this form | → [`records`](#records).`id` | 100% | P-54d43255b95a |
+| `person_id` | text | yes | Person | → [`persons`](#persons).`id` | 100% | P-4f58ccf83427 |
 | `wording` | text | yes | A form of the name. As the document writes it only when source_basis is stated or found_in_passage |  | 100% | María Miró |
 | `type` | text | yes | What kind of name it is | codes: [name_type](#codes-name_type) | 100% | main |
 | `source_id` | text |  | The document the form is taken from. Read it with source_basis: only with stated or found_in_passage is it known that the document writes it so | → [`sources`](#sources).`id` | 91% | F-58675eb3357f |
@@ -192,25 +192,25 @@ Layer: statements. Every form of a name, for searching. Rows today: 13,719.
 | `date_text` | text |  | When it was used, if the source says |  | 1% | ..1504-04-01 |
 | `doubtful` | 0 or 1 | yes | 1 if the reading of the name is doubtful |  | 100% | 0 |
 | `search_key` | text | yes | The same name without accents or capitals |  | 100% | maria miro |
-| `loose_key` | text | yes | A looser key that puts common old spellings together (Joseph and José, x and j, b and v). It finds; it does not prove |  | 100% | gabriel kortes |
+| `loose_key` | text | yes | A looser key that puts common old spellings together (Joseph and José, x and j, b and v). It finds; it does not prove |  | 100% | gabriel ioan |
 
 ### versions
 
-Layer: statements. One event or collective as told in one batch, before joining. Kept so that every join can be undone. Rows today: 6,200.
+Layer: statements. One event or collective as told in one batch, before joining. Kept so that every join can be undone. Rows today: 6,268.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `id` 🔑 | text | yes | Identifier E-… or C-… of the version. Never changes |  | 100% | E-33d55beccde7 |
-| `entity_id` | text | yes | Event or collective it belongs to today | → [`entities`](#entities).`id` | 100% | E-33a46010f953 |
-| `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | 100% | corona-aragon-mudejares-03 |
-| `local_key` | text | yes | Key inside the batch |  | 100% | ev-1873-130 |
-| `title_es` | text | yes | Title of the event, or description of the collective |  | 100% | Las presas mandan avisos escondidos en la comida y la ropa |
-| `description_es` | text |  | What happened |  | 84% | Gaceta de Madrid, 1876/309. Asuntos recogidos: hurto |
-| `source_id` | text |  | Source | → [`sources`](#sources).`id` | 100% | F-5d416a603a20 |
-| `page` | text |  | Page |  | 72% | f. 241v-242r, img 264-265 |
+| `id` 🔑 | text | yes | Identifier E-… or C-… of the version. Never changes |  | 100% | E-333c6e902ef0 |
+| `entity_id` | text | yes | Event or collective it belongs to today | → [`entities`](#entities).`id` | 100% | E-330c6e3e2538 |
+| `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | 100% | corona-aragon-mudejares-04 |
+| `local_key` | text | yes | Key inside the batch |  | 100% | ev-1872-324 |
+| `title_es` | text | yes | Title of the event, or description of the collective |  | 100% | Las dos hijas solteras de Isabel de Sada |
+| `description_es` | text |  | What happened |  | 83% | Gaceta de Madrid, 1879/237. Asuntos recogidos: hurto |
+| `source_id` | text |  | Source | → [`sources`](#sources).`id` | 100% | F-5d28f6b2c178 |
+| `page` | text |  | Page |  | 73% | f. 27v |
 | `method` | text |  | How it was read | codes: [method](#codes-method) | 100% | image |
 | `speaker` | text |  | Who tells it | codes: [speaker](#codes-speaker) | 14% | litigant |
-| `speaker_name` | text |  | Name or description of the speaker |  | 8% | calatayud |
+| `speaker_name` | text |  | Name or description of the speaker |  | 7% | caboto |
 | `reading_confidence` | number |  | 0 to 100: is the text read correctly? |  | 24% | 90.0 |
 | `interpretation_confidence` | number |  | 0 to 100: is the meaning right? |  | 12% | 88.0 |
 | `status` | text | yes | Whether it stands | codes: [status](#codes-status) | 100% | current |
@@ -218,14 +218,14 @@ Layer: statements. One event or collective as told in one batch, before joining.
 
 ### event_impacts
 
-Layer: statements. What an event changed, for whom, and by what means. Rows today: 2,332.
+Layer: statements. What an event changed, for whom, and by what means. Rows today: 2,377.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `id` 🔑 | text | yes | Identifier |  | 100% | I-59d905386f37 |
-| `event_id` | text | yes | Event | → [`events`](#events).`id` | 100% | E-55fc91acef9f |
-| `version_id` | text | yes | Version that says so |  | 100% | E-558c6622735b |
-| `group_code` | text |  | Group affected, if it was aimed at one | → [`groups`](#groups).`code` | 69% | LEG.CAPTIVE |
+| `id` 🔑 | text | yes | Identifier |  | 100% | I-5954314bff73 |
+| `event_id` | text | yes | Event | → [`events`](#events).`id` | 100% | E-5635082884d9 |
+| `version_id` | text | yes | Version that says so |  | 100% | E-55fc91acef9f |
+| `group_code` | text |  | Group affected, if it was aimed at one | → [`groups`](#groups).`code` | 70% | LEG.CAPTIVE |
 | `applies_to_sex` | text |  | Filled if a speaker says that the rule or harm falls on women, or on men, as such. Never our inference: that is a claim gender_reading | codes: [sex](#codes-sex) | <1% | female |
 | `compared_with` | text |  | Who, in the words of the report, was treated otherwise in the same matter |  | — | — |
 | `domain` | text | yes | Side of life affected | codes: [domain](#codes-domain) | 100% | liberty |
@@ -234,34 +234,34 @@ Layer: statements. What an event changed, for whom, and by what means. Rows toda
 | `grounds` | JSON text |  | Reasons a speaker gives | codes: [grounds](#codes-grounds) | 1% | ["religion"] |
 | `speaker` | text |  | Who gives those reasons, or says on whom it falls | codes: [speaker](#codes-speaker) | <1% | inquisition |
 | `scope_ordered` | text |  | Reach as ordered | codes: [scope](#codes-scope) | 5% | locality |
-| `scope_documented` | text |  | Reach as documented | codes: [scope](#codes-scope) | 66% | locality |
+| `scope_documented` | text |  | Reach as documented | codes: [scope](#codes-scope) | 65% | locality |
 | `basis` | text | yes | Text, documented consequence or inference | codes: [impact_basis](#codes-impact_basis) | 100% | text |
-| `target` | text |  | Who or what was affected, in our words |  | 31% | Los arrendadores del baño |
+| `target` | text |  | Who or what was affected, in our words |  | 32% | Los cautivos cristianos de la armada |
 | `agent` | text |  | Who did it, in our words |  | 12% | Real Fisco de la Inquisición |
 | `note` | text |  | Free note |  | 2% | El texto premia la limpieza; no nombra a conversos. |
 
 ### claims
 
-Layer: statements. The centre of the database. One row = one source says one thing about a person, an event or a collective. Claims that turn out false stay, marked. Rows today: 71,256.
+Layer: statements. The centre of the database. One row = one source says one thing about a person, an event or a collective. Claims that turn out false stay, marked. Rows today: 72,436.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `id` 🔑 | text | yes | Identifier H-…. Given once and never changed, even if the claim is corrected |  | 100% | H-545a1ac03ea6 |
-| `subject` | text | yes | Who or what the claim is about | → [`entities`](#entities).`id` | 100% | P-070757b686bd |
+| `id` 🔑 | text | yes | Identifier H-…. Given once and never changed, even if the claim is corrected |  | 100% | H-546e49c3e24f |
+| `subject` | text | yes | Who or what the claim is about | → [`entities`](#entities).`id` | 100% | P-07149f0dd91a |
 | `predicate` | text | yes | What is said: a property (age, occupation), a tie (mother_of), a part in an event, or a statement about an event or collective. Read it as: subject IS predicate object | codes: [predicate](#codes-predicate) | 100% | occupation |
-| `object` | text |  | The other person, event or collective, if any | → [`entities`](#entities).`id` | 30% | E-75280091c40c |
-| `value` | text |  | The content: free text in Spanish, in our words, or a code (see each predicate) |  | 79% | accused |
+| `object` | text |  | The other person, event or collective, if any | → [`entities`](#entities).`id` | 30% | E-750292acec30 |
+| `value` | text |  | The content: free text in Spanish, in our words, or a code (see each predicate) |  | 80% | accused |
 | `term` | text |  | The word of the source for it, found inside a quotation of the report |  | 6% | hojalatero |
-| `term_unconfirmed` | text |  | A word offered as the source's that does not appear inside any quotation. Do not count it as vocabulary of the period |  | 3% | indio de la India de Portugal |
+| `term_unconfirmed` | text |  | A word offered as the source's that does not appear inside any quotation. Do not count it as vocabulary of the period |  | 3% | indio |
 | `contrast` | text |  | The opposite word, when somebody denies a name: term "converso", contrast "cristiano viejo" |  | <1% | libre |
-| `tie_kind` | text |  | On tied_to: kind of tie. On father_of and mother_of: birth, adoptive, foster or step; empty = not stated | codes: [tie_kind](#codes-tie_kind) | <1% | friendship |
-| `date_text` | text |  | Date of the FACT, as entered |  | 55% | 1613-05-15 |
-| `date_from` | date |  | Earliest date |  | 51% | 1644-02-04 |
-| `date_to` | date |  | Latest date |  | 54% | 1622-07-01 |
+| `tie_kind` | text |  | On tied_to: kind of tie. On father_of and mother_of: birth, adoptive, foster or step; empty = not stated | codes: [tie_kind](#codes-tie_kind) | 1% | enmity |
+| `date_text` | text |  | Date of the FACT, as entered |  | 54% | 1611-11-12 |
+| `date_from` | date |  | Earliest date |  | 51% | 1640-04-01 |
+| `date_to` | date |  | Latest date |  | 54% | 1620-12-31 |
 | `date_kind` | text |  | What a range means | codes: [date_kind](#codes-date_kind) | 5% | unknown |
 | `date_end` | text |  | End, as entered |  | 1% | 1616 |
 | `date_end_to` | date |  | Latest end |  | 1% | 1616-12-31 |
-| `date_said` | text |  | When it was said, if that is not the date of the fact |  | 3% | 1847-01-26 |
+| `date_said` | text |  | When it was said, if that is not the date of the fact |  | 2% | 1847-01-26 |
 | `date_as_written` | text |  | The date as the document gives it, when it counts the year or the days otherwise. date is then the same day in OUR reckoning (year from 1 January) |  | — | — |
 | `calendar` | text |  | How the document counts, when it is not the ordinary way. It explains date_as_written: date is already converted | codes: [calendar](#codes-calendar) | — | — |
 | `sequence` | whole number |  | Order in the speaker's own account, when the stays have no dates, or of the stops of a journey |  | <1% | 1 |
@@ -269,19 +269,19 @@ Layer: statements. The centre of the database. One row = one source says one thi
 | `journey` | text |  | Name shared by the stops of ONE journey that the source tells. Without it, two places are joined only by us, in order of date |  | <1% | cobro-y-venta |
 | `why` | text |  | Why they moved, stayed or left, according to the speaker of the claim, in our words. Empty = nobody says it, or nobody noted it |  | — | — |
 | `duration` | text |  | How long, as told: "doce años" |  | <1% | quinse [?] años |
-| `sort_date` | date |  | Middle of the range, or the sort_date of the event. Only for putting things in order |  | 67% | 1595-06-30 |
+| `sort_date` | date |  | Middle of the range, or the sort_date of the event. Only for putting things in order |  | 67% | 1591-07-12 |
 | `place_words` | text |  | The place as the document writes it |  | <1% | Lezcana |
-| `place_text` | text |  | The place by its name today, or the clearest name we can give |  | 18% | Huéscar (Granada) |
+| `place_text` | text |  | The place by its name today, or the clearest name we can give |  | 18% | Híjar (Zaragoza) |
 | `place_id` | text |  | Place located. Empty if there are rival places: see place_readings | → [`places`](#places).`id` | 18% | L-granada-granada |
-| `place_confidence` | number |  | 0 to 100: is it that place? Empty = no doubt was recorded. 50 = the reader marked the place as doubtful: it keeps its place_id, so show the doubt beside it |  | 2% | 85.0 |
-| `source_id` | text |  | Source; empty only for ties we infer | → [`sources`](#sources).`id` | 100% | F-58b6c29f6bcd |
-| `page` | text |  | Page, folio or image |  | 70% | 758 |
+| `place_confidence` | number |  | 0 to 100: is it that place? Empty = no doubt was recorded. 50 = the reader marked the place as doubtful: it keeps its place_id, so show the doubt beside it |  | 3% | 85.0 |
+| `source_id` | text |  | Source; empty only for ties we infer | → [`sources`](#sources).`id` | 100% | F-58babf493ab7 |
+| `page` | text |  | Page, folio or image |  | 71% | 805 |
 | `method` | text |  | How the source was read | codes: [method](#codes-method) | 100% | image |
 | `reading_confidence` | number |  | 0 to 100: is the text read correctly? Empty = the reader did not say |  | 12% | 88.0 |
 | `interpretation_confidence` | number |  | 0 to 100: is the meaning right? Empty = the reader did not say |  | 5% | 88.0 |
 | `modality` | text | yes | With what force it is said | codes: [modality](#codes-modality) | 100% | recorded |
-| `speaker` | text |  | Who says it | codes: [speaker](#codes-speaker) | 51% | not_recorded |
-| `speaker_id` | text |  | The speaker, if in the database: a person, or an office | → [`entities`](#entities).`id` | 6% | P-2e55914699c9 |
+| `speaker` | text |  | Who says it | codes: [speaker](#codes-speaker) | 51% | master |
+| `speaker_id` | text |  | The speaker, if in the database: a person, or an office | → [`entities`](#entities).`id` | 5% | P-2e55914699c9 |
 | `speaker_name` | text |  | The speaker in words, if not. "not named in the report" = somebody looked |  | <1% | el solicitante |
 | `on_behalf_of` | text |  | For whom the speaker speaks (a lawyer, a guardian): identifier or words |  | — | — |
 | `coercion` | text |  | Whether the speaker was under duress. Empty = nobody noted it | codes: [coercion](#codes-coercion) | 1% | prisoner |
@@ -301,11 +301,11 @@ Layer: statements. The centre of the database. One row = one source says one thi
 | `heard_from` | text |  | From whom the speaker heard it: identifier or words |  | <1% | P-288d37c778a4 |
 | `alternative_reading` | text |  | Another possible reading |  | <1% | criada |
 | `assumed` | JSON text |  | Fields the reader left out and the program filled: modality, stance, place_role, speaker_id… A default, not a reading |  | 86% | ["modality"] |
-| `note` | text |  | Free note, ours |  | 6% | La requisitoria oficial de esos días no lo dice. |
+| `note` | text |  | Free note, ours |  | 5% | La relación de 1689 da un 31 de marzo [?]. |
 | `made_by` | text | yes | Reader, builder (from the block of an event or collective) or decision | codes: [made_by](#codes-made_by) | 100% | reader |
-| `batch` | text | yes | Batch, or decision:… |  | 100% | esclavitud-corona-01 |
-| `subject_record` | text | yes | Record or version the claim was first attached to |  | 100% | P-0760c9e2ca68 |
-| `object_record` | text |  | The same for the object |  | 30% | E-7592161fb76a |
+| `batch` | text | yes | Batch, or decision:… |  | 100% | esclavitud-corona-02 |
+| `subject_record` | text | yes | Record or version the claim was first attached to |  | 100% | P-07818c922d62 |
+| `object_record` | text |  | The same for the object |  | 30% | E-753c3f55c529 |
 
 ### claim_links
 
@@ -331,21 +331,21 @@ Layer: statements. Several possible places for one claim, or a place that goes a
 
 ### money
 
-Layer: statements. Sums, goods and prices, one row per entry, each the detail of a claim. Rival sums are rival claims: read the speaker before adding. Rows today: 2,242.
+Layer: statements. Sums, goods and prices, one row per entry, each the detail of a claim. Rival sums are rival claims: read the speaker before adding. Rows today: 2,259.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `id` 🔑 | text | yes | Identifier of the entry |  | 100% | M-56ae12d4c2b5 |
-| `claim_id` | text | yes | Claim it details: who says it, when, and whether it stands | → [`claims`](#claims).`id` | 100% | H-548107406da8 |
+| `id` 🔑 | text | yes | Identifier of the entry |  | 100% | M-56cd872f02a9 |
+| `claim_id` | text | yes | Claim it details: who says it, when, and whether it stands | → [`claims`](#claims).`id` | 100% | H-54ca16c6017b |
 | `counterpart` | text |  | The other party, if in the database | → [`entities`](#entities).`id` | 37% | P-063339834348 |
 | `collected_by` | text |  | Who actually collected it, if neither party (a husband who takes his wife's wage) | → [`entities`](#entities).`id` | 2% | P-4272b2040023 |
 | `paid_by` | text |  | Who paid; on freedom_price always | codes: [payer](#codes-payer) | 4% | self |
 | `kind` | text | yes | Kind | codes: [money_kind](#codes-money_kind) | 100% | loan |
-| `direction` | text |  | Whether the subject receives or pays. Empty = the source does not settle it, or paid_by says it | codes: [money_direction](#codes-money_direction) | 92% | in |
-| `amount` | text | yes | Amount as counted by the source. "?" = no figure given; "none" = the source says there was nothing |  | 100% | 203 carnero |
-| `quantity_min` | number |  | Lowest figure in the smallest unit of the system; empty if it cannot be computed safely |  | 72% | 34.0 |
-| `quantity_max` | number |  | Highest figure in the same unit |  | 71% | 34.0 |
-| `unit` | text |  | That unit: maravedi, dinero… or the good itself |  | 79% | ducado |
+| `direction` | text |  | Whether the subject receives or pays. Empty = the source does not settle it, or paid_by says it | codes: [money_direction](#codes-money_direction) | 91% | in |
+| `amount` | text | yes | Amount as counted by the source. "?" = no figure given; "none" = the source says there was nothing |  | 100% | 2065 libra |
+| `quantity_min` | number |  | Lowest figure in the smallest unit of the system; empty if it cannot be computed safely |  | 71% | 34.0 |
+| `quantity_max` | number |  | Highest figure in the same unit |  | 70% | 34.0 |
+| `unit` | text |  | That unit: maravedi, dinero… or the good itself |  | 80% | ducado |
 | `system` | text |  | Money of account. Never add across systems | codes: [money_system](#codes-money_system) | 60% | CAS |
 | `system_inferred` | 0 or 1 | yes | 1 if we deduced the system from the place |  | 100% | 0 |
 | `uncertain` | 0 or 1 | yes | 1 if the figure is approximate, the reading doubtful, or the ratio of the units unchecked |  | 100% | 0 |
@@ -359,18 +359,18 @@ Layer: statements. Sums, goods and prices, one row per entry, each the detail of
 | `part` | 0 or 1 | yes | 1 if it is a part of a total, or the balance left of a debt, given in the same claim; leave it out of sums |  | 100% | 0 |
 | `joint` | text |  | Shared key when several claims quote one single sum for several people; count it once |  | 8% | censal-beatriu |
 | `words` | text |  | Words of the source, found inside a quotation |  | 19% | en que entra el rrefresco |
-| `our_words` | text |  | The same in our words, or words that could not be confirmed as a quotation |  | 15% | diez mil maravedís |
+| `our_words` | text |  | The same in our words, or words that could not be confirmed as a quotation |  | 15% | diez testigos |
 
 ### measures
 
-Layer: statements. Figures that size an event or a collective: people, households, places, time. One row per figure, detail of a claim, so each has a speaker and a source. Rival figures are rival rows. Rows today: 376.
+Layer: statements. Figures that size an event or a collective: people, households, places, time. One row per figure, detail of a claim, so each has a speaker and a source. Rival figures are rival rows. Rows today: 380.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `id` 🔑 | text | yes | Identifier of the entry |  | 100% | Z-58b34f81d559 |
-| `claim_id` | text | yes | Claim it details: who says it, where, and whether it still stands | → [`claims`](#claims).`id` | 100% | H-4f264f851237 |
+| `claim_id` | text | yes | Claim it details: who says it, where, and whether it still stands | → [`claims`](#claims).`id` | 100% | H-51b535c0aa71 |
 | `aspect` | text | yes | What was counted | codes: [aspect](#codes-aspect) | 100% | population |
-| `amount` | text | yes | Figure as given: 88 person, 300..400 household, 1500.. person (more than), ..20 person (at most), 300~ person (about), 310\|400 person (two readings), ? person (many, no figure) |  | 100% | 20.. person |
+| `amount` | text | yes | Figure as given: 88 person, 300..400 household, 1500.. person (more than), ..20 person (at most), 300~ person (about), 310\|400 person (two readings), ? person (many, no figure) |  | 100% | 20 person |
 | `quantity_min` | number |  | Lowest figure; empty if there is none |  | 76% | 3.0 |
 | `quantity_max` | number |  | Highest figure; empty if there is none or it is open |  | 70% | 4.0 |
 | `unit` | text | yes | What one unit is. Never add or compare across units | codes: [measure_unit](#codes-measure_unit) | 100% | person |
@@ -414,7 +414,7 @@ Layer: statements. What a person was charged with or convicted of. A charge, nev
 
 ### outcomes
 
-Layer: statements. How a case ended for one person. No row means not recorded, not that there was no ending. Rows today: 940.
+Layer: statements. How a case ended for one person. No row means not recorded, not that there was no ending. Rows today: 941.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
@@ -427,11 +427,11 @@ Layer: statements. How a case ended for one person. No row means not recorded, n
 
 ### penalties
 
-Layer: statements. Punishments, one row each, so that they can be counted. Rows today: 469.
+Layer: statements. Punishments, one row each, so that they can be counted. Rows today: 470.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `claim_id` | text | yes | Claim that joins person and case; decided_by there says who ordered it | → [`claims`](#claims).`id` | 100% | H-5249912afa75 |
+| `claim_id` | text | yes | Claim that joins person and case; decided_by there says who ordered it | → [`claims`](#claims).`id` | 100% | H-50c38d50c8b4 |
 | `kind` | text | yes | Kind of punishment | codes: [penalty](#codes-penalty) | 100% | fine |
 | `amount` | text |  | Amount or length: 200 lash, 10 year, 2000 maravedi, 1 life |  | 39% | 200 lash |
 | `quantity_min` | number |  | Lowest figure |  | 39% | 5.0 |
@@ -442,97 +442,97 @@ Layer: statements. Punishments, one row each, so that they can be counted. Rows 
 | `state` | text | yes | Whether it was carried out | codes: [penalty_state](#codes-penalty_state) | 100% | ordered |
 | `condition` | text |  | For state conditional: only if what |  | <1% | Si después de los azotes siguen sin asentarse |
 | `words` | text |  | Words of the source, found inside a quotation |  | <1% | decem milium florinorum |
-| `our_words` | text |  | The same in our words: from where they were banished, under what threat |  | 99% | devolver la prima a Xambó |
+| `our_words` | text |  | The same in our words: from where they were banished, under what threat |  | 99% | devolver la prima al doctor Jaume Fiol |
 | `derived` | 0 or 1 | yes | 1 if a program took it from existing text and nobody has checked it |  | 100% | 1 |
 
 ### harms
 
-Layer: statements. What a person is said to have suffered, in an event or during a stay. Rows today: 1,514.
+Layer: statements. What a person is said to have suffered, in an event or during a stay. Rows today: 1,541.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `claim_id` | text | yes | Claim that joins person and event or place. Its speaker says who tells it | → [`claims`](#claims).`id` | 100% | H-5405bf731cf0 |
 | `code` | text | yes | Harm | codes: [harm](#codes-harm) | 100% | calamity |
 | `words` | text |  | Words of the source, found inside a quotation |  | 14% | estrupastes una gitana |
-| `our_words` | text |  | The same in our words, or words that could not be confirmed |  | 57% | cayó cautivo de los moros |
+| `our_words` | text |  | The same in our words, or words that could not be confirmed |  | 58% | cayó cautivo de los moros |
 
 ### unverified_quotes
 
-Layer: statements. Text that a batch offered as a quotation and that could not be confirmed as the words of a source. Not evidence until a reader confirms it. Rows today: 2,792.
+Layer: statements. Text that a batch offered as a quotation and that could not be confirmed as the words of a source. Not evidence until a reader confirms it. Rows today: 2,927.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `claim_id` | text |  | Claim | → [`claims`](#claims).`id` | 80% | H-567e30a6304f |
-| `event_id` | text |  | Event | → [`events`](#events).`id` | 20% | E-58497abd5cc7 |
-| `source_id` | text | yes | Source it is attributed to | → [`sources`](#sources).`id` | 100% | F-5578a758440c |
-| `page` | text |  | Page |  | 75% | img 1 |
-| `text` | text | yes | The text |  | 100% | de diez y siete o diez y ocho años |
+| `claim_id` | text |  | Claim | → [`claims`](#claims).`id` | 76% | H-56ae4250183d |
+| `event_id` | text |  | Event | → [`events`](#events).`id` | 19% | E-58497abd5cc7 |
+| `source_id` | text | yes | Source it is attributed to | → [`sources`](#sources).`id` | 100% | F-563fae5f10f7 |
+| `page` | text |  | Page |  | 76% | im. 1009 |
+| `text` | text | yes | The text |  | 100% | de color mulata, horra, criolla desta isla |
 | `why` | text | yes | Why it was not accepted | codes: [unverified](#codes-unverified) | 100% | not_literal |
 
 ### entities
 
-Layer: analysis. Every person, event and collective in one list, so that any claim can point to any of them. Rows today: 16,906.
+Layer: analysis. Every person, event and collective in one list, so that any claim can point to any of them. Rows today: 17,279.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `id` 🔑 | text | yes | Identifier: P- person, E- event, C- collective. If two are joined, the one that was public first stays, and records or versions says where the other went |  | 100% | E-e5fa185b0b61 |
+| `id` 🔑 | text | yes | Identifier: P- person, E- event, C- collective. If two are joined, the one that was public first stays, and records or versions says where the other went |  | 100% | E-e93a80813eb4 |
 | `kind` | text | yes | person, event or collective |  | 100% | event |
 | `label` | text | yes | Name, title or description to show |  | 100% | María Miró |
 
 ### persons
 
-Layer: analysis. One row per person, after joining the records judged to be the same person. A summary worked out from the claims. Rows today: 10,748.
+Layer: analysis. One row per person, after joining the records judged to be the same person. A summary worked out from the claims. Rows today: 11,053.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `id` 🔑 | text | yes | Identifier P-… | → [`entities`](#entities).`id` | 100% | P-53696c0bc8cf |
+| `id` 🔑 | text | yes | Identifier P-… | → [`entities`](#entities).`id` | 100% | P-5332479d66bf |
 | `name` | text |  | Name as best known; empty if the source gives none |  | 90% | María Miró |
 | `label` | text | yes | Name, or a description in square brackets for people without a name |  | 100% | María Miró |
 | `sex` | text |  | Working index of sex, taken from how sources class the person. "disputed" when claims with predicate sex disagree or say that it changed. Empty = not recorded | codes: [sex](#codes-sex) | 100% | male |
 | `level` | text | yes | Why we follow this person: as a main subject, as somebody connected, or as background. It says nothing about being marginalised | codes: [level](#codes-level) | 100% | connected |
 | `study` | JSON text |  | Reading campaigns through which the person came in. It says what we were reading, never what the person was. Empty for background | codes: [study](#codes-study) | 77% | ["moriscos"] |
 | `birth_from` | date |  | Earliest possible birth date |  | 18% | 1704-01-01 |
-| `birth_to` | date |  | Latest possible birth date |  | 19% | 1700-12-31 |
-| `birth_basis` | text |  | documented, baptism, computed (from stated ages), computed_ages_disagree, before_baptism |  | 19% | computed |
-| `death_from` | date |  | Earliest possible date of death |  | 3% | 1631-01-01 |
-| `death_to` | date |  | Latest possible date of death |  | 4% | 1584-10-10 |
+| `birth_to` | date |  | Latest possible birth date |  | 18% | 1701-12-31 |
+| `birth_basis` | text |  | documented, baptism, computed (from stated ages), computed_ages_disagree, before_baptism |  | 18% | computed |
+| `death_from` | date |  | Earliest possible date of death |  | 3% | 1631-02-27 |
+| `death_to` | date |  | Latest possible date of death |  | 4% | 1585-11-18 |
 | `death_basis` | text |  | Force of the claim that gives the death: recorded, alleged… | codes: [modality](#codes-modality) | 4% | recorded |
-| `active_from` | date |  | First date at which a source places the person in life |  | 81% | 1577-01-01 |
-| `active_to` | date |  | Last date at which a source places the person in life. Never after death_to |  | 83% | 1577-12-31 |
-| `mentioned_until` | date |  | Last date in any paper about the person, also after death |  | 85% | 1577-12-31 |
-| `groups` | JSON text | yes | Names applied to the person and how: affirmed_by_self, self_under_coercion (only under duress), attributed, reported_only, compared (only likened to them), disputed, overruled, denied, doubted, analytical (only we or modern scholars say it) |  | 45% | {"ORI.NEGRO": "attributed"} |
-| `summary_es` | text |  | Short summary in Spanish (the original). Written by us |  | 82% | Escribano de Éibar en 1603 y 1608. |
+| `active_from` | date |  | First date at which a source places the person in life |  | 81% | 1576-01-01 |
+| `active_to` | date |  | Last date at which a source places the person in life. Never after death_to |  | 83% | 1576-12-31 |
+| `mentioned_until` | date |  | Last date in any paper about the person, also after death |  | 86% | 1576-12-31 |
+| `groups` | JSON text | yes | Names applied to the person and how: affirmed_by_self, self_under_coercion (only under duress), attributed, reported_only, compared (only likened to them), disputed, overruled, denied, doubted, analytical (only we or modern scholars say it) |  | 44% | {"REL.CONVERSO": "analytical"} |
+| `summary_es` | text |  | Short summary in Spanish (the original). Written by us |  | 82% | Escribano de la visita de Ilocos en 1597. |
 | `summary_en` | text |  | Its English translation |  | — | — |
 | `life_story_es` | text |  | Life story in Spanish (the original). Written by us from the claims |  | 4% | — |
 | `life_story_en` | text |  | Its English translation |  | — | — |
 | `translation_status` | text |  | machine or reviewed; empty if there is no translation |  | — | — |
 | `story_to_check` | 0 or 1 | yes | 1 if something said about the person was refuted, or lost its support, after the texts were written |  | 100% | 0 |
-| `not_to_confuse_with` | text |  | Similar people who are someone else |  | 18% | en la casa de penitencia en 1679; hay varias homónimas |
+| `not_to_confuse_with` | text |  | Similar people who are someone else |  | 17% | el traductor Diego de Salazar: identidad sin probar |
 | `verification` | text | yes | Best reading behind the person: reread (a comparison is recorded), image, htr_ocr or indirect |  | 100% | image |
 | `n_sources` | whole number | yes | Different sources behind the claims about the person |  | 100% | 1 |
 | `disputed` | 0 or 1 | yes | 1 if some claim about the person is disputed |  | 100% | 0 |
-| `note` | text |  | Free note, ours |  | 21% | Nombre de pila ilegible (¿García?). Caballero de Cáceres. |
+| `note` | text |  | Free note, ours |  | 20% | Nombre de pila ilegible (¿García?). Caballero de Cáceres. |
 
 ### events
 
-Layer: analysis. One event, after joining versions judged to be the same event. A SUMMARY: date, place, reality and size are claims, each with its source (occurred_on, occurred_at, reality_is, size). Rows today: 5,144.
+Layer: analysis. One event, after joining versions judged to be the same event. A SUMMARY: date, place, reality and size are claims, each with its source (occurred_on, occurred_at, reality_is, size). Rows today: 5,191.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `id` 🔑 | text | yes | Identifier E-… | → [`entities`](#entities).`id` | 100% | E-54ff6136a12f |
+| `id` 🔑 | text | yes | Identifier E-… | → [`entities`](#entities).`id` | 100% | E-5517d49e2afe |
 | `title_es` | text | yes | Title in Spanish. Ours |  | 100% | Pleito por la contratación de un juglar en Arizkun |
 | `title_en` | text |  | Title in English |  | — | — |
 | `type` | text | yes | Kind of event | codes: [event_type](#codes-event_type) | 100% | MEASURE |
-| `subtype` | text |  | Free detail of the kind; "requisitoria" marks a wanted notice in a gazette |  | 31% | requisitoria |
-| `date_text` | text | yes | Date as entered. If versions disagree, all of them, separated by / |  | 100% | 1565.. |
-| `date_from` | date |  | Earliest date in any standing version |  | 92% | 1576-01-01 |
-| `date_to` | date |  | Latest date in any standing version |  | 100% | 1572-01-31 |
+| `subtype` | text |  | Free detail of the kind; "requisitoria" marks a wanted notice in a gazette |  | 30% | requisitoria |
+| `date_text` | text | yes | Date as entered. If versions disagree, all of them, separated by / |  | 100% | 1565-02-21? |
+| `date_from` | date |  | Earliest date in any standing version |  | 92% | 1575-11-01 |
+| `date_to` | date |  | Latest date in any standing version |  | 100% | 1571-12-31 |
 | `date_end_to` | date |  | Latest end |  | 4% | 1602-12-31 |
-| `date_kind` | text |  | What a range of dates means; empty if the date is not a range | codes: [date_kind](#codes-date_kind) | 13% | unknown |
+| `date_kind` | text |  | What a range of dates means; empty if the date is not a range | codes: [date_kind](#codes-date_kind) | 14% | unknown |
 | `date_disputed` | 0 or 1 | yes | 1 if versions give dates that cannot both be true |  | 100% | 0 |
-| `sort_date` | date |  | Middle of the range, moved where needed so that an event never comes before what it follows or answers. Only for putting things in order |  | 100% | 1571-10-13 |
-| `place` | text |  | Place, by its name today |  | 97% | La Rambla (Córdoba) |
-| `place_id` | text |  | Place located | → [`places`](#places).`id` | 96% | L-infiesto-asturias |
+| `sort_date` | date |  | Middle of the range, moved where needed so that an event never comes before what it follows or answers. Only for putting things in order |  | 100% | 1571-07-16 |
+| `place` | text |  | Place, by its name today |  | 97% | La Roda |
+| `place_id` | text |  | Place located | → [`places`](#places).`id` | 96% | L-ilocos-filipinas |
 | `place_role` | text |  | What that place is: where it happened, where it was decided… | codes: [place_role](#codes-place_role) | 97% | decided |
 | `place_affected` | text |  | Place where it took effect, if another. If there are several, all of them, and each has its own row in v_event_places |  | 18% | Cádiz |
 | `place_affected_id` | text |  | That place, located. Empty if there are several | → [`places`](#places).`id` | 16% | L-granada-granada |
@@ -541,13 +541,13 @@ Layer: analysis. One event, after joining versions judged to be the same event. 
 | `concerns` | text | yes | marginalisation = a group name, a measure against a group, or one of the 17 charges for what people believed, were or how they lived (vagrancy, sodomy, bigamy, concubinage, adultery, procuring, prostitution, cross-dressing, sorcery, witchcraft, false sanctity, judaizing, secret Islam, Protestantism, propositions, blasphemy, other heresy) stands behind the event; life = none of those is recorded, though there may be another charge, such as theft or killing. Worked out by the program from what is entered, the same way for everybody. Harm done to somebody is not marginalisation by itself. To find every event with a charge use offences, not this column | codes: [concerns](#codes-concerns) | 100% | life |
 | `offences` | JSON text |  | What a case, rule or measure is about, in our coding. It names nobody: who was charged is in the claims | codes: [offence](#codes-offence) | 6% | ["judaizing"] |
 | `speaker` | text |  | Who tells it | codes: [speaker](#codes-speaker) | 17% | litigant |
-| `speaker_name` | text |  | Name or description of the speaker |  | 9% | Jacinto Bejarano Galavis |
+| `speaker_name` | text |  | Name or description of the speaker |  | 9% | Isabel de la Sarte |
 | `level` | text | yes | Why we follow it | codes: [level](#codes-level) | 100% | connected |
-| `description_es` | text | yes | What happened, in Spanish. Ours |  | 100% | Gaceta de Madrid, 1876/309. Asuntos recogidos: hurto |
+| `description_es` | text | yes | What happened, in Spanish. Ours |  | 100% | Gaceta de Madrid, 1879/237. Asuntos recogidos: hurto |
 | `description_en` | text |  | The same in English |  | — | — |
 | `translation_status` | text |  | machine or reviewed; empty if there is no translation |  | — | — |
-| `source_id` | text | yes | Source of the main version | → [`sources`](#sources).`id` | 100% | F-5e5845334f0e |
-| `page` | text |  | Page, folio or image |  | 82% | f. 154r |
+| `source_id` | text | yes | Source of the main version | → [`sources`](#sources).`id` | 100% | F-5e3e18b88469 |
+| `page` | text |  | Page, folio or image |  | 82% | f. 178v |
 | `method` | text |  | How the source was read | codes: [method](#codes-method) | 100% | image |
 | `status` | text | yes | Whether it stands | codes: [status](#codes-status) | 100% | current |
 | `undermined` | text |  | Why its support has fallen, if it has | codes: [undermined](#codes-undermined) | — | — |
@@ -555,45 +555,45 @@ Layer: analysis. One event, after joining versions judged to be the same event. 
 | `n_versions` | whole number | yes | Versions joined |  | 100% | 1 |
 | `response` | text |  | Answer to a petition, if known | codes: [response](#codes-response) | 17% | granted |
 | `note` | text |  | Free note, ours |  | 6% | Fiabilidad: el informe leyó solo parte del estudio [PARTE]. |
-| `batch` | text | yes | Batch of the main version | → [`batches`](#batches).`batch` | 100% | economia-local-08 |
+| `batch` | text | yes | Batch of the main version | → [`batches`](#batches).`batch` | 100% | economia-local-07 |
 
 ### event_groups
 
-Layer: analysis. Index of the groups that an event touches, for finding events. It is not a statement by a source: for who applied a name to whom, use v_group_claims. Rows today: 6,576.
+Layer: analysis. Index of the groups that an event touches, for finding events. It is not a statement by a source: for who applied a name to whom, use v_group_claims. Rows today: 6,629.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `event_id` 🔑 | text | yes | Event | → [`events`](#events).`id` | 100% | E-5420e7e5fe4f |
+| `event_id` 🔑 | text | yes | Event | → [`events`](#events).`id` | 100% | E-5445c177f308 |
 | `group_code` 🔑 | text | yes | Group | → [`groups`](#groups).`code` | 100% | LEG.GALLEY_CONVICT |
 | `basis` | text | yes | participant (somebody who takes part carries the name), impact (the event is aimed at the group), absence (the source says they were NOT there), our_reading, or named_in_its_papers (nobody put the group on the event: the program took it from a paper of this event that gives the name to somebody it is about; never from a surname, from a scholar, from us, from a name denied or doubted, nor from what another paper calls them) |  | 100% | named_in_its_papers |
 | `named_by` | text | yes | Whose word the name is, at best, for this event: period, period_as_reported, modern, ours, not_recorded, in_the_passage (a passage copied from the document of this event has the word, but nobody has noted who says it nor of whom) or only_in_another_paper (the period does call one of them so, but not in the papers of this event: it may be years later). ours = nobody recorded in this event says it and no copied passage has the word: the code is our reading. Show it beside every count of events by group |  | 100% | period |
 
 ### collectives
 
-Layer: analysis. A group of people acting or named together: confraternity, gang, brothel, tribunal, "the women of the town". A SUMMARY: size, kind and make-up are claims (size, nature_is, sex). Rows today: 1,014.
+Layer: analysis. A group of people acting or named together: confraternity, gang, brothel, tribunal, "the women of the town". A SUMMARY: size, kind and make-up are claims (size, nature_is, sex). Rows today: 1,035.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `id` 🔑 | text | yes | Identifier C-… | → [`entities`](#entities).`id` | 100% | C-5a55a1b08e5d |
-| `description_es` | text | yes | Description in Spanish. Ours |  | 100% | Cárceles secretas de la Inquisición de Sevilla |
+| `id` 🔑 | text | yes | Identifier C-… | → [`entities`](#entities).`id` | 100% | C-5a61d6c3e683 |
+| `description_es` | text | yes | Description in Spanish. Ours |  | 100% | Cárceles secretas de la Inquisición de Mallorca, en Palma |
 | `description_en` | text |  | Description in English |  | — | — |
 | `type` | text |  | Kind of collective | codes: [collective_type](#codes-collective_type) | 83% | family |
 | `type_disputed` | 0 or 1 | yes | 1 if sources disagree about the kind |  | 100% | 0 |
-| `sex` | text |  | male, female or mixed; empty = not recorded | codes: [sex](#codes-sex) | 28% | male |
+| `sex` | text |  | male, female or mixed; empty = not recorded | codes: [sex](#codes-sex) | 30% | male |
 | `place` | text |  | Place, by its name today |  | 88% | Granada |
-| `place_id` | text |  | Place located | → [`places`](#places).`id` | 87% | L-getafe-madrid |
-| `date_text` | text |  | Date as entered |  | 86% | 1521..1524 |
-| `date_from` | date |  | Earliest date |  | 80% | 1530-01-01 |
-| `date_to` | date |  | Latest date |  | 86% | 1531-02-11 |
-| `level` | text |  | Why we follow it | codes: [level](#codes-level) | 67% | main |
-| `source_id` | text |  | Source | → [`sources`](#sources).`id` | 98% | F-591027e4a76c |
+| `place_id` | text |  | Place located | → [`places`](#places).`id` | 88% | L-gijon-asturias |
+| `date_text` | text |  | Date as entered |  | 85% | 1515..1519 |
+| `date_from` | date |  | Earliest date |  | 79% | 1530-01-01 |
+| `date_to` | date |  | Latest date |  | 85% | 1530-12-31 |
+| `level` | text |  | Why we follow it | codes: [level](#codes-level) | 68% | main |
+| `source_id` | text |  | Source | → [`sources`](#sources).`id` | 98% | F-59350a7cf4f8 |
 | `standing` | 0 or 1 | yes | 1 if it can be counted |  | 100% | 1 |
 | `note` | text |  | Free note, ours |  | 20% | Ficha creada por el programa: ningún lector la ha revisado |
-| `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | 100% | corona-aragon-moriscos-01 |
+| `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | 100% | corona-aragon-moriscos-02 |
 
 ### source_remarks
 
-Layer: analysis. What somebody, or we, say about a document: that it is forged, misdated, a copy of another; notes from reading it. Rows today: 1,034.
+Layer: analysis. What somebody, or we, say about a document: that it is forged, misdated, a copy of another; notes from reading it. Rows today: 1,046.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
@@ -608,16 +608,16 @@ Layer: analysis. What somebody, or we, say about a document: that it is forged, 
 
 ### primary_sources
 
-Layer: analysis. The document behind what we read, when we read a study, a web page or a catalogue entry that cites it: which document it is, and who says so. With a claim or an event, it backs that one; with neither, everything that rests on the source. It is a reference, not a reading: nobody of ours has seen that document unless primary_source_id has claims read in its image. Rows today: 120.
+Layer: analysis. The document behind what we read, when we read a study, a web page or a catalogue entry that cites it: which document it is, and who says so. With a claim or an event, it backs that one; with neither, everything that rests on the source. It is a reference, not a reading: nobody of ours has seen that document unless primary_source_id has claims read in its image. Rows today: 122.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `claim_id` | text |  | The claim it backs | → [`claims`](#claims).`id` | 8% | H-78e9e52ac53f |
-| `event_id` | text |  | The event it backs | → [`events`](#events).`id` | 88% | E-6bd8ce20f683 |
+| `claim_id` | text |  | The claim it backs | → [`claims`](#claims).`id` | 7% | H-78e9e52ac53f |
+| `event_id` | text |  | The event it backs | → [`events`](#events).`id` | 89% | E-6bd8ce20f683 |
 | `source_id` | text | yes | What we read, which cites the document | → [`sources`](#sources).`id` | 100% | F-4910956b9b7f |
-| `primary_source_id` | text |  | The document, if it is one of our sources | → [`sources`](#sources).`id` | 8% | F-956a939bd791 |
-| `reference` | text |  | The document as it is cited: archive, shelfmark, folio. Empty if primary_source_id says it all |  | 92% | AHA, Protocolos notariales, caja 227/10, 24-1-1739 |
-| `page` | text |  | Where in the document |  | 35% | p. 16, n. 36 |
+| `primary_source_id` | text |  | The document, if it is one of our sources | → [`sources`](#sources).`id` | 7% | F-956a939bd791 |
+| `reference` | text |  | The document as it is cited: archive, shelfmark, folio. Empty if primary_source_id says it all |  | 93% | AHA, Protocolos notariales, caja 227/10, 24-1-1739 |
+| `page` | text |  | Where in the document |  | 36% | p. 155 |
 | `url` | text |  | Its address, if it has one that opens the document or its record |  | 1% | — |
 | `stated_by` | text | yes | Who gives the reference: scholar, cataloguer, press, or researcher when it is us who found it | codes: [speaker](#codes-speaker) | 100% | scholar |
 | `note` | text |  | How far it was checked, or what is missing in the reference |  | 11% | Los registros 3324-3520 y 3971 no están en línea en PARES. |
@@ -641,18 +641,18 @@ Layer: analysis. Each time a passage was read again AND the two readings were co
 
 ### passage_links
 
-Layer: analysis. Which passage each statement rests on. The link is our judgement; the passage is not. Rows today: 12,360.
+Layer: analysis. Which passage each statement rests on. The link is our judgement; the passage is not. Rows today: 12,502.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-50f12edf304b |
-| `claim_id` | text |  | Claim that rests on it | → [`claims`](#claims).`id` | 86% | H-5597bf03f5c8 |
+| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-50e3e72128ad |
+| `claim_id` | text |  | Claim that rests on it | → [`claims`](#claims).`id` | 86% | H-55a4bf83b507 |
 | `event_id` | text |  | Event that rests on it, if it is not a claim | → [`events`](#events).`id` | 14% | E-539a76489ff4 |
 | `impact` | 0 or 1 | yes | 1 if it supports an impact of the event |  | 100% | 0 |
 | `relation` | text | yes | Supports or contradicts | codes: [relation](#codes-relation) | 100% | not_judged |
-| `words` | text |  | The part of the passage that matters here |  | 100% | desseava esta mucho que los moros vençiesen |
+| `words` | text |  | The part of the passage that matters here |  | 100% | desde la ciudad de Sevilla |
 | `words_en` | text |  | English translation of that part, ours |  | — | — |
-| `page` | text |  | Page as cited with the claim |  | 82% | img 102 |
+| `page` | text |  | Page as cited with the claim |  | 82% | img 108 |
 | `decided_by` | text | yes | rule: a program matched the quotation of the claim; reader: somebody made the link | codes: [decided_how](#codes-decided_how) | 100% | rule |
 | `reason` | text |  | Why, if a reader made it |  | — | — |
 
@@ -672,29 +672,29 @@ Layer: analysis. Everything taken out, with the reason. The identifiers stay her
 
 ### claim_trades
 
-Layer: analysis. Trades that can be counted. The wording of the source stays in claims.value; this is our sorting of it, and one wording can give several. A trade with no row here is one that no rule knows: it is not "no trade". Rows today: 5,718.
+Layer: analysis. Trades that can be counted. The wording of the source stays in claims.value; this is our sorting of it, and one wording can give several. A trade with no row here is one that no rule knows: it is not "no trade". Rows today: 5,791.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `claim_id` 🔑 | text | yes | Claim of predicate occupation | → [`claims`](#claims).`id` | 100% | H-57f209b6082d |
+| `claim_id` 🔑 | text | yes | Claim of predicate occupation | → [`claims`](#claims).`id` | 100% | H-57e9ad7230ae |
 | `code` 🔑 | text | yes | Kind of trade, ours | codes: [trade](#codes-trade) | 100% | hardware_seller |
 | `basis` | text | yes | Who sorted it | codes: [trade_basis](#codes-trade_basis) | 100% | rule |
 
 ### corrections
 
-Layer: analysis. Errors found and corrected, with their cause. Rows today: 2,276.
+Layer: analysis. Errors found and corrected, with their cause. Rows today: 2,443.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `about` | text | yes | What it corrects: a person, event, collective, source (F-) or claim (H-) |  | 100% | H-2b4cc7f60d26 |
+| `about` | text | yes | What it corrects: a person, event, collective, source (F-) or claim (H-) |  | 100% | H-1d017eda3fe3 |
 | `what` | text |  | What was wrong |  | 100% | presence |
-| `before` | text |  | Before |  | 26% | Lorca y Alcolea |
+| `before` | text |  | Before |  | 30% | F-9b8a2526c6f2 |
 | `after` | text |  | After |  | 100% | present |
 | `cause` | text | yes | Cause | codes: [correction_cause](#codes-correction_cause) | 100% | omitted_context |
 | `reason` | text |  | Reason |  | 100% | What the event tells shows them there |
-| `file` | text |  | File corrected |  | 16% | esclavitud-africanos/rgs.md |
-| `corrected_on` | text |  | Date |  | 77% | 2026-12-24 |
-| `batch` | text |  | Batch |  | 100% | economia-local-07 |
+| `file` | text |  | File corrected |  | 15% | esclavitud-africanos/rgs.md |
+| `corrected_on` | text |  | Date |  | 71% | 2026-12-24 |
+| `batch` | text |  | Batch |  | 100% | esclavitud-corona-03 |
 
 ### novelty
 
@@ -744,17 +744,17 @@ Layer: analysis. Searches made, also those that found nothing, and how much was 
 
 ### leads
 
-Layer: analysis. Seen only in a search engine's results or named without a source. Not data: something to open and check. Rows today: 60.
+Layer: analysis. Seen only in a search engine's results or named without a source. Not data: something to open and check. Rows today: 67.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `what` | text | yes | What is said |  | 100% | Conventos que piden mercedes por pobreza |
-| `groups` | JSON text |  | Group codes it may concern |  | 70% | ["COM.VAQUEIRO"] |
-| `date_text` | text |  | Date, as entered |  | 53% | 1475..1525 |
-| `place` | text |  | Place |  | 60% | Lleida |
-| `seen_in` | text | yes | Where it was seen |  | 100% | ACA, Cancillería, reg. 3974, págs. 130-131 |
-| `cited_work` | text |  | Work or shelfmark it points to |  | 33% | Beldad Corral |
-| `note` | text |  | Note |  | 17% | No se ha buscado. Tampoco se sabe en qué archivo está. |
+| `groups` | JSON text |  | Group codes it may concern |  | 73% | ["COM.VAQUEIRO"] |
+| `date_text` | text |  | Date, as entered |  | 51% | 1475..1525 |
+| `place` | text |  | Place |  | 61% | Lleida |
+| `seen_in` | text | yes | Where it was seen |  | 100% | ACA, Cancillería, reg. 3974, pág. 150 |
+| `cited_work` | text |  | Work or shelfmark it points to |  | 33% | Actas de las cortes de Orihuela, sin signatura conocida |
+| `note` | text |  | Note |  | 18% | No se ha buscado. |
 | `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | 100% | gitanos-siglo-xv-01 |
 
 ### hypotheses
@@ -855,47 +855,47 @@ Layer: book-keeping. Every controlled code used in the tables, with its label in
 
 ### places
 
-Layer: book-keeping. Places, located. All coordinates come from the memory of an AI model unless checked = 1. Rows today: 1,942.
+Layer: book-keeping. Places, located. All coordinates come from the memory of an AI model unless checked = 1. Rows today: 1,970.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `id` 🔑 | text | yes | Identifier L-… |  | 100% | L-erentxun-alava |
-| `name` | text | yes | Name today |  | 100% | Escatrón |
+| `id` 🔑 | text | yes | Identifier L-… |  | 100% | L-entrambosrios-ourense |
+| `name` | text | yes | Name today |  | 100% | Escalante |
 | `type` | text |  | Kind | codes: [place_type](#codes-place_type) | 100% | hamlet |
 | `province` | text |  | Province |  | 80% | Córdoba |
-| `region` | text |  | Region |  | 80% | Castilla y León |
+| `region` | text |  | Region |  | 81% | Castilla y León |
 | `country` | text |  | Country |  | 100% | España |
-| `lat` | number |  | Latitude |  | 100% | 39.3 |
-| `lon` | number |  | Longitude |  | 100% | -4.85 |
+| `lat` | number |  | Latitude |  | 100% | 39.36 |
+| `lon` | number |  | Longitude |  | 100% | -4.88 |
 | `radius_km` | number |  | How far the point may be from the truth, or from the edge of a large place |  | 100% | 2.0 |
 | `checked` | 0 or 1 |  | 1 if checked against a gazetteer |  | 100% | 0 |
-| `note` | text |  | Note |  | 21% | Concejo de Cangas de Onís |
+| `note` | text |  | Note |  | 22% | Constantinopla |
 
 ### place_wordings
 
-Layer: book-keeping. Each name of a place used in the claims, and where it was located, unless a claim says otherwise in place_readings. Rows today: 2,905.
+Layer: book-keeping. Each name of a place used in the claims, and where it was located, unless a claim says otherwise in place_readings. Rows today: 2,941.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `wording` | text | yes | As entered |  | 100% | Fuente Obejuna (Córdoba) |
+| `wording` | text | yes | As entered |  | 100% | Fuente Antigua (Ourense) |
 | `n` | whole number | yes | Times used |  | 100% | 1 |
-| `place_id` | text |  | Place | → [`places`](#places).`id` | 96% | L-espejon-soria |
-| `confidence` | number |  | 0 to 100; empty = no doubt was recorded |  | 18% | 80.0 |
+| `place_id` | text |  | Place | → [`places`](#places).`id` | 96% | L-espana-espana |
+| `confidence` | number |  | 0 to 100; empty = no doubt was recorded |  | 19% | 80.0 |
 | `reason` | text |  | Why it could not be located, or why there is doubt |  | 3% | No es un lugar: «nacionalidad hebrea» |
 
 ### batches
 
-Layer: book-keeping. Each file of extraction, with who made it and when. Rows today: 255.
+Layer: book-keeping. Each file of extraction, with who made it and when. Rows today: 258.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `batch` 🔑 | text | yes | Name of the batch |  | 100% | corona-aragon-moriscos-01 |
+| `batch` 🔑 | text | yes | Name of the batch |  | 100% | corona-aragon-moriscos-02 |
 | `study` | text |  | What was being read | codes: [study](#codes-study) | 100% | itinerants |
 | `created_on` | text | yes | Date it was made |  | 100% | 2026-12-23 |
 | `created_by` | text | yes | Who made it |  | 100% | Claude, agent a58905e9 |
 | `model` | text |  | Model, if a program read the reports |  | 100% | Claude (Anthropic), as of December 2026 |
-| `reports` | JSON text |  | Project reports it comes from |  | 100% | ["corona-aragon-cautivos-09/report.md"] |
-| `notes` | text |  | Notes |  | 85% | Importado de origen-quinquis/fichas/parejas.csv |
+| `reports` | JSON text |  | Project reports it comes from |  | 100% | ["corona-aragon-cautivos-10/report.md"] |
+| `notes` | text |  | Notes |  | 84% | Importado de origen-quinquis/fichas/parejas.csv |
 
 ### meta
 
@@ -904,7 +904,7 @@ Layer: book-keeping. About this build: release, licence, how to cite, and what t
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `key` 🔑 | text | yes | Key |  | 100% | release |
-| `value` | text |  | Value |  | 100% | 6.0.25 |
+| `value` | text |  | Value |  | 100% | 6.0.26 |
 
 ## Views
 
