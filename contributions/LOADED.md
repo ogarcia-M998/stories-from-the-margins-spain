@@ -36,3 +36,5 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [corona-aragon-cautivos-07](corona-aragon-cautivos-07/report.md) | 6.0.23 | captives in North Africa and licences to beg for their ransoms, 1531-1533 |
 | [corona-aragon-cautivos-08](corona-aragon-cautivos-08/report.md) | 6.0.23 | captives in North Africa and licences to beg for their ransoms, 1530-1532 |
 | [corona-aragon-cautivos-09](corona-aragon-cautivos-09/report.md) | 6.0.23 | captives in North Africa and licences to beg for their ransoms, 1530-1536 |
+| [vaqueiros-prensa-01](vaqueiros-prensa-01/report.md) | 6.0.25 | The vaqueiros de alzada of Asturias in the printed works of Jovellanos and in the press, 1527-1926 |
+| [corona-aragon-cautivos-10](corona-aragon-cautivos-10/report.md) | 6.0.25 | Nineteen letters on captives in North Africa from fourteen registers of the Crown of Aragon, 1493-1555 |
