@@ -35,8 +35,9 @@ _x=BASE+'audit/excluded_paths.json'; EXCLUDED=read_json(_x) if os.path.exists(_x
 @functools.lru_cache(None)
 def _text(p): return norm(re.sub(r'<br ?/?>',' ',open(p,encoding='utf-8',errors='replace').read())).replace(' ','')
 def as_list(v): return v if isinstance(v,list) else [v]
-def validate(d,path='',known=None):
-    """known: identifiers that exist in the rest of the database; None = not checked here (the build checks them)."""
+def validate(d,path='',known=None,new=False):
+    """known: identifiers that exist in the rest of the database; None = not checked here (the build checks them).
+    new: the batch is not in the database yet. What we now ask of everybody, and old batches do not have, is an error only here."""
     if not isinstance(d,dict): return ['root: not an object'],[]
     E,A=[],[]; e=lambda w,m:E.append(f'{w}: {m}'); a=lambda w,m:A.append(f'{w}: {m}')
     DD=('sources','persons','collectives','events'); LL={'claims':'claim','corrections':'correction','novelty':'novelty','discarded':'discarded','not_same':'not_same','passages':'passage','links':'link','checks':'check','readings':'reading','source_remarks':'source_remark','primary_sources':'primary_source','leads':'lead','objections':'objection'}
@@ -197,7 +198,7 @@ def validate(d,path='',known=None):
                 if str(v).startswith(('ORI.','COM.OTHER')) and not(h.get('term') or h.get('term_unconfirmed')): e(w,'ORI.* and COM.OTHER need the word of the source in "term"')
                 if h.get('stance')=='denies' and h.get('term') and not h.get('contrast'): a(w,'a denied name: is the term the name denied, or its opposite? The opposite goes in "contrast"')
                 if h.get('speaker')=='researcher' and not h.get('grounds'): a(w,'a name that WE give needs grounds')
-                if not h.get('stance'): a(w,'group without stance: "affirms" will be marked as supplied by the program')
+                if not h.get('stance'): (e if new else a)(w,'group without stance: does the speaker affirm the name, report it from others, doubt it or deny it? Read the words again and say it. The program no longer supplies it for new batches')
             if q=='called' and not(h.get('term') or h.get('term_unconfirmed')): e(w,'called needs the word of the source in "term"')
             if q=='occupation' and not(h.get('term') or h.get('term_unconfirmed')): a(w,'trade without the word of the source in "term"')
             if q=='sex':

@@ -57,3 +57,7 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [corona-aragon-letras-09](corona-aragon-letras-09/report.md) | 6.0.31 | Seventeen letters of the chancery of Aragon, 1459-1529: public women, enslaved people, the poor and Jewish physicians |
 | [vaqueiros-lindes-07](vaqueiros-lindes-07/report.md) | 6.0.31 | The lawsuit over the pastures of Las Lindes and El Dibumal, Cangas, 1826-1831 |
 | [vaqueiros-lindes-08](vaqueiros-lindes-08/report.md) | 6.0.31 | The summons of August 1831, house by house, in Las Lindes and El Dibumal |
+| [vaqueiros-somiedo-09](vaqueiros-somiedo-09/report.md) | 6.0.32 | Vaqueiros of Valle de Lago, Somiedo, 1690-1692 |
+| [vaqueiros-somiedo-10](vaqueiros-somiedo-10/report.md) | 6.0.32 | Vaqueiros of Las Cerezales, Somiedo, 1736-1760 |
+| [corona-aragon-letras-10](corona-aragon-letras-10/report.md) | 6.0.32 | Ten letters of the chancery of Aragon, 1482-1552: a banished maid, orphans, captives, public women and settlers |
+| [segundas-lecturas-01](segundas-lecturas-01/report.md) | 6.0.32 | Six documents looked at again to put right who speaks |
