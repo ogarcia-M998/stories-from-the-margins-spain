@@ -1,0 +1,1738 @@
+{
+ "schema": 1,
+ "batch": "argumentos-vaqueiros-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-26",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "argumentos-vaqueiros-01/report.md"
+ ],
+ "notes": "Un solo lector. Las palabras vienen de las transcripciones de los lotes vaqueiros-tineo-12, vaqueiros-acebadal-16, vaqueiros-torayo-13 y vaqueiros-asturias-01.",
+ "texts": [
+  {
+   "key": "c1",
+   "source": "F-cfd8defea519",
+   "images": [
+    2
+   ],
+   "speaker": "García Menéndez de Paredes y Diego García de Tremado, labradores",
+   "speaker_persons": [
+    "P-1c29bbb676ef",
+    "P-8cf41a29e518"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "ellos mismos",
+   "to_whom": "el juez de Tineo",
+   "kind": "claim",
+   "date": "1577-12-15",
+   "place": "Navelgas",
+   "asks_es": "Que se castigue a los de la braña de Cerecedo por pacer sin pagar.",
+   "asks_en": "That the people of the braña of Cerecedo be punished for grazing without paying."
+  },
+  {
+   "key": "c2",
+   "source": "F-cfd8defea519",
+   "images": [
+    3
+   ],
+   "speaker": "Juan Martínez de Cerecedo",
+   "speaker_persons": [
+    "P-743f40a79278"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "él, María Rubia, Mayor y Catalina",
+   "to_whom": "el juez de Tineo",
+   "kind": "answer",
+   "date": "1577-12-15..1579-02-14",
+   "answers": [
+    "c1"
+   ],
+   "asks_es": "Que los den por libres.",
+   "asks_en": "That they be absolved."
+  },
+  {
+   "key": "c3",
+   "source": "F-cfd8defea519",
+   "images": [
+    4
+   ],
+   "speaker": "García Menéndez de Paredes y Diego García de Tremado, labradores",
+   "speaker_persons": [
+    "P-1c29bbb676ef",
+    "P-8cf41a29e518"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "ellos mismos",
+   "to_whom": "el juez de Tineo",
+   "kind": "reply",
+   "date": "1577-12-15..1579-02-14",
+   "answers": [
+    "c2"
+   ],
+   "asks_es": "Que les dejen los pastos libres y les paguen la renta y los árboles cortados.",
+   "asks_en": "That the pastures be left to them and the rent and felled trees be paid."
+  },
+  {
+   "key": "c4",
+   "source": "F-cfd8defea519",
+   "images": [
+    4,
+    5
+   ],
+   "speaker": "Juan Martínez de Cerecedo",
+   "speaker_persons": [
+    "P-743f40a79278"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "él y su hermana Mayor",
+   "to_whom": "el juez de Tineo",
+   "kind": "answer",
+   "date": "1577-12-15..1579-02-14",
+   "answers": [
+    "c3"
+   ],
+   "asks_es": "Que a él y a su hermana los den por libres.",
+   "asks_en": "That he and his sister be absolved.",
+   "note_es": "El informe de tineo-12 resume una parte de esta petición."
+  },
+  {
+   "key": "c5",
+   "source": "F-cfd8defea519",
+   "images": [
+    5
+   ],
+   "speaker": "Juan de Tineo, juez",
+   "speaker_persons": [
+    "P-68b0e607c8b7"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el juzgado",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1579-02-14",
+   "place": "Tineo",
+   "answers": [
+    "c1",
+    "c2",
+    "c3",
+    "c4"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "c6",
+   "source": "F-cfd8defea519",
+   "images": [
+    6
+   ],
+   "speaker": "El licenciado Ribadeneira, alcalde mayor",
+   "speaker_persons": [
+    "P-3cf0f369f43f"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el juzgado",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1579-11-23",
+   "place": "Tineo",
+   "answers": [
+    "c5"
+   ],
+   "reasons": "given"
+  },
+  {
+   "key": "c7",
+   "source": "F-cfd8defea519",
+   "images": [
+    6
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de vista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1586-09",
+   "place": "Valladolid",
+   "answers": [
+    "c6"
+   ],
+   "reasons": "none_given",
+   "note_es": "El día es «dos» o «doce» de septiembre."
+  },
+  {
+   "key": "c8",
+   "source": "F-cfd8defea519",
+   "images": [
+    7
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de revista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1587-10-13",
+   "place": "Valladolid",
+   "answers": [
+    "c7"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "a1",
+   "source": "F-63805eb554d9",
+   "images": [
+    2,
+    3
+   ],
+   "speaker": "Álvaro García, alcalde ordinario, a petición de Lope de Miranda",
+   "speaker_persons": [
+    "P-855b5ae9eda5"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "Lope de Miranda, señor de Sangoñedo",
+   "to_whom": "los vaqueros de la braña de El Acebadal",
+   "kind": "order",
+   "date": "1579-01-18",
+   "place": "Tineo",
+   "asks_es": "Que no metan sus ganados en la braña de Hordial.",
+   "asks_en": "That they keep their animals out of the braña of Hordial.",
+   "reasons": "given",
+   "note_es": "La cabeza del pleito fecha el mandamiento a 20 de enero y el propio mandamiento, a 18."
+  },
+  {
+   "key": "a2",
+   "source": "F-63805eb554d9",
+   "images": [
+    3
+   ],
+   "speaker": "Diego García de Tineo",
+   "speaker_persons": [
+    "P-e54f50a79b68"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "él y sus vaqueros arrendatarios de El Acebadal",
+   "to_whom": "el alcalde ordinario de Tineo",
+   "kind": "answer",
+   "date": "1579-01-18..1579-12",
+   "answers": [
+    "a1"
+   ],
+   "asks_es": "Que lo amparen en la posesión, a él y a sus renteros.",
+   "asks_en": "That he and his tenants be protected in their possession."
+  },
+  {
+   "key": "a3",
+   "source": "F-63805eb554d9",
+   "images": [
+    3
+   ],
+   "speaker": "Lope de Miranda, señor de Sangoñedo",
+   "speaker_persons": [
+    "P-910c98d5db23"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "él mismo",
+   "to_whom": "el alcalde ordinario de Tineo",
+   "kind": "reply",
+   "date": "1579-01-18..1579-12",
+   "answers": [
+    "a2"
+   ],
+   "asks_es": "Que se confirme el mandamiento con penas mayores.",
+   "asks_en": "That the order be confirmed with heavier penalties."
+  },
+  {
+   "key": "a4",
+   "source": "F-63805eb554d9",
+   "images": [
+    3,
+    4
+   ],
+   "speaker": "Diego García de Tineo",
+   "speaker_persons": [
+    "P-e54f50a79b68"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "él y sus vaqueros arrendatarios de El Acebadal",
+   "to_whom": "el alcalde ordinario de Tineo",
+   "kind": "answer",
+   "date": "1579-01-18..1582-02-15",
+   "answers": [
+    "a3"
+   ],
+   "asks_es": "Que lo den por libre, a él y a los suyos.",
+   "asks_en": "That he and his people be absolved."
+  },
+  {
+   "key": "a5",
+   "source": "F-63805eb554d9",
+   "images": [
+    4
+   ],
+   "speaker": "Juan Marcos Pertierra, juez",
+   "speaker_persons": [
+    "P-4c43399621a1"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el juzgado",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1582-02-15",
+   "place": "Tineo",
+   "answers": [
+    "a2",
+    "a3",
+    "a4"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "a6",
+   "source": "F-63805eb554d9",
+   "images": [
+    5
+   ],
+   "speaker": "Álvaro Pérez de Espinaredo, procurador",
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Lope de Miranda",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1582-03-10..1583-03-26",
+   "answers": [
+    "a5"
+   ],
+   "asks_es": "Que se revoque la sentencia de Tineo.",
+   "asks_en": "That the ruling of Tineo be revoked."
+  },
+  {
+   "key": "a7",
+   "source": "F-63805eb554d9",
+   "images": [
+    6
+   ],
+   "speaker": "Lucas Jiménez, procurador",
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Diego García de Tineo y sus vaqueros",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "answer",
+   "date": "1582-05-14..1583-03-26",
+   "answers": [
+    "a6"
+   ],
+   "asks_es": "Que se confirme la sentencia de Tineo.",
+   "asks_en": "That the ruling of Tineo be upheld."
+  },
+  {
+   "key": "a8",
+   "source": "F-63805eb554d9",
+   "images": [
+    7
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de revista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1584-03-13",
+   "place": "Valladolid",
+   "answers": [
+    "a6",
+    "a7"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "s1",
+   "source": "F-5fcbfa56e1d8",
+   "images": [
+    4
+   ],
+   "speaker": "El licenciado Leiguarda y el bachiller Fernando Álvarez, jueces árbitros",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "Juan de Sierra, padre, y vecinos de Las Cuadrillas",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1553-06-14",
+   "reasons": "given"
+  },
+  {
+   "key": "s2",
+   "source": "F-5fcbfa56e1d8",
+   "images": [
+    2,
+    3
+   ],
+   "speaker": "Juan de Sierra de Pambley, hijo",
+   "speaker_persons": [
+    "P-b259003e6aa8"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "él mismo",
+   "to_whom": "Francisco de Sierra, juez ordinario de Cangas",
+   "kind": "claim",
+   "date": "1590..1591-05",
+   "place": "Mieldes",
+   "asks_es": "Que se castigue a los que pacen y cortan en Solago, y le paguen la renta perdida.",
+   "asks_en": "That those who graze and cut wood in Solago be punished and the lost rent paid.",
+   "note_es": "El documento fecha esta acusación a 23 de julio de 1592, después de la sentencia que la decide. Una de las dos fechas es un error del copista. La que se da aquí es deducción del informe de acebadal-16."
+  },
+  {
+   "key": "s3",
+   "source": "F-5fcbfa56e1d8",
+   "images": [
+    3
+   ],
+   "speaker": "Juan Mallo, Pedro Berdascón y los demás vecinos acusados",
+   "speaker_persons": [
+    "P-d0eee934509c",
+    "P-cdec5b125c5e"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "los vecinos de las aldeas y del río de Dagüeño",
+   "to_whom": "Francisco de Sierra, juez ordinario de Cangas",
+   "kind": "answer",
+   "date": "1590..1591-05",
+   "answers": [
+    "s2"
+   ],
+   "asks_es": "Que el juez se aparte y no los tenga presos.",
+   "asks_en": "That the judge stand down and not hold them."
+  },
+  {
+   "key": "s4",
+   "source": "F-5fcbfa56e1d8",
+   "images": [
+    5
+   ],
+   "speaker": "Francisco de Sierra, juez ordinario",
+   "speaker_persons": [
+    "P-41048cee9908"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el juzgado",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1591-06-01",
+   "place": "Cangas",
+   "answers": [
+    "s2",
+    "s3"
+   ],
+   "reasons": "given"
+  },
+  {
+   "key": "s5",
+   "source": "F-5fcbfa56e1d8",
+   "images": [
+    7,
+    8
+   ],
+   "speaker": "Lucas Jiménez, procurador",
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Juan García de Sierra y los vecinos de las aldeas",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1592-05-12..1592-11-24",
+   "asks_es": "Que puedan pacer en Solago todo el año.",
+   "asks_en": "That they may graze in Solago all year."
+  },
+  {
+   "key": "s6",
+   "source": "F-5fcbfa56e1d8",
+   "images": [
+    8
+   ],
+   "speaker": "Gonzalo de la Concha, procurador",
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Juan de Sierra de Pambley",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "answer",
+   "date": "1592-05-12..1592-11-24",
+   "answers": [
+    "s5"
+   ],
+   "asks_es": "Que solo él pueda tener cabaña en la braña.",
+   "asks_en": "That only he may have a hut in the braña."
+  },
+  {
+   "key": "s7",
+   "source": "F-5fcbfa56e1d8",
+   "images": [
+    8
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de revista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1592-11-24",
+   "place": "Valladolid",
+   "answers": [
+    "s5",
+    "s6"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "t1",
+   "source": "F-ea2a7e599d1b",
+   "images": [
+    2
+   ],
+   "speaker": "Juan Álvarez de Tineo, alcalde ordinario",
+   "speaker_persons": [
+    "P-d2b55cd1b9d2"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "retold",
+   "for_whom": "el juzgado",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1581-04-05",
+   "place": "Tineo",
+   "reasons": "given"
+  },
+  {
+   "key": "t2",
+   "source": "F-ea2a7e599d1b",
+   "images": [
+    3
+   ],
+   "speaker": "Álvaro Pérez de Espinaredo, procurador",
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Aldonza de Valdés y su hijo Hernando",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1583-03-15",
+   "place": "Valladolid",
+   "answers": [
+    "t1"
+   ],
+   "asks_es": "Que se anule la sentencia de Tineo.",
+   "asks_en": "That the ruling of Tineo be annulled."
+  },
+  {
+   "key": "t3",
+   "source": "F-ea2a7e599d1b",
+   "images": [
+    4
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de vista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1584-09-04",
+   "place": "Valladolid",
+   "answers": [
+    "t2"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "t4",
+   "source": "F-ea2a7e599d1b",
+   "images": [
+    5
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de revista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1589-05-05",
+   "place": "Valladolid",
+   "answers": [
+    "t3"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "v1",
+   "source": "F-7e7db2d1279b",
+   "images": [
+    6
+   ],
+   "speaker": "Pedro Flórez Valdés y los demás vecinos de Veigas",
+   "speaker_persons": [
+    "P-38331fb34906"
+   ],
+   "composed_by": "party",
+   "reaches_us": "copied",
+   "for_whom": "la parroquia de Veigas",
+   "to_whom": "sus procuradores",
+   "kind": "power_of_attorney",
+   "date": "1746-06-30",
+   "place": "Veigas",
+   "asks_es": "Que se pleitee contra las aldeas y contra los vaqueros.",
+   "asks_en": "That the villages and the vaqueros be taken to court."
+  },
+  {
+   "key": "v2",
+   "source": "F-7e7db2d1279b",
+   "images": [
+    2
+   ],
+   "speaker": "Francisco Javier Mere [?], abogado",
+   "composed_by": "lawyer",
+   "reaches_us": "copied",
+   "for_whom": "Pedro Flórez Valdés y los vecinos de Veigas",
+   "to_whom": "la Audiencia de Oviedo",
+   "kind": "claim",
+   "date": "1746-07-07",
+   "place": "Oviedo",
+   "asks_es": "Que se prenda a los culpados y se embarguen sus bienes.",
+   "asks_en": "That the guilty be arrested and their goods seized."
+  },
+  {
+   "key": "v3",
+   "source": "F-7e7db2d1279b",
+   "images": [
+    4,
+    5
+   ],
+   "speaker": "El abogado de Veigas",
+   "composed_by": "lawyer",
+   "reaches_us": "copied",
+   "for_whom": "Pedro Flórez Valdés y los vecinos de Veigas",
+   "to_whom": "la Audiencia de Oviedo",
+   "kind": "reply",
+   "date": "1746-07-07..1747-09-30",
+   "place": "Oviedo",
+   "asks_es": "Que se castigue a los dos vaqueros.",
+   "asks_en": "That the two vaqueros be punished.",
+   "note_es": "Responde a la defensa de las otras aldeas. El papel no copia ningún escrito de los vaqueros."
+  }
+ ],
+ "arguments": [
+  {
+   "key": "c1a",
+   "text": "c1",
+   "source": "F-cfd8defea519",
+   "image": 2,
+   "words": "se avian entremetido a se las comer e pastar labrar e cottar sin les dar e pagar ninguna rrenta ni quiñon",
+   "gist_es": "Los de Cerecedo pacen, labran y cortan en pastos ajenos sin pagar renta.",
+   "gist_en": "The people of Cerecedo graze, plough and cut wood in other people's pastures without paying.",
+   "kind": "harm",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "c2a",
+   "text": "c2",
+   "source": "F-cfd8defea519",
+   "image": 3,
+   "words": "estaban e vivian en la dicha aldea e terminos de cerecedo de mas de diez e de veinte años",
+   "gist_es": "Viven en Cerecedo desde hace más de diez y de veinte años.",
+   "gist_en": "They have lived in Cerecedo for more than ten and twenty years.",
+   "kind": "status",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "c2b",
+   "text": "c2",
+   "source": "F-cfd8defea519",
+   "image": 3,
+   "words": "como tales vecinos comian e pastaban las yerbas y terminos declarados en su pedimiento a su ojo e sin contradiscion",
+   "gist_es": "Pacen como vecinos, a la vista de los demandantes y sin que nadie se opusiera.",
+   "gist_en": "They graze as residents, in plain sight and without objection.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "c2c",
+   "text": "c2",
+   "source": "F-cfd8defea519",
+   "image": 3,
+   "words": "procedia por delito lo que no era delito sino costumbre antigua ussada",
+   "gist_es": "Pacer allí no es delito, sino costumbre antigua.",
+   "gist_en": "Grazing there is no crime but an old custom.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "c2d",
+   "text": "c2",
+   "source": "F-cfd8defea519",
+   "image": 3,
+   "words": "lo qual hera del monasterio de nuestra señora de obona de quien tenian fuero y derecho para lo llevar",
+   "gist_es": "La mitad de la braña es del monasterio de Obona, y la tienen de él con derecho.",
+   "gist_en": "Half of the braña belongs to the monastery of Obona, and they hold it from there by right.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "c3a",
+   "text": "c3",
+   "source": "F-cfd8defea519",
+   "image": 4,
+   "words": "paçiendoles sus yerbas alçandoseles sin pagar su rrenta por ellas como se las solian pagar",
+   "gist_es": "Antes pagaban renta por esas hierbas, y se han alzado sin pagarla.",
+   "gist_en": "They used to pay rent for that grass and have stopped paying.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "c3b",
+   "text": "c3",
+   "source": "F-cfd8defea519",
+   "image": 4,
+   "words": "ellos despues de ellos como sus descendientes de mas de ciento y treinta años aquella parte",
+   "gist_es": "Los pastos son de los labradores, que los heredaron de sus mayores y los poseen hace más de ciento treinta años.",
+   "gist_en": "The pastures are the farmers', inherited from their forebears and held for over a hundred and thirty years.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "c4a",
+   "text": "c4",
+   "source": "F-cfd8defea519",
+   "image": 4,
+   "words": "maria rrubia e catalina muger de alonso feito e otros que serian vaqueros de alçada",
+   "gist_es": "En la otra mitad están María Rubia, Catalina y otros que serán vaqueros de alzada.",
+   "gist_en": "In the other half are María Rubia, Catalina and others who would be vaqueros de alzada.",
+   "group_named": "vaqueros de alçada",
+   "kind": "status",
+   "side": "unclear",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "c4b",
+   "text": "c4",
+   "source": "F-cfd8defea519",
+   "image": 5,
+   "words": "heran aldeanos y poblados en la dicha brana e vivian de labrança",
+   "gist_es": "Él y su hermana son aldeanos, viven en la braña y viven de la labranza.",
+   "gist_en": "He and his sister are villagers, settled in the braña and living from farming.",
+   "kind": "status",
+   "side": "neither",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "c4c",
+   "text": "c4",
+   "source": "F-cfd8defea519",
+   "image": 5,
+   "words": "si algunas yerbas le debian de pagar serian los que heran baqueros de alçada que solian pagar yerbas y atiempas",
+   "gist_es": "Si alguien debe pagar hierbas, son los vaqueros de alzada, que solían pagarlas.",
+   "gist_en": "If anyone owes for grass, it is the vaqueros de alzada, who used to pay for it.",
+   "group_named": "baqueros de alçada",
+   "kind": "status",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "c4d",
+   "text": "c4",
+   "source": "F-cfd8defea519",
+   "image": 5,
+   "words": "no el ni sus partes porque heran pobladores y estantes y vecinos ordinarios e como tales bivian en la dicha aldea",
+   "gist_es": "Él no debe pagar, porque es vecino ordinario y vive allí de asiento.",
+   "gist_en": "He owes nothing, because he is an ordinary resident settled there.",
+   "kind": "status",
+   "side": "neither",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "c5a",
+   "text": "c5",
+   "source": "F-cfd8defea519",
+   "image": 5,
+   "words": "dentro de seis dias paguen a los dichos garcia menendez de paredes de yerbo y a diego garcia de tremado todo lo que se averiguare rrentar",
+   "gist_es": "Que paguen la renta de los tres pastos en seis días.",
+   "gist_en": "That they pay the rent of the three pastures within six days.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "c6a",
+   "text": "c6",
+   "source": "F-cfd8defea519",
+   "image": 6,
+   "words": "por el processo pareçe ser termino comun y poder pacer a rrexa e buelta",
+   "gist_es": "El pasto de Buslón es común, y por él no deben nada.",
+   "gist_en": "The pasture of Buslón is common, and nothing is owed for it.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "c7a",
+   "text": "c7",
+   "source": "F-cfd8defea519",
+   "image": 6,
+   "words": "en todo lo demas en ella contenido la rrevocamos y la damos por ninguna",
+   "gist_es": "Se revoca lo que favorecía a los de Cerecedo.",
+   "gist_en": "What favoured the people of Cerecedo is revoked.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "c8a",
+   "text": "c8",
+   "source": "F-cfd8defea519",
+   "image": 7,
+   "words": "sobre la propiedad de los bienes sobre que a seido este dicho pleito rreserbamos el derecho a salvo a las dichas partes",
+   "gist_es": "No se decide de quién es la tierra.",
+   "gist_en": "Who owns the land is left undecided.",
+   "kind": "right",
+   "side": "neither",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a1a",
+   "text": "a1",
+   "source": "F-63805eb554d9",
+   "image": 2,
+   "words": "de poco tiempo a esta parte bos entrometeis a meter en la dicha su braña yerbas e prados della vuestros ganados mayores y menores",
+   "gist_es": "Los vaqueros de El Acebadal meten sus ganados en la braña de Hordial desde hace poco.",
+   "gist_en": "The vaqueros of El Acebadal have lately been putting their animals into the braña of Hordial.",
+   "group_named": "baqueros",
+   "kind": "harm",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a1b",
+   "text": "a1",
+   "source": "F-63805eb554d9",
+   "image": 2,
+   "words": "no paseis con ningun genero de ganado vuestro a la dicha braña",
+   "gist_es": "Que no pasen con ningún ganado a Hordial.",
+   "gist_en": "That they take no animals into Hordial.",
+   "group_named": "baqueros",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a2a",
+   "text": "a2",
+   "source": "F-63805eb554d9",
+   "image": 3,
+   "words": "de la rrendar a baqueros e personas que de su mano la pastan",
+   "gist_es": "Él y los suyos arriendan El Acebadal a vaqueros con justo título.",
+   "gist_en": "He and his forebears let El Acebadal to vaqueros by just title.",
+   "group_named": "baqueros",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a2b",
+   "text": "a2",
+   "source": "F-63805eb554d9",
+   "image": 3,
+   "words": "a faz e paz e faz de los baqueros de la braña de hordial",
+   "gist_es": "Sus vaqueros pacen a la vista de los de Hordial, sin que nadie los prendara.",
+   "gist_en": "His vaqueros graze in sight of those of Hordial, and nobody ever seized their animals.",
+   "group_named": "baqueros",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a3a",
+   "text": "a3",
+   "source": "F-63805eb554d9",
+   "image": 3,
+   "words": "siempre avia sido avitado de baqueros de alcada que rresedian en la dicha braña solamente de inbierno",
+   "gist_es": "En El Acebadal siempre vivieron vaqueros de alzada, y solo en invierno.",
+   "gist_en": "El Acebadal was always lived in by vaqueros de alzada, and only in winter.",
+   "group_named": "baqueros de alcada",
+   "kind": "character",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a3b",
+   "text": "a3",
+   "source": "F-63805eb554d9",
+   "image": 3,
+   "words": "agora de pocos anos de esta parte las partes contrarias con cautela e fraude se estavan de ynbierno e de verano",
+   "gist_es": "Ahora, con engaño, se quedan también en verano.",
+   "gist_en": "Now, by trickery, they stay in summer too.",
+   "kind": "character",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a3c",
+   "text": "a3",
+   "source": "F-63805eb554d9",
+   "image": 3,
+   "words": "el perdia su rrenta e no avia quien quisiese arrendar la dicha braña",
+   "gist_es": "Por eso él pierde su renta: nadie quiere ya arrendar Hordial.",
+   "gist_en": "So he loses his rent: nobody wants to lease Hordial any more.",
+   "kind": "harm",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a4a",
+   "text": "a4",
+   "source": "F-63805eb554d9",
+   "image": 4,
+   "words": "libremente e sin estorbo los unos con los otros",
+   "gist_es": "Los de las dos brañas siempre pacieron juntos, libremente.",
+   "gist_en": "The people of both brañas always grazed together, freely.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a4b",
+   "text": "a4",
+   "source": "F-63805eb554d9",
+   "image": 4,
+   "words": "lo podian gozar a su gusto en todo el tiempo que quisiese",
+   "gist_es": "Quien arrienda una braña puede vivir en ella todo el tiempo que quiera.",
+   "gist_en": "Whoever leases a braña may live there whenever they like.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a4c",
+   "text": "a4",
+   "source": "F-63805eb554d9",
+   "image": 4,
+   "words": "avian mas de treinta años que los dichos baqueros estavan moradores de ynbierno e de berano",
+   "gist_es": "Hace más de treinta años que esos vaqueros viven allí en invierno y en verano.",
+   "gist_en": "Those vaqueros have lived there winter and summer for over thirty years.",
+   "group_named": "baqueros",
+   "kind": "status",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a5a",
+   "text": "a5",
+   "source": "F-63805eb554d9",
+   "image": 4,
+   "words": "debo de absolver e dar e doy por libre de la ynstancia deste juicio al dicho diego garcia de tineo e consortes",
+   "gist_es": "Da por libres a Diego García y a los suyos.",
+   "gist_en": "He absolves Diego García and his people.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a6a",
+   "text": "a6",
+   "source": "F-63805eb554d9",
+   "image": 5,
+   "words": "biciosa e clandestina en tiempo que el dicho su parte e sus baqueros dejaban la dicha braña",
+   "gist_es": "Pacían a escondidas, en verano, cuando los vaqueros de Hordial no estaban.",
+   "gist_en": "They grazed in secret, in summer, when the vaqueros of Hordial were away.",
+   "group_named": "baqueros",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a6b",
+   "text": "a6",
+   "source": "F-63805eb554d9",
+   "image": 5,
+   "words": "avian dado los de la braña de lacebadal un becerro e otras cosas",
+   "gist_es": "Los de El Acebadal daban un becerro y otras cosas por pacer, y así no ganaron derecho.",
+   "gist_en": "The people of El Acebadal gave a calf and other things to graze, and so gained no right.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a7a",
+   "text": "a7",
+   "source": "F-63805eb554d9",
+   "image": 6,
+   "words": "comer e la vellota e flor con sus puercos",
+   "gist_es": "Sus vaqueros pueden comer la bellota de Hordial con sus puercos.",
+   "gist_en": "His vaqueros may feed their pigs on the acorns of Hordial.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "a7b",
+   "text": "a7",
+   "source": "F-63805eb554d9",
+   "image": 6,
+   "words": "en lo qual rrecivian muy mayor probecho que los de lacevadal",
+   "gist_es": "Los vaqueros de Hordial sacan más provecho de El Acebadal que al revés.",
+   "gist_en": "The vaqueros of Hordial gain more from El Acebadal than the other way round.",
+   "kind": "comparison",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "a8a",
+   "text": "a8",
+   "source": "F-63805eb554d9",
+   "image": 7,
+   "words": "solamente tengan pasto e aprobechamiento en la braña de hordial que es del dicho lope de miranda la parte e lugar que llaman fuentes berdes",
+   "gist_es": "Los de El Acebadal solo pueden pacer en el sitio de Fuentes Verdes.",
+   "gist_en": "The people of El Acebadal may graze only at Fuentes Verdes.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "s1a",
+   "text": "s1",
+   "source": "F-5fcbfa56e1d8",
+   "image": 4,
+   "words": "los baqueros con ellos y ellos y ellos con los baqueros como lo an tenido de costumbre",
+   "gist_es": "Los vecinos y los vaqueros pueden pacer juntos, como es costumbre.",
+   "gist_en": "The villagers and the vaqueros may graze together, as is the custom.",
+   "group_named": "baqueros",
+   "kind": "right",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "s2a",
+   "text": "s2",
+   "source": "F-5fcbfa56e1d8",
+   "image": 3,
+   "words": "costunbre de arrendar a los baqueros",
+   "gist_es": "Solago es suya, y siempre la ha arrendado a vaqueros.",
+   "gist_en": "Solago is his, and he has always let it to vaqueros.",
+   "group_named": "baqueros",
+   "kind": "right",
+   "side": "neither",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "s2b",
+   "text": "s2",
+   "source": "F-5fcbfa56e1d8",
+   "image": 3,
+   "words": "a pazer las yerbas e a beber las aguas della todo por fuerça e contra su boluntad",
+   "gist_es": "Los acusados, vecinos y vaqueros, pacen en Solago por la fuerza.",
+   "gist_en": "The accused, villagers and vaqueros, graze in Solago by force.",
+   "group_named": "vaqueros del rrio de dagueno y de las brañas de la troncada y las folgueras",
+   "kind": "harm",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "s3a",
+   "text": "s3",
+   "source": "F-5fcbfa56e1d8",
+   "image": 3,
+   "words": "con solo ser vezinos de las dichas aldeas",
+   "gist_es": "Tienen derecho a pacer solo por ser vecinos, aunque no hayan heredado tierra.",
+   "gist_en": "They have the right to graze simply as residents, even without inherited land.",
+   "kind": "status",
+   "side": "neither",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "s4a",
+   "text": "s4",
+   "source": "F-5fcbfa56e1d8",
+   "image": 5,
+   "words": "no consta tener derecho de pacer e cortar en la dicha braña por no aber sido ni ser herederos en ella",
+   "gist_es": "No tienen derecho, porque no son ni han sido herederos en la braña.",
+   "gist_en": "They have no right, because they are not and never were heirs to land in the braña.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "s4b",
+   "text": "s4",
+   "source": "F-5fcbfa56e1d8",
+   "image": 5,
+   "words": "la baca que se le solia pagar de entrada cada quatro años",
+   "gist_es": "Quien arrienda la braña paga una vaca de entrada cada cuatro años.",
+   "gist_en": "Whoever leases the braña pays a cow on entry every four years.",
+   "kind": "right",
+   "side": "neither",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "s5a",
+   "text": "s5",
+   "source": "F-5fcbfa56e1d8",
+   "image": 8,
+   "words": "los baqueros a quien se arrendaban las tales brañas pastaban en los terminos de los lugares sin limitacion ninguna",
+   "gist_es": "En toda Asturias, los vaqueros que arriendan brañas pacen también en las tierras de las aldeas.",
+   "gist_en": "All over Asturias the vaqueros who lease brañas also graze on village land.",
+   "group_named": "baqueros",
+   "kind": "comparison",
+   "side": "neither",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "s6a",
+   "text": "s6",
+   "source": "F-5fcbfa56e1d8",
+   "image": 8,
+   "words": "solo su parte como señor de la dicha braña podia azer cabaña en ella",
+   "gist_es": "Solo el dueño de la braña puede tener cabaña en ella.",
+   "gist_en": "Only the owner of the braña may have a hut in it.",
+   "kind": "right",
+   "side": "neither",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "s7a",
+   "text": "s7",
+   "source": "F-5fcbfa56e1d8",
+   "image": 8,
+   "words": "no puedan pacer ni tener cavaña",
+   "gist_es": "Los vecinos no pueden pacer ni tener cabaña en Solago.",
+   "gist_en": "The villagers may neither graze nor have a hut in Solago.",
+   "kind": "measure",
+   "side": "neither",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t1a",
+   "text": "t1",
+   "source": "F-ea2a7e599d1b",
+   "image": 2,
+   "words": "ocho quartales de manteca que probo acostunbrar arrendar a los vaqueros foraesteros",
+   "gist_es": "Los vaqueros forasteros pagaban ocho cuartales de manteca al año por esas brañas.",
+   "gist_en": "Vaqueros from outside paid eight cuartales of butter a year for those brañas.",
+   "group_named": "vaqueros foraesteros",
+   "kind": "right",
+   "side": "neither",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t2a",
+   "text": "t2",
+   "source": "F-ea2a7e599d1b",
+   "image": 3,
+   "words": "avia sido clandestinamente y otras veces por fuerça",
+   "gist_es": "Si Diego García arrendó las brañas, fue a escondidas o por la fuerza.",
+   "gist_en": "If Diego García let the brañas, he did so in secret or by force.",
+   "kind": "right",
+   "side": "neither",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t3a",
+   "text": "t3",
+   "source": "F-ea2a7e599d1b",
+   "image": 4,
+   "words": "a los baqueros que quisiere",
+   "gist_es": "Diego García puede arrendar la hierba a los vaqueros que quiera.",
+   "gist_en": "Diego García may let the grass to whatever vaqueros he likes.",
+   "group_named": "baqueros",
+   "kind": "measure",
+   "side": "neither",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t3b",
+   "text": "t3",
+   "source": "F-ea2a7e599d1b",
+   "image": 4,
+   "words": "desde san migel de mayo asta san migel de setiembre de cada año",
+   "gist_es": "Solo puede arrendarla de mayo a septiembre.",
+   "gist_en": "He may let it only from May to September.",
+   "kind": "measure",
+   "side": "neither",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t4a",
+   "text": "t4",
+   "source": "F-ea2a7e599d1b",
+   "image": 5,
+   "words": "en todo lo demas en la dicha nuestra sentencia contenydo la rrebocamos",
+   "gist_es": "Se anula lo demás de la sentencia de 1584, donde estaba lo de los vaqueros.",
+   "gist_en": "The rest of the 1584 ruling, which held the clause on the vaqueros, is annulled.",
+   "kind": "measure",
+   "side": "neither",
+   "act": "orders",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "v1a",
+   "text": "v1",
+   "source": "F-7e7db2d1279b",
+   "image": 6,
+   "words": "ni tampoco tienen accion ni derecho para arrendar dichos terminos ni pastos, ni la an tenido sus antepasados",
+   "gist_es": "Los vaqueros no tienen derecho sobre esos pastos, ni lo tuvieron sus antepasados.",
+   "gist_en": "The vaqueros have no right over those pastures, nor did their forebears.",
+   "group_named": "vecinos Baqueros",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v1b",
+   "text": "v1",
+   "source": "F-7e7db2d1279b",
+   "image": 6,
+   "words": "por no bibir ni residir en esta parroquia mas que tres meses de año",
+   "gist_es": "No tienen derecho porque solo viven tres meses al año en la parroquia.",
+   "gist_en": "They have no right because they live in the parish only three months a year.",
+   "kind": "status",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v2a",
+   "text": "v2",
+   "source": "F-7e7db2d1279b",
+   "image": 2,
+   "words": "cobrando y perciuiendo de ellos las cantidades de maravedis y otros efectos en que se ajustan y combienen",
+   "gist_es": "Los vecinos arriendan los pastos a los vaqueros de alzada, que les pagan por ellos.",
+   "gist_en": "The residents let the pastures to the vaqueros de alzada, who pay for them.",
+   "group_named": "vaqueros de Alzada",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v2b",
+   "text": "v2",
+   "source": "F-7e7db2d1279b",
+   "image": 2,
+   "words": "que nunca tubieron, como no lo tienen, para efecto de tomar cañamas ni perciuir los moradores de su Braña de Pulede ni otro ningun vaquero de alzada",
+   "gist_es": "Ningún vaquero de alzada tuvo nunca parte en el reparto de esos pastos.",
+   "gist_en": "No vaquero de alzada ever had a share in those pastures.",
+   "group_named": "vaquero de alzada",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v2c",
+   "text": "v2",
+   "source": "F-7e7db2d1279b",
+   "image": 2,
+   "words": "vnos y otros cometieron graues delitos de turbacion y otros",
+   "gist_es": "Los vaqueros y los de las otras aldeas cometieron delitos graves al tomar los ganados.",
+   "gist_en": "The vaqueros and the men of the other villages committed grave crimes in seizing the animals.",
+   "kind": "harm",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v3a",
+   "text": "v3",
+   "source": "F-7e7db2d1279b",
+   "image": 4,
+   "words": "sin que tengan parte ni porcion en ellos los Baqueros de dicha Braña de Pulede",
+   "gist_es": "Los vaqueros de Pulede no tienen parte en los pastos, que son solo de Veigas.",
+   "gist_en": "The vaqueros of Pulede have no share in the pastures, which are Veigas's alone.",
+   "group_named": "Baqueros",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v3b",
+   "text": "v3",
+   "source": "F-7e7db2d1279b",
+   "image": 5,
+   "words": "que los son de alzada y no tienen parte en las cañamas y arriendo",
+   "gist_es": "Son vaqueros de alzada, y por eso no tienen parte en los repartos ni en el arriendo.",
+   "gist_en": "They are vaqueros de alzada, and so have no share in the distributions or the lease.",
+   "group_named": "Baqueros",
+   "kind": "status",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  }
+ ],
+ "links": [
+  {
+   "from": "c2a",
+   "to": "c1a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "c2b",
+   "to": "c1a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "c2c",
+   "to": "c1a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "c2d",
+   "to": "c1a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "c3a",
+   "to": "c2b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "c3a",
+   "to": "c2c",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "c3b",
+   "to": "c2c",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "c4b",
+   "to": "c3a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "c4c",
+   "to": "c3a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "c4d",
+   "to": "c3a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "c5a",
+   "to": "c2c",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "c5a",
+   "to": "c3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "c5a",
+   "to": "c4d",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "c6a",
+   "to": "c2c",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "c7a",
+   "to": "c6a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a2a",
+   "to": "a1a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a2b",
+   "to": "a1a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a3a",
+   "to": "a2b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a3b",
+   "to": "a2b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a4a",
+   "to": "a1a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a4b",
+   "to": "a3a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a4b",
+   "to": "a3b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a4c",
+   "to": "a3a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a4c",
+   "to": "a3b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a5a",
+   "to": "a1b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a5a",
+   "to": "a3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a6a",
+   "to": "a4a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a6b",
+   "to": "a4a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a7a",
+   "to": "a6a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a7b",
+   "to": "a3c",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a8a",
+   "to": "a4a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "a8a",
+   "to": "a7a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "s3a",
+   "to": "s2b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "s4a",
+   "to": "s3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "s7a",
+   "to": "s3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "s7a",
+   "to": "s5a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t2a",
+   "to": "t1a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t3a",
+   "to": "t2a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t4a",
+   "to": "t3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t4a",
+   "to": "t3b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  }
+ ],
+ "readings": [
+  {
+   "key": "r01",
+   "on": [
+    "a3a",
+    "a4c",
+    "c4c",
+    "c4d",
+    "v1b",
+    "v3b"
+   ],
+   "level": "words_show",
+   "does_es": "Los que discuten sobre los vaqueros miden cuánto tiempo viven en el sitio. Quien los quiere fuera dice que solo están una parte del año. Quien los defiende dice que viven allí siempre. Y Juan Martínez se libra de pagar poniéndose entre los vecinos y dejando la deuda a los vaqueros de alzada.",
+   "does_en": "Those who argue about the vaqueros measure how long they live in the place. Whoever wants them out says that they are there only part of the year. Whoever defends them says that they always live there. And Juan Martínez avoids paying by placing himself among the residents and leaving the debt to the vaqueros de alzada.",
+   "against_es": "Son ejecutorias: copian los escritos de las partes y las sentencias, y no lo que declararon los testigos. En los cinco pleitos se discuten pastos y rentas, y eso ya empuja a hablar de residencia.",
+   "would_disprove_es": "Una declaración de testigos o un escrito de las partes que les negara el pasto por su linaje o su sangre.",
+   "reader": "claude-opus-5-6",
+   "date": "2026-12-26",
+   "state": "proposal"
+  }
+ ]
+}
