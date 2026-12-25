@@ -1,0 +1,1296 @@
+{
+ "schema": 3,
+ "batch": "cedulas-gitanos-moriscos-1545-1592-01",
+ "study": "gitanos_quincalleros",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-25",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "cedulas-gitanos-moriscos-1545-1592-01/report.md"
+ ],
+ "notes": "Lectura entera de cinco cédulas que ya estaban en la base en fragmentos, y de una sexta, la de Francisco de Luna, que comparte página con ellas.",
+ "sources": {
+  "a": {
+   "id": "F-d4c86f7676d2",
+   "shelfmark": "AGS, CCA, CED, 112",
+   "type": "royal_order",
+   "date": "1545",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/5316556",
+   "pares_id": "5316556",
+   "method": "image"
+  },
+  "b": {
+   "id": "F-8ff795c35372",
+   "shelfmark": "AGS, CCA, CED, 162",
+   "type": "royal_order",
+   "date": "1592",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/5360561",
+   "pares_id": "5360561",
+   "method": "image"
+  },
+  "c": {
+   "id": "F-87e47ad6b8fe",
+   "shelfmark": "AGS, CCA, CED, 257",
+   "type": "register",
+   "date": "1575..1579",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "ledesma": {
+   "name": "Francisco de Ledesma",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Refrenda por mandado del príncipe Felipe las dos cédulas de 1545 sobre los tres egipcianos.",
+   "spellings": []
+  },
+  "guevara": {
+   "name": "Guevara",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Doctor. Señala la cédula del 12 de junio de 1545 que repite la orden de soltar a tres egipcianos.",
+   "spellings": []
+  },
+  "vazquez92": {
+   "name": "Rodrigo Vázquez",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Presidente. Señala las cédulas despachadas el 2 de junio de 1592, entre ellas la de los hermanos Bustamante.",
+   "spellings": [
+    "R(odrig)o Vazquez"
+   ]
+  },
+  "guardiola": {
+   "name": "Guardiola",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Licenciado. Señala las cédulas despachadas el 2 de junio de 1592, entre ellas la de los hermanos Bustamante.",
+   "spellings": []
+  },
+  "amezqueta": {
+   "name": "Amézqueta",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Doctor. Señala las cédulas despachadas el 2 de junio de 1592, entre ellas la de los hermanos Bustamante.",
+   "spellings": [
+    "Amezqueta"
+   ]
+  },
+  "jvazquez": {
+   "name": "Juan Vázquez",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Refrenda en 1576 las cédulas del rey sobre moriscos y berberiscos del registro CED 257.",
+   "spellings": [
+    "Juan Vazquez"
+   ]
+  },
+  "fuenmayor": {
+   "name": "Fuenmayor",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Señala en 1576, con Liévana, la licencia del cerero Alonso García.",
+   "spellings": []
+  },
+  "lievana": {
+   "name": "Liévana",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Señala en 1576, con Fuenmayor, la licencia del cerero Alonso García.",
+   "spellings": [
+    "Lievana"
+   ],
+   "not_to_confuse_with": "Quizá Alonso de Liébana; la cédula solo da el apellido"
+  },
+  "padres": {
+   "descriptor": "padres de Juan, Gonzalo y Amador de Bustamante",
+   "level": "background",
+   "summary_es": "Vivieron en el concejo de Quirós, según la petición de sus hijos en 1592."
+  },
+  "fluna": {
+   "name": "Francisco de Luna",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Natural del reino de Granada. Curaba huesos rotos y dislocados en Quesada. En 1576 el rey lo dejó quedarse allí con su mujer y sus hijos.",
+   "life_story_es": "Contó al rey que lo había servido en la guerra de Granada. Curaba huesos rotos y dislocados y hacía de cirujano. La villa de Quesada lo llevó a vivir allí para que curase, un año antes de que sacaran a los moriscos de la villa y su comarca. El comendador mayor de Castilla le dio licencia para quedarse. Dijo que era el único natural del reino de Granada que quedaba allí, y que la villa lo necesitaba. El 14 de julio de 1576 el rey mandó que, por ahora, no lo sacaran, ni a su mujer ni a sus hijos.",
+   "not_to_confuse_with": "Otro Francisco de Luna fue señor de Villafeliche hacia 1530"
+  },
+  "mluna": {
+   "descriptor": "mujer de Francisco de Luna, de Quesada",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "En 1576 el rey mandó que no la sacaran de Quesada, donde vivía con su marido y sus hijos."
+  }
+ },
+ "events": {
+  "huida": {
+   "title_es": "Los egipcianos presos en las galizabras intentan soltarse",
+   "type": "OWN_ACTION",
+   "date": "1545-05-06..1545-06-12",
+   "date_kind": "unknown",
+   "reality": "alleged",
+   "speaker": "litigant",
+   "speaker_id": "P-474f6078778f",
+   "level": "main",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "description_es": "Ellos y otros compañeros rompieron las prisiones para huir, mientras sus mujeres llevaban la orden de soltarlos. Lo cuentan ellas como una de las razones del capitán para no soltarlos.",
+   "source": "a",
+   "page": "f. 91r, img. 186",
+   "method": "image",
+   "quote": "procuraron de soltarse y huir dellas quebrando las prisiones que tenyan"
+  },
+  "luna": {
+   "title_es": "El rey deja quedarse en Quesada a Francisco de Luna, que cura huesos rotos",
+   "type": "GRACE",
+   "date": "1576-07-14",
+   "place": "Bosque de Segovia (Segovia)",
+   "place_role": "decided",
+   "level": "main",
+   "groups": [
+    "REL.MORISCO"
+   ],
+   "description_es": "Es el único natural del reino de Granada que queda en la villa, según él. Su mujer y sus hijos también pueden quedarse. Vale por ahora, hasta que se mande otra cosa.",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "el dicho Francisco de Luna ni su muger e hijos no sean sacados de la dicha villa de Quesada",
+   "places_affected": [
+    {
+     "place": "Quesada (Jaén)"
+    }
+   ],
+   "reality": "ordered",
+   "response": "granted"
+  }
+ },
+ "claims": [
+  {
+   "subject": "E-c62ba2e65daa",
+   "predicate": "occurred_on",
+   "source": "a",
+   "page": "f. 91v, img. 187",
+   "method": "image",
+   "quote": "Fecha en la villa de Valladolid, XII de junyo de DXLV años",
+   "reading_confidence": 95,
+   "date": "1545-06-12",
+   "modality": "recorded",
+   "note": "La base lo tenía por dudoso. El número es el mismo que en las dos cédulas anteriores del libro (img. 181), despachadas ese día."
+  },
+  {
+   "subject": "E-ea9d9087a63e",
+   "predicate": "threatens",
+   "source": "a",
+   "page": "f. 90v, img. 185",
+   "method": "image",
+   "quote": "que sean llevados luego a las galeras los dichos tres hombres para que syrvan en ellas perpetuamente, y a las mugeres las destierren destos dichos reynos para siempre jamas",
+   "reading_confidence": 93,
+   "modality": "ordered",
+   "speaker": "administration",
+   "date": "1545-05-06",
+   "value": "galeras perpetuas para ellos y destierro perpetuo para ellas, si en sesenta días no dejan el hábito y se avecindan",
+   "penalties": [
+    {
+     "kind": "galleys",
+     "state": "threatened",
+     "condition": "si a los sesenta días los tres hombres no han dejado el hábito y tomado vecindad",
+     "words": "syrvan en ellas perpetuamente"
+    },
+    {
+     "kind": "banishment",
+     "state": "threatened",
+     "condition": "si a los sesenta días las tres mujeres no han dejado el hábito y tomado vecindad",
+     "words": "las destierren destos dichos reynos para siempre jamas"
+    }
+   ]
+  },
+  {
+   "subject": "huida",
+   "predicate": "part_of",
+   "source": "a",
+   "page": "f. 91r, img. 186",
+   "method": "image",
+   "reading_confidence": 93,
+   "object": "E-704093d606a4",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-ec437ef6fcc0",
+   "predicate": "takes_part_in",
+   "source": "a",
+   "page": "f. 91r, img. 186",
+   "method": "image",
+   "quote": "procuraron de soltarse y huir dellas quebrando las prisiones que tenyan",
+   "reading_confidence": 93,
+   "object": "huida",
+   "value": "accused",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "P-ec437ef6fcc0"
+  },
+  {
+   "subject": "P-dd6c6350885f",
+   "predicate": "takes_part_in",
+   "source": "a",
+   "page": "f. 91r, img. 186",
+   "method": "image",
+   "quote": "procuraron de soltarse y huir dellas quebrando las prisiones que tenyan",
+   "reading_confidence": 93,
+   "object": "huida",
+   "value": "accused",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "P-dd6c6350885f"
+  },
+  {
+   "subject": "P-3a734c6d886a",
+   "predicate": "takes_part_in",
+   "source": "a",
+   "page": "f. 91r, img. 186",
+   "method": "image",
+   "quote": "procuraron de soltarse y huir dellas quebrando las prisiones que tenyan",
+   "reading_confidence": 93,
+   "object": "huida",
+   "value": "accused",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "P-3a734c6d886a"
+  },
+  {
+   "subject": "P-474f6078778f",
+   "predicate": "testimony",
+   "source": "a",
+   "page": "f. 90v-f. 91r, img. 185-186",
+   "method": "image",
+   "quote": "la obedeçistes, y en quanto al cumplimiento respondistes que diesen",
+   "reading_confidence": 93,
+   "value": "cuenta, con las otras dos, que el capitán obedeció la cédula pero pidió prueba de que eran sus maridos",
+   "date": "1545-05-06..1545-06-12",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "P-474f6078778f",
+   "said_in": "E-c62ba2e65daa",
+   "note": "Lo cuentan las tres mujeres. La respuesta del capitán no se copia.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-dd6c6350885f",
+   "predicate": "other",
+   "source": "a",
+   "page": "f. 89r-f. 89v, img. 182-183",
+   "method": "image",
+   "quote": "Heracles, Fernando [?] y Bartolome",
+   "reading_confidence": 70,
+   "value": "Su nombre puede ser Fernando y no Francisco",
+   "modality": "recorded",
+   "speaker": "clerk",
+   "alternative_reading": "Francisco",
+   "note": "La abreviatura se lee «fern» con una e clara, dos veces. El mismo escribano abrevia de otro modo el Francisco de Francisco de Ledesma (imgs. 185 y 187), sin esa e. La base leyó primero Fernando y luego Francisco. Queda en duda."
+  },
+  {
+   "subject": "ledesma",
+   "predicate": "takes_part_in",
+   "source": "a",
+   "page": "f. 90v, img. 185",
+   "method": "image",
+   "quote": "Refrendada por mandado de su alteza, Francisco de Ledesma",
+   "reading_confidence": 93,
+   "object": "E-ea9d9087a63e",
+   "value": "clerk",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ledesma",
+   "predicate": "takes_part_in",
+   "source": "a",
+   "page": "f. 91v, img. 187",
+   "method": "image",
+   "quote": "Refrendada de Francisco de Ledesma, señalada del doctor Guevara",
+   "reading_confidence": 93,
+   "object": "E-c62ba2e65daa",
+   "value": "clerk",
+   "modality": "recorded"
+  },
+  {
+   "subject": "guevara",
+   "predicate": "takes_part_in",
+   "source": "a",
+   "page": "f. 91v, img. 187",
+   "method": "image",
+   "quote": "señalada del doctor Guevara",
+   "reading_confidence": 93,
+   "object": "E-c62ba2e65daa",
+   "value": "enforcer",
+   "modality": "recorded",
+   "note": "Señala la cédula. No se dice su cargo."
+  },
+  {
+   "subject": "P-3211bb3400cf",
+   "predicate": "group",
+   "source": "b",
+   "page": "f. 551v, img. 1157",
+   "method": "image",
+   "quote": "Juan y Gonçalo y Amador de Bustamante, gitanos",
+   "reading_confidence": 93,
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "date": "1592-06-02",
+   "modality": "recorded",
+   "stance": "affirms",
+   "speaker": "clerk",
+   "said_in": "E-e822782f33b9",
+   "note": "Rótulo al margen del libro. El texto de la cédula no los llama gitanos: dice que descienden de gitanos."
+  },
+  {
+   "subject": "P-3211bb3400cf",
+   "predicate": "testimony",
+   "source": "b",
+   "page": "f. 552r, img. 1158",
+   "method": "image",
+   "quote": "siendo como son hombres honrados y de buena vida y fama",
+   "reading_confidence": 93,
+   "value": "son hombres honrados y de buena vida y fama",
+   "date": "1592",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "P-3211bb3400cf",
+   "said_in": "E-e822782f33b9"
+  },
+  {
+   "subject": "P-3211bb3400cf",
+   "predicate": "testimony",
+   "source": "b",
+   "page": "f. 552r, img. 1158",
+   "method": "image",
+   "quote": "se temen que so color de que son gitanos vos las dichas justiçias les molestareis",
+   "reading_confidence": 93,
+   "value": "temen que las justicias los molesten con el pretexto de que son gitanos",
+   "date": "1592",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "P-3211bb3400cf",
+   "said_in": "E-e822782f33b9"
+  },
+  {
+   "subject": "P-3211bb3400cf",
+   "predicate": "relative_of",
+   "source": "b",
+   "page": "f. 552r, img. 1158",
+   "method": "image",
+   "quote": "como lo hizieron sus padres",
+   "reading_confidence": 93,
+   "object": "padres",
+   "value": "hijo",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "P-3211bb3400cf"
+  },
+  {
+   "subject": "P-3211bb3400cf",
+   "predicate": "was_in",
+   "source": "b",
+   "page": "f. 552r, img. 1158",
+   "method": "image",
+   "quote": "se criaron desde niños en la dicha ciudad de Oviedo y en el dicho prinçipado, y se avezindaron en el dicho conçejo de Quiros",
+   "reading_confidence": 93,
+   "value": "Asturias",
+   "modality": "alleged",
+   "speaker": "administration",
+   "note": "Según el informe del corregidor, llegaron a Quirós después de criarse en Oviedo y el Principado. La petición dice que ya sus padres habían vivido en Quirós."
+  },
+  {
+   "subject": "P-b33c7e4f9898",
+   "predicate": "group",
+   "source": "b",
+   "page": "f. 551v, img. 1157",
+   "method": "image",
+   "quote": "Juan y Gonçalo y Amador de Bustamante, gitanos",
+   "reading_confidence": 93,
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "date": "1592-06-02",
+   "modality": "recorded",
+   "stance": "affirms",
+   "speaker": "clerk",
+   "said_in": "E-e822782f33b9",
+   "note": "Rótulo al margen del libro. El texto de la cédula no los llama gitanos: dice que descienden de gitanos."
+  },
+  {
+   "subject": "P-b33c7e4f9898",
+   "predicate": "testimony",
+   "source": "b",
+   "page": "f. 552r, img. 1158",
+   "method": "image",
+   "quote": "siendo como son hombres honrados y de buena vida y fama",
+   "reading_confidence": 93,
+   "value": "son hombres honrados y de buena vida y fama",
+   "date": "1592",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "P-b33c7e4f9898",
+   "said_in": "E-e822782f33b9"
+  },
+  {
+   "subject": "P-b33c7e4f9898",
+   "predicate": "testimony",
+   "source": "b",
+   "page": "f. 552r, img. 1158",
+   "method": "image",
+   "quote": "se temen que so color de que son gitanos vos las dichas justiçias les molestareis",
+   "reading_confidence": 93,
+   "value": "temen que las justicias los molesten con el pretexto de que son gitanos",
+   "date": "1592",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "P-b33c7e4f9898",
+   "said_in": "E-e822782f33b9"
+  },
+  {
+   "subject": "P-b33c7e4f9898",
+   "predicate": "relative_of",
+   "source": "b",
+   "page": "f. 552r, img. 1158",
+   "method": "image",
+   "quote": "como lo hizieron sus padres",
+   "reading_confidence": 93,
+   "object": "padres",
+   "value": "hijo",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "P-b33c7e4f9898"
+  },
+  {
+   "subject": "P-b33c7e4f9898",
+   "predicate": "was_in",
+   "source": "b",
+   "page": "f. 552r, img. 1158",
+   "method": "image",
+   "quote": "se criaron desde niños en la dicha ciudad de Oviedo y en el dicho prinçipado, y se avezindaron en el dicho conçejo de Quiros",
+   "reading_confidence": 93,
+   "value": "Asturias",
+   "modality": "alleged",
+   "speaker": "administration",
+   "note": "Según el informe del corregidor, llegaron a Quirós después de criarse en Oviedo y el Principado. La petición dice que ya sus padres habían vivido en Quirós."
+  },
+  {
+   "subject": "P-4786affd4abc",
+   "predicate": "group",
+   "source": "b",
+   "page": "f. 551v, img. 1157",
+   "method": "image",
+   "quote": "Juan y Gonçalo y Amador de Bustamante, gitanos",
+   "reading_confidence": 93,
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "date": "1592-06-02",
+   "modality": "recorded",
+   "stance": "affirms",
+   "speaker": "clerk",
+   "said_in": "E-e822782f33b9",
+   "note": "Rótulo al margen del libro. El texto de la cédula no los llama gitanos: dice que descienden de gitanos."
+  },
+  {
+   "subject": "P-4786affd4abc",
+   "predicate": "testimony",
+   "source": "b",
+   "page": "f. 552r, img. 1158",
+   "method": "image",
+   "quote": "siendo como son hombres honrados y de buena vida y fama",
+   "reading_confidence": 93,
+   "value": "son hombres honrados y de buena vida y fama",
+   "date": "1592",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "P-4786affd4abc",
+   "said_in": "E-e822782f33b9"
+  },
+  {
+   "subject": "P-4786affd4abc",
+   "predicate": "testimony",
+   "source": "b",
+   "page": "f. 552r, img. 1158",
+   "method": "image",
+   "quote": "se temen que so color de que son gitanos vos las dichas justiçias les molestareis",
+   "reading_confidence": 93,
+   "value": "temen que las justicias los molesten con el pretexto de que son gitanos",
+   "date": "1592",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "P-4786affd4abc",
+   "said_in": "E-e822782f33b9"
+  },
+  {
+   "subject": "P-4786affd4abc",
+   "predicate": "relative_of",
+   "source": "b",
+   "page": "f. 552r, img. 1158",
+   "method": "image",
+   "quote": "como lo hizieron sus padres",
+   "reading_confidence": 93,
+   "object": "padres",
+   "value": "hijo",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "P-4786affd4abc"
+  },
+  {
+   "subject": "P-4786affd4abc",
+   "predicate": "was_in",
+   "source": "b",
+   "page": "f. 552r, img. 1158",
+   "method": "image",
+   "quote": "se criaron desde niños en la dicha ciudad de Oviedo y en el dicho prinçipado, y se avezindaron en el dicho conçejo de Quiros",
+   "reading_confidence": 93,
+   "value": "Asturias",
+   "modality": "alleged",
+   "speaker": "administration",
+   "note": "Según el informe del corregidor, llegaron a Quirós después de criarse en Oviedo y el Principado. La petición dice que ya sus padres habían vivido en Quirós."
+  },
+  {
+   "subject": "vazquez92",
+   "predicate": "takes_part_in",
+   "source": "b",
+   "page": "f. 552v, img. 1159",
+   "method": "image",
+   "quote": "Refrendada y señalada de los dichos",
+   "reading_confidence": 80,
+   "object": "E-e822782f33b9",
+   "value": "enforcer",
+   "modality": "recorded",
+   "note": "La cédula remite a «los dichos». Los nombra la primera de las despachadas ese día (f. 547r, img. 1148)."
+  },
+  {
+   "subject": "guardiola",
+   "predicate": "takes_part_in",
+   "source": "b",
+   "page": "f. 552v, img. 1159",
+   "method": "image",
+   "quote": "Refrendada y señalada de los dichos",
+   "reading_confidence": 80,
+   "object": "E-e822782f33b9",
+   "value": "enforcer",
+   "modality": "recorded",
+   "note": "La cédula remite a «los dichos». Los nombra la primera de las despachadas ese día (f. 547r, img. 1148)."
+  },
+  {
+   "subject": "amezqueta",
+   "predicate": "takes_part_in",
+   "source": "b",
+   "page": "f. 552v, img. 1159",
+   "method": "image",
+   "quote": "Refrendada y señalada de los dichos",
+   "reading_confidence": 80,
+   "object": "E-e822782f33b9",
+   "value": "enforcer",
+   "modality": "recorded",
+   "note": "La cédula remite a «los dichos». Los nombra la primera de las despachadas ese día (f. 547r, img. 1148)."
+  },
+  {
+   "subject": "P-bbf659aea6f8",
+   "predicate": "age",
+   "source": "c",
+   "page": "f. 78v, pág. 165",
+   "method": "image",
+   "quote": "fue traydo a esa dicha ciudad de un año, a los pechos de su madre",
+   "reading_confidence": 95,
+   "value": "1 año, cuando lo llevaron a Alcalá la Real",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "P-bbf659aea6f8",
+   "said_in": "E-394999a300e3"
+  },
+  {
+   "subject": "P-bbf659aea6f8",
+   "predicate": "testimony",
+   "source": "c",
+   "page": "f. 79r, pág. 166",
+   "method": "image",
+   "quote": "guarda los vandos de no entrar en el reyno de Granada, en que reçive mucho daño",
+   "reading_confidence": 93,
+   "value": "respeta el bando y no entra en el reino de Granada, aunque le perjudica en su oficio",
+   "date": "1576-02-20",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "P-bbf659aea6f8",
+   "said_in": "E-394999a300e3"
+  },
+  {
+   "subject": "P-bbf659aea6f8",
+   "predicate": "group",
+   "source": "c",
+   "page": "f. 79r, pág. 166",
+   "method": "image",
+   "quote": "el no es de los moriscos del dicho reyno",
+   "reading_confidence": 93,
+   "value": "REL.MORISCO",
+   "term": "moriscos del dicho reyno",
+   "stance": "denies",
+   "contrast": "natural destos reynos",
+   "date": "1576-02-20",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "P-bbf659aea6f8",
+   "said_in": "E-394999a300e3"
+  },
+  {
+   "subject": "P-bbf659aea6f8",
+   "predicate": "group",
+   "source": "c",
+   "page": "f. 79r, pág. 166",
+   "method": "image",
+   "quote": "mas propiamente se puede llamar natural destos reynos que no ververisco",
+   "reading_confidence": 93,
+   "value": "ORI.BERBERISCO",
+   "term": "ververisco",
+   "stance": "disputes_grounds",
+   "contrast": "natural destos reynos",
+   "date": "1576-02-20",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "P-bbf659aea6f8",
+   "said_in": "E-394999a300e3"
+  },
+  {
+   "subject": "E-394999a300e3",
+   "predicate": "at_stake",
+   "source": "c",
+   "page": "f. 79r, pág. 166",
+   "method": "image",
+   "quote": "si de darle la licençia que pide se siguiria algun ynconviniente o consequençia para que otros puedan pretender lo mismo",
+   "reading_confidence": 93,
+   "value": "al rey le preocupa que otros pidan lo mismo",
+   "modality": "recorded",
+   "speaker": "administration",
+   "date": "1576-02-20"
+  },
+  {
+   "subject": "E-0d6b8006e2e8",
+   "predicate": "law_applied",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "no embargante la nueva pregmatica que se hizo cerca de la vivienda de los moriscos naturales del reyno de Granada",
+   "reading_confidence": 93,
+   "value": "dispensed",
+   "modality": "ordered",
+   "speaker": "administration",
+   "date": "1576-07-14"
+  },
+  {
+   "subject": "jvazquez",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "f. 79r, pág. 166",
+   "method": "image",
+   "quote": "Refrendada de Juan Vazquez",
+   "reading_confidence": 93,
+   "object": "E-394999a300e3",
+   "value": "clerk",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jvazquez",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "Refrendada de Juan Vazquez",
+   "reading_confidence": 93,
+   "object": "E-0d6b8006e2e8",
+   "value": "clerk",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jvazquez",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "Refrendada de Juan Vazquez",
+   "reading_confidence": 93,
+   "object": "luna",
+   "value": "clerk",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fuenmayor",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "señalada de Fuenmayor y Lievana",
+   "reading_confidence": 93,
+   "object": "E-0d6b8006e2e8",
+   "value": "enforcer",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lievana",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "señalada de Fuenmayor y Lievana",
+   "reading_confidence": 93,
+   "object": "E-0d6b8006e2e8",
+   "value": "enforcer",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fluna",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "el dicho Francisco de Luna ni su muger e hijos no sean sacados de la dicha villa de Quesada",
+   "reading_confidence": 93,
+   "object": "luna",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fluna",
+   "predicate": "group",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "Francisco de Luna, de los naturales de ese reyno",
+   "reading_confidence": 93,
+   "value": "REL.MORISCO",
+   "term": "de los naturales de ese reyno",
+   "stance": "affirms",
+   "modality": "recorded",
+   "speaker": "administration",
+   "date": "1576-07-14",
+   "said_in": "luna",
+   "note": "«Naturales del reino» de Granada es como estas cédulas llaman a los moriscos. La petición habla de los demás moriscos de Quesada y no usa esa palabra para él."
+  },
+  {
+   "subject": "fluna",
+   "predicate": "occupation",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "siendo official de curar quebrados y desconcertados y çirujia",
+   "reading_confidence": 93,
+   "value": "cura huesos rotos y dislocados y hace de cirujano",
+   "term": "official de curar quebrados y desconcertados y çirujia",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "fluna",
+   "said_in": "luna",
+   "date": "1576-07-14"
+  },
+  {
+   "subject": "fluna",
+   "predicate": "resides_in",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "en la villa de Quesada, donde de presente reside",
+   "reading_confidence": 93,
+   "value": "Quesada (Jaén)",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "fluna",
+   "said_in": "luna",
+   "date": "..1576-07-14",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "fluna",
+   "predicate": "testimony",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "que en la guerra del nos sirvio",
+   "reading_confidence": 93,
+   "value": "sirvió al rey en la guerra de Granada",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "fluna",
+   "said_in": "luna",
+   "date": "1576-07-14"
+  },
+  {
+   "subject": "fluna",
+   "predicate": "testimony",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "le llevo la dicha villa a ella para que viviese y residiese y curase en ella de las dichas enfermedades",
+   "reading_confidence": 93,
+   "value": "la villa lo llevó para que curase allí, un año antes de que sacaran a los moriscos",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "fluna",
+   "said_in": "luna",
+   "date": "1576-07-14"
+  },
+  {
+   "subject": "fluna",
+   "predicate": "testimony",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "el comendador mayor de Castilla le dio licencia para quedar en ella y usar sus officios",
+   "reading_confidence": 93,
+   "value": "el comendador mayor de Castilla le dio licencia para quedarse",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "fluna",
+   "said_in": "luna",
+   "date": "1576-07-14"
+  },
+  {
+   "subject": "fluna",
+   "predicate": "testimony",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "no ay alli ninguna persona de los naturales dese reyno mas que el",
+   "reading_confidence": 93,
+   "value": "es el único natural del reino de Granada que queda en Quesada",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "on_behalf_of": "fluna",
+   "said_in": "luna",
+   "date": "1576-07-14"
+  },
+  {
+   "subject": "mluna",
+   "predicate": "spouse_of",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "para quedar en ella con su muger e hijos",
+   "reading_confidence": 93,
+   "object": "fluna",
+   "modality": "alleged",
+   "speaker": "litigant"
+  },
+  {
+   "subject": "mluna",
+   "predicate": "resides_in",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "sacados de la dicha villa de Quesada",
+   "reading_confidence": 93,
+   "value": "Quesada (Jaén)",
+   "date": "..1576-07-14",
+   "modality": "recorded",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "mluna",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "ni su muger e hijos no sean sacados de la dicha villa de Quesada",
+   "reading_confidence": 93,
+   "object": "luna",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-7d8bd1425fa4",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "method": "image",
+   "quote": "Don Pedro de Deça, presidente de la nuestra audiencia y chancilleria",
+   "reading_confidence": 93,
+   "object": "luna",
+   "value": "enforcer",
+   "modality": "recorded"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "E-128edf15fbdf",
+   "what": "reality",
+   "before": "established",
+   "after": "alleged",
+   "cause": "omitted_context",
+   "reason": "Solo lo cuentan las mujeres en su segunda petición (img. 185). El príncipe manda sin dar la respuesta por comprobada.",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "E-128edf15fbdf",
+   "what": "description_es",
+   "before": "Exige información de que son sus maridos y alega que intentaron huir rompiendo las prisiones.",
+   "after": "Lo cuentan las mujeres. El capitán exige información de que son sus maridos y no los suelta. También porque intentaron huir rompiendo las prisiones.",
+   "cause": "omitted_context",
+   "reason": "Se ha leído la cédula entera (imgs. 185 y 186): lo cuentan las mujeres.",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "E-ea9d9087a63e",
+   "what": "description_es",
+   "before": "Por clemencia. Tienen sesenta días para dejar el hábito y avecindarse; si no, ellos irán a galeras perpetuas y ellas al destierro.",
+   "after": "Por clemencia. Ha de constar que son sus maridos. Tienen sesenta días para dejar el hábito, avecindarse y enviar testimonio de un escribano público, con autoridad de juez. Si no, ellos irán a galeras perpetuas y ellas al destierro para siempre.",
+   "cause": "omitted_context",
+   "reason": "Se han leído las condiciones enteras (imgs. 184 y 185).",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "E-394999a300e3",
+   "what": "description_es",
+   "before": "Pregunta de quién fue esclavo, si se rescató, cuándo y qué edad tiene.",
+   "after": "Pregunta si es berberisco, de quién fue esclavo, si se rescató, cuándo y qué edad tiene. Quiere saber si podría pasar sin entrar en Granada y si, al darle licencia, otros pedirían lo mismo. Se oirá a un fiscal.",
+   "cause": "omitted_context",
+   "reason": "Se ha leído la cédula entera (págs. 165 y 166).",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "P-3211bb3400cf",
+   "what": "life_story_es",
+   "before": "Los tres hermanos Bustamante, Juan, Gonzalo y Amador, se criaron desde niños en Oviedo y en el Principado y se avecindaron en el concejo de Quirós, donde vivían de su oficio de herreros, como ya sus padres según su petición. Dos estaban casados. Hacia 1592 temieron que las justicias los molestaran con el pretexto de que eran gitanos y acudieron al rey, presentándose como hombres honrados y de buena fama. La Cámara pidió informe al corregidor de Asturias, que confirmó el parentesco, el oficio, la vecindad, la buena vida y también que eran descendientes de gitanos. Con ese informe, el 2 de junio de 1592 el rey mandó que los dejaran vivir y residir en Quirós sin molestarlos. El registro los rotula al margen como «Gitanos». No consta si la orden se cumplió ni qué fue de ellos después.",
+   "after": "Los tres hermanos Bustamante, Juan, Gonzalo y Amador, se criaron desde niños en Oviedo y en el Principado y se avecindaron en el concejo de Quirós, donde vivían de su oficio de herreros. Su petición dice que ya sus padres habían vivido en Quirós; el informe del corregidor, que ellos se avecindaron allí después de criarse en Oviedo. Dos estaban casados. Hacia 1592 temieron que las justicias los molestaran con el pretexto de que eran gitanos y acudieron al rey, presentándose como hombres honrados y de buena fama. La Cámara pidió informe al corregidor de Asturias, que confirmó el parentesco, el oficio, la vecindad, la buena vida y también que eran descendientes de gitanos. Con ese informe, el 2 de junio de 1592 el rey mandó que los dejaran vivir y residir en Quirós sin molestarlos. El registro los rotula al margen como «Gitanos». No consta si la orden se cumplió ni qué fue de ellos después.",
+   "cause": "misreading",
+   "reason": "La petición dice que los padres vivieron en Quirós, no que fueran herreros. Y no cuadra del todo con el informe (img. 1158).",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "P-b33c7e4f9898",
+   "what": "life_story_es",
+   "before": "Los tres hermanos Bustamante, Juan, Gonzalo y Amador, se criaron desde niños en Oviedo y en el Principado y se avecindaron en el concejo de Quirós, donde vivían de su oficio de herreros, como ya sus padres según su petición. Dos estaban casados. Hacia 1592 temieron que las justicias los molestaran con el pretexto de que eran gitanos y acudieron al rey, presentándose como hombres honrados y de buena fama. La Cámara pidió informe al corregidor de Asturias, que confirmó el parentesco, el oficio, la vecindad, la buena vida y también que eran descendientes de gitanos. Con ese informe, el 2 de junio de 1592 el rey mandó que los dejaran vivir y residir en Quirós sin molestarlos. El registro los rotula al margen como «Gitanos». No consta si la orden se cumplió ni qué fue de ellos después.",
+   "after": "Los tres hermanos Bustamante, Juan, Gonzalo y Amador, se criaron desde niños en Oviedo y en el Principado y se avecindaron en el concejo de Quirós, donde vivían de su oficio de herreros. Su petición dice que ya sus padres habían vivido en Quirós; el informe del corregidor, que ellos se avecindaron allí después de criarse en Oviedo. Dos estaban casados. Hacia 1592 temieron que las justicias los molestaran con el pretexto de que eran gitanos y acudieron al rey, presentándose como hombres honrados y de buena fama. La Cámara pidió informe al corregidor de Asturias, que confirmó el parentesco, el oficio, la vecindad, la buena vida y también que eran descendientes de gitanos. Con ese informe, el 2 de junio de 1592 el rey mandó que los dejaran vivir y residir en Quirós sin molestarlos. El registro los rotula al margen como «Gitanos». No consta si la orden se cumplió ni qué fue de ellos después.",
+   "cause": "misreading",
+   "reason": "La petición dice que los padres vivieron en Quirós, no que fueran herreros. Y no cuadra del todo con el informe (img. 1158).",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "P-4786affd4abc",
+   "what": "life_story_es",
+   "before": "Los tres hermanos Bustamante, Juan, Gonzalo y Amador, se criaron desde niños en Oviedo y en el Principado y se avecindaron en el concejo de Quirós, donde vivían de su oficio de herreros, como ya sus padres según su petición. Dos estaban casados. Hacia 1592 temieron que las justicias los molestaran con el pretexto de que eran gitanos y acudieron al rey, presentándose como hombres honrados y de buena fama. La Cámara pidió informe al corregidor de Asturias, que confirmó el parentesco, el oficio, la vecindad, la buena vida y también que eran descendientes de gitanos. Con ese informe, el 2 de junio de 1592 el rey mandó que los dejaran vivir y residir en Quirós sin molestarlos. El registro los rotula al margen como «Gitanos». No consta si la orden se cumplió ni qué fue de ellos después.",
+   "after": "Los tres hermanos Bustamante, Juan, Gonzalo y Amador, se criaron desde niños en Oviedo y en el Principado y se avecindaron en el concejo de Quirós, donde vivían de su oficio de herreros. Su petición dice que ya sus padres habían vivido en Quirós; el informe del corregidor, que ellos se avecindaron allí después de criarse en Oviedo. Dos estaban casados. Hacia 1592 temieron que las justicias los molestaran con el pretexto de que eran gitanos y acudieron al rey, presentándose como hombres honrados y de buena fama. La Cámara pidió informe al corregidor de Asturias, que confirmó el parentesco, el oficio, la vecindad, la buena vida y también que eran descendientes de gitanos. Con ese informe, el 2 de junio de 1592 el rey mandó que los dejaran vivir y residir en Quirós sin molestarlos. El registro los rotula al margen como «Gitanos». No consta si la orden se cumplió ni qué fue de ellos después.",
+   "cause": "misreading",
+   "reason": "La petición dice que los padres vivieron en Quirós, no que fueran herreros. Y no cuadra del todo con el informe (img. 1158).",
+   "corrected_on": "2026-12-25"
+  }
+ ],
+ "passages": [
+  {
+   "key": "a182",
+   "source": "a",
+   "page": "f. 89r, img. 182",
+   "folio": "f. 89r",
+   "image_from": 182,
+   "image_to": 182,
+   "position": "body",
+   "text": "El Príncipe.\n[al margen: Egiçianos.]\nCapitan que al presente soys de las galizabras del armada de que hera capitan general don Alvaro de Baçan en la mar de poniente, o otra qualquier persona a quien esta mi cedula fuere mostrada y lo en ella contenido toca: ya sabeys como nos por una nuestra cedula, fecha en esta villa de Valladolid a seys dyas del mes de mayo deste presente año de DXLV, os mandamos que, constandoos que tres honbres que se dezian egipçianos que estan en essas galizabras, llamados Heracles, Fernando [?] y Bartolome, heran maridos de tres mugeres egipçianas que se dezian Graçia de Estepa y Maria de Oliva y Elena de Ribera, los soltassedes con que dexasen el abyto de egipçianos en que andan y se avezindasen",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "a183",
+   "source": "a",
+   "page": "f. 89v, img. 183",
+   "folio": "f. 89v",
+   "image_from": 183,
+   "image_to": 183,
+   "position": "body",
+   "text": "en algun lugar destos reynos, so çierta pena, segun mas largo en la dicha cedula se contiene, el thenor de la qual es este que se sigue:\nEl Príncipe. Capitan que al presente sois de las galizabras del armada de que hera capitan general don Alvaro de Baçan en el mar de poniente, o otra qualquier persona a quien esta mi cedula fuere mostrada y lo en ella contenido toca: por parte de Graçia de Estepa y Maria de Oliva y Elena de Ribera, que se dizen egipçianas, nos ha sydo hecha relaçion que andando en el Prinçipado de Asturias sus maridos, que se dizen Heracles, Fernando [?] y Bartolome, fueron presos diziendo que conforme a las leyes y prematicas destos reynos no podian andar en ellos, y llevados a essas galizabras, donde ha muchos dyas que estan, y han passado y pasan mucho trabajo; y que ellas tanbyen andan fatigadas, por ser como son mugeres pobres y sin refugio ninguno, y a peligro de perderse; y nos supplicaron y pidieron por merced los mandassemos soltar, y que ellos y ellas dexarian el abyto de egiçianos y se avezindarian en",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "a184",
+   "source": "a",
+   "page": "f. 90r, img. 184",
+   "folio": "f. 90r",
+   "image_from": 184,
+   "image_to": 184,
+   "position": "body",
+   "text": "algun pueblo destos reynos para sustentarse de su trabajo e yndustria, o como la nuestra merced fuesse; y nos, theniendo consideraçion a lo susodicho, y usando con ellos de clemencia y piedad, tuvimoslo por bien. Por ende yo vos mando que, constandoos que los susodichos son maridos de las dichas tres mugeres, luego los solteis para que puedan yr libremente adonde quisyeren, syn les poner en ello embargo ny ynpedimiento alguno; que siendo nesçesaryo, nos por la presente os damos por libre y quito de qualquier cargo o culpa que por lo susodicho os pueda ser ynputado. Y mandamos a los dichos egipçianos que dentro de sesenta dyas primeros syguientes, que se cuenten desde el dya de la fecha desta nuestra cedula en adelante, dexen el dicho habito de egipçianos y se avezinden en algun pueblo destos reynos donde mejor les estuviere, y que embyen ante nos testimonyo sygnado de escrivano publico, con",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "a185",
+   "source": "a",
+   "page": "f. 90v, img. 185",
+   "folio": "f. 90v",
+   "image_from": 185,
+   "image_to": 185,
+   "position": "body",
+   "text": "abtoridad de juez, de como se han avezindado; so pena que, sy asy no lo hizieren pasado el dicho termino, en qualquier destos dichos reynos de España que se tomaren, que sean llevados luego a las galeras los dichos tres hombres para que syrvan en ellas perpetuamente, y a las mugeres las destierren destos dichos reynos para siempre jamas; lo qual mandamos a qualesquier nuestras justiçias y juezes destos reynos de España que luego executen, que para ello, sy nesçessario es, por esta mi cedula le damos poder cumplido, qual al caso convenga. Fecha en Valladolid a seys de mayo de DXLV años. Yo el Príncipe. Refrendada por mandado de su alteza, Francisco de Ledesma.\nY agora por parte de las dichas tres mugeres nos ha sydo hecha relaçion que, porque, como quiera que han ydo [?] os requirido con la dicha nuestra cedula que de suso va yncorporada para que effetuasedes lo en ella contenido, la obedeçistes, y en quanto al cumplimiento respondistes que diesen",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "a186",
+   "source": "a",
+   "page": "f. 91r, img. 186",
+   "folio": "f. 91r",
+   "image_from": 186,
+   "image_to": 186,
+   "position": "body",
+   "text": "ynformaçion de como heran sus maridos y [tachado: mugeres] que hariades justiçia; y que por no haver podido dar la dicha ynformaçion, y tambien porque entre tanto que se llevava la dicha nuestra cedula los dichos egipçianos y otros algunos compañeros suyos que estavan en essas dichas galizabras procuraron de soltarse y huir dellas quebrando las prisiones que tenyan, no los haveys soltado ny quereis soltar; supplicandonos y pidiendonos por merced que, jurando ellos y ellas como son sus maridos y mugeres, los soltasedes, o como la nuestra merced fuesse. Por ende yo vos mando que veays la dicha nuestra cedula que de suso va yncorporada y, guardandola en todo y por todo como en ella se contiene, salvo en lo que toca a la dicha ynformaçion, que en lugar desta nuestra voluntad es que hagan el dicho juramento, y haziendo aquel, solteis",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "a187",
+   "source": "a",
+   "page": "f. 91v, img. 187",
+   "folio": "f. 91v",
+   "image_from": 187,
+   "image_to": 187,
+   "position": "body",
+   "text": "a los dichos tres egipçianos para que vayan adonde quisyeren, con que tambyen ellos guarden lo contenydo en la dicha nuestra cedula en lo que les toca, y no lo haziendo yncurran en las penas en ella contenydas; lo qual asy hazed y cumplid, syn esperar para ello otra nuestra carta ny mandamiento alguno, porque asy es mi voluntad. Fecha en la villa de Valladolid, XII de junyo de DXLV años. Yo el Príncipe. Refrendada de Francisco de Ledesma, señalada del doctor Guevara.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "b1157",
+   "source": "b",
+   "page": "f. 551v, img. 1157",
+   "folio": "f. 551v",
+   "image_from": 1157,
+   "image_to": 1157,
+   "position": "body",
+   "text": "El Rey.\n[al margen: Juan y Gonçalo y Amador de Bustamante, gitanos.]\nNuestro corregidor del nuestro prinçipado de Asturias de Oviedo que al presente soys y adelante fueredes, o vuestro lugarteniente en el dicho offiçio, y otros qualesquier nuestros juezes y justiçias del dicho principado a quien esta nuestra cedula fuere mostrada y lo en ella contenido toca en qualquier manera: por parte de Juan y Gonçalo y Amador de Bustamante, hermanos, vezinos del conçejo de Quiros, nos ha",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "b1158",
+   "source": "b",
+   "page": "f. 552r, img. 1158",
+   "folio": "f. 552r",
+   "image_from": 1158,
+   "image_to": 1158,
+   "position": "body",
+   "text": "sido hecha relaçion que haviendo vivido y morado en el quieta y pacificamente de muchos años a esta parte, como lo hizieron sus padres, donde estan avezindados sustentandose de su offiçio de herreros, se temen que so color de que son gitanos vos las dichas justiçias les molestareis, siendo como son hombres honrados y de buena vida y fama; supplicandonos que, teniendo consideraçion a lo susodicho, fuessemos servido de mandar les dexeis vivir en el dicho conçejo como a vezinos del, sin molestarles, o como la nuestra merced fuesse. Y haviendose visto por algunos del nuestro consejo la relaçion que sobre ello por nuestro mandado nos enbiastes vos el dicho corregidor, pareçe por ella que los susodichos son hermanos [tachado: y usan el dicho] offiçio y descendientes de gitanos, y se criaron desde niños en la dicha ciudad de Oviedo y en el dicho prinçipado, y se avezindaron en el dicho conçejo de Quiros, donde residen, y son herreros y usan el dicho offiçio, y son de buena vida, y los dos dellos casados. Nos, acatando lo susodicho, havemos tenido por bien, y por la presente os mandamos dexeis y consintais estar, vivir y residir en el dicho conçejo de Quiros a los dichos Juan y Gonçalo y Amador de Bustamante, segun y de la manera que hasta aqui lo han hecho,",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "b1159",
+   "source": "b",
+   "page": "f. 552v, img. 1159",
+   "folio": "f. 552v",
+   "image_from": 1159,
+   "image_to": 1159,
+   "position": "body",
+   "text": "sin dar lugar a que sobre ello reçiban molestia ni vexaçion alguna, que assi es nuestra voluntad. Fecha en el Bosque de Segovia, a 2 de junio de 1592. Yo el Rey. Refrendada y señalada de los dichos.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "c165",
+   "source": "c",
+   "page": "f. 78v, pág. 165",
+   "folio": "f. 78v",
+   "image_from": 165,
+   "image_to": 165,
+   "position": "body",
+   "text": "El Rey.\n[al margen: Garçia]\nNuestro corregidor o juez de residençia de la ciudad de Alcala la Real, o vuestro lugarteniente en el dicho offiçio: por parte de Alonso Garçia, cerero, vezino desa ciudad, nos ha sido hecha relaçion quel naçio en Ververia y fue traydo a esa dicha ciudad de un año, a los pechos de su madre, donde se crio, y que por ser como fue y es muy buen cristiano y hombre de bien, y por su buen serviçio, su amo le dio no solamente livertad, pero le dio [sic: do] con caudal para [sic: para para] que aprendiese offiçio y ganase de comer, y le caso con Maria de Frias, que, aunque hija de padres ververiscos, naçio y es natural desa",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "c166",
+   "source": "c",
+   "page": "f. 79r, pág. 166",
+   "folio": "f. 79r",
+   "image_from": 166,
+   "image_to": 166,
+   "position": "body",
+   "text": "dicha ciudad; y ques muy buen offiçial de çerero y rico de posesiones y caudal, y que por aver, como dicho es, naçido en Ververia, guarda los vandos de no entrar en el reyno de Granada, en que reçive mucho daño [sic: dado] por su offiçio y trato; supplicandonos que, teniendo consideraçion a que el no es de los moriscos del dicho reyno, y vino desa dicha ciudad de tan tierna hedad que mas propiamente se puede llamar natural destos reynos que no ververisco, y a las otras causas questan referidas, fuesemos servido de avilitarle para que pueda entrar libremente en el dicho reyno de Granada y comprar cera y vender la que hiziere, y a lo que mas le convenga, o como la nuestra merced fuese. Y porque queremos saber si es assi quel dicho Alonso Garçia es ververisco, y vino tan niño a esa ciudad, y a vivido siempre en ella, y cuyo fue, y si le rrescato, y quanto tiempo ha, y que edad tiene, y si para el trato de su offiçio es necessario y le conviene entrar en el dicho reyno de Granada o se podria escusar, y si de darle la licençia que pide se siguiria algun ynconviniente o consequençia para que otros puedan pretender lo mismo, os mandamos que, llamada y oyda la parte del nuestro procurador fiscal, que para ello es nuestra voluntad que crieys y nombreys, ayais ynformaçion de lo susodicho y de lo que mas çerca desto vieredes que devemos saber; la qual, con vuestro pareçer, firmada de vuestro nombre, signada desçrivano, çerrada y sellada en manera que haga fee, hareis dar a la parte del susodicho para que la trayga y presente ante nos, y vista proveamos lo que convenga. Fecha en Madrid, a 20 de hebrero de 1576 años. Yo el rey. Refrendada de Juan Vazquez, sin señal.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "c244",
+   "source": "c",
+   "page": "f. 118r, pág. 244",
+   "folio": "f. 118r",
+   "image_from": 244,
+   "image_to": 244,
+   "position": "body",
+   "text": "El Rey.\n[al margen: Alonso Garçia]\nNuestro corregidor o juez de residencia de la ciudad de Alcala la Real, o vuestro lugarteniente en el dicho offiçio: por parte de Alonso Garcia, cerero, vezino desa ciudad, nos ha sido echa relacion que el nacio en Berveria y fue traido a esa dicha ciudad de un ano, a los pechos de [tachado: esa ciudad (?)] su madre, donde se crio; y que por ser como fue y es tan buen xpiano y ombre de bien, por su buen servicio su amo le dio no solamente livertad, pero caudal con que deprendiese offiçio y ganase de comer, y le caso con Maria de Frias, que anque es hija de padres berveriscos, nacio y es natural desa dicha ciudad; y que es muy buen official de cerero y rico de posesiones y caudal; y que por haver, como dicho es, nacido en Berveria, guarda los vandos de no entrar en el reyno de Granada, en que ha recivido mucho daño por su offiçio y trato; suplicandonos que, teniendo consideracion a que el no es de los moriscos del dicho reyno, y vino a esa ciudad de tan tierna hedad que mas propiamente se puede llamar natural de estos reynos que no berverisco, y a las otras causas que estan referidas, fuesemos servido de havilitarle para que pueda entrar libremente en el dicho reyno de Granada y comprar cera y vender la que hiziere, y a lo que mas le convenga, o como la nuestra merced fuese. Lo qual visto por algunos del nuestro consejo juntamente con cierta relacion",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "c245",
+   "source": "c",
+   "page": "f. 118v, pág. 245",
+   "folio": "f. 118v",
+   "image_from": 245,
+   "image_to": 245,
+   "position": "body",
+   "text": "que vos el dicho corregidor por nuestro mandado embiastes, por donde parece ser assi lo susodicho, y que de darle la dicha licencia para entrar en el dicho reyno no se sigue ningun ynconviniente, havemos tenido y tenemos por bien que, por tiempo de dos años que se quenten desde el dia de la fecha desta nuestra cedula en adelante, pueda entrar en el dicho reyno de Granada a comprar cera y sevo y los otros materiales y cossas que huviere menester para usar su officio, con tanto que quando entrare sea con licencia vuestra y no de otra manera, la qual os mandamos le deis por escripto y por tiempo limitado las vezes que os la pidiere, no embargante la nueva pregmatica que se hizo cerca de la vivienda de los moriscos naturales del reyno de Granada; y llevando la dicha licencia en la forma referida, se la damos y concedemos para que pueda entrar, estar y andar en el dicho reyno de Granada, en las ciudades, villas y lugares del que quisiere, para el dicho efecto de comprar cera y sebo y las otras cosas necesarias para el uso del dicho offiçio y abasto desa ciudad; con que, passados los dias porque le dieredes la dicha licencia, aya de bolver a esa dicha ciudad y presentarse ante vos, para que se entienda que ha buelto a donde fue; y que cumplidos los dichos dos años no pueda entrar ni entre mas en el dicho reyno sin espresa licencia nuestra, so las penas en la dicha pregmatica declaradas; y no fagades ende al. Fecha en el Bosque de Segovia, a quatorze de julio de 1576 años. Yo el Rey. Refrendada de Juan Vazquez, señalada de Fuenmayor y Lievana.\nEl Rey.\n[al margen: Francisco de Luna]\nDon Pedro de Deça, presidente de la nuestra audiencia y chancilleria que reside en la ciudad de Granada: por parte de Francisco de Luna, de los naturales de ese reyno, nos ha sido echa relacion que en la guerra del nos sirvio, siendo official de curar quebrados y desconcertados y çirujia; y que un año antes que se sacasen los moriscos que havia en la villa de Quesada, donde de presente reside, y de su comarca, por ser official en los dichos offiçios le llevo la dicha villa a ella para que viviese y residiese y curase en ella de las dichas enfermedades; y que el comendador mayor de Castilla le dio licencia para quedar en ella y usar sus officios; y que no ay alli ninguna persona de los naturales dese reyno mas que el; suplicandonos que, teniendo consideracion a lo susodicho y a la necesidad que del ay en la dicha villa, fuesemos servido de darle licencia para quedar en ella con su muger e hijos, o como la nuestra merced fuese; lo qual havemos tenido por bien, y os encargamos proveais y deis orden como, por agora y asta que otra cosa se provea, el dicho Francisco de Luna ni su muger e hijos no sean sacados de la dicha villa de Quesada, que assi es nuestra voluntad que se haga. Del Bosque de Segovia, a catorze de julio de 1576 años. Yo el Rey. Refrendada de Juan Vazquez, sin señal.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "passage": "T-ae844982ca1a",
+   "second_passage": "c244",
+   "blind": false,
+   "result": "differs",
+   "differing_words": "«de mano [?], a los pechos» / «de un ano, a los pechos»",
+   "preferred": "c244",
+   "reason": "La cédula de febrero dice lo mismo con letra clara: «de un año, a los pechos de su madre» (pág. 165).",
+   "reader": "ai_model",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "passage": "T-10db159af129",
+   "second_passage": "b1158",
+   "blind": false,
+   "result": "agrees",
+   "reason": "Se añaden las palabras que faltaban.",
+   "reader": "ai_model",
+   "checked_on": "2026-12-25"
+  }
+ ],
+ "readings": [
+  {
+   "source": "a",
+   "images_read": "182 a 187",
+   "images_not_read": "las demás del libro; la 181 solo para comparar la fecha",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "report": "cedulas-gitanos-moriscos-1545-1592-01/report.md",
+   "not_found": "si los tres hombres salieron de las galizabras; el nombre del capitán; quién era marido de quién"
+  },
+  {
+   "source": "b",
+   "images_read": "1157 (desde la cédula), 1158 y 1159 (hasta el fin de la cédula)",
+   "images_not_read": "las demás; las 1143 a 1156 solo se hojearon para saber quién señala",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "report": "cedulas-gitanos-moriscos-1545-1592-01/report.md",
+   "not_found": "el informe del corregidor, que no se copia; cuáles de los tres estaban casados"
+  },
+  {
+   "source": "c",
+   "images_read": "165 (desde la cédula), 166 (hasta el fin de la cédula), 244 (desde la cédula) y 245",
+   "images_not_read": "las demás",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "report": "cedulas-gitanos-moriscos-1545-1592-01/report.md",
+   "not_found": "el informe del corregidor; el nombre del amo de Alonso García"
+  }
+ ]
+}
