@@ -1,0 +1,1835 @@
+{
+ "schema": 3,
+ "batch": "xuetes-licencias-matrimonio-01",
+ "study": "xuetas",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "xuetes-licencias-matrimonio-01/report.md"
+ ],
+ "sources": {
+  "ix": {
+   "title": "Buscador de licencias matrimoniales del Archivo Diocesano de Mallorca",
+   "type": "database",
+   "url": "https://arxiudigital.maioricasacra.org/matrimonios.php?IDIOMA=es",
+   "method": "index",
+   "note": "Es un índice, no las licencias. Da la fecha en que se obtuvo la licencia, la parroquia, los nombres en catalán y, en el siglo XVI, el padre. En «page» se copia la entrada: fecha, parroquia, marido y mujer."
+  }
+ },
+ "persons": {
+  "mjp": {
+   "name": "Miquel Joan Pomar",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "xuetas"
+   ],
+   "summary_es": "En diciembre de 1710 tuvo licencia para casarse en Santa Eulàlia de Palma con una Bárbara Valls. Es posible que fuera la sobrina de Rafael Joaquín Valls.",
+   "not_to_confuse_with": "Miguel Pomar, marchante de la Platería que hacia 1713 estuvo en Ciutadella. Puede ser él, pero no hay más prueba que el nombre."
+  }
+ },
+ "claims": [
+  {
+   "subject": "P-af2ef99b0e8c",
+   "predicate": "spouse_of",
+   "object": "P-50951bd170aa",
+   "source": "ix",
+   "page": "7/1/1638, Santa Eulàlia: Antoni Agustí Cortès × Elisabet Martí",
+   "date": "1638-01-07",
+   "date_as_written": "7/1/1638",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 84,
+   "arguments": [
+    "+ el índice da licencia a Antoni Agustí Cortès y Elisabet Martí en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ ella nació hacia 1620-1625 y él hacia 1611-1616",
+    "- el índice lo llama Antoni Agustí, y la base Agustín Antonio"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-635bb2f97efa",
+   "predicate": "spouse_of",
+   "object": "P-30e1ad2ab316",
+   "source": "ix",
+   "page": "19/12/1664, Sant Nicolau: Agustí Cortès × Elisabet Tarongí",
+   "date": "1664-12-19",
+   "date_as_written": "19/12/1664",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ el índice da licencia a Agustí Cortès y Elisabet Tarongí en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ la primera hija nació hacia 1671-1676",
+    "- el nombre del padre de él no consta en el índice"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-a6c8fe29890f",
+   "predicate": "spouse_of",
+   "object": "P-18eac3e45ccf",
+   "source": "ix",
+   "page": "21/5/1653, Sant Nicolau: Baltasar Aguiló × Beatriu Segura",
+   "date": "1653-05-21",
+   "date_as_written": "21/5/1653",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 86,
+   "arguments": [
+    "+ el índice da licencia a Baltasar Aguiló y Beatriu Segura en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ ella nació hacia 1628-1639",
+    "- de sus hijos no se sabe nada con que comparar"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-0d65aa9c712e",
+   "predicate": "spouse_of",
+   "object": "P-2c4c23285fad",
+   "source": "ix",
+   "page": "19/4/1688, Santa Eulàlia: Baltasar Fortesa × Catalina Aguiló",
+   "date": "1688-04-19",
+   "date_as_written": "19/4/1688",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 86,
+   "arguments": [
+    "+ el índice da licencia a Baltasar Fortesa y Catalina Aguiló en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ ya estaban casados en 1689",
+    "- de ellos no se sabe la edad"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-d43865acdfc1",
+   "predicate": "spouse_of",
+   "object": "P-8a7e3745e372",
+   "source": "ix",
+   "page": "1/9/1674, Santa Eulàlia: Baltasar Joaquim Martí × Francina Fortesa",
+   "date": "1674-09-01",
+   "date_as_written": "1/9/1674",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 84,
+   "arguments": [
+    "+ el índice da licencia a Baltasar Joaquim Martí y Francina Fortesa en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ el nombre compuesto Baltasar Joaquim coincide",
+    "+ los padres de ella se casaron en 1653",
+    "- hay otra licencia nueve meses después, de Baltasar Martí con Francina Àngela Fortesa: puede ser la misma pareja u otra"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después. Otra licencia: 23/6/1675, Santa Eulàlia: Baltasar Martí × Francina Àngela Fortesa."
+  },
+  {
+   "subject": "P-d43865acdfc1",
+   "predicate": "relative_of",
+   "object": "P-8a7e3745e372",
+   "value": "parientes de sangre en 3.º o 4.º grado",
+   "source": "ix",
+   "page": "1/9/1674, Santa Eulàlia: Baltasar Joaquim Martí × Francina Fortesa",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 84,
+   "arguments": [
+    "+ el índice apunta en la licencia «- 3º/4º GC -»: GC es grado de consanguinidad, y GA, de afinidad",
+    "- vale solo si la licencia es de esta pareja"
+   ],
+   "note": "La nota no dice por qué lado son parientes."
+  },
+  {
+   "subject": "P-8c932055610b",
+   "predicate": "spouse_of",
+   "object": "P-9271045ea98f",
+   "source": "ix",
+   "page": "-/2/1669, Sant Nicolau: Bartomeu Aguiló × Francina Tarongí",
+   "date": "1669-02",
+   "date_as_written": "-/2/1669",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 92,
+   "arguments": [
+    "+ el índice da licencia a Bartomeu Aguiló y Francina Tarongí en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ su hija Margarita nació hacia 1671-1676",
+    "- hay más de un Bartolomé Aguiló en la Calle"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-c42e6eda43e6",
+   "predicate": "spouse_of",
+   "object": "P-3616bffc08b6",
+   "source": "ix",
+   "page": "3/1/1685, Santa Eulàlia: Bartomeu Isidre Cortès × Margalida Martí",
+   "date": "1685-01-03",
+   "date_as_written": "3/1/1685",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 88,
+   "arguments": [
+    "+ el índice da licencia a Bartomeu Isidre Cortès y Margalida Martí en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ hacia 1683 él riñó con su padre por su boda, y en 1689 ya tenía dos hijos con Margarita Martí",
+    "- el índice lo llama Bartomeu Isidre"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-c898f8c2bb83",
+   "predicate": "spouse_of",
+   "object": "P-46a49504b41c",
+   "source": "ix",
+   "page": "14/12/1674, Ciutat: Bartomeu Cortès × Francina Martí",
+   "date": "1674-12-14",
+   "date_as_written": "14/12/1674",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 86,
+   "arguments": [
+    "+ el índice da licencia a Bartomeu Cortès y Francina Martí en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ los dos salen juntos en los papeles de 1678",
+    "- hay varios Bartolomé Cortés"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-c898f8c2bb83",
+   "predicate": "relative_of",
+   "object": "P-46a49504b41c",
+   "value": "parientes de sangre en 2.º con 3.er grado y en 3.º con 4.º; y parientes por matrimonio en 3.er grado",
+   "source": "ix",
+   "page": "14/12/1674, Ciutat: Bartomeu Cortès × Francina Martí",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 86,
+   "arguments": [
+    "+ el índice apunta en la licencia «- 2º/3º + 3º GA + 3º/4º GC -»: GC es grado de consanguinidad, y GA, de afinidad",
+    "- vale solo si la licencia es de esta pareja"
+   ],
+   "note": "La nota no dice por qué lado son parientes."
+  },
+  {
+   "subject": "P-19dc258759c5",
+   "predicate": "spouse_of",
+   "object": "P-fc333cd98fc6",
+   "source": "ix",
+   "page": "16/9/1653, Sant Nicolau: Bartomeu Fortesa × Joana Cortès",
+   "date": "1653-09-16",
+   "date_as_written": "16/9/1653",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ el índice da licencia a Bartomeu Fortesa y Joana Cortès en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ los hijos con edad conocida nacieron después o hacia ese año",
+    "- no se sabe la edad de él"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-c788e1fc129b",
+   "predicate": "spouse_of",
+   "object": "P-e638f1abbd70",
+   "source": "ix",
+   "page": "20/11/1636, Ciutat: Francesc Aguiló × Elisabet Tarongí",
+   "date": "1636-11-20",
+   "date_as_written": "20/11/1636",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ el índice da licencia a Francesc Aguiló y Elisabet Tarongí en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ ella nació hacia 1614-1625",
+    "- el índice repite la licencia con el mismo día en 1636 y en 1637: uno de los dos años será un error"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después. Otra licencia: 20/11/1637, Sant Nicolau: Francesc Aguiló × Elisabet Tarongí."
+  },
+  {
+   "subject": "P-6d7d4c3b6d52",
+   "predicate": "spouse_of",
+   "object": "P-bd4220d479bf",
+   "source": "ix",
+   "page": "20/6/1662, Santa Eulàlia: Francesc Bonnín × Magdalena Pinya",
+   "date": "1662-06-20",
+   "date_as_written": "20/6/1662",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 91,
+   "arguments": [
+    "+ el índice da licencia a Francesc Bonnín y Magdalena Pinya en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ los hijos nacieron hacia 1671-1678",
+    "- hay varios Francisco Bonnín"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-f33a0c1d0b13",
+   "predicate": "spouse_of",
+   "object": "P-36211e60c7fb",
+   "source": "ix",
+   "page": "10/11/1639, Ciutat: Francesc Bonnín × Elisabet Pomar",
+   "date": "1639-11-10",
+   "date_as_written": "10/11/1639",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 93,
+   "arguments": [
+    "+ el índice da licencia a Francesc Bonnín y Elisabet Pomar en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ las hijas nacieron hacia 1643-1657, y ella hacia 1614-1629",
+    "- hay varios Francisco Bonnín"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-f66486bd725d",
+   "predicate": "spouse_of",
+   "object": "P-10b7ed587f44",
+   "source": "ix",
+   "page": "21/2/1645, Santa Eulàlia: Francesc Fortesa × Violant Valls",
+   "date": "1645-02-21",
+   "date_as_written": "21/2/1645",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 86,
+   "arguments": [
+    "+ el índice da licencia a Francesc Fortesa y Violant Valls en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ fue su primera mujer, y la hija de la segunda nació hacia 1659-1663",
+    "- el índice no dice que fuera hijo de Joseph"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-bc064e2c93b0",
+   "predicate": "spouse_of",
+   "object": "P-1633e6af8955",
+   "source": "ix",
+   "page": "-/5/1681, Sant Nicolau: Francesc Martí × Elisabet Cortès",
+   "date": "1681-05",
+   "date_as_written": "-/5/1681",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 88,
+   "arguments": [
+    "+ el índice da licencia a Francesc Martí y Elisabet Cortès en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ él nació hacia 1653-1658",
+    "- Francisco Martí es un nombre corriente en la Calle"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-888d6c44ac63",
+   "predicate": "spouse_of",
+   "object": "P-2e9a335ac361",
+   "source": "ix",
+   "page": "4/8/1648, Santa Eulàlia: Francesc Martí × Francina Martí",
+   "date": "1648-08-04",
+   "date_as_written": "4/8/1648",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 92,
+   "arguments": [
+    "+ el índice da licencia a Francesc Martí y Francina Martí en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ su hijo Francisco nació hacia 1653-1658",
+    "- el índice no da el segundo apellido de él, Verdera"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después. Otra licencia: 23/8/1648, Santa Eulàlia: Francesc Martí × Francina Martí."
+  },
+  {
+   "subject": "P-aa658f77df23",
+   "predicate": "spouse_of",
+   "object": "P-ad99a76b2540",
+   "source": "ix",
+   "page": "15/2/1643, Sant Nicolau: Francesc Pomar × Elionor Aguiló",
+   "date": "1643-02-15",
+   "date_as_written": "15/2/1643",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 82,
+   "arguments": [
+    "+ el índice da licencia a Francesc Pomar y Elionor Aguiló en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ es la única licencia entre esos dos nombres",
+    "- de ellos no hay fechas con que comparar"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-0bbaa521fbe9",
+   "predicate": "spouse_of",
+   "object": "P-5009c4371b96",
+   "source": "ix",
+   "page": "25/4/1686, Ciutat: Gabriel Carles Cortès × Francina Àngela Fortesa",
+   "date": "1686-04-25",
+   "date_as_written": "25/4/1686",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ el índice da licencia a Gabriel Carles Cortès y Francina Àngela Fortesa en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ coincide el nombre compuesto Gabriel Carles, y en 1689 estaban casados y sin hijos",
+    "- el índice la llama Francina Àngela, y la base Francisca Rosa"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-09e8612d10db",
+   "predicate": "spouse_of",
+   "object": "P-17d9612c1b56",
+   "source": "ix",
+   "page": "25/8/1651, Santa Eulàlia: Gabriel Jeroni Cortès × Francina Teresa Cortès",
+   "date": "1651-08-25",
+   "date_as_written": "25/8/1651",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 84,
+   "arguments": [
+    "+ el índice da licencia a Gabriel Jeroni Cortès y Francina Teresa Cortès en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ ella nació hacia 1633-1638, quedó viuda pronto y volvió a casarse con Onofre Aguiló, con licencia de 1655",
+    "- la base pone la muerte de él entre 1647 y 1657: si murió antes de 1651, no es él",
+    "- el índice los llama Gabriel Jeroni y Francina Teresa"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-2c5fdc97da21",
+   "predicate": "spouse_of",
+   "object": "P-fe370acfdc24",
+   "source": "ix",
+   "page": "-/5/1682, Sant Nicolau: Gabriel Cortès × Francina Cortès",
+   "date": "1682-05",
+   "date_as_written": "-/5/1682",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 95,
+   "arguments": [
+    "+ el índice da licencia a Gabriel Cortès y Francina Cortès en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ un testigo los da por prometidos en 1681, y otro papel por casados entre 1682 y 1688",
+    "- el índice no apunta parentesco, y un papel los llama primos hermanos"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-2c5fdc97da21",
+   "predicate": "spouse_of",
+   "object": "P-19aa3632eb04",
+   "source": "ix",
+   "page": "14/3/1645, Sant Nicolau: Gabriel Cortès × Jerònia Martí",
+   "date": "1645-03-14",
+   "date_as_written": "14/3/1645",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 86,
+   "arguments": [
+    "+ el índice da licencia a Gabriel Cortès y Jerònia Martí en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ él nació hacia 1623-1628, y fue un matrimonio anterior al de 1682",
+    "- hay varios Gabriel Cortés"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-7c2223ddad6c",
+   "predicate": "spouse_of",
+   "object": "P-9de6d7a6340b",
+   "source": "ix",
+   "page": "15/10/1659, Ciutat: Gabriel Cortès × Joana Cortès",
+   "date": "1659-10-15",
+   "date_as_written": "15/10/1659",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 84,
+   "arguments": [
+    "+ el índice da licencia a Gabriel Cortès y Joana Cortès en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ ella ya sale como mujer suya por esos años",
+    "- la base la nombra desde 1658, con fecha aproximada"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-806d4635d4c1",
+   "predicate": "spouse_of",
+   "object": "P-f9bcb88fa899",
+   "source": "ix",
+   "page": "11/5/1710, Felanitx: Gabriel Cortès × Violant Aguiló",
+   "date": "1710-05-11",
+   "date_as_written": "11/5/1710",
+   "place_words": "Felanitx",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 91,
+   "arguments": [
+    "+ el índice da licencia a Gabriel Cortès y Violant Aguiló en Felanitx, y los dos nombres y apellidos coinciden",
+    "+ es la única licencia entre esos dos nombres antes de 1850, y él salió de Menorca hacia 1711",
+    "- la licencia es de Felanitx, y él vivía en la Calle"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-9f839e465289",
+   "predicate": "spouse_of",
+   "object": "P-15316a6f722b",
+   "source": "ix",
+   "page": "23/8/1635, Ciutat: Gabriel Fuster × Joana Pinya",
+   "date": "1635-08-23",
+   "date_as_written": "23/8/1635",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 85,
+   "arguments": [
+    "+ el índice da licencia a Gabriel Fuster y Joana Pinya en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ ella sale entre 1648 y 1678",
+    "- hay dos licencias con nueve meses entre una y otra"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después. Otra licencia: 4/6/1636, Sant Nicolau: Gabriel Fuster × Joana Pinya."
+  },
+  {
+   "subject": "P-d171ccd80e5f",
+   "predicate": "spouse_of",
+   "object": "P-ffb936561f28",
+   "source": "ix",
+   "page": "2/4/1660, Ciutat: Gabriel Cortès × Aina Cortès",
+   "date": "1660-04-02",
+   "date_as_written": "2/4/1660",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 91,
+   "arguments": [
+    "+ el índice da licencia a Gabriel Cortès y Aina Cortès en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ su hijo Rafael Enrique nació hacia 1664-1668",
+    "- el índice lo llama solo Gabriel, y hay varios"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-e71c49044535",
+   "predicate": "spouse_of",
+   "object": "P-39ebaffd83d2",
+   "source": "ix",
+   "page": "2/1/1677, Ciutat: Gabriel Martí × Elionor Cortès",
+   "date": "1677-01-02",
+   "date_as_written": "2/1/1677",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 94,
+   "arguments": [
+    "+ el índice da licencia a Gabriel Martí y Elionor Cortès en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ el índice añade al nombre de él «@ Melcior», y la base lo llama Gabriel Melchor",
+    "+ él nació hacia 1647-1653 y ella hacia 1656-1661",
+    "- el índice no dice los padres"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-bc2421909c92",
+   "predicate": "spouse_of",
+   "object": "P-19b3987f18aa",
+   "source": "ix",
+   "page": "20/9/1636, Ciutat: Gabriel Pinya × Magdalena Fortesa",
+   "date": "1636-09-20",
+   "date_as_written": "20/9/1636",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 85,
+   "arguments": [
+    "+ el índice da licencia a Gabriel Pinya y Magdalena Fortesa en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ él nació hacia 1598-1603, y ella vivía en 1688",
+    "- hay más de un Gabriel Piña"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-bf57f1890bd5",
+   "predicate": "spouse_of",
+   "object": "P-df529ca62e13",
+   "source": "ix",
+   "page": "18/6/1692, Santa Eulàlia: Gabriel Pomar × Ùrsula Fortesa",
+   "date": "1692-06-18",
+   "date_as_written": "18/6/1692",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 96,
+   "arguments": [
+    "+ el índice da licencia a Gabriel Pomar y Ùrsula Fortesa en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ su hija Isabel nació en 1693 o 1694",
+    "- el índice no dice los padres"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-c36226b9fb5f",
+   "predicate": "spouse_of",
+   "object": "P-9df72e56e822",
+   "source": "ix",
+   "page": "5/1/1666, Sant Nicolau: Guillem Tarongí × Catalina Tarongí",
+   "date": "1666-01-05",
+   "date_as_written": "5/1/1666",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 91,
+   "arguments": [
+    "+ el índice da licencia a Guillem Tarongí y Catalina Tarongí en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ su hijo Francisco Vicente nació hacia 1673-1678, y ella hacia 1643-1648",
+    "- hay más de un Guillermo Tarongí"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-c3fd08a5fc96",
+   "predicate": "spouse_of",
+   "object": "P-07e02e33f5a1",
+   "source": "ix",
+   "page": "17/4/1731, Inca: Guillem Tarongí × Margalida Pinya",
+   "date": "1731-04-17",
+   "date_as_written": "17/4/1731",
+   "place_words": "Inca",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 86,
+   "arguments": [
+    "+ el índice da licencia a Guillem Tarongí y Margalida Pinya en Inca, y los dos nombres y apellidos coinciden",
+    "+ ella era su viuda en 1772",
+    "- la licencia es de Inca",
+    "- pasan cuarenta y un años entre los dos papeles"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-24985343028c",
+   "predicate": "spouse_of",
+   "object": "P-f2775dd30c49",
+   "source": "ix",
+   "page": "6/6/1649, Sant Nicolau: Jaume Cortès × Elisabet Martí",
+   "date": "1649-06-06",
+   "date_as_written": "6/6/1649",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 84,
+   "arguments": [
+    "+ el índice da licencia a Jaume Cortès y Elisabet Martí en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ él sale desde 1665 y ella en 1678",
+    "- de ellos no se sabe la edad"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-24985343028c",
+   "predicate": "relative_of",
+   "object": "P-f2775dd30c49",
+   "value": "parientes de sangre en 3.er grado y en 3.º con 4.º",
+   "source": "ix",
+   "page": "6/6/1649, Sant Nicolau: Jaume Cortès × Elisabet Martí",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 84,
+   "arguments": [
+    "+ el índice apunta en la licencia «3º + 3º/4º Gs Cs»: GC es grado de consanguinidad, y GA, de afinidad",
+    "- vale solo si la licencia es de esta pareja"
+   ],
+   "note": "La nota no dice por qué lado son parientes."
+  },
+  {
+   "subject": "P-f7e0577b9a0a",
+   "predicate": "spouse_of",
+   "object": "P-04d16ac1ff85",
+   "source": "ix",
+   "page": "1/10/1653, Ciutat: Jeroni Didac Cortès × Francina Martí",
+   "date": "1653-10-01",
+   "date_as_written": "1/10/1653",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 92,
+   "arguments": [
+    "+ el índice da licencia a Jeroni Didac Cortès y Francina Martí en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ coincide el nombre compuesto, Jerónimo Diego",
+    "- la base cuenta como hija de él a Francisca Cortés, nacida hacia 1641-1646: sería de un matrimonio anterior"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-a63e665996d5",
+   "predicate": "spouse_of",
+   "object": "P-35a1560899b8",
+   "source": "ix",
+   "page": "7/4/1652, Ciutat: Josep Cortès × Maria Fortesa",
+   "date": "1652-04-07",
+   "date_as_written": "7/4/1652",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 82,
+   "arguments": [
+    "+ el índice da licencia a Josep Cortès y Maria Fortesa en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ su hija Ana nació hacia 1650-1655",
+    "- Josep y Maria son nombres corrientes"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-70d4b746a910",
+   "predicate": "spouse_of",
+   "object": "P-df9090230617",
+   "source": "ix",
+   "page": "9/12/1656, Ciutat: Joan Antoni Cortès × Catalina Aguiló",
+   "date": "1656-12-09",
+   "date_as_written": "9/12/1656",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 95,
+   "arguments": [
+    "+ el índice da licencia a Joan Antoni Cortès y Catalina Aguiló en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ los hijos nacieron desde 1656-1660, y los novios hacia 1630-1636",
+    "- el índice no dice los padres"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-53623e2740f3",
+   "predicate": "spouse_of",
+   "object": "P-bce76c9203b1",
+   "source": "ix",
+   "page": "27/11/1648, Ciutat: Joan Baptista Fortesa × Elisabet Valls",
+   "date": "1648-11-27",
+   "date_as_written": "27/11/1648",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 92,
+   "arguments": [
+    "+ el índice da licencia a Joan Baptista Fortesa y Elisabet Valls en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ ella nació hacia 1626-1631, y el nombre Juan Bautista coincide",
+    "- el índice da dos licencias con siete meses entre una y otra"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después. Otra licencia: 13/6/1649, Sant Nicolau: Joan Baptista Fortesa × Elisabet Valls."
+  },
+  {
+   "subject": "P-53623e2740f3",
+   "predicate": "relative_of",
+   "object": "P-bce76c9203b1",
+   "value": "parientes de sangre en 3.er grado y en 3.º con 4.º",
+   "source": "ix",
+   "page": "13/6/1649, Sant Nicolau: Joan Baptista Fortesa × Elisabet Valls",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 92,
+   "arguments": [
+    "+ el índice apunta en la licencia «3º + 3º/4º Gs Cs»: GC es grado de consanguinidad, y GA, de afinidad",
+    "- vale solo si la licencia es de esta pareja"
+   ],
+   "note": "La nota no dice por qué lado son parientes."
+  },
+  {
+   "subject": "P-6743088b23b1",
+   "predicate": "spouse_of",
+   "object": "P-aa71a5393ab8",
+   "source": "ix",
+   "page": "15/5/1627, Sant Nicolau: Joan Baptista Martí × Joana Aina Pinya",
+   "date": "1627-05-15",
+   "date_as_written": "15/5/1627",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 95,
+   "arguments": [
+    "+ el índice da licencia a Joan Baptista Martí y Joana Aina Pinya en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ coinciden los dos nombres compuestos, y su hija Violante nació hacia 1629-1634",
+    "- el índice no dice los padres"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-8b876b1ff94b",
+   "predicate": "spouse_of",
+   "object": "P-d87775535aae",
+   "source": "ix",
+   "page": "5/10/1669, Santa Eulàlia: Joan Baptista Martí × Elisabet Martí",
+   "date": "1669-10-05",
+   "date_as_written": "5/10/1669",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ el índice da licencia a Joan Baptista Martí y Elisabet Martí en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ coincide el nombre Juan Bautista, y los dos salen desde 1678",
+    "- no se sabe la edad"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-ddac9bd75996",
+   "predicate": "spouse_of",
+   "object": "P-b94b3ed0ab37",
+   "source": "ix",
+   "page": "27/4/1661, Sant Nicolau: Joan Picó × Elionor Valls",
+   "date": "1661-04-27",
+   "date_as_written": "27/4/1661",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 94,
+   "arguments": [
+    "+ el índice da licencia a Joan Picó y Elionor Valls en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ su hijo Rafael nació hacia 1661-1666",
+    "- ella tendría entre 27 y 38 años"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-ff0f3399f185",
+   "predicate": "spouse_of",
+   "object": "P-7294d0e3f894",
+   "source": "ix",
+   "page": "30/1/1667, Santa Eulàlia: Joan Pomar × Francina Fuster",
+   "date": "1667-01-30",
+   "date_as_written": "30/1/1667",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 85,
+   "arguments": [
+    "+ el índice da licencia a Joan Pomar y Francina Fuster en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ ella nació hacia 1648-1653",
+    "- hay más de un Juan Pomar"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-c8070512129a",
+   "predicate": "spouse_of",
+   "object": "P-d2f5f879b69f",
+   "source": "ix",
+   "page": "27/5/1662, Santa Eulàlia: Joan Fortesa × Magdalena Aguiló",
+   "date": "1662-05-27",
+   "date_as_written": "27/5/1662",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ el índice da licencia a Joan Fortesa y Magdalena Aguiló en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ él nació hacia 1637-1642, y su hijo Bartolomé hacia 1672-1677",
+    "- el índice lo llama Joan, y la base Juanot"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-0bc5e9334b47",
+   "predicate": "spouse_of",
+   "object": "P-1e3764d24012",
+   "source": "ix",
+   "page": "26/11/1641, Sant Nicolau: Joan Josep Martí × Elisabet Fortesa",
+   "date": "1641-11-26",
+   "date_as_written": "26/11/1641",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 76,
+   "arguments": [
+    "+ el índice da licencia a Joan Josep Martí y Elisabet Fortesa en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ su hija Margarita fue la primera mujer de Pedro Onofre Cortés, nacido hacia 1633-1638",
+    "- el índice lo llama Joan Josep, y la base Juanot"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-fbc3963afb71",
+   "predicate": "spouse_of",
+   "object": "P-15da75a38dab",
+   "source": "ix",
+   "page": "19/1/1684, Santa Eulàlia: Melcior Fortesa × Beatriu Cortès",
+   "date": "1684-01-19",
+   "date_as_written": "19/1/1684",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 92,
+   "arguments": [
+    "+ el índice da licencia a Melcior Fortesa y Beatriu Cortès en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ él nació hacia 1652-1667 y ella hacia 1658-1663, y en 1688 ya eran marido y mujer",
+    "- el índice lo llama solo Melcior"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-4a06b4213158",
+   "predicate": "spouse_of",
+   "object": "P-83d63441390f",
+   "source": "ix",
+   "page": "14/1/1674, Ciutat: Miquel Andreu Cortès × Elisabet Aguiló",
+   "date": "1674-01-14",
+   "date_as_written": "14/1/1674",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 92,
+   "arguments": [
+    "+ el índice da licencia a Miquel Andreu Cortès y Elisabet Aguiló en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ coincide el nombre compuesto",
+    "+ ella era viuda de Pedro Miguel Martí, muerto hacia 1671",
+    "- el índice no dice que fuera viuda"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después. Otra licencia: 22/1/1674, Santa Eulàlia: Miquel Andreu Cortès × Elisabet Aguiló."
+  },
+  {
+   "subject": "P-4a06b4213158",
+   "predicate": "relative_of",
+   "object": "P-83d63441390f",
+   "value": "parientes de sangre en 3.er grado, por dos lados",
+   "source": "ix",
+   "page": "14/1/1674, Ciutat: Miquel Andreu Cortès × Elisabet Aguiló",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 92,
+   "arguments": [
+    "+ el índice apunta en la licencia «- (2) 3º GC -»: GC es grado de consanguinidad, y GA, de afinidad",
+    "- vale solo si la licencia es de esta pareja"
+   ],
+   "note": "La nota no dice por qué lado son parientes."
+  },
+  {
+   "subject": "P-1fe3111c0ade",
+   "predicate": "spouse_of",
+   "object": "P-2c8f0ff9499a",
+   "source": "ix",
+   "page": "-/10/1680, Ciutat: Jeroni Martí × Jacinta Cortès",
+   "date": "1680-10",
+   "date_as_written": "-/10/1680",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 84,
+   "arguments": [
+    "+ el índice da licencia a Jeroni Martí y Jacinta Cortès en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ ella nació hacia 1656-1660, y es la única licencia con esos nombres",
+    "- el índice lo llama Jeroni, y la base Miguel Jerónimo"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-e52d0b0c107d",
+   "predicate": "spouse_of",
+   "object": "P-17d9612c1b56",
+   "source": "ix",
+   "page": "10/1/1655, Santa Eulàlia: Onofre Aguiló × Teresa Cortès",
+   "date": "1655-01-10",
+   "date_as_written": "10/1/1655",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 93,
+   "arguments": [
+    "+ el índice da licencia a Onofre Aguiló y Teresa Cortès en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ su hijo José nació hacia 1653-1658",
+    "- hay varios Onofre Aguiló"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-7adcf8a79b81",
+   "predicate": "spouse_of",
+   "object": "P-b7a48a2ae468",
+   "source": "ix",
+   "page": "2/8/1664, Sant Nicolau: Onofre Aguiló × Francina Cortès",
+   "date": "1664-08-02",
+   "date_as_written": "2/8/1664",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 86,
+   "arguments": [
+    "+ el índice da licencia a Onofre Aguiló y Francina Cortès en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ él nació hacia 1628-1633 y ella hacia 1641-1645",
+    "- su hija Isabel se da por nacida hacia 1660-1665: solo encaja al final de ese plazo"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-1b10612b9b87",
+   "predicate": "spouse_of",
+   "object": "P-087b09d1f860",
+   "source": "ix",
+   "page": "27/7/1647, Sant Nicolau: Onofre Cortès × Violant Martí",
+   "date": "1647-07-27",
+   "date_as_written": "27/7/1647",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 91,
+   "arguments": [
+    "+ el índice da licencia a Onofre Cortès y Violant Martí en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ ella nació hacia 1629-1634, y él había muerto entre 1652 y 1662",
+    "- hay varios Onofre Cortés"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-d39192a460f4",
+   "predicate": "spouse_of",
+   "object": "P-25c9d46d3c24",
+   "source": "ix",
+   "page": "28/9/1677, Santa Eulàlia: Pere Joan Aguiló × Elisabet Aguiló",
+   "date": "1677-09-28",
+   "date_as_written": "28/9/1677",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 94,
+   "arguments": [
+    "+ el índice da licencia a Pere Joan Aguiló y Elisabet Aguiló en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ su hijo Pedro Juan nació hacia 1681-1684, y ella hacia 1660-1665",
+    "- el índice no dice los padres"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-a1ca7a88ec28",
+   "predicate": "spouse_of",
+   "object": "P-0367f22169d5",
+   "source": "ix",
+   "page": "8/12/1680, Santa Eulàlia: Pere Joan Fuster × Elisabet Fortesa",
+   "date": "1680-12-08",
+   "date_as_written": "8/12/1680",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 89,
+   "arguments": [
+    "+ el índice da licencia a Pere Joan Fuster y Elisabet Fortesa en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ los dos salen juntos en los papeles de esos años",
+    "- el índice la llama solo Elisabet"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-5d0b05924030",
+   "predicate": "spouse_of",
+   "object": "P-d30e20f551c5",
+   "source": "ix",
+   "page": "19/1/1687, Sant Nicolau: Pere Joan Miró × Maria Aina Fuster",
+   "date": "1687-01-19",
+   "date_as_written": "19/1/1687",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 97,
+   "arguments": [
+    "+ el índice da licencia a Pere Joan Miró y Maria Aina Fuster en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ en marzo de 1688 tenían una hija de tres meses",
+    "- el índice no dice los padres"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-fd4b34708d38",
+   "predicate": "spouse_of",
+   "object": "P-56def0ce625b",
+   "source": "ix",
+   "page": "-/11/1685, Ciutat: Pere Joan Tarongí × Beatriu Cortès",
+   "date": "1685-11",
+   "date_as_written": "-/11/1685",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 92,
+   "arguments": [
+    "+ el índice da licencia a Pere Joan Tarongí y Beatriu Cortès en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ ella nació hacia 1667-1672, y él sale desde 1686",
+    "- el índice no dice los padres"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-25327c3586fe",
+   "predicate": "spouse_of",
+   "object": "P-83d63441390f",
+   "source": "ix",
+   "page": "1/2/1656, Ciutat: Pere Miquel Martí × Elisabet Aguiló",
+   "date": "1656-02-01",
+   "date_as_written": "1/2/1656",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 88,
+   "arguments": [
+    "+ el índice da licencia a Pere Miquel Martí y Elisabet Aguiló en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ coincide el nombre compuesto, y él murió hacia 1671",
+    "- no se sabe la edad de ella"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-7ccf36929569",
+   "predicate": "spouse_of",
+   "object": "P-fa7794084106",
+   "source": "ix",
+   "page": "22/1/1683, Muro: Pere Onofre Cortès × Joana Miró",
+   "date": "1683-01-22",
+   "date_as_written": "22/1/1683",
+   "place_words": "Muro",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 97,
+   "arguments": [
+    "+ el índice da licencia a Pere Onofre Cortès y Joana Miró en Muro, y los dos nombres y apellidos coinciden",
+    "+ el proceso dice que se casaron en Muro en 1683, y la licencia es de Muro y de enero de ese año",
+    "- hay dos licencias con nueve meses entre una y otra"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después. Otra licencia: 12/4/1682, Muro: Pere Onofre Cortès × Joana Miró."
+  },
+  {
+   "subject": "P-3468a4fad6cf",
+   "predicate": "spouse_of",
+   "object": "P-2a31476cbef3",
+   "source": "ix",
+   "page": "-/1/1670, Ciutat: Rafel Agustí Pomar × Catalina Bonnín",
+   "date": "1670-01",
+   "date_as_written": "-/1/1670",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 94,
+   "arguments": [
+    "+ el índice da licencia a Rafel Agustí Pomar y Catalina Bonnín en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ coincide el nombre compuesto, y los novios nacieron hacia 1649-1657",
+    "- el índice no dice los padres"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-164e96029e6b",
+   "predicate": "spouse_of",
+   "object": "P-0205719377a9",
+   "source": "ix",
+   "page": "11/8/1673, Ciutat: Rafel Baltasar Martí × Margalida Aguiló",
+   "date": "1673-08-11",
+   "date_as_written": "11/8/1673",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 94,
+   "arguments": [
+    "+ el índice da licencia a Rafel Baltasar Martí y Margalida Aguiló en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ coincide el nombre compuesto",
+    "- no se sabe la edad de ninguno"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-46e6de280e6d",
+   "predicate": "spouse_of",
+   "object": "P-cc83b74c0e3d",
+   "source": "ix",
+   "page": "-/9/1677, Santa Eulàlia: Rafel Bonnín × Catalina Miró",
+   "date": "1677-09",
+   "date_as_written": "-/9/1677",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 86,
+   "arguments": [
+    "+ el índice da licencia a Rafel Bonnín y Catalina Miró en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ él nació hacia 1649-1654",
+    "- hay varios Rafael Bonnín"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-be5226bc3df8",
+   "predicate": "spouse_of",
+   "object": "P-5de90cec1de3",
+   "source": "ix",
+   "page": "15/11/1622, Santa Eulàlia: Rafel Cristòfol Fortesa × Francina Aguiló",
+   "date": "1622-11-15",
+   "date_as_written": "15/11/1622",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ el índice da licencia a Rafel Cristòfol Fortesa y Francina Aguiló en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ coincide el nombre compuesto, que es raro",
+    "- la hija más antigua que se conoce nació hacia 1636-1647"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-f4e66a23b524",
+   "predicate": "spouse_of",
+   "object": "P-b4233d0bcc97",
+   "source": "ix",
+   "page": "26/6/1659, Ciutat: Rafel Didac Fortesa × Francina Cortès",
+   "date": "1659-06-26",
+   "date_as_written": "26/6/1659",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 95,
+   "arguments": [
+    "+ el índice da licencia a Rafel Didac Fortesa y Francina Cortès en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ coincide el nombre compuesto, y su hija Isabel nació hacia 1660-1665",
+    "- el índice no da el segundo apellido de ella"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-9583cc544440",
+   "predicate": "spouse_of",
+   "object": "P-52aa31c1dd48",
+   "source": "ix",
+   "page": "7/6/1690, Santa Eulàlia: Rafel Enric Cortès × Francina Aguiló",
+   "date": "1690-06-07",
+   "date_as_written": "7/6/1690",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 94,
+   "arguments": [
+    "+ el índice da licencia a Rafel Enric Cortès y Francina Aguiló en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ coincide el nombre compuesto, y él nació hacia 1664-1668",
+    "- hay otra licencia de Rafel Jeroni Cortès y Francina Aguiló en 1694, que parece de otra pareja"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-332814e98f1f",
+   "predicate": "spouse_of",
+   "object": "P-ce78078f1bcc",
+   "source": "ix",
+   "page": "30/3/1687, Santa Eulàlia: Rafel Fortesa × Joana Bonnín",
+   "date": "1687-03-30",
+   "date_as_written": "30/3/1687",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 89,
+   "arguments": [
+    "+ el índice da licencia a Rafel Fortesa y Joana Bonnín en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ ella nació hacia 1660-1665",
+    "- Rafael Forteza es un nombre corriente en la Calle"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-c2c0c6fdff11",
+   "predicate": "spouse_of",
+   "object": "P-c1b9a8ac5be9",
+   "source": "ix",
+   "page": "20/12/1651, Sant Nicolau: Rafel Fortesa × Catalina Valls",
+   "date": "1651-12-20",
+   "date_as_written": "20/12/1651",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 89,
+   "arguments": [
+    "+ el índice da licencia a Rafel Fortesa y Catalina Valls en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ su hija Úrsula nació hacia 1658-1669",
+    "- Rafael Forteza es un nombre corriente en la Calle"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-d579a3449194",
+   "predicate": "spouse_of",
+   "object": "P-cdfae8298aff",
+   "source": "ix",
+   "page": "7/1/1641, Sant Nicolau: Rafel Jeroni Cortès × Elionor Martí",
+   "date": "1641-01-07",
+   "date_as_written": "7/1/1641",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 95,
+   "arguments": [
+    "+ el índice da licencia a Rafel Jeroni Cortès y Elionor Martí en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ coincide el nombre compuesto, y su hija Isabel nació hacia 1643-1654",
+    "- el índice no dice los padres"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-86a5b3e6b3ed",
+   "predicate": "spouse_of",
+   "object": "P-670f2fbcb533",
+   "source": "ix",
+   "page": "27/10/1685, Santa Eulàlia: Rafel Valls × Margalida Valls",
+   "date": "1685-10-27",
+   "date_as_written": "27/10/1685",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 91,
+   "arguments": [
+    "+ el índice da licencia a Rafel Valls y Margalida Valls en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ él nació en 1662 o 1663",
+    "- el índice lo llama solo Rafel"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-1745e1de8c95",
+   "predicate": "spouse_of",
+   "object": "P-c9a698cea474",
+   "source": "ix",
+   "page": "1/4/1647, Ciutat: Rafel Valls × Elionor Pomar",
+   "date": "1647-04-01",
+   "date_as_written": "1/4/1647",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 82,
+   "arguments": [
+    "+ el índice da licencia a Rafel Valls y Elionor Pomar en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ los dos vivían en 1679",
+    "- el índice lo llama solo Rafel, y hay varios Rafael Valls"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-943e4c48c897",
+   "predicate": "spouse_of",
+   "object": "P-5d7628a3f87a",
+   "source": "ix",
+   "page": "31/8/1631, Sant Nicolau: Rafel Martí × Catalina Pomar",
+   "date": "1631-08-31",
+   "date_as_written": "31/8/1631",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 84,
+   "arguments": [
+    "+ el índice da licencia a Rafel Martí y Catalina Pomar en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ su hijo Rafael tuvo licencia de boda en 1671",
+    "- Rafael Martí es un nombre corriente en la Calle"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-95aea237e55d",
+   "predicate": "spouse_of",
+   "object": "P-7ce94ca7cfa6",
+   "source": "ix",
+   "page": "8/5/1671, Santa Eulàlia: Rafel Martí × Elisabet Pomar",
+   "date": "1671-05-08",
+   "date_as_written": "8/5/1671",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ el índice da licencia a Rafel Martí y Elisabet Pomar en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ ella nació hacia 1648-1663, y él murió en 1686",
+    "- Rafael Martí es un nombre corriente en la Calle"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-fc94afa7f474",
+   "predicate": "spouse_of",
+   "object": "P-2be3962ad0ea",
+   "source": "ix",
+   "page": "22/2/1675, Ciutat: Rafel Nicolau Fortesa × Joana Aina Martí",
+   "date": "1675-02-22",
+   "date_as_written": "22/2/1675",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 95,
+   "arguments": [
+    "+ el índice da licencia a Rafel Nicolau Fortesa y Joana Aina Martí en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ coinciden los dos nombres compuestos",
+    "- el índice da dos licencias con dos meses entre una y otra"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después. Otra licencia: 6/5/1675, Sant Nicolau: Rafel Nicolau Fortesa × Joana Aina Martí."
+  },
+  {
+   "subject": "P-fc94afa7f474",
+   "predicate": "relative_of",
+   "object": "P-2be3962ad0ea",
+   "value": "parientes de sangre en 4.º grado",
+   "source": "ix",
+   "page": "22/2/1675, Ciutat: Rafel Nicolau Fortesa × Joana Aina Martí",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 95,
+   "arguments": [
+    "+ el índice apunta en la licencia «- 4º GC -»: GC es grado de consanguinidad, y GA, de afinidad",
+    "- vale solo si la licencia es de esta pareja"
+   ],
+   "note": "La nota no dice por qué lado son parientes."
+  },
+  {
+   "subject": "P-9b2b1ded3eb6",
+   "predicate": "spouse_of",
+   "object": "P-40a44a124f01",
+   "source": "ix",
+   "page": "24/4/1637, Sant Nicolau: Rafel Martí × Catalina Tarongí",
+   "date": "1637-04-24",
+   "date_as_written": "24/4/1637",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 81,
+   "arguments": [
+    "+ el índice da licencia a Rafel Martí y Catalina Tarongí en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ ella nació hacia 1615-1630",
+    "- el índice lo llama solo Rafel",
+    "- hay dos licencias, de Artà y de Sant Nicolau"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después. Otra licencia: 2/12/1636, Artà: Rafel Martí × Catalina Tarongí."
+  },
+  {
+   "subject": "P-bfaeb56ef4c6",
+   "predicate": "spouse_of",
+   "object": "P-c12c96892836",
+   "source": "ix",
+   "page": "14/1/1688, Sant Nicolau: Rafel Salvador Fortesa × Beatriu Rosa Cortès",
+   "date": "1688-01-14",
+   "date_as_written": "14/1/1688",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 94,
+   "arguments": [
+    "+ el índice da licencia a Rafel Salvador Fortesa y Beatriu Rosa Cortès en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ coincide el nombre compuesto",
+    "- el índice la llama Beatriu Rosa",
+    "- su hijo Joanot se da por nacido hacia 1686-1689: solo encaja al final de ese plazo"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-a431f9d5479f",
+   "predicate": "spouse_of",
+   "object": "P-501bd8407aa4",
+   "source": "ix",
+   "page": "28/6/1612, Sant Nicolau: Rafel Valentí Fortesa × Elisabet Martí",
+   "date": "1612-06-28",
+   "date_as_written": "28/6/1612",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 95,
+   "arguments": [
+    "+ el índice da licencia a Rafel Valentí Fortesa y Elisabet Martí en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ coincide el nombre compuesto, y los hijos nacieron desde 1612",
+    "- el índice no dice los padres"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-17db3f1799c8",
+   "predicate": "spouse_of",
+   "object": "P-6f9832bb32ef",
+   "source": "ix",
+   "page": "20/5/1659, Sant Nicolau: Rafel Valls × Elisabet Bonnín",
+   "date": "1659-05-20",
+   "date_as_written": "20/5/1659",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 94,
+   "arguments": [
+    "+ el índice da licencia a Rafel Valls y Elisabet Bonnín en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ su hijo Rafael Joaquín nació en 1662 o 1663",
+    "- hay varios Rafael Valls"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-643852aa5c9e",
+   "predicate": "spouse_of",
+   "object": "P-5acc5e0df563",
+   "source": "ix",
+   "page": "27/11/1637, Sant Nicolau: Rafel Valls × Aina Pomar",
+   "date": "1637-11-27",
+   "date_as_written": "27/11/1637",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ el índice da licencia a Rafel Valls y Aina Pomar en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ su hijo Rafael nació hacia 1637-1644",
+    "- hay varios Rafael Valls"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-45085ab77f71",
+   "predicate": "spouse_of",
+   "object": "P-40ab1c6025a6",
+   "source": "ix",
+   "page": "4/11/1653, Santa Eulàlia: Rafel Ventura Cortès × Maria Aina Miró",
+   "date": "1653-11-04",
+   "date_as_written": "4/11/1653",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 94,
+   "arguments": [
+    "+ el índice da licencia a Rafel Ventura Cortès y Maria Aina Miró en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ coincide el nombre compuesto, y su hija Francisca nació hacia 1652-1663",
+    "- la base la llama Mariana, que es la forma castellana de Maria Aina"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-f13fb6ac75d3",
+   "predicate": "spouse_of",
+   "object": "P-f798de1e42dd",
+   "source": "ix",
+   "page": "31/1/1628, Santa Eulàlia: Miquel Valls × Maria Aina Pinya",
+   "date": "1628-01-31",
+   "date_as_written": "31/1/1628",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 86,
+   "arguments": [
+    "+ el índice da licencia a Miquel Valls y Maria Aina Pinya en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ su hija Catalina tuvo licencia de boda en 1651",
+    "- la base la llama Mariana, que es la forma castellana de Maria Aina",
+    "- de ellos no hay fechas con que comparar"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-0cbf0a466d3a",
+   "predicate": "spouse_of",
+   "object": "P-db9ce3c40c76",
+   "source": "ix",
+   "page": "1/1/1655, Santa Eulàlia: Agustí Cortès × Maria Aina Cortès",
+   "date": "1655-01-01",
+   "date_as_written": "1/1/1655",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ el índice da licencia a Agustí Cortès y Maria Aina Cortès en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ los hijos con edad conocida nacieron hacia 1657-1663",
+    "- el 1 de enero puede ser una fecha puesta por no saber el día",
+    "- hay otra licencia con los mismos nombres en 1667, cuando estos ya tenían hijos"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-f2d4b555b041",
+   "predicate": "spouse_of",
+   "object": "P-71501d7ae22a",
+   "source": "ix",
+   "page": "5/7/1635, Ciutat: Guillem Cortès × Beatriu Martí",
+   "date": "1635-07-05",
+   "date_as_written": "5/7/1635",
+   "place_words": "Ciutat",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 82,
+   "arguments": [
+    "+ el índice da licencia a Guillem Cortès y Beatriu Martí en Ciutat, y los dos nombres y apellidos coinciden",
+    "+ los dos son los padres de Pedro Onofre Cortés, nacido hacia 1633-1638, y la base no los tenía como esposos",
+    "- el índice la llama solo Beatriu"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-b332a2f54162",
+   "predicate": "spouse_of",
+   "object": "P-d25578320d39",
+   "source": "ix",
+   "page": "10/12/1679, Santa Eulàlia: Rafel Bonnín × Margalida Picó",
+   "date": "1679-12-10",
+   "date_as_written": "10/12/1679",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ el índice da licencia a Rafel Bonnín y Margalida Picó en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ en 1678 estaban prometidos, y él tenía 23 años",
+    "+ es la única licencia entre esos dos nombres antes de 1850",
+    "- la Calle tuvo varios Rafael Bonnín"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-6ad0e849bdc5",
+   "predicate": "spouse_of",
+   "object": "P-0bcf37141961",
+   "source": "ix",
+   "page": "24/3/1690, Sant Nicolau: Tomàs Fortesa × Clara Cortès",
+   "date": "1690-03-24",
+   "date_as_written": "24/3/1690",
+   "place_words": "Sant Nicolau",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 91,
+   "arguments": [
+    "+ el índice da licencia a Tomàs Fortesa y Clara Cortès en Sant Nicolau, y los dos nombres y apellidos coinciden",
+    "+ en octubre de 1689 estaban prometidos: la licencia es de cinco meses después",
+    "- el índice lo llama solo Tomàs"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-b45a822a2bd6",
+   "predicate": "spouse_of",
+   "object": "P-f3f1a77aacaa",
+   "source": "ix",
+   "page": "11/10/1784, Santa Eulàlia: Ramon Bonnín × Cecília Aguiló",
+   "date": "1784-10-11",
+   "date_as_written": "11/10/1784",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 88,
+   "arguments": [
+    "+ el índice da licencia a Ramon Bonnín y Cecília Aguiló en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ estaban prometidos, y el padre de ella se oponía",
+    "+ es la única licencia entre esos dos nombres antes de 1850",
+    "- la base solo los sitúa en el siglo XVIII"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "mjp",
+   "predicate": "spouse_of",
+   "object": "P-c4b20a158f70",
+   "source": "ix",
+   "page": "26/12/1710, Santa Eulàlia: Miquel Joan Pomar × Bàrbara Valls",
+   "date": "1710-12-26",
+   "date_as_written": "26/12/1710",
+   "place_words": "Santa Eulàlia",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ el índice da licencia a Miquel Joan Pomar y Bàrbara Valls en Santa Eulàlia, y los dos nombres y apellidos coinciden",
+    "+ Gabriel Cortés, Morrut, le había prometido casarse y tuvo licencia con otra en mayo de 1710; esta es de siete meses después",
+    "+ un papel posterior dice que ella ya estaba casada, sin nombrar al marido",
+    "+ es la única Bàrbara Valls con licencia entre apellidos de la Calle en esos años",
+    "- el índice no dice los padres de ella"
+   ],
+   "note": "La fecha es la de la licencia, no la de la boda, que pudo ser después."
+  },
+  {
+   "subject": "P-4a06b4213158",
+   "predicate": "possibly_same",
+   "object": "P-94af3e3ae95b",
+   "source": "ix",
+   "page": "14/1/1674, Ciutat: Miquel Andreu Cortès × Elisabet Aguiló",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ los dos se llaman Miguel Andrés Cortés, viven por los mismos años y son maridos de una Isabel Aguiló",
+    "+ el índice solo da una pareja con esos nombres, con licencia de enero de 1674",
+    "- una ficha dice que ella era viuda de Pedro Miguel Martí, y la otra que era hija de Tomàs Aguiló: ninguna dice las dos cosas"
+   ]
+  },
+  {
+   "subject": "P-83d63441390f",
+   "predicate": "possibly_same",
+   "object": "P-4e9d7fce9600",
+   "source": "ix",
+   "page": "14/1/1674, Ciutat: Miquel Andreu Cortès × Elisabet Aguiló",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 86,
+   "arguments": [
+    "+ las dos se llaman Isabel Aguiló y son mujeres de un Miguel Andrés Cortés",
+    "+ el índice solo da una pareja con esos nombres, con licencia de enero de 1674",
+    "- una ficha dice que era viuda de Pedro Miguel Martí, y la otra que era hija de Tomàs Aguiló: ninguna dice las dos cosas"
+   ]
+  }
+ ],
+ "discarded": [
+  {
+   "what": "Licencia de Pedro Juan Miró y Jerónima Pomar",
+   "reason": "Muro, 1/1/1661. Ella dijo que se casó a los quince años, hacia 1647, y tenía hijos nacidos hacia 1658-1665. El 1 de enero parece una fecha puesta por no saber el día. El lugar sí coincide, porque ella dijo que se casó en Muro: puede ser su licencia con la fecha mal puesta."
+  },
+  {
+   "what": "Licencia de Rafael Cortés y Leonor Cortés",
+   "reason": "Sant Nicolau, 17/12/1618. Su hijo Agustín nació hacia 1652-1658, treinta y cuatro años después o más."
+  },
+  {
+   "what": "Licencia de Rafael Crespí Cortés y Margarita Cortés",
+   "reason": "Santa Eulàlia, 12/10/1697, y Sant Nicolau, 26/12/1710. Él murió en 1691."
+  },
+  {
+   "what": "Licencia de Rafael José Cortés e Isabel Cortés",
+   "reason": "Sant Nicolau, 17/10/1699 y 28/7/1700. Su hijo Onofre José nació hacia 1663-1667."
+  },
+  {
+   "what": "Licencia de Rafael José Martí e Isabel Martí y Cortés",
+   "reason": "Ciutat, marzo de 1692, y Sant Nicolau, 21/5/1697. Su hijo Gabriel Melchor nació hacia 1647-1653."
+  },
+  {
+   "what": "Licencia de Rafael Piña y Ana Pomar",
+   "reason": "Santa Eulàlia, 4/2/1608. Su hijo Gabriel nació hacia 1598-1603."
+  },
+  {
+   "what": "Licencia de Pedro Onofre Cortés y Margarita Martí",
+   "reason": "Santa Eulàlia, 15/5/1662, a nombre de Onofre Josep Cortès y Margalida Teresa Martí. Las fechas valen, pero los nombres compuestos no coinciden."
+  },
+  {
+   "what": "Licencia de Miguel Cortés e Isabel Cortés",
+   "reason": "Hay tres licencias, del 19/12/1664, el 9/1/1668 y septiembre de 1677, y en la base dos parejas con esos nombres. No se puede decir cuál es de quién."
+  },
+  {
+   "what": "Licencia de Bartolomé Forteza y Clara Cortés, casados en 1706",
+   "reason": "Hay dos licencias, del 16/6/1696 en Santa Eulàlia y del 21/9/1704 en Sant Jaume. Ella nació hacia 1669-1674, y valen las dos."
+  },
+  {
+   "what": "Licencia de Rafael Martí y Margarita Aguiló, de Niza",
+   "reason": "La licencia del 11/8/1673 se ha puesto a Rafael Baltasar Martí, que puede ser el mismo hombre."
+  },
+  {
+   "what": "Licencia de Juana Bonín y Pedro Juan Miró, prometidos",
+   "reason": "Santa Eulàlia, 22/12/1695, a nombre de Joan Miró y Joana Maria Bonnín. El nombre de él no es el mismo."
+  },
+  {
+   "what": "Licencia de Onofre Aguiló y Teresa Cortés, ficha doble",
+   "reason": "La licencia del 10/1/1655 se ha puesto a la ficha con hijos. La otra ficha ya está señalada como probable repetición."
+  },
+  {
+   "what": "Licencia de Gabriel Valls y Mariana Valls",
+   "reason": "Ciutat, 5/7/1680, a nombre de Gabriel Valls y Maria Valls. Ella ya sale en 1677, y el nombre no es igual."
+  }
+ ],
+ "readings": [
+  {
+   "source": "ix",
+   "images_read": "Las 225 búsquedas de los quince apellidos de la Calle, cruzados entre sí como marido y como mujer",
+   "images_not_read": "Las licencias mismas, que el buscador no enseña",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "not_found": "No hay licencia con los dos nombres para: Miguel Tarongí y Margarita Martí; Rafael Cortés de Alfonso y Magdalena Miró; Rafael José Aguiló y Juana Aguiló y Forteza; Pedro Juan Simón Forteza y Catalina Tarongí; Rafael Forteza y Margarita Miró; Juanote Forteza y María Forteza; Onofre Cortés de Melchor y Mariana Florentina Forteza; Bernardo Aguiló y Quiteria Martí; Rafael Bonín y Juana Bonín; Salvador Pomar y Margarita Valentí y Forteza; Juan Piña y Margarita Cortés; Rafael Martí y Beatriz Forteza y Martí; Miquel Tarongí y Margalida Martí; Pablo Valleriola y Juana Valleriola; Miguel Tarongí y Margarita Martí; Miguel Jerónimo Tarongí y Francisca Forteza; Joseph Cortés y María Cortés; Agustín Cortés de Alfonso y Juana Ana Piña; Miguel Cortés y Beatriz Forteza; Juan Bautista Forteza y Úrsula Cortés; Gregorio Forteza y Leonor Valls; Gabriel Thomas Cortés y Mariana Cortés; Rafael Pomar y Juana Picó; Bartolomé Tarongí y Leonor Martí; Bartolomé Baltasar Martí y Catalina Forteza; Joseph Cortés y Jacinta Cortés; Rafael José Cortés de Agustín y Beatriz Martí; Francisco Forteza de Joseph y Margarita Forteza y Martí; Miguel Melchor Cortés y Juana Ventura Tarongí; Jacinta Cortés y Francisco José Tarongí; Francisca Cortés y Gabriel Forteza; Onofre Cortés y Francisca Cortés; Pedro Juan Bernardo Forteza e Isabel Ángela Forteza; Margarita Terongí y Jerónimo Cortés; Gabriel Piña y Catalina Bonnín; Agustín Salvador Cortés y Francisca Cortés; Bartolomé Cortés y Margarita Terongí, a quien el padre rechazó; Miguel Gaspar Forteza y Beatriz Cortés, que no se la dieron; Gabriel Cortés, Morrut, y Bárbara Valls"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Las licencias mismas de estas parejas, que pueden decir los padres, el pueblo y el parentesco. Archivo Diocesano de Mallorca.",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "place": "Palma",
+   "seen_in": "Buscador de licencias matrimoniales del Archivo Diocesano de Mallorca"
+  }
+ ]
+}
