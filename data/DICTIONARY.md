@@ -34,6 +34,84 @@ ii  ->  'i'
 
 For example: "Joseph Cortés" gives `iose kortes`; "Ximénez" gives `imenes`; "Catharina Bonnín" gives `katarina bonin`; "Hernández" gives `ernandes`. It finds candidates; it proves nothing.
 
+## argument_links
+
+Which argument answers, settles or repeats which other.
+
+- `id`: Identifier AL-…
+- `from_id`: The later argument
+- `to_id`: The argument that it answers, decides on or takes up
+- `kind`: What it does with the other
+- `basis`: Whether the document itself ties them, or a reader did
+- `found_by`: How many independent readers found it, 1 or 2
+- `note_es`: Note, in Spanish
+
+## argument_readings
+
+What an argument does, and not only what it says. A proposal of a reader, with what speaks against it. Only a person can accept it.
+
+- `id`: Identifier AR-…
+- `argument_ids`: The arguments that it rests on
+- `level`: What the reading can lean on
+- `does_es`: What it does, in Spanish
+- `does_en`: The same, in English
+- `against_es`: What speaks against the reading
+- `against_en`: The same, in English
+- `would_disprove_es`: What would show that it is wrong
+- `would_disprove_en`: The same, in English
+- `reader`: Who proposes it
+- `read_on`: When
+- `state`: Whether a person has accepted it
+- `checked_by`: The person who accepted or rejected it
+- `checked_on`: When
+
+## argument_texts
+
+One occasion on which somebody gives reasons: a claim, an answer, a ruling, a petition. docs/ARGUMENTS.md explains how the four tables of arguments are made and what they cannot show.
+
+- `id`: Identifier AT-…
+- `source_id`: The document
+- `images`: The images of the document where the text is
+- `speaker_label`: Who speaks, as a name or a description
+- `speaker_persons`: Identifiers of the speakers who have a record
+- `composed_by`: Who chose the words
+- `reaches_us`: Whether the text itself is there, or somebody else reports it
+- `kind`: Kind of text
+- `for_whom`: On whose behalf
+- `to_whom`: To whom
+- `date_text`: When, as we write it
+- `date_from`: Earliest date
+- `date_to`: Latest date
+- `place`: Where, in words
+- `place_id`: Where, if the place is in our list
+- `answers`: Identifiers of the texts that it replies to or decides on
+- `reasons`: Only for decisions read whole: whether they give reasons. Nobody guesses a reason that is not given
+- `asks_es`: What the speaker wants, in Spanish
+- `asks_en`: The same, in English
+- `note_es`: Note, in Spanish
+- `note_en`: Its English translation
+
+## arguments
+
+One reason, claim, denial, request or order that turns on somebody belonging to a group, with the exact words. It is always somebody's, and never a fact about a person or a group. It gives nobody a name, and their number measures nothing.
+
+- `id`: Identifier AG-…
+- `text_id`: The occasion on which it was said
+- `source_id`: The document
+- `image`: The image of the document
+- `words`: The exact words, letter by letter
+- `gist_es`: A paraphrase in one plain sentence. It only helps to read the words
+- `gist_en`: The same, in English
+- `group_named`: The name that the text uses for the group, as it writes it. Empty if it names none
+- `kind`: What the reason rests on
+- `side`: For or against those to whom the name is applied, in this dispute
+- `act`: What the speaker does with it
+- `even_if`: 1 if it is said only for the sake of argument ("even if he were a gitano"). Never an admission
+- `sure`: 1 to 3: how clear it is that the words say this
+- `found_by`: How many independent readers found it, 1 or 2
+- `differences`: Where two readers did not agree, both answers
+- `note_es`: Note, in Spanish
+
 ## cases
 
 Charges, endings, punishments and harms in one list: the view v_cases, saved.

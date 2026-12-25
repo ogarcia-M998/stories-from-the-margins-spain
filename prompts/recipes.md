@@ -230,3 +230,7 @@ Put it in the file `lives.json` of your folder:
 ```
 
 `main` is the one whose name stands for the life. `probability` of a record is the chance that it is the main person. `linked_to` is the record with which the link is argued. `clashes` says what does not fit, with the claims if there are any: both statements stay. Kinds: `place`, `age`, `sex`, `date`, `other`. The arguments are shown to readers, so write them in plain Spanish.
+
+## The reasons that a document gives
+
+A lawsuit or a petition may argue: she was born free, they have no trade, their grandparents already grazed there. Those reasons go in a file of their own, `arguments.json`, in the same folder as the batch, with the exact words, who gives them and which other reason they answer. [docs/ARGUMENTS.md](../docs/ARGUMENTS.md) explains it, and `python3 tools/check_arguments.py contributions/<folder>` checks it. An argument is never a fact and gives nobody a group: what happened and what somebody was called still go in the batch as events and claims.
