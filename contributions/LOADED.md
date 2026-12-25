@@ -62,3 +62,7 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [corona-aragon-letras-10](corona-aragon-letras-10/report.md) | 6.0.32 | Ten letters of the chancery of Aragon, 1482-1552: a banished maid, orphans, captives, public women and settlers |
 | [segundas-lecturas-01](segundas-lecturas-01/report.md) | 6.0.32 | Six documents looked at again to put right who speaks |
 | [corona-aragon-letras-11](corona-aragon-letras-11/report.md) | 6.0.33 | Twelve letters of the chancery of Aragon, 1479-1511: servants, enslaved women, wives and banished couples |
+| [vaqueiros-somiedo-11](vaqueiros-somiedo-11/report.md) | 6.0.34 | The Council of Castile on the vaqueros de alzada and their winter homes, 1767-1773 |
+| [vaqueiros-tineo-12](vaqueiros-tineo-12/report.md) | 6.0.34 | Who is a vaquero de alzada? The braña of Cerecedo del Monte, Tineo, 1577-1587 |
+| [vaqueiros-torayo-13](vaqueiros-torayo-13/report.md) | 6.0.34 | The lawsuit over the pastures of Torayo, 1581-1589, read whole |
+| [vaqueiros-modreros-14](vaqueiros-modreros-14/report.md) | 6.0.34 | The cattle and the braña of Domingo Rubio, Los Cuartos and Modreros, 1619-1624 |
