@@ -17,7 +17,7 @@
 
 1. The beginnings of the fifteen surnames (Aguil, Bonn, Cort, Fort, Fust, Mart, Mir, Pic, Piny, Pomar, Segur, Taron, Valent, Valleriol, Valls) were crossed as husband and as wife: 225 searches, 7317 rows, 7277 of them different. Shorter beginnings also bring other surnames, such as Martorell or Miralles, and those were left aside.
 2. Only licences before 1850 were used: 3330 rows with two surnames of the fifteen. Later ones are not entered, because later rows come close to people who may be alive.
-3. Every couple of the database with two of these surnames, and every couple known only through a child, was looked for by both names: 119 couples. 85 have at least one licence under both names. Two more, with a wife called Mariana, were found under Maria Aina.
+3. Every couple of the database with two of these surnames, and every couple known only through a child, was looked for by both names: 119 couples. 85 have at least one licence under both names. Three more, with a wife called Mariana, were found under Maria Aina.
 4. Each licence was compared with the ages of the couple, the births of their children, other marriages and deaths. Those that clash are listed below and were not entered.
 
 **Two checks from outside.** The trial says that Pedro Onofre Cortés and Juana Miró married in Muro in 1683, and the index has their licence there on 22 January 1683. Pedro Juan Miró, the silversmith, had a daughter of three months in March 1688, and his licence is of January 1687.
