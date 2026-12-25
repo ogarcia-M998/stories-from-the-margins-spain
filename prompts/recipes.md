@@ -65,6 +65,18 @@ One for each act. The place always with its role. `reality` says if it is establ
 - **The same act every year, with no names** (alms, a payment so that people go away) is one event, with the first and last year in `date` and `"date_kind":"several_dates"`. The sums of each year go in claims, each with its year.
 - **A letter is given in one place and used in another.** The town at the foot of a safe-conduct says where it was signed: `"place_role":"decided"`. It does not prove that the person was there.
 
+### A decision taken in one place that falls on another
+
+`place` with `"place_role":"decided"` is the seat of whoever decided. `places_affected` lists where it fell: the town of the person pardoned, the kingdom from which people are expelled, the valley whose alms a bull forbids. Give all of them. If it fell on the same town where it was decided, say that town again. The map draws both.
+
+```json
+{"events":{
+ "bula":{"title_es":"El arzobispo prohíbe pedir limosna con licencias falsas en dos obispados","type":"RULE","date":"1626-05-02","place":"Sevilla","place_role":"decided","reality":"established","level":"main","groups":["POV.POOR"],"description_es":"Firma la orden en Sevilla para los obispados de Oviedo y León.","source":"carta","page":"img 4",
+  "places_affected":[{"place":"Oviedo (Asturias)"},{"place":"León"}]}}}
+```
+
+If the document does not say where it fell and you work it out, add how sure you are and why. It will be shown as our deduction: `{"place":"Castilla","confidence":70,"reason":"La pragmática no nombra el territorio, y el Consejo legislaba para la Corona de Castilla"}`. The home of an accused person is not enough by itself: it goes in the person (`resides_in`, `vecino_of`).
+
 ## The part somebody had in an event
 
 `accused` is not `convicted`. The clerk is not the speaker. A victim always needs a harm.

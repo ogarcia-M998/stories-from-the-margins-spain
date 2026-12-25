@@ -139,6 +139,7 @@ Goes in: `events`, an object.
 | `place_confidence` | 0 to 100 |  |
 | `places` | list of [place](#place) |  |
 | `place_affected` | text |  |
+| `places_affected` | list of [place](#place) |  |
 | `reality` | code [reality](data-dictionary.md#codes-reality) | yes |
 | `speaker` | code [speaker](data-dictionary.md#codes-speaker) |  |
 | `speaker_id` | key, identifier or plain words |  |

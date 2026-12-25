@@ -1,6 +1,6 @@
 # How to contribute
 
-**Every change must leave the database better than it was.** Nothing is deleted, cut or blurred. An error is corrected with its reason, and the earlier value stays on record. Primary sources come first: if you know a document only through a study, say which document the study cites.
+**Every change must leave the database better than it was.** Nothing is deleted, cut or blurred. An error is corrected with its reason, and the earlier value stays on record. **The top priority is to collect the primary information broadly and in detail**, so that nobody has to go back to the web when the database changes or grows ([the rule](AGENTS.md#the-third-rule-collect-everything-the-first-time)). Primary sources come first: if you know a document only through a study, say which document the study cites.
 
 **You want to add people, events, groups, places or sources.** Follow the [full prompt](prompts/full-prompt.md), by hand or with an AI model. It goes from finding a document to a checked file. Put the result in a folder of [contributions/](contributions/README.md) and open a pull request.
 

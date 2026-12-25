@@ -4,11 +4,13 @@
 
 **Only ever for the better.** Nothing you do may make what is here worse, smaller, less readable or distorted: add, correct with a reason, make clearer, and never delete, cut or blur. The whole rule is in [AGENTS.md](../AGENTS.md#the-first-rule-only-ever-for-the-better).
 
+**Collect everything the first time.** The top priority is to gather the primary information broadly and in detail, in the report, so that nobody has to go back to the web page or the image when the database changes or grows. The whole rule is in [AGENTS.md](../AGENTS.md#the-third-rule-collect-everything-the-first-time).
+
 1. See everything we have: `python3 tools/find.py show P-…` (or `E-…`, `C-…`, `F-…`, `L-…`). Note which facts have a page and a quotation, which are marked `catalogue` or `deduced`, and what is absent.
 2. Go to its sources, with the shelfmark and the link that `show` prints. **Read the document again. Do not complete a record from its own summary**: if summary and document disagree, the document wins.
 3. If the record rests on a study, a catalogue entry or a search summary (`method`), **look for the document first**. When you have read it, enter the claims again with the document as source: the old ones stay, and the nearer source is what the reader sees. If you cannot reach it, add which document it is in `primary_sources`.
 4. Look for what is usually left out:
-   - places: where they were born, lived, passed through, were held, died, and in which order. An event without a place, or whose place has no role. In the list that `show` prints, look for a place marked `unknown` or `no` where the life story says that something happened to them, and for a step of the life that has no row;
+   - places: where they were born, lived, passed through, were held, died, and in which order. An event without a place, or whose place has no role. A decision (`place_role: decided`) that does not say where it had its effect: add `places_affected`. In the list that `show` prints, look for a place marked `unknown` or `no` where the life story says that something happened to them, and for a step of the life that has no row;
    - dates of facts, apart from the date of the paper;
    - work, wages, rents, debts, dowries, prices, houses;
    - parents, partners, children, godparents, masters, friends;

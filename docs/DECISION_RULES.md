@@ -24,6 +24,7 @@ These are the forks where two careful people entered the same paper differently.
 | Two papers tell one journey differently | The same `journey`, each with its own numbers and source: the program draws one line for each |
 | Sent to the galleys or to a presidio | Penalty with `places` and `place_sense: sent_to`. If a source finds them there: also `stays_in` |
 | Order of stops not told | Leave `sequence` out. The order of the lines on the page is not an order in time |
+| Decided in one town for another | `place` with `place_role: decided` for the seat, and `places_affected` for where it fell. Never only the seat |
 | Two possible places | `places` with both, and in `value` the words that hold for either ("Lima o Cuzco"). Never choose |
 | Somebody is called gitano, and is a gypsy blacksmith | `group` with the word in `term`, and `occupation` with the word of the trade. Two claims |
 | A charge that sounds like a name ("hechicera") | Charged with it, or sentenced for it: `charged_with` or `offences`. Called so by a neighbour, a witness or a paper: `group`, with the word in `term`. The word for the act ("hechicería", "amancebamiento") is never a name. `called` is for words that are in no group |

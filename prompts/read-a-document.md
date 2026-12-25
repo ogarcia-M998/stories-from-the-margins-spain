@@ -2,10 +2,13 @@
 
 *Addressed to the assistant.* **Only ever for the better.** Nothing you do may make what is here worse, smaller, less readable or distorted: add, correct with a reason, make clearer, and never delete, cut or blur. The whole rule is in [AGENTS.md](../AGENTS.md#the-first-rule-only-ever-for-the-better).
 
+**Collect everything the first time.** The top priority is to gather the primary information broadly and in detail, in the report, so that nobody has to go back to the web page or the image when the database changes or grows. The whole rule is in [AGENTS.md](../AGENTS.md#the-third-rule-collect-everything-the-first-time).
+
 *The job.* You read one document and leave a report from which somebody else could enter everything, and check it, without having been there.
 
 ## Before reading
 
+- **Copy the page of the archive into the report, whole**, before anything else.
 - Note the archive, the complete shelfmark, the link, the number of images and which ones you will read.
 - Work out what it is: an original, a copy, a summary by a court, a draft. Who wrote it, for whom, and what they wanted.
 - Find out who speaks at each point. In one trial the clerk writes, the prosecutor charges, a witness repeats what somebody told them, and the accused answers under threat.
@@ -13,7 +16,7 @@
 ## Reading
 
 1. **Go through it all once**, noting what is on each image. Then read the parts that matter word by word.
-2. Transcribe what carries a name, a date, a place, a sum, a word applied to somebody, a decision, or a person's own words.
+2. **Transcribe the whole document if you can.** If it is too long, transcribe all that carries a name, a date, a place, a sum, a word applied to somebody, a decision, or a person's own words, and summarise the rest image by image, so that a reader knows what is there.
 3. Marks: `«…»` around the words of the document; `[?]` after a doubtful word; `[...]` where you could not read, saying if it is damaged, unread or skipped; `vez(in)o` for an abbreviation expanded; `[sic]` only where a reader would think it your slip. Keep the spelling, the capitals and the language.
 4. **Say how sure you are**, from 0 to 100, for the reading and, apart, for what you make of it. Below 60, do not build anything on it.
 5. **Second reading.** After a while, transcribe again from the image names, figures, dates and the words applied to people, without looking at the first text. Write both where they differ. Do not choose the easier one in silence.
@@ -45,6 +48,7 @@ Save it as `contributions/<area>-<topic>-NN/report.md`. In Spanish or English; q
 
 - **Reference:** AHN, Inquisición, 0000, Exp.00
 - **Link:** …
+- **Archive page, copied on <day>:** archive · fonds · series · title · description · dates · producer · extent · notes · index terms · related documents
 - **Read:** images 1-12 and 40-44, from the image. **Not read:** 13-39
 - **Read by:** <person or model>, <day>
 - **Confidence:** reading 90; interpretation 75
@@ -61,9 +65,13 @@ Name as written · who they are · what is said of them, by whom, on which image
 
 ## Places and dates
 Each place, and what it was: birth, home, journey, seat of the court
+Each decision: where it was taken, and where it had its effect
 
 ## Money and goods
 ## Ties between people
+
+## What has no field yet
+Everything else that the document tells and the database cannot hold today.
 
 ## What I deduce
 Marked as mine, with the reasons for and against.
