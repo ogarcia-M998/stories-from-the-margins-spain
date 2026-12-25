@@ -76,6 +76,15 @@
    "method": "image",
    "note": "Instrucción leída: el quinto de los cautivos, págs. 560-561 de la digitalización.",
    "id": "F-1753db75becc"
+  },
+  "r3628": {
+   "shelfmark": "ACA, Cancillería, reg. 3628",
+   "type": "register",
+   "date": "1514",
+   "pares_id": "2562569",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2562569",
+   "method": "image",
+   "note": "Carta leída: primera orden sobre los tres moros de Tedelis, f. 302r-v (págs. 606-607 de la digitalización). La fecha es la de la carta."
   }
  },
  "persons": {
@@ -110,7 +119,7 @@
    "study": [
     "several"
    ],
-   "summary_es": "Moro, vecino de Tedelis, en la costa de Argelia. Subió con víveres a la nave de Galcerà de Parets, que se lo llevó cautivo a Menorca. En 1515 seguía reclamando la libertad ante el rey.",
+   "summary_es": "Moro, vecino de Tedelis, en la costa de Argelia. Subió con víveres a la nave de Galcerà de Parets, que se lo llevó a Menorca y lo vendió. En 1515 seguía reclamando la libertad ante el rey.",
    "spellings": [
     "sadalla"
    ]
@@ -122,7 +131,7 @@
    "study": [
     "several"
    ],
-   "summary_es": "Moro, vecino de Tedelis, en la costa de Argelia. Subió con víveres a la nave de Galcerà de Parets, que se lo llevó cautivo a Menorca. En 1515 seguía reclamando la libertad ante el rey.",
+   "summary_es": "Moro, vecino de Tedelis, en la costa de Argelia. Subió con víveres a la nave de Galcerà de Parets, que se lo llevó a Menorca y lo vendió. En 1515 seguía reclamando la libertad ante el rey.",
    "spellings": [
     "barec"
    ]
@@ -134,7 +143,7 @@
    "study": [
     "several"
    ],
-   "summary_es": "Moro, vecino de Tedelis, en la costa de Argelia. Subió con víveres a la nave de Galcerà de Parets, que se lo llevó cautivo a Menorca. En 1515 seguía reclamando la libertad ante el rey.",
+   "summary_es": "Moro, vecino de Tedelis, en la costa de Argelia. Subió con víveres a la nave de Galcerà de Parets, que se lo llevó a Menorca y lo vendió. En 1515 seguía reclamando la libertad ante el rey.",
    "spellings": [
     "marzoc"
    ]
@@ -441,17 +450,17 @@
    "interpretation_confidence": 88
   },
   "v14": {
-   "title_es": "El rey manda liberar a los tres moros de Tedelis si eran vasallos suyos y los tomaron con seguro",
+   "title_es": "El rey manda liberar a los moros de Tedelis cautivos en Menorca si eran vasallos suyos o los tomaron con seguro",
    "type": "MEASURE",
    "date": "1514-01-30",
-   "description_es": "El gobernador de Menorca debe averiguar cómo los prendieron. La orden de 1514 se conoce por la carta de 1515; no se ha visto.",
-   "source": "r3661",
+   "description_es": "Sadalla y los demás piden la libertad: Parets los tomó con la bandera de seguro alzada y los vendió en la isla. El gobernador debe oír a Parets y a los dueños y averiguar cómo los prendieron. Si es verdad, los dejará libres, para quedarse en la isla o volver a su tierra. Antes, según se dice, tomó fianzas a los dueños para que los devolvieran cuando se les pidiera.",
+   "source": "r3628",
    "reality": "established",
    "level": "main",
-   "place": "Valladolid",
+   "place": "Madrid",
    "place_role": "decided",
    "place_affected": "Menorca (Baleares)",
-   "page": "f. 142v",
+   "page": "f. 302r-v",
    "response": "granted",
    "impacts": [
     {
@@ -466,8 +475,37 @@
     "LEG.CAPTIVE",
     "REL.MUSLIM"
    ],
-   "reading_confidence": 86,
-   "interpretation_confidence": 88
+   "reading_confidence": 88,
+   "interpretation_confidence": 90
+  },
+  "vend": {
+   "title_es": "Galcerà de Parets vende en Menorca como esclavos a los moros de Tedelis",
+   "type": "TRAFFICKING",
+   "date": "..1514-01-30",
+   "description_es": "Ellos le pidieron la libertad, por ser vasallos del mismo rey y haberles dado seguro, y él no quiso. En enero de 1514 los tenían ya otros dueños, que la carta no nombra. No se dice el precio.",
+   "source": "r3628",
+   "reality": "alleged",
+   "level": "main",
+   "place": "Menorca (Baleares)",
+   "place_role": "happened",
+   "page": "f. 302r",
+   "date_kind": "unknown",
+   "speaker": "complainant",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "enslave",
+     "basis": "text",
+     "group_code": "REL.MUSLIM"
+    }
+   ],
+   "groups": [
+    "LEG.CAPTIVE",
+    "REL.MUSLIM"
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 90
   },
   "hurt": {
    "title_es": "Desaparece en Menorca el proceso de los tres moros que pedían la libertad",
@@ -838,11 +876,48 @@
    "speaker": "administration"
   },
   {
+   "subject": "vend",
+   "predicate": "follows",
+   "source": "r3628",
+   "object": "capt",
+   "page": "f. 302r",
+   "speaker": "complainant",
+   "modality": "alleged"
+  },
+  {
+   "subject": "par",
+   "predicate": "takes_part_in",
+   "source": "r3628",
+   "object": "vend",
+   "value": "accused",
+   "page": "f. 302r"
+  },
+  {
+   "subject": "capt",
+   "predicate": "other",
+   "source": "r3628",
+   "value": "Parets tenía alzada la bandera de seguro cuando subieron los moros",
+   "speaker": "complainant",
+   "modality": "alleged",
+   "page": "f. 302r",
+   "quote": "tenint lo dit parets alçada la bandera de seguretat"
+  },
+  {
+   "subject": "v14",
+   "predicate": "other",
+   "source": "r3628",
+   "value": "Los dueños de entonces habían dado fianza de devolver a los moros cuando se les pidiera, según se decía",
+   "modality": "alleged",
+   "page": "f. 302v",
+   "quote": "rebudes fermances dels qui huy los posseheixen de restituir los",
+   "speaker": "administration"
+  },
+  {
    "subject": "v14",
    "predicate": "responds_to",
-   "source": "r3661",
+   "source": "r3628",
    "object": "capt",
-   "page": "f. 142v",
+   "page": "f. 302r",
    "speaker": "administration"
   },
   {
@@ -885,10 +960,27 @@
   {
    "subject": "sad",
    "predicate": "takes_part_in",
-   "source": "r3661",
+   "source": "r3628",
    "object": "v14",
    "value": "petitioner",
-   "page": "f. 142v"
+   "page": "f. 302r"
+  },
+  {
+   "subject": "sad",
+   "predicate": "takes_part_in",
+   "source": "r3628",
+   "object": "vend",
+   "value": "victim",
+   "page": "f. 302r",
+   "quote": "ans los ha portats en aqueixa Illa yls ha venuts com a catius",
+   "speaker": "self",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "enslavement",
+     "our_words": "lo vendió como cautivo"
+    }
+   ]
   },
   {
    "subject": "sad",
@@ -984,6 +1076,23 @@
   {
    "subject": "bar",
    "predicate": "takes_part_in",
+   "source": "r3628",
+   "object": "vend",
+   "value": "victim",
+   "page": "f. 302r",
+   "quote": "ans los ha portats en aqueixa Illa yls ha venuts com a catius",
+   "speaker": "self",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "enslavement",
+     "our_words": "lo vendió como cautivo"
+    }
+   ]
+  },
+  {
+   "subject": "bar",
+   "predicate": "takes_part_in",
    "source": "r3661",
    "object": "hurt",
    "value": "affected",
@@ -1075,6 +1184,23 @@
   {
    "subject": "mar",
    "predicate": "takes_part_in",
+   "source": "r3628",
+   "object": "vend",
+   "value": "victim",
+   "page": "f. 302r",
+   "quote": "ans los ha portats en aqueixa Illa yls ha venuts com a catius",
+   "speaker": "self",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "enslavement",
+     "our_words": "lo vendió como cautivo"
+    }
+   ]
+  },
+  {
+   "subject": "mar",
+   "predicate": "takes_part_in",
    "source": "r3661",
    "object": "hurt",
    "value": "affected",
@@ -1153,10 +1279,10 @@
   {
    "subject": "P-f85550849c42",
    "predicate": "takes_part_in",
-   "source": "r3661",
+   "source": "r3628",
    "object": "v14",
    "value": "author",
-   "page": "f. 142v"
+   "page": "f. 302v"
   },
   {
    "subject": "P-f85550849c42",
@@ -1931,19 +2057,15 @@
    "images_read": "560-561",
    "reader": "ai_model",
    "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3628",
+   "images_read": "606-607",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
   }
  ],
  "leads": [
-  {
-   "what": "Orden de Fernando II al gobernador de Menorca sobre los tres moros de Tedelis, Valladolid, 30 de enero de 1514",
-   "seen_in": "ACA, Cancillería, reg. 3661, f. 142v, que la cita",
-   "date": "1514-01-30",
-   "place": "Menorca (Baleares)",
-   "groups": [
-    "LEG.CAPTIVE",
-    "REL.MUSLIM"
-   ]
-  },
   {
    "what": "Proceso de los tres moros de Tedelis ante el gobernador de Menorca, robado hacia 1514-1515",
    "seen_in": "ACA, Cancillería, reg. 3661, f. 142v",
