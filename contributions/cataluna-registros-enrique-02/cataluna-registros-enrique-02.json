@@ -1,0 +1,1176 @@
+{
+ "schema": 3,
+ "batch": "cataluna-registros-enrique-02",
+ "study": "several",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "cataluna-registros-enrique-02/report.md"
+ ],
+ "sources": {
+  "r3800": {
+   "shelfmark": "ACA, Cancillería, reg. 3800",
+   "type": "register",
+   "date": "1482..1485",
+   "pares_id": "2566585",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2566585",
+   "method": "image",
+   "note": "Cartas leídas: Ali Fogaça, ff. 108v-109r (imgs 229-230); Abram Coffen, ff. 122v-123r (imgs 257-258)."
+  },
+  "r3803": {
+   "shelfmark": "ACA, Cancillería, reg. 3803",
+   "type": "register",
+   "date": "1487..1492",
+   "pares_id": "2566588",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2566588",
+   "method": "image",
+   "note": "Carta leída: maestre Francisco de Grecia, f. 119r-v (imgs 254-255).",
+   "id": "F-707b79f59925"
+  },
+  "r3858": {
+   "shelfmark": "ACA, Cancillería, reg. 3858",
+   "type": "register",
+   "date": "1482..1488",
+   "pares_id": "2575124",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2575124",
+   "method": "image",
+   "note": "Cartas leídas: Juceff Cavaller, f. 20v (img 49); Salamo Cofen, f. 27v (img 63).",
+   "id": "F-5a81b1e8c83a"
+  }
+ },
+ "persons": {
+  "fran": {
+   "name": "Francisco de Grecia",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Maestre griego que en 1489 iba por España con treinta hombres y mujeres, a pie y a caballo. El infante Enrique lo libró de peajes y prohibió a Juan de Costa cobrarle o molestarlo.",
+   "life_story_es": "Maestre Francisco de Grecia era de la nación de los griegos. En 1489 llevaba una compañía de treinta personas, hombres y mujeres, unos a caballo y otros a pie, con ropas, armas, oro, plata y joyas, y quería ir por España entre cristianos. El 28 de septiembre, en Barcelona, el infante Enrique mandó que los dejaran pasar sin cobrarles peajes y los encomendó a las limosnas de la gente. Prohibió que los molestaran Juan de Costa, otros griegos o los egipcianos, y que se les pidiera el ducado por hogar que Costa reclamaba. No se sabe adónde fueron después.",
+   "spellings": [
+    "Franciscus de Grecia"
+   ],
+   "not_to_confuse_with": "Francesc de Negropont, griego citado en 1491: puede ser él, pero solo coinciden el nombre de pila y el origen"
+  },
+  "salamo": {
+   "name": "Salamo Cofen",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Judío de Agramunt. Durante la guerra civil catalana le quitaron un huerto junto al portal de Sió. En septiembre de 1482 el infante Enrique mandó devolvérselo.",
+   "life_story_es": "Salamo Cofen era judío y tenía un huerto en la villa de Agramunt, frente a la torre esquinera del portal de Sió. Se lo quitaron durante las turbaciones pasadas, es decir, la guerra civil catalana. El rey, con poder de la Corte general del Principado, mandó por sentencia que todo lo tomado entonces volviera a sus dueños. Cofen pidió que se cumpliera con él. El 14 de septiembre de 1482, en Agramunt, el infante Enrique mandó a los oficiales tomar el huerto y entregárselo a él o a su procurador. La carta no dice quién lo tenía ni si se lo devolvieron.",
+   "spellings": [
+    "Salamon Cofen"
+   ]
+  },
+  "juceff": {
+   "name": "Juceff Cavaller",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Judío. En 1482 llevaba, como procurador de Joan Sánchez de Calatayud, un pleito por deudas contra una viuda de Tarragona, y logró que la causa volviera al veguer.",
+   "life_story_es": "Juceff Cavaller era judío y actuaba como procurador de Joan Sánchez de Calatayud. Reclamaba a Yolans, viuda de Vincent Thomas, de Tarragona, varias cantidades de dinero. Ella había vendido una viña de su marido por veinte libras, y él se opuso a que se le entregara el dinero, que estaba en depósito. Cuando el veguer de Tarragona iba a dar sentencia, la viuda llevó la causa a la audiencia real. Cavaller se quejó de que era para alargarla. El 5 de septiembre de 1482, en Agramunt, el infante Enrique devolvió la causa al veguer. No se conoce la sentencia ni dónde vivía Cavaller.",
+   "spellings": [
+    "Juceffus Cavaller"
+   ]
+  },
+  "sanchez": {
+   "name": "Joannes Sanchez de Calatayud",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Acreedor de una viuda de Tarragona en 1482. Su procurador era Juceff Cavaller, judío."
+  },
+  "yolans": {
+   "name": "Yolans",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Viuda de Vincent Thomas, de Tarragona. En 1482 un procurador judío le reclamaba en nombre de Joan Sánchez de Calatayud deudas y el precio de una viña.",
+   "spellings": [
+    "Violans"
+   ]
+  },
+  "thomas": {
+   "name": "Vincencius Thomas",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Marido de Yolans, de Tarragona. Había muerto antes de septiembre de 1482."
+  },
+  "guardia": {
+   "name": "Bernardus Guardia",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Compró por veinte libras una viña de Yolans, viuda de Tarragona, y dejó el precio en depósito."
+  },
+  "ali": {
+   "name": "Ali Fogaça",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Moro de Lleida, lugarteniente allí del alcadí general de los moros. Se lo quitaron por un procurador cristiano, y en octubre de 1483 el infante Enrique le devolvió el cargo.",
+   "life_story_es": "Ali Fogaça era moro de la aljama de Lleida. Mahoma de Bellvis, alcadí general de Aragón, Valencia y Cataluña, lo hizo su lugarteniente en la ciudad. El 20 de septiembre de 1477, en Barcelona, el rey Juan II le confirmó el cargo de por vida. Años después Bellvis dio poder a micer Ramon Florença, de Lleida, para quitarlo. Según Fogaça, lo hizo a ruego de personas movidas por el propio Florença. Este lo destituyó y dijo a la aljama que eligiera a otro moro. Fogaça alegó que un oficial inferior no podía quitarle lo que el rey le había dado. El 31 de octubre de 1483 el infante Enrique anuló la destitución y lo repuso, hasta que el rey o él oyeran a las dos partes. No se sabe cómo acabó.",
+   "spellings": [
+    "Alifogaça"
+   ]
+  },
+  "bell": {
+   "name": "Mahoma de Bellvis",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Alcadí general de los reinos de Aragón y Valencia y del principado de Cataluña en 1483. Nombró a Ali Fogaça su lugarteniente en Lleida y después dio poder para quitarlo."
+  },
+  "flor": {
+   "name": "Ramon Florença",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Micer de Lleida, procurador del alcadí general Mahoma de Bellvis. Destituyó a Ali Fogaça antes de octubre de 1483."
+  },
+  "abram": {
+   "name": "Abram Coffen",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Judío de Girona. En enero de 1484 el infante Enrique lo dejó como único tutor de los hijos de Ysach Mercadell, porque el otro tutor había muerto.",
+   "life_story_es": "Abram Coffen era judío de Girona. Ysach Mercadell, judío de la misma ciudad, lo nombró en su testamento tutor y curador de sus hijos junto con Cresques Bellsom. Bellsom murió, y Coffen no podía administrar solo los bienes. Pidió que le dieran otro compañero o le encargaran a él toda la tutela. El 12 de enero de 1484, en Barcelona, el infante Enrique, informado de su cuidado, se la encargó entera. Debía hacer inventario si no lo había hecho y dar cuentas a su tiempo.",
+   "spellings": [
+    "Abraham Coffen"
+   ]
+  },
+  "merc": {
+   "name": "Ysach Mercadell",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Judío de Girona, muerto antes de enero de 1484. Dejó hijos menores y nombró tutores en su testamento a Cresques Bellsom y Abram Coffen."
+  },
+  "cres": {
+   "name": "Cresques Bellsom",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Tutor, con Abram Coffen, de los hijos de Ysach Mercadell, judío de Girona. Murió antes de enero de 1484."
+  }
+ },
+ "collectives": {
+  "comp": {
+   "description_es": "Compañía de griegos de maestre Francisco de Grecia, 1489",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Barcelona",
+   "date": "1489-09-28",
+   "level": "main",
+   "source": "r3803",
+   "page": "f. 119v"
+  },
+  "alj": {
+   "description_es": "Aljama de los moros de Lleida",
+   "type": "aljama",
+   "sex": "mixed",
+   "place": "Lleida",
+   "date": "1483",
+   "level": "main",
+   "source": "r3800",
+   "page": "f. 108v"
+  },
+  "hijos": {
+   "description_es": "Hijos menores de Ysach Mercadell, judío de Girona, sin nombre en la carta",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Girona",
+   "date": "1484-01-12",
+   "level": "connected",
+   "source": "r3800",
+   "page": "f. 122v",
+   "note": "La carta no dice cuántos eran. «Filiis» puede incluir hijas."
+  }
+ },
+ "events": {
+  "guia": {
+   "title_es": "Guía a maestre Francisco de Grecia y su compañía de treinta personas",
+   "type": "GRACE",
+   "date": "1489-09-28",
+   "description_es": "El infante Enrique manda que Francisco de Grecia y los suyos puedan ir, estar y volver con sus bienes sin pagar peajes ni otros derechos. Nadie debe molestarlos, ni Juan de Costa ni otros griegos o egipcianos. Tampoco se les pedirá el ducado por hogar que reclamaba Costa, porque sus provisiones quedan revocadas. Los encomienda a las limosnas y obras de caridad. Pena de dos mil florines de oro.",
+   "source": "r3803",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "page": "f. 119r-v",
+   "response": "granted",
+   "groups": [
+    "ORI.GREEK"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text"
+    },
+    {
+     "domain": "property",
+     "direction": "eases",
+     "mechanism": "exempt",
+     "basis": "text"
+    }
+   ]
+  },
+  "desp": {
+   "title_es": "Despojan a Salamo Cofen, judío, de un huerto en Agramunt durante la guerra civil catalana",
+   "type": "MEASURE",
+   "date": "1462..1472",
+   "description_es": "Perdió el huerto durante las «turbaciones». La carta no dice quién se lo quitó ni en qué año. El intervalo es el de la guerra civil catalana (1462-1472) y lo ponemos nosotros.",
+   "source": "r3858",
+   "reality": "alleged",
+   "level": "main",
+   "place": "Agramunt (Lleida)",
+   "place_role": "happened",
+   "date_kind": "within",
+   "page": "f. 27v",
+   "groups": [
+    "REL.JEW"
+   ],
+   "speaker": "complainant",
+   "reading_confidence": 90,
+   "interpretation_confidence": 80,
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "dispossess",
+     "basis": "text"
+    }
+   ]
+  },
+  "huerto": {
+   "title_es": "El infante Enrique manda devolver a Salamo Cofen, judío, su huerto de Agramunt",
+   "type": "GRACE",
+   "date": "1482-09-14",
+   "description_es": "Aplica la sentencia del rey que devuelve a sus dueños lo tomado durante las turbaciones. Los oficiales deben tomar el huerto, que está ante la torre esquinera del portal de Sió, y entregarlo a Cofen o a su procurador tal como lo tenía antes. Pena de mil florines de oro.",
+   "source": "r3858",
+   "reality": "established",
+   "level": "main",
+   "place": "Agramunt (Lleida)",
+   "place_role": "decided",
+   "page": "f. 27v",
+   "response": "granted",
+   "groups": [
+    "REL.JEW"
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 92,
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text"
+    }
+   ]
+  },
+  "pleito": {
+   "title_es": "Juceff Cavaller, judío, pleitea en nombre de Joan Sánchez de Calatayud contra una viuda de Tarragona",
+   "type": "LAWSUIT",
+   "date": "..1482-09-05",
+   "description_es": "El infante Enrique devuelve la causa al veguer de Tarragona, que estaba a punto de dar sentencia cuando la viuda, Yolans, la llevó a la audiencia real por ser viuda. Se discuten unas deudas y las veinte libras en que ella vendió a Bernardus Guardia una viña de su marido. La razón de devolverla es que la causa es de poca cuantía. Solo se conoce la versión del procurador.",
+   "source": "r3858",
+   "reality": "established",
+   "level": "main",
+   "place": "Agramunt (Lleida)",
+   "place_role": "decided",
+   "date_kind": "unknown",
+   "page": "f. 20v",
+   "response": "granted",
+   "groups": [
+    "REL.JEW"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 85
+  },
+  "priv": {
+   "title_es": "Juan II confirma de por vida a Ali Fogaça como lugarteniente del alcadí general en Lleida",
+   "type": "GRACE",
+   "date": "1477-09-20",
+   "description_es": "El rey le confirma el cargo que le había dado el alcadí general Mahoma de Bellvis y se lo concede de nuevo para toda la vida. Se conoce por la carta de 1483: el infante dice que le mostraron el privilegio, que aquí no se ha visto.",
+   "source": "r3800",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "page": "f. 108v",
+   "response": "granted",
+   "groups": [
+    "REL.MUSLIM"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text"
+    }
+   ]
+  },
+  "quita": {
+   "title_es": "Ramon Florença quita a Ali Fogaça el cargo de lugarteniente del alcadí en Lleida",
+   "type": "JURISDICTION",
+   "date": "1477-09-20..1483-10-31",
+   "description_es": "Con poder del alcadí general, Florença lo destituye, manda a la aljama tenerlo por persona privada y le pide que elija a otro moro, al que él daría su aprobación. Parece que se nombró a otro, porque el infante anula también ese nombramiento, pero no lo nombra.",
+   "source": "r3800",
+   "reality": "established",
+   "level": "main",
+   "place": "Lleida",
+   "place_role": "happened",
+   "date_kind": "within",
+   "page": "f. 108v",
+   "groups": [
+    "REL.MUSLIM"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 85,
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text"
+    }
+   ]
+  },
+  "repo": {
+   "title_es": "El infante Enrique devuelve a Ali Fogaça el cargo de lugarteniente del alcadí en Lleida",
+   "type": "JURISDICTION",
+   "date": "1483-10-31",
+   "description_es": "Escribe al alcadí, los jurados y la aljama de los moros de Lleida. Anula la destitución y el nombramiento de otro, y manda tener a Fogaça por lugarteniente como antes, hasta que el rey o él provean otra cosa después de oír a las partes. Pena de mil florines. La fecha es en el monasterio de Valldonzella, cerca de Barcelona.",
+   "source": "r3800",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "page": "ff. 108v-109r",
+   "response": "granted",
+   "groups": [
+    "REL.MUSLIM"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text"
+    }
+   ]
+  },
+  "tut": {
+   "title_es": "El infante Enrique encarga a Abram Coffen, judío de Girona, toda la tutela de los hijos de Ysach Mercadell",
+   "type": "GRACE",
+   "date": "1484-01-12",
+   "description_es": "Mercadell había nombrado dos tutores en su testamento, y uno, Cresques Bellsom, ha muerto. Coffen queda como único tutor. Debe gobernar bien la herencia, hacer inventario si falta y dar cuentas. Los oficiales han de tenerlo por tutor bajo pena de quinientos florines de oro.",
+   "source": "r3800",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "page": "ff. 122v-123r",
+   "response": "granted",
+   "groups": [
+    "REL.JEW"
+   ],
+   "reading_confidence": 88,
+   "interpretation_confidence": 92,
+   "impacts": [
+    {
+     "domain": "family",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "fran",
+   "predicate": "takes_part_in",
+   "source": "r3803",
+   "object": "guia",
+   "value": "beneficiary",
+   "page": "f. 119r-v",
+   "quote": "ip(su)m ac eius comitiuam per Joanne(m) de costa aut alios grecos aut egipcianos vel alios quospiam vexari aut maletractari sinatis"
+  },
+  {
+   "subject": "comp",
+   "predicate": "takes_part_in",
+   "source": "r3803",
+   "object": "guia",
+   "value": "beneficiary",
+   "page": "f. 119v"
+  },
+  {
+   "subject": "P-0579dc75b14b",
+   "predicate": "takes_part_in",
+   "source": "r3803",
+   "object": "guia",
+   "value": "author",
+   "page": "f. 119v"
+  },
+  {
+   "subject": "P-e2d71cc348d5",
+   "predicate": "takes_part_in",
+   "source": "r3803",
+   "object": "guia",
+   "value": "affected",
+   "page": "f. 119v",
+   "quote": "Nec vnu(m) ducatu(m) pro foco p(er) ip(su)m de costa petitu(m)"
+  },
+  {
+   "subject": "fran",
+   "predicate": "member_of",
+   "source": "r3803",
+   "object": "comp",
+   "value": "maestre, cabeza de la compañía",
+   "date": "1489-09-28",
+   "page": "f. 119v",
+   "quote": "eumdem cum eius comitiua qui num(er)o sunt triginta",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fran",
+   "predicate": "group",
+   "source": "r3803",
+   "value": "ORI.GREEK",
+   "term": "magister franciscus de grecia et de nacione illor(um)",
+   "stance": "affirms",
+   "date": "1489-09-28",
+   "page": "f. 119r",
+   "speaker": "administration"
+  },
+  {
+   "subject": "comp",
+   "predicate": "group",
+   "source": "r3803",
+   "value": "ORI.GREEK",
+   "term": "magister franciscus de grecia et de nacione illor(um)",
+   "stance": "affirms",
+   "date": "1489-09-28",
+   "page": "f. 119r",
+   "speaker": "administration"
+  },
+  {
+   "subject": "comp",
+   "predicate": "size",
+   "source": "r3803",
+   "value": "Treinta personas, hombres y mujeres, a caballo y a pie",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "30 person",
+     "origin": "stated"
+    }
+   ],
+   "date": "1489-09-28",
+   "page": "f. 119v",
+   "quote": "triginta Int(er) mares et feminas tam equester q(uam) pedester ambulantes",
+   "speaker": "administration"
+  },
+  {
+   "subject": "comp",
+   "predicate": "property",
+   "source": "r3803",
+   "value": "Llevan caballos, armas, ropas, oro, plata y joyas, según la fórmula de la carta",
+   "date": "1489-09-28",
+   "page": "f. 119v",
+   "quote": "equis armis bugiis raupis auro et arge(n)to et Jocalibus",
+   "speaker": "administration"
+  },
+  {
+   "subject": "guia",
+   "predicate": "other",
+   "source": "r3803",
+   "value": "La carta nombra a los egipcianos como gente distinta de estos griegos, que también podría molestarlos",
+   "page": "f. 119v",
+   "quote": "alios grecos aut egipcianos",
+   "speaker": "administration"
+  },
+  {
+   "subject": "guia",
+   "predicate": "other",
+   "source": "r3803",
+   "value": "Da por revocadas las provisiones con las que Juan de Costa pedía un ducado por hogar",
+   "page": "f. 119v",
+   "quote": "habitis pro reuocatis ip(s)is prouisionibus",
+   "speaker": "administration"
+  },
+  {
+   "subject": "guia",
+   "predicate": "threatens",
+   "source": "r3803",
+   "value": "Pena para los oficiales reales que no obedezcan",
+   "page": "f. 119r",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "dos mil florines de oro"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "fran",
+   "predicate": "possibly_same",
+   "source": "r3803",
+   "object": "P-c1e437c296a7",
+   "probability": 20,
+   "arguments": [
+    "+ los dos son griegos, se llaman Francisco y los protege el infante Enrique",
+    "+ hay menos de dos años entre las dos noticias",
+    "- Francisco es un nombre muy común",
+    "- Negropont no aparece en la carta de 1489, y la de 1491 no se ha visto"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "huerto",
+   "predicate": "follows",
+   "source": "r3858",
+   "object": "desp",
+   "speaker": "researcher",
+   "modality": "deduced"
+  },
+  {
+   "subject": "salamo",
+   "predicate": "takes_part_in",
+   "source": "r3858",
+   "object": "desp",
+   "value": "victim",
+   "page": "f. 27v",
+   "modality": "alleged",
+   "speaker": "complainant",
+   "harms": [
+    {
+     "code": "dispossession",
+     "our_words": "le quitaron un huerto"
+    }
+   ],
+   "quote": "del qual es stat despullat durant les dites turbacio(n)s"
+  },
+  {
+   "subject": "salamo",
+   "predicate": "takes_part_in",
+   "source": "r3858",
+   "object": "huerto",
+   "value": "petitioner",
+   "page": "f. 27v",
+   "outcomes": [
+    {
+     "code": "claim_won",
+     "date": "1482-09-14"
+    }
+   ]
+  },
+  {
+   "subject": "P-0579dc75b14b",
+   "predicate": "takes_part_in",
+   "source": "r3858",
+   "object": "huerto",
+   "value": "author",
+   "page": "f. 27v"
+  },
+  {
+   "subject": "salamo",
+   "predicate": "group",
+   "source": "r3858",
+   "value": "REL.JEW",
+   "term": "Jueu",
+   "stance": "affirms",
+   "date": "1482-09-14",
+   "page": "f. 27v",
+   "speaker": "administration"
+  },
+  {
+   "subject": "salamo",
+   "predicate": "property",
+   "source": "r3858",
+   "value": "Un huerto en la villa de Agramunt, ante la torre esquinera del portal de Sió",
+   "date": "1482-09-14",
+   "page": "f. 27v",
+   "quote": "hun ort en la vila p(re)sent de agramunt situat dauant la torre cantonera del portal de sio",
+   "speaker": "administration"
+  },
+  {
+   "subject": "huerto",
+   "predicate": "threatens",
+   "source": "r3858",
+   "value": "Pena para los oficiales que no obedezcan",
+   "page": "f. 27v",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "mil florines de oro"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "juceff",
+   "predicate": "takes_part_in",
+   "source": "r3858",
+   "object": "pleito",
+   "value": "claimant",
+   "page": "f. 20v",
+   "quote": "Juceff cauall(e)r Judeus vt procurator Joannis sanchez de Calataiubio"
+  },
+  {
+   "subject": "sanchez",
+   "predicate": "takes_part_in",
+   "source": "r3858",
+   "object": "pleito",
+   "value": "claimant",
+   "page": "f. 20v"
+  },
+  {
+   "subject": "yolans",
+   "predicate": "takes_part_in",
+   "source": "r3858",
+   "object": "pleito",
+   "value": "defendant",
+   "page": "f. 20v"
+  },
+  {
+   "subject": "guardia",
+   "predicate": "takes_part_in",
+   "source": "r3858",
+   "object": "pleito",
+   "value": "mentioned",
+   "page": "f. 20v"
+  },
+  {
+   "subject": "P-0579dc75b14b",
+   "predicate": "takes_part_in",
+   "source": "r3858",
+   "object": "pleito",
+   "value": "judge",
+   "page": "f. 20v"
+  },
+  {
+   "subject": "juceff",
+   "predicate": "group",
+   "source": "r3858",
+   "value": "REL.JEW",
+   "term": "Judeus",
+   "stance": "affirms",
+   "date": "1482-09-05",
+   "page": "f. 20v",
+   "speaker": "administration"
+  },
+  {
+   "subject": "juceff",
+   "predicate": "testimony",
+   "source": "r3858",
+   "value": "La viuda llevó la causa a la audiencia real para alargarla, con el pretexto de su viudez",
+   "speaker": "self",
+   "modality": "alleged",
+   "said_in": "pleito",
+   "page": "f. 20v",
+   "quote": "Causas suas sue viduitatis pretextu ad Regia(m) audiencia(m) euocari procurauit"
+  },
+  {
+   "subject": "thomas",
+   "predicate": "spouse_of",
+   "source": "r3858",
+   "object": "yolans",
+   "page": "f. 20v",
+   "quote": "yolans vxor vincencii thomas q(uondam) dicte Ciuitatis Tarracone"
+  },
+  {
+   "subject": "yolans",
+   "predicate": "marital_status",
+   "source": "r3858",
+   "value": "viuda",
+   "date": "1482-09-05",
+   "page": "f. 20v",
+   "speaker": "administration"
+  },
+  {
+   "subject": "yolans",
+   "predicate": "property",
+   "source": "r3858",
+   "value": "Vendió a Bernardus Guardia una viña que fue de su marido, por veinte libras",
+   "date": "..1482-09-05",
+   "speaker": "complainant",
+   "speaker_id": "juceff",
+   "modality": "alleged",
+   "page": "f. 20v",
+   "quote": "vendidit quandam vinea(m) que fuit dicti eius viri",
+   "money": [
+    {
+     "kind": "price",
+     "amount": "20 libra",
+     "system": "BCN",
+     "direction": "in",
+     "payment": "owed"
+    }
+   ]
+  },
+  {
+   "subject": "repo",
+   "predicate": "revokes",
+   "source": "r3800",
+   "object": "quita",
+   "value": "whole",
+   "page": "f. 109r",
+   "quote": "reuocam cassam e anullam",
+   "speaker": "administration"
+  },
+  {
+   "subject": "repo",
+   "predicate": "cites",
+   "source": "r3800",
+   "object": "priv",
+   "page": "f. 108v",
+   "quote": "ab son opportu priuilegi dat en barcelona a xx dies del mes de Setembre",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ali",
+   "predicate": "takes_part_in",
+   "source": "r3800",
+   "object": "priv",
+   "value": "beneficiary",
+   "page": "f. 108v",
+   "quote": "li fonch confirmat e de nou atorgat a vida sua"
+  },
+  {
+   "subject": "ali",
+   "predicate": "takes_part_in",
+   "source": "r3800",
+   "object": "quita",
+   "value": "victim",
+   "page": "f. 108v",
+   "speaker": "administration",
+   "harms": [
+    {
+     "code": "exclusion",
+     "our_words": "le quitaron el cargo"
+    }
+   ],
+   "quote": "ha reuocat al dit Alifogaça del dit offici"
+  },
+  {
+   "subject": "flor",
+   "predicate": "takes_part_in",
+   "source": "r3800",
+   "object": "quita",
+   "value": "author",
+   "page": "f. 108v"
+  },
+  {
+   "subject": "bell",
+   "predicate": "takes_part_in",
+   "source": "r3800",
+   "object": "quita",
+   "value": "author",
+   "page": "f. 108v",
+   "quote": "conferint e donant li ple e bastant poder de reuocar ell dit alifogaça"
+  },
+  {
+   "subject": "alj",
+   "predicate": "takes_part_in",
+   "source": "r3800",
+   "object": "quita",
+   "value": "affected",
+   "page": "f. 108v",
+   "quote": "nomenassen e eligissen algun altre moro per loct(inent) de Alcayt"
+  },
+  {
+   "subject": "ali",
+   "predicate": "takes_part_in",
+   "source": "r3800",
+   "object": "repo",
+   "value": "petitioner",
+   "page": "f. 109r",
+   "outcomes": [
+    {
+     "code": "claim_won",
+     "date": "1483-10-31"
+    },
+    {
+     "code": "not_final"
+    }
+   ],
+   "quote": "lo restituhim e tornam"
+  },
+  {
+   "subject": "alj",
+   "predicate": "takes_part_in",
+   "source": "r3800",
+   "object": "repo",
+   "value": "affected",
+   "page": "f. 108v"
+  },
+  {
+   "subject": "bell",
+   "predicate": "takes_part_in",
+   "source": "r3800",
+   "object": "repo",
+   "value": "affected",
+   "page": "f. 109r"
+  },
+  {
+   "subject": "flor",
+   "predicate": "takes_part_in",
+   "source": "r3800",
+   "object": "repo",
+   "value": "affected",
+   "page": "f. 109r"
+  },
+  {
+   "subject": "P-0579dc75b14b",
+   "predicate": "takes_part_in",
+   "source": "r3800",
+   "object": "repo",
+   "value": "author",
+   "page": "f. 109r"
+  },
+  {
+   "subject": "ali",
+   "predicate": "group",
+   "source": "r3800",
+   "value": "REL.MUSLIM",
+   "term": "moro",
+   "stance": "affirms",
+   "date": "1483-10-31",
+   "page": "f. 108v",
+   "speaker": "administration"
+  },
+  {
+   "subject": "alj",
+   "predicate": "group",
+   "source": "r3800",
+   "value": "REL.MUSLIM",
+   "term": "Aliama dels moros",
+   "stance": "affirms",
+   "date": "1483-10-31",
+   "page": "f. 108v",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ali",
+   "predicate": "member_of",
+   "source": "r3800",
+   "object": "alj",
+   "value": "lugarteniente del alcadí general",
+   "term": "loctinent de Alcadi general",
+   "date": "1483-10-31",
+   "page": "f. 108v",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ali",
+   "predicate": "occupation",
+   "source": "r3800",
+   "value": "lugarteniente del alcadí general de los moros en Lleida",
+   "term": "loctinent de Alcadi general",
+   "date": "1483-10-31",
+   "page": "f. 108v",
+   "note": "La carta escribe primero «alcadi» y después casi siempre «alcayt» para el mismo cargo.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bell",
+   "predicate": "occupation",
+   "source": "r3800",
+   "value": "alcadí general de Aragón, Valencia y Cataluña",
+   "term": "alcadi general en los Regnes darago valencia e principat de Cathalunya",
+   "date": "1483-10-31",
+   "page": "f. 108v",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bell",
+   "predicate": "group",
+   "source": "r3800",
+   "value": "REL.MUSLIM",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "date": "1483-10-31",
+   "stance": "affirms",
+   "basis": "inferred",
+   "grounds": [
+    "occupation"
+   ],
+   "page": "f. 108v",
+   "note": "La carta no lo llama moro. Lo deducimos del cargo de alcadí general, que nombra lugartenientes entre los moros."
+  },
+  {
+   "subject": "ali",
+   "predicate": "testimony",
+   "source": "r3800",
+   "value": "El alcadí es un oficial inferior y no puede quitarle un cargo que le confirmó el rey",
+   "speaker": "self",
+   "modality": "alleged",
+   "said_in": "repo",
+   "page": "ff. 108v-109r",
+   "quote": "no pot ni deu esser reuocat ne priuat"
+  },
+  {
+   "subject": "repo",
+   "predicate": "threatens",
+   "source": "r3800",
+   "value": "Pena para la aljama y para Fogaça si no obedecen",
+   "page": "f. 109r",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "mil florines"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "abram",
+   "predicate": "takes_part_in",
+   "source": "r3800",
+   "object": "tut",
+   "value": "petitioner",
+   "page": "f. 122v",
+   "quote": "per te abram coffen Judeum Ciuitat(is) Gerunde",
+   "outcomes": [
+    {
+     "code": "claim_won",
+     "date": "1484-01-12"
+    }
+   ]
+  },
+  {
+   "subject": "merc",
+   "predicate": "takes_part_in",
+   "source": "r3800",
+   "object": "tut",
+   "value": "mentioned",
+   "page": "f. 122v"
+  },
+  {
+   "subject": "cres",
+   "predicate": "takes_part_in",
+   "source": "r3800",
+   "object": "tut",
+   "value": "mentioned",
+   "page": "f. 122v"
+  },
+  {
+   "subject": "hijos",
+   "predicate": "takes_part_in",
+   "source": "r3800",
+   "object": "tut",
+   "value": "affected",
+   "page": "f. 122v"
+  },
+  {
+   "subject": "P-0579dc75b14b",
+   "predicate": "takes_part_in",
+   "source": "r3800",
+   "object": "tut",
+   "value": "author",
+   "page": "f. 123r"
+  },
+  {
+   "subject": "abram",
+   "predicate": "guardian_of",
+   "source": "r3800",
+   "object": "hijos",
+   "date": "1484-01-12",
+   "page": "f. 123r",
+   "quote": "te dictum abram solum et Insolidum pro tutore dictor(um) pupillor(um) habeant",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cres",
+   "predicate": "guardian_of",
+   "source": "r3800",
+   "object": "hijos",
+   "date": "..1484-01-12",
+   "page": "f. 122v",
+   "speaker": "complainant",
+   "speaker_id": "abram",
+   "quote": "elegit Cresques bellsom et te dictum abram exponentem"
+  },
+  {
+   "subject": "merc",
+   "predicate": "tied_to",
+   "source": "r3800",
+   "object": "hijos",
+   "value": "padre de los menores",
+   "tie_kind": "kin",
+   "date": "..1484-01-12",
+   "page": "f. 122v",
+   "speaker": "administration"
+  },
+  {
+   "subject": "abram",
+   "predicate": "group",
+   "source": "r3800",
+   "value": "REL.JEW",
+   "term": "Judeum Ciuitat(is) Gerunde",
+   "stance": "affirms",
+   "date": "1484-01-12",
+   "page": "f. 122v",
+   "speaker": "administration"
+  },
+  {
+   "subject": "merc",
+   "predicate": "group",
+   "source": "r3800",
+   "value": "REL.JEW",
+   "term": "Judeus eiusde(m) Ciuitat(is)",
+   "stance": "affirms",
+   "date": "1484-01-12",
+   "page": "f. 122v",
+   "speaker": "administration"
+  },
+  {
+   "subject": "abram",
+   "predicate": "resides_in",
+   "source": "r3800",
+   "value": "Girona",
+   "date": "1484-01-12",
+   "page": "f. 122v",
+   "note": "La carta lo llama judío de la ciudad de Girona.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "merc",
+   "predicate": "resides_in",
+   "source": "r3800",
+   "value": "Girona",
+   "date": "..1484-01-12",
+   "page": "f. 122v",
+   "note": "La carta lo llama judío de la misma ciudad.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tut",
+   "predicate": "threatens",
+   "source": "r3800",
+   "value": "Pena para los oficiales que no lo tengan por tutor",
+   "page": "f. 123r",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "quinientos florines de oro"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "merc",
+   "predicate": "death",
+   "source": "r3800",
+   "date": "..1484-01-12",
+   "value": "Había muerto antes de esta carta",
+   "page": "f. 122v"
+  },
+  {
+   "subject": "cres",
+   "predicate": "death",
+   "source": "r3800",
+   "date": "..1484-01-12",
+   "value": "Había muerto antes de esta carta",
+   "page": "f. 122v"
+  },
+  {
+   "subject": "thomas",
+   "predicate": "death",
+   "source": "r3858",
+   "date": "..1482-09-05",
+   "value": "Había muerto antes de esta carta",
+   "page": "f. 20v"
+  }
+ ],
+ "readings": [
+  {
+   "source": "r3803",
+   "images_read": "254-255",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3858",
+   "images_read": "63",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3858",
+   "images_read": "49",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3800",
+   "images_read": "229-230",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3800",
+   "images_read": "257-258",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Privilegio de Juan II que confirma de por vida a Ali Fogaça como lugarteniente del alcadí general en Lleida, Barcelona, 20 de septiembre de 1477",
+   "seen_in": "ACA, Cancillería, reg. 3800, f. 108v, que lo cita",
+   "date": "1477-09-20",
+   "place": "Lleida",
+   "groups": [
+    "REL.MUSLIM"
+   ]
+  },
+  {
+   "what": "Testamento de Ysach Mercadell, judío de Girona",
+   "seen_in": "ACA, Cancillería, reg. 3800, f. 122v, que lo cita",
+   "date": "..1484",
+   "place": "Girona",
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  {
+   "what": "Provisiones del infante Enrique a favor de Juan de Costa sobre un ducado por hogar, y su revocación",
+   "seen_in": "ACA, Cancillería, reg. 3803, f. 119v, que las cita",
+   "date": "1485..1489",
+   "place": "Barcelona",
+   "groups": [
+    "ORI.GREEK"
+   ]
+  }
+ ]
+}
