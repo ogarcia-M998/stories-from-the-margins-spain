@@ -1,0 +1,1442 @@
+{
+ "schema": 3,
+ "batch": "vaqueiros-libros-20",
+ "study": "vaqueiros",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vaqueiros-libros-20/report.md"
+ ],
+ "sources": {
+  "mbr": {
+   "shelfmark": "S. de Miñano, Diccionario geográfico-estadístico de España y Portugal, tomo II (Madrid, 1826), art. BRAÑAS",
+   "type": "book",
+   "date": "1826",
+   "url": "https://archive.org/details/diccionariogeogr02mi/page/n172/mode/1up",
+   "method": "image"
+  },
+  "mabl": {
+   "shelfmark": "S. de Miñano, Diccionario geográfico-estadístico de España y Portugal, tomo I (Madrid, 1826), art. ABLANEDO",
+   "type": "book",
+   "date": "1826",
+   "url": "https://archive.org/details/diccionariogeogr01mi/page/n104/mode/1up",
+   "method": "image"
+  },
+  "marg": {
+   "shelfmark": "S. de Miñano, Diccionario geográfico-estadístico de España y Portugal, tomo I (Madrid, 1826), art. ARGOMOSA",
+   "type": "book",
+   "date": "1826",
+   "url": "https://archive.org/details/diccionariogeogr01mi/page/n365/mode/1up",
+   "method": "image"
+  },
+  "mbom": {
+   "shelfmark": "S. de Miñano, Diccionario geográfico-estadístico de España y Portugal, tomo II (Madrid, 1826), art. BOSMORZO",
+   "type": "book",
+   "date": "1826",
+   "url": "https://archive.org/details/diccionariogeogr02mi/page/n163/mode/1up",
+   "method": "image"
+  },
+  "mbou": {
+   "shelfmark": "S. de Miñano, Diccionario geográfico-estadístico de España y Portugal, tomo II (Madrid, 1826), art. BOUMORISCO",
+   "type": "book",
+   "date": "1826",
+   "url": "https://archive.org/details/diccionariogeogr02mi/page/n164/mode/1up",
+   "method": "image"
+  },
+  "mcab": {
+   "shelfmark": "S. de Miñano, Diccionario geográfico-estadístico de España y Portugal, tomo II (Madrid, 1826), art. CABAÑIN",
+   "type": "book",
+   "date": "1826",
+   "url": "https://archive.org/details/diccionariogeogr02mi/page/n236/mode/1up",
+   "method": "image"
+  },
+  "mcad": {
+   "shelfmark": "S. de Miñano, Diccionario geográfico-estadístico de España y Portugal, tomo II (Madrid, 1826), art. CADOLLO",
+   "type": "book",
+   "date": "1826",
+   "url": "https://archive.org/details/diccionariogeogr02mi/page/n268/mode/1up",
+   "method": "image"
+  },
+  "mcan": {
+   "shelfmark": "S. de Miñano, Diccionario geográfico-estadístico de España y Portugal, tomo II (Madrid, 1826), art. CANDANOSA (LA)",
+   "type": "book",
+   "date": "1826",
+   "url": "https://archive.org/details/diccionariogeogr02mi/page/n347/mode/1up",
+   "method": "image"
+  },
+  "mic": {
+   "shelfmark": "F. Michel, Histoire des races maudites de la France et de l’Espagne, t. II (París, 1847), capítulo sobre los vaqueros de alzada",
+   "type": "book",
+   "date": "1847",
+   "url": "https://archive.org/details/histoiredesrace00frangoog/page/n423/mode/1up",
+   "method": "image"
+  },
+  "pet": {
+   "shelfmark": "F. Michel, Histoire des races maudites, t. II (París, 1847), copia del pleito de los vaqueros con Valdés",
+   "type": "book",
+   "date": "1847",
+   "url": "https://archive.org/details/histoiredesrace00frangoog/page/n702/mode/1up",
+   "method": "image"
+  },
+  "for": {
+   "shelfmark": "R. Ford, A Handbook for Travellers in Spain, tercera edición, parte II (Londres, 1855), Cangas de Tineo a Villafranca",
+   "type": "book",
+   "date": "1855",
+   "url": "https://archive.org/details/ahandbookfortra02fordgoog/page/629/mode/1up",
+   "method": "image"
+  },
+  "rad": {
+   "shelfmark": "J. de D. de la Rada y Delgado, Viaje de SS. MM. y AA. por Castilla, León, Asturias y Galicia (Madrid, 1860), los vaqueiros",
+   "type": "book",
+   "date": "1860",
+   "url": "https://archive.org/details/viajedessmmyaapo00rada/page/260/mode/1up",
+   "method": "image"
+  },
+  "roc": {
+   "shelfmark": "V. de Rochas, Les parias de France et d’Espagne (París, 1876), los vaqueros de Asturias",
+   "type": "book",
+   "date": "1876",
+   "url": "https://archive.org/details/lespariasdefranc00roch/page/n126/mode/1up",
+   "method": "image"
+  },
+  "cam": {
+   "shelfmark": "F. Canella, Estudios asturianos (Oviedo, 1886), el habla de los vaqueros de alzada",
+   "type": "book",
+   "date": "1886",
+   "url": "https://archive.org/details/estudiosasturian00cane/page/253/mode/1up",
+   "method": "image"
+  },
+  "bel": {
+   "shelfmark": "O. Bellmunt y F. Canella, Asturias: su historia y monumentos, t. I (Gijón, 1895), Siero",
+   "type": "book",
+   "date": "1895",
+   "url": "https://archive.org/details/asturiassuhistor01bell/page/353/mode/1up",
+   "method": "image"
+  },
+  "gad": {
+   "shelfmark": "H. Gadow, In Northern Spain (Londres, 1897), los vaqueros",
+   "type": "book",
+   "date": "1897",
+   "url": "https://archive.org/details/innorthernspain00gadogoog/page/n307/mode/1up",
+   "method": "image"
+  },
+  "ara": {
+   "shelfmark": "F. de Aramburu, Monografía de Asturias (Oviedo, 1899), los vaqueiros",
+   "type": "book",
+   "date": "1899",
+   "url": "https://archive.org/details/monografiadeastu00aram/page/n84/mode/1up",
+   "method": "image"
+  },
+  "qui": {
+   "shelfmark": "C. Bernaldo de Quirós, Criminología de los delitos de sangre en España (Madrid, 1906), nota sobre grupos apartados",
+   "type": "book",
+   "date": "1906",
+   "url": "https://archive.org/details/criminologadelo00quirgoog/page/n73/mode/1up",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "sal": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Escribió a Francisque Michel el 1 de marzo de 1845. Le contó lo que un asturiano le había dicho sobre los vaqueros de alzada.",
+   "name": "Miguel Salvá"
+  },
+  "lla": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Era de Oviedo. Prometió a Francisque Michel buscar papeles sobre los vaqueros de alzada. En 1845 dijo que solo había tradiciones y que tenían los mismos derechos civiles que los demás.",
+   "name": "Rafael González Llanos"
+  },
+  "flo": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Escribió sobre cómo pronunciaban la ch los vaqueros de alzada. Fermín Canella copió sus palabras en 1886.",
+   "name": "José Flórez y González"
+  },
+  "gdw": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Viajó por el norte de España y vio a algunos vaqueros en sus brañas. Lo contó en un libro de 1897.",
+   "name": "Hans Gadow"
+  }
+ },
+ "collectives": {
+  "abl": {
+   "description_es": "Vecinos de la braña de Ablanedo, en Valdés",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Ablanedo (Barcia, Valdés, Asturias)",
+   "level": "main",
+   "source": "mabl",
+   "page": "p. 11"
+  },
+  "arg": {
+   "description_es": "Vecinos de la braña de Argomosa, en Valdés",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Argomosa (Canero, Valdés, Asturias)",
+   "level": "main",
+   "source": "marg",
+   "page": "p. 272"
+  },
+  "bom": {
+   "description_es": "Vecinos de la braña de Bosmorzo, en Valdés",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Bosmorzo (Cadavedo, Valdés, Asturias)",
+   "level": "main",
+   "source": "mbom",
+   "page": "p. 150"
+  },
+  "bou": {
+   "description_es": "Vecinos de la braña de Boumorisco, en Valdés",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Boumorisco (Barcia, Valdés, Asturias)",
+   "level": "main",
+   "source": "mbou",
+   "page": "p. 151"
+  },
+  "cab": {
+   "description_es": "Vecinos de la braña de Cabañin, en Valdés",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Cabañin (Barcia, Valdés, Asturias)",
+   "level": "main",
+   "source": "mcab",
+   "page": "p. 223"
+  },
+  "cad": {
+   "description_es": "Vecinos de la braña de Cadollo, en Valdés",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Cadollo (Barcia, Valdés, Asturias)",
+   "level": "main",
+   "source": "mcad",
+   "page": "p. 255"
+  },
+  "can": {
+   "description_es": "Vecinos de la braña de la Candanosa, en Valdés",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de la Candanosa (Valdés, Asturias)",
+   "level": "main",
+   "source": "mcan",
+   "page": "p. 332"
+  }
+ },
+ "events": {},
+ "claims": [
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "mbr",
+   "page": "p. 159",
+   "value": "COM.VAQUEIRO",
+   "term": "Vaqueiros de Alzada",
+   "stance": "affirms",
+   "date": "1826",
+   "speaker": "scholar",
+   "note": "Miñano resume aquí la carta de Jovellanos sobre los vaqueros, escrita hacia 1782."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "mbr",
+   "page": "p. 159",
+   "value": "Cada braña es muy pequeña: casi todas tienen entre 20 y 30 casas, alguna llega a 50 y otras tienen 16, 14, 8 o 6",
+   "date": "..1826",
+   "speaker": "scholar",
+   "note": "Miñano resume aquí la carta de Jovellanos sobre los vaqueros, escrita hacia 1782.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "mbr",
+   "page": "p. 160",
+   "value": "En verano suben a los montes de León con la familia, los muebles, las gallinas y hasta los gatos. Llevan los cacharros y los niños pequeños sobre los bueyes y las vacas",
+   "date": "..1826",
+   "speaker": "scholar",
+   "quote": "formando cada familia una caravana",
+   "note": "Miñano resume aquí la carta de Jovellanos sobre los vaqueros, escrita hacia 1782.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "mbr",
+   "page": "p. 160",
+   "value": "Compran pescado, frutas secas, granos y legumbres en los puertos y mercados de la costa y los venden tierra adentro",
+   "date": "..1826",
+   "speaker": "scholar",
+   "note": "Miñano resume aquí la carta de Jovellanos sobre los vaqueros, escrita hacia 1782.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "mbr",
+   "page": "p. 160",
+   "value": "Toda la braña va a las bodas, los bautizos y los entierros",
+   "date": "..1826",
+   "speaker": "scholar",
+   "note": "Miñano resume aquí la carta de Jovellanos sobre los vaqueros, escrita hacia 1782.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "language",
+   "source": "mbr",
+   "page": "p. 160",
+   "value": "Hablan igual que los aldeanos",
+   "date": "..1826",
+   "speaker": "scholar",
+   "quote": "La lengua y el trage de los vaqueiros es en todo igual al de los aldeanos",
+   "note": "Miñano resume aquí la carta de Jovellanos sobre los vaqueros, escrita hacia 1782.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "dress",
+   "source": "mbr",
+   "page": "p. 160",
+   "value": "Visten igual que los aldeanos",
+   "date": "..1826",
+   "speaker": "scholar",
+   "quote": "La lengua y el trage de los vaqueiros es en todo igual al de los aldeanos",
+   "note": "Miñano resume aquí la carta de Jovellanos sobre los vaqueros, escrita hacia 1782.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "mbr",
+   "page": "p. 160",
+   "value": "Los aldeanos les atribuyen un origen infecto. El diccionario dice que no hay fundamento averiguado",
+   "date": "..1826",
+   "speaker": "scholar",
+   "quote": "les ha atribuido un orígen infecto",
+   "modality": "alleged",
+   "note": "Miñano resume aquí la carta de Jovellanos sobre los vaqueros, escrita hacia 1782.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "mbr",
+   "page": "p. 160",
+   "value": "Hay brañas en Pravia, Salas, Miranda, el coto de Lavio, Tineo, Valdés y Navia",
+   "date": "..1826",
+   "speaker": "scholar",
+   "note": "Miñano resume aquí la carta de Jovellanos sobre los vaqueros, escrita hacia 1782. El libro imprime «Lario» por Lavio.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "mbr",
+   "page": "p. 161",
+   "value": "Los de dos brañas de Pravia se hicieron labradores y dejaron de llamarse vaqueiros",
+   "date": "..1826",
+   "speaker": "scholar",
+   "quote": "perdiendo el nombre de Brañas y Baqueiros",
+   "note": "Miñano resume aquí la carta de Jovellanos sobre los vaqueros, escrita hacia 1782. Las brañas son Ordereies (la letra no es segura) y Corollos.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "mbr",
+   "page": "p. 161",
+   "value": "Los de La Foceya, Saliencia, Torrestío y Cogollo no son despreciados: tratan con sus vecinos y tienen los mismos cargos y derechos",
+   "date": "..1826",
+   "speaker": "scholar",
+   "note": "Miñano resume aquí la carta de Jovellanos sobre los vaqueros, escrita hacia 1782.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "mbr",
+   "page": "p. 160",
+   "object": "E-182b3c003ad2",
+   "value": "affected",
+   "speaker": "scholar",
+   "quote": "una baranda ó ponton de madera, que la atraviesa de un lado ú otro",
+   "note": "Miñano resume aquí la carta de Jovellanos sobre los vaqueros, escrita hacia 1782."
+  },
+  {
+   "subject": "abl",
+   "predicate": "size",
+   "source": "mabl",
+   "page": "p. 11",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "4 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "17 person",
+     "origin": "stated"
+    }
+   ],
+   "value": "4 vecinos y 17 habitantes",
+   "date": "1826",
+   "speaker": "scholar",
+   "note": "Es la cifra que da el libro de 1826. No dice de qué año es la cuenta."
+  },
+  {
+   "subject": "abl",
+   "predicate": "group",
+   "source": "mabl",
+   "page": "p. 11",
+   "value": "COM.VAQUEIRO",
+   "term": "Braña",
+   "stance": "affirms",
+   "date": "1826",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 80,
+   "grounds": [
+    "residence"
+   ],
+   "arguments": [
+    "+ El mismo diccionario dice que braña es el nombre de los pueblos donde viven los vaqueiros de alzada",
+    "+ Está en Valdés, uno de los concejos que el diccionario nombra",
+    "- La entrada no usa la palabra vaqueiro"
+   ]
+  },
+  {
+   "subject": "abl",
+   "predicate": "part_of",
+   "source": "mabl",
+   "page": "p. 11",
+   "object": "C-e87c5d84acdd",
+   "date": "1826",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 80,
+   "arguments": [
+    "+ El mismo diccionario dice que braña es el nombre de los pueblos donde viven los vaqueiros de alzada",
+    "+ Está en Valdés, uno de los concejos que el diccionario nombra",
+    "- La entrada no usa la palabra vaqueiro"
+   ]
+  },
+  {
+   "subject": "arg",
+   "predicate": "size",
+   "source": "marg",
+   "page": "p. 272",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "8 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "35 person",
+     "origin": "stated"
+    }
+   ],
+   "value": "8 vecinos y 35 habitantes",
+   "date": "1826",
+   "speaker": "scholar",
+   "note": "Es la cifra que da el libro de 1826. No dice de qué año es la cuenta."
+  },
+  {
+   "subject": "arg",
+   "predicate": "group",
+   "source": "marg",
+   "page": "p. 272",
+   "value": "COM.VAQUEIRO",
+   "term": "Braña",
+   "stance": "affirms",
+   "date": "1826",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 80,
+   "grounds": [
+    "residence"
+   ],
+   "arguments": [
+    "+ El mismo diccionario dice que braña es el nombre de los pueblos donde viven los vaqueiros de alzada",
+    "+ Está en Valdés, uno de los concejos que el diccionario nombra",
+    "- La entrada no usa la palabra vaqueiro"
+   ]
+  },
+  {
+   "subject": "arg",
+   "predicate": "part_of",
+   "source": "marg",
+   "page": "p. 272",
+   "object": "C-e87c5d84acdd",
+   "date": "1826",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 80,
+   "arguments": [
+    "+ El mismo diccionario dice que braña es el nombre de los pueblos donde viven los vaqueiros de alzada",
+    "+ Está en Valdés, uno de los concejos que el diccionario nombra",
+    "- La entrada no usa la palabra vaqueiro"
+   ]
+  },
+  {
+   "subject": "bom",
+   "predicate": "size",
+   "source": "mbom",
+   "page": "p. 150",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "8 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "35 person",
+     "origin": "stated"
+    }
+   ],
+   "value": "8 vecinos y 35 habitantes",
+   "date": "1826",
+   "speaker": "scholar",
+   "note": "Es la cifra que da el libro de 1826. No dice de qué año es la cuenta."
+  },
+  {
+   "subject": "bom",
+   "predicate": "group",
+   "source": "mbom",
+   "page": "p. 150",
+   "value": "COM.VAQUEIRO",
+   "term": "Braña",
+   "stance": "affirms",
+   "date": "1826",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 80,
+   "grounds": [
+    "residence"
+   ],
+   "arguments": [
+    "+ El mismo diccionario dice que braña es el nombre de los pueblos donde viven los vaqueiros de alzada",
+    "+ Está en Valdés, uno de los concejos que el diccionario nombra",
+    "- La entrada no usa la palabra vaqueiro"
+   ]
+  },
+  {
+   "subject": "bom",
+   "predicate": "part_of",
+   "source": "mbom",
+   "page": "p. 150",
+   "object": "C-e87c5d84acdd",
+   "date": "1826",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 80,
+   "arguments": [
+    "+ El mismo diccionario dice que braña es el nombre de los pueblos donde viven los vaqueiros de alzada",
+    "+ Está en Valdés, uno de los concejos que el diccionario nombra",
+    "- La entrada no usa la palabra vaqueiro"
+   ]
+  },
+  {
+   "subject": "bou",
+   "predicate": "size",
+   "source": "mbou",
+   "page": "p. 151",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "4 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "17 person",
+     "origin": "stated"
+    }
+   ],
+   "value": "4 vecinos y 17 habitantes",
+   "date": "1826",
+   "speaker": "scholar",
+   "note": "Es la cifra que da el libro de 1826. No dice de qué año es la cuenta."
+  },
+  {
+   "subject": "bou",
+   "predicate": "group",
+   "source": "mbou",
+   "page": "p. 151",
+   "value": "COM.VAQUEIRO",
+   "term": "Braña",
+   "stance": "affirms",
+   "date": "1826",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 80,
+   "grounds": [
+    "residence"
+   ],
+   "arguments": [
+    "+ El mismo diccionario dice que braña es el nombre de los pueblos donde viven los vaqueiros de alzada",
+    "+ Está en Valdés, uno de los concejos que el diccionario nombra",
+    "- La entrada no usa la palabra vaqueiro"
+   ]
+  },
+  {
+   "subject": "bou",
+   "predicate": "part_of",
+   "source": "mbou",
+   "page": "p. 151",
+   "object": "C-e87c5d84acdd",
+   "date": "1826",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 80,
+   "arguments": [
+    "+ El mismo diccionario dice que braña es el nombre de los pueblos donde viven los vaqueiros de alzada",
+    "+ Está en Valdés, uno de los concejos que el diccionario nombra",
+    "- La entrada no usa la palabra vaqueiro"
+   ]
+  },
+  {
+   "subject": "cab",
+   "predicate": "size",
+   "source": "mcab",
+   "page": "p. 223",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "10 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "43 person",
+     "origin": "stated"
+    }
+   ],
+   "value": "10 vecinos y 43 habitantes",
+   "date": "1826",
+   "speaker": "scholar",
+   "note": "Es la cifra que da el libro de 1826. No dice de qué año es la cuenta."
+  },
+  {
+   "subject": "cab",
+   "predicate": "group",
+   "source": "mcab",
+   "page": "p. 223",
+   "value": "COM.VAQUEIRO",
+   "term": "Braña",
+   "stance": "affirms",
+   "date": "1826",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 80,
+   "grounds": [
+    "residence"
+   ],
+   "arguments": [
+    "+ El mismo diccionario dice que braña es el nombre de los pueblos donde viven los vaqueiros de alzada",
+    "+ Está en Valdés, uno de los concejos que el diccionario nombra",
+    "- La entrada no usa la palabra vaqueiro"
+   ]
+  },
+  {
+   "subject": "cab",
+   "predicate": "part_of",
+   "source": "mcab",
+   "page": "p. 223",
+   "object": "C-e87c5d84acdd",
+   "date": "1826",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 80,
+   "arguments": [
+    "+ El mismo diccionario dice que braña es el nombre de los pueblos donde viven los vaqueiros de alzada",
+    "+ Está en Valdés, uno de los concejos que el diccionario nombra",
+    "- La entrada no usa la palabra vaqueiro"
+   ]
+  },
+  {
+   "subject": "cad",
+   "predicate": "size",
+   "source": "mcad",
+   "page": "p. 255",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "4 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "19 person",
+     "origin": "stated"
+    }
+   ],
+   "value": "4 vecinos y 19 habitantes",
+   "date": "1826",
+   "speaker": "scholar",
+   "note": "Es la cifra que da el libro de 1826. No dice de qué año es la cuenta."
+  },
+  {
+   "subject": "cad",
+   "predicate": "group",
+   "source": "mcad",
+   "page": "p. 255",
+   "value": "COM.VAQUEIRO",
+   "term": "Braña",
+   "stance": "affirms",
+   "date": "1826",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 80,
+   "grounds": [
+    "residence"
+   ],
+   "arguments": [
+    "+ El mismo diccionario dice que braña es el nombre de los pueblos donde viven los vaqueiros de alzada",
+    "+ Está en Valdés, uno de los concejos que el diccionario nombra",
+    "- La entrada no usa la palabra vaqueiro"
+   ]
+  },
+  {
+   "subject": "cad",
+   "predicate": "part_of",
+   "source": "mcad",
+   "page": "p. 255",
+   "object": "C-e87c5d84acdd",
+   "date": "1826",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 80,
+   "arguments": [
+    "+ El mismo diccionario dice que braña es el nombre de los pueblos donde viven los vaqueiros de alzada",
+    "+ Está en Valdés, uno de los concejos que el diccionario nombra",
+    "- La entrada no usa la palabra vaqueiro"
+   ]
+  },
+  {
+   "subject": "can",
+   "predicate": "size",
+   "source": "mcan",
+   "page": "p. 332",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "6 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "28 person",
+     "origin": "stated"
+    }
+   ],
+   "value": "6 vecinos y 28 habitantes",
+   "date": "1826",
+   "speaker": "scholar",
+   "note": "Es la cifra que da el libro de 1826. No dice de qué año es la cuenta."
+  },
+  {
+   "subject": "can",
+   "predicate": "group",
+   "source": "mcan",
+   "page": "p. 332",
+   "value": "COM.VAQUEIRO",
+   "term": "Braña",
+   "stance": "affirms",
+   "date": "1826",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 80,
+   "grounds": [
+    "residence"
+   ],
+   "arguments": [
+    "+ El mismo diccionario dice que braña es el nombre de los pueblos donde viven los vaqueiros de alzada",
+    "+ Está en Valdés, uno de los concejos que el diccionario nombra",
+    "- La entrada no usa la palabra vaqueiro"
+   ]
+  },
+  {
+   "subject": "can",
+   "predicate": "part_of",
+   "source": "mcan",
+   "page": "p. 332",
+   "object": "C-e87c5d84acdd",
+   "date": "1826",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 80,
+   "arguments": [
+    "+ El mismo diccionario dice que braña es el nombre de los pueblos donde viven los vaqueiros de alzada",
+    "+ Está en Valdés, uno de los concejos que el diccionario nombra",
+    "- La entrada no usa la palabra vaqueiro"
+   ]
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "mic",
+   "page": "p. 41",
+   "value": "COM.VAQUEIRO",
+   "term": "Vaquéros de alzada",
+   "stance": "affirms",
+   "date": "1847",
+   "speaker": "scholar",
+   "note": "Michel dice que toma lo que cuenta de la Apología de Miguel de Lardizábal (1786)."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "mic",
+   "page": "p. 42",
+   "value": "REL.MORISCO",
+   "term": "Morisques",
+   "stance": "doubts",
+   "date": "1847",
+   "speaker": "scholar",
+   "grounds": [
+    "descent"
+   ],
+   "note": "Dice que unos los hacen descender de los moriscos y otros de esclavos romanos huidos. Cree que esas ideas tienen poco fundamento y que son del mismo origen que los demás asturianos."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "mic",
+   "page": "p. 43",
+   "value": "Todos eran plebeyos menos una familia, que tenía una ejecutoria de nobleza de Valladolid y llevaba más de medio siglo unida a otras",
+   "date": "..1786",
+   "speaker": "scholar",
+   "note": "Michel lo toma de Lardizábal (1786). No da el nombre de la familia.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "mic",
+   "page": "p. 43",
+   "value": "Cuando un vaquero se casaba con alguien de fuera había escándalo, y la familia del aldeano lo rechazaba",
+   "date": "..1786",
+   "speaker": "scholar",
+   "note": "Michel lo toma de Lardizábal (1786).",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "mic",
+   "page": "p. 43",
+   "object": "E-182b3c003ad2",
+   "value": "affected",
+   "speaker": "scholar",
+   "quote": "un liteau de bois",
+   "note": "Habla de un listón de madera fijado en las losas del suelo. Los vaqueros quedaban en la parte de abajo. Una nota dice que no pasaba en todas las iglesias. Michel lo toma de Lardizábal (1786)."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "mic",
+   "page": "p. 42, nota",
+   "value": "Un asturiano dice en 1845 que no se encuentran documentos sobre ellos, solo tradiciones",
+   "date": "..1845-03-01",
+   "speaker": "witness",
+   "quote": "no se encuentran documentos sino tradiciones",
+   "speaker_id": "lla",
+   "note": "Lo cuenta Miguel Salvá en una carta a Francisque Michel.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "mic",
+   "page": "p. 42, nota",
+   "value": "Un asturiano dice en 1845 que, aunque la gente los desprecia, siempre han tenido los mismos derechos civiles que los demás",
+   "date": "..1845-03-01",
+   "speaker": "witness",
+   "quote": "siempre han disfrutado de los mismos derechos civiles que los demas ciudadanos",
+   "speaker_id": "lla",
+   "note": "No concuerda con las sentencias de 1527 y 1530, que dicen que los vaqueros no eran vecinos de Valdés.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "lla",
+   "predicate": "native_of",
+   "source": "mic",
+   "page": "p. 42, nota",
+   "value": "Oviedo (Asturias)",
+   "note": "El libro lo llama asturiano natural de Oviedo."
+  },
+  {
+   "subject": "sal",
+   "predicate": "other",
+   "source": "mic",
+   "page": "p. 42, nota",
+   "value": "Escribió a Francisque Michel sobre los vaqueros de alzada",
+   "date": "1845-03-01"
+  },
+  {
+   "subject": "P-0f77619d8b4e",
+   "predicate": "other",
+   "source": "pet",
+   "page": "pp. 324-326",
+   "value": "En la copia impresa en París en 1847 su nombre es «Juan de Andina». En la de 1859 es «Juan de Audiana»",
+   "date": "1847",
+   "speaker": "scholar",
+   "note": "Las dos copias vienen del mismo pleito. No se ha visto el documento de 1527."
+  },
+  {
+   "subject": "P-8f6b57297f60",
+   "predicate": "other",
+   "source": "pet",
+   "page": "pp. 324-326",
+   "value": "También aparece como apelante en la copia impresa en París en 1847",
+   "date": "1847",
+   "speaker": "scholar",
+   "quote": "Juan Nuebo é Fernando García Carreño"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "for",
+   "page": "p. 630",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1855",
+   "speaker": "scholar",
+   "note": "Ford cita el escrito de Jovellanos."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "for",
+   "page": "p. 630",
+   "value": "REL.MORISCO",
+   "term": "descendants of Moors",
+   "stance": "reports",
+   "date": "1855",
+   "speaker": "scholar",
+   "modality": "alleged",
+   "grounds": [
+    "descent"
+   ],
+   "quote": "probably descendants of Moors",
+   "note": "Ford lo da como probable y no dice en qué se apoya."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "for",
+   "page": "p. 630",
+   "value": "COM.GITANO",
+   "term": "like gipsies",
+   "stance": "compares",
+   "date": "1855",
+   "speaker": "scholar",
+   "grounds": [
+    "way_of_life"
+   ],
+   "quote": "remove in caravans like gipsies",
+   "note": "Compara su modo de viajar. No dice que sean gitanos."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "for",
+   "page": "p. 630",
+   "value": "Un viajero inglés dice que llamar vaquero a alguien es un insulto muy grave",
+   "date": "1855",
+   "speaker": "scholar",
+   "quote": "the term vaquero is one of deadly affront"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "for",
+   "page": "p. 630",
+   "object": "E-182b3c003ad2",
+   "value": "affected",
+   "speaker": "scholar",
+   "quote": "a bar divides the flock from their fellow-shepherds and villagers",
+   "note": "Ford añade que los vaqueros maldicen a los aldeanos mientras rezan. No dice que lo viera."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "rad",
+   "page": "p. 260",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1860",
+   "speaker": "scholar",
+   "quote": "raza odiada que vive en lo mas alto de los montes"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "rad",
+   "page": "p. 260",
+   "value": "La gente decía que venían de los pocos cristianos que acompañaron al traidor don Oppas, y por eso los tenía por una raza maldita",
+   "date": "..1860",
+   "speaker": "rumour",
+   "quote": "los vaqueiros pertenecen á una raza infame y maldita",
+   "modality": "alleged",
+   "note": "Es una leyenda. Don Oppas es un obispo de los relatos sobre la conquista árabe del siglo VIII.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "rad",
+   "page": "p. 260",
+   "value": "En 1860 dicen que ningún buen asturiano hace amistad con ellos ni roza su ropa, salvo para socorrerlos",
+   "date": "1860",
+   "speaker": "scholar",
+   "quote": "sin que ningun buen asturiano trabe amistad con sus individuos, ni aun roce con ellos sus vestidos, á no ser para socorrerles",
+   "note": "Está en el libro del viaje de la reina Isabel II por Asturias en 1858. El autor no dice quién se lo contó."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "roc",
+   "page": "p. 120",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1876",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "roc",
+   "page": "p. 121",
+   "value": "COM.AGOTE",
+   "term": "Agotes de Navarre",
+   "stance": "compares",
+   "date": "1876",
+   "speaker": "scholar",
+   "grounds": [
+    "conduct"
+   ],
+   "note": "Compara el trato que recibían con el de los agotes de Navarra y los cagots de Bearne."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "roc",
+   "page": "p. 121",
+   "object": "E-182b3c003ad2",
+   "value": "affected",
+   "speaker": "scholar",
+   "quote": "séparés par une balustrade",
+   "note": "Añade que los enterraban en un rincón aparte del cementerio."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "roc",
+   "page": "p. 123",
+   "value": "En 1876 un autor francés dice que ya son iguales ante la ley y que pagan impuestos y sirven en el ejército como los demás. El desprecio seguía, pero más suave",
+   "date": "1876",
+   "speaker": "scholar",
+   "quote": "le dédain frivole a pris la place de l’ostracisme cruel"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "roc",
+   "page": "p. 123",
+   "value": "En 1876 dicen que muchos habían dejado las brañas para ser labradores en el llano, y que sus familias se mezclaban cada vez más con las otras",
+   "date": "1876",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "cam",
+   "page": "p. 253",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros de alzada",
+   "stance": "affirms",
+   "date": "1886",
+   "speaker": "scholar",
+   "quote": "los antiguos y poco estudiados vaqueros de alzada que viven en las brañas de Pravia, Salas, Miranda, Tineo, Valdés, Navia, Teverga, etc."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "language",
+   "source": "cam",
+   "page": "p. 253",
+   "value": "Su manera de pronunciar la ch es difícil de distinguir para quien no tiene el oído acostumbrado",
+   "date": "..1886",
+   "speaker": "witness",
+   "quote": "únicamente un oído muy ejercitado puede percibir sus diferentes inflexiones",
+   "speaker_id": "flo",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "flo",
+   "predicate": "other",
+   "source": "cam",
+   "page": "p. 253",
+   "value": "Escribió sobre la pronunciación de los vaqueros de alzada",
+   "date": "..1886",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "bel",
+   "page": "p. 353",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros ó arrieros trashumantes",
+   "stance": "affirms",
+   "date": "1895",
+   "speaker": "scholar",
+   "quote": "hubo antes vaqueiros ó arrieros trashumantes desde Siero"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "bel",
+   "page": "p. 353",
+   "value": "En tiempos pasados hubo vaqueiros en Siero, en el centro de Asturias. Cada año subían a Torrestío, en León",
+   "date": "..1895",
+   "speaker": "scholar",
+   "quote": "gentes que se alzan periódicamente hacia Torrestío de Majua, en Murias de Paredes (León)",
+   "note": "Nombra Pañeda Vieja de San Martín de Anes, Ordoño de Bobes y Las Ambelgas.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "gad",
+   "page": "p. 266",
+   "value": "COM.VAQUEIRO",
+   "term": "Vaqueros",
+   "stance": "affirms",
+   "date": "1897",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "gad",
+   "page": "p. 269",
+   "value": "Un viajero vio a unos pocos en una o dos brañas. Dice que eran bajos, de pelo castaño, tímidos y muy sucios",
+   "date": "..1897",
+   "speaker": "witness",
+   "quote": "The few Vaqueros we came across on one or two brañas were rather short, with brown hair",
+   "speaker_id": "gdw",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "gad",
+   "page": "p. 266",
+   "value": "Un viajero dice que se llaman a sí mismos «Brañas», y que el nombre de vaquero les parece un gran insulto",
+   "date": "..1897",
+   "speaker": "witness",
+   "speaker_id": "gdw",
+   "note": "El resto de su capítulo resume a Jovellanos. No está claro si esto se lo oyó a ellos.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "gad",
+   "page": "pp. 266-269",
+   "object": "E-182b3c003ad2",
+   "value": "affected",
+   "speaker": "scholar",
+   "quote": "in some churches there is a wooden partition"
+  },
+  {
+   "subject": "gdw",
+   "predicate": "other",
+   "source": "gad",
+   "page": "p. 269",
+   "value": "Vio a unos vaqueros en una o dos brañas de Asturias",
+   "date": "..1897",
+   "speaker": "self",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "ara",
+   "page": "p. 77",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1899",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "size",
+   "source": "ara",
+   "page": "p. 77",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "3500 household",
+     "origin": "stated"
+    }
+   ],
+   "value": "Unos 3.500 vecinos en 1899, repartidos entre Navia, Luarca, Villayón, Tineo, Salas, Belmonte y Cudillero",
+   "date": "1899",
+   "speaker": "scholar",
+   "quote": "apenas sube hoy á 3.500 vecinos"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "ara",
+   "page": "p. 69",
+   "value": "En 1899 dicen que su mala fama no viene de ninguna ley: la hace la gente, sin decir por qué",
+   "date": "1899",
+   "speaker": "scholar",
+   "quote": "es una condición de descrédito, de menosprecio, de inquina"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "ara",
+   "page": "p. 70",
+   "object": "E-182b3c003ad2",
+   "value": "affected",
+   "speaker": "scholar",
+   "quote": "no consiente que ocupen el mismo lugar en la iglesia, que lleven la imagen de la Virgen en las procesiones, que se entierren con la misma solemnidad",
+   "note": "En 1899 lo escribe en presente."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "ara",
+   "page": "pp. 70-78",
+   "value": "En 1899 un autor cree que descienden de los cristianos que el rey Alfonso I trajo por la fuerza a Asturias en el siglo VIII",
+   "date": "1899",
+   "speaker": "scholar",
+   "modality": "alleged",
+   "note": "Es una hipótesis suya. También resume otras dos: que venían de los celtas y que venían de los vacceos."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "qui",
+   "page": "p. 55",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros de alzada",
+   "stance": "affirms",
+   "date": "1906",
+   "speaker": "scholar",
+   "note": "Los pone en una lista de grupos étnicos apartados, junto con los agotes, los hurdanos y los alosneros."
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Memoria dirigida a don Jacinto Márquez sobre los vaqueiros de alzada y otros puntos, 26 de mayo de 1721. En el manuscrito de Fuertes de Sierra «Gobierno secular de Oviedo»",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Oviedo (Asturias)",
+   "seen_in": "M. Somoza, Registro asturiano (1926), n.º 433"
+  },
+  {
+   "what": "Juan Pérez Villamil, Antigüedad de los Vaqueros de Asturias, manuscrito, Real Academia de la Historia (siglo XVIII)",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Asturias",
+   "seen_in": "C. M. Vigil, Asturias monumental, lista de obras"
+  },
+  {
+   "what": "Museo Histórico Español, 1849, pp. 165-171 y 186-188: Sobre los Vaqueiros de Astúrias, quizá de José Caveda",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Asturias",
+   "seen_in": "M. Somoza, Registro asturiano (1926), n.º 956"
+  },
+  {
+   "what": "Composiciones en dialecto vaqueiro, Cangas de Tineo, 1883 y 1888, folleto de 24 páginas",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Cangas del Narcea (Asturias)",
+   "seen_in": "M. Somoza, Registro asturiano (1926), n.º 689"
+  },
+  {
+   "what": "Concha Espina, Vaqueiros de Alzada, libro anunciado hacia 1923",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Asturias",
+   "seen_in": "M. Somoza, Registro asturiano (1926), suplemento"
+  },
+  {
+   "what": "Alejandrino Menéndez de Luarca, El concejo de Jauja, novela con noticias de los vaqueiros",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Asturias",
+   "seen_in": "Bellmunt y Canella, Asturias, t. I (1895), necrología del autor"
+  }
+ ],
+ "readings": [
+  {
+   "source": "mbr",
+   "images_read": "the whole article, pp. 159 to 161",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "mic",
+   "images_read": "pp. 36-43",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "pet",
+   "images_read": "pp. 325-326 on the image, p. 324 in the OCR text",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "for",
+   "images_read": "pp. 629-630",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rad",
+   "images_read": "p. 260",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "roc",
+   "images_read": "pp. 121-123 on the image, p. 120 in the OCR text",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "cam",
+   "images_read": "p. 253",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "bel",
+   "images_read": "p. 353",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "gad",
+   "images_read": "pp. 266-269",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "ara",
+   "images_read": "pp. 69 and 77 on the image, pp. 66-86 in the OCR text",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "qui",
+   "images_read": "pp. 55-56",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "mabl",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "marg",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "mbom",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "mbou",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "mcab",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "mcad",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "mcan",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}
