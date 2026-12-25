@@ -16,9 +16,9 @@ The copy:
 «Hoc est traslatum fideliter sumptum in villa Montisalbi die veneris intitulata XXVIª die mensis novembris» · «venerabilibus Jacobo Texoneres et Thoma Blanch, consulibus anno currenti predicte ville Montisalbi» · «domicelli vicarii ville et vicarie Montisalbi»
 
 The act of Jaca:
-«ante la presencia del muyt honrado et inclito Thomas, comte de Egipto menor» · «Johan de la Sala, mercadero et ciudadano de la dita ciudat de Jacca» · «por el mundo en pelegrinacion por la fe cristiana» · «li haviesse dado licencia hir et passar por sus regnos et tierras con toda su companya et familia francament» · «mediant sagrament por el corporalment feyto sobre la cruz et santos evangelios» · «cinquo cavallyos valientes de cadauno de vint florines asusso» · «cinquo robas de vestir que y eran de seda» · «quatro taças d·argent pessantes cadauna sendos marcos poco mas o menos» · «Testimonios fueron presentes a las sobreditas cosas Belenguer de Padules et Pero Miguel Capalbo»
+«ante la presencia del muyt honrado et inclito Thomas, comte de Egipto menor» · «Johan de la Sala, mercadero et ciudadano de la dita ciudat de Jacca» · «por el mundo en pelegrinacion por la fe cristiana» · «li haviesse dado licencia hir et passar por sus regnos et tierras con toda su companya et familia francament» · «aquella haviesse feyto fer hun transunto en la villa de Montalban en pergamino scripto» · «mediant sagrament por el corporalment feyto sobre la cruz et santos evangelios» · «cinquo cavallyos valientes de cadauno de vint florines asusso» · «cinquo robas de vestir que y eran de seda» · «quatro taças d·argent pessantes cadauna sendos marcos poco mas o menos» · «Testimonios fueron presentes a las sobreditas cosas Belenguer de Padules et Pero Miguel Capalbo»
 
-**Where was the copy made?** The Latin says «villa Montisalbi». The act of Jaca says Montalbán, and so does Navarro Espinach. A vicar with a vicariate, consuls, and the names Mallol, Texoneres and Blanch belong to Montblanc in Catalonia, as Giménez (1997) and Martínez say. Our estimate: Montblanc 70. The page should be seen.
+**Where was the copy made?** The Latin says «villa Montisalbi». The act of Jaca says Montalbán, and so does Navarro Espinach. A vicar with a vicariate, consuls, and the names Mallol, Texoneres and Blanch belong to Montblanc in Catalonia, as Martínez says. Giménez (1997) puts there the date of the renewed privilege, and quotes Montalban from Jaca. Our estimate: Montblanc 70. The page should be seen.
 
 **Identity.** The Tomás of 1425, 1434 and May 1435 is one man: he shows as his own the letter of 1425 (95). Olite is twenty-six days earlier, on the same road.
 
@@ -63,14 +63,14 @@ B. Leblon, El gran fichero de los gitanos de España, has a card for each of thr
 
 ## 7. Money to go away, and an expulsion
 
-- **Mirambel** (Navarro Espinach 2022, from his edition of the accounts, 2008, not seen): 2 July 1480 and 14 October 1491. Gonzalo Torres was sent to La Mata; a gold florin of 16 sueldos to eat and drink; 1 sueldo 6 dineros to Juan Camarillas for taking a bohemian woman to Cantavieja; 3 sueldos for the ransom of captives from Hungary. In 1491, 10 sueldos.
+- **Mirambel** (Navarro Espinach 2022, from his edition of the accounts, 2008, not seen): 2 July 1480 and 14 October 1491. Gonzalo Torres was sent to La Mata; a gold florin of 16 sueldos to eat and drink; 1 sueldo 6 dineros to Juan Camarillas for taking a bohemian woman to Cantavieja; 3 sueldos for the ransom of captives from Hungary. In 1491, 10 sueldos. The title of that edition ends in 1489, so the second reference needs a look.
 - **Vitoria**: alms in 1464 (García Fernández 2012, pp. 102-103); payments so that they would not come in, in 1484, 1488, 1490, 1491, 1494, 1495, 1498 and 1499 (Martín Sánchez 2018, after Bazán 1995, p. 180). Entered as one event with several dates, because no year has a name or a sum.
 - **Vila-real**: four payments between 1495 and 1501 (Navarro Espinach 2022, after Doñate 1964).
 - **Castelló de la Plana**, 2 September 1484: the council orders them out (Melendreras, after Revest). Whether the act names the counts Martín, Luis and Felipe is disputed.
 
 ## 8. Huesca, 30 July 1501
 
-J. Giménez Giménez, *Argensola* 111 (1997), pp. 93-94. He gives AHPHuesca, protocolo 336, ff. 140r-143r. He looked for a trial in the five surviving files of 1501 and did not find one. Reading 60. Bellute, widow of count Andrés, had accused four people, her son among them, of giving him poisonous herbs. They denied it and she withdrew. The charge is entered as a charge. The withdrawal proves neither poison nor its absence. The study does not say that Juan de León or Bartolomé Mirle were gitanos, so no group is given to them.
+J. Giménez Giménez, Historia de los gitanos de Huesca y su comarca, *Argensola* 111 (1997), pp. 93-94. He gives AHPHuesca, protocolo 336, ff. 140r-143r. He looked for a trial in the five surviving files of 1501 and did not find one. Reading 60. Bellute, widow of count Andrés, had accused four people, her son among them, of giving him herbs, «malas y mortiferas hierbas» as he prints it. They denied it, she withdrew and they forgave her. The charge is entered as a charge. The withdrawal proves neither poison nor its absence. After Juan de León the machine text of the study reads "momia no", perhaps a bad reading of bomiano. No group is given to him or to Mirle until the page is seen. The peace of a hundred and one years also rests on machine text ("101 axis"), and the study once calls the count Andrés Mixe.
 
 ## 9. The third voyage of Columbus, 1498
 

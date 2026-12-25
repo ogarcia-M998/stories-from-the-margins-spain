@@ -74,29 +74,29 @@ ACA, Cancillería, reg. 3803. https://pares.cultura.gob.es/ParesBusquedas20/cata
 
 August, ff. 65v-71r, imgs 147-158:
 
-### 4a. Bonafé against Costa, 11 August 1488 (img 147-149, ff. 65v-66v)
+### 6a. Bonafé against Costa, 11 August 1488 (img 147-149, ff. 65v-66v)
 - «Joannis de bonafe militis regni Grecie maioral nonnullor(um) grecor(um) mag(ist)ri Georgii et Colalonga mag(ist)ri angeli et Georgii lo grech atq(ue) alior(um) de eor(um) comitiua»: driven out by the enemies of the Christian religion, begging among Christians «quousq(ue) patriam aliquam In qua vitam suam comode pertransire[?] valeant attigerint» (until they reach some land where they can live). Costa: «quidam Joannes de costa maioralis nonnullor(um) alior(um) grecor(um)».
 - Costa wants «vnu(m) ducatum aureum» a year from each hearth («pro quolibet foco») and that they travel with him and serve him. They answer that they are not his subjects, and that it is their custom freely to choose a captain and freely to dismiss him («assuetum inter ip(s)os quem volunt pro libito in Capitaneu(m) eligere et deinde quociescumq(ue) voluerint pro libito reuocare»). It is their own voice on how they choose a leader.
 - Order: Costa's letters revoked, Bonafé's kept; penalty two thousand gold florins; civil suits inside the company go to Bonafé, not the criminal ones. Dated Barcelona «die vndecimo Augusti» 1488.
 - **Two ways to cut the names:** «mag(ist)ri Georgii et Colalonga mag(ist)ri angeli et Georgii lo grech» can be cut in two ways: (a) master Jorge · Colalonga · master Ángel · Jorge lo Grech (four men, as the database has it), or (b) «mag(ist)ri Georgii et Colalonga» two men and «mag(ist)ri angeli et Georgii» likewise. The title "maestre" is sure for Jorge and Ángel, not for the other two. The four persons of the database can stand.
 
-### 4b. Jorge de Grecia, 12 August 1488 (img 149-150, ff. 66v-67r)
+### 6b. Jorge de Grecia, 12 August 1488 (img 149-150, ff. 66v-67r)
 - Heading «l(ite)ra passus p(ro) Nobili Georgio de grecia». **He is called «Nobilis»** (also «Nobilis et dilect(us) dicti d(omi)ni Regis et noster Georgius de grecia»).
 - **The number is thirty:** «qui num(er)o sunt [word struck out] Triginta Int(er) mares et feminas tam equester q(uam) pedester ambulantes». Reading 85 («Teignta», written after a struck word).
 - Goods: horses, arms, baggage, clothes, gold, silver, jewels («equis armis bagiis raupis auro argento et Jocalibus»). Free of passage, port and gabelle dues.
 - «nec ip(su)m ac eius comitiuam p(er) Johanne(m) de [bonafe aut: struck out] costa aut alios grecos aut egipcianos vel alios quospia(m) vexari aut maletractari sinatis». **The clerk first wrote Bonafé's name as a possible molester and struck it out.** Note added: do not let the ducat per hearth be asked by Costa, his letters being revoked.
 - Dated Barcelona, the 12th of the same month, 1488. Signed «El Infante».
 
-### 4c. Alfonso Carrillo, 12 August 1488 (img 150-151, f. 67r-v)
+### 6c. Alfonso Carrillo, 12 August 1488 (img 150-151, f. 67r-v)
 - Heading «l(ite)ra passus p(ro) Alfonso carrillo de nacione grecor(um)»; text «Alfonsus carrillo de Imperio grecor(um)». Twenty persons: «qui num(er)o sunt viginti Int(er) mares et feminas tam equester q(uam) pedester ambulantes»: number confirmed.
 - «p(er) Nobilem Joannem de costa qui se asserit comite(m) ac Capitaneum nonnullor(um) grecor(um) p(er) Joanne(m) de bonafe aut alios grecos aut egipcianos vel alios quospiam vexari aut maletractari sinatis». Here BOTH Costa and Bonafé are named as people who must not trouble him: Carrillo was in neither band. The ducat a year was, says the infante, levied without the Greeks' consent, by force and violence.
 - Costa calls himself count; the scribe says «se asserit».
 
-### 4d. Juan de Grecia, 25 August 1488 (img 155-156, ff. 69v-70r)
+### 6d. Juan de Grecia, 25 August 1488 (img 155-156, ff. 69v-70r)
 - Heading «pro Johanne de grecia»; «p(ro) parte Johannis de grecia militis»: **he is called «miles» (knight)**. Driven from their own country by the infidels; with women, clothes, horses and other goods. No number. Penalty a thousand gold florins. Not to be vexed «p(er) nobilem Johannem de costa de Imperio grecorum aut alios grecos»; civil suits in his company to be decided by Juan himself, except criminal ones: so he is the head of a band of his own.
 - Margin (partly lost in the binding): «[...] pauperes [...] eor(um) patria [...]ulsi»: free of charge as poor people driven from their land.
 
-### 4e. Juan and Jorge de Grecia, 25 August 1488 (img 157-158, ff. 70v-71r)
+### 6e. Juan and Jorge de Grecia, 25 August 1488 (img 157-158, ff. 70v-71r)
 - Heading «Joannis georgii q(ue) de grecia». Men, women and children («tam viror(um) q(uam) mulier(um) et nator(um) eciam suor(um)»), on horse and on foot, with horses, arms, baggage, clothes, gold, silver, jewels. Penalty two thousand florins. Dated «die vicesimo quinto mensis Augusti». «p(er) nobilem Joanne(m) de costa qui se asserit comite(m) ac capitaneu(m) nonnullor(um) Grecor(um) p(er) Joannem de Bonafe aut alios grecos aut egipcianos vel alios quospiam vexari aut maletractari sinatis». Margin «[...] ut supra» (free, as above).
 
 ## 7. Fernando II protects Andrés Caranza, Barcelona, 22 October 1493
@@ -106,6 +106,8 @@ ACA, Cancillería, reg. 3552, from the foot of a leaf that seems to be 93 to its
 F. r (p. 196): «Ferdinandus etc. Illustribus Egregiis Spectabilibus magnificis nobilibus et dilectis n(ost)ris quibuscu(m)q(ue) locu(m)tenentibus g(e)n(er)alibus viceregibus gere(n)tibusque vices gubernatoris g(e)n(er)alis Necno(n) ducibus Marchionibus Comitibus vicecomitibus baronibus gentiu(m)que armor(um) Capitaneis armigeriis etia(m) et peditibus In n(ost)ro seruicio militantibus Capitaneis etia(m) et patronis quaru(m)uis nauiu(m) triremiuz biremiu(m) et alior(um) vasor(um) maritimor(um) aliisque vniuersis officialibus et subditis nostris [...] salute(m) et dilectione(m): pro parte deuoti et dilecti»
 F. v (p. 197): «n(ost)ri andree caranza quorundaz Gregoru(m) capitanei et ductoris fuit nobis humiliter [struck out] expositu(m) que(m)admoduz ip(s)e cum eius comitiua viror(um) et mulier(um) coniugator(um) vna cu(m) liberis eorundez quippe q(uia)[?] a turcis crudelibus fidei [struck out] Catholice Inimicis eor(um) patria et propriis laribus expulsi pro eor(um) vita duce(n)da Catholice [...] cristi fideles Elemosinas pete(n)do has hispanie partes et oras et etia(m) alias regnor(um) n(ost)ror(um) ta(m) citra q(uam) vltra mare peregre[?] discurrere traffretare[sic] cogu(n)tur atq(ue) vere(n)s andreas ip(s)e ne si[?] cum memorata comitiua discurre(n)s per aliquos vexetur molestetur ac male tractetur Ideo nob(is) humiliter supplicauit vt de Infrascripto auxiliari[?] remedio eidem subuenire dignaremur [...] florenor(um) auri Mille de bonis eius q(ui) co(n)tra fecerint n(ost)ris Inferendor(um) erariis quat(enus) eunde(m) andreaz caranza cu(m) eius comitiua familiaribus mulieribus et liberis eorumq(ue) sarcinulis bonisq(ue) equitaturis ac rebus om(n)ibus que secu(m) deferunt cum per terras Jurisdictionu(m) vobis comissaru(m) transierint libere et absq(ue) Impedime(n)to etia(m) et absq(ue) solutio(n)e alicuius Juris passagii portus gabelle aut alterius exactionis p(er)tra(n)sire sinatis exceptis rebus si tales defferant de q(ui)bus Jura regia aut g(e)n(er)alitatis seu alia debita solui debeant eisq(ue) de guidatis[?] scortis ope auxilio et fauore [...] nec p(er)mittatis ip(su)z andreaz ac alios de sua comitiua p(er) que(n)daz Joanne(m) de costa grecu(m) aut alios grecos vexari aut molestari Necno(n) Jurgia et leues co(n)tenciones Ciuiles q(ue) forte Int(er) eos de comitiua sepedicti Andree moueri co(n)tingat per eunde(m) andrea(m) [...] vt Int(er) eas[?] solitu(m) est decidi sinatis et p(er)mittatis [...] Dat(um) barch(i)n(on)e die vicesimo secu(n)do octobris Anno a nat(iuitate) d(omi)ni Millesimo quadringe(n)tesimo Nonogesimo Tercio / yo el Rey»
 Order: «D(omi)n(u)s Rex man(dauit) m(ihi) Joan(n)i de coloma visa p(er) g(e)n(er)alem thes(aurariu)z Jeroni(mu)m albanell [...] et b. ferrer p(ro) co(n)s(eruato)re g(e)n(er)ali»
+
+M. H. Sánchez Ortega, Los gitanos españoles, names an Andreu Carranza Cátala, «Grecus dux et capitaneus», who was embarking in Corsica for Santiago. In what was read she gives neither date nor shelfmark. He is entered apart, as possibly the same man (75).
 
 ## 8. Letter to count Jacobo, Medina del Campo, 22 September 1480
 
@@ -190,7 +192,7 @@ Museu Virtual del Poble Gitano a Catalunya, for 1 July 1477: «comte Martín, ca
 
 ### Murcia
 
-Murcia (M. C. Melendreras Gimeno, p. 88, notes 23 and 24, citing Archivo Municipal de Murcia, Actas Capitulares, 24 July 1470 and 5 January 1471): count Jacobo showed a papal bull and a letter of Enrique IV and was granted 2,000 maravedís; duke Paulo, who had visited Santiago and Guadalupe, got 1,000. Margaz Fernández advanced the money; the steward was Juan Núñez de Astudillo.
+Murcia (M. C. Melendreras Gimeno, p. 88, notes 23 and 24, citing Archivo Municipal de Murcia, Actas Capitulares, 24 July 1470 and 5 January 1471): count Jacobo, who said he came from Santiago as a pilgrim, showed a papal bull and a letter of Enrique IV and was granted 2,000 maravedís; duke Paulo, who said he had set out to visit Santiago and Guadalupe, got 1,000. Margaz Fernández advanced the money; the steward was Juan Núñez de Astudillo.
 
 ## Who may be who
 
@@ -211,6 +213,8 @@ Nothing here is a joining of records. These are `possibly_same` claims, and the 
 | Jacques, Daroca March 1460 = Jaume, Igualada May 1460 | 60 | one name, title, Santiago, eleven weeks | Igualada lies the other way from Santiago |
 | Tomás and Martín, Barcelona 1447 = Tomás and Martín, Jaén 1462 | 55 | the same pair, a papal penance both times | fifteen years, common names |
 | Martín 1460 = Martín, Jaén 1462 | 75 | name, title, two years | the count Tomás of 1460 is disputed |
+| Martín 1471 = Martín, Jaén 1462 | 60 | name and title | nine years, another crown |
+| Andreu Carranza Cátala = Andrés Caranza 1493 | 75 | rare name, both Greek captains | the study gives no date or shelfmark |
 | Martín 1471 = 1472 = 1477 | 80 each step | same area, and the letter of 1477 looks back to a killing of about 1473 | common name |
 | Martín 1477 = Martí 1484 | 55 | same area, both called bohemians | seven years, common name |
 | Miguel 1472 = Miguel 1475 | 70 | name, title, three years | known only from studies |
@@ -225,7 +229,7 @@ No two records of the database are asked to be made one. Two records of this fol
 
 ## The old source F-8e3a8d32d6d5
 
-It was a note of search summaries. Every claim that rested on it for Jaén, Andújar and Daroca is corrected here, with the name of the claim that takes its place. Alagón and the voyage of 1498 are in the second folder.
+It was a note of search summaries. Every claim that rested on it for Jaén, Andújar and Daroca is corrected here, with the name of the claim that takes its place. Alagón and the voyage of 1498 are in the second folder. The same source still stands on the names of seven persons (P-15cedab915ca, P-6250f199ad24, P-8ad1a2ecbf1c, P-9f6cd443bd96, P-c1e437c296a7, P-d102cc7ff4aa, P-d2f975f82b7c): whoever loads this should move them to the sources given here.
 
 ## Searches
 
@@ -236,12 +240,12 @@ PARES handwriting search (https://pares.cultura.gob.es/pares-htr/), lot 3, 25 De
 | egipte, egipto, egipcians, egiptii, egipciani, egipcianos, egipcia, egipciacos, egiptiani, egiptians, egypte, egypto, egypti, bohemians, boemians, bohemiani, boemiani, bohemis, bomians, bohemianos, gitanos, gitans, grecia, grech, grechs, negropont, negroponte, grecianos | 5 | 0 | - | nothing |
 | egipti | 5 / 2 | 1 (3630) | all | 3630, pp. 374, 375, 381: trade or embassy to the lands of Egypt and of the Sultan. Not our subject |
 | egipt~ · egipte~ · egipto~ · egipt* · egip* · ?gipt* | 3 | 7 · 1 · 1 · 1 · 1 · 1 | all of the first; the others give 3630 again | 3648 p. 21: «les terres de egipte e del Solda», trade. The rest is `egit` |
-| **egipti~** | 3 | 5 (3527, 3559, 3630, 3802, 3828) | all | **3802 p. 6: index entry «Comitis Egipti»: section 6.** 3527 is a Gispert; 3828 p. 329 the lands of Egypt, trade |
+| **egipti~** | 3 | 5 (3527, 3559, 3630, 3802, 3828) | all | **3802 p. 6: index entry «Comitis Egipti»: §4 of this report.** 3527 is a Gispert; 3828 p. 329 the lands of Egypt, trade |
 | egipti~2 | 3 | many | not looked at | too loose |
 | egipc*, bohemi*, boemi*, bomian*, egipcian~2, egipcian*, bohemian*, boemia~, negropont~, negropont*, grecia*, [joan* de costa], [johan* de costa], [capita* gre*], [grecorum capita*], [conde de egip*] | 1 to 10 | 0 | - | nothing |
 | gitan* | 3 | 22 | all | `agitantur`, valley of Gistau. Nothing |
 | bohemian~2, boemian~2, bohemia~ | 3 | 4, 4, 3 | all | `bocheria`, `Borriana`. Nothing |
-| **grec*** | 3 | 11 | all | **3552 p. 197: section 3.** 3725 names a «Salvator grec» in an appointment [not read whole]; the rest `erectum` |
+| **grec*** | 3 | 11 | all | **3552 p. 197: §7 of this report.** 3725 names a «Salvator grec» in an appointment [not read whole]; the rest `erectum` |
 | grech~ | 3 | 44 | about 40 | the surname Rech, the marquis of Girachi. Nothing |
 | grecs~ | 3 | 254 | first 32 | noise |
 | grecia~, [de grecia~] | 3 | 352, 299 | no | `gratia`: useless |
