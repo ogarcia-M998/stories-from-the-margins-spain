@@ -49,3 +49,6 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [pares-imagenes-02](pares-imagenes-02/report.md) | 6.0.28 | Four Simancas letters read whole in the images of PARES: San Antón (1480), the belt-makers and pedlars and the sales tax (1491), the charcoal of Córdoba (1492), Juan de Acosta, Greek (1499) |
 | [pares-imagenes-03](pares-imagenes-03/report.md) | 6.0.28 | Eight documents read in the images of PARES: the expulsion of the gitanos of Valencia (1624), Teresa de Jesús (1762), María Hernández (1539), Rafaela Mendoza (1689), pilgrims, trades of Seville, tile-makers of Cazalla |
 | [vaqueiros-lavio-05](vaqueiros-lavio-05/report.md) | 6.0.29 | The vaqueiros of Lavio (Salas): the lawsuit for the vote and the offices, 1761-1780, from the final writ of 1780 |
+| [corona-aragon-mudejares-07](corona-aragon-mudejares-07/report.md) | 6.0.30 | nineteen letters of the chancery of Aragon on Muslims, converts and Jews, 1479-1533 (#65) |
+| [vaqueiros-lavio-06](vaqueiros-lavio-06/report.md) | 6.0.30 | the rest of the Lavio lawsuit: the sentence of 1765, the list of 1698 and the offices (#66) |
+| [pares-imagenes-04](pares-imagenes-04/report.md) | 6.0.30 | six papers read in their images: how each case ended |

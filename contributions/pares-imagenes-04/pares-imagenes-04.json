@@ -1,0 +1,2257 @@
+{
+ "schema": 3,
+ "batch": "pares-imagenes-04",
+ "study": "enslaved",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "pares-imagenes-04/report.md"
+ ],
+ "sources": {
+  "f9a671f4baee8": {
+   "id": "F-9a671f4baee8",
+   "shelfmark": "AHN, Inquisición, 3733, Exp.113",
+   "type": "case_file",
+   "date": "1717",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3693025",
+   "pares_id": "3693025",
+   "method": "image"
+  },
+  "fc890d412c29a": {
+   "id": "F-c890d412c29a",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 396,18",
+   "type": "case_file",
+   "date": "1527-03-20",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/510836",
+   "pares_id": "510836",
+   "method": "image"
+  },
+  "f39a875f35f66": {
+   "id": "F-39a875f35f66",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 401,64",
+   "type": "case_file",
+   "date": "1527-08-17",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/496271",
+   "pares_id": "496271",
+   "method": "image"
+  },
+  "f18637c1dd010": {
+   "id": "F-18637c1dd010",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1015,1",
+   "type": "case_file",
+   "date": "1562-01-13",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3740380",
+   "pares_id": "3740380",
+   "method": "image"
+  },
+  "fc7ae726c70a4": {
+   "id": "F-c7ae726c70a4",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1123,69",
+   "type": "case_file",
+   "date": "1567-08-28",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4225546",
+   "pares_id": "4225546",
+   "method": "image"
+  },
+  "fe1f20a8750df": {
+   "id": "F-e1f20a8750df",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1212,64",
+   "type": "case_file",
+   "date": "1571-07-17",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4527523",
+   "pares_id": "4527523",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "mag": {
+   "name": "María Magdalena",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Fernando Romero, comisario de la Inquisición, en Carmona. Madre de Juan Esteban de la Cruz. Su amo les dio la libertad a los dos al morir, según contó su hijo en 1717."
+  },
+  "rom": {
+   "name": "Fernando Romero",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Comisario de la Inquisición y amo de María Magdalena y de su hijo Juan Esteban de la Cruz. Los liberó al morir, según contó Juan Esteban en 1717."
+  },
+  "eme": {
+   "name": "Emeteria Romero",
+   "sex": "female",
+   "level": "background",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Vecina de Logroño o de paso allí en 1717. Con su denuncia empezó la causa contra Juan Esteban de la Cruz."
+  },
+  "lar": {
+   "name": "María Larria",
+   "sex": "female",
+   "level": "background",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Criada de Emeteria Romero en Logroño. Declaró contra Juan Esteban de la Cruz en 1717. Dijo que no le pareció borracho."
+  },
+  "rui": {
+   "name": "Christobal Ruiz",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Testigo en Logroño, en 1717, contra Juan Esteban de la Cruz."
+  },
+  "pis": {
+   "name": "Francisco Pison",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Testigo en Logroño, en 1717, contra Juan Esteban de la Cruz. Lo vio salir de una taberna."
+  },
+  "val": {
+   "name": "Hernando de Valderas",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Recibió unos palos de Luis Negro en Medina del Campo, antes de marzo de 1527, según el promotor de la justicia."
+  },
+  "que": {
+   "name": "Quero",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Criado de Juan de Valencia, en Zamora. Lo hirieron con una lanza cerca de la casa de su amo, antes de agosto de 1527, y estuvo a punto de morir. No quiso querellarse. La lectura de su nombre es dudosa."
+  },
+  "cor": {
+   "name": "Licenciado Córdoba",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Teniente de corregidor de Zamora. Condenó a Jorge Negro por las heridas de Quero. La Chancillería revocó su sentencia en 1527."
+  },
+  "agu": {
+   "name": "Licenciado Aguilar",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Corregidor de Vizcaya. En julio de 1561 condenó en Bilbao a Juan de Sarobe a devolver a un hombre negro o a pagar su precio."
+  },
+  "jer": {
+   "name": "Jerónima Carrillo",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija de Luis de Ocampo. Vivía en Ledesma. Se había criado con María de Ocampo, que la sirvió allí ya como mujer libre.",
+   "spellings": [
+    "Jeronima Caryllo"
+   ]
+  },
+  "vil": {
+   "name": "Alonso de Villegas",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Curador de María de Ocampo, que era menor. Puso en Toledo, en noviembre de 1566, la demanda para que la declararan libre. La lectura de su nombre es dudosa."
+  },
+  "gag": {
+   "name": "Doctor Gago de Castro",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Alcalde mayor de Toledo. El 18 de febrero de 1567 declaró libre a María de Ocampo y mandó pagarle ocho reales al mes."
+  },
+  "por": {
+   "name": "María de Portuondo",
+   "sex": "female",
+   "level": "background",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mujer de Luis Sánchez de Canales, mercader de Toledo. Recibió en 1567 la citación del pleito de María de Ocampo, porque su marido no estaba. La lectura de su apellido es dudosa."
+  },
+  "san": {
+   "name": "Gaspar de Santiago",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Vecino de Valladolid. Trajo de Flandes a Laredo a Antonio, hombre negro esclavizado, por encargo de Agustín de Zárate. Antonio se le fue en Laredo."
+  }
+ },
+ "events": {
+  "pal": {
+   "title_es": "Luis Negro da de palos a Hernando de Valderas en los Cambios de Medina del Campo",
+   "type": "VIOLENCE",
+   "date": "..1527-03-20",
+   "description_es": "Lo dice el promotor de la justicia de la villa. Fue en una calle pública. El documento no explica el motivo ni recoge lo que respondió Luis. No da la fecha.",
+   "source": "fc890d412c29a",
+   "reality": "alleged",
+   "level": "main",
+   "place": "Medina del Campo",
+   "place_role": "happened",
+   "page": "imagen 2",
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "groups": [
+    "ORI.NEGRO",
+    "LEG.ENSLAVED"
+   ],
+   "speaker": "prosecutor",
+   "date_kind": "within"
+  },
+  "her": {
+   "title_es": "Hieren con una lanza a Quero, criado de Juan de Valencia, cerca de la casa de su amo",
+   "type": "VIOLENCE",
+   "date": "..1527-08-17",
+   "description_es": "Quero estuvo a punto de morir. No quiso querellarse. Acusaron a Jorge Negro y a otros. Jorge dijo que ese día no estaba en la ciudad, y la Chancillería lo absolvió. El documento no da la fecha.",
+   "source": "f39a875f35f66",
+   "reality": "alleged",
+   "level": "main",
+   "place": "Zamora",
+   "place_role": "happened",
+   "page": "imágenes 2 y 3",
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "groups": [
+    "ORI.NEGRO",
+    "LEG.ENSLAVED"
+   ],
+   "speaker": "prosecutor",
+   "date_kind": "within"
+  },
+  "bil": {
+   "title_es": "El corregidor de Vizcaya manda a Juan de Sarobe devolver al hombre que recibió en Francia, o pagar su precio",
+   "type": "LAWSUIT",
+   "date": "1561-07",
+   "description_es": "El licenciado Aguilar le dio nueve días. La prueba fue la confesión del propio Sarobe. Tenía que entregarlo «tal y tan bueno como él lo resçibió». Nadie preguntó nada a ese hombre, y la sentencia no lo nombra. El día se lee con duda: puede ser el primero de julio.",
+   "source": "f18637c1dd010",
+   "reality": "established",
+   "level": "main",
+   "place": "Bilbao",
+   "place_role": "decided",
+   "page": "imágenes 2 y 3",
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "groups": [
+    "ORI.NEGRO",
+    "LEG.ENSLAVED"
+   ]
+  },
+  "des": {
+   "title_es": "El juez mayor de Vizcaya da por abandonada la apelación de Juan de Sarobe",
+   "type": "LAWSUIT",
+   "date": "1561-12",
+   "description_es": "Sarobe apeló, pero no llevó el proceso a Valladolid. La sentencia de Bilbao quedó firme y él pagó las costas de la apelación. El día se lee con duda: puede ser el 22.",
+   "source": "f18637c1dd010",
+   "reality": "established",
+   "level": "connected",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "page": "imagen 3",
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "groups": [
+    "ORI.NEGRO",
+    "LEG.ENSLAVED"
+   ],
+   "place_affected": "Bizkaia"
+  },
+  "lib": {
+   "title_es": "Luis de Ocampo da la libertad a María, por ruego de su mujer, Leonor de Carrillo",
+   "type": "GRACE",
+   "date": "1559~",
+   "description_es": "Leonor se lo pidió en su testamento «por el mucho e grande amor que tenia a la dicha Maria». Él la llamó y la declaró libre a los pocos días de morir su mujer. María le besó las manos y se quedó a servir en la casa como mujer libre. Lo cuenta el curador de María en 1566, y dice que fue unos siete años antes. El mercader que la retenía lo negó, y los jueces dieron la razón a ella.",
+   "source": "fc7ae726c70a4",
+   "reality": "alleged",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "happened",
+   "page": "imagen 2",
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "groups": [
+    "ORI.MULATO",
+    "LEG.ENSLAVED",
+    "LEG.FREED"
+   ],
+   "speaker": "litigant",
+   "speaker_id": "vil",
+   "place_confidence": 70
+  },
+  "tol": {
+   "title_es": "El alcalde mayor de Toledo declara libre a María de Ocampo",
+   "type": "LAWSUIT",
+   "date": "1567-02-18",
+   "description_es": "El doctor Gago de Castro la declaró «libre y no sujeta a cautiberyo». Mandó al mercader Luis Sánchez de Canales pagarle ocho reales al mes desde el comienzo del pleito hasta que estuviera libre de verdad. No ordenó soltarla en el acto, y por eso apeló también ella.",
+   "source": "fc7ae726c70a4",
+   "reality": "established",
+   "level": "main",
+   "place": "Toledo",
+   "place_role": "decided",
+   "page": "imagen 3",
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "groups": [
+    "ORI.MULATO",
+    "LEG.FREED"
+   ],
+   "place_affected": "Toledo"
+  },
+  "pre": {
+   "title_es": "Prenden a Antonio cerca de Cestona, camino de Deva",
+   "type": "JURISDICTION",
+   "date": "..1568-10",
+   "description_es": "Antonio se había ido de Laredo, donde acababa de llegar de Flandes. Lo prendieron unos hombres que trabajaban en el campo. Lo llevaban a Deva, su pueblo, cuando el alcalde de la Hermandad de Cestona se lo quitó por la fuerza. Dijo que lo habían prendido en su término. Lo cuenta la demanda de Agustín de Zárate, dueño de Antonio. No da la fecha.",
+   "source": "fe1f20a8750df",
+   "reality": "alleged",
+   "level": "main",
+   "place": "Zestoa",
+   "place_role": "happened",
+   "page": "imagen 2",
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "groups": [
+    "ORI.NEGRO",
+    "LEG.ENSLAVED"
+   ],
+   "speaker": "litigant",
+   "speaker_id": "P-893614c83b49",
+   "date_kind": "within"
+  },
+  "esc": {
+   "title_es": "Antonio desaparece de la casa del alcalde de Cestona",
+   "type": "OWN_ACTION",
+   "date": "..1568-10",
+   "description_es": "El alcalde dice que lo tuvo encerrado más de cuatro meses en un aposento alto de su casa. La villa se había quemado y no había cárcel. Zárate dice que Antonio desapareció por culpa y descuido del alcalde. El papel está roto donde el alcalde contaba cómo pasó. No se sabe qué fue de él.",
+   "source": "fe1f20a8750df",
+   "reality": "established",
+   "level": "main",
+   "place": "Zestoa",
+   "place_role": "happened",
+   "page": "imagen 3",
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "groups": [
+    "ORI.NEGRO",
+    "LEG.ENSLAVED"
+   ],
+   "speaker": "litigant",
+   "speaker_id": "P-01b6308e6af4",
+   "date_kind": "within"
+  },
+  "pri": {
+   "title_es": "La Chancillería manda al alcalde de Cestona pagar el valor de Antonio a Agustín de Zárate",
+   "type": "LAWSUIT",
+   "date": "1568-10",
+   "description_es": "El alcalde no se había presentado y la sentencia se dio en su ausencia. Tenía nueve días para pagar. La suma termina en «-enta» ducados y no se lee entera. El alcalde recurrió, y en 1571 la Chancillería la revocó. El año se lee con alguna duda.",
+   "source": "fe1f20a8750df",
+   "reality": "established",
+   "level": "main",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "page": "imagen 3",
+   "reading_confidence": 88,
+   "interpretation_confidence": 90,
+   "groups": [
+    "ORI.NEGRO",
+    "LEG.ENSLAVED"
+   ],
+   "place_affected": "Zestoa"
+  }
+ },
+ "collectives": {},
+ "claims": [
+  {
+   "subject": "eme",
+   "predicate": "takes_part_in",
+   "source": "f9a671f4baee8",
+   "page": "imagen 1",
+   "object": "E-f04fd4fbb677",
+   "value": "complainant"
+  },
+  {
+   "subject": "lar",
+   "predicate": "takes_part_in",
+   "source": "f9a671f4baee8",
+   "page": "imagen 1",
+   "object": "E-f04fd4fbb677",
+   "value": "witness"
+  },
+  {
+   "subject": "rui",
+   "predicate": "takes_part_in",
+   "source": "f9a671f4baee8",
+   "page": "imagen 1",
+   "object": "E-f04fd4fbb677",
+   "value": "witness"
+  },
+  {
+   "subject": "pis",
+   "predicate": "takes_part_in",
+   "source": "f9a671f4baee8",
+   "page": "imagen 1",
+   "object": "E-f04fd4fbb677",
+   "value": "witness"
+  },
+  {
+   "subject": "rom",
+   "predicate": "takes_part_in",
+   "source": "f9a671f4baee8",
+   "page": "imagen 3",
+   "object": "E-f04fd4fbb677",
+   "value": "mentioned"
+  },
+  {
+   "subject": "mag",
+   "predicate": "takes_part_in",
+   "source": "f9a671f4baee8",
+   "page": "imagen 3",
+   "object": "E-f04fd4fbb677",
+   "value": "mentioned"
+  },
+  {
+   "subject": "mag",
+   "predicate": "mother_of",
+   "source": "f9a671f4baee8",
+   "page": "imagen 3",
+   "object": "P-af462d1f32db",
+   "quote": "hijo de una esclaba llamada Maria Magdalena",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "rom",
+   "predicate": "master_of",
+   "source": "f9a671f4baee8",
+   "page": "imagen 3",
+   "object": "mag",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "rom",
+   "predicate": "master_of",
+   "source": "f9a671f4baee8",
+   "page": "imagen 3",
+   "object": "P-af462d1f32db",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "mag",
+   "predicate": "group",
+   "source": "f9a671f4baee8",
+   "page": "imagen 3",
+   "value": "LEG.ENSLAVED",
+   "term": "esclaba",
+   "stance": "affirms",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "mag",
+   "predicate": "group",
+   "source": "f9a671f4baee8",
+   "page": "imagen 3",
+   "value": "LEG.FREED",
+   "term": "les dio libertad",
+   "stance": "affirms",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-af462d1f32db",
+   "predicate": "group",
+   "source": "f9a671f4baee8",
+   "page": "imagen 3",
+   "value": "LEG.FREED",
+   "term": "les dio libertad",
+   "stance": "affirms",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-af462d1f32db",
+   "predicate": "group",
+   "source": "f9a671f4baee8",
+   "page": "imagen 1",
+   "value": "ORI.MULATO",
+   "term": "de naçion mulato",
+   "date": "1717",
+   "stance": "affirms",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Logroño",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-af462d1f32db",
+   "predicate": "group",
+   "source": "f9a671f4baee8",
+   "page": "imagen 1",
+   "value": "LEG.ENSLAVED",
+   "term": "esclabo",
+   "date": "1717",
+   "stance": "affirms",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Logroño",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-af462d1f32db",
+   "predicate": "group",
+   "source": "f9a671f4baee8",
+   "page": "imagen 1",
+   "value": "MOV.VAGRANT",
+   "term": "vagamundo",
+   "date": "1717",
+   "stance": "affirms",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Logroño",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-af462d1f32db",
+   "predicate": "group",
+   "source": "f9a671f4baee8",
+   "page": "imagen 3",
+   "value": "LEG.CAPTIVE",
+   "term": "le cautibaron los moros",
+   "stance": "affirms",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-af462d1f32db",
+   "predicate": "age",
+   "source": "f9a671f4baee8",
+   "page": "imagen 1",
+   "value": "32",
+   "date": "1717",
+   "quote": "de edad de 32",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Logroño",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-af462d1f32db",
+   "predicate": "baptism",
+   "source": "f9a671f4baee8",
+   "page": "imagen 3",
+   "value": "en la parroquia de San Pedro de Carmona",
+   "place": "Carmona (Sevilla)",
+   "sequence": 1,
+   "quote": "bauptizado en la parroquial de San Pedro de dicha ciudad",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Logroño",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-af462d1f32db",
+   "predicate": "was_in",
+   "source": "f9a671f4baee8",
+   "page": "imagen 3",
+   "place": "Ceuta",
+   "presence": "present",
+   "sequence": 2,
+   "quote": "estando en el presidio de Zeuta",
+   "speaker": "self",
+   "modality": "alleged",
+   "value": "Ceuta"
+  },
+  {
+   "subject": "P-af462d1f32db",
+   "predicate": "marital_status",
+   "source": "f9a671f4baee8",
+   "page": "imagen 3",
+   "value": "married",
+   "quote": "se caso con una mora",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-af462d1f32db",
+   "predicate": "testimony",
+   "source": "f9a671f4baee8",
+   "page": "imagen 3",
+   "value": "Dice que en su cautiverio renegó, se casó con una mora y creyó en la ley de Mahoma, y que después se escapó a España",
+   "quote": "renego, que se caso con una mora, que obserbo i creyo en la ley de Maoma",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-af462d1f32db",
+   "predicate": "testimony",
+   "source": "f9a671f4baee8",
+   "page": "imagen 2",
+   "value": "Dice que habló con la cólera y el vino, sin libertad ni conocimiento",
+   "quote": "no lo dijo con libertad i conoçimiento",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-af462d1f32db",
+   "predicate": "testimony",
+   "source": "f9a671f4baee8",
+   "page": "imagen 3",
+   "value": "Dice que pensaba ir a Roma, y que le habían dicho que la Inquisición lo quemaría si se delataba",
+   "quote": "estaba en animo de pasar a Roma",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-af462d1f32db",
+   "predicate": "other",
+   "source": "f9a671f4baee8",
+   "page": "imágenes 2 y 3",
+   "value": "Antes de decir que era de Carmona, había dicho que era de Sevilla, de La Habana y moro de nación",
+   "quote": "mudo dos vezes la genealogia",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Logroño",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-af462d1f32db",
+   "predicate": "health",
+   "source": "f9a671f4baee8",
+   "page": "imagen 3",
+   "value": "Medio manco de una mano",
+   "date": "1717",
+   "quote": "estar medio manco de una mano",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Logroño",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-af462d1f32db",
+   "predicate": "was_in",
+   "source": "f9a671f4baee8",
+   "page": "imagen 1",
+   "place": "Logroño",
+   "presence": "present",
+   "sequence": 3,
+   "date": "1717-07",
+   "date_kind": "within",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Logroño",
+   "modality": "recorded",
+   "value": "Logroño"
+  },
+  {
+   "subject": "P-af462d1f32db",
+   "predicate": "other",
+   "source": "f9a671f4baee8",
+   "page": "imagen 1",
+   "value": "Lo prendió el alcalde de Torrecilla, y el tribunal lo encerró en cárceles secretas y le embargó los bienes",
+   "date": "1717",
+   "quote": "voto de prision en carzeles secretas con embargo de bienes",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Logroño",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-af462d1f32db",
+   "predicate": "takes_part_in",
+   "source": "f9a671f4baee8",
+   "page": "imagen 1",
+   "object": "E-f04fd4fbb677",
+   "value": "accused",
+   "presence": "present",
+   "sequence": 4,
+   "offences": [
+    {
+     "code": "blasphemy"
+    },
+    {
+     "code": "propositions",
+     "words": "sospechoso de lebi"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Logroño",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rom",
+   "predicate": "occupation",
+   "source": "f9a671f4baee8",
+   "page": "imagen 3",
+   "value": "comisario del Santo Oficio",
+   "term": "comisario del Santo Ofiçio",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Logroño",
+   "modality": "recorded"
+  },
+  {
+   "subject": "eme",
+   "predicate": "was_in",
+   "source": "f9a671f4baee8",
+   "page": "imagen 1",
+   "place": "Logroño",
+   "presence": "present",
+   "date": "1717-07",
+   "date_kind": "within",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Logroño",
+   "modality": "recorded",
+   "value": "Logroño"
+  },
+  {
+   "subject": "lar",
+   "predicate": "was_in",
+   "source": "f9a671f4baee8",
+   "page": "imagen 1",
+   "place": "Logroño",
+   "presence": "present",
+   "date": "1717-07",
+   "date_kind": "within",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Logroño",
+   "modality": "recorded",
+   "value": "Logroño"
+  },
+  {
+   "subject": "rui",
+   "predicate": "was_in",
+   "source": "f9a671f4baee8",
+   "page": "imagen 1",
+   "place": "Logroño",
+   "presence": "present",
+   "date": "1717-07",
+   "date_kind": "within",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Logroño",
+   "modality": "recorded",
+   "value": "Logroño"
+  },
+  {
+   "subject": "pis",
+   "predicate": "was_in",
+   "source": "f9a671f4baee8",
+   "page": "imagen 1",
+   "place": "Logroño",
+   "presence": "present",
+   "date": "1717-07",
+   "date_kind": "within",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Logroño",
+   "modality": "recorded",
+   "value": "Logroño"
+  },
+  {
+   "subject": "mag",
+   "predicate": "was_in",
+   "source": "f9a671f4baee8",
+   "page": "imagen 3",
+   "place": "Carmona (Sevilla)",
+   "presence": "present",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 90,
+   "arguments": [
+    "Su hijo nació y fue bautizado en Carmona, según comprobó el tribunal."
+   ],
+   "value": "Carmona (Sevilla)"
+  },
+  {
+   "subject": "cor",
+   "predicate": "was_in",
+   "source": "f39a875f35f66",
+   "page": "imagen 2",
+   "place": "Zamora",
+   "presence": "present",
+   "speaker": "administration",
+   "modality": "recorded",
+   "value": "Zamora"
+  },
+  {
+   "subject": "por",
+   "predicate": "resides_in",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 3",
+   "value": "Toledo",
+   "place": "Toledo",
+   "date": "1567",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "san",
+   "predicate": "was_in",
+   "source": "fe1f20a8750df",
+   "page": "imagen 2",
+   "place": "Flandes",
+   "presence": "left",
+   "date": "..1568-10",
+   "speaker": "litigant",
+   "speaker_id": "P-893614c83b49",
+   "modality": "alleged",
+   "date_kind": "within",
+   "value": "Flandes"
+  },
+  {
+   "subject": "agu",
+   "predicate": "was_in",
+   "source": "f18637c1dd010",
+   "page": "imagen 3",
+   "place": "Bilbao",
+   "presence": "present",
+   "date": "1561-07",
+   "speaker": "administration",
+   "modality": "recorded",
+   "value": "Bilbao"
+  },
+  {
+   "subject": "lar",
+   "predicate": "occupation",
+   "source": "f9a671f4baee8",
+   "page": "imagen 1",
+   "value": "criada",
+   "term": "criada",
+   "date": "1717",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Logroño",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-a139d71524ea",
+   "predicate": "takes_part_in",
+   "source": "fc890d412c29a",
+   "page": "imagen 2",
+   "object": "pal",
+   "value": "accused",
+   "presence": "present",
+   "speaker": "prosecutor",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "wounding",
+     "words": "avia dado de palos"
+    }
+   ]
+  },
+  {
+   "subject": "val",
+   "predicate": "takes_part_in",
+   "source": "fc890d412c29a",
+   "page": "imagen 2",
+   "object": "pal",
+   "value": "victim",
+   "presence": "present",
+   "speaker": "prosecutor",
+   "modality": "charged",
+   "harms": [
+    {
+     "code": "blows",
+     "words": "avia dado de palos"
+    }
+   ]
+  },
+  {
+   "subject": "val",
+   "predicate": "takes_part_in",
+   "source": "fc890d412c29a",
+   "page": "imagen 2",
+   "object": "E-9553c7c569fd",
+   "value": "mentioned"
+  },
+  {
+   "subject": "P-a139d71524ea",
+   "predicate": "takes_part_in",
+   "source": "fc890d412c29a",
+   "page": "imagen 2",
+   "object": "E-9553c7c569fd",
+   "value": "convicted",
+   "decided_by": "Corregidor de Medina del Campo y alcaldes del crimen de la Chancillería de Valladolid",
+   "quote": "cient açotes publicamente por desa villa encima de un asno",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "offences": [
+    {
+     "code": "wounding"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "flogging",
+     "amount": "100 lash",
+     "state": "confirmed"
+    },
+    {
+     "kind": "banishment",
+     "amount": "2 year",
+     "state": "confirmed",
+     "places": [
+      "Medina del Campo"
+     ],
+     "place_sense": "barred_from"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "ruled"
+  },
+  {
+   "subject": "P-a139d71524ea",
+   "predicate": "was_in",
+   "source": "fc890d412c29a",
+   "page": "imagen 2",
+   "place": "Medina del Campo",
+   "presence": "present",
+   "date": "..1527-03-20",
+   "quote": "preso en la carcel publica de la dicha villa",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date_kind": "within",
+   "value": "Medina del Campo"
+  },
+  {
+   "subject": "P-a139d71524ea",
+   "predicate": "group",
+   "source": "fc890d412c29a",
+   "page": "imagen 2",
+   "value": "LEG.PRISONER",
+   "term": "preso en la carcel publica",
+   "date": "..1527-03-20",
+   "stance": "affirms",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date_kind": "within"
+  },
+  {
+   "subject": "E-9553c7c569fd",
+   "predicate": "follows",
+   "source": "fc890d412c29a",
+   "page": "imagen 2",
+   "object": "pal"
+  },
+  {
+   "subject": "P-c9e0510b81a3",
+   "predicate": "takes_part_in",
+   "source": "f39a875f35f66",
+   "page": "imagen 3",
+   "object": "her",
+   "value": "accused",
+   "speaker": "prosecutor",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "wounding",
+     "words": "le avian dado un bote de lança e otras heridas"
+    }
+   ]
+  },
+  {
+   "subject": "que",
+   "predicate": "takes_part_in",
+   "source": "f39a875f35f66",
+   "page": "imagen 3",
+   "object": "her",
+   "value": "victim",
+   "presence": "present",
+   "speaker": "prosecutor",
+   "modality": "charged",
+   "harms": [
+    {
+     "code": "blows",
+     "words": "un bote de lança e otras heridas"
+    }
+   ]
+  },
+  {
+   "subject": "que",
+   "predicate": "takes_part_in",
+   "source": "f39a875f35f66",
+   "page": "imagen 2",
+   "object": "E-95ac073edb13",
+   "value": "mentioned"
+  },
+  {
+   "subject": "cor",
+   "predicate": "takes_part_in",
+   "source": "f39a875f35f66",
+   "page": "imagen 2",
+   "object": "E-95ac073edb13",
+   "value": "judge",
+   "presence": "not_there"
+  },
+  {
+   "subject": "P-c9e0510b81a3",
+   "predicate": "takes_part_in",
+   "source": "f39a875f35f66",
+   "page": "imagen 3",
+   "object": "E-95ac073edb13",
+   "value": "accused",
+   "key": "j1",
+   "status": "superseded",
+   "superseded_by": [
+    "j2"
+   ],
+   "reason": "La Chancillería revocó esta sentencia.",
+   "decided_by": "cor",
+   "date": "..1527-08-17",
+   "outcomes": [
+    {
+     "code": "convicted"
+    },
+    {
+     "code": "revoked"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "not_stated",
+     "state": "changed"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "ruled",
+   "date_kind": "within"
+  },
+  {
+   "subject": "P-c9e0510b81a3",
+   "predicate": "takes_part_in",
+   "source": "f39a875f35f66",
+   "page": "imagen 3",
+   "object": "E-95ac073edb13",
+   "value": "accused",
+   "key": "j2",
+   "date": "..1527-08-17",
+   "decided_by": "Alcaldes del crimen de la Chancillería de Valladolid",
+   "outcomes": [
+    {
+     "code": "acquitted"
+    }
+   ],
+   "quote": "le damos por libre e quito de todo ello",
+   "speaker": "judge",
+   "modality": "ruled",
+   "date_kind": "within"
+  },
+  {
+   "subject": "P-c9e0510b81a3",
+   "predicate": "testimony",
+   "source": "f39a875f35f66",
+   "page": "imagen 3",
+   "value": "Dice que no estaba en la ciudad cuando hirieron a Quero",
+   "quote": "él no estaba en la dicha çibdad",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-c9e0510b81a3",
+   "predicate": "was_in",
+   "source": "f39a875f35f66",
+   "page": "imagen 2",
+   "place": "Zamora",
+   "presence": "present",
+   "date": "..1527-08-17",
+   "quote": "preso en la carcel real",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date_kind": "within",
+   "value": "Zamora"
+  },
+  {
+   "subject": "que",
+   "predicate": "testimony",
+   "source": "f39a875f35f66",
+   "page": "imagen 2",
+   "value": "No quiso querellarse de Jorge",
+   "quote": "no queria querellar dellos al presente",
+   "speaker": "self",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-6eaa55c93be2",
+   "predicate": "occupation",
+   "source": "f39a875f35f66",
+   "page": "imagen 2",
+   "value": "clérigo",
+   "term": "clerigo",
+   "date": "1527-08-17",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cor",
+   "predicate": "occupation",
+   "source": "f39a875f35f66",
+   "page": "imagen 2",
+   "value": "teniente de corregidor de Zamora",
+   "term": "teniente de corregidor",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "E-95ac073edb13",
+   "predicate": "follows",
+   "source": "f39a875f35f66",
+   "page": "imagen 3",
+   "object": "her"
+  },
+  {
+   "subject": "P-b131b3857ceb",
+   "predicate": "takes_part_in",
+   "source": "f18637c1dd010",
+   "page": "imágenes 2 y 3",
+   "object": "bil",
+   "value": "defendant",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "ruled"
+  },
+  {
+   "subject": "P-a499e1e3b19e",
+   "predicate": "takes_part_in",
+   "source": "f18637c1dd010",
+   "page": "imágenes 2 y 3",
+   "object": "bil",
+   "value": "claimant",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ],
+   "on_behalf_of": "P-5fd01ad31ad9",
+   "speaker": "judge",
+   "modality": "ruled"
+  },
+  {
+   "subject": "P-153cdae59bad",
+   "predicate": "takes_part_in",
+   "source": "f18637c1dd010",
+   "page": "imágenes 2 y 3",
+   "object": "bil",
+   "value": "affected"
+  },
+  {
+   "subject": "P-b131b3857ceb",
+   "predicate": "takes_part_in",
+   "source": "f18637c1dd010",
+   "page": "imagen 3",
+   "object": "des",
+   "value": "defendant",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "ruled"
+  },
+  {
+   "subject": "P-a499e1e3b19e",
+   "predicate": "takes_part_in",
+   "source": "f18637c1dd010",
+   "page": "imagen 3",
+   "object": "des",
+   "value": "claimant",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ],
+   "on_behalf_of": "P-5fd01ad31ad9",
+   "speaker": "judge",
+   "modality": "ruled"
+  },
+  {
+   "subject": "P-153cdae59bad",
+   "predicate": "takes_part_in",
+   "source": "f18637c1dd010",
+   "page": "imagen 3",
+   "object": "des",
+   "value": "affected"
+  },
+  {
+   "subject": "P-b131b3857ceb",
+   "predicate": "takes_part_in",
+   "source": "f18637c1dd010",
+   "page": "imagen 2",
+   "object": "E-476a5c14485b",
+   "value": "defendant"
+  },
+  {
+   "subject": "agu",
+   "predicate": "takes_part_in",
+   "source": "f18637c1dd010",
+   "page": "imágenes 2 y 3",
+   "object": "bil",
+   "value": "judge"
+  },
+  {
+   "subject": "P-5fd01ad31ad9",
+   "predicate": "takes_part_in",
+   "source": "f18637c1dd010",
+   "page": "imagen 2",
+   "object": "bil",
+   "value": "mentioned"
+  },
+  {
+   "subject": "P-5fd01ad31ad9",
+   "predicate": "master_of",
+   "source": "f18637c1dd010",
+   "page": "imagen 2",
+   "object": "P-153cdae59bad",
+   "quote": "tal y tan bueno como él lo resçibió del dicho Sancho de Gastañaça",
+   "speaker": "judge",
+   "modality": "ruled"
+  },
+  {
+   "subject": "P-153cdae59bad",
+   "predicate": "was_in",
+   "source": "f18637c1dd010",
+   "page": "imagen 2",
+   "place": "Francia",
+   "presence": "present",
+   "date": "..1561-07",
+   "quote": "en el reyno de Françia",
+   "speaker": "judge",
+   "modality": "ruled",
+   "date_kind": "within",
+   "value": "Francia"
+  },
+  {
+   "subject": "P-153cdae59bad",
+   "predicate": "other",
+   "source": "f18637c1dd010",
+   "page": "imágenes 2 a 4",
+   "value": "El pleito no da su nombre, ni su edad, ni su precio, ni dice dónde estaba",
+   "speaker": "researcher",
+   "modality": "recorded"
+  },
+  {
+   "subject": "agu",
+   "predicate": "occupation",
+   "source": "f18637c1dd010",
+   "page": "imagen 2",
+   "value": "corregidor de Vizcaya",
+   "term": "corregidor de Vizcaya",
+   "date": "1561-07",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "des",
+   "predicate": "follows",
+   "source": "f18637c1dd010",
+   "page": "imagen 3",
+   "object": "bil"
+  },
+  {
+   "subject": "E-476a5c14485b",
+   "predicate": "follows",
+   "source": "f18637c1dd010",
+   "page": "imagen 3",
+   "object": "des"
+  },
+  {
+   "subject": "P-099b761347ef",
+   "predicate": "takes_part_in",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 2",
+   "object": "lib",
+   "value": "beneficiary",
+   "presence": "present",
+   "sequence": 1,
+   "speaker": "litigant",
+   "speaker_id": "vil",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-e8812a8cb070",
+   "predicate": "takes_part_in",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 2",
+   "object": "lib",
+   "value": "author",
+   "speaker": "litigant",
+   "speaker_id": "vil",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-6f85635b211e",
+   "predicate": "takes_part_in",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 2",
+   "object": "lib",
+   "value": "petitioner",
+   "presence": "not_there",
+   "speaker": "litigant",
+   "speaker_id": "vil",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-6f85635b211e",
+   "predicate": "spouse_of",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 2",
+   "object": "P-e8812a8cb070",
+   "speaker": "litigant",
+   "speaker_id": "vil",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-e8812a8cb070",
+   "predicate": "father_of",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 2",
+   "object": "jer",
+   "quote": "doña Jeronima Caryllo, su hija",
+   "speaker": "litigant",
+   "speaker_id": "vil",
+   "modality": "alleged"
+  },
+  {
+   "subject": "jer",
+   "predicate": "resides_in",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 2",
+   "value": "Ledesma",
+   "place": "Ledesma",
+   "date": "1559..1566",
+   "quote": "questaba en Ledesma",
+   "speaker": "litigant",
+   "speaker_id": "vil",
+   "modality": "alleged",
+   "date_kind": "within"
+  },
+  {
+   "subject": "P-099b761347ef",
+   "predicate": "was_in",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 2",
+   "place": "Ledesma",
+   "presence": "present",
+   "sequence": 2,
+   "date": "1559..1566",
+   "quote": "abia ido a serbir a doña Jeronima Caryllo",
+   "speaker": "litigant",
+   "speaker_id": "vil",
+   "modality": "alleged",
+   "date_kind": "within",
+   "value": "Ledesma"
+  },
+  {
+   "subject": "jer",
+   "predicate": "employer_of",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 2",
+   "object": "P-099b761347ef",
+   "date": "1559..1566",
+   "speaker": "litigant",
+   "speaker_id": "vil",
+   "modality": "alleged",
+   "date_kind": "within"
+  },
+  {
+   "subject": "P-099b761347ef",
+   "predicate": "other",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 2",
+   "value": "Se había criado con Jerónima Carrillo, hija de la casa",
+   "quote": "por se aber criado con ella",
+   "speaker": "litigant",
+   "speaker_id": "vil",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-099b761347ef",
+   "predicate": "testimony",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 2",
+   "value": "Su curador dice que quedó libre, besó las manos a su amo y siguió sirviendo por su voluntad",
+   "quote": "como muger que ya era libre y se tenia por tal",
+   "speaker": "litigant",
+   "speaker_id": "vil",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-099b761347ef",
+   "predicate": "resides_in",
+   "source": "fc7ae726c70a4",
+   "page": "imágenes 2 y 3",
+   "value": "Toledo",
+   "place": "Toledo",
+   "why": "En casa de Luis Sánchez de Canales",
+   "sequence": 3,
+   "date": "1566",
+   "duration": "tres meses antes de la demanda",
+   "quote": "adonde abia estado tres meses",
+   "speaker": "litigant",
+   "speaker_id": "vil",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-47a1c8dc1772",
+   "predicate": "master_of",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 3",
+   "object": "P-099b761347ef",
+   "date": "1566",
+   "stance": "affirms",
+   "status": "overruled",
+   "reason": "Lo dijo él. Los jueces la declararon libre.",
+   "quote": "la tenia y poseya por justo e derecho titulo de conpra",
+   "speaker": "litigant",
+   "speaker_id": "P-47a1c8dc1772",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-099b761347ef",
+   "predicate": "takes_part_in",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 3",
+   "object": "tol",
+   "value": "claimant",
+   "sequence": 4,
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ],
+   "quote": "libre y no sujeta a cautiberyo",
+   "speaker": "judge",
+   "modality": "ruled"
+  },
+  {
+   "subject": "P-47a1c8dc1772",
+   "predicate": "takes_part_in",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 3",
+   "object": "tol",
+   "value": "defendant",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "ruled"
+  },
+  {
+   "subject": "gag",
+   "predicate": "takes_part_in",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 3",
+   "object": "tol",
+   "value": "judge"
+  },
+  {
+   "subject": "vil",
+   "predicate": "takes_part_in",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 2",
+   "object": "tol",
+   "value": "petitioner"
+  },
+  {
+   "subject": "P-099b761347ef",
+   "predicate": "takes_part_in",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 3",
+   "object": "E-2149880b51c5",
+   "value": "claimant",
+   "outcomes": [
+    {
+     "code": "claim_won",
+     "date": "1567-07-08"
+    }
+   ],
+   "decided_by": "Oidores de la Chancillería de Valladolid",
+   "speaker": "judge",
+   "modality": "ruled"
+  },
+  {
+   "subject": "P-47a1c8dc1772",
+   "predicate": "takes_part_in",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 3",
+   "object": "E-2149880b51c5",
+   "value": "defendant",
+   "presence": "not_there",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant",
+     "date": "1567-07-08"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "ruled"
+  },
+  {
+   "subject": "por",
+   "predicate": "takes_part_in",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 3",
+   "object": "E-2149880b51c5",
+   "value": "mentioned",
+   "presence": "not_there"
+  },
+  {
+   "subject": "jer",
+   "predicate": "takes_part_in",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 2",
+   "object": "E-2149880b51c5",
+   "value": "mentioned"
+  },
+  {
+   "subject": "P-099b761347ef",
+   "predicate": "group",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 3",
+   "value": "LEG.FREED",
+   "term": "libre y no sujeta a cautiberyo",
+   "date": "1567-02-18",
+   "stance": "affirms",
+   "speaker": "judge",
+   "modality": "ruled"
+  },
+  {
+   "subject": "P-099b761347ef",
+   "predicate": "group",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 3",
+   "value": "ORI.MULATO",
+   "term": "mulata",
+   "date": "1567-02-18",
+   "stance": "affirms",
+   "speaker": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-099b761347ef",
+   "predicate": "property",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 3",
+   "value": "Ocho reales al mes de soldada, que le debe Luis Sánchez de Canales",
+   "date": "1567-02-18",
+   "quote": "a razon cada mes de ocho reales",
+   "money": [
+    {
+     "kind": "wage",
+     "amount": "8 real",
+     "system": "CAS",
+     "system_inferred": true,
+     "direction": "in",
+     "per": "month",
+     "payment": "owed",
+     "words": "ocho reales"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "ruled"
+  },
+  {
+   "subject": "por",
+   "predicate": "spouse_of",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 3",
+   "object": "P-47a1c8dc1772",
+   "quote": "muger del dicho Luis Sanchez de Canales",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "guardian_of",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 2",
+   "object": "P-099b761347ef",
+   "date": "1566",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "E-2149880b51c5",
+   "predicate": "follows",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 3",
+   "object": "tol"
+  },
+  {
+   "subject": "tol",
+   "predicate": "follows",
+   "source": "fc7ae726c70a4",
+   "page": "imagen 2",
+   "object": "lib"
+  },
+  {
+   "subject": "P-ab84b245d78e",
+   "predicate": "was_in",
+   "source": "fe1f20a8750df",
+   "page": "imagen 2",
+   "place": "Flandes",
+   "presence": "left",
+   "sequence": 1,
+   "date": "..1568-10",
+   "journey": "flandes-cestona",
+   "quote": "aviendo traydo de Flandes a la villa de Laredo un esclavo de color negro llamado Antonio",
+   "speaker": "litigant",
+   "speaker_id": "P-893614c83b49",
+   "modality": "alleged",
+   "date_kind": "within",
+   "value": "Flandes"
+  },
+  {
+   "subject": "P-ab84b245d78e",
+   "predicate": "was_in",
+   "source": "fe1f20a8750df",
+   "page": "imagen 2",
+   "place": "Laredo",
+   "presence": "arrived",
+   "sequence": 2,
+   "date": "..1568-10",
+   "journey": "flandes-cestona",
+   "speaker": "litigant",
+   "speaker_id": "P-893614c83b49",
+   "modality": "alleged",
+   "date_kind": "within",
+   "value": "Laredo"
+  },
+  {
+   "subject": "P-ab84b245d78e",
+   "predicate": "takes_part_in",
+   "source": "fe1f20a8750df",
+   "page": "imagen 2",
+   "object": "pre",
+   "value": "affected",
+   "presence": "present",
+   "sequence": 3,
+   "speaker": "litigant",
+   "speaker_id": "P-893614c83b49",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-ab84b245d78e",
+   "predicate": "takes_part_in",
+   "source": "fe1f20a8750df",
+   "page": "imagen 3",
+   "object": "esc",
+   "value": "author",
+   "presence": "present",
+   "sequence": 4,
+   "harms": [
+    {
+     "code": "confinement"
+    }
+   ],
+   "duration": "más de cuatro meses encerrado",
+   "speaker": "litigant",
+   "speaker_id": "P-01b6308e6af4",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-ab84b245d78e",
+   "predicate": "was_in",
+   "source": "fe1f20a8750df",
+   "page": "imagen 2",
+   "place": "Deba (Gipuzkoa)",
+   "presence": "bound_for",
+   "date": "..1568-10",
+   "quote": "trayendole preso a la villa de Deva",
+   "speaker": "litigant",
+   "speaker_id": "P-893614c83b49",
+   "modality": "alleged",
+   "date_kind": "within",
+   "value": "Deba (Gipuzkoa)"
+  },
+  {
+   "subject": "P-ab84b245d78e",
+   "predicate": "group",
+   "source": "fe1f20a8750df",
+   "page": "imagen 2",
+   "value": "ORI.NEGRO",
+   "term": "de color negro",
+   "date": "..1568-10",
+   "stance": "affirms",
+   "speaker": "litigant",
+   "speaker_id": "P-893614c83b49",
+   "modality": "alleged",
+   "date_kind": "within"
+  },
+  {
+   "subject": "P-01b6308e6af4",
+   "predicate": "takes_part_in",
+   "source": "fe1f20a8750df",
+   "page": "imagen 2",
+   "object": "pre",
+   "value": "enforcer",
+   "presence": "present",
+   "speaker": "litigant",
+   "speaker_id": "P-893614c83b49",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-01b6308e6af4",
+   "predicate": "takes_part_in",
+   "source": "fe1f20a8750df",
+   "page": "imagen 3",
+   "object": "esc",
+   "value": "mentioned"
+  },
+  {
+   "subject": "san",
+   "predicate": "takes_part_in",
+   "source": "fe1f20a8750df",
+   "page": "imagen 2",
+   "object": "pre",
+   "value": "mentioned"
+  },
+  {
+   "subject": "san",
+   "predicate": "takes_part_in",
+   "source": "fe1f20a8750df",
+   "page": "imagen 2",
+   "object": "E-1d45dbe54ecb",
+   "value": "mentioned"
+  },
+  {
+   "subject": "san",
+   "predicate": "vecino_of",
+   "source": "fe1f20a8750df",
+   "page": "imagen 2",
+   "value": "Valladolid",
+   "place": "Valladolid",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "san",
+   "predicate": "was_in",
+   "source": "fe1f20a8750df",
+   "page": "imagen 2",
+   "place": "Laredo",
+   "presence": "arrived",
+   "date": "..1568-10",
+   "speaker": "litigant",
+   "speaker_id": "P-893614c83b49",
+   "modality": "alleged",
+   "date_kind": "within",
+   "value": "Laredo"
+  },
+  {
+   "subject": "P-893614c83b49",
+   "predicate": "takes_part_in",
+   "source": "fe1f20a8750df",
+   "page": "imagen 3",
+   "object": "pri",
+   "value": "claimant",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    },
+    {
+     "code": "revoked"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "ruled"
+  },
+  {
+   "subject": "P-01b6308e6af4",
+   "predicate": "takes_part_in",
+   "source": "fe1f20a8750df",
+   "page": "imagen 3",
+   "object": "pri",
+   "value": "defendant",
+   "presence": "not_there",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    },
+    {
+     "code": "revoked"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "ruled"
+  },
+  {
+   "subject": "P-ab84b245d78e",
+   "predicate": "takes_part_in",
+   "source": "fe1f20a8750df",
+   "page": "imagen 3",
+   "object": "pri",
+   "value": "affected",
+   "presence": "not_there"
+  },
+  {
+   "subject": "P-893614c83b49",
+   "predicate": "takes_part_in",
+   "source": "fe1f20a8750df",
+   "page": "imagen 4",
+   "object": "E-1d45dbe54ecb",
+   "value": "claimant",
+   "outcomes": [
+    {
+     "code": "claim_lost"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "ruled"
+  },
+  {
+   "subject": "P-01b6308e6af4",
+   "predicate": "takes_part_in",
+   "source": "fe1f20a8750df",
+   "page": "imagen 4",
+   "object": "E-1d45dbe54ecb",
+   "value": "defendant",
+   "outcomes": [
+    {
+     "code": "won_as_defendant"
+    }
+   ],
+   "quote": "devemos asolver e asolvemos al dicho Juan Yvanez de Çubiaurri",
+   "speaker": "judge",
+   "modality": "ruled"
+  },
+  {
+   "subject": "P-01b6308e6af4",
+   "predicate": "testimony",
+   "source": "fe1f20a8750df",
+   "page": "imagen 3",
+   "value": "Dice que gastó más de cuarenta ducados en dar de comer a Antonio y en buscarlo",
+   "quote": "en lo qual su parte avia gastado mas de quarenta d",
+   "money": [
+    {
+     "kind": "expense",
+     "amount": "40.. ducado",
+     "system": "CAS",
+     "system_inferred": true,
+     "direction": "out",
+     "payment": "claimed",
+     "words": "mas de quarenta"
+    }
+   ],
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "esc",
+   "predicate": "follows",
+   "source": "fe1f20a8750df",
+   "page": "imagen 3",
+   "object": "pre"
+  },
+  {
+   "subject": "pri",
+   "predicate": "follows",
+   "source": "fe1f20a8750df",
+   "page": "imagen 3",
+   "object": "esc"
+  },
+  {
+   "subject": "E-1d45dbe54ecb",
+   "predicate": "follows",
+   "source": "fe1f20a8750df",
+   "page": "imagen 4",
+   "object": "pri"
+  },
+  {
+   "subject": "E-1d45dbe54ecb",
+   "predicate": "revokes",
+   "source": "fe1f20a8750df",
+   "page": "imagen 4",
+   "object": "pri"
+  }
+ ],
+ "passages": [
+  {
+   "key": "te",
+   "source": "f9a671f4baee8",
+   "page": "imágenes 1 a 4",
+   "text": "Imagen 1 (fol. 1 recto)\n\nLogroño\n\nContra Juan Esteban de la Cruz, natural de Carmona, vagamundo, de naçion mulato, [tachado] y esclabo, de edad de 32, por blasfemo y aver renegado de nuestra santa fe catholica; viene al Consejo con el voto del tribunal, fol. 156.\n\nTubo prinçipio en 3 de julio de 717, en que D.ª Emeteria Romero dijo que el dia antezedente vio a este reo que iba corriendo tras un muchacho con un palo, que le detubieron unos hombres hechandole en el suelo; i dijo este reo «Cagome en Christo i adoro a la Virgen», i que lo repitio unas ocho vezes; que despues otras tantas vezes dijo «Puta es la Virgen», i que reconoçio la testigo que el reo estaba mui airado y que tambien le pareçia que avia estado en una taberna de alli cerca.\n\nMaria Larria, criada de la antezedente, contexto en todo la cita; i que segun el reo tras el Pastor, no pareçia estar borracho, porque corria mucho sin torzerse a un lado ni a otro.\n\nChristobal Ruiz [tachado: que no se ratifico por ausente] dijo que aviendo caido el reo empezo a deçir «Por vida de Dios, por vida de la Virgen, que me cago en Christo, i la Virgen es una puta».\n\nFrancisco Pison contexto con el antezedente, y añadio que le vio salir de una taberna.\n\nOtros tres canteros que le detubieron contextaron en aver oido al reo las blasfemias referidas.\n\nDiose a calificar la sumaria, i los calificadores dijeron conformes que tenian al reo por sospechoso de lebi.\n\nY en su vista se dio voto de prision en carzeles secretas con embargo de bienes.\n\nPusose en execuçion la prision; se le dieron las audiençias ordinarias, y en ellas declaro ser natural de Sevilla, i que los contenidos en su genealogia [eran] christianos viejos; y que presumia que su prision seria porque aviendo ido a beber [a] una taberna se embriago, proboco el vino, i estubo hechado detras de la puerta de la taberna, que despues se fue al lugar de Torreçilla, y alli el alcalde, porque le dieron notiçia que el reo avia dicho en Logroño que se cagaba en Dios i en la Virgen, le prendio; pero que no se acordaba si lo avia dicho o no.\n\nPusosele la acusaçion; i a los cargos de ella dijo que la mañana del suzeso, estando algunos pobres\n\nImagen 2 (fol. 1 vuelto)\n\nmendicantes de compañia con este reo, apostaron a que repetian los versos que este reo dijo diria; que son los siguientes: «La Virgen fue grande puta, Christo fue grande cabron, Dios en la punta de un cuerno; la lechuga es como Dios, si es la lechuga la Virgen, i el cogollo el Redemptor, con razon puedo deçir: la lechuga es como Dios. Qual fue la que no peco, una dama me pregunta; y como sabio le dije: la Virgen [tachado: hija de puta] fue; grande puta con la calor del verano; i lo fresco del imbierno puede criar una flor, Dios, en la punta de un querno. Qual fue el que murio enclabado, un hombre me pregunto; y io entonzes le respondo: Christo fue; grande cabron». Y que la palabra «puta» apelaba sobre la dama, como la de «cabron» sobre el hombre; i que porque no azertaron, fue a la taberna a veber la azumbre de vino, aviendo antes el reo vebido otra media i mas; que luego llego el muchacho, que se trabo de palabras con él, que el muchacho le dio al reo un empellon i hecho a correr a la calle, que el reo le fue siguiendo con el palo, que unos hombres le detubieron i hecharon en el suelo, i este reo, con la colera que llebaba y el vino, empezo a hechar m[uch]os votos a Christo i dijo las palabras de que se le acusaba, pero que no lo dijo con libertad i conoçimiento, porque él creia en la pureza de Nuestra Señora i en lo que Dios es.\n\nComunico la acusaçion y aviendo concluido, reçibiose la causa a prueba, i ratificandose los testigos de la sumaria, se le dieron en publicaçion; y a los cargos respondio lo mismo que a la acusaçion, y que los versos los dijo sençillamente.\n\n[Al margen: 69] Y aviendo comunicado la publicaçion, articulo defensas de averse emborrachado; se examinaron dos testigos i contextaron en averse vebido el reo solo azumbre y media de vino, y en que aquel dia estaba borracho; i el ultimo testigo añadio que, aun estando el reo en la taberna, despues de aver bebido empezo a deçir «San Juan es mejor que Dios, y la Virgen es puta». Y aviendo concluido,\n\n[Al margen: empiezan desde el fol. 86] en distintas audiençias voluntarias dijo mil disparates en quanto a su naçimiento y discurso de su vida; como era que era natural de la Abana;\n\nImagen 3 (fol. 2 recto)\n\nmudo dos vezes la genealogia; otras vez dijo que era moro de naçion; i finalmente confeso la verdad, de que era natural de Carmona, hijo de una esclaba llamada Maria Magdalena, que lo fue de D.ⁿ Fernando Romero, comisario del Santo Ofiçio, y que este por su muerte les dio libertad, i que este reo estaba bauptizado en la parroquial de San Pedro de dicha ciudad (i todo esto se justifico). Y asimismo confeso que estando en el presidio de Zeuta le cautibaron los moros, que renego, que se caso con una mora, que obserbo i creyo en la ley de Maoma, creiendo salbarse en ella, i sabiendo que era contraria a la de Nuestro Señor Jesu Christo; que se escapo y se vino a España, que le dijeron que si se delataba al Santo Ofiçio le quemarian; y que estaba en animo de pasar a Roma; i que en una barca, porque unos franzeses no le quisieron pasar sin que diera dinero, despues de aver reñido con ellos, dijo el reo que si supiera que el santo que le ayudaba era franzes, se avia de cagar en él; y ultimamente este reo manifesto arrepentimiento.\n\nY estando conclusa la causa, i constado estar medio manco de una mano, se dio en su vista el voto referido.\n\nImagen 4 (cubierta)\n\nLogroño. Juan Esteban de la Cruz.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "tl",
+   "source": "fc890d412c29a",
+   "page": "imágenes 2 y 3",
+   "text": "Imagen 2 (fol. 1 recto)\n\n[Al dorso y cabeza] Executoria a pedimiento del fiscal. Crimen. Alonso Berruguete.\n\nDon Carlos etc. A vos el nuestro corregidor de la villa de Medina del Campo o vuestro logarteniente en el dicho oficio e a cada uno de vos, salud e gracia. Sepades que pleito se trató en la nuestra corte e chancilleria ante los nuestros alcaldes della, entre Antonio de Vera [?], promutor de la nuestra justicia desa dicha villa, demandante, y el licenciado [ilegible: «Valle…»], nuestro fiscal en la dicha nuestra corte e chancilleria, que al dicho pleito asistió, de la una parte; e Luis negro, esclavo de Pedro de Baeça, vecino [?], preso en la carcel publica de la dicha villa, de la otra; sobre que el dicho promutor denunció contra él, diziendo que por la calle [?] publica desa villa, a los Canbios, avia dado de palos a un mr.º [«moro» o «mercadero»: abreviado] que se llama Hernando de Valderas, vecino de Gran[ada, ?]; e sobre las otras cabsas e razones en el proceso del pleito contenidas. En el qual distes sentencia difinitiva, por la qual en efeto condenastes al dicho Luis negro a que le fuesen dados cient açotes publicamente por desa villa encima de un asno, y en pena de destierro de dos años desa dicha villa e su jurisdicion; y en grado della la parte del dicho Luis negro apeló y se presentó en el dicho grado de apelacion ante los dichos nuestros alcaldes con el proceso e autos del dicho pleito, e ante ellos se presentó; e el dicho nuestro fiscal se dixo e alegó de su justicia, e a cada uno se mandó dar [traslado, ?]; e por los dichos nuestros alcaldes visto, dieron en él sentencias en vista y en grado de revista, por las quales en efeto confirmaron la dicha vuestra sentencia en todo e por todo como en ella se contiene, e mandaron que fuese llevada a pura e devida execucion con efeto. E agora el dicho nuestro fiscal nos suplicó e pidió por merced que le mandasemos dar e diesemos nuestra carta executoria de las dichas sentencias que de suso se haze mencion, para que en si fuese guardado y executado lo en ellas contenido, e que sobre ello le proveyesemos como la nuestra merced fuese;\n\nImagen 3 (fol. 1 vuelto; el fol. 2 recto está en blanco)\n\nlo qual visto por los dichos nuestros alcaldes fue acordado que deviamos mandar dar esta nuestra carta para vos en la dicha razon, e nos tovimoslo por bien; por que vos mandamos que luego que con ella fueredes requerido por parte del dicho nuestro fiscal [?], veays el thenor e forma de las dichas sentencias por vos e por los dichos nuestros alcaldes en el dicho pleito en vista y en grado de revista dadas e pronunciadas, que de suso se haze mencion, e las guardeys e cumplays y executeys e fagays guardar, cumplir y executar, e llevedes e lleveys a pura e devida execucion como en ellas se contiene, e contra el thenor e forma dellas no vays ni paseys, ni consintays yr ni pasar en tiempo alguno ni por alguna manera; e no fagades ende al por alguna manera, so pena de la nuestra merced e de diez mill maravedis para la nuestra camara e fisco, so la qual dicha pena mandamos a qualquier escrivano [formulario]. Dada en Valladolid a veynte dias del mes de março de mill e quinientos y veynte e syete años. Los alcaldes Menchaca e Çarate e Avila la libraron. [Rúbricas] Crimen. Alonso Berruguete. El bachiller Padilla.\n\nImagen 4 (fol. 2 vuelto): en blanco, con la filigrana de una mano con estrella.\n\nLectura dudosa: el nombre del promotor, el apellido del fiscal, la abreviatura «mr.º» que califica a Hernando de Valderas y su vecindad, escrita «gran» con signo de abreviación.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "tj",
+   "source": "f39a875f35f66",
+   "page": "imágenes 2 a 4",
+   "text": "Imagen 2 (fol. 1 recto; la tinta traspasa la hoja, y las primeras líneas, con las fórmulas del encabezamiento, se leen solo en parte)\n\nExecutoria a pedimiento de Jorge negro, esclavo de Pedro de Maçariegos, clerigo, preso en la carcel real [?] de la çibdad de Çamora. Crimen. Arias.\n\nDon Carlos etc. A nuestro justicia mayor e a los del nuestro consejo […] alcaldes, alguaziles de la nuestra casa e corte e chancillerias, e a todos los corregidores, alcaldes, merinos e otros juezes e justicias qualesquier, ansi de la çibdad de Çamora como de todas las otras çibdades e villas e logares de los nuestros reynos e señorios […]. Sepades que pleito se trató en la nuestra corte e chancilleria ante los nuestros alcaldes della […] entre el licenciado [ilegible], nuestro fiscal en la dicha nuestra corte e chancilleria, de la una parte, e Jorge negro, esclavo de Pedro de Maçariegos, clerigo, vecino de la dicha çibdad de Çamora, de la otra; el qual dicho pleito primeramente se començó ante el licenciado Cordoba, teniente de corregidor en la dicha çibdad de Çamora, e vino a la dicha nuestra corte e chancilleria en grado de apelacion, sobre razon que el dicho teniente de su oficio hizo proceso [?] […] que el dicho Jorge negro e otros; para saber e averiguar la verdad çerca de ciertas heridas e cuchilladas que fueron dadas a Quero, criado de Juan de Valençia [?]; e por virtud de cierta informacion que sobre ello se tomó [se halló culpado] el dicho Jorge esclavo […] e le fue tomado su dicho al dicho Quero, y si queria querellar del dicho Jorge negro e de otra persona alguna; el qual dixo que no queria querellar dellos al presente por estar como estaba herido; e por parte del promutor de la justicia fue acusado criminalmente el dicho Jorge, diziendo que, estando el dicho Quero çerca de la puerta del dicho su amo, seguro e syn hazer por que mal ni daño deviese resçibir,\n\nImagen 3, página izquierda (fol. 1 vuelto)\n\n[salvo aqui, ?] el dicho Jorge negro e otros con él avian recudido contra él, e le avian dado un bote de lança e otras heridas, de que estubo a punto de muerte; e por ello avian caydo en graves penas, y en ellas pidió fuesen condenados y executadas en sus personas e bienes. Lo qual por parte del dicho Jorge negro fue alegado de su derecho, [negando, ?] que no avia fecho ni perpetrado delito alguno, ni avia culpa en dar heridas ni cuchilladas al dicho Quero, criado del dicho Juan de Valençia, porque en el tiempo que se dezia, en el tiempo que pasó la dicha quistion, él no estaba en la dicha çibdad; pidió ser dado por libre e quito de todo lo que era acusado. E fue concluso el dicho pleito, e las partes fueron resçibidas a prueba [roto] con termino, dentro del qual hizieron sus provanças; dellas se hizo publicacion e fue dicho de bien provado, e sobre ello fue otra vez el dicho pleito concluso. E visto por el dicho licenciado Cordoba, teniente de corregidor, dio en él sentencia difinitiva, por la qual en efeto condenó al dicho Jorge esclavo a [pena que no se ha podido leer entera: «…», con la palabra «destierro» como posible; y otra que «mandó que le fuese dado»], segund que esto e mas largamente en la dicha sentencia se contiene; de la qual por parte del dicho Jorge negro fue apelado, y en el dicho grado de apelacion, e con el proceso e abtos del dicho pleito, Diego [?] Perez de Montalban, en su nombre, se presentó en la dicha nuestra corte e chancilleria ante los dichos nuestros alcaldes, e dixo e alegó por muchos agravios que la dicha sentencia [era ninguna, ?], e pidió la revocasemos [?]; e por el dicho nuestro fiscal fue replicado, e nos suplicó e pidió mandasemos confirmar la dicha sentencia, e condenar al dicho Jorge esclavo en mayores e mas graves penas, faziendo sobre todo cumplimiento de justicia. Sobre lo qual fue concluso el dicho pleito, e visto por los dichos nuestros alcaldes dieron e pronunciaron en él sentencia difinitiva, su tenor de la qual es este que se sigue:\n\nEn el pleito que es ante nos en grado de apelacion entre el licenciado [ilegible: «Salinas» o «Ballemas»], fiscal de Sus Magestades en esta su corte e chancilleria, de la una parte, e Jorge negro, esclavo de Pedro de Maçariegos, clerigo, [preso] en la carcel publica de la dicha çibdad, de la otra: Fallamos, atento los abtos e meritos del proceso deste dicho pleito, que el licenciado Cordoba, teniente de corregidor en la dicha çibdad de Çamora, que del dicho pleito primeramente conosçió, que en la sentencia difinitiva que en él dio e pronunció, de que por parte del dicho Jorge negro fue apelado, que juzgó e pronunció mal; e la parte del dicho Jorge negro apeló bien. Por ende, que devemos revocar e revocamos su juizio del dicho teniente\n\nImagen 3, página derecha (fol. 2 recto)\n\nde corregidor en todo e por todo como en ella se contiene, e la damos por ninguna e de ningund valor e efeto; e haziendo e librando en este dicho pleito lo que de justicia deve ser fecho, que devemos de absolver e absolvemos al dicho Jorge negro de todo lo que es acusado, pedido e demandado por la dicha justicia e fiscal, e le damos por libre e quito de todo ello, e les ponemos perpetuo silençio para que agora ni de aqui adelante, en tiempo alguno ni por alguna manera, no le puedan mas acusar, pedir ni demandar cosa alguna de lo en la dicha demanda [?] e querella contenido. E por esta nuestra sentencia difinitiva, juzgando, ansi lo pronunciamos e mandamos, e syn costas. Licençiatus Menchaca. Licençiatus de Çarate. Bacalarius [?] de Miranda.\n\nE agora por parte del dicho Jorge negro nos fue suplicado e pedido por merced le mandasemos dar nuestra carta executoria de la dicha sentencia, para que fuese guardada e cumplida, e que sobre ello le proveyesemos como la nuestra merced fuese. Lo qual visto por los dichos nuestros alcaldes, e como ninguna de las partes no suplicó de la dicha sentencia en el termino que della pudieran suplicar, e pasó en cosa juzgada, fue acordado que deviamos mandar dar esta nuestra carta executoria para vos, las dichas justicias, en la dicha razon, e nos tovimoslo por bien; por que vos mandamos a todos e a cada uno de vos, segund dicho es, que luego que con ella fueredes requeridos vos o qualquier de vos por el dicho Jorge negro, veays la dicha sentencia difinitiva en el dicho pleito por los dichos nuestros alcaldes dada e pronunciada, que de suso va encorporada, e la guardeys e cumplays e hagays guardar e cumplir en todo e por todo como en ella se contiene, e contra el tenor e forma della no vays ni paseys ni consintays yr ni pasar agora ni en tiempo alguno ni por alguna manera; e le soltedes e hagays [soltar, ?] de la carçel [?] […]; e los unos ni los otros no fagades ni fagan ende al por alguna manera, so pena\n\nImagen 4 (fol. 2 vuelto)\n\nde la nuestra merced e de cada diez mill maravedis para la nuestra camara e fisco, so la qual dicha pena [formulario]. Dada en Valladolid a diez e siete dias del mes de agosto de mill e quinientos e veynte e siete años. Los alcaldes Menchaca, [ilegible] e [ilegible] Miranda la libraron. El bachiller Padilla.\n\nLectura dudosa: el nombre del herido («Quero»), el del amo de este («Juan de Valençia» en el vuelto; en el recto, «Juan de Valençia» o «Palençia»), los apellidos del fiscal y de dos alcaldes, y la pena de la primera sentencia.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "ts",
+   "source": "f18637c1dd010",
+   "page": "imágenes 2 a 4",
+   "text": "Imagen 2 (fol. 1 recto)\n\nExecutoria [a pedimiento] de Domingo de Arteaga. [Rúbrica del escribano]\n\nDon Felipe etc. Al nuestro justicia mayor e a los del nuestro consejo, presidentes e oydores de las nuestras audiencias, alcaldes e alguaziles de la nuestra casa e corte e chancillerias, e a todos los corregidores, asistentes, governadores, juezes, alcaldes, alguaziles, merinos, prebostes, prestameros e otros juezes e justicias qualesquier, ansi del nuestro muy noble e leal señorio e condado de Vizcaya, tierra llana y Encartaciones del, como de todas las otras çibdades, villas e lugares de los nuestros reynos e señorios […] salud e gracia. Sepades que pleito se trató en la nuestra corte e chancilleria ante el nuestro juez mayor de Vizcaya […], y vino ante el dicho nuestro juez mayor en grado de apelacion de ante el licenciado Aguilar, nuestro corregidor de Vizcaya, y hera entre Domingo de Arteaga, de la una parte, e Juan de Sarobe, de la otra, e sus procuradores en sus nonbres, sobre razon que pareçe que el dicho nuestro corregidor dio sentencia entre las dichas partes, su tenor de la qual es como se sigue:\n\nVisto este proçeso que ante mi a pendido e pende entre partes: Domingo de Arteaga, en nonbre de Sancho de Gastañaça, su cuñado, actor demandante, e de la otra, reo defendiente, Juan de Sarobe, e sus procuradores en sus nonbres. Fallo, atento los autos e meritos deste proçeso, quel dicho Domingo de Arteaga, en el dicho nonbre, probó su pedimiento y demanda segund [e como] le conbino probar, por confesion del dicho Juan de Sarobe; y el dicho Juan de Sarobe no hizo probança alguna. En consequençia de lo qual devo de condenar e condeno al dicho Juan de Sarobe, e a su fiador en su nonbre, a que dentro de nobeno dia [después de la notificación, ?] entregue al dicho Domingo de Arteaga el negro sobre que es el presente pleito, tal y tan bueno como él lo resçibió del dicho Sancho de Gastañaça en el reyno de Françia; y no lo entregando, al dicho Domingo le pague su preçio y valor dentro del dicho termino. E por esta mi sentençia difinitiva juzgando, ansi lo pronunçio e mando en estos escriptos\n\nImagen 3, página izquierda (fol. 1 vuelto)\n\ne por ellos, con costas, en que [asimismo] condeno al dicho Juan de Sarobe. El licenciado Aguilar.\n\nLa qual dicha sentencia se dio e rezó por el dicho nuestro corregidor en la dicha [?] villa de Bilbao, a primero [?] dias del mes de jullio de mill e quinientos e sesenta e un años; de la qual dicha sentencia por parte del dicho Juan de Sarobe fue apelado para ante nos y para ante el dicho nuestro juez mayor de Vizcaya, y en el dicho grado de apelacion vino y se presentó ante el dicho nuestro juez mayor de fecho con su poder […] e le fue dada carta conpulsoria [?] en forma. Y la parte del dicho Domingo de Arteaga vino y pareçió ante el dicho nuestro juez mayor […] e se presentó con su poder en seguimiento del dicho pleito, e ante el dicho nuestro juez mayor por una petiçion en que dixo que de la dicha sentencia dada por el dicho corregidor la parte contraria apeló e se presentó ante el dicho nuestro juez mayor, [y en muchos dias no] avia traydo ni presentado el proçeso del dicho pleito […]; por lo qual la dicha apelaçion quedó e fincó desierta, y la dicha sentencia pasada en cosa juzgada; e nos suplicó la mandasemos confirmar […], e le mandasemos dar nuestra carta e provision real para que el dicho Juan de Sarobe truxese e presentase ante el dicho nuestro juez mayor el proçeso de que ansi apeló, so pena de deserçion de la dicha su apelaçion […]; la qual le fue librada, e pareçe que fue notificada al dicho Juan de Sarobe en su persona; el qual no truxo ni presentó ante el dicho nuestro juez mayor el proçeso del dicho pleito en el termino que le fue asinado […]. E visto por el dicho nuestro juez mayor, dio en él sentencia, su tenor de la qual es este que se sigue:\n\nEn el pleito que es entre Domingo de Arteaga e Juan [?] […], su procurador, de la una parte, e Juan de Sarobe e Rodrigo de Carrion, su procurador, de la otra. Fallo que la apelaçion y nulidad questa por parte del dicho Juan de Sarobe de la sentencia difinitiva en este pleito dada\n\nImagen 3, página derecha (fol. 2 recto)\n\ne pronunçiada por el licenciado Aguilar, corregidor de Vizcaya, que deste pleito conosçió, quedó e fincó desierta, y en la dicha sentencia pasó y está pasada en cosa juzgada; por tal la pronunçio e declaro, e ser llevada a devida e entera execuçion, con efeto. E porque la parte del dicho Juan de Sarobe apeló e no prosiguió su apelaçion segund e como devia, condenole en las costas […].\n\nLa qual dicha sentencia se dio e rezó por el dicho nuestro juez mayor de Vizcaya en publica audiencia en la dicha villa de Valladolid, a veynte e [dos, ?] dias del mes de dizienbre de mill e quinientos e sesenta e un años, e fue notificada a los procuradores de las dichas partes en sus personas; […] por ninguna de las dichas partes fue suplicado en el termino que della pudieran e devieran suplicar, e pasó en cosa juzgada. E de pedimiento de la parte del dicho Domingo de Arteaga […] fue acordado que deviamos mandar dar esta nuestra carta executoria […], e por la qual vos mandamos […] que luego que con ella fueredes requeridos por parte del dicho Domingo de Arteaga, veays las dichas sentencias en el dicho pleito entre las dichas partes sobre razon de lo susodicho dadas e pronunçiadas, que de suso van yncorporadas, e las guardeys e cunplays e executeys, e fagays guardar, cunplir y executar e llevar a pura e devida execuçion con efeto […]. E si el dicho Juan de Sarobe dentro de tres [?] dias primeros siguientes despues que con ella fuere requerido no diere e pagare al dicho Domingo de Arteaga, o a quien su poder oviere, seysçientos [?] e diez maravedis de costas, en que fue condenado por el dicho nuestro juez mayor y contra él fueron\n\nImagen 4 (fol. 2 vuelto)\n\ntasadas e moderadas, con juramento de su [parte, ?] […], hagays entrega execuçion en sus bienes, e los vendays e remateys en publica almoneda, e de su valor le hagays entero pago de los dichos maravedis de las dichas costas, con mas las otras costas que en los aver e cobrar a su culpa se le recreçieren. E los unos ni los otros no fagades ni fagan ende al por alguna manera, so pena de la nuestra merced e de diez mill maravedis para la nuestra camara, so la qual dicha pena mandamos a qualquier escrivano publico que para esto fuere llamado [formulario]. Dada en Valladolid a treze dias del mes de henero de mill e quinientos e sesenta e dos años. [Rúbricas, una de ellas del juez mayor.] El licenciado Guevara.\n\nEn ningún lugar se da el nombre del hombre reclamado, ni su edad, ni su precio. Los puntos suspensivos entre corchetes marcan fórmulas o palabras que no se han leído.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "tm",
+   "source": "fc7ae726c70a4",
+   "page": "imágenes 2 a 4",
+   "text": "Imagen 2 (fol. 1 recto)\n\nExecutoria a pedimiento de Maria de Ocanpo en el pleito que trató con Luis Sanchez, mercader, vezino de Toledo. [Al margen] Agosto 1567 años. Secretario Juan Ruiz. [Derechos]\n\nDon Felipe etc. A nuestro justicia mayor e a los del nuestro consejo, presidentes e oydores de las nuestras audiencias, alcaldes e alguaziles de la nuestra casa e corte e chancillerias, y a todos los corregidores, asistentes, governadores, alcaldes mayores e juezes de residencia, e sus lugares tenientes en los dichos oficios, alcaldes hordinarios e otros juezes e justicias qualesquier de estos nuestros reynos en sus lugares e jurediciones, a quien esta nuestra carta executoria fuere mostrada o su treslado signado de escrivano publico, sacado con autoridad de justicia, en publica forma, en manera que haga fee, salud y gracia. Sepades que pleito pasó y se trató en la nuestra corte e chancilleria ante el presidente e oydores de la nuestra audiencia que está e reside en la noble villa de Valladolid, el qual ante ellos vino en grado de apelacion de ante el dotor Gago de Castro, alcalde mayor en la ciudad de Toledo, y era el dicho pleito entre Maria de Ocanpo, vezina de la dicha ciudad, y su procurador, de la una parte, y Luis Sanchez, mercader, vezino de la dicha ciudad, en su ausencia e rebeldia, de la otra, sobre razon que parece que en la dicha ciudad de Toledo, a cinco dias del mes de nobienbre del año pasado de mill e quinientos e sesenta e seis años, ante el dicho alcalde mayor pareció Alonso [?] de Villegas [?] en nonbre de la dicha Maria, su menor, y presentó ante él un pedimiento e demanda contra el dicho Luis Sanchez de Canales, en que dixo que la dicha Maria, su menor, abia sido esclava de Luis del Canpo e doña Leonor Carillo, su muger; y al tienpo que la dicha doña Leonor Caryllo abia fallecido, que abrá siete años poco mas o menos, por el mucho e grande amor que tenia a la dicha Maria, en su testamento y postrimera voluntad abia rogado y encargado al dicho Luis de Canpo, su marido, le diese libertad, aora, desde la sugecion e cautiberyo que tenia; y en cunplimiento de ello, desde a ... muy pocos dias que abia fallecido la dicha doña Leonor Caryllo, y el dicho Luis de Canpo, su marido, abia llamado a la dicha Maria, e declarandole la boluntad que la dicha su muger le abia tenido y tenia en la aber dado libertad, haziendola libre y remitiendole qualquier derecho que en ella y contra ella tenian, le abian dado libertad, haziendola libre y remitiendole qualquier derecho que contra ella tenian; y que la dicha Maria lo abia acetado y besadole las manos por ello al dicho Luis de Canpo, agradeciendole por ello, agradeciendole la merced que le abia hecho en hazerla libre; e reconociendole aquella merced que abian recibido, abia dicho que se queria quedar en serbicio del dicho Luis de Canpo como abia de serbir en otra parte; el qual lo abia tenido por bien, y ansi se abia quedado en la casa y serbicio del dicho Luis de Canpo desde algunos dias, como muger que ya era libre y se tenia por tal, de consentimiento del dicho Luis de Canpo abia ido a serbir a doña Jeronima Caryllo, su hija, questaba en Ledesma, por saber que tanbien le tenia mucho amor y boluntad por se aber criado con ella; y en su serbicio estando con la dicha doña Jeronima Caryllo, se abia sido trayda con la dicha ala [?] doña Jeronima Caryllo […] a la casa del dicho Luis Sanchez de Canales, adonde abia estado tres meses, teniendole por muger libre como lo era; y entonces era venido a su noticia que el dicho Luis Sanchez de Canales la tenia por esclava, diziendo que él la abia conprado; y porque aquello no podia perjudicar a la dicha su menor, pidió al dicho señor alcalde mayor declarase la dicha Maria su menor ser libre y no sujeta a cautiberyo alguno, y condenase y conpeliese al dicho Luis Sanchez\n\nImagen 3, página izquierda (fol. 1 vuelto; la hoja está rota arriba)\n\nde Canales […] pagase todo aquel tienpo que le abia serbido y de alli adelante […], a razon de seys [?] honestos reales cada mes, que [segun] comun estimacion abia balido y balia el dicho serbicio, y le mandase que de alli adelante no la nonbrase su esclaba ni husase de ello, sobre que pidió justicia y costas. Y presentado el dicho escrito de pedimiento y demanda, el dicho Alonso [?] de Villegas en el dicho nonbre pidió lo en él contenido; y por quanto el dicho Luis Sanchez de Canales tenia en su casa a la dicha Maria [e por] fuerça, e para que no saliese ni tubiese libertad en el nonbramiento de curador y siguiese su justicia, le pidió la mandase llebar ante sí para probeerla del tal curador. De lo qual el dicho alcalde mayor mandó dar treslado a la otra parte, y se diese mandamiento para llebar a la dicha Maria ante él; despues de lo qual parece que el dicho Alonso [?] de Villegas fue nonbrado e probeydo por curador de la dicha Maria, y se le discernió la dicha curadoria. Y la dicha demanda fue notificada al dicho Luis Sanchez en su persona, y se concluyó el dicho pleito, e las partes fueron recebidas a prueba en forma y con cierto termino. Y el dicho Luis Sanchez de Canales, poniendo exeçiones contra la dicha demanda, en un escrito que ante el dicho alcalde presentó, dixo que [a la dicha Maria no se la debia tener, ?] por libre por lo siguiente: lo primero, por no ser pedido [?] por parte que lo era la dicha Maria; e porque no contenia berdadera relacion, la qual negaba como en ella se contenia; y porque la dicha Maria era su esclaba cautiba, abida de buena guerra [?], nacida de casa [?] de muger esclaba sujeta a cautiberyo, y lo abia sido de la persona que se la bendió, e por tal esclaba la tenia y poseya por justo e derecho titulo de conpra; y porque su ama de la dicha Maria, que dezia en su demanda que abia encomendado a su marido que ella la [a]orrase, nunca jamas abia hecho tal fidecomiso, a lo menos por testamento o por escritura solene; ni el dicho su marido, a quien dezian que se lo abia encomendado, fue su heredero ni obligado a cunplir la dicha encomienda y fidecomiso; que la dicha su ama tenia parte alguna [?] en la dicha Maria esclaba, porque toda ella era de la persona que a él se la abia bendido; y en caso negado que alguna parte tubiera o biera hecho el fidecomiso la dicha su ama, los otros partes [?] no era libre; en casa del dicho Luis del Canpo, contenido en su demanda, abia criado a la dicha Maria, e quando, caso negado, le hubiera dicho alguna palabra que tocase de lo contenido, al dicho ahorro [?] e libertad fecho por testamento o escritura solene, o a lo menos en presencia de cinco testigos, no seria ahorro ni libertad para que se pudiese ayudar la dicha Maria cosa de lo contenido en su demanda; e aun demas de ello, parecia que la ley de partida, en aquel caso, ablaba y requeria que, seyendo [?] fuese mayor de diez y siete años, lo qual todo faltaba; [e] a la ley [?] por manera que no abia causa ni razon alguna para que a la dicha Maria pronunciase la dicha libertad que pedia, ni aliende de mas contenido en su demanda. Por lo qual pidió al dicho alcalde mayor le declarase, asolviese e diese por libre, y le pusiese a la parte contraria perpetuo silencio, sobre que pidió justicia y costas. Del qual dicho escrito de exeçiones por el dicho alcalde mayor fue mandado dar treslado a la otra parte, y por su parte contra ello se le dixo e replicó lo contrario dentro del termino probatorio; por las dichas partes se hizieron ciertas probanças por testigos, y de ellos se pidió y hizo publicacion, y sobre ello se concluyó el dicho pleito. Por el qual visto, el dicho dotor Gago de Castro [escrito «Castillejo»], alcalde mayor susodicho, dio y pronunció en él sentencia difinitiba, su tenor de la qual es como se sigue:\n\nEn el pleito e causa que es y pende entre partes, de la una, atora demandante, Maria de Ocanpo, mulata, y su curador en su nonbre, y de la otra, reo defendiente, Luis Sanchez de Canales, mercader, vezino desta ciudad, sobre las causas e razones en el proceso del dicho pleito contenidas, a que\n\nImagen 3, página derecha (fol. 2 recto; la hoja está rota arriba)\n\nme refiero. Et fallo que debo declarar [e declaro a] la dicha Maria de Ocanpo por libre y no sujeta a cautiberyo ni serbicio [?] alguno, y por tal libre la [doy] e la do, e la pronuncio e declaro; y condenar e condeno al dicho Luis Sanchez a que dé [e] pague a la dicha Maria la soldada que le debiere desde la litiscontestacion deste dicho pleito asta la real restitucion de la dicha libertad, a razon cada mes de ocho reales; a la qual reserbo su derecho a salbo para cobrar los demas salaryos que biere que le conbiene; y ansi mesmo reserbo su derecho a salbo al dicho Sanchez de Ocaña [sic] para que, sobre la paga de la dicha Maria, pida e siga su justicia a quien y como biere bisto [?] le fuere. Y por esta mi sentencia ansi lo pronuncio y mando, juzgando, sin otra condenacion de costas. El dotor Gago de Castro.\n\nLa qual dicha sentencia el dicho alcalde mayor dio y pronunció en la dicha ciudad de Toledo a diez y ocho dias del mes de febrero deste presente año de mill e quinientos e sesenta y siete años; la qual parece fue notificada al curador y procurador de las dichas partes en sus personas; y de la dicha sentencia por parte del dicho Luis Sanchez fue apelado para ante nos y para ante quien y con derecho debia; y ansi mesmo por parte de la dicha Maria del Canpo y su curador, de no mandar el dicho alcalde mayor executar la dicha sentencia, al menos en quanto a la libertad, sin enbargo de la apelacion por la parte contraria interpuesta, fue apelado para ante nos y para ante quien y con derecho debia; y en prosecucion de la dicha apelacion ynterpuesta, por parte de la dicha Maria del Canpo, su procurador en su nonbre se presentó en la dicha nuestra audiencia ante los dichos nuestros presidente e oydores con el proceso e autos del dicho pleito, en grado de apelacion; y se le dio y libró nuestra carta e probision real de enplazamiento para que el dicho Luis Sanchez viniese o enbiase a la dicha nuestra audiencia, dentro de cierto termino y con ciertos apercebimientos, en seguimiento del dicho pleito, a dezir e alegar de su derecho y ser y estar presente a la vista y determinacion del, hasta la sentencia difinitiba, segun en la dicha nuestra carta e probision real mas largamente se contiene. La qual parece fue notificada a Maria de Portuondo [?], muger del dicho Luis Sanchez de Canales, en su persona, por defeto del susodicho no estar en la ciudad y de no benir en seguimiento del dicho pleito; sobre que pidió justicia, e costas de la dicha peticion. Por los dichos nuestros presidente e oydores fue mandado dar treslado a la otra parte, y sobre ello se concluyó el dicho pleito. El qual visto por los dichos nuestros presidente e oydores, dieron y pronunciaron en él sentencia difinitiba, su tenor de la qual es como se sigue:\n\nEn el pleito que es entre Maria de Ocanpo, vezina de la ciudad de Toledo, y Cristobal de Madrigal, su procurador, de la una parte, y Luis Sanchez, mercader, vezino de la dicha ciudad, en su ausencia e rebeldia, de la otra. Fallamos que el dotor Gago de Castro, alcalde mayor en la dicha ciudad de Toledo, que deste pleito conoció, en la sentencia difinitiba que en él dio y pronunció, de que por las dichas partes fue apelado, juzgó y pronunció bien, y las dichas partes apelaron mal; por ende, debemos confirmar e confirmamos su juizio y sentencia del dicho alcalde mayor, la qual mandamos sea llebada a debido efeto como en ella se contiene; e no hazemos condenacion de costas; y por esta nuestra sentencia difinitiba ansi lo pronunciamos y mandamos. El licenciado Melchor de Durango. El licenciado [ilegible: «Arpide»].\n\nDe la qual dicha sentencia los dichos nuestros presidente e oydores dieron e pronunciaron, estando haziendo audiencia, en la dicha villa de Valladolid a ocho dias del mes de julio deste presente año de mill e quinientos e sesenta y siete años, estando presentes los procuradores de las dichas partes, a los quales se notificó en sus personas; y para la notificacion al dicho Sanchez se dio la dicha sentencia signada de Juan Ruiz, nuestro escrivano de camara e de la dicha causa; la qual parece fue notificada al dicho Luis Sanchez de Canales en su persona; y de la dicha sentencia por ninguna de las partes fue suplicado, y pasó en cosa juzgada. E aora pareció ante nos, presidente e oydores, la parte de la dicha Maria de Ocanpo, y atento que de la dicha sentencia, por la parte contraria no\n\nImagen 4 (fol. 2 vuelto)\n\nse abia suplicado, nos pidió y suplicó le mandasemos dar nuestra carta executoria de las dichas sentencias en el dicho pleito dadas, para que lo que en ellas contenido le fuese guardado, cunplido y executado, e que sobre ello probeyesemos como la dicha nuestra merced fuese. Lo qual visto por el licenciado Hernan Belazquez, oydor de la dicha nuestra audiencia e del nuestro consejo, a quien lo susodicho por los dichos nuestros presidente e oydores fue cometido, probeyó acerca de ello un auto e mandamiento, señalado de la rubrica de su firma, del tenor siguiente:\n\n«Visto este proceso e autos del, y visto este negocio por el señor licenciado Hernan Belazquez, oydor de la audiencia de Su Magestad y del su consejo, en Valladolid, a ocho dias del mes de agosto de mill e quinientos e sesenta y siete años, dixeron que mandaban e mandaron dar carta executoria de Su Magestad a la parte de Maria de Ocanpo de las sentencias difinitibas en este pleito dadas, atento que de la sentencia de vista por ninguna de las partes abia sido suplicado.» Y conforme al dicho auto, e de pedimiento de la parte de la dicha Maria de Ocanpo, por los dichos nuestros presidente e oydores fue acordado que debiamos mandar dar esta nuestra carta executoria para bos, los dichos juezes y justicias, en la dicha razon, y nos tubimoslo por bien; por que bos mandamos a todos e a cada uno de bos en los dichos bros lugares y jurediciones que luego que con esta nuestra carta executoria, o con el dicho su treslado signado de escrivano segun dicho es, fueredes requeridos por parte de la dicha Maria de Ocanpo, beays las dichas sentencias difinitibas […] por el dicho dotor Gago de Castro, alcalde mayor en la dicha ciudad de Toledo, y por los dichos nuestros presidente e oydores dadas y pronunciadas, que de suso en esta nuestra carta executoria ban yncorporadas, e las guardeys e cunplays e executeys, e hagays que sean llebadas a debido efeto en todo e por todo segun e como en las dichas sentencias se contiene […]; e contra el tenor y forma de lo en ellas contenido no bays ni paseys ni consintays yr ni pasar por alguna manera, so pena de la nuestra merced e de cada diez mill maravedis para la nuestra camara e fisco […]. Dada en la noble villa de Valladolid a veynte e ocho dias del mes de agosto, año de mill e quinientos e sesenta y siete años. Libraronla los señores licenciados Hernando de Vera [?] y Melchor de Durango, oydores.\n\nLectura dudosa: el nombre del curador («Al.º de Villegas»), el de la mujer del mercader («Portuondo» o parecido), el precio mensual que pedía la demanda (el de la sentencia, «ocho reales», se lee bien), y los pasajes entre corchetes, donde el papel está roto. A la dueña el documento la llama «doña Leonor Caryllo» y a su marido unas veces «Luis del Canpo» y otras «Luis de Canpo»; la ficha del archivo escribe «Luis de Ocampo y Leonor de Carrillo».",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "ta",
+   "source": "fe1f20a8750df",
+   "page": "imágenes 2 a 4",
+   "text": "Imagen 2 (fol. 1 recto)\n\nExecutoria a pedimiento de Juan Yvanez de Çubiaurri en el pleito que trató con Agustin de Çarate. [Al margen] Jullio 1571. [Escribano] A. Vazquez.\n\n[Formulario del rey don Felipe a sus justicias.] Sepades que pleito [pasó e se trató] en la nuestra corte e chancilleria ante el presidente e oydores […], entre Agustin de Çarate, nuestro contador de [mercedes, e su procurador en su nonbre], de la una parte, e Juan Yvanez de [Çubiaurri, alcalde que fue de la] hermandad de la villa de Çestona, [de la otra; el qual primeramente] se començó [por nueva demanda], sobre razon que parece [que] en la dicha villa de Valladolid, a diez e nueve dias del mes de otubre del año pasado de mill e quinientos e [cifra tachada y sin leer] años, en la nuestra corte e chancilleria, ante los dichos nuestro presidente e oydores, estando haziendo audiençia publica, parescio ante […] de Ordas [?], nuestro escrivano que fue de camara, la parte del dicho contador Agustin de Çarate, e presentó ante ellos una petiçion de demanda contra el dicho Juan Yvanez de Çubiaurri, en que dixo que […] Gaspar de Santiago, vezino desta villa, aviendo traydo de Flandes a la villa de Laredo un esclavo de color negro llamado Antonio, que el dicho su parte le dio para que truxese a su cargo, despues de llegado a Laredo el dicho esclavo se fue el camino de [Françia, ?], e llegando a la dicha villa de Çestona, [ciertas personas, ?] que estavan labrando en el campo le avian preso; e trayendole preso a la villa de Deva, de donde ellos eran, avia salido al camino el dicho Juan Yvanez, e por fuerça e contra la voluntad de los suso dichos se lo quitó, diziendo que le avian prendido en el termino de la dicha villa de Çestona; e teniendole preso, avia escrito con un mensajero a la villa de Laredo […] que avia preso un negro […] que no savia cuyo fuese; por virtud de la qual el dicho Gaspar de Santiago, avida informaçion, [envió] con una persona propia [a pedir] que le entregase el dicho negro; y el dicho alcalde […] de que avia cobrado de la dicha persona çien reales e mas por [razón, ?] de costas e otros gastos\n\nImagen 3, página izquierda (fol. 1 vuelto; el papel tiene agujeros)\n\n[…] y no avia querido entregar el dicho negro, diziendo [que le avian de dar] tres o quatro ducados de lo que avia comido, y en termino de veinte dias que el dicho su mensajero [de]tuvo dineros para ello […]; [e] le avia de bolver a casa a la villa de Laredo para dar cuenta a su parte de lo que pasava; y bolviendo con recado bastante para traerse el dicho negro, el dicho alcalde no se le avia querido dar, diziendo que se le avia soltado [de] la carçel e se avia desapareçido y ausentado; lo qual ansi avia pasado, e avia sido por dolo e culpa e negligençia del dicho alcalde. Por ende, que nos suplicava que, avida su relaçion por verdadera, en tanta parte della que bastante fuese a fundamento de su intençion, por aquella forma e manera que de derecho mejor lugar oviese, condenasemos al dicho Juan Yvanez a que diese e restituyese al dicho su parte el dicho su esclavo, e no se le pudiendo dar [le pagase] lo que valia, [suma que no se ha podido leer], con las costas, [un renglón sobre letras de Flandes, sin leer entero]; e juró en anima del dicho su parte que esta demanda no la ponia maliçiosamente […], para lo qual pidió justiçia e costas.\n\nLa qual dicha petiçion presentada, los dichos nuestros presidente e oydores […] fuese dado. E por el dicho contador Agustin de Çarate […] fue pedido le mandasemos dar […] nuestra carta de enplazamiento, inserta en ella la dicha demanda; por la qual enviamos a mandar al dicho Juan Yvanez de Çubiaurri que dentro de çierto termino […] viniese o enviase a la dicha nuestra audiençia, ante los dichos nuestro presidente e oydores, en seguimiento della, por si o su procurador bastante, a responder a la demanda e poner contra ella sus exeçiones e defensiones […]; con aperçibimiento […] que en ella los dichos presidente e oydores […] segund que mas largamente en la dicha nuestra carta e provision real se contenia. La qual pareçe que se notificó al dicho Juan Yvanez en su persona; e le fueron acusadas las rebeldias en tiempo y en forma, por que no vino [ni envió] en seguimiento del dicho pleito e causa. […] De la dicha demanda puesta […] e sobre ello fue el dicho pleito concluso, e las partes resçividas a prueva en forma, con çierto termino, dentro del qual por parte del dicho contador Agustin de Çarate fue hecha çierta provança, e por la otra parte se presentaron çiertas escripturas para en guarda de su derecho; de la dicha provança se hizo publicaçion, e de las dichas escripturas se mandó dar treslado, e sobre ello fue el dicho pleito concluso; el qual visto por los dichos nuestro presidente e oydores, dieron e pronunçiaron en él sentençia difinitiva del tenor siguiente:\n\nEn el pleito que es entre Agustin de Çarate, contador de merçedes de Su Magestad, e […] de Salas, su procurador, de la una parte, e Juan Yvanez de Çuviarri, alcalde que fue de la hermandad de la villa de Çestona, en su ausençia e rebeldia, de la otra: Fallamos que la parte del dicho Agustin de Çarate probó su petiçion e demanda, e lo que de yuso será contenido; damos e pronunçiamos su intençion por bien provada, e que el dicho Juan Yvanez de Çubiaurri no provó cosa alguna. Por ende, que devemos condenar e condenamos al dicho Juan Yvanez de Çubiaurri a que dentro de nueve dias primeros siguientes\n\nImagen 3, página derecha (fol. 2 recto; falta un pedazo grande a la derecha)\n\n[despues] que para ello fuere requerido con la carta executoria de esta [nuestra sentençia], dé y pague al dicho contador Agustin de [Çarate], o a quien su poder para ello oviere, [çifra leída solo en su final: «-enta»] ducados por razon del esclavo en la dicha demanda contenido; e no hazemos condenaçion de costas. E por esta nuestra sentençia difinitiva, juzgando, ansi lo pronunçiamos e mandamos. [Dos firmas de lectura dudosa: «El dotor Santillan [?]…», «el liçenciado … de Errada [?]».]\n\nLa qual dicha sentençia, suso encorporada, se dio e pronunçió por los dichos nuestros presidente e oydores en la dicha villa de Valladolid a veinte e seis [?] dias del mes de otubre del año pasado de mill e quinientos e sesenta e ocho [?] años, e se notificó a la parte del dicho contador Agustin de Çarate en su persona, e [se mandó] dar otra al pie del dicho contador Agustin de Çarate […] para notificarla al dicho Juan Yvanez de Çubiaurri […]; e por la qual pareçe se notificó. Su procurador de la otra parte, e en su nonbre, se presentó ante los dichos nuestro presidente e oydores [con una petiçion] en grado de suplicaçion, en que dixo […] la dicha sentençia […] e, hablando con el acatamiento devido, era de enmendar y revocar por lo siguiente: lo primero, por lo general; e porque la demanda puesta por el suplicado contra su parte no avia sido puesta por parte ni en forma, y carecia de […] verdadera, e la negava […]; e porque como […] deponian los [testigos …] en este pleito presentados […]; porque el suplicante [?], siendo alcalde de la hermandad de la v[illa …] esclavo sobre que se trae este pleito le avia te[nido …] en un aposento alto de su casa, porque [no] avia carçel, y por averse quemado la dich[a …] ençerrandole [?] mas de quatro meses e atado en el […] e dicho [?] avia andado haziendo diligen[cias …] para que pareçiese el dueño […]; e estando en la dicha prision e […] la dicha casa e que estava […]; e despues otro dia por la mañana, que [su] parte avia ido a dar [?] […] çinco o seis [?] […] e juntamente avian mandado buscar […] avian hecho para que pareçiese, e nunca se podia […]; en lo qual su parte avia gastado mas de quarenta d[ucados …]. Por ende nos pedia e suplicava […] absolviesemos a su parte de la dicha demanda e pusiesemos sobre ello a la otra parte perpetuo silençio; e por via de reconvençion, o en la mejor forma que lugar oviese de derecho, mandasemos restituir e pagar los dichos quarenta e mas ducados que avia gastado en dar de comer al dicho esclavo e en aquellas diligençias […]; sobre que pidió cumplimiento de justiçia […]\n\nImagen 4 (fol. 2 vuelto)\n\nDe la qual dicha petiçion por los dichos nuestros presidente e oydores fue mandado dar treslado a la otra parte; e por parte del [dicho contador …] se dixo e alegó de lo contrario […]; e sobre ello fue el dicho pleito concluso, e las partes resçividas a prueva en forma, con çierto termino, dentro del qual por parte del dicho Juan Yvanez de Çubiaurri se hizo çierta provança, de que se hizo publicaçion, e sobre ello fue el dicho pleito concluso; el qual visto por los dichos nuestro presidente e oydores, dieron e pronunçiaron en él sentençia difinitiva en grado de revista, del tenor siguiente:\n\nEn el pleito que es entre Agustin de Çarate, contador de merçedes de Su Magestad, e Juan [?] de Salas, su procurador, de la una parte, e Juan Yvanez de Çubiaurri, alcalde que fue de la hermandad de la villa de Çestona, e […] de Antezana [?], su procurador, de la otra: Fallamos, atentas las nuevas provanças e presentadas en este grado de suplicaçion, que la sentençia difinitiva en este pleito dada e pronunçiada por algunos de los oydores desta real audiençia de Su Magestad, de que por parte del dicho Juan Yvanez de Çubiaurri fue suplicado, es de enmendar; e para la enmendar la devemos revocar e revocamos; e haziendo lo que de justiçia deve ser fecho, devemos asolver e asolvemos al dicho Juan Yvanez de Çubiaurri de la demanda en este pleito puesta por parte del dicho Agustin de Çarate, a la qual en esta razon ponemos perpetuo silençio, para que sobre lo contenido en la dicha demanda no le pida ni demande mas cosa alguna en tiempo alguno; e no hazemos condenaçion de costas. E por esta nuestra sentençia difinitiva en grado de revista ansi lo pronunçiamos e mandamos. [Firmas de lectura dudosa; la última, «don Pedro [?] de Castilla».]\n\nLa qual dicha sentençia, suso encorporada, se dio [e] pronunçió por los dichos nuestro presidente e oydores, estando haziendo audiençia, en la dicha villa de Valladolid a diez e [seis, ?] dias del mes de [jullio, ?] deste presente año de mill e quinientos e setenta e un años, e se notificó a los procuradores de las dichas partes […]. E agora por parte del dicho Juan Yvanez de Çubiaurri nos fue suplicado le mandasemos dar nuestra carta executoria de la dicha sentençia de revista […] para que le fuese guardada, cumplida [e executada]. Lo qual visto por los dichos nuestro presidente e oydores, fue acordado que deviamos mandar dar esta nuestra carta executoria para vos, los dichos juezes e justiçias […]; por que vos mandamos que, luego que con ella fueredes requeridos […] por parte del dicho Juan Yvanez de Çubiaurri, veais la sentençia difinitiva en grado de revista […] e la guardeis […]; e los unos ni los otros no hagades ende al, so pena de la nuestra merçed e de diez mill maravedis para la nuestra camara […]. Dada en la villa de Valladolid a diez e siete dias del mes de jullio de mill e quinientos e setenta e un años. Va librada de los señores liçenciado Ximenez Ortiz e liçenciado don Pedro [?] de Castro [?].\n\nLectura dudosa o perdida: el año de la demanda (la cifra está tachada y corregida), las dos sumas en ducados (lo que pedía Zárate y lo que mandó pagar la primera sentencia, que termina en «-enta»), el día de las dos sentencias, el año de la primera («sesenta e ocho», muy probable), los apellidos de los procuradores y de los oidores, y todo lo que se perdió con el pedazo que falta en el folio 2 recto. Entre lo perdido está la explicación del alcalde sobre cómo desapareció Antonio.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  }
+ ],
+ "readings": [
+  {
+   "source": "f9a671f4baee8",
+   "images_read": "Las 4, enteras",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "fc890d412c29a",
+   "images_read": "Las 4: la 1 es la carátula y la 4 está en blanco. Entero, menos cinco palabras dudosas",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "f39a875f35f66",
+   "images_read": "Las 4: la 1 es la carátula. La tinta traspasada tapa parte de las fórmulas y la pena de la primera sentencia",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "f18637c1dd010",
+   "images_read": "Las 4: la 1 es la carátula. Entero, menos fórmulas y palabras sueltas",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "fc7ae726c70a4",
+   "images_read": "Las 4: la 1 es la carátula. Entero, menos lo que falta por dos roturas",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "fe1f20a8750df",
+   "images_read": "Las 4: la 1 es la carátula. Falta un pedazo grande del folio 2 recto y algunas líneas no se han podido leer",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "E-f04fd4fbb677",
+   "what": "description_es",
+   "before": "De Carmona. La ficha lo llama vagabundo y mulato. Dato de la ficha del catálogo; el expediente no se ha leído y no consta el resultado.",
+   "after": "En Logroño, Juan Esteban de la Cruz corría detrás de un muchacho con un palo. Unos hombres lo tiraron al suelo y él insultó a Cristo y a la Virgen. La Inquisición lo encerró en julio de 1717. Lo llama vagabundo, mulato y esclavo, natural de Carmona. Contó en la cárcel que los moros lo habían cautivado en Ceuta y que renegó allí. El resumen dice que el tribunal votó, pero no dice qué: no consta el resultado.",
+   "cause": "omitted_context",
+   "reason": "El documento ya se ha leído, y no solo el catálogo. Se han leído las imágenes del documento en PARES (3693025)."
+  },
+  {
+   "about": "P-af462d1f32db",
+   "what": "summary_es",
+   "before": "De Carmona, llamado mulato y vagabundo. Causa de la Inquisición por blasfemo y renegado, 1717. Conocido solo por la ficha del catálogo.",
+   "after": "Nació en Carmona, hijo de María Magdalena, esclava de un comisario de la Inquisición. El amo los liberó al morir. Lo cautivaron los moros en Ceuta, renegó, se casó con una mora y se escapó a España. En 1717, con 32 años, la Inquisición de Logroño lo procesó por blasfemo y renegado. Lo llamaban mulato y vagabundo. No se conoce la sentencia.",
+   "cause": "omitted_context",
+   "reason": "El documento ya se ha leído, y no solo el catálogo. Se han leído las imágenes del documento en PARES (3693025)."
+  },
+  {
+   "about": "E-9553c7c569fd",
+   "what": "title_es",
+   "before": "Luis Negro, esclavo, acusado de una agresión en Medina del Campo",
+   "after": "Luis Negro, esclavo, condenado a cien azotes por una agresión en Medina del Campo",
+   "cause": "omitted_context",
+   "reason": "El título decía «acusado»: el documento da la condena. Se han leído las imágenes del documento en PARES (510836)."
+  },
+  {
+   "about": "E-9553c7c569fd",
+   "what": "description_es",
+   "before": "Es esclavo de Pedro de Baeza, de Medina del Campo. Lo acusa el fiscal. Esclavo en Medina del Campo; causa por una agresión. Dato de la ficha del catálogo; no leído en imagen.",
+   "after": "Era esclavo de Pedro de Baeza, de Medina del Campo. El promotor de la villa lo acusó de dar de palos a Hernando de Valderas en la calle. El corregidor lo condenó a cien azotes por la villa, montado en un asno, y a dos años de destierro. Luis apeló desde la cárcel. La Chancillería confirmó la pena dos veces. A petición del fiscal, mandó cumplirla.",
+   "cause": "omitted_context",
+   "reason": "El documento ya se ha leído, y no solo el catálogo. Se han leído las imágenes del documento en PARES (510836)."
+  },
+  {
+   "about": "P-a139d71524ea",
+   "what": "summary_es",
+   "before": "Esclavo en Medina del Campo; causa por una agresión. Conocido solo por el catálogo.",
+   "after": "Esclavo de Pedro de Baeza en Medina del Campo. En 1527 lo condenaron a cien azotes y dos años de destierro por una agresión: dar de palos a Hernando de Valderas. Apeló y perdió.",
+   "cause": "omitted_context",
+   "reason": "El documento ya se ha leído, y no solo el catálogo. Se han leído las imágenes del documento en PARES (510836)."
+  },
+  {
+   "about": "P-2f7aaa334bc6",
+   "what": "summary_es",
+   "before": "Vecino de Medina del Campo. Lo nombra la ficha de un pleito en 1527: «Luis Negro, esclavo, acusado de una agresión en Medina del Campo».",
+   "after": "Vecino de Medina del Campo y amo de Luis Negro, esclavo, condenado en 1527 por una agresión en Medina del Campo.",
+   "cause": "omitted_context",
+   "reason": "El título del suceso que citaba ha cambiado. Se han leído las imágenes del documento en PARES (510836)."
+  },
+  {
+   "about": "E-95ac073edb13",
+   "what": "title_es",
+   "before": "Causa por heridas contra Jorge Negro, esclavo de Pedro de Mazariegos",
+   "after": "Absuelven a Jorge Negro, esclavo de Pedro de Mazariegos, de la causa por heridas",
+   "cause": "omitted_context",
+   "reason": "El título no decía el final. Se han leído las imágenes del documento en PARES (496271)."
+  },
+  {
+   "about": "E-95ac073edb13",
+   "what": "description_es",
+   "before": "Esclavo de Pedro de Mazariegos, de Zamora; causa por heridas en 1527 y por la muerte de Alonso de San Miguel en 1529. Dato de la ficha del catálogo; no leído en imagen.",
+   "after": "Jorge era esclavo de un clérigo de Zamora, Pedro de Mazariegos. Lo acusaron de herir con una lanza a Quero, criado de Juan de Valencia. Dijo que no estaba en la ciudad. El teniente de corregidor lo condenó y él apeló. La Chancillería anuló la condena y lo absolvió, sin costas. Fue en agosto de 1527. En 1529 tuvo otra causa, por la muerte de Alonso de San Miguel.",
+   "cause": "omitted_context",
+   "reason": "El documento ya se ha leído, y no solo el catálogo. Se han leído las imágenes del documento en PARES (496271)."
+  },
+  {
+   "about": "P-c9e0510b81a3",
+   "what": "summary_es",
+   "before": "Esclavo de Pedro de Mazariegos, de Zamora; causa por heridas en 1527 y por la muerte de Alonso de San Miguel en 1529. Conocido solo por el catálogo.",
+   "after": "Esclavo de Pedro de Mazariegos, clérigo de Zamora. En 1527 la Chancillería lo absolvió de una causa por heridas. En 1529 tuvo otra, por la muerte de Alonso de San Miguel, que solo se conoce por el catálogo.",
+   "cause": "omitted_context",
+   "reason": "El documento ya se ha leído, y no solo el catálogo. Se han leído las imágenes del documento en PARES (496271)."
+  },
+  {
+   "about": "P-6eaa55c93be2",
+   "what": "summary_es",
+   "before": "Vecino de Zamora, amo de Jorge Negro.",
+   "after": "Clérigo y vecino de Zamora, amo de Jorge Negro.",
+   "cause": "omitted_context",
+   "reason": "El documento lo llama clérigo. Se han leído las imágenes del documento en PARES (496271)."
+  },
+  {
+   "about": "E-476a5c14485b",
+   "what": "title_es",
+   "before": "Pleito por «el negro» recibido en Francia por Juan de Sarobe",
+   "after": "Queda firme la sentencia contra Juan de Sarobe por el hombre negro que recibió en Francia",
+   "cause": "omitted_context",
+   "reason": "El título, «Pleito por «el negro» recibido en Francia por Juan de Sarobe», no decía el final. Se han leído las imágenes del documento en PARES (3740380)."
+  },
+  {
+   "about": "E-476a5c14485b",
+   "what": "description_es",
+   "before": "Se lo entregó en Francia Sancho de Gastañaza. Su cuñado, Domingo de Arteaga, pide en su nombre que Sarobe lo devuelva o lo pague. Dato de la ficha del catálogo; no leído y sin constancia del fallo.",
+   "after": "Juan de Sarobe lo recibió en Francia de manos de Sancho de Gastañaza. Lo reclamó en su nombre su cuñado, Domingo de Arteaga. Sarobe tenía que devolverlo en nueve días o pagar su precio. Esta carta manda cumplir las dos sentencias y cobrarle las costas. No dice si lo devolvió. Llama al hombre solo «el negro».",
+   "cause": "omitted_context",
+   "reason": "El documento ya se ha leído, y no solo el catálogo. Se han leído las imágenes del documento en PARES (3740380)."
+  },
+  {
+   "about": "P-153cdae59bad",
+   "what": "summary_es",
+   "before": "Persona esclavizada, objeto de un pleito ante la Chancillería de Valladolid (1562-01-13): «el negro» recibido en Francia por Juan de Sarobe. Solo catálogo.",
+   "after": "Hombre esclavizado al que el pleito llama solo «el negro». Sancho de Gastañaza lo entregó en Francia a Juan de Sarobe. En 1561 un juez mandó a Sarobe devolverlo o pagar su precio, y el 13 de enero de 1562 la Chancillería de Valladolid mandó cumplirlo. No se sabe qué fue de él.",
+   "cause": "omitted_context",
+   "reason": "El documento ya se ha leído, y no solo el catálogo. La fecha es la misma, 1562-01-13, escrita con palabras. Se han leído las imágenes del documento en PARES (3740380)."
+  },
+  {
+   "about": "P-b131b3857ceb",
+   "what": "summary_es",
+   "before": "Recibió en Francia a un hombre llamado «el negro» (pleito de 1562).",
+   "after": "Recibió en Francia a un hombre llamado «el negro». Lo confesó en el pleito. En 1561 lo condenaron a devolverlo o a pagar su precio, y en 1562 quedó firme.",
+   "cause": "omitted_context",
+   "reason": "El documento ya se ha leído, y no solo el catálogo. Se han leído las imágenes del documento en PARES (3740380)."
+  },
+  {
+   "about": "P-a499e1e3b19e",
+   "what": "summary_es",
+   "before": "Pleitea en nombre de su cuñado, Sancho de Gastañaza. Demandado en 1562: «Pleito por «el negro» recibido en Francia por Juan de Sarobe».",
+   "after": "Cuñado de Sancho de Gastañaza. En su nombre reclamó a Juan de Sarobe el hombre negro que había recibido en Francia, y ganó en 1561 y 1562.",
+   "cause": "omitted_context",
+   "reason": "El resumen lo daba por demandado en 1562: era quien demandaba. Citaba el suceso con su título antiguo, «Pleito por «el negro» recibido en Francia por Juan de Sarobe». Se han leído las imágenes del documento en PARES (3740380)."
+  },
+  {
+   "about": "P-5fd01ad31ad9",
+   "what": "summary_es",
+   "before": "Entregó en Francia a Juan de Sarobe un hombre negro. Lo nombra la ficha de un pleito en 1562: «Pleito por «el negro» recibido en Francia por Juan de Sarobe».",
+   "after": "Entregó en Francia a Juan de Sarobe un hombre negro. Su cuñado, Domingo de Arteaga, lo reclamó en su nombre. Ganó el pleito en Bilbao en 1561, y en 1562 la sentencia quedó firme.",
+   "cause": "omitted_context",
+   "reason": "Citaba el suceso con su título antiguo, «Pleito por «el negro» recibido en Francia por Juan de Sarobe». Se han leído las imágenes del documento en PARES (3740380)."
+  },
+  {
+   "about": "E-2149880b51c5",
+   "what": "title_es",
+   "before": "Pleito de libertad de María de Ocampo",
+   "after": "La Chancillería confirma que María de Ocampo es libre",
+   "cause": "omitted_context",
+   "reason": "El título, «Pleito de libertad de María de Ocampo», no decía el final. Se han leído las imágenes del documento en PARES (4225546)."
+  },
+  {
+   "about": "E-2149880b51c5",
+   "what": "description_es",
+   "before": "Había sido de Luis de Ocampo y Leonor de Carrillo, de Toledo. Pleitea con el mercader Luis Sánchez de Canales. Esclava mulata de Toledo que pleitea por su libertad. Dato de la ficha del catálogo; no leído en imagen.",
+   "after": "María había sido esclava de Luis de Ocampo y Leonor de Carrillo, de Toledo. Decía que la habían liberado. El mercader Luis Sánchez de Canales la retenía y decía que la había comprado. El alcalde mayor de Toledo la declaró libre y le reconoció un salario. Apelaron los dos. La Chancillería confirmó la sentencia el 8 de julio de 1567 y dio esta carta en agosto. La sentencia la llama mulata.",
+   "cause": "omitted_context",
+   "reason": "El documento ya se ha leído, y no solo el catálogo. Se han leído las imágenes del documento en PARES (4225546)."
+  },
+  {
+   "about": "P-099b761347ef",
+   "what": "summary_es",
+   "before": "Esclava mulata de Toledo que pleitea por su libertad. Conocida solo por el catálogo.",
+   "after": "Mulata, esclava en Toledo de Leonor de Carrillo y Luis de Ocampo, que la liberaron hacia 1559. Sirvió después en Ledesma. Un mercader dijo que la había comprado y la retuvo. Era menor de edad. Pleiteó por su libertad y ganó en Toledo y en la Chancillería, en 1567.",
+   "cause": "omitted_context",
+   "reason": "El documento ya se ha leído, y no solo el catálogo. Se han leído las imágenes del documento en PARES (4225546)."
+  },
+  {
+   "about": "P-e8812a8cb070",
+   "what": "summary_es",
+   "before": "Vecino de Toledo. Lo nombra la ficha de un pleito en 1567: «Pleito de libertad de María de Ocampo».",
+   "after": "Vecino de Toledo. Liberó a María de Ocampo hacia 1559, a los pocos días de morir su mujer, según el pleito de 1567. El documento lo llama Luis del Campo.",
+   "cause": "omitted_context",
+   "reason": "Citaba el suceso con su título antiguo, «Pleito de libertad de María de Ocampo». Se han leído las imágenes del documento en PARES (4225546)."
+  },
+  {
+   "about": "P-6f85635b211e",
+   "what": "summary_es",
+   "before": "Vecina de Toledo. La nombra la ficha de un pleito en 1567: «Pleito de libertad de María de Ocampo».",
+   "after": "Vecina de Toledo, mujer de Luis de Ocampo. Murió hacia 1559. En su testamento pidió a su marido que liberara a María de Ocampo, a quien quería mucho, según el pleito de 1567.",
+   "cause": "omitted_context",
+   "reason": "Citaba el suceso con su título antiguo, «Pleito de libertad de María de Ocampo». Se han leído las imágenes del documento en PARES (4225546)."
+  },
+  {
+   "about": "P-47a1c8dc1772",
+   "what": "summary_es",
+   "before": "Mercader, Vecino de Toledo. Demandado en 1567: «Pleito de libertad de María de Ocampo».",
+   "after": "Mercader. Vecino de Toledo. Retuvo en su casa a María de Ocampo y dijo que la había comprado. En 1567 lo condenaron a dejarla libre y a pagarle ocho reales al mes.",
+   "cause": "omitted_context",
+   "reason": "Se conserva que era «Vecino» de Toledo. Citaba el suceso con su título antiguo, «Pleito de libertad de María de Ocampo». Se han leído las imágenes del documento en PARES (4225546)."
+  },
+  {
+   "about": "E-1d45dbe54ecb",
+   "what": "title_es",
+   "before": "Un esclavo negro traído de Flandes a Laredo queda preso en Cestona",
+   "after": "La Chancillería absuelve al alcalde de Cestona de la pérdida de Antonio, esclavo traído de Flandes a Laredo",
+   "cause": "omitted_context",
+   "reason": "El título, «Un esclavo negro traído de Flandes a Laredo queda preso en Cestona», contaba la prisión. Esta carta es la sentencia final. La prisión es ahora un suceso aparte. Se han leído las imágenes del documento en PARES (4527523)."
+  },
+  {
+   "about": "E-1d45dbe54ecb",
+   "what": "type",
+   "before": "PROSECUTION",
+   "after": "LAWSUIT",
+   "cause": "wrong_inference",
+   "reason": "Es un pleito entre el dueño y el alcalde. A Antonio no lo juzgó nadie. Se han leído las imágenes del documento en PARES (4527523)."
+  },
+  {
+   "about": "E-1d45dbe54ecb",
+   "what": "description_es",
+   "before": "Es de Agustín de Zárate, contador de mercedes del rey. Lo prendió Juan Ibáñez de Zubiaurri, alcalde de la Hermandad de Cestona. Esclavo negro traído de Flandes a Laredo y preso en Cestona. Dato de la ficha del catálogo; no leído en imagen.",
+   "after": "Antonio era un hombre negro, esclavo de Agustín de Zárate, contador de mercedes del rey. Se lo trajeron de Flandes a Laredo, y de allí se fue. Lo prendieron cerca de Cestona y desapareció mientras lo guardaba el alcalde de la Hermandad, Juan Ibáñez de Zubiaurri. Zárate pidió que se lo devolviera o le pagara su valor. Ganó primero. El alcalde presentó pruebas nuevas, y en julio de 1571 la Chancillería lo absolvió.",
+   "cause": "omitted_context",
+   "reason": "El documento ya se ha leído, y no solo el catálogo. Se han leído las imágenes del documento en PARES (4527523)."
+  },
+  {
+   "about": "P-ab84b245d78e",
+   "what": "name",
+   "before": null,
+   "after": "Antonio",
+   "cause": "omitted_context",
+   "reason": "El documento da su nombre: «un esclavo de color negro llamado Antonio». Se han leído las imágenes del documento en PARES (4527523)."
+  },
+  {
+   "about": "P-ab84b245d78e",
+   "what": "summary_es",
+   "before": "Esclavo negro traído de Flandes a Laredo y preso en Cestona. Conocido solo por el catálogo.",
+   "after": "Hombre negro, esclavo de Agustín de Zárate. Lo trajeron de Flandes a Laredo y se fue por su cuenta. Lo prendieron cerca de Cestona, y el alcalde lo tuvo preso más de cuatro meses. Desapareció antes de octubre de 1568. No se sabe qué fue de él.",
+   "cause": "omitted_context",
+   "reason": "El documento ya se ha leído, y no solo el catálogo. Se han leído las imágenes del documento en PARES (4527523)."
+  },
+  {
+   "about": "P-893614c83b49",
+   "what": "summary_es",
+   "before": "Contador de mercedes del rey. Litiga en 1571: «Un esclavo negro traído de Flandes a Laredo queda preso en Cestona».",
+   "after": "Contador de mercedes del rey y dueño de Antonio, esclavo negro traído de Flandes a Laredo. Pleiteó con el alcalde de Cestona porque Antonio, preso allí, desapareció. Ganó primero y perdió en 1571.",
+   "cause": "omitted_context",
+   "reason": "Citaba el suceso con su título antiguo, «Un esclavo negro traído de Flandes a Laredo queda preso en Cestona». Se han leído las imágenes del documento en PARES (4527523)."
+  },
+  {
+   "about": "P-01b6308e6af4",
+   "what": "summary_es",
+   "before": "Alcalde de la Hermandad de Cestona. Demandado en 1571: «Un esclavo negro traído de Flandes a Laredo queda preso en Cestona».",
+   "after": "Alcalde de la Hermandad de Cestona. Tuvo preso en su casa a Antonio, esclavo negro traído de Flandes a Laredo, que desapareció. Lo condenaron a pagar su valor, recurrió, y en 1571 lo absolvieron.",
+   "cause": "omitted_context",
+   "reason": "Citaba el suceso con su título antiguo, «Un esclavo negro traído de Flandes a Laredo queda preso en Cestona». Se han leído las imágenes del documento en PARES (4527523)."
+  }
+ ]
+}
