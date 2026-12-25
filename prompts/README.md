@@ -1,6 +1,6 @@
 # Prompts for adding to the database
 
-Two rules stand above all of them, and are in [AGENTS.md](../AGENTS.md): **only ever for the better** (nothing here may be made worse, smaller, less readable or distorted), and **go to the document** (reading primary sources comes before what others say about them).
+Three rules stand above all of them, and are in [AGENTS.md](../AGENTS.md): **only ever for the better** (nothing here may be made worse, smaller, less readable or distorted), **go to the document** (reading primary sources comes before what others say about them), and **collect everything the first time** (the top priority: the primary information, broadly and in detail, so that nobody has to go back to the web record when the database changes or grows).
 
 These are complete instructions for an AI model, or for a person, to find new material and enter it. They can be pasted into any assistant that can read files. An agent that opens this repository finds them through [AGENTS.md](../AGENTS.md).
 

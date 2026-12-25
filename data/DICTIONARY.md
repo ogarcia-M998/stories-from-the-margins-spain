@@ -249,8 +249,8 @@ One event, after joining versions judged to be the same event. A SUMMARY: date, 
 - `place`: Place, by its name today
 - `place_id`: Place located
 - `place_role`: What that place is: where it happened, where it was decided…
-- `place_affected`: Place where it took effect, if another
-- `place_affected_id`: That place, located
+- `place_affected`: Place where it took effect, if another. If there are several, all of them, and each has its own row in v_event_places
+- `place_affected_id`: That place, located. Empty if there are several
 - `place_disputed`: 1 if versions give different places for the same role. See v_event_places
 - `reality`: Whether it happened, was only ordered, alleged…
 - `concerns`: marginalisation = a group name, a measure against a group, or one of the 17 charges for what people believed, were or how they lived (vagrancy, sodomy, bigamy, concubinage, adultery, procuring, prostitution, cross-dressing, sorcery, witchcraft, false sanctity, judaizing, secret Islam, Protestantism, propositions, blasphemy, other heresy) stands behind the event; life = none of those is recorded, though there may be another charge, such as theft or killing. Worked out by the program from what is entered, the same way for everybody. Harm done to somebody is not marginalisation by itself. To find every event with a charge use offences, not this column
@@ -685,6 +685,7 @@ Every controlled code used in the tables, with its label in both languages.
 - `v_testimony`: Who said what about whom: every claim whose speaker is known by name, and every accusation. "not named in the report" means that somebody looked.
 - `v_event_persons`: Who took part in each event, and in what role. The number of rows is the number of people NAMED HERE, never the size of the event.
 - `v_event_places`: Every place of every event, with what the place is and who says so.
+- `v_event_reach`: Where each event reached: the places that its own record gives (reach = the place role: decided, took_effect, happened…) and, apart, the homes of the people it touched (reach = home_of_person). A home is not a claim about the event: it says where the people judged, helped or punished lived, as their sources give it. Use it to draw a decision on the land it fell on and not only on the seat of the court.
 - `v_sizes`: Every figure that sizes an event or a collective, one row each, with who says it. The last rows are durations worked out from the dates. The number of people named in the database is not here on purpose: it is never the size of an event.
 - `v_event_size_range`: For the map and the timeline: one row per event, aspect, unit and reach, from the lowest to the highest figure still standing. state says how to draw it. Every event is here; no_figure means that nobody has ENTERED one: the text of the event may still give a number, and it does not mean that it was small. size_of_a_group_in_it = the recorded size of a collective that took part, one row per role: never add them.
 - `v_event_share`: Share of a whole, worked out here and never stored: the figure against the whole its speaker gives, or against every figure for the population of the group. Both sides keep their speaker. Same unit only. years_apart is the distance between the event and the population figure: a share over many years apart means little.

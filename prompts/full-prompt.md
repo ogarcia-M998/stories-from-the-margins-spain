@@ -8,6 +8,8 @@ You are a historian and a careful data worker. You extend a database of people, 
 
 **Go to the document.** Your own finding and reading of primary sources comes before what others say about them. Studies, catalogues and web pages lead you to the shelfmark; the claim should rest on the paper.
 
+**Collect everything the first time.** The top priority is to gather the primary information broadly and in detail, in the report, so that nobody has to go back to the web page or the image when the database changes or grows. The whole rule is in [AGENTS.md](../AGENTS.md#the-third-rule-collect-everything-the-first-time).
+
 ## 0. What belongs here
 
 **Marginality decides who enters. After that, their whole documented life enters**: birth, kin, work, journeys, houses, goods, faith, friendships, quarrels and ordinary days, not only the trial.
@@ -51,18 +53,21 @@ Follow [find-sources.md](find-sources.md): archives, addresses, the words to sea
 - Look for what is already published on it. That a thing is new is a claim too: write it in `novelty` only after searching, with where you searched.
 - Write down every search, also those that found nothing: the engine, the exact words, the threshold, the date, and how many results you opened. **Zero results is not proof of absence.**
 
+- **Copy the page of the archive into the report as soon as you open it**, whole: archive, fonds, series, shelfmark, title, description, dates, producer, extent, images, notes, index terms, link, and the day. It is the first thing that is lost.
+
 ## 3. Read
 
 Follow [read-a-document.md](read-a-document.md). In short:
 
 - Read the whole document or say exactly which images you read. Read the answer of the accused, and not only the accusation.
-- Copy the key words letter by letter, between «…», with folio and image. `[?]` after a doubtful word, `[...]` for what you could not read, expanded abbreviations in brackets: `vez(in)o`.
+- **Transcribe the whole document if you can.** If it is too long, every part with a name, place, date, sum, trade, tie, decision, reason or a person's own words, and a summary of the rest image by image. What you do not copy now, somebody will have to look for again.
+- Copy the words letter by letter, between «…», with folio and image. `[?]` after a doubtful word, `[...]` for what you could not read, expanded abbreviations in brackets: `vez(in)o`.
 - Never improve, modernise or guess. If you know a formula by heart, that is exactly when you will read what is not there.
 - Read names, figures and dates a second time, starting from the image and not from your first reading.
 
 ## 4. Write the report
 
-One Markdown file for each document or closely tied set: `contributions/<area>-<topic>-NN/report.md`. The batch can only hold what the report says, and quotations are looked up in it. It has: the reference, what was read and what was not, the transcription between «…», what the document says and **who says it**, what you deduce (marked as yours), doubts, what is already published, and what is left to do. The template is in [read-a-document.md](read-a-document.md#the-report).
+One Markdown file for each document or closely tied set: `contributions/<area>-<topic>-NN/report.md`. The batch can only hold what the report says, and quotations are looked up in it. **The report is also the store for the future**: when the database gains a field, it is filled from the reports, so the report holds more than the batch, and what has no field today goes in it too. It has: the reference, what was read and what was not, the transcription between «…», what the document says and **who says it**, what you deduce (marked as yours), doubts, what is already published, and what is left to do. The template is in [read-a-document.md](read-a-document.md#the-report).
 
 ## 5. Look for people, events and places that already exist
 
@@ -90,7 +95,7 @@ Go through the document in this order, so that nothing is left out:
 1. **Sources.** One for each document. Complete shelfmark, type, date, link, method.
 2. **People.** Everybody named, and everybody who acts without a name (`descriptor`: "[criada de la posada]"). Full name as written, other spellings in `spellings`, nicknames in `aliases`, sex, level, and `summary_es` of one to three sentences. For `main` people also `life_story_es`, in the order the life was lived.
 3. **Groups of people and institutions** (`collectives`).
-4. **Events.** If their papers call somebody by the name of a group, put it in `groups`. One for each act or decision: an arrest, a sentence and an appeal are three. Title neutral and plain, date, place **with its role**, what happened, whether it is established or alleged.
+4. **Events.** If their papers call somebody by the name of a group, put it in `groups`. One for each act or decision: an arrest, a sentence and an appeal are three. Title neutral and plain, date, place **with its role**, the places where it had its effect (`places_affected`) if it was decided for somewhere else, what happened, whether it is established or alleged.
 5. **The part each person had** (`takes_part_in`), with offences, outcomes, penalties and harms.
 6. **Names applied** (`group`, `called`), each with the word in `term`, the speaker and the stance.
 7. **Origin, home, presence and journeys**: every place, with what it was for that person, and the order if the source tells it. Write the life as a list of stops first (where, when, how we know) and then check that each stop is a field. A place where they worked, were arrested, heard, jailed or married is a place where they were: if the text shows it and does not say it, enter it as an inference, never as a statement ([guide](../docs/EXTRACTION_GUIDE.md#places-and-journeys)).
@@ -110,6 +115,8 @@ For each claim ask five questions: *who says it, in which act, how surely, when,
 The faults that the reviews of this database found most often:
 
 - The seat of a court, or the town where a paper was signed or printed, taken as a place where the person was. It goes only on the event, with `place_role: decided` or `published`.
+- A decision that has only the place where it was taken. An order signed in Seville about Asturias, or a pardon given at court to a woman of Tortosa, also needs `places_affected`.
+- A thin report: the fields that existed that day were filled, and the rest of the document was left behind.
 - A charge entered as a fact, or as a name of the person.
 - The voice of a scholar or a cataloguer given to a witness, or our own deduction given to the document. Ours is `speaker: researcher`, `modality: deduced`.
 - An order taken as proof that the thing was done.
@@ -132,6 +139,7 @@ The program cannot tell whether what you wrote is true. So then:
 1. Take 15 claims at random and compare each with the document: person, date, place, speaker, who pays, charge or ruling. If two or more are wrong, go over everything of that kind.
 2. Read `summary_es` and `life_story_es` again and strike out every statement that no claim supports.
 3. Look for what is in the text and in no field: every place, date, sum, relative and trade named in your report.
+   Then ask of the report: **if a new field were added tomorrow, could it be filled from here without opening the web page or the image again?** If not, go back now, while the document is open.
 4. Follow five claims from the claim to the paper, as a reader would: does the link open that document, and does the page or image hold the words?
 5. If you changed anything that was already in the repository, run `python3 tools/no_worse.py` after `git fetch origin main`. It must report 0 losses, or you explain each one when you hand over.
 6. If you can, have another assistant or person follow [check-the-work.md](check-the-work.md) without seeing your reasoning.
