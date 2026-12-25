@@ -18,7 +18,7 @@ Tres marcas indican hasta qué punto se ha comprobado una afirmación.
 
 **Que una afirmación no lleve marca no significa que esté verificada.** Las afirmaciones sobre libros y especialistas se vieron en al menos un resultado de búsqueda, por lo general un resumen o una reseña. Las que tratan de documentos o sucesos históricos vienen de informes del proyecto que se apoyan en trabajos publicados. Nuestras propias propuestas dicen «nosotros», o aparecen como *postura*, *pregunta* o *precaución*.
 
-**Para esta versión no se leyó entero ningún libro de teoría.** El 23 de diciembre de 2026 se cotejaron tres citas con reproducciones de los textos (véase el Apéndice A). La sección 11 enumera lo que hay que leer antes de que alguien cite este documento como autoridad.
+**Para esta versión no se leyó entero ningún libro de teoría.** El 23 de diciembre de 2026 se cotejaron tres citas con reproducciones de los textos (véase el Apéndice A). Desde entonces se ha leído un libro, el 25 de diciembre de 2026: Jesús Ibáñez, *Más allá de la sociología* (1979). Lo leyeron lectores de IA en el texto automático de un escaneo al que le faltan dos páginas. La sección 11 enumera lo que hay que leer antes de que alguien cite este documento como autoridad.
 
 Los nombres de los campos de la base de datos van en `código` y se explican en su diccionario de datos. Las abreviaturas de los archivos se explican al final de la sección 12. El Apéndice A, con entradas breves sobre autores y términos técnicos, es un archivo aparte, `AUTHORS_AND_TERMS.es.md`, en la misma carpeta.
 
@@ -103,6 +103,8 @@ En 1592 tres hermanos, herreros en Quirós (Asturias), hicieron una petición al
 Una palabra hace aquí tres trabajos. Para los hermanos es una excusa que otros podrían usar contra ellos. En el informe es una línea de ascendencia. En el margen es una etiqueta de archivo. Foucault mira cada uso de una palabra como un acto: quién podía decirla, dónde y con qué resultado.
 
 Para proteger a alguien, la orden necesitaba también una oficina que recibiera peticiones, un informe, un mensajero y unos magistrados que obedecieran. Cómo cosas tan distintas llegan a funcionar juntas ante un problema es lo que llamamos *la maquinaria entera*.
+
+El sociólogo español Jesús Ibáñez ayuda con la misma pregunta. Mira lo que un discurso hace a quien lo recibe, y no solo lo que dice (1979, p. 323). Las palabras de los hermanos dicen que temen que se les moleste. También piden una protección, y la consiguen. La orden que les responde muestra que las palabras tuvieron efecto. Donde no lo muestra una respuesta, una sentencia o un golpe, un efecto es solo una lectura nuestra ([tres ejemplos](SAYING_AND_DOING.es.md)).
 
 - *Pregunta.* ¿Quién dice la palabra, a quién y para qué? ¿Qué ley o qué formulario anterior se repite? ¿A la necesidad de quién respondía la medida?
 - *El riesgo aquí* es ver un cambio donde un escribano solo repite una frase vieja de un libro de modelos.
@@ -269,6 +271,8 @@ En abril de 1678 Francisca Cortés pidió audiencia al tribunal de la Inquisici�
 **¿Tenía la petición un camino por donde ir?** La teórica de la literatura Gayatri Spivak no llama *subalterno* a todo oprimido. Reserva la palabra para quienes no tienen acceso a los canales por los que se puede oír una reclamación. Muchas personas de nuestros expedientes tenían un canal: un abogado, una cofradía, un patrón. En el caso del notario Victoria (§4.2) no vemos ninguno para la gitana. No se la nombra, y solo el hombre acusado de su *estupro* dice que ella lo perdonó.
 
 **¿Puede un lector atento recuperar algo?** El historiador Carlo Ginzburg cree que sí. Valora los momentos en que juez y acusado no se entienden, porque ahí puede asomar algo inesperado. Para Spivak, el deseo de recuperar una voz es parte del problema. Así que un campo de la base de datos llamado «voz» ya habría tomado partido: promete que las palabras son de la propia persona.
+
+**¿Quién preguntó?** Mucho de lo que la gente dice en estos expedientes responde a una pregunta que eligió otro. Ibáñez, siguiendo a Foucault, ve en la Inquisición el modelo acabado de la encuesta judicial (1979, p. 115). La respuesta es, pues, de la persona, dentro de un marco que pone quien pregunta. La forma condiciona la respuesta, y no por eso la inventa.
 
 **Postura.** Guardar las palabras con quien las dice, el escribano y el copista, la coacción si la hubo y el propósito del papel. Preguntar por medio de quién viajó una petición, y quién no tenía a nadie en el mismo expediente.
 
@@ -820,6 +824,7 @@ Las cifras son las de la versión 6.0.2, de diciembre de 2026.
 - *Los impactos* no tienen un campo para su final. Por ahora va en la cita y en la nota. Quién puso en marcha un documento (`started_by`) y el motivo de un viaje (`why`) tienen su sitio, y sigue vacío. Los papeles `petitioner` y `complainant` ayudan en parte con lo primero.
 - *La respuesta a una petición* tiene un campo (`response`, con el valor `no_known_answer`), lleno hasta ahora en 608 de 4.529 sucesos.
 - *El motivo de una etiqueta* (`grounds`) sigue casi siempre vacío: lo tienen 180 de 7.619 etiquetas de grupo. Así que todavía no podemos decir en qué motivos se apoyan las etiquetas.
+- *Lo que hacen las palabras.* Ningún campo une una palabra con lo que vino después, ni dice a quién se dijo. La marca de que algo se preguntó (`modality: asked`) existe y ninguna afirmación la usa todavía, y solo 137 de 80.043 afirmaciones nombran el acto en que se dijo algo (`said_in`). Se puede nombrar al escribano de un suceso, pero no unirlo a las palabras. Estas cifras son de la versión 6.0.38. Se está probando una manera de anotarlo.
 - *La lista de grupos* del registro de una persona no nombra a ningún hablante. Hay que leerla como un índice y no como una atribución. En los sucesos, `named_by` dice de quién es la palabra.
 
 Cada registro tiene además un nivel (`level`: principal, relacionado o contexto). Es una decisión nuestra sobre el alcance, y ahí es la propia base de datos la que traza una línea entre lo marginal y lo demás.
@@ -906,6 +911,7 @@ Por orden de utilidad. Las referencias completas están en la sección 12, cuand
 14. Pérez-Rodríguez sobre el concepto de *quinqui*.
 15. Las pragmáticas de 1499, 1633 y 1783 y los decretos de 1782-1788, en los originales.
 16. Todas las citas marcadas con † y todas las afirmaciones marcadas con ‡.
+17. Ibáñez, *Del algoritmo al sujeto* y *El regreso del sujeto*, sin leer; *Por una sociología de la vida cotidiana* (1994), leído en parte. La crítica que le hace Malaina, conocida solo por un resumen.
 
 ---
 
@@ -935,7 +941,7 @@ Salvo que una nota diga otra cosa, estas obras **no se abrieron** para esta vers
 
 **Teoría, fuentes y archivos** (las obras que solo se mencionan en el Apéndice A se enumeran allí)
 - G. Agamben, *Homo sacer* (1995); *Stato di eccezione* (2003). F. Barth (ed.), *Ethnic Groups and Boundaries* (1969). P. Bourdieu, «Les rites comme actes d'institution» (1982); *Language and Symbolic Power* (1991). R. Brubaker, «Ethnicity without Groups» (2002). J. Butler, *Excitable Speech* (1997). S. Castro-Gómez, *La hybris del punto cero* (2005). G. Deleuze y F. Guattari, *Mille plateaux* (1980).
-- N. Elias, *Über den Prozess der Zivilisation* (1939). N. Elias y J. Scotson, *The Established and the Outsiders* (1965; con la introducción posterior de Elias, ed. de 1994). N. Fraser, «Foucault on Modern Power», *Praxis International* 1:3 (1981); «Rethinking Recognition» (2000). C. Ginzburg, *Il formaggio e i vermi* (1976); «The Inquisitor as Anthropologist» (1989). E. Goffman, *Stigma* (1963).
+- N. Elias, *Über den Prozess der Zivilisation* (1939). N. Elias y J. Scotson, *The Established and the Outsiders* (1965; con la introducción posterior de Elias, ed. de 1994). N. Fraser, «Foucault on Modern Power», *Praxis International* 1:3 (1981); «Rethinking Recognition» (2000). C. Ginzburg, *Il formaggio e i vermi* (1976); «The Inquisitor as Anthropologist» (1989). E. Goffman, *Stigma* (1963). J. Ibáñez, *Más allá de la sociología. El grupo de discusión: teoría y crítica* (1979), leído en un escaneo como se dice arriba; *Por una sociología de la vida cotidiana* (1994).
 - E. Said, *Orientalism* (1978; prólogo a la edición española, 2002). J. C. Scott, *The Art of Not Being Governed* (2009). G. Spivak, «Can the Subaltern Speak?» (1988).
 
 **Exclusión, sangre, pertenencia y tribunal**

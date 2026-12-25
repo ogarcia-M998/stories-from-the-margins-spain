@@ -1,0 +1,67 @@
+# Lo que una palabra dice y lo que hace
+
+Un documento cuenta cosas, y también hace cosas. Decir que un hombre es judío entre los judíos y cristiano entre los cristianos es describirlo. Dicho a un embajador que le había dado limosna, puede además cerrarle una puerta.
+
+El sociólogo español **Jesús Ibáñez** (*Más allá de la sociología*, 1979) mira los dos lados de un discurso. Trabaja con lo que llama la «función "conativa"» del lenguaje: el efecto práctico sobre quien lo recibe (p. 323). De él tomamos esa pregunta. Las reglas que siguen son nuestras, y él no responde de ellas.
+
+*Esta página explica cómo leer las palabras que se citan en esta base de datos. La base no tiene todavía un campo para lo que hace una palabra. Se está probando una manera de anotarlo.*
+
+*Traducción del original inglés, `SAYING_AND_DOING.md`, hecha por un sistema de IA y sin revisar por una persona. Si las dos versiones difieren, vale la inglesa.*
+
+## Tres casos
+
+### El documento cuenta el efecto
+
+A Pedro Coen, quinquillero judío, lo procesó la Inquisición en 1753-54. Según el expediente, había ido dos veces a pedir limosna al embajador de España en Inglaterra. La segunda vez, un inglés dijo al embajador que lo echase porque era un «picaron», judío entre los judíos y cristiano entre los cristianos. «Con esta noticia», el embajador mandó a los criados que lo echasen a palos ([AHN, Inquisición, 3735, exp. 388](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1682132)).
+
+- **Lo que dicen las palabras:** que cambia de religión según con quién está.
+- **Lo que hacen:** consiguen que lo echen. El propio documento une una cosa con la otra.
+
+**Cómo lo guardaríamos:** como algo que cuenta el documento, con su fuente. Sigue siendo un relato hecho en un proceso, y no un hecho probado.
+
+### Lo muestran las propias palabras
+
+En 1595 acusaron a Francisco Hernández de gitano y vagabundo. Su parte respondió que no era gitano, «sino castellano español», y que, «en caso negado que fuera xitano», no se le debía castigar sin haber cometido delito ([ARCHV, Registro de Ejecutorias, caja 1794,35](https://pares.mcu.es/ParesBusquedas20/catalogo/description/6039424)).
+
+- **Lo que dicen las palabras:** que no es gitano y que no ha cometido delito.
+- **Lo que hacen:** dos cosas. Primero niegan que el nombre le corresponda. Después niegan que el nombre baste para castigar a nadie. Una ficha que solo dijera «niega ser gitano» perdería la segunda.
+
+**Cómo lo guardaríamos:** como una inferencia, con las palabras exactas y los pasos. El segundo argumento es una suposición, y nunca debe leerse como si lo admitiera.
+
+### Con el texto solo no se puede saber
+
+En 1761 Melchora Fernández Jiménez, presa de la Inquisición, dijo que varias personas la maltrataban, «asta darla de bofetadas, diciendola morisca» ([AHN, Inquisición, 3732, exp. 54](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3656641)).
+
+- **Lo que dicen las palabras:** que la llaman morisca.
+- **Lo que hacen:** no lo sabemos. La palabra puede ser la razón del golpe, una excusa para darlo o un golpe más.
+
+**Cómo lo guardaríamos:** como una pregunta abierta, o como una lectura firmada con otra lectura al lado.
+
+## Qué preguntar a una cita
+
+1. **¿Quién habla, y a quién?** La misma palabra es una cosa ante un vecino y otra ante un juez.
+2. **¿Quién preguntó?** Muchas de estas palabras son respuestas. La respuesta sigue a la pregunta, y la pregunta la eligió quien podía preguntar. Para Ibáñez, que aquí sigue a Michel Foucault, la encuesta judicial encontró su modelo acabado en la Inquisición (1979, p. 115).
+3. **¿Quién lo escribió?** Entre quien habla y nosotros hay casi siempre un escribano, y a menudo un abogado.
+4. **¿Qué nombre se eligió?** Si un albañil de Ronda que es gitano comete un delito, un periódico puede llamarlo de cualquiera de las tres maneras. Ibáñez observó que en las noticias de su tiempo aparecían los «gitanos», pero no los «payos» (1979, p. 341, nota 57). Hay que preguntar también quién se queda sin nombre.
+5. **¿Qué pasó después?** Una respuesta, una sentencia o un golpe muestran que las palabras tuvieron efecto. Querer convencer no prueba que alguien quedara convencido.
+
+## Qué muestra hoy la base de datos
+
+- **Quién dice cada nombre**, y si lo afirma, lo niega o solo lo repite. Cuando nadie lo anotó, la ficha dice que se supuso.
+- **Algunos documentos con su texto entero**, para poder leer una frase en su sitio.
+
+Y lo que no muestra todavía:
+
+- **La pregunta.** Hay una manera de marcar que algo se preguntó, y hasta ahora ninguna afirmación la usa. Ningún campo dice a quién hablaba alguien.
+- **La mano.** Se puede nombrar al escribano de un suceso, pero nada lo une a las palabras.
+- **El efecto.** Ningún campo une una palabra con lo que vino después.
+
+*Comprobado en la versión 6.0.38 (25 de diciembre de 2026).*
+
+## Lo que no hacemos
+
+- **No presentamos como un hecho un efecto que suponemos.**
+- **No dejamos que una IA decida qué significa un texto.** Una IA puede proponer una lectura. Ibáñez sostenía que ningún procedimiento como los que usa un ordenador puede producir la unidad de un discurso: una persona tiene que intuirla, y después ponerla a prueba (1979, p. 320).
+- **No explicamos un silencio solo por la posición de alguien.** Si el papel no lo dice, escribimos que no lo dice.
+
+Qué más tomamos de Ibáñez, y qué dejamos, está en [Autores y términos](AUTHORS_AND_TERMS.es.md).
