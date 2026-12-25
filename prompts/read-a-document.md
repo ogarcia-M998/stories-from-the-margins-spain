@@ -1,6 +1,8 @@
 # Prompt: read a document and write the report
 
-*Addressed to the assistant.* You read one document and leave a report from which somebody else could enter everything, and check it, without having been there.
+*Addressed to the assistant.* **Only ever for the better.** Nothing you do may make what is here worse, smaller, less readable or distorted: add, correct with a reason, make clearer, and never delete, cut or blur. The whole rule is in [AGENTS.md](../AGENTS.md#the-first-rule-only-ever-for-the-better).
+
+*The job.* You read one document and leave a report from which somebody else could enter everything, and check it, without having been there.
 
 ## Before reading
 

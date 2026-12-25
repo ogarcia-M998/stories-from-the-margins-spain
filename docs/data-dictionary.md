@@ -4,7 +4,7 @@
 
 *Generated from the code by `tools/document.py`. Do not edit by hand.*
 
-45 tables and 30 views, in `generated/marginalia.sqlite`. The same tables are in `generated/tables/` as JSON Lines.
+46 tables and 30 views, in `generated/marginalia.sqlite`. The same tables are in `generated/tables/` as JSON Lines.
 
 ## How to read it
 
@@ -54,6 +54,7 @@
 - [`event_groups`](#event_groups): Index of the groups that an event touches, for finding events.
 - [`collectives`](#collectives): A group of people acting or named together: confraternity, gang, brothel, tribunal, "the women of the town".
 - [`source_remarks`](#source_remarks): What somebody, or we, say about a document: that it is forged, misdated, a copy of another; notes from reading it.
+- [`primary_sources`](#primary_sources): The document behind what we read, when we read a study, a web page or a catalogue entry that cites it: which document it is, and who says so.
 - [`passage_checks`](#passage_checks): Each time a passage was read again AND the two readings were compared.
 - [`passage_links`](#passage_links): Which passage each statement rests on.
 - [`withdrawn`](#withdrawn): Everything taken out, with the reason.
@@ -87,7 +88,7 @@
 
 ### sources
 
-Layer: sources. One document, book or notice, by its reference. Nothing here is a judgement of ours except where said. Rows today: 3,336.
+Layer: sources. One document, book or notice, by its reference. Nothing here is a judgement of ours except where said. Rows today: 3,337.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
@@ -96,7 +97,7 @@ Layer: sources. One document, book or notice, by its reference. Nothing here is 
 | `title` | text |  | Title. Often a description given by the archive or by us, not the document's own |  | 9% | Fernández Chaves, Al-Qantara XXXVI-1 (2015), 107-139 |
 | `type` | text |  | Kind of source | codes: [source_type](#codes-source_type) | 99% | case_file |
 | `date` | text |  | Date; if readers date it differently, the range that holds them all |  | 89% | 1655 |
-| `url` | text |  | Web address |  | 67% | https://navarra.archivoabierto.es/portalArchivo/ |
+| `url` | text |  | Web address |  | 70% | https://navarra.archivoabierto.es/portalArchivo/ |
 | `pares_id` | text |  | Identifier in PARES, the portal of the Spanish archives |  | 20% | 3562485 |
 | `variants` | JSON text |  | Other ways its reference has been written in our reports |  | <1% | ["AHN, Inquisición, 3725,Exp.208"] |
 | `reuse` | text | yes | On what terms its words may be published | codes: [reuse](#codes-reuse) | 100% | unknown |
@@ -138,13 +139,13 @@ Layer: passages. Words copied from a source, and nothing else: no summary, no sc
 
 ### passage_locations
 
-Layer: passages. Where in the document the words stand. The same words on two folios have two rows. Rows are only added. Rows today: 6,368.
+Layer: passages. Where in the document the words stand. The same words on two folios have two rows. Rows are only added. Rows today: 6,369.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-51011c41efe1 |
+| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-5101540124fc |
 | `page` | text |  | Place as cited by the reader |  | 85% | f. 277r |
-| `folio` | text |  | Folio or page, taken from it |  | 19% | 199r |
+| `folio` | text |  | Folio or page, taken from it |  | 19% | 199v |
 | `image_from` | whole number |  | First image, taken from it |  | 41% | 10 |
 | `image_to` | whole number |  | Last image |  | 41% | 12 |
 | `position` | text |  | Where on the page: body, margin… | codes: [position](#codes-position) | — | — |
@@ -206,7 +207,7 @@ Layer: statements. One event or collective as told in one batch, before joining.
 | `title_es` | text | yes | Title of the event, or description of the collective |  | 100% | Llevan indios esclavos de León a Trujillo |
 | `description_es` | text |  | What happened |  | 85% | Gaceta de Madrid, 1873/198. Asuntos recogidos: moneda falsa |
 | `source_id` | text |  | Source | → [`sources`](#sources).`id` | 100% | F-594026e01a9a |
-| `page` | text |  | Page |  | 69% | 832 |
+| `page` | text |  | Page |  | 69% | 833 |
 | `method` | text |  | How it was read | codes: [method](#codes-method) | 100% | image |
 | `speaker` | text |  | Who tells it | codes: [speaker](#codes-speaker) | 13% | litigant |
 | `speaker_name` | text |  | Name or description of the speaker |  | 9% | caboto |
@@ -274,7 +275,7 @@ Layer: statements. The centre of the database. One row = one source says one thi
 | `place_id` | text |  | Place located. Empty if there are rival places: see place_readings | → [`places`](#places).`id` | 17% | L-guadalajara-guadalajara |
 | `place_confidence` | number |  | 0 to 100: is it that place? Empty = no doubt was recorded. 50 = the reader marked the place as doubtful: it keeps its place_id, so show the doubt beside it |  | 1% | 85.0 |
 | `source_id` | text |  | Source; empty only for ties we infer | → [`sources`](#sources).`id` | 99% | F-55ea9e7728bb |
-| `page` | text |  | Page, folio or image |  | 67% | 567 |
+| `page` | text |  | Page, folio or image |  | 67% | 568 |
 | `method` | text |  | How the source was read | codes: [method](#codes-method) | 99% | image |
 | `reading_confidence` | number |  | 0 to 100: is the text read correctly? Empty = the reader did not say |  | 10% | 88.0 |
 | `interpretation_confidence` | number |  | 0 to 100: is the meaning right? Empty = the reader did not say |  | 1% | 75.0 |
@@ -546,7 +547,7 @@ Layer: analysis. One event, after joining versions judged to be the same event. 
 | `description_en` | text |  | The same in English |  | — | — |
 | `translation_status` | text |  | machine or reviewed; empty if there is no translation |  | — | — |
 | `source_id` | text | yes | Source of the main version | → [`sources`](#sources).`id` | 100% | F-5aa1425c961a |
-| `page` | text |  | Page, folio or image |  | 80% | 832 |
+| `page` | text |  | Page, folio or image |  | 80% | 833 |
 | `method` | text |  | How the source was read | codes: [method](#codes-method) | 100% | image |
 | `status` | text | yes | Whether it stands | codes: [status](#codes-status) | 100% | current |
 | `undermined` | text |  | Why its support has fallen, if it has | codes: [undermined](#codes-undermined) | — | — |
@@ -604,6 +605,23 @@ Layer: analysis. What somebody, or we, say about a document: that it is forged, 
 | `speaker` | text |  | Who says it. Empty = a note of ours | codes: [speaker](#codes-speaker) | — | — |
 | `reason` | text |  | Reasons |  | — | — |
 | `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | 100% | inquisicion-causas-05 |
+
+### primary_sources
+
+Layer: analysis. The document behind what we read, when we read a study, a web page or a catalogue entry that cites it: which document it is, and who says so. With a claim or an event, it backs that one; with neither, everything that rests on the source. It is a reference, not a reading: nobody of ours has seen that document unless primary_source_id has claims read in its image. Rows today: 43.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `claim_id` | text |  | The claim it backs | → [`claims`](#claims).`id` | 21% | H-78e9e52ac53f |
+| `event_id` | text |  | The event it backs | → [`events`](#events).`id` | 79% | E-70e00b0db737 |
+| `source_id` | text | yes | What we read, which cites the document | → [`sources`](#sources).`id` | 100% | F-62e111638e21 |
+| `primary_source_id` | text |  | The document, if it is one of our sources | → [`sources`](#sources).`id` | 16% | F-956a939bd791 |
+| `reference` | text |  | The document as it is cited: archive, shelfmark, folio. Empty if primary_source_id says it all |  | 84% | AHN, Inquisición, L.856, f. 338v |
+| `page` | text |  | Where in the document |  | 14% | pp. 100-101 del artículo |
+| `url` | text |  | Its address, if it has one that opens the document or its record |  | — | — |
+| `stated_by` | text | yes | Who gives the reference: scholar, cataloguer, press, or researcher when it is us who found it | codes: [speaker](#codes-speaker) | 100% | scholar |
+| `note` | text |  | How far it was checked, or what is missing in the reference |  | 14% | La página reproduce el documento sin dar la signatura |
+| `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | 100% | chuetas-economia-02 |
 
 ### passage_checks
 
@@ -664,13 +682,13 @@ Layer: analysis. Trades that can be counted. The wording of the source stays in 
 
 ### corrections
 
-Layer: analysis. Errors found and corrected, with their cause. Rows today: 1,972.
+Layer: analysis. Errors found and corrected, with their cause. Rows today: 2,039.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `about` | text | yes | What it corrects: a person, event, collective, source (F-) or claim (H-) |  | 100% | H-3f663fd80c32 |
+| `about` | text | yes | What it corrects: a person, event, collective, source (F-) or claim (H-) |  | 100% | H-382bb54bc15d |
 | `what` | text |  | What was wrong |  | 100% | presence |
-| `before` | text |  | Before |  | 20% | La corona no resuelve |
+| `before` | text |  | Before |  | 21% | Luis XIV reclama a sus mendigos |
 | `after` | text |  | After |  | 100% | present |
 | `cause` | text | yes | Cause | codes: [correction_cause](#codes-correction_cause) | 100% | omitted_context |
 | `reason` | text |  | Reason |  | 100% | What the event tells shows them there |
@@ -886,7 +904,7 @@ Layer: book-keeping. About this build: release, licence, how to cite, and what t
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `key` 🔑 | text | yes | Key |  | 100% | release |
-| `value` | text |  | Value |  | 100% | 6.0.3 |
+| `value` | text |  | Value |  | 100% | 405583994227ce90 |
 
 ## Views
 

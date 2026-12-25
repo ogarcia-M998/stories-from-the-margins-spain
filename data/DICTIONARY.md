@@ -516,6 +516,20 @@ Places, located. All coordinates come from the memory of an AI model unless chec
 - `radius_km`: How far the point may be from the truth, or from the edge of a large place
 - `checked`: 1 if checked against a gazetteer
 
+## primary_sources
+
+The document behind what we read, when we read a study, a web page or a catalogue entry that cites it: which document it is, and who says so. With a claim or an event, it backs that one; with neither, everything that rests on the source. It is a reference, not a reading: nobody of ours has seen that document unless primary_source_id has claims read in its image.
+
+- `claim_id`: The claim it backs
+- `event_id`: The event it backs
+- `source_id`: What we read, which cites the document
+- `primary_source_id`: The document, if it is one of our sources
+- `reference`: The document as it is cited: archive, shelfmark, folio. Empty if primary_source_id says it all
+- `page`: Where in the document
+- `url`: Its address, if it has one that opens the document or its record
+- `stated_by`: Who gives the reference: scholar, cataloguer, press, or researcher when it is us who found it
+- `note`: How far it was checked, or what is missing in the reference
+
 ## redirects
 
 Every record identifier with the person it belongs to today.

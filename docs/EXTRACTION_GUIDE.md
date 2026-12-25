@@ -157,7 +157,7 @@ The subject IS the predicate of the object: `isabel mother_of rafael`; `acosta m
 - `[...]` needs a rule in `transcription_rules`: `gap_unread`, `gap_damaged` or `gap_skipped`.
 - A long transcription goes in `passages`. If you read it in a study, `source` is the document and `read_in_source` is the study.
 - A second reading: a new passage with a key, and in `checks`: `{"passage":"T-…","second_passage":"my-key","result":"differs","differing_words":"…","preferred":"my-key","reason":"…"}`. If it was made without seeing the first, `blind: true`.
-- What was read and what was not: `readings`. Something seen only in a search engine: `leads`. It is not data. What somebody says about a document itself (`forged`, `misdated`, `copy`…): `source_remarks`.
+- What was read and what was not: `readings`. Something seen only in a search engine: `leads`. It is not data. What stands behind a study, a web page or a catalogue entry (the document it cites, with shelfmark and folio): `primary_sources`, tied to the event or the claim, or to the whole source. It is a reference and not a reading: when somebody reads that document, it becomes a source of its own with its own claims. What somebody says about a document itself (`forged`, `misdated`, `copy`…): `source_remarks`.
 - `shelfmark` always complete and written the same way. Folio and image go in `page`.
 
 ## Complete example

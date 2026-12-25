@@ -33,14 +33,14 @@ This repository contains the ongoing work of documenting people, families, event
    - Open, queryable dataset  
    - Clear documentation of uncertainty and source criticism
 
-### The database today: release 6.0.3
+### The database today: release 6.0.4
 
 | | |
 |---|---|
 | People | 9,847 (8,893 with a name) |
 | Events | 4,532 |
 | Statements, each with its source | 63,502 |
-| Sources | 3,336 |
+| Sources | 3,337 |
 | Passages copied from documents | 5,803 |
 | Sums of money | 2,127 |
 
@@ -60,11 +60,13 @@ People appear with their full names, as the sources give them.
 - `data/` → the database: one SQLite file, the same tables as JSON Lines, a graph, and a dictionary. Start with [data/README.md](data/README.md)
 - `prompts/` → [complete instructions, for an AI model or a person](prompts/README.md), to find and add people, events, groups, places and sources
 - `docs/` → [how the database is built and why](docs/SCHEMA.md), [how each thing is entered](docs/EXTRACTION_GUIDE.md), [what to do in doubt](docs/DECISION_RULES.md), [every field and code](docs/data-dictionary.md), and the [theoretical framework](docs/THEORETICAL_FRAMEWORK.md) with its [authors and terms](docs/AUTHORS_AND_TERMS.md), both also [in Spanish](docs/THEORETICAL_FRAMEWORK.es.md)
-- `tools/` → `find.py` looks things up in the database; `check_batch.py` checks new material. They need only Python 3
+- `tools/` → `find.py` looks things up in the database; `check_batch.py` checks new material; `no_worse.py` checks that a change loses nothing. They need only Python 3
 - `contributions/` → [new material, waiting to be loaded](contributions/README.md), with a worked example
 - [CONTRIBUTING.md](CONTRIBUTING.md) → how to correct or add something
 
 ### Add to the database
+
+Two rules come before all others, for people and for AI models: **only ever for the better** (nothing here may be made worse, smaller, less readable or distorted), and **go to the document** (primary sources come before what others say about them). They are in [AGENTS.md](AGENTS.md).
 
 Give this to any AI assistant that can read the repository, with your own subject in the brackets:
 
@@ -79,4 +81,4 @@ The design has passed through five rounds of critical review. The data keeps gro
 Words copied from archives and books keep the terms of whoever holds them.
 
 ### Citation
-If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.3. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.
+If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.4. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.

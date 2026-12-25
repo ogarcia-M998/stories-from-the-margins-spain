@@ -176,6 +176,16 @@ The harm is an event of its own when it has its own day, or its own teller.
  {"subject":"lucia","predicate":"testimony","value":"Una autora cree que la acusación nació de una deuda","speaker":"scholar","speaker_id":"A. Autora","modality":"alleged","source":"estudio","page":"p. 40"}]}
 ```
 
+## The document behind a study
+
+The study is what we read; the trial that it cites is what the reader wants to reach. First try to read it. If you cannot:
+
+```json
+{"primary_sources":[{"source":"estudio","reference":"AHN, Inquisición, 1999, Exp.9, f. 12","stated_by":"scholar","note":"Sin imágenes en PARES. No lo hemos visto"}]}
+```
+
+With `event` or `claim` it backs only that one. If the document is already here, use `primary_source` with its `F-…` in place of `reference`.
+
 ## What was read, what was not, and what is only a lead
 
 ```json
