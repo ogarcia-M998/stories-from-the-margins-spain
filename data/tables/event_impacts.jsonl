@@ -121,6 +121,7 @@
 {"id": "I-10051b95a89d", "event_id": "E-bc359044ab1f", "group_code": "HEA.LEPROSY", "domain": "occupation", "direction": "eases", "mechanism": "assist", "scope_ordered": "person", "basis": "text"}
 {"id": "I-106f584183a9", "event_id": "E-bb27a7b08393", "domain": "residence", "direction": "eases", "mechanism": "admit", "basis": "text"}
 {"id": "I-10a2126114d2", "event_id": "E-53b1be8075d9", "group_code": "OCC.SERVANT", "domain": "liberty", "direction": "worsens", "mechanism": "confine", "scope_documented": "person", "basis": "text"}
+{"id": "I-10bafcec9054", "event_id": "E-880575f537b9", "group_code": "ORI.CANARIAN", "domain": "liberty", "direction": "eases", "mechanism": "recognise", "basis": "text"}
 {"id": "I-10c73eec009c", "event_id": "E-175ca864c88d", "group_code": "REL.MORISCO", "domain": "liberty", "direction": "mixed", "mechanism": "demand_proof", "basis": "text"}
 {"id": "I-10d859549194", "event_id": "E-884c7d8d9ddc", "group_code": "REL.MORISCO", "domain": "property", "direction": "worsens", "mechanism": "tax", "scope_documented": "region", "basis": "inference"}
 {"id": "I-11411d73b929", "event_id": "E-9e80f26dc37c", "group_code": "COM.AGOTE", "domain": "worship", "direction": "eases", "mechanism": "admit", "scope_documented": "locality", "basis": "text"}
@@ -179,6 +180,7 @@
 {"id": "I-17df2735e70c", "event_id": "E-eae4402dc44e", "domain": "life_body", "direction": "worsens", "mechanism": "punish", "scope_documented": "person", "basis": "text"}
 {"id": "I-183c1956adff", "event_id": "E-d12934186f73", "group_code": "LEG.GALLEY_CONVICT", "domain": "liberty", "direction": "eases", "mechanism": "exempt", "scope_documented": "person", "basis": "text"}
 {"id": "I-183f358b4ada", "event_id": "E-7bd7de762663", "group_code": "HEA.LEPROSY", "domain": "residence", "direction": "mixed", "scope_documented": "locality", "basis": "text"}
+{"id": "I-184598278528", "event_id": "E-956cd5e638c3", "group_code": "ORI.CANARIAN", "domain": "liberty", "direction": "eases", "mechanism": "recognise", "basis": "text"}
 {"id": "I-1853dd4cbe91", "event_id": "E-b23bd68ae898", "group_code": "LEG.ENSLAVED", "domain": "liberty", "direction": "maintains", "mechanism": "enslave", "scope_documented": "person", "basis": "text"}
 {"id": "I-189eda16b955", "event_id": "E-f6faab02129d", "group_code": "COM.AGOTE", "domain": "honour", "direction": "undetermined", "mechanism": "insult", "scope_ordered": "locality", "basis": "text"}
 {"id": "I-18b49c0e7abc", "event_id": "E-fd1c278e20f0", "domain": "property", "direction": "eases", "mechanism": "assist", "scope_documented": "region", "basis": "text", "target": "tres mil pesos"}
@@ -236,9 +238,11 @@
 {"id": "I-1e84570a9100", "event_id": "E-3f36b5881ff8", "group_code": "REL.PENANCED", "domain": "residence", "direction": "worsens", "mechanism": "settle", "scope_documented": "family", "basis": "text"}
 {"id": "I-1e84b5d163af", "event_id": "E-2f6d8db4d909", "domain": "liberty", "direction": "worsens", "mechanism": "confine", "basis": "text", "target": "Los cautivos de Menorca"}
 {"id": "I-1e93e02c1222", "event_id": "E-62632c589f79", "domain": "liberty", "direction": "worsens", "mechanism": "demand_proof", "scope_documented": "locality", "basis": "text", "target": "informe de casta"}
+{"id": "I-1ef05755a563", "event_id": "E-ba738cf9144e", "group_code": "ORI.CANARIAN", "domain": "liberty", "direction": "maintains", "mechanism": "refuse", "basis": "text"}
 {"id": "I-1f037f18f346", "event_id": "E-46a2ab850d00", "group_code": "LEG.ENSLAVED", "domain": "liberty", "direction": "maintains", "mechanism": "enslave", "scope_documented": "person", "basis": "text", "target": "cambio de dueño por venta", "agent": "casa del marqués de Santa Cruz"}
 {"id": "I-1f1322a82a9f", "event_id": "E-2e7fab43ab33", "group_code": "REL.PENANCED", "domain": "liberty", "direction": "worsens", "mechanism": "confine", "scope_documented": "person", "basis": "documented_consequence"}
 {"id": "I-1f8599ff7a4e", "event_id": "E-58a34320521d", "group_code": "COM.AGOTE", "domain": "institutional_access", "direction": "worsens", "mechanism": "refuse", "scope_documented": "person", "basis": "text"}
+{"id": "I-1fd345f15cb7", "event_id": "E-db86a484e51c", "group_code": "ORI.CANARIAN", "domain": "liberty", "direction": "worsens", "mechanism": "enslave", "basis": "text"}
 {"id": "I-204a7d56c7a7", "event_id": "E-65456e0e49e9", "group_code": "HEA.PLAGUE", "domain": "worship", "direction": "worsens", "mechanism": "refuse", "scope_documented": "locality", "basis": "text"}
 {"id": "I-2051c3777abb", "event_id": "E-9d43fc672b0e", "domain": "property", "direction": "worsens", "mechanism": "attack", "basis": "text", "target": "Vecinos de Ibiza"}
 {"id": "I-206a653eaee2", "event_id": "E-e2847a813267", "group_code": "REL.DESCENDANT_OF_PENANCED", "domain": "residence", "direction": "mixed", "scope_documented": "family", "basis": "text", "target": "recupera la casa pagándola", "agent": "receptoría de la Inquisición"}
@@ -265,6 +269,7 @@
 {"id": "I-243baca044b7", "event_id": "E-e3c1a3ef3ee6", "group_code": "OCC.PEDLAR", "domain": "property", "direction": "eases", "mechanism": "protect", "scope_documented": "person", "basis": "text"}
 {"id": "I-245bc6273bac", "event_id": "E-98a7e067b06c", "domain": "life_body", "direction": "worsens", "mechanism": "punish", "scope_documented": "person", "basis": "text"}
 {"id": "I-24be3a478733", "event_id": "E-0c90db90ad35", "group_code": "ORI.INDIGENOUS", "domain": "life_body", "direction": "worsens", "mechanism": "force_labour", "scope_documented": "locality", "basis": "text"}
+{"id": "I-24c68763bdbe", "event_id": "E-ce3693ff963c", "group_code": "ORI.CANARIAN", "domain": "liberty", "direction": "worsens", "mechanism": "enslave", "basis": "text"}
 {"id": "I-24d5688e9e63", "event_id": "E-8f8f990580e8", "group_code": "COM.GITANO", "domain": "liberty", "direction": "worsens", "mechanism": "force_labour", "scope_documented": "region", "basis": "text"}
 {"id": "I-250852badbd1", "event_id": "E-8e5ef31bbd61", "group_code": "COM.AGOTE", "domain": "residence", "direction": "worsens", "mechanism": "accuse", "scope_documented": "person", "basis": "inference"}
 {"id": "I-25119897d9d3", "event_id": "E-ff91feafb265", "domain": "liberty", "direction": "worsens", "mechanism": "confine", "basis": "text", "target": "Frailes y criados de la abadía"}
@@ -1013,6 +1018,7 @@
 {"id": "I-7f41734d862b", "event_id": "E-aeee723c7504", "group_code": "REL.PENANCED", "domain": "property", "direction": "undetermined", "scope_documented": "family", "basis": "text", "target": "herencia paterna", "agent": "Real Fisco de la Inquisición"}
 {"id": "I-7f476f985e8e", "event_id": "E-69304d05bebe", "group_code": "REL.PENANCED", "domain": "property", "direction": "undetermined", "scope_documented": "family", "basis": "text", "target": "una sola pieza", "agent": "Real Fisco de la Inquisición"}
 {"id": "I-7f67c8d0a135", "event_id": "E-532183552cf1", "group_code": "LEG.FREED", "domain": "liberty", "direction": "mixed", "mechanism": "force_labour", "scope_documented": "person", "basis": "text", "target": "libertad con años de servicio"}
+{"id": "I-7f8726365fa5", "event_id": "E-95f30c2dd553", "group_code": "ORI.CANARIAN", "domain": "liberty", "direction": "eases", "mechanism": "recognise", "basis": "text"}
 {"id": "I-7fdcad141d04", "event_id": "E-6672df4810d6", "group_code": "COM.GITANO", "domain": "property", "direction": "worsens", "mechanism": "dispossess", "scope_documented": "person", "basis": "documented_consequence"}
 {"id": "I-7ff9a465a7fc", "event_id": "E-ddbc0d393dcb", "group_code": "REL.PENANCED", "domain": "property", "direction": "worsens", "mechanism": "punish", "scope_documented": "locality", "basis": "text"}
 {"id": "I-804287c9658c", "event_id": "E-65ea018ffecf", "group_code": "REL.MORISCO", "domain": "residence", "direction": "worsens", "scope_documented": "locality", "basis": "documented_consequence"}
