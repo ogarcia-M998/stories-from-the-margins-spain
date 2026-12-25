@@ -1,0 +1,604 @@
+{
+ "schema": 3,
+ "batch": "vaqueiros-torayo-13",
+ "study": "vaqueiros",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vaqueiros-torayo-13/report.md"
+ ],
+ "sources": {
+  "ej": {
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1647,53",
+   "type": "case_file",
+   "date": "1589-07-30",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5488949",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "jgar": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de Torayo, en Asturias. En 1581 el juez de Tineo le prohibió, a él y a otros vecinos, impedir que las brañas se arrendaran a vaqueros.",
+   "name": "Juan García de Torayo",
+   "spellings": [
+    "juan garcia de torayo"
+   ]
+  },
+  "jreb": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de Torayo, en Asturias. En 1581 perdió, con otros vecinos, el pleito por las brañas que se arrendaban a vaqueros.",
+   "name": "Juan del Rebollo",
+   "spellings": [
+    "juan del rrevollo"
+   ]
+  },
+  "pgar": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de Torayo, en Asturias. En 1581 perdió, con otros vecinos, el pleito por las brañas que se arrendaban a vaqueros.",
+   "name": "Pedro García",
+   "spellings": [
+    "pedro garcia"
+   ]
+  },
+  "jalv": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Alcalde ordinario de Tineo. En 1581 juzgó en Tineo a los vecinos de Torayo que usaban las brañas arrendadas a vaqueros.",
+   "name": "Juan Álvarez de Tineo",
+   "spellings": [
+    "juan alvarez de tineo"
+   ]
+  }
+ },
+ "collectives": {
+  "vto": {
+   "description_es": "Vaqueros forasteros a quienes se arrendaban cada año las brañas de Torayo",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Torayo (Asturias)",
+   "level": "main",
+   "source": "ej",
+   "page": "img. 2"
+  }
+ },
+ "events": {
+  "s1": {
+   "title_es": "El juez de Tineo prohíbe a los vecinos de Torayo estorbar a los vaqueros que arriendan las brañas",
+   "type": "LAWSUIT",
+   "date": "1581-04-05",
+   "place": "Tineo (Asturias)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "ej",
+   "page": "img. 2 y 3",
+   "description_es": "Diego García de Sierra se había quejado de que los vecinos metían el ganado y sembraban en las brañas que él arrendaba a vaqueros de fuera. En 1579 hubo, según el juez, un impedimento a los que las tenían arrendadas. Los vecinos deben pagarle ocho cuartales de manteca, que era la renta de un año, y una multa.",
+   "places_affected": [
+    {
+     "place": "Torayo (Asturias)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "note": "El efecto que se apunta es el que tuvo para los vaqueros que arrendaban."
+  },
+  "s2": {
+   "title_es": "Los jueces de Valladolid dejan arrendar las brañas de Torayo a los vaqueros, pero solo de mayo a septiembre",
+   "type": "LAWSUIT",
+   "date": "1584-09-04",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "ej",
+   "page": "img. 4",
+   "description_es": "Aldonza de Valdés y su hijo pueden pastar, rozar y sembrar en las brañas que entran en sus once cuadrillas y media de Torayo. Diego García puede arrendar la hierba de esas mismas brañas a los vaqueros que quiera, desde San Miguel de mayo hasta San Miguel de septiembre. Él recurrió.",
+   "places_affected": [
+    {
+     "place": "Torayo (Asturias)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "mixed",
+     "mechanism": "recognise",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "s3": {
+   "title_es": "La última sentencia de Torayo reparte el uso de las brañas y anula lo que decía sobre los vaqueros",
+   "type": "LAWSUIT",
+   "date": "1589-05-05",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "ej",
+   "page": "img. 5",
+   "description_es": "Aldonza de Valdés, su hijo y Diego García usarán juntos todas las brañas, sin dividirlas. Los jueces anulan lo demás que decía la sentencia de 1584, y en ella estaba el permiso para arrendar a vaqueros de mayo a septiembre. No dicen si se podía seguir arrendando. Tampoco deciden de quién es la tierra.",
+   "places_affected": [
+    {
+     "place": "Torayo (Asturias)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "mixed",
+     "mechanism": "recognise",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "note": "El día se lee «a cinco». El documento final es del 30 de julio de 1589."
+  }
+ },
+ "claims": [
+  {
+   "subject": "vto",
+   "predicate": "group",
+   "source": "ej",
+   "page": "img. 2",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros foraesteros",
+   "stance": "affirms",
+   "date": "1581-04-05",
+   "speaker": "judge",
+   "note": "El papel los llama solo vaqueros. Que son de alzada se entiende porque vienen de fuera y suben a las brañas de mayo a septiembre."
+  },
+  {
+   "subject": "vto",
+   "predicate": "custom",
+   "source": "ej",
+   "page": "img. 2",
+   "value": "Arriendan cada año las brañas y pastos de Torayo por ocho cuartales de manteca",
+   "date": "1581-04-05",
+   "speaker": "judge",
+   "quote": "ocho quartales de manteca que probo acostunbrar arrendar a los vaqueros"
+  },
+  {
+   "subject": "vto",
+   "predicate": "custom",
+   "source": "ej",
+   "page": "img. 4",
+   "value": "Suben a las brañas del 8 de mayo al 29 de septiembre",
+   "date": "1584-09-04",
+   "speaker": "judge",
+   "quote": "desde san migel de mayo asta san migel de setiembre de cada año",
+   "note": "El papel dice «san migel de mayo» y «san migel de setiembre», que son el 8 de mayo y el 29 de septiembre."
+  },
+  {
+   "subject": "jalv",
+   "predicate": "occupation",
+   "source": "ej",
+   "page": "img. 2",
+   "value": "Alcalde ordinario de Tineo",
+   "term": "alcalde ordinario en la villa de tineo",
+   "date": "1581-04-05",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "jgar",
+   "predicate": "resides_in",
+   "source": "ej",
+   "page": "img. 2",
+   "value": "Torayo (Asturias)",
+   "date": "1581-04-05",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "jreb",
+   "predicate": "resides_in",
+   "source": "ej",
+   "page": "img. 2",
+   "value": "Torayo (Asturias)",
+   "date": "1581-04-05",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "pgar",
+   "predicate": "resides_in",
+   "source": "ej",
+   "page": "img. 2",
+   "value": "Torayo (Asturias)",
+   "date": "1581-04-05",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "P-766bc397fbe8",
+   "predicate": "vecino_of",
+   "source": "ej",
+   "page": "img. 2 y 4",
+   "value": "Tineo (Asturias)",
+   "date": "1581-04-05",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "P-ca6471b1a665",
+   "predicate": "marital_status",
+   "source": "ej",
+   "page": "img. 4",
+   "value": "Viuda de Juan Queipo de Llano el Viejo",
+   "date": "1584-09-04",
+   "speaker": "judge",
+   "note": "La sentencia dice «muger que fue de juan queypo de llano el biejo».",
+   "quote": "muger que fue de juan queypo de llano el biejo"
+  },
+  {
+   "subject": "P-ca6471b1a665",
+   "predicate": "mother_of",
+   "source": "ej",
+   "page": "img. 2 y 4",
+   "object": "P-e7106177b7c8",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "jgar",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 2 y 3",
+   "object": "s1",
+   "value": "defendant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    }
+   ],
+   "quote": "condeno al dicho juan garcia y sus consortes"
+  },
+  {
+   "subject": "jreb",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 2 y 3",
+   "object": "s1",
+   "value": "defendant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    }
+   ],
+   "quote": "condeno al dicho juan garcia y sus consortes"
+  },
+  {
+   "subject": "pgar",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 2 y 3",
+   "object": "s1",
+   "value": "defendant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    }
+   ],
+   "quote": "condeno al dicho juan garcia y sus consortes"
+  },
+  {
+   "subject": "P-766bc397fbe8",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 2 y 3",
+   "object": "s1",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ]
+  },
+  {
+   "subject": "jalv",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 2 y 3",
+   "object": "s1",
+   "value": "judge"
+  },
+  {
+   "subject": "vto",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 2 y 3",
+   "object": "s1",
+   "value": "affected",
+   "modality": "ruled"
+  },
+  {
+   "subject": "s1",
+   "predicate": "threatens",
+   "source": "ej",
+   "page": "img. 2",
+   "value": "Pena de forzadores y diez mil maravedíes si meten el ganado contra la costumbre o hacen novedad",
+   "penalties": [
+    {
+     "kind": "fine",
+     "amount": "10000 maravedi",
+     "state": "threatened"
+    }
+   ],
+   "quote": "so pena de forçadores y de diez mill maravedis"
+  },
+  {
+   "subject": "s1",
+   "predicate": "at_stake",
+   "source": "ej",
+   "page": "img. 2 y 3",
+   "value": "Ocho cuartales de manteca, que era la renta anual de las brañas, y multa de cuatrocientos maravedíes por lo que hicieron en 1579",
+   "speaker": "judge"
+  },
+  {
+   "subject": "P-ca6471b1a665",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 4",
+   "object": "s2",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "not_final"
+    }
+   ],
+   "quote": "debemos amparar y anparamos a la dicha doña aldonça de baldes y su yjo en la posesion"
+  },
+  {
+   "subject": "P-e7106177b7c8",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 4",
+   "object": "s2",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "not_final"
+    }
+   ],
+   "quote": "debemos amparar y anparamos a la dicha doña aldonça de baldes y su yjo en la posesion"
+  },
+  {
+   "subject": "P-766bc397fbe8",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 4",
+   "object": "s2",
+   "value": "defendant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "not_final"
+    }
+   ]
+  },
+  {
+   "subject": "vto",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 4",
+   "object": "s2",
+   "value": "affected",
+   "modality": "ruled",
+   "quote": "puede arrendar la yerba de las vranas y atenpas que estuvieren dentro de las dichas honce quadrillas y media a los baqueros que quisiere"
+  },
+  {
+   "subject": "P-ca6471b1a665",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 5",
+   "object": "s3",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ],
+   "quote": "mandamos anparar y anparamos a anbas las dichas partes"
+  },
+  {
+   "subject": "P-e7106177b7c8",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 5",
+   "object": "s3",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ],
+   "quote": "mandamos anparar y anparamos a anbas las dichas partes"
+  },
+  {
+   "subject": "P-766bc397fbe8",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 5",
+   "object": "s3",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ],
+   "quote": "mandamos anparar y anparamos a anbas las dichas partes"
+  },
+  {
+   "subject": "vto",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 5",
+   "object": "s3",
+   "value": "affected",
+   "modality": "ruled",
+   "quote": "en todo lo demas en la dicha nuestra sentencia contenydo la rrebocamos"
+  },
+  {
+   "subject": "s2",
+   "predicate": "follows",
+   "source": "ej",
+   "page": "img. 4",
+   "object": "s1"
+  },
+  {
+   "subject": "s3",
+   "predicate": "follows",
+   "source": "ej",
+   "page": "img. 5",
+   "object": "s2"
+  },
+  {
+   "subject": "s3",
+   "predicate": "revokes",
+   "source": "ej",
+   "page": "img. 5",
+   "object": "s2",
+   "value": "part"
+  },
+  {
+   "subject": "s1",
+   "predicate": "part_of",
+   "source": "ej",
+   "page": "img. 2 y 3",
+   "object": "E-96cf3ebcf474"
+  },
+  {
+   "subject": "s2",
+   "predicate": "part_of",
+   "source": "ej",
+   "page": "img. 4",
+   "object": "E-96cf3ebcf474"
+  },
+  {
+   "subject": "s3",
+   "predicate": "part_of",
+   "source": "ej",
+   "page": "img. 5",
+   "object": "E-96cf3ebcf474"
+  },
+  {
+   "subject": "vto",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 2 y 4",
+   "object": "E-96cf3ebcf474",
+   "value": "mentioned"
+  },
+  {
+   "subject": "E-96cf3ebcf474",
+   "predicate": "at_stake",
+   "source": "ej",
+   "page": "img. 2 a 5",
+   "value": "Quién podía usar las brañas de Sola Peña, Sola Urria, La Solana y Tras la Peña, sembrar en ellas y arrendarlas a vaqueros",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "P-766bc397fbe8",
+   "predicate": "testimony",
+   "source": "ej",
+   "page": "img. 4",
+   "value": "Sus antepasados arrendaban las brañas desde tiempo inmemorial. No se puede sembrar en ellas, porque eso estropea la hierba que arrienda",
+   "date": "1584-09..1589-05",
+   "date_kind": "within",
+   "speaker": "self",
+   "quote": "las avia harrendado y gocado el y sus antecesores de tienpo ynmemorial"
+  },
+  {
+   "subject": "P-ca6471b1a665",
+   "predicate": "testimony",
+   "source": "ej",
+   "page": "img. 3",
+   "value": "Las brañas son del lugar de Torayo, que es suyo. Si Diego García las arrendó fue a escondidas o por la fuerza. Sin esos pastos el pueblo se arruinaría",
+   "date": "1583-03-15",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-ca6471b1a665",
+   "quote": "seria total destruycion del dicho lugar"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "E-96cf3ebcf474",
+   "what": "title_es",
+   "before": "Una sentencia permite arrendar a vaqueros la hierba de las brañas de Torayo",
+   "after": "Pleitean ocho años por las brañas de Torayo, que se arrendaban a vaqueros",
+   "cause": "omitted_context",
+   "reason": "Se ha leído entera la ejecutoria (ARCHV, Registro de Ejecutorias, caja 1647,53). El suceso va de 1581 a 1589 y tuvo tres sentencias. La que permite arrendar es la de 1584, que ahora tiene su propia ficha."
+  },
+  {
+   "about": "E-96cf3ebcf474",
+   "what": "description_es",
+   "before": "Pleitean Aldonza Valdés y su hijo Hernando contra Diego García de Sierra por los pastos y el monte de Torayo. Ganan los primeros. Pero Diego puede arrendar la hierba de las brañas a los vaqueros que quiera, «de San Miguel á San Miguel». No nombra a ningún vaquero.",
+   "after": "Pleitean Aldonza Valdés y su hijo Hernando contra Diego García de Sierra por los pastos y el monte de Torayo. En 1584 ganan los primeros, pero Diego puede arrendar la hierba de las brañas a los vaqueros que quiera, de San Miguel de mayo a San Miguel de septiembre. En 1589 la última sentencia deja que las usen las dos partes y anula lo demás. Un libro de 1893 resume el papel y solo dice «de San Miguel á San Miguel». No nombra a ningún vaquero.",
+   "cause": "omitted_context",
+   "reason": "Se ha leído entera la ejecutoria (ARCHV, Registro de Ejecutorias, caja 1647,53). El libro de Acevedo solo resumía la sentencia de 1584. La de 1589 la cambió en parte. Se conserva lo que decía el libro."
+  },
+  {
+   "about": "P-ca6471b1a665",
+   "what": "summary_es",
+   "before": "Con su hijo Hernando ganó en 1589 el pleito por los pastos y el monte de Torayo.",
+   "after": "Con su hijo Hernando pleiteó hasta 1589 por los pastos y el monte de Torayo. En 1584 ganó. En 1589 los jueces decidieron que los usara junto con Diego García de Sierra.",
+   "cause": "omitted_context",
+   "reason": "Se ha leído entera la ejecutoria (ARCHV, Registro de Ejecutorias, caja 1647,53). La sentencia de 1589 ampara a las dos partes."
+  },
+  {
+   "about": "P-766bc397fbe8",
+   "what": "summary_es",
+   "before": "Pleiteó por los pastos de Torayo entre 1581 y 1589. La sentencia le dejó arrendar la hierba de las brañas a vaqueros.",
+   "after": "Pleiteó por los pastos de Torayo entre 1581 y 1589. La sentencia de 1584 le dejó arrendar la hierba de las brañas a vaqueros. La de 1589 anuló esa parte y le dejó usar las brañas junto con Aldonza Valdés.",
+   "cause": "omitted_context",
+   "reason": "Se ha leído entera la ejecutoria (ARCHV, Registro de Ejecutorias, caja 1647,53). La sentencia de 1589 cambió la de 1584."
+  }
+ ],
+ "not_same": [],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Pleito completo por las brañas de Torayo, con testigos y con las sentencias más antiguas que presentó Diego García de Sierra. Chancillería de Valladolid, escribanía de Moreno, 1581-1589.",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Valladolid",
+   "seen_in": "ARCHV, Registro de Ejecutorias, caja 1647,53, img. 3"
+  }
+ ],
+ "readings": [
+  {
+   "source": "ej",
+   "images_read": "2 a 6, enteras, a gran tamaño. La 1 es la cubierta",
+   "images_not_read": "Ninguna",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}

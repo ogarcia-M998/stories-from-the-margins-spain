@@ -1,0 +1,1164 @@
+{
+ "schema": 3,
+ "batch": "vaqueiros-tineo-12",
+ "study": "vaqueiros",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vaqueiros-tineo-12/report.md"
+ ],
+ "sources": {
+  "ej": {
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1599,12",
+   "type": "case_file",
+   "date": "1587-12-19",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5406632",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "jmar": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vivía en la braña de Cerecedo del Monte, en Tineo. Los jueces de Valladolid lo llaman vaquero. Él decía que era aldeano y que no tenía que pagar por los pastos. Fue preso y pleiteó diez años. Perdió en 1587.",
+   "name": "Juan Martínez de Cerecedo",
+   "spellings": [
+    "Juan Martinez Vaquero",
+    "juan martinez de cerecedo"
+   ]
+  },
+  "mayo": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Hermana de Juan Martínez y viuda de Pedro de Cerecedo. Vivía en la braña de Cerecedo del Monte, en Tineo. Fue presa con él y pleiteó para no pagar por los pastos.",
+   "name": "Mayor",
+   "spellings": [
+    "mayor muger que fue de pedro cerecedo"
+   ]
+  },
+  "mrub": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Viuda de Juan Rubio. Vivía en la braña de Cerecedo del Monte, en Tineo. Fue presa por no pagar los pastos. Juan Martínez la nombra junto a los vaqueros de alzada que tenían que pagar.",
+   "name": "María Rubia",
+   "spellings": [
+    "maria rrubia",
+    "maria rruvia de cerecedo"
+   ]
+  },
+  "cata": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Mujer de Alonso Feito. Vivía en la braña de Cerecedo del Monte, en Tineo. Fue presa por no pagar los pastos. Juan Martínez la nombra junto a los vaqueros de alzada que tenían que pagar.",
+   "name": "Catalina de Cerecedo",
+   "spellings": [
+    "catalina muger de alonso feito"
+   ]
+  },
+  "afei": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Marido de Catalina de Cerecedo, de la braña de Cerecedo del Monte, en Tineo. La sentencia de 1579 lo nombra entre los que vivían en ella.",
+   "name": "Alonso Feito",
+   "spellings": [
+    "alonso feito"
+   ]
+  },
+  "gmen": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de Yerbo, en Tineo. Desde 1577 pleiteó con los de la braña de Cerecedo para que le pagaran por los pastos. Ganó en 1587.",
+   "name": "García Menéndez de Paredes",
+   "spellings": [
+    "garcia menendez de paredes"
+   ]
+  },
+  "dgar": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de Tremado, en Tineo. Desde 1577 pleiteó con los de la braña de Cerecedo para que le pagaran por los pastos. Ganó en 1587. También lo llaman Diego García de Muradas; el segundo nombre es de lectura dudosa.",
+   "name": "Diego García de Tremado",
+   "spellings": [
+    "diego garcia de tremado",
+    "diego garcia de muradas"
+   ]
+  },
+  "amen": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de Tineo. Ganó en 1587, con García Menéndez y Diego García, el pleito por los pastos con los de la braña de Cerecedo.",
+   "name": "Alonso Menéndez de Yerbo",
+   "spellings": [
+    "alonso menendez de yerbo"
+   ]
+  },
+  "jtin": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Juez de Tineo. En 1579 mandó a los de la braña de Cerecedo pagar por los pastos.",
+   "name": "Juan de Tineo"
+  },
+  "riba": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Alcalde mayor de Cangas y Tineo. En 1579 decidió que los de la braña de Cerecedo pagaran por dos pastos, pero no por el tercero, que era común.",
+   "name": "Licenciado Ribadeneira",
+   "spellings": [
+    "rribadeneira"
+   ]
+  }
+ },
+ "collectives": {
+  "bra": {
+   "description_es": "Gente que vivía en la braña de Cerecedo del Monte, entre 1577 y 1587",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Cerecedo del Monte (Tineo, Asturias)",
+   "level": "main",
+   "source": "ej",
+   "page": "img. 2 a 7"
+  },
+  "obo": {
+   "description_es": "Monasterio de Santa María de Obona, dueño de la mitad de la braña de Cerecedo",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Tineo (Asturias)",
+   "level": "connected",
+   "source": "ej",
+   "page": "img. 3 y 4"
+  }
+ },
+ "events": {
+  "que": {
+   "title_es": "Meten presos a tres mujeres y un hombre de la braña de Cerecedo por usar pastos sin pagar",
+   "type": "PROSECUTION",
+   "date": "1577-12-15",
+   "place": "Navelgas (Tineo, Asturias)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "ej",
+   "page": "img. 2 y 3",
+   "description_es": "Se querellan García Menéndez y Diego García. Dicen que llevan tres años sin pagarles la renta, que son más de seis ducados, y que han cortado árboles. Los presos salen con fianza. Contestan que pastar allí es costumbre antigua y no un delito.",
+   "places_affected": [
+    {
+     "place": "Braña de Cerecedo del Monte (Tineo, Asturias)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    },
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "note": "Es el día de la querella. No sabemos cuánto tiempo estuvieron presos."
+  },
+  "ple": {
+   "title_es": "Los de la braña de Cerecedo pleitean diez años para no pagar por los pastos",
+   "type": "LAWSUIT",
+   "date": "1577-12-15..1587-10-13",
+   "place": "Braña de Cerecedo del Monte (Tineo, Asturias)",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "ej",
+   "page": "img. 2 a 7",
+   "description_es": "Juan Martínez dice que la mitad de la braña es de un monasterio al que ya paga, y que él no es vaquero de alzada sino aldeano. Los otros dicen que los tres pastos, Estoupiel, Pingado y Buslón, son de su familia desde hace más de cien años. Ganan ellos.",
+   "date_kind": "duration",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "tax",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "s1": {
+   "title_es": "El juez de Tineo manda a los de la braña de Cerecedo pagar por los pastos",
+   "type": "LAWSUIT",
+   "date": "1579-02-14",
+   "place": "Tineo (Asturias)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "ej",
+   "page": "img. 5",
+   "description_es": "Cada parte nombrará a un hombre bueno para calcular lo que valen. Tendrán que pagar en seis días. Si vuelven a meter allí el ganado, la multa es de mil maravedíes, además del daño. Pagan también las costas.",
+   "places_affected": [
+    {
+     "place": "Braña de Cerecedo del Monte (Tineo, Asturias)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "tax",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    },
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "s2": {
+   "title_es": "El alcalde mayor decide que uno de los tres pastos es común y que los de la braña no pagan por él",
+   "type": "LAWSUIT",
+   "date": "1579-11-23",
+   "place": "Tineo (Asturias)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "ej",
+   "page": "img. 6",
+   "description_es": "Es el pasto de Buslón. Allí pueden llevar el ganado junto con el de García Menéndez. Por los otros dos, Estoupiel y Pingado, tienen que pagar. Las dos partes recurrieron en Valladolid.",
+   "places_affected": [
+    {
+     "place": "Braña de Cerecedo del Monte (Tineo, Asturias)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "mixed",
+     "mechanism": "recognise",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "s3": {
+   "title_es": "La Chancillería de Valladolid quita a los de Cerecedo la parte que habían ganado",
+   "type": "LAWSUIT",
+   "date": "1586-09",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "ej",
+   "page": "img. 6",
+   "description_es": "Confirma la primera sentencia, de febrero de 1579, y anula todo lo demás. Tienen que pagar por los tres pastos. Juan Martínez recurrió otra vez.",
+   "places_affected": [
+    {
+     "place": "Braña de Cerecedo del Monte (Tineo, Asturias)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "tax",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "note": "El día se lee mal: puede ser el 2 o el 12 de septiembre."
+  },
+  "s4": {
+   "title_es": "Juan Martínez, llamado vaquero, pierde en Valladolid el pleito por los pastos de Cerecedo",
+   "type": "LAWSUIT",
+   "date": "1587-10-13",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "ej",
+   "page": "img. 7",
+   "description_es": "Los jueces confirman que hay que pagar por los tres pastos. No deciden de quién es la tierra: cada parte puede volver a pleitear por eso. Nadie paga las costas del otro. El documento final es del 19 de diciembre de 1587.",
+   "places_affected": [
+    {
+     "place": "Braña de Cerecedo del Monte (Tineo, Asturias)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "tax",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "mrub",
+   "predicate": "group",
+   "source": "ej",
+   "page": "img. 4",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros de alçada",
+   "stance": "affirms",
+   "date": "1577-12..1579-02-14",
+   "date_kind": "within",
+   "speaker": "litigant",
+   "speaker_id": "jmar",
+   "modality": "alleged",
+   "note": "Lo dice Juan Martínez para explicar quién tenía que pagar. Ella no habla en el papel. La frase nombra a María Rubia, a Catalina y a «otros que serían vaqueros de alzada»: puede que solo hable de esos otros."
+  },
+  {
+   "subject": "cata",
+   "predicate": "group",
+   "source": "ej",
+   "page": "img. 4",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros de alçada",
+   "stance": "affirms",
+   "date": "1577-12..1579-02-14",
+   "date_kind": "within",
+   "speaker": "litigant",
+   "speaker_id": "jmar",
+   "modality": "alleged",
+   "note": "Lo dice Juan Martínez para explicar quién tenía que pagar. Ella no habla en el papel. La frase nombra a María Rubia, a Catalina y a «otros que serían vaqueros de alzada»: puede que solo hable de esos otros."
+  },
+  {
+   "subject": "jmar",
+   "predicate": "group",
+   "source": "ej",
+   "page": "img. 2, 6 y 7",
+   "value": "COM.VAQUEIRO",
+   "term": "vaquero",
+   "stance": "affirms",
+   "date": "1587-10-13",
+   "speaker": "judge",
+   "note": "Así lo llaman las sentencias de Valladolid. Puede ser solo su oficio.",
+   "quote": "joan martinez vaquero estante en la brana de cerecedo"
+  },
+  {
+   "subject": "jmar",
+   "predicate": "group",
+   "source": "ej",
+   "page": "img. 5",
+   "value": "COM.VAQUEIRO",
+   "term": "baqueros de alçada",
+   "stance": "denies",
+   "date": "1577-12..1579-02-14",
+   "date_kind": "within",
+   "speaker": "self",
+   "grounds": [
+    "residence",
+    "occupation"
+   ],
+   "quote": "heran pobladores y estantes y vecinos ordinarios e como tales bivian en la dicha aldea",
+   "note": "Dice que él y su hermana viven allí siempre y labran la tierra, y que los vaqueros de alzada son otros."
+  },
+  {
+   "subject": "mayo",
+   "predicate": "group",
+   "source": "ej",
+   "page": "img. 5",
+   "value": "COM.VAQUEIRO",
+   "term": "baqueros de alçada",
+   "stance": "denies",
+   "date": "1577-12..1579-02-14",
+   "date_kind": "within",
+   "speaker": "litigant",
+   "speaker_id": "jmar",
+   "grounds": [
+    "residence",
+    "occupation"
+   ],
+   "quote": "heran pobladores y estantes y vecinos ordinarios e como tales bivian en la dicha aldea"
+  },
+  {
+   "subject": "bra",
+   "predicate": "custom",
+   "source": "ej",
+   "page": "img. 5",
+   "value": "Los vaqueros de alzada pagan por la hierba. Los vecinos de la braña no pagan: su ganado pasta en común con el de las aldeas de al lado",
+   "date": "1577-12..1579-02-14",
+   "date_kind": "within",
+   "speaker": "litigant",
+   "speaker_id": "jmar",
+   "quote": "serian los que heran baqueros de alçada que solian pagar yerbas y atiempas"
+  },
+  {
+   "subject": "jmar",
+   "predicate": "resides_in",
+   "source": "ej",
+   "page": "img. 2 y 5",
+   "value": "Braña de Cerecedo del Monte (Tineo, Asturias)",
+   "date": "1579-02-14",
+   "speaker": "judge",
+   "quote": "estantes e habitantes en la brana de cerecedo"
+  },
+  {
+   "subject": "mayo",
+   "predicate": "resides_in",
+   "source": "ej",
+   "page": "img. 2 y 5",
+   "value": "Braña de Cerecedo del Monte (Tineo, Asturias)",
+   "date": "1579-02-14",
+   "speaker": "judge",
+   "quote": "estantes e habitantes en la brana de cerecedo"
+  },
+  {
+   "subject": "mrub",
+   "predicate": "resides_in",
+   "source": "ej",
+   "page": "img. 2 y 5",
+   "value": "Braña de Cerecedo del Monte (Tineo, Asturias)",
+   "date": "1579-02-14",
+   "speaker": "judge",
+   "quote": "estantes e habitantes en la brana de cerecedo"
+  },
+  {
+   "subject": "cata",
+   "predicate": "resides_in",
+   "source": "ej",
+   "page": "img. 2 y 5",
+   "value": "Braña de Cerecedo del Monte (Tineo, Asturias)",
+   "date": "1579-02-14",
+   "speaker": "judge",
+   "quote": "estantes e habitantes en la brana de cerecedo"
+  },
+  {
+   "subject": "jmar",
+   "predicate": "sibling_of",
+   "source": "ej",
+   "page": "img. 4",
+   "object": "mayo",
+   "speaker": "self"
+  },
+  {
+   "subject": "cata",
+   "predicate": "spouse_of",
+   "source": "ej",
+   "page": "img. 3",
+   "object": "afei",
+   "speaker": "litigant",
+   "speaker_id": "jmar"
+  },
+  {
+   "subject": "mayo",
+   "predicate": "marital_status",
+   "source": "ej",
+   "page": "img. 3",
+   "value": "Viuda de Pedro de Cerecedo",
+   "date": "1577-12..1579-02-14",
+   "date_kind": "within",
+   "speaker": "litigant",
+   "speaker_id": "jmar"
+  },
+  {
+   "subject": "mrub",
+   "predicate": "marital_status",
+   "source": "ej",
+   "page": "img. 3",
+   "value": "Viuda de Juan Rubio",
+   "date": "1577-12..1579-02-14",
+   "date_kind": "within",
+   "speaker": "litigant",
+   "speaker_id": "jmar"
+  },
+  {
+   "subject": "afei",
+   "predicate": "resides_in",
+   "source": "ej",
+   "page": "img. 5",
+   "value": "Braña de Cerecedo del Monte (Tineo, Asturias)",
+   "date": "1579-02-14",
+   "speaker": "judge"
+  },
+  {
+   "subject": "gmen",
+   "predicate": "vecino_of",
+   "source": "ej",
+   "page": "img. 2 y 6",
+   "value": "Yerbo (Tineo, Asturias)",
+   "date": "1577-12-15",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "dgar",
+   "predicate": "vecino_of",
+   "source": "ej",
+   "page": "img. 2 y 6",
+   "value": "Tremado (Tineo, Asturias)",
+   "date": "1577-12-15",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "jmar",
+   "predicate": "occupation",
+   "source": "ej",
+   "page": "img. 5",
+   "value": "Labra la tierra y cría ganado",
+   "term": "vivian de labrança",
+   "date": "1577-12..1579-02-14",
+   "date_kind": "within",
+   "speaker": "self"
+  },
+  {
+   "subject": "jmar",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 2 y 3",
+   "object": "que",
+   "value": "accused",
+   "quote": "los quales parece fueron pressos"
+  },
+  {
+   "subject": "mayo",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 2 y 3",
+   "object": "que",
+   "value": "accused",
+   "quote": "los quales parece fueron pressos"
+  },
+  {
+   "subject": "mrub",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 2 y 3",
+   "object": "que",
+   "value": "accused",
+   "quote": "los quales parece fueron pressos"
+  },
+  {
+   "subject": "cata",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 2 y 3",
+   "object": "que",
+   "value": "accused",
+   "quote": "los quales parece fueron pressos"
+  },
+  {
+   "subject": "gmen",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 2 y 3",
+   "object": "que",
+   "value": "complainant"
+  },
+  {
+   "subject": "dgar",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 2 y 3",
+   "object": "que",
+   "value": "complainant"
+  },
+  {
+   "subject": "jmar",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 5 a 7",
+   "object": "ple",
+   "value": "defendant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    }
+   ]
+  },
+  {
+   "subject": "mayo",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 5 a 7",
+   "object": "ple",
+   "value": "defendant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    }
+   ]
+  },
+  {
+   "subject": "mrub",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 5 a 7",
+   "object": "ple",
+   "value": "defendant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    }
+   ]
+  },
+  {
+   "subject": "cata",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 5 a 7",
+   "object": "ple",
+   "value": "defendant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    }
+   ]
+  },
+  {
+   "subject": "gmen",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 6 y 7",
+   "object": "ple",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ]
+  },
+  {
+   "subject": "dgar",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 6 y 7",
+   "object": "ple",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ]
+  },
+  {
+   "subject": "amen",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 6 y 7",
+   "object": "ple",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ]
+  },
+  {
+   "subject": "obo",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 3 a 6",
+   "object": "ple",
+   "value": "mentioned"
+  },
+  {
+   "subject": "ple",
+   "predicate": "follows",
+   "source": "ej",
+   "page": "img. 3",
+   "object": "que"
+  },
+  {
+   "subject": "ple",
+   "predicate": "at_stake",
+   "source": "ej",
+   "page": "img. 2 y 4",
+   "value": "Tres años de renta por los pastos, más de seis ducados, y el daño de los árboles cortados",
+   "speaker": "litigant",
+   "speaker_id": "gmen",
+   "quote": "mas de seis ducados"
+  },
+  {
+   "subject": "jmar",
+   "predicate": "testimony",
+   "source": "ej",
+   "page": "img. 3",
+   "value": "Viven en Cerecedo desde hace más de diez y de veinte años y pastan allí como vecinos. No es delito, sino costumbre antigua",
+   "date": "1577-12..1579-02-14",
+   "date_kind": "within",
+   "speaker": "self",
+   "quote": "procedia por delito lo que no era delito sino costumbre antigua ussada"
+  },
+  {
+   "subject": "jmar",
+   "predicate": "property",
+   "source": "ej",
+   "page": "img. 4",
+   "value": "Lleva la mitad de la braña, que es del monasterio de Obona, y le paga una renta",
+   "date": "1577-12..1579-02-14",
+   "date_kind": "within",
+   "speaker": "self",
+   "quote": "con titulo y fuero de el dicho monasterio"
+  },
+  {
+   "subject": "jmar",
+   "predicate": "testimony",
+   "source": "ej",
+   "page": "img. 5",
+   "value": "Los testigos de García Menéndez son sus enemigos. Habían querido quemarle la casa y le habían quemado un montón de trigo",
+   "date": "1579-02-14..1579-11-23",
+   "date_kind": "within",
+   "speaker": "self",
+   "quote": "quemar la casa y les avian quemado una façina de trigo",
+   "note": "El pasaje es de lectura difícil: no queda claro quiénes lo hicieron."
+  },
+  {
+   "subject": "jmar",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 5",
+   "object": "s1",
+   "value": "defendant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    }
+   ],
+   "quote": "dentro de seis dias paguen a los dichos garcia menendez de paredes de yerbo y a diego garcia de tremado todo lo que se averiguare rrentar"
+  },
+  {
+   "subject": "mayo",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 5",
+   "object": "s1",
+   "value": "defendant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    }
+   ],
+   "quote": "dentro de seis dias paguen a los dichos garcia menendez de paredes de yerbo y a diego garcia de tremado todo lo que se averiguare rrentar"
+  },
+  {
+   "subject": "mrub",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 5",
+   "object": "s1",
+   "value": "defendant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    }
+   ],
+   "quote": "dentro de seis dias paguen a los dichos garcia menendez de paredes de yerbo y a diego garcia de tremado todo lo que se averiguare rrentar"
+  },
+  {
+   "subject": "cata",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 5",
+   "object": "s1",
+   "value": "defendant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    }
+   ],
+   "quote": "dentro de seis dias paguen a los dichos garcia menendez de paredes de yerbo y a diego garcia de tremado todo lo que se averiguare rrentar"
+  },
+  {
+   "subject": "gmen",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 5",
+   "object": "s1",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ]
+  },
+  {
+   "subject": "dgar",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 5",
+   "object": "s1",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ]
+  },
+  {
+   "subject": "jtin",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 5",
+   "object": "s1",
+   "value": "judge"
+  },
+  {
+   "subject": "s1",
+   "predicate": "threatens",
+   "source": "ej",
+   "page": "img. 5",
+   "value": "Multa de mil maravedíes si vuelven a meter el ganado",
+   "penalties": [
+    {
+     "kind": "fine",
+     "amount": "1000 maravedi",
+     "state": "threatened"
+    }
+   ]
+  },
+  {
+   "subject": "jmar",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 6",
+   "object": "s2",
+   "value": "defendant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "not_final"
+    }
+   ],
+   "quote": "por el processo pareçe ser termino comun y poder pacer a rrexa e buelta"
+  },
+  {
+   "subject": "mayo",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 6",
+   "object": "s2",
+   "value": "defendant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "not_final"
+    }
+   ],
+   "quote": "por el processo pareçe ser termino comun y poder pacer a rrexa e buelta"
+  },
+  {
+   "subject": "gmen",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 6",
+   "object": "s2",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "not_final"
+    }
+   ]
+  },
+  {
+   "subject": "dgar",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 6",
+   "object": "s2",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "not_final"
+    }
+   ]
+  },
+  {
+   "subject": "amen",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 6",
+   "object": "s2",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "not_final"
+    }
+   ]
+  },
+  {
+   "subject": "riba",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 6",
+   "object": "s2",
+   "value": "judge"
+  },
+  {
+   "subject": "jmar",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 6",
+   "object": "s3",
+   "value": "defendant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "not_final"
+    }
+   ]
+  },
+  {
+   "subject": "gmen",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 6",
+   "object": "s3",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "not_final"
+    }
+   ]
+  },
+  {
+   "subject": "dgar",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 6",
+   "object": "s3",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "not_final"
+    }
+   ]
+  },
+  {
+   "subject": "amen",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 6",
+   "object": "s3",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "not_final"
+    }
+   ]
+  },
+  {
+   "subject": "jmar",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 7",
+   "object": "s4",
+   "value": "defendant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    }
+   ],
+   "quote": "sobre la propiedad de los bienes sobre que a seido este dicho pleito rreserbamos el derecho a salvo a las dichas partes"
+  },
+  {
+   "subject": "gmen",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 7",
+   "object": "s4",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ]
+  },
+  {
+   "subject": "dgar",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 7",
+   "object": "s4",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ]
+  },
+  {
+   "subject": "amen",
+   "predicate": "takes_part_in",
+   "source": "ej",
+   "page": "img. 7",
+   "object": "s4",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ]
+  },
+  {
+   "subject": "s2",
+   "predicate": "follows",
+   "source": "ej",
+   "page": "img. 6",
+   "object": "s1"
+  },
+  {
+   "subject": "s3",
+   "predicate": "follows",
+   "source": "ej",
+   "page": "img. 6",
+   "object": "s2"
+  },
+  {
+   "subject": "s4",
+   "predicate": "follows",
+   "source": "ej",
+   "page": "img. 7",
+   "object": "s3"
+  },
+  {
+   "subject": "s3",
+   "predicate": "revokes",
+   "source": "ej",
+   "page": "img. 6",
+   "object": "s2",
+   "value": "part"
+  },
+  {
+   "subject": "s1",
+   "predicate": "follows",
+   "source": "ej",
+   "page": "img. 5",
+   "object": "que"
+  },
+  {
+   "subject": "s1",
+   "predicate": "part_of",
+   "source": "ej",
+   "page": "img. 5",
+   "object": "ple"
+  },
+  {
+   "subject": "s2",
+   "predicate": "part_of",
+   "source": "ej",
+   "page": "img. 6",
+   "object": "ple"
+  },
+  {
+   "subject": "s3",
+   "predicate": "part_of",
+   "source": "ej",
+   "page": "img. 6",
+   "object": "ple"
+  },
+  {
+   "subject": "s4",
+   "predicate": "part_of",
+   "source": "ej",
+   "page": "img. 7",
+   "object": "ple"
+  },
+  {
+   "subject": "jtin",
+   "predicate": "occupation",
+   "source": "ej",
+   "page": "img. 5",
+   "value": "Juez de Tineo",
+   "term": "juez",
+   "date": "1579-02-14",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "riba",
+   "predicate": "occupation",
+   "source": "ej",
+   "page": "img. 6",
+   "value": "Alcalde mayor de Tineo y Cangas",
+   "term": "alcalde mayor en los dichos partidos de tineo y cangas",
+   "date": "1579-11-23",
+   "speaker": "clerk"
+  }
+ ],
+ "corrections": [],
+ "not_same": [],
+ "primary_sources": [
+  {
+   "event": "ple",
+   "source": "ej",
+   "reference": "Declaración de tierras ante Alfonso López de Obona, Yerbo, 20 de septiembre de 1435",
+   "page": "img. 3 y 4",
+   "stated_by": "clerk"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Pleito completo por los pastos de Cerecedo del Monte, con los testigos de las dos partes. Chancillería de Valladolid, escribanía de Masas, 1579-1587.",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Valladolid",
+   "seen_in": "ARCHV, Registro de Ejecutorias, caja 1599,12, img. 2 a 7"
+  },
+  {
+   "what": "Papeles del monasterio de Obona sobre su mitad de la braña de Cerecedo y quienes la llevaban.",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Braña de Cerecedo del Monte (Tineo, Asturias)",
+   "seen_in": "ARCHV, Registro de Ejecutorias, caja 1599,12, img. 3 y 4"
+  }
+ ],
+ "readings": [
+  {
+   "source": "ej",
+   "images_read": "2 a 7, enteras, a gran tamaño. La 1 es la cubierta y la 8 está en blanco",
+   "images_not_read": "Ninguna. Hay pasajes de la 5 y la 6 que no se pueden leer con seguridad",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}
