@@ -73,11 +73,13 @@
 {"id": "I-0af65e58621a", "event_id": "E-2afb45295b5a", "group_code": "REL.CONVERSO", "domain": "honour", "direction": "worsens", "mechanism": "demand_proof", "scope_documented": "person", "basis": "text"}
 {"id": "I-0af7caa1dbda", "event_id": "E-f9cfc5b3e546", "domain": "honour", "direction": "worsens", "mechanism": "accuse", "scope_documented": "person", "basis": "text"}
 {"id": "I-0b44578c2374", "event_id": "E-3df4b3bbe982", "group_code": "LEG.ENSLAVED", "domain": "institutional_access", "direction": "worsens", "mechanism": "accuse", "scope_documented": "person", "basis": "text"}
+{"id": "I-0b6fecfae514", "event_id": "E-7cfbe3a6a440", "domain": "property", "direction": "eases", "mechanism": "exempt", "basis": "text"}
 {"id": "I-0b95a7965184", "event_id": "E-21ed8e06150a", "group_code": "REL.MORISCO", "domain": "family", "direction": "eases", "mechanism": "protect", "scope_documented": "person", "basis": "text"}
 {"id": "I-0bd22cfc23b7", "event_id": "E-3699d761d4bb", "group_code": "REL.MORISCO", "domain": "property", "direction": "worsens", "mechanism": "dispossess", "scope_ordered": "locality", "basis": "text"}
 {"id": "I-0c1724cec68d", "event_id": "E-49c6debaa5e4", "domain": "honour", "direction": "worsens", "mechanism": "accuse", "scope_documented": "person", "basis": "text"}
 {"id": "I-0c6c4c4c842f", "event_id": "E-521f8c49c3cb", "domain": "property", "direction": "worsens", "mechanism": "disaster", "scope_documented": "region", "basis": "text", "target": "ejecuciones por deudas", "agent": "acreedores"}
 {"id": "I-0c884eb3e574", "event_id": "E-526ffb163d7a", "group_code": "REL.MORISCO", "domain": "liberty", "direction": "worsens", "mechanism": "enslave", "scope_documented": "family", "basis": "text"}
+{"id": "I-0cacd2a9d7f0", "event_id": "E-81c4b8d67f74", "domain": "liberty", "direction": "worsens", "mechanism": "separate", "basis": "text"}
 {"id": "I-0cf46b192833", "event_id": "E-21f4e4277928", "group_code": "OCC.SEX_SELLER", "domain": "life_body", "direction": "worsens", "mechanism": "demand_proof", "scope_documented": "locality", "basis": "inference"}
 {"id": "I-0cf5520d0c5c", "event_id": "E-813a4ace703c", "domain": "life_body", "direction": "worsens", "mechanism": "punish", "scope_documented": "person", "basis": "text"}
 {"id": "I-0d053c75c54e", "event_id": "E-41f9074dc3b5", "group_code": "OCC.SEX_SELLER", "domain": "residence", "direction": "worsens", "mechanism": "settle", "scope_documented": "locality", "basis": "text"}
@@ -118,6 +120,7 @@
 {"id": "I-130b7c697f9d", "event_id": "E-3db01e8085eb", "group_code": "LEG.ENSLAVED", "domain": "liberty", "direction": "undetermined", "mechanism": "demand_proof", "scope_documented": "person", "basis": "inference"}
 {"id": "I-1316ef8c7556", "event_id": "E-37b626849cfb", "group_code": "COM.GITANO", "domain": "liberty", "direction": "mixed", "mechanism": "exempt", "scope_documented": "person", "basis": "text", "agent": "la Inquisición de Toledo"}
 {"id": "I-1332a1fc4c1e", "event_id": "E-c3f93882bcf6", "group_code": "COM.GITANO", "domain": "life_body", "direction": "worsens", "mechanism": "punish", "scope_documented": "locality", "basis": "text"}
+{"id": "I-13397cad859e", "event_id": "E-7cfbe3a6a440", "domain": "liberty", "direction": "worsens", "mechanism": "separate", "basis": "text"}
 {"id": "I-133be18ae06c", "event_id": "E-34e1aea695ac", "group_code": "REL.MORISCO", "domain": "liberty", "direction": "worsens", "mechanism": "enslave", "scope_documented": "person", "basis": "inference"}
 {"id": "I-134f0c20fe5f", "event_id": "E-7165a8e7c6a0", "group_code": "REL.MORISCO", "domain": "property", "direction": "worsens", "mechanism": "dispossess", "scope_documented": "person", "basis": "text"}
 {"id": "I-13ac65f6cc73", "event_id": "E-4de287d64571", "group_code": "COM.AGOTE", "domain": "honour", "direction": "undetermined", "scope_documented": "locality", "basis": "inference"}
@@ -302,6 +305,7 @@
 {"id": "I-2ed3f87f6bd0", "event_id": "E-3288ca8493d1", "group_code": "LEG.ENSLAVED", "domain": "liberty", "direction": "worsens", "mechanism": "refuse", "scope_documented": "person", "basis": "documented_consequence"}
 {"id": "I-2ee6b4903ff9", "event_id": "E-f78ebf77211f", "group_code": "REL.PENANCED", "domain": "residence", "direction": "worsens", "mechanism": "relocate", "scope_documented": "person", "basis": "documented_consequence"}
 {"id": "I-2f6418db5fd8", "event_id": "E-32fedfe1d446", "domain": "residence", "direction": "worsens", "mechanism": "disaster", "scope_documented": "locality", "basis": "text"}
+{"id": "I-2fc134577088", "event_id": "E-c01b58157300", "domain": "institutional_access", "direction": "eases", "mechanism": "recognise", "basis": "text"}
 {"id": "I-2fc4cfcf92f3", "event_id": "E-b81260464209", "group_code": "REL.PENANCED", "domain": "property", "direction": "undetermined", "scope_documented": "family", "basis": "text", "target": "dote materna", "agent": "Real Fisco de la Inquisición"}
 {"id": "I-301731cd6150", "event_id": "E-76ad0448d016", "group_code": "COM.GITANO", "domain": "liberty", "direction": "eases", "mechanism": "exempt", "scope_documented": "person", "basis": "text"}
 {"id": "I-302788e0c40a", "event_id": "E-407abaa7be64", "group_code": "ORI.NEGRO", "domain": "liberty", "direction": "undetermined", "mechanism": "demand_proof", "scope_documented": "person", "basis": "text"}
@@ -336,6 +340,7 @@
 {"id": "I-35ab8b113691", "event_id": "E-7280616c8ac4", "group_code": "COM.GITANO", "domain": "property", "direction": "worsens", "mechanism": "dispossess", "scope_documented": "locality", "basis": "text"}
 {"id": "I-35c22d6eb93b", "event_id": "E-5259e4a9961c", "group_code": "OCC.COPPERSMITH", "domain": "life_body", "direction": "worsens", "mechanism": "attack", "scope_documented": "person", "basis": "text"}
 {"id": "I-35ccd573cf79", "event_id": "E-655b191baebf", "group_code": "LEG.PRISONER", "domain": "liberty", "direction": "eases", "mechanism": "demand_proof", "scope_documented": "locality", "basis": "text", "agent": "virrey y Audiencia de Valencia"}
+{"id": "I-35eff0a585c5", "event_id": "E-2878db040000", "domain": "residence", "direction": "worsens", "mechanism": "confine", "basis": "text"}
 {"id": "I-3626cfd308b3", "event_id": "E-9931fde27293", "group_code": "OCC.PLAYER", "domain": "occupation", "direction": "worsens", "mechanism": "tax", "scope_documented": "locality", "basis": "text"}
 {"id": "I-3632c118f970", "event_id": "E-455bf015d3e5", "domain": "life_body", "direction": "worsens", "mechanism": "disaster", "scope_documented": "person", "basis": "text"}
 {"id": "I-3636c0c1923a", "event_id": "E-d289bee1b790", "group_code": "COM.GITANO", "domain": "residence", "direction": "worsens", "mechanism": "prohibit", "scope_ordered": "region", "basis": "text"}
@@ -397,6 +402,7 @@
 {"id": "I-3eafd6457276", "event_id": "E-d8d56af3e474", "group_code": "COM.GITANO", "domain": "liberty", "direction": "worsens", "mechanism": "force_labour", "scope_documented": "person", "basis": "text"}
 {"id": "I-3eb89b295b82", "event_id": "E-973b78d1afb3", "group_code": "LEG.ENSLAVED", "domain": "liberty", "direction": "eases", "mechanism": "recognise", "scope_documented": "family", "basis": "text"}
 {"id": "I-3ecc81745b50", "event_id": "E-79140d7aa33d", "domain": "property", "direction": "worsens", "mechanism": "punish", "scope_documented": "person", "basis": "text"}
+{"id": "I-3ee333efab7c", "event_id": "E-3bd4ebe61c2f", "domain": "life_body", "direction": "eases", "mechanism": "protect", "basis": "text"}
 {"id": "I-3f121fb03f88", "event_id": "E-f2c8ed13f751", "group_code": "REL.MUDEJAR", "domain": "property", "direction": "worsens", "mechanism": "punish", "scope_documented": "person", "basis": "text"}
 {"id": "I-3f2be7cceb44", "event_id": "E-4dc105aed9dc", "group_code": "OCC.SEX_SELLER", "domain": "residence", "direction": "worsens", "mechanism": "settle", "scope_documented": "locality", "basis": "text"}
 {"id": "I-3f438acfdd54", "event_id": "E-227471f2cbee", "domain": "occupation", "direction": "worsens", "mechanism": "prohibit", "scope_documented": "person", "basis": "text", "target": "trabajo de la mujer en la botica"}
@@ -550,6 +556,7 @@
 {"id": "I-5590da337559", "event_id": "E-6e7d152fc13b", "group_code": "OCC.SEX_SELLER", "domain": "residence", "direction": "undetermined", "mechanism": "settle", "scope_documented": "locality", "basis": "text"}
 {"id": "I-559339737505", "event_id": "E-d9512aeeb8b2", "group_code": "HEA.PLAGUE", "domain": "property", "direction": "eases", "mechanism": "exempt", "scope_documented": "locality", "basis": "text", "target": "quinto de las herencias sin testamento", "agent": "Consejo Real"}
 {"id": "I-55e6889909e4", "event_id": "E-b80a5bf2bb77", "group_code": "OCC.SHEPHERD", "domain": "worship", "direction": "worsens", "mechanism": "prohibit", "scope_documented": "locality", "basis": "text", "target": "la cofradía y sus bienes", "agent": "obispo de Zamora"}
+{"id": "I-5634ca837aed", "event_id": "E-ae04408772ca", "domain": "liberty", "direction": "eases", "mechanism": "protect", "basis": "text"}
 {"id": "I-564ba0ca92e8", "event_id": "E-da46230a8691", "group_code": "COM.GITANO", "domain": "property", "direction": "worsens", "mechanism": "dispossess", "scope_documented": "person", "basis": "text"}
 {"id": "I-56d53fcdf699", "event_id": "E-f47a7a292299", "group_code": "REL.PENANCED", "domain": "property", "direction": "undetermined", "mechanism": "dispossess", "scope_documented": "family", "basis": "text", "target": "dote recibida por el marido", "agent": "Real Fisco de la Inquisición"}
 {"id": "I-56e06b88bd60", "event_id": "E-e11756ab32db", "domain": "property", "direction": "worsens", "mechanism": "punish", "scope_documented": "person", "basis": "text"}
@@ -676,6 +683,7 @@
 {"id": "I-6773737b96c5", "event_id": "E-f957068ee5b5", "group_code": "ORI.NEGRO", "domain": "life_body", "direction": "worsens", "mechanism": "attack", "scope_documented": "person", "basis": "inference"}
 {"id": "I-6794485ad51f", "event_id": "E-29bd5d22a955", "group_code": "REL.DESCENDANT_OF_PENANCED", "domain": "property", "direction": "worsens", "mechanism": "dispossess", "scope_documented": "person", "basis": "documented_consequence"}
 {"id": "I-67a31aec7c3f", "event_id": "E-f0d97751d43d", "group_code": "LEG.FOREIGNER", "domain": "life_body", "direction": "worsens", "mechanism": "attack", "scope_documented": "locality", "basis": "text"}
+{"id": "I-67b674187bc5", "event_id": "E-81c4b8d67f74", "domain": "residence", "direction": "worsens", "mechanism": "confine", "basis": "text"}
 {"id": "I-67b7ff2a4193", "event_id": "E-860695d1045d", "group_code": "REL.MORISCO", "domain": "liberty", "direction": "worsens", "mechanism": "confine", "scope_documented": "locality", "basis": "text"}
 {"id": "I-67b9c72938ac", "event_id": "E-75bff6f18e63", "domain": "liberty", "direction": "worsens", "mechanism": "confine", "scope_documented": "person", "basis": "text"}
 {"id": "I-67d8e1c27ca9", "event_id": "E-7ea12bb57660", "group_code": "POV.POOR", "domain": "life_body", "direction": "worsens", "mechanism": "disaster", "scope_documented": "locality", "basis": "text"}
@@ -685,6 +693,7 @@
 {"id": "I-68446ef2f477", "event_id": "E-5119c7dd9724", "group_code": "COM.XUETA", "domain": "occupation", "direction": "worsens", "mechanism": "refuse", "scope_documented": "locality", "basis": "text", "target": "trabajo en tahonas y panaderías", "agent": "tahoneros y panaderos"}
 {"id": "I-684b736d6a17", "event_id": "E-9137b491daec", "group_code": "COM.VAQUEIRO", "domain": "honour", "direction": "worsens", "mechanism": "insult", "basis": "inference"}
 {"id": "I-688126ff1aec", "event_id": "E-395850a1b9c0", "group_code": "DIS.BANDIT", "domain": "liberty", "direction": "worsens", "mechanism": "confine", "scope_ordered": "region", "basis": "text"}
+{"id": "I-68aeb6338603", "event_id": "E-7cfbe3a6a440", "domain": "residence", "direction": "worsens", "mechanism": "confine", "basis": "text"}
 {"id": "I-68ceeec89448", "event_id": "E-01fbf0cf6851", "group_code": "REL.MORISCO", "domain": "liberty", "direction": "worsens", "mechanism": "confine", "scope_documented": "locality", "basis": "text"}
 {"id": "I-68ebeb00a8e1", "event_id": "E-0e56263ffba7", "group_code": "COM.XUETA", "domain": "property", "direction": "worsens", "mechanism": "punish", "scope_documented": "locality", "basis": "text", "target": "censos por 70.658 libras", "agent": "la Inquisición"}
 {"id": "I-6914ae32ff4f", "event_id": "E-1586c99168e7", "group_code": "REL.EMPAREDADA", "domain": "honour", "direction": "eases", "mechanism": "recognise", "scope_documented": "locality", "basis": "text"}
@@ -790,6 +799,7 @@
 {"id": "I-773c18bafd86", "event_id": "E-2878c43948b0", "domain": "residence", "direction": "worsens", "mechanism": "attack", "scope_documented": "locality", "basis": "text", "agent": "oficiales de los pecheros"}
 {"id": "I-773e9680c8b2", "event_id": "E-93117f69f228", "group_code": "LEG.ENSLAVED", "domain": "liberty", "direction": "maintains", "mechanism": "enslave", "scope_documented": "person", "basis": "text", "target": "cambio de dueño por venta", "agent": "casa del marqués de Santa Cruz"}
 {"id": "I-7752c5d47f0e", "event_id": "E-d4363c2f23f8", "group_code": "REL.CONVERSO", "domain": "honour", "direction": "mixed", "mechanism": "protect", "scope_ordered": "kingdom", "basis": "text"}
+{"id": "I-7759a5c97eef", "event_id": "E-070c37e9ac27", "domain": "residence", "direction": "worsens", "mechanism": "confine", "basis": "text"}
 {"id": "I-7796b9502d39", "event_id": "E-ee9fa2046ff7", "group_code": "HEA.LEPROSY", "domain": "residence", "direction": "worsens", "mechanism": "confine", "scope_documented": "region", "basis": "text"}
 {"id": "I-77cb27e1a478", "event_id": "E-64c78c1deaa4", "group_code": "COM.BAD_BLOOD", "domain": "institutional_access", "direction": "worsens", "mechanism": "refuse", "scope_documented": "person", "basis": "text"}
 {"id": "I-77ea1a27c553", "event_id": "E-54f4b3f33d71", "group_code": "COM.AGOTE", "domain": "worship", "direction": "eases", "mechanism": "admit", "scope_documented": "family", "basis": "text"}
@@ -845,6 +855,7 @@
 {"id": "I-7e61e4a0c619", "event_id": "E-c1bacdc746e3", "group_code": "REL.MORISCO", "domain": "property", "direction": "worsens", "mechanism": "accuse", "scope_documented": "person", "basis": "text"}
 {"id": "I-7e63d7304aed", "event_id": "E-954204631101", "domain": "liberty", "direction": "worsens", "mechanism": "confine", "scope_documented": "person", "basis": "text"}
 {"id": "I-7ec0ed7fd263", "event_id": "E-b96fd4b758b6", "group_code": "COM.AGOTE", "domain": "worship", "direction": "mixed", "mechanism": "separate", "scope_documented": "locality", "basis": "text"}
+{"id": "I-7ec4c0cd98d8", "event_id": "E-f9f9e1a5777f", "domain": "residence", "direction": "worsens", "mechanism": "confine", "basis": "text"}
 {"id": "I-7ee02d83492c", "event_id": "E-7ac7dfa10eba", "group_code": "ORI.BERBERISCO", "domain": "residence", "direction": "eases", "mechanism": "exempt", "scope_documented": "person", "basis": "text"}
 {"id": "I-7ee779badc95", "event_id": "E-6f9abddd3a11", "group_code": "COM.AGOTE", "domain": "family", "direction": "eases", "mechanism": "protect", "scope_documented": "person", "basis": "text"}
 {"id": "I-7f087d85fca1", "event_id": "E-4e6430315feb", "group_code": "ORI.INDIGENOUS", "domain": "liberty", "direction": "eases", "mechanism": "prohibit", "scope_documented": "region", "basis": "inference"}
@@ -878,6 +889,7 @@
 {"id": "I-834c862f3db0", "event_id": "E-e552395bac56", "group_code": "LEG.ENSLAVED", "domain": "liberty", "direction": "undetermined", "scope_documented": "family", "basis": "inference"}
 {"id": "I-834ca8dc680d", "event_id": "E-a0fdf28fc99b", "group_code": "COM.GITANO", "domain": "honour", "direction": "worsens", "mechanism": "accuse", "scope_documented": "locality", "basis": "text", "agent": "el corregidor"}
 {"id": "I-83541eb5ccd5", "event_id": "E-06c238cf2c33", "group_code": "ORI.CANARIAN", "domain": "liberty", "direction": "undetermined", "scope_documented": "person", "basis": "inference"}
+{"id": "I-83a43b527926", "event_id": "E-d585cb91e0f8", "domain": "institutional_access", "direction": "maintains", "mechanism": "recognise", "basis": "text"}
 {"id": "I-83f564f4ddc6", "event_id": "E-efcdc8dc940c", "group_code": "LEG.ENSLAVED", "domain": "liberty", "direction": "worsens", "mechanism": "force_labour", "scope_documented": "person", "basis": "text"}
 {"id": "I-83fc226407f3", "event_id": "E-c46691c83d63", "group_code": "REL.PENANCED", "domain": "liberty", "direction": "worsens", "mechanism": "confine", "scope_documented": "person", "basis": "text"}
 {"id": "I-8414a879a8b2", "event_id": "E-f669184863a4", "group_code": "LEG.ENSLAVED", "domain": "liberty", "direction": "eases", "mechanism": "recognise", "scope_documented": "person", "basis": "inference", "target": "libertad a cambio de dinero de terceros; el libro no dice quién paga ni qué fue de ellos", "agent": "casa del marqués de Santa Cruz"}
@@ -891,6 +903,7 @@
 {"id": "I-8568d826b36a", "event_id": "E-70d623a2800b", "domain": "family", "direction": "worsens", "mechanism": "accuse", "scope_documented": "family", "basis": "text"}
 {"id": "I-858812d9fd44", "event_id": "E-e9e0344f091d", "group_code": "COM.VAQUEIRO", "domain": "residence", "direction": "worsens", "mechanism": "settle", "scope_documented": "locality", "basis": "text"}
 {"id": "I-85a3ce154ba7", "event_id": "E-2fae9fad02ee", "group_code": "COM.AGOTE", "domain": "honour", "direction": "worsens", "mechanism": "mark", "scope_documented": "locality", "basis": "text"}
+{"id": "I-85b7c30c0581", "event_id": "E-2878db040000", "domain": "property", "direction": "eases", "mechanism": "protect", "basis": "text"}
 {"id": "I-85f1d27eab2a", "event_id": "E-c728540a63f1", "group_code": "LEG.CAPTIVE", "domain": "liberty", "direction": "mixed", "mechanism": "enslave", "scope_documented": "person", "basis": "text"}
 {"id": "I-864f8c0c13e7", "event_id": "E-afbd75cd023d", "group_code": "COM.GITANO", "domain": "residence", "direction": "worsens", "mechanism": "settle", "scope_ordered": "kingdom", "basis": "text"}
 {"id": "I-866a6378dabe", "event_id": "E-d4a6af9133ab", "group_code": "LEG.FREED", "domain": "residence", "direction": "eases", "mechanism": "exempt", "scope_documented": "person", "basis": "documented_consequence"}
@@ -961,6 +974,7 @@
 {"id": "I-910c05410e50", "event_id": "E-c838bb69e88b", "group_code": "COM.GITANO", "domain": "liberty", "direction": "worsens", "mechanism": "punish", "scope_documented": "person", "basis": "text"}
 {"id": "I-917d1b2dac77", "event_id": "E-d745320a943c", "group_code": "OCC.DAY_LABOURER", "domain": "residence", "direction": "undetermined", "mechanism": "demand_proof", "scope_documented": "locality", "basis": "text"}
 {"id": "I-918dfdaf0730", "event_id": "E-b40ffdb0c8e3", "group_code": "COM.XUETA", "domain": "honour", "direction": "worsens", "mechanism": "insult", "scope_documented": "locality", "basis": "text"}
+{"id": "I-91abb6a9059f", "event_id": "E-3bd4ebe61c2f", "domain": "institutional_access", "direction": "eases", "mechanism": "admit", "basis": "text"}
 {"id": "I-91f6a7a29077", "event_id": "E-8e12c371f351", "group_code": "OCC.SEX_SELLER", "domain": "residence", "direction": "worsens", "mechanism": "settle", "scope_documented": "locality", "basis": "text"}
 {"id": "I-91ff7636bc2a", "event_id": "E-8ac58488df19", "group_code": "COM.GITANO", "domain": "liberty", "direction": "worsens", "mechanism": "force_labour", "scope_documented": "person", "basis": "documented_consequence"}
 {"id": "I-923009deca20", "event_id": "E-eceb57ce4511", "group_code": "LEG.FREED", "domain": "residence", "direction": "eases", "mechanism": "exempt", "scope_documented": "person", "basis": "documented_consequence"}
@@ -1011,6 +1025,7 @@
 {"id": "I-9864e32ccaa1", "event_id": "E-ae24534be970", "group_code": "LEG.FREED", "domain": "institutional_access", "direction": "eases", "mechanism": "exempt", "scope_documented": "person", "basis": "text"}
 {"id": "I-9897a304a003", "event_id": "E-0232fed5bf20", "group_code": "COM.AGOTE", "domain": "honour", "direction": "worsens", "mechanism": "prohibit", "scope_documented": "region", "basis": "text"}
 {"id": "I-989e9d24f860", "event_id": "E-45f9f3c2f316", "domain": "liberty", "direction": "worsens", "mechanism": "confine", "basis": "inference"}
+{"id": "I-98af46997019", "event_id": "E-f9f9e1a5777f", "domain": "liberty", "direction": "worsens", "mechanism": "separate", "basis": "text"}
 {"id": "I-98c3b96ebf6b", "event_id": "E-eb0d348c11b9", "group_code": "LEG.PRISONER", "domain": "liberty", "direction": "eases", "scope_documented": "person", "basis": "text"}
 {"id": "I-98c3e55e9566", "event_id": "E-140fb57b3043", "domain": "institutional_access", "direction": "worsens", "mechanism": "refuse", "scope_documented": "person", "basis": "text"}
 {"id": "I-98f601b61827", "event_id": "E-f43ef1406872", "group_code": "MOV.FUGITIVE", "domain": "liberty", "direction": "worsens", "mechanism": "confine", "scope_documented": "person", "basis": "documented_consequence", "target": "recompensa por su captura", "agent": "casa del marqués de Santa Cruz"}
@@ -1109,6 +1124,7 @@
 {"id": "I-a51e81e18fec", "event_id": "E-83abeaae49a8", "group_code": "OCC.QUINCALLERO", "domain": "liberty", "direction": "worsens", "mechanism": "confine", "scope_documented": "person", "basis": "documented_consequence", "target": "bigamia", "agent": "la Inquisición de Murcia"}
 {"id": "I-a543dfdfa79e", "event_id": "E-6a8da57b104a", "group_code": "COM.AGOTE", "domain": "residence", "direction": "worsens", "mechanism": "relocate", "scope_documented": "person", "basis": "inference"}
 {"id": "I-a554be29f3db", "event_id": "E-b7ac5e9273e5", "group_code": "REL.MORISCO", "domain": "liberty", "direction": "worsens", "mechanism": "enslave", "scope_documented": "person", "basis": "text"}
+{"id": "I-a56356a58bf7", "event_id": "E-3bd4ebe61c2f", "domain": "residence", "direction": "worsens", "mechanism": "confine", "basis": "text"}
 {"id": "I-a564fb19e04a", "event_id": "E-1002a1af07f4", "group_code": "COM.GITANO", "domain": "liberty", "direction": "worsens", "mechanism": "force_labour", "scope_documented": "person", "basis": "text"}
 {"id": "I-a57089b8f978", "event_id": "E-4d72f95577d4", "group_code": "OCC.PLAYER", "domain": "occupation", "direction": "mixed", "scope_documented": "locality", "basis": "text"}
 {"id": "I-a5a0966a9ee3", "event_id": "E-2b617c7b23b6", "group_code": "REL.BEATA", "domain": "liberty", "direction": "eases", "mechanism": "protect", "scope_documented": "person", "basis": "text"}
@@ -1242,6 +1258,7 @@
 {"id": "I-b8b68cdc8071", "event_id": "E-07b2da3bb4f1", "group_code": "COM.AGOTE", "domain": "worship", "direction": "worsens", "mechanism": "separate", "scope_documented": "locality", "basis": "inference"}
 {"id": "I-b8d2cc9af05f", "event_id": "E-10e715ed2727", "group_code": "OCC.SERVANT", "domain": "life_body", "direction": "worsens", "mechanism": "punish", "scope_documented": "person", "basis": "text"}
 {"id": "I-b8ef0450fcbc", "event_id": "E-af9beb9e2249", "group_code": "ORI.INDIGENOUS", "domain": "liberty", "direction": "worsens", "mechanism": "enslave", "scope_documented": "region", "basis": "text"}
+{"id": "I-b90e590013e0", "event_id": "E-c1b73365b71c", "domain": "institutional_access", "direction": "eases", "mechanism": "recognise", "basis": "text"}
 {"id": "I-b913249b1b19", "event_id": "E-43f2ca0d15af", "group_code": "REL.CONVERSO", "domain": "property", "direction": "worsens", "mechanism": "prohibit", "scope_documented": "locality", "basis": "text"}
 {"id": "I-b9301ab3fa51", "event_id": "E-0a7c1162484a", "group_code": "ORI.TURCO", "domain": "liberty", "direction": "worsens", "mechanism": "enslave", "scope_documented": "person", "basis": "text"}
 {"id": "I-b93deebdeb00", "event_id": "E-36df3bae3552", "group_code": "HEA.BUBAS", "domain": "property", "direction": "eases", "mechanism": "assist", "scope_documented": "locality", "basis": "text"}
@@ -1310,6 +1327,7 @@
 {"id": "I-c210872e8a24", "event_id": "E-6fffa4d2f569", "group_code": "LEG.ENSLAVED", "domain": "liberty", "direction": "eases", "mechanism": "recognise", "scope_documented": "person", "basis": "inference"}
 {"id": "I-c2987c274bde", "event_id": "E-e93a80813eb4", "group_code": "OCC.SEX_SELLER", "domain": "liberty", "direction": "eases", "mechanism": "protect", "scope_documented": "locality", "basis": "text"}
 {"id": "I-c2a3f9ce286d", "event_id": "E-6306786192b6", "domain": "residence", "direction": "worsens", "mechanism": "relocate", "scope_documented": "person", "basis": "text", "agent": "conde de Medellín"}
+{"id": "I-c2b2947fe17e", "event_id": "E-ae04408772ca", "domain": "property", "direction": "eases", "mechanism": "protect", "basis": "text"}
 {"id": "I-c2d46eb5df47", "event_id": "E-8a674c3a5300", "group_code": "REL.CONVERSO", "domain": "property", "direction": "worsens", "mechanism": "dispossess", "scope_documented": "locality", "basis": "text"}
 {"id": "I-c2eefd3c9569", "event_id": "E-8e12c371f351", "group_code": "OCC.SEX_SELLER", "domain": "liberty", "direction": "eases", "mechanism": "protect", "scope_documented": "locality", "basis": "text"}
 {"id": "I-c2fb9af11856", "event_id": "E-439b4c6dae09", "group_code": "REL.PENANCED", "domain": "honour", "direction": "worsens", "mechanism": "accuse", "scope_documented": "locality", "basis": "inference", "target": "vestir seda", "agent": "vecinos de Orce"}
@@ -1328,10 +1346,12 @@
 {"id": "I-c5171b2b00a2", "event_id": "E-d10e93b3fc03", "group_code": "OCC.PEDLAR", "domain": "occupation", "direction": "worsens", "mechanism": "prohibit", "scope_ordered": "kingdom", "basis": "text"}
 {"id": "I-c55542c2c517", "event_id": "E-1e404fca9235", "group_code": "COM.AGOTE", "domain": "honour", "direction": "eases", "mechanism": "protect", "scope_documented": "locality", "basis": "text"}
 {"id": "I-c5bd98b1a5f0", "event_id": "E-b7578b4ecf6d", "group_code": "MOV.VAGRANT", "domain": "liberty", "direction": "worsens", "mechanism": "force_labour", "scope_ordered": "locality", "basis": "text", "agent": "Junta de Jerez"}
+{"id": "I-c68239b04a30", "event_id": "E-12243bad22da", "domain": "institutional_access", "direction": "worsens", "mechanism": "prohibit", "basis": "text"}
 {"id": "I-c6906e39ad55", "event_id": "E-62745aaed544", "domain": "worship", "direction": "worsens", "mechanism": "disaster", "scope_documented": "locality", "basis": "text", "target": "oír misa"}
 {"id": "I-c6c119672039", "event_id": "E-082794c614c8", "group_code": "COM.VAQUEIRO", "domain": "property", "direction": "worsens", "mechanism": "prohibit", "scope_documented": "locality", "basis": "text"}
 {"id": "I-c7041ed55c8f", "event_id": "E-27068af5780a", "domain": "institutional_access", "direction": "eases", "scope_documented": "locality", "basis": "text"}
 {"id": "I-c7143aaa92bf", "event_id": "E-684b5cda0113", "group_code": "ORI.NEGRO", "domain": "liberty", "direction": "worsens", "mechanism": "enslave", "scope_documented": "locality", "basis": "text"}
+{"id": "I-c72563826d63", "event_id": "E-2878db040000", "domain": "liberty", "direction": "worsens", "mechanism": "separate", "basis": "text"}
 {"id": "I-c73084993f60", "event_id": "E-bb00bd674753", "group_code": "COM.AGOTE", "domain": "property", "direction": "worsens", "mechanism": "punish", "basis": "text"}
 {"id": "I-c74d11ff084f", "event_id": "E-b35899e1c570", "domain": "property", "direction": "worsens", "mechanism": "dispossess", "basis": "text"}
 {"id": "I-c7a3a22fc3af", "event_id": "E-e6c3b123b946", "group_code": "COM.XUETA", "domain": "institutional_access", "direction": "eases", "mechanism": "admit", "scope_documented": "person", "basis": "text", "target": "la junta de un banco"}
@@ -1650,6 +1670,7 @@
 {"id": "I-f3d8584f57f8", "event_id": "E-50cec07ad126", "domain": "life_body", "direction": "worsens", "mechanism": "punish", "scope_documented": "person", "basis": "text"}
 {"id": "I-f46efbb292ba", "event_id": "E-fe8b8d198e85", "group_code": "OCC.EXECUTIONER", "domain": "life_body", "direction": "mixed", "mechanism": "punish", "scope_documented": "person", "basis": "text"}
 {"id": "I-f471270ff442", "event_id": "E-1f3e26b3f2a9", "group_code": "REL.CONVERSO", "domain": "honour", "direction": "worsens", "mechanism": "accuse", "scope_documented": "person", "basis": "text"}
+{"id": "I-f47ac517b92c", "event_id": "E-070c37e9ac27", "domain": "liberty", "direction": "worsens", "mechanism": "separate", "basis": "text"}
 {"id": "I-f483f0f83b33", "event_id": "E-f2c8ed13f751", "group_code": "REL.MUDEJAR", "domain": "residence", "direction": "worsens", "mechanism": "settle", "scope_documented": "person", "basis": "text"}
 {"id": "I-f485c1e26210", "event_id": "E-6019356d933f", "domain": "residence", "direction": "worsens", "mechanism": "relocate", "scope_documented": "person", "basis": "text"}
 {"id": "I-f48e86bb1a52", "event_id": "E-42ede0270d98", "group_code": "REL.CONVERSO", "domain": "property", "direction": "worsens", "mechanism": "dispossess", "scope_documented": "person", "basis": "text"}
