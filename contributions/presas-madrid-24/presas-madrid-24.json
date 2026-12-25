@@ -1,0 +1,1597 @@
+{
+ "schema": 3,
+ "batch": "presas-madrid-24",
+ "study": "outside_lineage",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "presas-madrid-24/report.md"
+ ],
+ "sources": {
+  "ord": {
+   "shelfmark": "AHN, Consejos, L.1405, Exp.127",
+   "type": "case_file",
+   "date": "1815-03-04..1815-03-06",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5154470",
+   "method": "image"
+  },
+  "ind": {
+   "shelfmark": "AHN, Consejos, L.1405, Exp.158",
+   "type": "case_file",
+   "date": "1815-03-27..1815-03-29",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5166919",
+   "method": "image"
+  },
+  "aso": {
+   "shelfmark": "AHN, Consejos, L.1406, Exp.60",
+   "type": "case_file",
+   "date": "1816-07-18..1816-07-27",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5182661",
+   "method": "image"
+  },
+  "hos": {
+   "shelfmark": "AHN, Consejos, L.1409, Exp.73",
+   "type": "case_file",
+   "date": "1817-03-05..1817-03-13",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5317628",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "inf": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Presidente del Consejo de Castilla. En marzo de 1815 pasó a la Sala de Alcaldes la orden del rey sobre las prostitutas de Madrid.",
+   "descriptor": "[duque del Infantado, que pasa la orden de 1815]"
+  },
+  "nri": {
+   "name": "Nicasia Ribera",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Natural de Madrid. Estaba presa y enferma en el Hospital de la Pasión, y el rey la perdonó el 27 de marzo de 1815."
+  },
+  "mgc": {
+   "name": "María García Concepción",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Presa y enferma en el Hospital de la Pasión de Madrid. El rey la perdonó el 27 de marzo de 1815, cuando su causa estaba en manos del fiscal.",
+   "spellings": [
+    "María Concepción García"
+   ]
+  },
+  "ama": {
+   "name": "Antonia Martínez",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Natural de la villa de Campo Real. Presa y enferma en el Hospital de la Pasión de Madrid, no sabía qué juez llevaba su causa. El rey la perdonó el 27 de marzo de 1815.",
+   "spellings": [
+    "Ana María Martínez"
+   ]
+  },
+  "sat": {
+   "name": "Ramón Satué",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Alcalde de Casa y Corte encargado del barrio de Avapiés de Madrid en 1815. Dio cuenta del perdón del rey a tres presas."
+  },
+  "tue": {
+   "name": "Francisco Alfonso de Tuero",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Alcalde de Casa y Corte de Madrid. En 1815 tenía presa a Nicasia Ribera."
+  },
+  "fit": {
+   "name": "Vicente Fita",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Llevaba en 1815 la causa de María García Concepción, presa en Madrid."
+  },
+  "mar": {
+   "name": "Rafael Maroto",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Escribano de la causa de María García Concepción, presa en Madrid en 1815."
+  },
+  "vil": {
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "En julio de 1816 la Sala de Alcaldes le pidió que las señoras de la Asociación volvieran a cuidar de las presas de Madrid.",
+   "descriptor": "[marquesa de Villafranca, de la Asociación de señoras de Madrid, 1816]"
+  },
+  "cas": {
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Secretaria de la junta de señoras que cuidaba de las presas de Madrid. Firmó la respuesta de julio de 1816.",
+   "descriptor": "[condesa de Castroterreño, secretaria de la Asociación de señoras de Madrid, 1816]"
+  },
+  "sol": {
+   "name": "Tadeo Soler",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Decano de la Sala de Alcaldes de Casa y Corte de Madrid en 1816. Pidió a las señoras de la Asociación que volvieran a cuidar de las presas."
+  },
+  "h0": {
+   "name": "Josefa Arnas",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Encerrada en el Hospicio de Madrid. En marzo de 1817 tenía una enfermedad venérea, y el Hospital de la Pasión no quiso admitirla."
+  },
+  "h1": {
+   "name": "Francisca García",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Encerrada en el Hospicio de Madrid. En marzo de 1817 tenía una enfermedad venérea, y el Hospital de la Pasión no quiso admitirla."
+  },
+  "h2": {
+   "name": "Juana González",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Encerrada en el Hospicio de Madrid. En marzo de 1817 tenía una enfermedad venérea, y el Hospital de la Pasión no quiso admitirla."
+  },
+  "h3": {
+   "name": "Polonia Sancho",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Encerrada en el Hospicio de Madrid. En marzo de 1817 tenía una enfermedad venérea, y el Hospital de la Pasión no quiso admitirla."
+  },
+  "h4": {
+   "name": "Josefa Cortés",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Encerrada en el Hospicio de Madrid. En marzo de 1817 tenía una enfermedad venérea, y el Hospital de la Pasión no quiso admitirla."
+  },
+  "h5": {
+   "name": "Manuela Clemente",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Encerrada en el Hospicio de Madrid. En marzo de 1817 tenía una enfermedad venérea, y el Hospital de la Pasión no quiso admitirla."
+  },
+  "h6": {
+   "name": "Gregoria Díaz",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Encerrada en el Hospicio de Madrid. En marzo de 1817 tenía una enfermedad venérea, y el Hospital de la Pasión no quiso admitirla."
+  },
+  "h7": {
+   "name": "Manuela Pérez",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Encerrada en el Hospicio de Madrid. En marzo de 1817 tenía una enfermedad venérea, y el Hospital de la Pasión no quiso admitirla."
+  },
+  "h8": {
+   "name": "Luisa Benito",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Encerrada en el Hospicio de Madrid. En marzo de 1817 tenía una enfermedad venérea, y el Hospital de la Pasión no quiso admitirla."
+  },
+  "h9": {
+   "name": "Josefa Suárez",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Encerrada en el Hospicio de Madrid. En marzo de 1817 tenía una enfermedad venérea, y el Hospital de la Pasión no quiso admitirla."
+  },
+  "h10": {
+   "name": "Inés Rodríguez",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Encerrada en el Hospicio de Madrid. En marzo de 1817 tenía una enfermedad venérea, y el Hospital de la Pasión no quiso admitirla."
+  },
+  "h11": {
+   "name": "Francisca Victoriana García",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Encerrada en el Hospicio de Madrid. En marzo de 1817 tenía una enfermedad venérea, y el Hospital de la Pasión no quiso admitirla."
+  },
+  "h12": {
+   "name": "Faustina Cercenada",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Encerrada en el Hospicio de Madrid. En marzo de 1817 echaba sangre por la boca, y el Hospital de la Pasión no quiso admitirla."
+  },
+  "pri": {
+   "name": "Juan Antonio Prieto Varamuel",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Administrador del departamento de corrección del Hospicio de Madrid. En 1817 pidió hospital para trece reclusas."
+  },
+  "gar": {
+   "name": "José Salomé García Puente",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Director del Hospicio de Madrid. En marzo de 1817 llevó a la Sala de Alcaldes el caso de trece reclusas enfermas."
+  },
+  "cam": {
+   "name": "Domingo Fernández de Campomanes",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Gobernador de la Sala de Alcaldes de Madrid en 1817."
+  },
+  "xim": {
+   "name": "Gonzalo Ximénez",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Fraile y prior del hospital de San Juan de Dios de Madrid. En 1817 ofreció seis camas para reclusas enfermas."
+  },
+  "mur": {
+   "name": "Valentín Murcia",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Médico o cirujano de la Cárcel de Corte de Madrid. En 1817 informó sobre el contagio entre las reclusas del Hospicio."
+  },
+  "her": {
+   "name": "José Hermosa",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Médico o cirujano de la Cárcel de Corte de Madrid. En 1817 informó sobre el contagio entre las reclusas del Hospicio.",
+   "spellings": [
+    "Joseph Hermosa",
+    "Jph. Hermosa"
+   ]
+  },
+  "hor": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Hermano mayor de los Reales Hospitales de Madrid. En marzo de 1817 no quiso admitir a trece reclusas enfermas del Hospicio.",
+   "descriptor": "[marqués de las Hormazas, hermano mayor de los hospitales de Madrid, 1817]"
+  }
+ },
+ "collectives": {
+  "mab": {
+   "description_es": "Mujeres de Madrid a las que una orden de 1815 llama “prostitutas y abandonadas”. No da sus nombres ni dice cuántas eran",
+   "type": "people_named_together",
+   "sex": "female",
+   "place": "Madrid",
+   "date": "1815",
+   "level": "main",
+   "source": "ord",
+   "page": "imágenes 1-3"
+  },
+  "sdp": {
+   "description_es": "Sala de presas del Hospital de la Pasión, el hospital de mujeres de Madrid",
+   "type": "hospital",
+   "sex": "female",
+   "place": "Madrid",
+   "date": "1815..1817",
+   "level": "main",
+   "source": "ind",
+   "page": "imagen 2 (f. 457)"
+  },
+  "rem": {
+   "description_es": "Mujeres ya condenadas que en 1816 seguían en la cárcel de Madrid porque no había galera ni casa de corrección",
+   "type": "people_named_together",
+   "sex": "female",
+   "place": "Madrid",
+   "date": "1816",
+   "level": "main",
+   "source": "aso",
+   "page": "imagen 5 (f. 694)"
+  },
+  "jas": {
+   "description_es": "Junta de señoras de la Asociación de Madrid que había cuidado de las presas de las cárceles y la galera",
+   "type": "institution",
+   "sex": "female",
+   "place": "Madrid",
+   "date": "1816",
+   "level": "connected",
+   "source": "aso",
+   "page": "imágenes 2-4 (ff. 692-693)"
+  },
+  "dep": {
+   "description_es": "Mujeres encerradas en el departamento de corrección del Hospicio de Madrid. Eran 213 en marzo de 1817",
+   "type": "refuge",
+   "sex": "female",
+   "place": "Madrid",
+   "date": "1817-03",
+   "level": "main",
+   "source": "hos",
+   "page": "imagen 4 (f. 718)"
+  }
+ },
+ "events": {
+  "e1": {
+   "title_es": "El rey manda recoger a las mujeres “más culpadas y deshonestas” de Madrid y devolver a otras con su familia",
+   "type": "RULE",
+   "date": "1815-02-18",
+   "place": "Madrid",
+   "place_role": "took_effect",
+   "reality": "ordered",
+   "level": "main",
+   "source": "ord",
+   "page": "imágenes 2-3 (f. 393)",
+   "description_es": "Como las casas de corrección no funcionan, el rey reconoce que no se puede encerrar a todas las mujeres que viven “con abandono”. Manda que cada alcalde de barrio actúe contra las más culpadas. A las que viven separadas de su marido, sus padres o sus hermanos solo por vivir a su libertad, hay que juntarlas otra vez con ellos, después de averiguarlo. A las demás se les avisa de que no den escándalo en las calles y los paseos. El duque del Infantado pasa la orden a la Sala el 4 de marzo, y el día 6 la Sala manda cumplirla.",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "OCC.SEX_SELLER"
+    },
+    {
+     "domain": "family",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "group_code": "OCC.SEX_SELLER"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "e2": {
+   "title_es": "El rey perdona a tres presas del Hospital de la Pasión el día que va a dar la comunión a las enfermas",
+   "type": "GRACE",
+   "date": "1815-03-27",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "ind",
+   "page": "imágenes 2-6 (ff. 457-459)",
+   "description_es": "El rey asiste a la comunión anual de las enfermas y visita la sala de presas. Perdona de palabra a Nicasia Ribera, María García Concepción y Antonia Martínez. Antonia no sabe qué juez ni qué escribano lleva su causa, y el alcalde Ramón Satué promete averiguar quién la mandó al Hospicio y por qué. El 29 de marzo la Sala manda anotar el perdón en las causas. El papel solo confirma que se anotó en la de María García Concepción. No dice de qué las acusaban.",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "group_code": "LEG.PRISONER"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "e3": {
+   "title_es": "La Sala pide a las señoras de la Asociación que vuelvan a cuidar de las presas de Madrid, y ellas piden dinero para las labores",
+   "type": "ASSOCIATION",
+   "date": "1816-07-18..1816-07-27",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "aso",
+   "page": "imágenes 1-6 (ff. 692-694)",
+   "description_es": "Como faltan casa de corrección y galera, las mujeres ya condenadas siguen en la cárcel. La Sala arregla allí una habitación para separarlas de las que esperan sentencia. El 18 de julio pide a la marquesa de Villafranca que las señoras vuelvan a cuidar de su trabajo y de su enseñanza. La Junta responde que ya pidió ayuda al rey en septiembre y no se la dio. Pide una cantidad pequeña para comprar materiales, y que la Sala ponga la casa y la comida. Sin eso, no puede hacer nada.",
+   "date_kind": "several_dates",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "maintains",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "LEG.PRISONER"
+    },
+    {
+     "domain": "occupation",
+     "direction": "mixed",
+     "mechanism": "assist",
+     "basis": "text",
+     "group_code": "LEG.PRISONER"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "e4": {
+   "title_es": "El Hospital de la Pasión no admite a trece reclusas enfermas del Hospicio de Madrid",
+   "type": "RELIEF",
+   "date": "1817-03-05..1817-03-13",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "hos",
+   "page": "imágenes 1-34 (ff. 715-734)",
+   "description_es": "El Hospicio pide sitio para trece reclusas enfermas. El marqués de las Hormazas, que dirige los hospitales, dice que no cabe nadie más. En la sala para enfermedades venéreas ya hay 25 reclusas, y la de presas de las cárceles tiene 117 enfermas. San Juan de Dios ofrece seis camas, pero la Sala las rechaza porque las presas estarían junto a mujeres libres. Al final deciden usar cuatro camas, y las que se vayan vaciando. El papel no dice qué fue de cada una.",
+   "date_kind": "duration",
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "HEA.HOSPITALISED"
+    },
+    {
+     "domain": "liberty",
+     "direction": "maintains",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "LEG.PRISONER"
+    }
+   ],
+   "speaker": "administration"
+  }
+ },
+ "claims": [
+  {
+   "subject": "mab",
+   "predicate": "takes_part_in",
+   "source": "ord",
+   "page": "imágenes 2-3 (f. 393)",
+   "object": "e1",
+   "value": "affected",
+   "date": "1815",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mab",
+   "predicate": "group",
+   "source": "ord",
+   "page": "imagen 1",
+   "value": "OCC.SEX_SELLER",
+   "term": "Mugeres prostitutas y abandonadas",
+   "stance": "affirms",
+   "grounds": [
+    "conduct",
+    "way_of_life"
+   ],
+   "date": "1815",
+   "speaker": "administration"
+  },
+  {
+   "subject": "inf",
+   "predicate": "takes_part_in",
+   "source": "ord",
+   "page": "imagen 3 (f. 393v)",
+   "object": "e1",
+   "value": "enforcer",
+   "date": "1815-03-04",
+   "speaker": "administration"
+  },
+  {
+   "subject": "inf",
+   "predicate": "signature",
+   "source": "ord",
+   "page": "imagen 3 (f. 393v)",
+   "value": "Firma “El Duque del Infantado”",
+   "date": "1815-03-04",
+   "speaker": "administration"
+  },
+  {
+   "subject": "inf",
+   "predicate": "occupation",
+   "source": "ord",
+   "page": "ficha del catálogo",
+   "value": "Presidente del Consejo de Castilla",
+   "term": "presidente del Consejo de Castilla",
+   "date": "1815",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "nri",
+   "predicate": "takes_part_in",
+   "source": "ind",
+   "page": "imágenes 2-3 (f. 457)",
+   "object": "e2",
+   "value": "beneficiary",
+   "date": "1815-03-27",
+   "outcomes": [
+    {
+     "code": "pardoned",
+     "date": "1815-03-27"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "nri",
+   "predicate": "group",
+   "source": "ind",
+   "page": "imágenes 2-3 (f. 457)",
+   "value": "LEG.PRISONER",
+   "term": "Sala de Presas",
+   "stance": "affirms",
+   "date": "1815-03-27",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mgc",
+   "predicate": "takes_part_in",
+   "source": "ind",
+   "page": "imágenes 2-3 (f. 457)",
+   "object": "e2",
+   "value": "beneficiary",
+   "date": "1815-03-27",
+   "outcomes": [
+    {
+     "code": "pardoned",
+     "date": "1815-03-27"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "mgc",
+   "predicate": "group",
+   "source": "ind",
+   "page": "imágenes 2-3 (f. 457)",
+   "value": "LEG.PRISONER",
+   "term": "Sala de Presas",
+   "stance": "affirms",
+   "date": "1815-03-27",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ama",
+   "predicate": "takes_part_in",
+   "source": "ind",
+   "page": "imágenes 2-3 (f. 457)",
+   "object": "e2",
+   "value": "beneficiary",
+   "date": "1815-03-27",
+   "outcomes": [
+    {
+     "code": "pardoned",
+     "date": "1815-03-27"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "ama",
+   "predicate": "group",
+   "source": "ind",
+   "page": "imágenes 2-3 (f. 457)",
+   "value": "LEG.PRISONER",
+   "term": "Sala de Presas",
+   "stance": "affirms",
+   "date": "1815-03-27",
+   "speaker": "administration"
+  },
+  {
+   "subject": "nri",
+   "predicate": "stays_in",
+   "source": "ind",
+   "page": "imágenes 2-3 (f. 457)",
+   "object": "sdp",
+   "value": "prisoner",
+   "date": "1815-03-27",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mgc",
+   "predicate": "stays_in",
+   "source": "ind",
+   "page": "imágenes 2-3 (f. 457)",
+   "object": "sdp",
+   "value": "prisoner",
+   "date": "1815-03-27",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ama",
+   "predicate": "stays_in",
+   "source": "ind",
+   "page": "imágenes 2-3 (f. 457)",
+   "object": "sdp",
+   "value": "prisoner",
+   "date": "1815-03-27",
+   "speaker": "administration"
+  },
+  {
+   "subject": "nri",
+   "predicate": "native_of",
+   "source": "ind",
+   "page": "imagen 2 (f. 457)",
+   "value": "Madrid",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ama",
+   "predicate": "native_of",
+   "source": "ind",
+   "page": "imagen 3 (f. 457v)",
+   "value": "Campo Real (Madrid)",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ama",
+   "predicate": "other",
+   "source": "ind",
+   "page": "imagen 3 (f. 457v)",
+   "value": "No supo decir qué juez ni qué escribano llevaba su causa",
+   "date": "1815-03-27",
+   "quote": "no ha savido dar razon del S.r Juez ni Es.no de su Causa",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ama",
+   "predicate": "was_in",
+   "source": "ind",
+   "page": "imagen 3 (f. 457v)",
+   "value": "Madrid",
+   "date": "1815",
+   "date_kind": "scope_only",
+   "presence": "sent_to",
+   "note": "La habían mandado al Hospicio de Madrid. El alcalde no sabía quién ni por qué.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sat",
+   "predicate": "occupation",
+   "source": "ind",
+   "page": "imagen 1",
+   "value": "Alcalde de Casa y Corte",
+   "term": "Al.e",
+   "date": "1815",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tue",
+   "predicate": "occupation",
+   "source": "ind",
+   "page": "imágenes 2-3 (f. 457)",
+   "value": "Alcalde de Casa y Corte",
+   "term": "Alcalde de Casa y Corte",
+   "date": "1815",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fit",
+   "predicate": "occupation",
+   "source": "ind",
+   "page": "imágenes 2-3 (f. 457)",
+   "value": "Juez de la causa de María García Concepción",
+   "term": "señor D. Vicente Fita",
+   "date": "1815",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mar",
+   "predicate": "occupation",
+   "source": "ind",
+   "page": "imágenes 2-3 (f. 457)",
+   "value": "Escribano",
+   "term": "Es.no",
+   "date": "1815",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sat",
+   "predicate": "takes_part_in",
+   "source": "ind",
+   "page": "imágenes 2-6",
+   "object": "e2",
+   "value": "enforcer",
+   "date": "1815-03-27",
+   "speaker": "administration"
+  },
+  {
+   "subject": "nri",
+   "predicate": "tied_to",
+   "source": "ind",
+   "page": "imagen 5 (f. 459)",
+   "object": "tue",
+   "value": "Estaba presa por orden suya",
+   "tie_kind": "confinement",
+   "date": "1815-03-27",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mgc",
+   "predicate": "tied_to",
+   "source": "ind",
+   "page": "imagen 3 (f. 457v)",
+   "object": "fit",
+   "value": "Llevaba su causa",
+   "tie_kind": "other",
+   "date": "1815-03-27",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mgc",
+   "predicate": "tied_to",
+   "source": "ind",
+   "page": "imagen 3 (f. 457v)",
+   "object": "mar",
+   "value": "Era el escribano de su causa",
+   "tie_kind": "other",
+   "date": "1815-03-27",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rem",
+   "predicate": "takes_part_in",
+   "source": "aso",
+   "page": "imagen 5 (f. 694)",
+   "object": "e3",
+   "value": "affected",
+   "date": "1816-07-18",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rem",
+   "predicate": "group",
+   "source": "aso",
+   "page": "imagen 5 (f. 694)",
+   "value": "LEG.PRISONER",
+   "term": "presas rematadas",
+   "stance": "affirms",
+   "date": "1816-07-18",
+   "speaker": "administration"
+  },
+  {
+   "subject": "jas",
+   "predicate": "takes_part_in",
+   "source": "aso",
+   "page": "imágenes 2-4 (ff. 692-693)",
+   "object": "e3",
+   "value": "protector",
+   "date": "1816-07-27",
+   "speaker": "self"
+  },
+  {
+   "subject": "jas",
+   "predicate": "other",
+   "source": "aso",
+   "page": "imágenes 2-4 (ff. 692-693)",
+   "value": "Pidió permiso y dinero al rey para seguir con su trabajo. Le contestaron en septiembre que se atendería cuando las circunstancias lo permitieran",
+   "date": "1816-07-27",
+   "date_kind": "scope_only",
+   "speaker": "self",
+   "quote": "se encontro sin medio ninguno para cumplir sus deseos"
+  },
+  {
+   "subject": "vil",
+   "predicate": "member_of",
+   "source": "aso",
+   "page": "imagen 6 (f. 694v)",
+   "object": "jas",
+   "value": "Miembro de la junta",
+   "date": "1816-07",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cas",
+   "predicate": "member_of",
+   "source": "aso",
+   "page": "imagen 4 (f. 693)",
+   "object": "jas",
+   "value": "Secretaria",
+   "date": "1816-07",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cas",
+   "predicate": "takes_part_in",
+   "source": "aso",
+   "page": "imagen 4 (f. 693)",
+   "object": "e3",
+   "value": "signatory",
+   "date": "1816-07-27",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vil",
+   "predicate": "takes_part_in",
+   "source": "aso",
+   "page": "imagen 6 (f. 694v)",
+   "object": "e3",
+   "value": "mentioned",
+   "date": "1816-07-18",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vil",
+   "predicate": "testimony",
+   "source": "aso",
+   "page": "imagen 2 (f. 692)",
+   "value": "Dijo de palabra a la Sala que las señoras estaban dispuestas a ayudar a las presas",
+   "date": "1816-07",
+   "speaker": "self"
+  },
+  {
+   "subject": "sol",
+   "predicate": "occupation",
+   "source": "aso",
+   "page": "imágenes 4 y 5",
+   "value": "Decano de la Sala de Alcaldes",
+   "term": "Decano de la Sala",
+   "date": "1816-07",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sol",
+   "predicate": "takes_part_in",
+   "source": "aso",
+   "page": "imagen 5 (f. 694)",
+   "object": "e3",
+   "value": "author",
+   "date": "1816-07-18",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dep",
+   "predicate": "size",
+   "source": "hos",
+   "page": "imagen 4 (f. 718)",
+   "date": "1817-03-04",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "213 person",
+     "origin": "stated"
+    }
+   ],
+   "quote": "De las 213 mugeres reclusas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dep",
+   "predicate": "group",
+   "source": "hos",
+   "page": "imagen 4 (f. 718)",
+   "value": "LEG.PRISONER",
+   "term": "mugeres reclusas",
+   "stance": "affirms",
+   "date": "1817-03",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dep",
+   "predicate": "other",
+   "source": "hos",
+   "page": "imagen 6 (f. 719)",
+   "value": "El administrador temía que enfermaran muchas más, por el estado en que estaban casi todas",
+   "date": "1817-03-05",
+   "quote": "al estado en que en lo gral. se encuentran las mas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dep",
+   "predicate": "other",
+   "source": "hos",
+   "page": "imágenes 30-32 (ff. 732-733)",
+   "value": "Los médicos de la cárcel no vieron dónde vivían, y sospechaban que tenían pocos recipientes para sus necesidades",
+   "date": "1817-03-10",
+   "speaker": "not_recorded",
+   "modality": "alleged",
+   "quote": "Quisieramos seguramente haver visto la disposicion local"
+  },
+  {
+   "subject": "h0",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "e4",
+   "value": "affected",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h0",
+   "predicate": "stays_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "dep",
+   "value": "sent_there",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h0",
+   "predicate": "health",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "Enfermedad venérea",
+   "term": "mal venereo",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h0",
+   "predicate": "group",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "LEG.PRISONER",
+   "term": "reclusas",
+   "stance": "affirms",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h1",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "e4",
+   "value": "affected",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h1",
+   "predicate": "stays_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "dep",
+   "value": "sent_there",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h1",
+   "predicate": "health",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "Enfermedad venérea",
+   "term": "mal venereo",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h1",
+   "predicate": "group",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "LEG.PRISONER",
+   "term": "reclusas",
+   "stance": "affirms",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h2",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "e4",
+   "value": "affected",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h2",
+   "predicate": "stays_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "dep",
+   "value": "sent_there",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h2",
+   "predicate": "health",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "Enfermedad venérea",
+   "term": "mal venereo",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h2",
+   "predicate": "group",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "LEG.PRISONER",
+   "term": "reclusas",
+   "stance": "affirms",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h3",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "e4",
+   "value": "affected",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h3",
+   "predicate": "stays_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "dep",
+   "value": "sent_there",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h3",
+   "predicate": "health",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "Enfermedad venérea",
+   "term": "mal venereo",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h3",
+   "predicate": "group",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "LEG.PRISONER",
+   "term": "reclusas",
+   "stance": "affirms",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h4",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "e4",
+   "value": "affected",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h4",
+   "predicate": "stays_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "dep",
+   "value": "sent_there",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h4",
+   "predicate": "health",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "Enfermedad venérea",
+   "term": "mal venereo",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h4",
+   "predicate": "group",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "LEG.PRISONER",
+   "term": "reclusas",
+   "stance": "affirms",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h5",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "e4",
+   "value": "affected",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h5",
+   "predicate": "stays_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "dep",
+   "value": "sent_there",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h5",
+   "predicate": "health",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "Enfermedad venérea",
+   "term": "mal venereo",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h5",
+   "predicate": "group",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "LEG.PRISONER",
+   "term": "reclusas",
+   "stance": "affirms",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h6",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "e4",
+   "value": "affected",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h6",
+   "predicate": "stays_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "dep",
+   "value": "sent_there",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h6",
+   "predicate": "health",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "Enfermedad venérea",
+   "term": "mal venereo",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h6",
+   "predicate": "group",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "LEG.PRISONER",
+   "term": "reclusas",
+   "stance": "affirms",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h7",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "e4",
+   "value": "affected",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h7",
+   "predicate": "stays_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "dep",
+   "value": "sent_there",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h7",
+   "predicate": "health",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "Enfermedad venérea",
+   "term": "mal venereo",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h7",
+   "predicate": "group",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "LEG.PRISONER",
+   "term": "reclusas",
+   "stance": "affirms",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h8",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "e4",
+   "value": "affected",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h8",
+   "predicate": "stays_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "dep",
+   "value": "sent_there",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h8",
+   "predicate": "health",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "Enfermedad venérea",
+   "term": "mal venereo",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h8",
+   "predicate": "group",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "LEG.PRISONER",
+   "term": "reclusas",
+   "stance": "affirms",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h9",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "e4",
+   "value": "affected",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h9",
+   "predicate": "stays_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "dep",
+   "value": "sent_there",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h9",
+   "predicate": "health",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "Enfermedad venérea",
+   "term": "mal venereo",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h9",
+   "predicate": "group",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "LEG.PRISONER",
+   "term": "reclusas",
+   "stance": "affirms",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h10",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "e4",
+   "value": "affected",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h10",
+   "predicate": "stays_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "dep",
+   "value": "sent_there",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h10",
+   "predicate": "health",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "Enfermedad venérea",
+   "term": "mal venereo",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h10",
+   "predicate": "group",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "LEG.PRISONER",
+   "term": "reclusas",
+   "stance": "affirms",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h11",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "e4",
+   "value": "affected",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h11",
+   "predicate": "stays_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "dep",
+   "value": "sent_there",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h11",
+   "predicate": "health",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "Enfermedad venérea",
+   "term": "mal venereo",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h11",
+   "predicate": "group",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "LEG.PRISONER",
+   "term": "reclusas",
+   "stance": "affirms",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h12",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "e4",
+   "value": "affected",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h12",
+   "predicate": "stays_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "dep",
+   "value": "sent_there",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h12",
+   "predicate": "health",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "Echaba sangre por la boca",
+   "term": "echa sangre por la boca",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "h12",
+   "predicate": "group",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "LEG.PRISONER",
+   "term": "reclusas",
+   "stance": "affirms",
+   "date": "1817-03-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pri",
+   "predicate": "occupation",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "value": "Administrador de corrección del Hospicio",
+   "term": "Administrador de Correccion",
+   "date": "1817-03",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pri",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 2 (f. 716)",
+   "object": "e4",
+   "value": "petitioner",
+   "date": "1817-03",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gar",
+   "predicate": "occupation",
+   "source": "hos",
+   "page": "imagen 10 (f. 721)",
+   "value": "Director del Hospicio",
+   "term": "S.r Director del Hospicio",
+   "date": "1817-03",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gar",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 10 (f. 721)",
+   "object": "e4",
+   "value": "petitioner",
+   "date": "1817-03",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cam",
+   "predicate": "occupation",
+   "source": "hos",
+   "page": "imagen 19 (f. 726v)",
+   "value": "Gobernador de la Sala de Alcaldes",
+   "term": "Gobernador de la sala de Señores Alcaldes",
+   "date": "1817-03",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cam",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 19 (f. 726v)",
+   "object": "e4",
+   "value": "judge",
+   "date": "1817-03",
+   "speaker": "administration"
+  },
+  {
+   "subject": "xim",
+   "predicate": "occupation",
+   "source": "hos",
+   "page": "imagen 19 (f. 726v)",
+   "value": "Prior del hospital de San Juan de Dios",
+   "term": "Prior",
+   "date": "1817-03",
+   "speaker": "administration"
+  },
+  {
+   "subject": "xim",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 19 (f. 726v)",
+   "object": "e4",
+   "value": "protector",
+   "date": "1817-03",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mur",
+   "predicate": "occupation",
+   "source": "hos",
+   "page": "imagen 30 (f. 732)",
+   "value": "Médico o cirujano de la Cárcel de Corte",
+   "term": "Profesores de Medicina, y cirugia",
+   "date": "1817-03",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mur",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 32 (f. 733)",
+   "object": "e4",
+   "value": "signatory",
+   "date": "1817-03",
+   "speaker": "administration"
+  },
+  {
+   "subject": "her",
+   "predicate": "occupation",
+   "source": "hos",
+   "page": "imagen 30 (f. 732)",
+   "value": "Médico o cirujano de la Cárcel de Corte",
+   "term": "Profesores de Medicina, y cirugia",
+   "date": "1817-03",
+   "speaker": "administration"
+  },
+  {
+   "subject": "her",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imagen 32 (f. 733)",
+   "object": "e4",
+   "value": "signatory",
+   "date": "1817-03",
+   "speaker": "administration"
+  },
+  {
+   "subject": "hor",
+   "predicate": "occupation",
+   "source": "hos",
+   "page": "imagen 1 (f. 715b)",
+   "value": "Hermano mayor de los Reales Hospitales de Madrid",
+   "term": "Herm.o m.or de los R.s Hospitales",
+   "date": "1817-03",
+   "speaker": "administration"
+  },
+  {
+   "subject": "hor",
+   "predicate": "takes_part_in",
+   "source": "hos",
+   "page": "imágenes 3 y 20-27",
+   "object": "e4",
+   "value": "judge",
+   "date": "1817-03-05..1817-03-10",
+   "date_kind": "several_dates",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sdp",
+   "predicate": "other",
+   "source": "hos",
+   "page": "imagen 22 (f. 728)",
+   "value": "Tenía ocupadas todas las camas de presas de las cárceles, con 117 enfermas",
+   "date": "1817-03-10",
+   "speaker": "not_recorded",
+   "quote": "con otras 117 enfermas de ellas"
+  },
+  {
+   "subject": "sdp",
+   "predicate": "other",
+   "source": "hos",
+   "page": "imágenes 22-23 (f. 728)",
+   "value": "Hubo que vaciar las salas con ventanas a la calle por el ruido de los hombres que cortejaban a las enfermas y a las enfermeras",
+   "date": "1817-03-10",
+   "date_kind": "scope_only",
+   "speaker": "not_recorded",
+   "modality": "alleged",
+   "quote": "los ruidos de los que las obsequiaban en los exteriores de las calles"
+  },
+  {
+   "subject": "sdp",
+   "predicate": "other",
+   "source": "hos",
+   "page": "imágenes 24-25 (f. 729)",
+   "value": "Echaron a los soldados de la entrada por los abusos que cometían",
+   "date": "1817-03-10",
+   "date_kind": "scope_only",
+   "speaker": "not_recorded",
+   "modality": "alleged",
+   "quote": "por los abusos tan continuados y disonantes q.e cometian"
+  }
+ ],
+ "corrections": [],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Las causas de Nicasia Ribera, María García Concepción y Antonia Martínez, donde se debía anotar su perdón",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "place": "Madrid",
+   "seen_in": "AHN, Consejos, L.1405, Exp.158: el margen manda poner una nota en cada causa"
+  }
+ ],
+ "readings": [
+  {
+   "source": "ord",
+   "images_read": "1-6, all (images 4 and 5 are blank but for a word of the back)",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "ind",
+   "images_read": "1-6, all",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "aso",
+   "images_read": "1-6, all",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "hos",
+   "images_read": "1-34, all",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}
