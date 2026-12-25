@@ -29,3 +29,5 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [gitanos-siglo-xv-03](gitanos-siglo-xv-03/report.md) | 6.0.19 | Count Tomás of Little Egypt from Amiens (1427) to Millau (1457), Monzón (1510), María Cabrera and Martín de Mendoza |
 | [canarias-gomeros-01](canarias-gomeros-01/report.md) | 6.0.20 | people of La Gomera and Gran Canaria sold as slaves and declared free, 1490-1492 |
 | [quincalleros-cerda-01](quincalleros-cerda-01/report.md) | 6.0.20 | the Inquisition case of Manuel Cerdá of Agres, eighteenth century |
+| [corona-aragon-cautivos-05](corona-aragon-cautivos-05/report.md) | 6.0.21 | captives in North Africa and licences to beg for their ransoms, 1523-1530 |
+| [corona-aragon-cautivos-06](corona-aragon-cautivos-06/report.md) | 6.0.21 | captives in North Africa and licences to beg for their ransoms, 1530-1535 |

@@ -142,6 +142,7 @@ The centre of the database. One row = one source says one thing about a person, 
 - `decided_by`: Who decided or ordered it: identifier of an office or person, or words
 - `basis`: On ties: written in the source or inferred by us. Also "inferred" on other claims that we deduce
 - `probability`: 0 to 100, for inferred ties and for doubts about identity. Empty = no estimate
+- `arguments`: Arguments for and against
 - `status`: Whether it stands, and if not, whose word or error it was
 - `undermined`: Why its support has fallen, if it has
 - `standing`: 1 if it can be counted. 0 if it was our error, was superseded or overruled, lost its support, or is only a question. USE THIS TO FILTER
