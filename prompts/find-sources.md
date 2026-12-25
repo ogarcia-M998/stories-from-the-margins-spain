@@ -9,6 +9,7 @@
 1. Turn the question into **words that a clerk of that time would have written**, and into **words that a modern archivist would have used**. They differ. Search both.
 2. Search first the catalogue, then the text of manuscripts, then the press and the gazettes, then studies and editions. Read the notes of the studies: they give shelfmarks. Then open the document itself.
 3. Before trusting an engine, test it with a word that you know is in a document. If it does not find that one, its zeros mean nothing.
+   The handwriting search of PARES misses letters that are certainly in its lot: it does not give the letters to the counts of Egypt of 1484 for "egipti" or "bohemians". So test it each time, and read the register's own index of names, at the front or the back, before you write that there is nothing.
 4. Open the results. A title is not a reading. Count how many you opened, of how many.
 5. From each good document go on to its neighbours: the same bundle, notary, court, year, surname, the appeal, the other side's petition.
 6. Keep a table of searches, and put it in the report:
@@ -84,6 +85,10 @@ Search singular and plural, women and men, old and modern spelling, and Latin, C
 | Trades set apart | verdugo, pregonero, curtidor, zurrador, comediante, representante, titiritero, volatinero, lavandera, jornalero |
 
 When you find a new word or spelling, add it to the report.
+
+## The catalogue of PARES by years
+
+Add the years to the address of a search in the catalogue: `&anio1=1400&anio2=1502`. With those two years, "Egipto" gave ten results on 25 December 2026, few enough to open them all. The address that opens one record, with its images, is `https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/` and the number of the record.
 
 ## The handwriting search of PARES
 
