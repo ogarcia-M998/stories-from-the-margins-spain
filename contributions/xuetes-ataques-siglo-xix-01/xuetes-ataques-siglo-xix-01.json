@@ -1,0 +1,2338 @@
+{
+ "schema": 3,
+ "batch": "xuetes-ataques-siglo-xix-01",
+ "study": "xuetas",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "xuetes-ataques-siglo-xix-01/report.md"
+ ],
+ "sources": {
+  "riera78": {
+   "title": "Francesc Riera i Montserrat, «Notes sobre persecucions antixuetes a Mallorca en el segle XIX», BSAL 36 (1978), pp. 110-121",
+   "type": "article",
+   "date": "1978",
+   "url": "https://ibdigital.uib.es/greenstone/sites/oai-site/collect/bolletiSocietatLulliana/index/assoc/BSAL_197/8v36p110.dir/BSAL_1978v36p110.pdf",
+   "method": "study"
+  },
+  "riera06": {
+   "title": "Francesc Riera i Montserrat, «Aldarulls antixuetes a Felanitx l'any 1821 (amb trets d'arma de foc ... i un mort per desgràcia)», BSAL 62 (2006), pp. 277-286",
+   "type": "article",
+   "date": "2006",
+   "url": "https://ibdigital.uib.es/greenstone/collect/bolletiSocietatLulliana/index/assoc/BSAL_200/6v62p277.dir/BSAL_2006v62p277.pdf",
+   "method": "study"
+  }
+ },
+ "persons": {
+  "mataro": {
+   "name": "Pedro Antonio Mataró",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Autor de la carta que cuenta el ataque de 1809 a los chuetas de Llucmajor. Tenía un hijo teniente de urbanos.",
+   "spellings": [
+    "Pedro Antonio Matoro"
+   ]
+  },
+  "ayamans": {
+   "name": "Conde de Ayamans",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Presidente de la Junta de Mallorca en 1809. Pidió en secreto un informe sobre lo ocurrido en Llucmajor."
+  },
+  "colom": {
+   "name": "Lluís Ignaci Colom",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Sacerdote de Palma. En una carta del 17 de marzo de 1820 cuenta la quema de los sambenitos."
+  },
+  "truyols": {
+   "name": "Ferran Truyols Villalonga",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Marqués de la Torre. Recibió la carta sobre la quema de los sambenitos en 1820."
+  },
+  "sabater": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Preso de la Inquisición de Palma. Lo soltaron el 16 de marzo de 1820 de la casa de la Misión.",
+   "study": [
+    "xuetas"
+   ],
+   "descriptor": "[un tal Sabater, de la catedral de Palma, preso por orden de la Inquisición]"
+  },
+  "mvalls": {
+   "name": "Miquel Valls",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vecino de la calle de la Mar de Felanitx, con tienda. La noche del 1 de noviembre de 1821 un grupo entró en su casa. La milicia impidió el saqueo.",
+   "study": [
+    "xuetas"
+   ],
+   "aliases": [
+    "Pansa"
+   ],
+   "life_story_es": "Vivía en la calle de la Mar de Felanitx, donde tenía tienda, y tenía una hija, Margalida. En el otoño de 1821 le apedrearon la puerta y una noche le dispararon por debajo de ella. Tuvo miedo y pidió a unos amigos que lo acompañaran. La noche de Todos los Santos entraron unos quince hombres. Él les sacó vino, aguardiente y buñuelos, con las manos temblando. Guillem Rotger le pidió además tela para unos calzones. La milicia llegó a tiempo y no le robaron nada. Declaró al día siguiente y otra vez en enero de 1822, cuando quitó importancia al disparo."
+  },
+  "margalida": {
+   "name": "Margalida Valls",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Hija de Miquel Valls. Abrió la puerta a quienes entraron en su casa de Felanitx el 1 de noviembre de 1821.",
+   "study": [
+    "xuetas"
+   ]
+  },
+  "martorell": {
+   "name": "Antoni Martorell Bennàssar",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Teniente de milicias y secretario del Ayuntamiento de Felanitx, liberal. En 1821 mandó la patrulla que impidió el saqueo de la casa de Miquel Valls.",
+   "study": [
+    "xuetas"
+   ]
+  },
+  "soler": {
+   "name": "Joan Soler",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Avisó al teniente de milicias de que esa noche querían asaltar casas de chuetas en Felanitx.",
+   "aliases": [
+    "Fred"
+   ]
+  },
+  "maura": {
+   "name": "Pere Maura",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Uno de los cabecillas del ataque a la casa de Miquel Valls, en Felanitx, en 1821. Se escapó. Lo mató el alcalde de un tiro cuando iban a prenderlo, el 9 de diciembre.",
+   "study": [
+    "xuetas"
+   ],
+   "aliases": [
+    "Fred"
+   ],
+   "life_story_es": "Tenía poco más de treinta años y estaba casado. Un testigo le oyó decir que iban a degollar a todos los chuetas. La noche del 1 de noviembre de 1821 la milicia lo detuvo en casa de Miquel Valls, y él se escapó en la oscuridad mientras le disparaban. En diciembre el alcalde supo que estaba en un baile en una casa y fue a prenderlo con milicianos. Según el alcalde, Maura hizo ademán de atacarlo y la pistola se disparó sola. Herido en el vientre, corrió más de cuatrocientos pasos. Murió ese día y lo enterraron sin exequias."
+  },
+  "rotger": {
+   "name": "Guillem Rotger",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Uno de los cabecillas del ataque a la casa de Miquel Valls, en Felanitx, en 1821. Dijo que había ido a protegerlo. Lo condenaron a un año de presidio en Palma.",
+   "study": [
+    "xuetas"
+   ]
+  },
+  "bordoy": {
+   "name": "Antoni Bordoy",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Sargento de milicias de Felanitx en 1821."
+  },
+  "gvalls": {
+   "name": "Gaspar Valls",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de Felanitx. La noche del 1 de noviembre de 1821 le apedrearon la casa durante media hora.",
+   "study": [
+    "xuetas"
+   ],
+   "aliases": [
+    "Barrexet"
+   ]
+  },
+  "pico": {
+   "name": "Cristòfol Picó",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Natural de Manacor, casado en Felanitx. Vivía junto a Miquel Valls. La víspera del ataque de 1821 entraron en su casa siete u ocho hombres.",
+   "study": [
+    "xuetas"
+   ]
+  },
+  "fvalls": {
+   "name": "Francesca M. Valls",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Mujer de Cristòfol Picó, vecina de Felanitx. En 1821 le rompieron una reja de la ventana de una pedrada.",
+   "study": [
+    "xuetas"
+   ]
+  },
+  "maimo": {
+   "name": "Cristòfol Maimó",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Sacerdote de Felanitx. En diciembre de 1821 dijo en la plaza que el Ayuntamiento debía haber dejado matar a los chuetas."
+  },
+  "barcelo": {
+   "name": "Miquel Barceló",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Condenado en 1822 a pagar costas por el ataque a la casa de Miquel Valls, en Felanitx."
+  },
+  "bmaura": {
+   "name": "Bartomeu Maura",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Hermano de Pere Maura. Condenado en 1822 a pagar costas por el ataque a la casa de Miquel Valls, en Felanitx."
+  },
+  "nfuster": {
+   "name": "Nicolau Fuster",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Dueño a medias de un carro quemado en Felanitx en noviembre de 1821. Dijo al juez que no conocía a nadie que tuviera ojeriza a los chuetas.",
+   "study": [
+    "xuetas"
+   ],
+   "aliases": [
+    "Camia"
+   ]
+  },
+  "gomila": {
+   "name": "Jaume Gomila",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Dueño a medias, con Nicolau Fuster, del carro quemado en Felanitx en 1821. Llevaba botas de vino y aguardiente al puerto.",
+   "aliases": [
+    "Pelat"
+   ]
+  },
+  "servera": {
+   "name": "Mateu Servera",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Carretero de Felanitx, a sueldo de Jaume Vicens. Un testigo dijo que en 1821 amenazó con quemar los carros de los chuetas."
+  },
+  "vicens": {
+   "name": "Jaume Vicens",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Amo de un carretero de Felanitx. En 1822 el juez lo tuvo por autor de la quema del carro de Nicolau Fuster y lo condenó a pagar los gastos. Él lo negó.",
+   "aliases": [
+    "Marilla"
+   ]
+  },
+  "gfuster": {
+   "name": "Gaspar Fuster",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Comerciante de Felanitx, hijo de Cristòfol. Saquearon su casa al caer la Constitución, en 1823, y otra vez el 20 de abril de 1824.",
+   "study": [
+    "xuetas"
+   ],
+   "life_story_es": "Era hijo de Cristòfol, comerciante en Felanitx, y estaba casado con Anna Maria Miró, de Porreres. Tenían dos hijos, Magdalena y Cristòfol. Saquearon su casa cuando cayó la Constitución. La madrugada del 20 de abril de 1824 volvieron. No pudieron forzar las puertas, les prendieron fuego y entraron por una ventana. Él saltó por la azotea y corrió por el pueblo pidiendo ayuda a don Llorenç Carrió y a don Antoni Planas, que no se la dieron. Se refugió donde velaban a un muerto. Al volver encontró la casa vacía y a su mujer golpeada. No quiso ser parte en la causa."
+  },
+  "amiro": {
+   "name": "Anna Maria Miró",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Natural de Porreres, mujer de Gaspar Fuster. En el asalto de 1824 en Felanitx le pegaron con un bastón para que sacara el dinero.",
+   "study": [
+    "xuetas"
+   ],
+   "life_story_es": "Nació en Porreres y se casó con Gaspar Fuster, comerciante de Felanitx, con quien tuvo a Magdalena y a Cristòfol. La madrugada del 20 de abril de 1824 unos treinta hombres con la cara tapada entraron en su casa. Su marido y su hijo huyeron, y ella se quedó. Uno le pegó con un bastón para que diera el dinero, y ella dijo que estaba entre los colchones. Le dejaron la espalda llena de cardenales. Declaró que no había conocido a nadie y que no quería ser parte en la causa."
+  },
+  "magdalena": {
+   "name": "Magdalena Fuster",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Hija de Gaspar Fuster y Anna Maria Miró, de Felanitx. En el asalto de 1824 se escondió en el desván, detrás de un tonel de arenques.",
+   "study": [
+    "xuetas"
+   ]
+  },
+  "cristofol": {
+   "name": "Cristòfol Fuster",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Hijo de Gaspar Fuster y Anna Maria Miró, de Felanitx. En el asalto de 1824 le dieron un golpe en la cabeza y huyó.",
+   "study": [
+    "xuetas"
+   ]
+  },
+  "cristofol-p": {
+   "name": "Cristòfol Fuster",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Padre de Gaspar Fuster, de Felanitx.",
+   "study": [
+    "xuetas"
+   ]
+  },
+  "afuster": {
+   "name": "Antoni Fuster",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Comerciante de Felanitx. El 20 de abril de 1824 saquearon su casa y su tienda. Dijo que la dejaron «reducida a cenizas, un esqueleto».",
+   "study": [
+    "xuetas"
+   ],
+   "aliases": [
+    "Camisa",
+    "Camia"
+   ],
+   "life_story_es": "Era comerciante en Felanitx y tenía mujer, una criada, un mozo y al menos dos hijas. En abril de 1824 su mujer se fue a Manacor con la criada, y él pidió a Maties Garí que durmiera en su casa para no estar solo. La madrugada del 20 echaron abajo las puertas a golpes. Él saltó la tapia del corral y se refugió en casa de su vecino Mateu Obrador. Las dos niñas quedaron llorando en la cama hasta que una vecina se las llevó. Se perdieron telas, ropa, vajilla, especias, comida y unas treinta libras. Tampoco quiso ser parte en la causa."
+  },
+  "fana": {
+   "name": "Francesca Anna Fuster",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Hija mayor de Antoni Fuster, de Felanitx, de once años en 1824. Fue de las dos únicas personas que acusaron a un asaltante, y lo mantuvo en el careo.",
+   "study": [
+    "xuetas"
+   ],
+   "life_story_es": "Tenía once años. La madrugada del 20 de abril de 1824 estaba en la cama con su hermana, de cuatro, cuando saquearon la casa de su padre, Antoni Fuster, en Felanitx. Su madre estaba en Manacor y su padre había huido. Las dos lloraban cuando las recogió una vecina, Joana Maria Rosselló. Dijo que uno de los asaltantes era Joan Mestre, alias Fiolet, y lo repitió delante de él. El promotor fiscal no dio valor a su palabra, por ser hija del robado y menor, y pidió cerrar la causa."
+  },
+  "nina4": {
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Hija menor de Antoni Fuster. Tenía cuatro años cuando asaltaron su casa en Felanitx en 1824.",
+   "study": [
+    "xuetas"
+   ],
+   "descriptor": "[hija de Antoni Fuster, de cuatro años]"
+  },
+  "mujer-af": {
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Mujer de Antoni Fuster. Estaba en Manacor con la criada cuando asaltaron su casa en Felanitx en 1824.",
+   "study": [
+    "xuetas"
+   ],
+   "descriptor": "[mujer de Antoni Fuster, Camisa]"
+  },
+  "burdils": {
+   "name": "Sebastià Burdils",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Alcalde real de Felanitx en abril de 1824. Dio parte del asalto a la Audiencia."
+  },
+  "auli-ab": {
+   "name": "Francesc Aulí",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Abogado. La Audiencia lo mandó a Felanitx en mayo de 1824 a instruir la causa del asalto."
+  },
+  "planas": {
+   "name": "Antoni Planas",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Jefe de los realistas de Felanitx y después alcalde real. La noche del asalto de 1824 no abrió a Gaspar Fuster."
+  },
+  "carrio": {
+   "name": "Llorenç Carrió",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Vecino de Felanitx. La noche del asalto de 1824 no hizo caso a Gaspar Fuster."
+  },
+  "gari": {
+   "name": "Maties Garí",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Dormía en casa de Antoni Fuster la noche del asalto de 1824, y lo vio todo desde el pajar.",
+   "aliases": [
+    "Regalat"
+   ]
+  },
+  "obrador": {
+   "name": "Mateu Obrador",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Vecino de Felanitx. En su casa se refugió Antoni Fuster en 1824.",
+   "aliases": [
+    "Senyalet"
+   ]
+  },
+  "jbordoy": {
+   "name": "Joan Bordoy",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Gaspar Fuster lo encontró ante el convento de los agustinos la noche del asalto de 1824.",
+   "aliases": [
+    "Pruna"
+   ]
+  },
+  "mestre": {
+   "name": "Joan Mestre",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Antiguo soldado de Felanitx. Dos testigos lo acusaron del asalto de 1824. Él lo negó y la causa se cerró.",
+   "aliases": [
+    "Fiolet"
+   ]
+  },
+  "mestre-p": {
+   "name": "Miquel Mestre",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Padre de Joan Mestre. Juró que su hijo había dormido en casa la noche del asalto de 1824."
+  },
+  "rossello": {
+   "name": "Joana Maria Rosselló",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Vecina de Felanitx. En 1824 recogió a las hijas de Antoni Fuster y fue la única persona adulta que acusó a un asaltante.",
+   "study": [
+    "xuetas"
+   ],
+   "aliases": [
+    "Alosa"
+   ]
+  },
+  "ramon": {
+   "name": "Agnès Ramon",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Madre de Joan Mestre. Juró que su hijo había dormido en casa la noche del asalto de 1824."
+  },
+  "josep": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Mozo de Antoni Fuster, de unos dieciséis años. En el asalto de 1824 se escondió en el pajar con Maties Garí.",
+   "descriptor": "[Josep, mozo de Antoni Fuster]"
+  },
+  "mauli": {
+   "name": "Miquel Aulí",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Voluntario realista de Felanitx, hijo de Sebastià. En 1825 acusó a otro realista de haber robado en casa de Gaspar Fuster. En 1827 le abrieron expediente."
+  },
+  "bburdils": {
+   "name": "Bartomeu Burdils",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Realista de Felanitx. En 1825 Miquel Aulí lo acusó de haber participado en el robo de la casa de Gaspar Fuster."
+  }
+ },
+ "events": {
+  "palma-1809": {
+   "title_es": "Saquean el barrio de la Calle de Palma",
+   "type": "VIOLENCE",
+   "date": "1809-02-24",
+   "place": "Palma de Mallorca",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Había en la ciudad unos 300 hombres que iban a embarcarse para la guerra, y un miliciano murió en una pelea con uno de la Calle. La multitud saqueó todo el barrio. Los acusaba de los males de la guerra y de haber comprado a las autoridades para no servir.",
+   "source": "riera78",
+   "page": "p. 111",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.XUETA",
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "attack",
+     "basis": "text"
+    }
+   ]
+  },
+  "llucmajor": {
+   "title_es": "Unos treinta hombres apedrean en Llucmajor las casas de los chuetas para que se vayan",
+   "type": "VIOLENCE",
+   "date": "1809-02-28?",
+   "place": "Llucmajor (Baleares)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Rompieron las puertas a pedradas y dañaron muebles. Les dijeron que, si la noche siguiente seguían allí, los atacarían. Muchas familias se fueron y otras se preparaban para irse. Una patrulla de urbanos halló casas abiertas y vacías. Lo cuenta una carta al conde de Ayamans.",
+   "source": "riera78",
+   "page": "pp. 111-112",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "reason": "La carta es del día 4, sin mes, y dice que fue el martes por la noche. Si es de marzo, el martes fue el 28 de febrero. La fecha es una deducción nuestra.",
+   "impacts": [
+    {
+     "group_code": "COM.XUETA",
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text"
+    },
+    {
+     "group_code": "COM.XUETA",
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "attack",
+     "basis": "text"
+    }
+   ]
+  },
+  "quema-1820": {
+   "title_es": "Los de la Platería queman en Palma los sambenitos y abren la cárcel de la Inquisición",
+   "type": "OWN_ACTION",
+   "date": "1820-03-16",
+   "place": "Palma de Mallorca",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El día en que la tropa juró la Constitución, los vecinos de la Platería sacaron los sambenitos de Santo Domingo y los quemaron en el huerto del convento, mientras tocaban las campanas. Después fueron a la Inquisición, abrieron puertas y prisiones y arrancaron la piedra infame de 1679. Lo cuenta en una carta Lluís Ignaci Colom, a quien no le gustó.",
+   "source": "riera78",
+   "page": "pp. 114-115",
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "batallon": {
+   "title_es": "Ciento doce hombres de la Calle entran en el batallón de voluntarios de Palma",
+   "type": "ASSOCIATION",
+   "date": "1820",
+   "place": "Palma de Mallorca",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "description_es": "Al volver la Constitución se formó un batallón de voluntarios, y 112 de ellos servían junto a los demás mallorquines.",
+   "source": "riera78",
+   "page": "p. 114"
+  },
+  "circular": {
+   "title_es": "El gobierno político prohíbe los desórdenes contra los llamados chuetas",
+   "type": "RULE",
+   "date": "1821-11-12",
+   "place": "Palma de Mallorca",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La circular va a los alcaldes constitucionales de Mallorca. Dice que ha habido desórdenes en algunos pueblos y ve en ellos un ensayo contra la Constitución. Hace responsables de la paz a alcaldes y ayuntamientos.",
+   "source": "riera78",
+   "page": "p. 114",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "places_affected": [
+    {
+     "place": "Mallorca"
+    }
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.XUETA",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text"
+    }
+   ]
+  },
+  "valls-1821": {
+   "title_es": "Un grupo entra en casa de Miquel Valls en Felanitx y la milicia lo detiene",
+   "type": "VIOLENCE",
+   "date": "1821-11-01",
+   "place": "Felanitx (Baleares)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Hacia las once de la noche llamaron pidiendo aceite. Entraron unos quince hombres y otros tantos quedaron fuera; Martorell contó no menos de cincuenta. Pidieron vino y aguardiente, y Valls les dio buñuelos. La Milicia Nacional llegó armada, dispersó al grupo y detuvo a cuatro. Esa noche apedrearon también las casas de Gaspar Valls y de Cristòfol Picó.",
+   "source": "riera06",
+   "page": "pp. 279-281",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.XUETA",
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "attack",
+     "basis": "text"
+    }
+   ]
+  },
+  "muerte-maura": {
+   "title_es": "El alcalde de Felanitx mata de un tiro a Pere Maura cuando iba a prenderlo",
+   "type": "VIOLENCE",
+   "date": "1821-12-09",
+   "place": "Felanitx (Baleares)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El alcalde escribió al juez de Manacor que Maura hizo ademán de atacarlo y que la pistola se disparó sin saber cómo. En la villa hubo enfado, y un sacerdote, Cristòfol Maimó, habló en la plaza contra el Ayuntamiento.",
+   "source": "riera06",
+   "page": "pp. 278 y 282"
+  },
+  "maimo-e": {
+   "title_es": "Un sacerdote de Felanitx dice en la plaza que debían haber dejado matar a los chuetas",
+   "type": "LAWSUIT",
+   "date": "1822-01-08",
+   "place": "Felanitx (Baleares)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Lo denunció Antoni Martorell ante el alcalde. Maimó hablaba dolido por la muerte de Pere Maura. El juez le mandó no meterse más con los chuetas ni con nadie y dar excusas en público a Martorell.",
+   "source": "riera06",
+   "page": "p. 278",
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "sentencia-1822": {
+   "title_es": "Condenan a Guillem Rotger a un año de presidio por el ataque de Felanitx",
+   "type": "PROSECUTION",
+   "date": "1822-08-30",
+   "place": "Manacor (Baleares)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Miquel Barceló y Bartomeu Maura pagan costas, y les cuenta como castigo la cárcel pasada. Otros cinco, que el estudio no nombra, ayudan a Rotger con los gastos. En septiembre no los encontraban. Rotger entró en el presidio de Palma el 15 de enero de 1823.",
+   "source": "riera06",
+   "page": "p. 284",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "places_affected": [
+    {
+     "place": "Felanitx (Baleares)"
+    }
+   ],
+   "offences": [
+    "insult_threat"
+   ]
+  },
+  "carro": {
+   "title_es": "Queman en Felanitx un carro que era a medias de Nicolau Fuster",
+   "type": "VIOLENCE",
+   "date": "1821-11-04..1821-11-05",
+   "place": "Felanitx (Baleares)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Era de Nicolau Fuster y Jaume Gomila, que llevaban botas de vino y aguardiente al puerto. Gomila contó que un carretero, Mateu Servera, lo había amenazado. El juez condenó al amo de este, Jaume Vicens, a pagar los gastos. Vicens lo negó siempre.",
+   "source": "riera06",
+   "page": "pp. 284-285",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "date_kind": "within"
+  },
+  "palma-1823": {
+   "title_es": "Los absolutistas saquean el barrio de la Calle de Palma",
+   "type": "VIOLENCE",
+   "date": "1823-11-06",
+   "place": "Palma de Mallorca",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Acababa de caer otra vez la Constitución.",
+   "source": "riera78",
+   "page": "p. 115",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.XUETA",
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "attack",
+     "basis": "text"
+    }
+   ]
+  },
+  "sineu": {
+   "title_es": "Alboroto contra los chuetas en Sineu",
+   "type": "VIOLENCE",
+   "date": "1823-11-07",
+   "place": "Sineu (Baleares)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Lo organizaron los realistas. El estudio no da más detalles. Dice que en Santanyí hubo otro, sin fecha.",
+   "source": "riera78",
+   "page": "pp. 115 y 120",
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "gaspar-1": {
+   "title_es": "Saquean por primera vez la casa de Gaspar Fuster en Felanitx",
+   "type": "VIOLENCE",
+   "date": "1823",
+   "place": "Felanitx (Baleares)",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "description_es": "Fue cuando se acabó el sistema constitucional. Solo se sabe porque Magdalena Fuster lo contó en 1824: por eso se escondió al primer golpe.",
+   "source": "riera78",
+   "page": "p. 117",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "speaker": "witness",
+   "speaker_id": "magdalena"
+  },
+  "felanitx-1824": {
+   "title_es": "Una partida asalta de noche las casas de Gaspar y Antoni Fuster en Felanitx",
+   "type": "VIOLENCE",
+   "date": "1824-04-20",
+   "place": "Felanitx (Baleares)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Hacia la una de la madrugada entraron en las dos casas. El alcalde dijo que eran quince o veinte; Anna Maria Miró, unos treinta. Llevaban la cara tapada. Se llevaron las telas, la ropa, la comida y el dinero, quemaron un tonel de sardinas en la calle y golpearon a Anna Maria. Gaspar buscó ayuda en varias casas y no se la dieron.",
+   "source": "riera78",
+   "page": "pp. 115-120",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.XUETA",
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "attack",
+     "basis": "text"
+    },
+    {
+     "group_code": "COM.XUETA",
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "attack",
+     "basis": "text"
+    }
+   ]
+  },
+  "causa-1824": {
+   "title_es": "La Audiencia de Mallorca abre causa por el asalto de Felanitx y el fiscal pide cerrarla",
+   "type": "PROSECUTION",
+   "date": "1824-05-03..1824-08-04",
+   "place": "Palma de Mallorca",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Declararon más de treinta vecinos y casi todos dijeron que no habían conocido a nadie. Solo Joana Maria Rosselló y Francesca Anna Fuster acusaron a Joan Mestre. El 4 de agosto el promotor fiscal pidió sobreseer: dijo que el objeto de la irritación era la clase y calidad de aquellas casas, y no el robo.",
+   "source": "riera78",
+   "page": "pp. 116-120",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "date_kind": "duration",
+   "places_affected": [
+    {
+     "place": "Felanitx (Baleares)"
+    }
+   ],
+   "offences": [
+    "robbery"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.XUETA",
+     "domain": "institutional_access",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "documented_consequence"
+    }
+   ]
+  },
+  "auli-1827": {
+   "title_es": "Abren expediente a Miquel Aulí, que llamó ladrón a un realista por el asalto de 1824",
+   "type": "PROSECUTION",
+   "date": "1827",
+   "place": "Felanitx (Baleares)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Lo acusan de palabras contra el gobierno. El 30 de agosto de 1825 Bartomeu Burdils lo había insultado en San Salvador, y él contestó aludiendo al robo de la casa de Gaspar Fuster. Lo echaron de los voluntarios realistas.",
+   "source": "riera78",
+   "page": "pp. 120-121",
+   "offences": [
+    "insult_threat"
+   ],
+   "places_affected": [
+    {
+     "place": "Felanitx (Baleares)"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "mataro",
+   "predicate": "takes_part_in",
+   "object": "llucmajor",
+   "value": "witness",
+   "source": "riera78",
+   "page": "pp. 111-112",
+   "date": "1809-02-28?",
+   "modality": "alleged"
+  },
+  {
+   "subject": "mataro",
+   "predicate": "testimony",
+   "value": "Unos treinta hombres querían echar de la villa a esas familias",
+   "source": "riera78",
+   "page": "p. 111",
+   "quote": "una quadrilla de cosa de unos trenta hombres se han alborotado contra dichas familias, empeñados en que han de salir de ésta, y que passen a vivir a otra parte",
+   "speaker": "self",
+   "modality": "alleged",
+   "date": "1809-03-04?",
+   "note": "Dice también que él no vio nada y que cuenta lo que dice la gente."
+  },
+  {
+   "subject": "mataro",
+   "predicate": "testimony",
+   "value": "La patrulla encontró casas vacías",
+   "source": "riera78",
+   "page": "p. 111",
+   "quote": "havien encontrado algunas casas de dichos Chuetas abiertas y vacías, que se havian hido muchas familias, y otras que se van preparando para marcharse",
+   "speaker": "self",
+   "modality": "alleged",
+   "heard_from": "su hijo, teniente de urbanos",
+   "date": "1809-03-04?"
+  },
+  {
+   "subject": "ayamans",
+   "predicate": "takes_part_in",
+   "object": "llucmajor",
+   "value": "mentioned",
+   "source": "riera78",
+   "page": "pp. 111-112",
+   "date": "1809-02-28?"
+  },
+  {
+   "subject": "llucmajor",
+   "predicate": "follows",
+   "source": "riera78",
+   "page": "p. 111",
+   "object": "palma-1809"
+  },
+  {
+   "subject": "colom",
+   "predicate": "takes_part_in",
+   "object": "quema-1820",
+   "value": "witness",
+   "source": "riera78",
+   "page": "pp. 114-115",
+   "date": "1820-03-16",
+   "modality": "alleged"
+  },
+  {
+   "subject": "truyols",
+   "predicate": "takes_part_in",
+   "object": "quema-1820",
+   "value": "mentioned",
+   "source": "riera78",
+   "page": "pp. 114-115",
+   "date": "1820-03-16"
+  },
+  {
+   "subject": "sabater",
+   "predicate": "takes_part_in",
+   "object": "quema-1820",
+   "value": "beneficiary",
+   "source": "riera78",
+   "page": "p. 115",
+   "date": "1820-03-16"
+  },
+  {
+   "subject": "sabater",
+   "predicate": "group",
+   "value": "LEG.PRISONER",
+   "source": "riera78",
+   "page": "p. 115",
+   "term_unconfirmed": "per ordo del Tribunal",
+   "speaker": "witness",
+   "speaker_id": "colom",
+   "stance": "affirms",
+   "modality": "alleged",
+   "date": "1820-03-16"
+  },
+  {
+   "subject": "batallon",
+   "predicate": "size",
+   "source": "riera78",
+   "page": "p. 114",
+   "speaker": "scholar",
+   "date": "1820",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "112 person",
+     "origin": "stated"
+    }
+   ]
+  },
+  {
+   "subject": "mvalls",
+   "predicate": "group",
+   "value": "COM.XUETA",
+   "source": "riera06",
+   "page": "p. 278",
+   "term_unconfirmed": "xueta",
+   "speaker": "scholar",
+   "speaker_id": "Francesc Riera i Montserrat",
+   "stance": "affirms",
+   "modality": "recorded",
+   "note": "Lo llama así el estudio, que ha leído la causa."
+  },
+  {
+   "subject": "mvalls",
+   "predicate": "resides_in",
+   "value": "Felanitx (Baleares)",
+   "source": "riera06",
+   "page": "p. 278",
+   "date": "1821-11-01",
+   "note": "En la calle de la Mar."
+  },
+  {
+   "subject": "mvalls",
+   "predicate": "occupation",
+   "value": "tendero",
+   "source": "riera06",
+   "page": "p. 279",
+   "term_unconfirmed": "botica",
+   "date": "1821-11-01",
+   "note": "El papel habla de los efectos de su «botica», que aquí es una tienda."
+  },
+  {
+   "subject": "mvalls",
+   "predicate": "father_of",
+   "source": "riera06",
+   "page": "p. 279",
+   "object": "margalida",
+   "basis": "written"
+  },
+  {
+   "subject": "mvalls",
+   "predicate": "takes_part_in",
+   "object": "valls-1821",
+   "value": "victim",
+   "source": "riera06",
+   "page": "pp. 279-281",
+   "date": "1821-11-01",
+   "presence": "present",
+   "speaker": "self",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "threat",
+     "our_words": "entró en su casa un grupo que pedía bebida y ropa"
+    }
+   ]
+  },
+  {
+   "subject": "margalida",
+   "predicate": "takes_part_in",
+   "object": "valls-1821",
+   "value": "witness",
+   "source": "riera06",
+   "page": "pp. 279-281",
+   "date": "1821-11-01",
+   "presence": "present"
+  },
+  {
+   "subject": "martorell",
+   "predicate": "takes_part_in",
+   "object": "valls-1821",
+   "value": "protector",
+   "source": "riera06",
+   "page": "pp. 279-281",
+   "date": "1821-11-01",
+   "presence": "present"
+  },
+  {
+   "subject": "martorell",
+   "predicate": "testimony",
+   "value": "Le avisaron de que iban a asaltar casas de chuetas",
+   "source": "riera06",
+   "page": "p. 280",
+   "quote": "algunos hombres malévolos estavan determinados a allanar algunas casas, y en particular las de aquellos individuos conocidos con el nombre de chuetas",
+   "speaker": "self",
+   "modality": "alleged",
+   "heard_from": "Joan Soler, alias Fred",
+   "date": "1821-11-02"
+  },
+  {
+   "subject": "soler",
+   "predicate": "takes_part_in",
+   "object": "valls-1821",
+   "value": "witness",
+   "source": "riera06",
+   "page": "pp. 279-281",
+   "date": "1821-11-01"
+  },
+  {
+   "subject": "maura",
+   "predicate": "takes_part_in",
+   "object": "valls-1821",
+   "value": "accused",
+   "source": "riera06",
+   "page": "pp. 279-281",
+   "date": "1821-11-01",
+   "presence": "present",
+   "modality": "alleged",
+   "speaker": "witness",
+   "speaker_id": "mvalls",
+   "offences": [
+    {
+     "code": "insult_threat",
+     "our_words": "entrar en casa de Miquel Valls con un grupo"
+    }
+   ]
+  },
+  {
+   "subject": "rotger",
+   "predicate": "takes_part_in",
+   "object": "valls-1821",
+   "value": "accused",
+   "source": "riera06",
+   "page": "pp. 279-281",
+   "date": "1821-11-01",
+   "presence": "present",
+   "modality": "alleged",
+   "speaker": "witness",
+   "speaker_id": "mvalls",
+   "offences": [
+    {
+     "code": "insult_threat",
+     "our_words": "entrar en casa de Miquel Valls con un grupo"
+    }
+   ]
+  },
+  {
+   "subject": "rotger",
+   "predicate": "testimony",
+   "value": "Dice que fue a casa de Valls para que no le hicieran daño",
+   "source": "riera06",
+   "page": "p. 281",
+   "speaker": "self",
+   "stance": "denies",
+   "modality": "alleged",
+   "date": "1821-11-02?"
+  },
+  {
+   "subject": "maura",
+   "predicate": "testimony",
+   "value": "Un testigo le oyó decir que iban a degollar a todos los chuetas",
+   "source": "riera06",
+   "page": "p. 282",
+   "quote": "enam a degollar tots es chuetas",
+   "speaker": "witness",
+   "speaker_id": "not named in the report",
+   "modality": "alleged",
+   "date": "1821-11-01",
+   "date_said": "1821-12-22"
+  },
+  {
+   "subject": "bordoy",
+   "predicate": "takes_part_in",
+   "object": "valls-1821",
+   "value": "enforcer",
+   "source": "riera06",
+   "page": "pp. 280-281",
+   "date": "1821-11-01",
+   "presence": "present"
+  },
+  {
+   "subject": "gvalls",
+   "predicate": "takes_part_in",
+   "object": "valls-1821",
+   "value": "victim",
+   "source": "riera06",
+   "page": "pp. 281-283",
+   "date": "1821-11-01",
+   "speaker": "witness",
+   "speaker_id": "not named in the report",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "threat",
+     "our_words": "le apedrearon la casa"
+    }
+   ]
+  },
+  {
+   "subject": "gvalls",
+   "predicate": "resides_in",
+   "value": "Felanitx (Baleares)",
+   "source": "riera06",
+   "page": "p. 281",
+   "date": "1821-11-01",
+   "note": "En la plaza del Arrabal."
+  },
+  {
+   "subject": "pico",
+   "predicate": "native_of",
+   "value": "Manacor (Baleares)",
+   "source": "riera06",
+   "page": "p. 283"
+  },
+  {
+   "subject": "pico",
+   "predicate": "spouse_of",
+   "source": "riera06",
+   "page": "p. 283",
+   "object": "fvalls",
+   "basis": "written"
+  },
+  {
+   "subject": "pico",
+   "predicate": "resides_in",
+   "value": "Felanitx (Baleares)",
+   "source": "riera06",
+   "page": "p. 283",
+   "date": "1821-11",
+   "note": "En la calle de la Mar, puerta con puerta con Miquel Valls."
+  },
+  {
+   "subject": "pico",
+   "predicate": "takes_part_in",
+   "object": "valls-1821",
+   "value": "victim",
+   "source": "riera06",
+   "page": "p. 283",
+   "date": "1821-11-01",
+   "speaker": "self",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "threat",
+     "our_words": "entraron en su casa y le tiraron una piedra"
+    }
+   ]
+  },
+  {
+   "subject": "fvalls",
+   "predicate": "resides_in",
+   "value": "Felanitx (Baleares)",
+   "source": "riera06",
+   "page": "p. 283",
+   "date": "1821-11",
+   "note": "En la calle de la Mar, puerta con puerta con Miquel Valls."
+  },
+  {
+   "subject": "fvalls",
+   "predicate": "takes_part_in",
+   "object": "valls-1821",
+   "value": "victim",
+   "source": "riera06",
+   "page": "p. 283",
+   "date": "1821-11-01",
+   "speaker": "self",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "threat",
+     "our_words": "entraron en su casa y le tiraron una piedra"
+    }
+   ]
+  },
+  {
+   "subject": "maura",
+   "predicate": "takes_part_in",
+   "object": "muerte-maura",
+   "value": "victim",
+   "source": "riera06",
+   "page": "pp. 278 y 282",
+   "date": "1821-12-09",
+   "presence": "present",
+   "speaker": "administration",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "killing",
+     "our_words": "murió de un tiro en el vientre"
+    }
+   ]
+  },
+  {
+   "subject": "maura",
+   "predicate": "death",
+   "source": "riera06",
+   "page": "p. 282",
+   "date": "1821-12-09"
+  },
+  {
+   "subject": "maura",
+   "predicate": "burial",
+   "source": "riera06",
+   "page": "p. 282",
+   "date": "1821-12",
+   "place": "Felanitx (Baleares)",
+   "quote": "Fue sepultado sin exequias en el Campo Santo."
+  },
+  {
+   "subject": "maura",
+   "predicate": "age",
+   "value": "30~",
+   "source": "riera06",
+   "page": "p. 282",
+   "date": "1821-12-09"
+  },
+  {
+   "subject": "maura",
+   "predicate": "marital_status",
+   "value": "casado",
+   "source": "riera06",
+   "page": "p. 282",
+   "date": "1821-12-09"
+  },
+  {
+   "subject": "muerte-maura",
+   "predicate": "other",
+   "value": "El alcalde dice que la pistola se disparó sola",
+   "source": "riera06",
+   "page": "p. 282",
+   "quote": "le volvió a encarar la pistola, y sin saber cómo ni de què manera, se disparó ésta, que estaba cargada con bala",
+   "speaker": "administration",
+   "speaker_id": "alcalde de Felanitx",
+   "modality": "alleged",
+   "date": "1821-12-09"
+  },
+  {
+   "subject": "muerte-maura",
+   "predicate": "follows",
+   "source": "riera06",
+   "page": "p. 282",
+   "object": "valls-1821"
+  },
+  {
+   "subject": "maimo",
+   "predicate": "takes_part_in",
+   "object": "maimo-e",
+   "value": "defendant",
+   "source": "riera06",
+   "page": "p. 278",
+   "date": "1822-01-08",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    },
+    {
+     "code": "warned"
+    }
+   ]
+  },
+  {
+   "subject": "martorell",
+   "predicate": "takes_part_in",
+   "object": "maimo-e",
+   "value": "claimant",
+   "source": "riera06",
+   "page": "p. 278",
+   "date": "1822-01-08",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ]
+  },
+  {
+   "subject": "maimo",
+   "predicate": "testimony",
+   "value": "Dijo que el Ayuntamiento había hecho mal en no dejar matar a los chuetas",
+   "source": "riera06",
+   "page": "p. 278",
+   "quote": "había de permitir que se hiciese la bulla de matar a los individuos conocidos por el apodo de Chuetas",
+   "speaker": "litigant",
+   "speaker_id": "martorell",
+   "modality": "alleged",
+   "date": "1821-12",
+   "date_said": "1822-01-08"
+  },
+  {
+   "subject": "rotger",
+   "predicate": "takes_part_in",
+   "object": "sentencia-1822",
+   "value": "convicted",
+   "source": "riera06",
+   "page": "p. 284",
+   "date": "1822-08-30",
+   "modality": "ruled",
+   "decided_by": "juez de primera instancia de Manacor",
+   "offences": [
+    {
+     "code": "insult_threat",
+     "our_words": "ataque a la casa de Miquel Valls"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1822-08-30"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "forced_labour",
+     "amount": "1 year",
+     "state": "carried_out",
+     "our_words": "un año de presidio en Palma",
+     "places": [
+      "Palma de Mallorca"
+     ],
+     "place_sense": "sent_to"
+    },
+    {
+     "kind": "costs",
+     "state": "ordered"
+    }
+   ]
+  },
+  {
+   "subject": "rotger",
+   "predicate": "was_in",
+   "value": "Palma de Mallorca",
+   "source": "riera06",
+   "page": "p. 284",
+   "presence": "arrived",
+   "date": "1823-01-15",
+   "note": "Entró en el presidio."
+  },
+  {
+   "subject": "barcelo",
+   "predicate": "takes_part_in",
+   "object": "sentencia-1822",
+   "value": "convicted",
+   "source": "riera06",
+   "page": "p. 284",
+   "date": "1822-08-30",
+   "modality": "ruled",
+   "offences": [
+    {
+     "code": "insult_threat",
+     "our_words": "ataque a la casa de Miquel Valls"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1822-08-30"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "costs",
+     "state": "ordered"
+    },
+    {
+     "kind": "prison",
+     "state": "carried_out",
+     "our_words": "el tiempo pasado en la cárcel"
+    }
+   ]
+  },
+  {
+   "subject": "bmaura",
+   "predicate": "takes_part_in",
+   "object": "sentencia-1822",
+   "value": "convicted",
+   "source": "riera06",
+   "page": "p. 284",
+   "date": "1822-08-30",
+   "modality": "ruled",
+   "offences": [
+    {
+     "code": "insult_threat",
+     "our_words": "ataque a la casa de Miquel Valls"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1822-08-30"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "costs",
+     "state": "ordered"
+    },
+    {
+     "kind": "prison",
+     "state": "carried_out",
+     "our_words": "el tiempo pasado en la cárcel"
+    }
+   ]
+  },
+  {
+   "subject": "bmaura",
+   "predicate": "sibling_of",
+   "source": "riera06",
+   "page": "p. 284",
+   "object": "maura",
+   "basis": "written"
+  },
+  {
+   "subject": "sentencia-1822",
+   "predicate": "follows",
+   "source": "riera06",
+   "page": "p. 284",
+   "object": "valls-1821"
+  },
+  {
+   "subject": "nfuster",
+   "predicate": "group",
+   "value": "COM.XUETA",
+   "source": "riera06",
+   "page": "p. 284",
+   "term_unconfirmed": "xueta",
+   "speaker": "scholar",
+   "speaker_id": "Francesc Riera i Montserrat",
+   "stance": "affirms",
+   "modality": "recorded",
+   "note": "Lo llama así el estudio, que ha leído la causa."
+  },
+  {
+   "subject": "nfuster",
+   "predicate": "business_partner_of",
+   "source": "riera06",
+   "page": "p. 284",
+   "object": "gomila",
+   "basis": "written",
+   "date": "1821-11"
+  },
+  {
+   "subject": "vicens",
+   "predicate": "employer_of",
+   "source": "riera06",
+   "page": "p. 284",
+   "object": "servera",
+   "basis": "written",
+   "date": "1821-11"
+  },
+  {
+   "subject": "nfuster",
+   "predicate": "takes_part_in",
+   "object": "carro",
+   "value": "victim",
+   "source": "riera06",
+   "page": "pp. 284-285",
+   "date": "1821-11-04..1821-11-05",
+   "speaker": "self",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "dispossession",
+     "our_words": "le quemaron el carro"
+    }
+   ],
+   "date_kind": "within"
+  },
+  {
+   "subject": "gomila",
+   "predicate": "takes_part_in",
+   "object": "carro",
+   "value": "victim",
+   "source": "riera06",
+   "page": "pp. 284-285",
+   "date": "1821-11-04..1821-11-05",
+   "speaker": "self",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "dispossession",
+     "our_words": "le quemaron el carro"
+    }
+   ],
+   "date_kind": "within"
+  },
+  {
+   "subject": "servera",
+   "predicate": "testimony",
+   "value": "Amenazó con quemar todos los carros de los chuetas",
+   "source": "riera06",
+   "page": "p. 284",
+   "quote": "pegaria fuego a todos los carros de los chuetas.",
+   "speaker": "witness",
+   "speaker_id": "gomila",
+   "modality": "alleged",
+   "date": "1821-11",
+   "date_said": "1821-11-16~"
+  },
+  {
+   "subject": "servera",
+   "predicate": "takes_part_in",
+   "object": "carro",
+   "value": "accused",
+   "source": "riera06",
+   "page": "pp. 284-285",
+   "date": "1821-11-04..1821-11-05",
+   "speaker": "witness",
+   "speaker_id": "gomila",
+   "modality": "alleged",
+   "offences": [
+    {
+     "code": "insult_threat",
+     "our_words": "amenaza de quemar carros"
+    }
+   ],
+   "date_kind": "within"
+  },
+  {
+   "subject": "vicens",
+   "predicate": "takes_part_in",
+   "object": "carro",
+   "value": "convicted",
+   "source": "riera06",
+   "page": "p. 285",
+   "date": "1822-06-22",
+   "modality": "ruled",
+   "offences": [
+    {
+     "code": "other",
+     "our_words": "quemar un carro"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1822-06-22"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "costs",
+     "state": "ordered"
+    }
+   ]
+  },
+  {
+   "subject": "vicens",
+   "predicate": "charged_with",
+   "source": "riera06",
+   "page": "p. 285",
+   "stance": "denies",
+   "speaker": "self",
+   "modality": "alleged",
+   "offences": [
+    {
+     "code": "other",
+     "our_words": "quemar un carro"
+    }
+   ]
+  },
+  {
+   "subject": "gomila",
+   "predicate": "property",
+   "value": "El carro valía dos onzas de oro, según Vicens",
+   "source": "riera06",
+   "page": "pp. 284-285",
+   "date": "1821-11",
+   "speaker": "witness",
+   "speaker_id": "vicens",
+   "modality": "alleged",
+   "stance": "affirms",
+   "money": [
+    {
+     "kind": "loss",
+     "amount": "?",
+     "direction": "out",
+     "our_words": "dos onzas de oro, el carro entero"
+    }
+   ]
+  },
+  {
+   "subject": "gfuster",
+   "predicate": "group",
+   "value": "COM.XUETA",
+   "source": "riera78",
+   "page": "p. 118",
+   "term_unconfirmed": "xueta",
+   "speaker": "scholar",
+   "speaker_id": "Francesc Riera i Montserrat",
+   "stance": "affirms",
+   "modality": "recorded",
+   "note": "Lo llama así el estudio, que ha leído la causa."
+  },
+  {
+   "subject": "gfuster",
+   "predicate": "occupation",
+   "value": "comerciante",
+   "source": "riera78",
+   "page": "p. 115",
+   "term": "negociante",
+   "date": "1824-04-20"
+  },
+  {
+   "subject": "gfuster",
+   "predicate": "resides_in",
+   "value": "Felanitx (Baleares)",
+   "source": "riera78",
+   "page": "p. 115",
+   "date": "1824-04-20"
+  },
+  {
+   "subject": "afuster",
+   "predicate": "group",
+   "value": "COM.XUETA",
+   "source": "riera78",
+   "page": "p. 118",
+   "term_unconfirmed": "xueta",
+   "speaker": "scholar",
+   "speaker_id": "Francesc Riera i Montserrat",
+   "stance": "affirms",
+   "modality": "recorded",
+   "note": "Lo llama así el estudio, que ha leído la causa."
+  },
+  {
+   "subject": "afuster",
+   "predicate": "occupation",
+   "value": "comerciante",
+   "source": "riera78",
+   "page": "p. 115",
+   "term": "negociante",
+   "date": "1824-04-20"
+  },
+  {
+   "subject": "afuster",
+   "predicate": "resides_in",
+   "value": "Felanitx (Baleares)",
+   "source": "riera78",
+   "page": "p. 115",
+   "date": "1824-04-20"
+  },
+  {
+   "subject": "gfuster",
+   "predicate": "spouse_of",
+   "source": "riera78",
+   "page": "p. 117",
+   "object": "amiro",
+   "basis": "written"
+  },
+  {
+   "subject": "amiro",
+   "predicate": "native_of",
+   "value": "Porreres (Baleares)",
+   "source": "riera78",
+   "page": "p. 117"
+  },
+  {
+   "subject": "cristofol-p",
+   "predicate": "father_of",
+   "source": "riera78",
+   "page": "p. 116",
+   "object": "gfuster",
+   "basis": "written"
+  },
+  {
+   "subject": "gfuster",
+   "predicate": "father_of",
+   "source": "riera78",
+   "page": "p. 117",
+   "object": "magdalena",
+   "basis": "written"
+  },
+  {
+   "subject": "amiro",
+   "predicate": "mother_of",
+   "source": "riera78",
+   "page": "p. 117",
+   "object": "magdalena",
+   "basis": "written"
+  },
+  {
+   "subject": "gfuster",
+   "predicate": "father_of",
+   "source": "riera78",
+   "page": "p. 117",
+   "object": "cristofol",
+   "basis": "written"
+  },
+  {
+   "subject": "amiro",
+   "predicate": "mother_of",
+   "source": "riera78",
+   "page": "p. 117",
+   "object": "cristofol",
+   "basis": "written"
+  },
+  {
+   "subject": "afuster",
+   "predicate": "father_of",
+   "source": "riera78",
+   "page": "p. 119",
+   "object": "fana",
+   "basis": "written"
+  },
+  {
+   "subject": "afuster",
+   "predicate": "father_of",
+   "source": "riera78",
+   "page": "p. 119",
+   "object": "nina4",
+   "basis": "written"
+  },
+  {
+   "subject": "mujer-af",
+   "predicate": "spouse_of",
+   "source": "riera78",
+   "page": "p. 118",
+   "object": "afuster",
+   "basis": "written"
+  },
+  {
+   "subject": "mujer-af",
+   "predicate": "was_in",
+   "value": "Manacor (Baleares)",
+   "source": "riera78",
+   "page": "p. 118",
+   "presence": "arrived",
+   "date": "1824-04-19",
+   "speaker": "witness",
+   "speaker_id": "gari",
+   "modality": "alleged"
+  },
+  {
+   "subject": "fana",
+   "predicate": "age",
+   "value": "11",
+   "source": "riera78",
+   "page": "p. 119",
+   "date": "1824-04-20"
+  },
+  {
+   "subject": "nina4",
+   "predicate": "age",
+   "value": "4",
+   "source": "riera78",
+   "page": "p. 119",
+   "date": "1824-04-20"
+  },
+  {
+   "subject": "gfuster",
+   "predicate": "takes_part_in",
+   "object": "felanitx-1824",
+   "value": "victim",
+   "source": "riera78",
+   "page": "pp. 115-120",
+   "date": "1824-04-20",
+   "presence": "present",
+   "speaker": "self",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "dispossession",
+     "our_words": "le saquearon la casa"
+    }
+   ]
+  },
+  {
+   "subject": "afuster",
+   "predicate": "takes_part_in",
+   "object": "felanitx-1824",
+   "value": "victim",
+   "source": "riera78",
+   "page": "pp. 115-120",
+   "date": "1824-04-20",
+   "presence": "present",
+   "speaker": "self",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "dispossession",
+     "our_words": "le saquearon la casa"
+    }
+   ]
+  },
+  {
+   "subject": "amiro",
+   "predicate": "takes_part_in",
+   "object": "felanitx-1824",
+   "value": "victim",
+   "source": "riera78",
+   "page": "p. 117",
+   "date": "1824-04-20",
+   "presence": "present",
+   "speaker": "witness",
+   "speaker_id": "gfuster",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "blows",
+     "our_words": "le pegaron con un bastón"
+    }
+   ],
+   "quote": "le hicieron todas las espaldas acardenaladas de los golpes que le dieron, a la cual decían que sacase el dinero"
+  },
+  {
+   "subject": "cristofol",
+   "predicate": "takes_part_in",
+   "object": "felanitx-1824",
+   "value": "victim",
+   "source": "riera78",
+   "page": "p. 117",
+   "date": "1824-04-20",
+   "presence": "present",
+   "speaker": "self",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "blows",
+     "our_words": "un golpe en la cabeza"
+    }
+   ]
+  },
+  {
+   "subject": "magdalena",
+   "predicate": "takes_part_in",
+   "object": "felanitx-1824",
+   "value": "victim",
+   "source": "riera78",
+   "page": "pp. 115-120",
+   "date": "1824-04-20",
+   "presence": "present",
+   "speaker": "witness",
+   "speaker_id": "not named in the report",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "dispossession",
+     "our_words": "le saquearon la casa"
+    }
+   ]
+  },
+  {
+   "subject": "fana",
+   "predicate": "takes_part_in",
+   "object": "felanitx-1824",
+   "value": "victim",
+   "source": "riera78",
+   "page": "pp. 115-120",
+   "date": "1824-04-20",
+   "presence": "present",
+   "speaker": "witness",
+   "speaker_id": "not named in the report",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "dispossession",
+     "our_words": "le saquearon la casa"
+    }
+   ]
+  },
+  {
+   "subject": "nina4",
+   "predicate": "takes_part_in",
+   "object": "felanitx-1824",
+   "value": "victim",
+   "source": "riera78",
+   "page": "pp. 115-120",
+   "date": "1824-04-20",
+   "presence": "present",
+   "speaker": "witness",
+   "speaker_id": "not named in the report",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "dispossession",
+     "our_words": "le saquearon la casa"
+    }
+   ]
+  },
+  {
+   "subject": "gfuster",
+   "predicate": "takes_part_in",
+   "object": "gaspar-1",
+   "value": "victim",
+   "source": "riera78",
+   "page": "p. 117",
+   "date": "1823",
+   "speaker": "witness",
+   "speaker_id": "magdalena",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "dispossession",
+     "our_words": "le saquearon la casa"
+    }
+   ]
+  },
+  {
+   "subject": "felanitx-1824",
+   "predicate": "follows",
+   "source": "riera78",
+   "page": "p. 117",
+   "object": "gaspar-1"
+  },
+  {
+   "subject": "afuster",
+   "predicate": "property",
+   "value": "Se llevaron unas treinta libras, telas, ropa y comida, y rompieron la vajilla y las botellas",
+   "source": "riera78",
+   "page": "pp. 118 y 120",
+   "date": "1824-04-20",
+   "quote": "su casa quedó reducida a cenizas, un esqueleto",
+   "speaker": "self",
+   "modality": "alleged",
+   "money": [
+    {
+     "kind": "loss",
+     "amount": "30~ libra",
+     "system": "MALL",
+     "system_inferred": true,
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "subject": "gfuster",
+   "predicate": "property",
+   "value": "Se llevaron de diez a doce libras, unas cuarenta piezas de tela, embutidos, ropa y unas treinta empanadas",
+   "source": "riera78",
+   "page": "pp. 116-120",
+   "date": "1824-04-20",
+   "speaker": "self",
+   "modality": "alleged",
+   "money": [
+    {
+     "kind": "loss",
+     "amount": "10..12 libra",
+     "system": "MALL",
+     "system_inferred": true,
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "subject": "josep",
+   "predicate": "age",
+   "value": "16~",
+   "source": "riera78",
+   "page": "p. 118",
+   "date": "1824-04-20"
+  },
+  {
+   "subject": "afuster",
+   "predicate": "employer_of",
+   "source": "riera78",
+   "page": "p. 118",
+   "object": "josep",
+   "basis": "written"
+  },
+  {
+   "subject": "josep",
+   "predicate": "takes_part_in",
+   "object": "felanitx-1824",
+   "value": "witness",
+   "source": "riera78",
+   "page": "pp. 115-120",
+   "date": "1824-04-20",
+   "presence": "present"
+  },
+  {
+   "subject": "gari",
+   "predicate": "takes_part_in",
+   "object": "felanitx-1824",
+   "value": "witness",
+   "source": "riera78",
+   "page": "pp. 115-120",
+   "date": "1824-04-20",
+   "presence": "present"
+  },
+  {
+   "subject": "rossello",
+   "predicate": "takes_part_in",
+   "object": "felanitx-1824",
+   "value": "protector",
+   "source": "riera78",
+   "page": "p. 119",
+   "date": "1824-04-20",
+   "presence": "present"
+  },
+  {
+   "subject": "obrador",
+   "predicate": "takes_part_in",
+   "object": "felanitx-1824",
+   "value": "protector",
+   "source": "riera78",
+   "page": "p. 118",
+   "date": "1824-04-20"
+  },
+  {
+   "subject": "jbordoy",
+   "predicate": "takes_part_in",
+   "object": "felanitx-1824",
+   "value": "mentioned",
+   "source": "riera78",
+   "page": "p. 117",
+   "date": "1824-04-20"
+  },
+  {
+   "subject": "planas",
+   "predicate": "takes_part_in",
+   "object": "felanitx-1824",
+   "value": "mentioned",
+   "source": "riera78",
+   "page": "p. 116",
+   "date": "1824-04-20"
+  },
+  {
+   "subject": "carrio",
+   "predicate": "takes_part_in",
+   "object": "felanitx-1824",
+   "value": "mentioned",
+   "source": "riera78",
+   "page": "p. 116",
+   "date": "1824-04-20"
+  },
+  {
+   "subject": "burdils",
+   "predicate": "takes_part_in",
+   "object": "causa-1824",
+   "value": "complainant",
+   "source": "riera78",
+   "page": "pp. 115-116",
+   "date": "1824-04-21"
+  },
+  {
+   "subject": "auli-ab",
+   "predicate": "takes_part_in",
+   "object": "causa-1824",
+   "value": "judge",
+   "source": "riera78",
+   "page": "p. 116",
+   "date": "1824-05-03..1824-08-04",
+   "date_kind": "duration"
+  },
+  {
+   "subject": "mestre",
+   "predicate": "takes_part_in",
+   "object": "causa-1824",
+   "value": "accused",
+   "source": "riera78",
+   "page": "p. 119",
+   "date": "1824-06-20",
+   "speaker": "witness",
+   "speaker_id": "rossello",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "robbery",
+     "our_words": "asalto de la casa de Antoni Fuster"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "dismissed"
+    }
+   ]
+  },
+  {
+   "subject": "mestre",
+   "predicate": "charged_with",
+   "source": "riera78",
+   "page": "p. 119",
+   "stance": "denies",
+   "speaker": "self",
+   "modality": "alleged",
+   "date": "1824-06-20",
+   "offences": [
+    {
+     "code": "robbery",
+     "our_words": "asalto de la casa de Antoni Fuster"
+    }
+   ]
+  },
+  {
+   "subject": "rossello",
+   "predicate": "takes_part_in",
+   "object": "causa-1824",
+   "value": "witness",
+   "source": "riera78",
+   "page": "pp. 117-119",
+   "date": "1824-05-03..1824-08-04",
+   "date_kind": "duration"
+  },
+  {
+   "subject": "fana",
+   "predicate": "takes_part_in",
+   "object": "causa-1824",
+   "value": "witness",
+   "source": "riera78",
+   "page": "pp. 117-119",
+   "date": "1824-05-03..1824-08-04",
+   "date_kind": "duration"
+  },
+  {
+   "subject": "mestre-p",
+   "predicate": "takes_part_in",
+   "object": "causa-1824",
+   "value": "witness",
+   "source": "riera78",
+   "page": "pp. 117-119",
+   "date": "1824-05-03..1824-08-04",
+   "date_kind": "duration"
+  },
+  {
+   "subject": "ramon",
+   "predicate": "takes_part_in",
+   "object": "causa-1824",
+   "value": "witness",
+   "source": "riera78",
+   "page": "pp. 117-119",
+   "date": "1824-05-03..1824-08-04",
+   "date_kind": "duration"
+  },
+  {
+   "subject": "gari",
+   "predicate": "takes_part_in",
+   "object": "causa-1824",
+   "value": "witness",
+   "source": "riera78",
+   "page": "pp. 117-119",
+   "date": "1824-05-03..1824-08-04",
+   "date_kind": "duration"
+  },
+  {
+   "subject": "magdalena",
+   "predicate": "takes_part_in",
+   "object": "causa-1824",
+   "value": "witness",
+   "source": "riera78",
+   "page": "pp. 117-119",
+   "date": "1824-05-03..1824-08-04",
+   "date_kind": "duration"
+  },
+  {
+   "subject": "mestre-p",
+   "predicate": "father_of",
+   "source": "riera78",
+   "page": "p. 119",
+   "object": "mestre",
+   "basis": "written"
+  },
+  {
+   "subject": "ramon",
+   "predicate": "mother_of",
+   "source": "riera78",
+   "page": "p. 119",
+   "object": "mestre",
+   "basis": "written"
+  },
+  {
+   "subject": "causa-1824",
+   "predicate": "other",
+   "value": "El fiscal explica el asalto por quiénes eran los dueños de las casas",
+   "source": "riera78",
+   "page": "p. 119",
+   "quote": "cuya clase y calidad ha sido el objeto de la irritación da los amantes del govierno legítimo y benéfico de S. M. en muchos pueblos de esta Isla",
+   "speaker": "prosecutor",
+   "speaker_id": "promotor fiscal de Palma",
+   "modality": "alleged",
+   "date": "1824-08-04"
+  },
+  {
+   "subject": "causa-1824",
+   "predicate": "follows",
+   "source": "riera78",
+   "page": "p. 116",
+   "object": "felanitx-1824"
+  },
+  {
+   "subject": "gfuster",
+   "predicate": "testimony",
+   "value": "No quiere ser parte en la causa",
+   "source": "riera78",
+   "page": "p. 117",
+   "quote": "no quieren ser parte en la causa en modo alguno",
+   "speaker": "self",
+   "modality": "alleged",
+   "date": "1824-05-13"
+  },
+  {
+   "subject": "amiro",
+   "predicate": "testimony",
+   "value": "No quiere ser parte en la causa",
+   "source": "riera78",
+   "page": "p. 117",
+   "quote": "no quieren ser parte en la causa en modo alguno",
+   "speaker": "self",
+   "modality": "alleged",
+   "date": "1824-05-13"
+  },
+  {
+   "subject": "mauli",
+   "predicate": "takes_part_in",
+   "object": "auli-1827",
+   "value": "accused",
+   "source": "riera78",
+   "page": "pp. 120-121",
+   "date": "1827",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "insult_threat",
+     "our_words": "palabras contra el gobierno"
+    }
+   ]
+  },
+  {
+   "subject": "bburdils",
+   "predicate": "takes_part_in",
+   "object": "auli-1827",
+   "value": "complainant",
+   "source": "riera78",
+   "page": "pp. 120-121",
+   "date": "1827"
+  },
+  {
+   "subject": "mauli",
+   "predicate": "testimony",
+   "value": "Dijo que los que robaron a los chuetas acabarían mal, y aludía a Burdils",
+   "source": "riera78",
+   "page": "p. 121",
+   "quote": "haver proferido que serian desgraciados aquellos que hurtaron a los Chulletas",
+   "speaker": "self",
+   "modality": "alleged",
+   "date": "1827"
+  },
+  {
+   "subject": "auli-1827",
+   "predicate": "follows",
+   "source": "riera78",
+   "page": "p. 120",
+   "object": "felanitx-1824"
+  }
+ ],
+ "primary_sources": [
+  {
+   "event": "palma-1809",
+   "source": "riera78",
+   "reference": "M. de los Santos Oliver, Mallorca durante la primera revolución (1901), pp. 608-611; J. Tarongí, Algo sobre el estado religioso y social de la isla de Mallorca (1877), pp. 255-256; J. Llabrés Bernal, Noticias y relaciones históricas de Mallorca. Siglo XIX, I, pp. 215-217; Anales Judaicos de Mallorca (1974), pp. 154-156",
+   "stated_by": "scholar",
+   "page": "p. 111"
+  },
+  {
+   "event": "llucmajor",
+   "source": "riera78",
+   "reference": "Carta de Pedro Antonio Mataró [la lectura del apellido es dudosa] al conde de Ayamans, Llucmajor, día 4, 1809. Archivo particular del autor",
+   "stated_by": "scholar",
+   "page": "pp. 111-112"
+  },
+  {
+   "event": "quema-1820",
+   "source": "riera78",
+   "reference": "Arxiu Marquès de la Torre, secció Truyols, llig. 881, pleg. 4/27: carta de Lluís Ignaci Colom a Ferran Truyols Villalonga, Palma, 17 de marzo de 1820",
+   "stated_by": "scholar",
+   "page": "pp. 114-115"
+  },
+  {
+   "event": "batallon",
+   "source": "riera78",
+   "reference": "Anales Judaicos de Mallorca, p. 194",
+   "stated_by": "scholar",
+   "page": "p. 114"
+  },
+  {
+   "event": "circular",
+   "source": "riera78",
+   "reference": "Circular del Gobierno Superior Político de Baleares, 12 de noviembre de 1821. Archivo particular del autor",
+   "stated_by": "scholar",
+   "page": "p. 114"
+  },
+  {
+   "event": "valls-1821",
+   "source": "riera06",
+   "reference": "Arxiu Municipal de Felanitx, A.237",
+   "stated_by": "scholar",
+   "page": "pp. 279-281"
+  },
+  {
+   "event": "muerte-maura",
+   "source": "riera06",
+   "reference": "Arxiu Municipal de Felanitx, A.237; Arxiu Parroquial de Felanitx, Llibre de difunts, núm. 19, f. 31",
+   "stated_by": "scholar",
+   "page": "pp. 278 y 282"
+  },
+  {
+   "event": "maimo-e",
+   "source": "riera06",
+   "reference": "Arxiu Municipal de Felanitx, A.237, Providencias de Conciliación: D. Antonio Martorell contra D. Cristóbal Maymó, presbítero, 8 de enero de 1822",
+   "stated_by": "scholar",
+   "page": "p. 278"
+  },
+  {
+   "event": "sentencia-1822",
+   "source": "riera06",
+   "reference": "Arxiu Municipal de Felanitx, A.237",
+   "stated_by": "scholar",
+   "page": "p. 284"
+  },
+  {
+   "event": "carro",
+   "source": "riera06",
+   "reference": "Arxiu Municipal de Felanitx, A.237",
+   "stated_by": "scholar",
+   "page": "pp. 284-285"
+  },
+  {
+   "event": "palma-1823",
+   "source": "riera78",
+   "reference": "J. Tarongí, op. cit., pp. 257-258; J. Llabrés Bernal, op. cit., II, pp. 160-161; Anales Judaicos de Mallorca, pp. 163-164",
+   "stated_by": "scholar",
+   "page": "p. 115"
+  },
+  {
+   "event": "sineu",
+   "source": "riera78",
+   "reference": "Gaspar Munar Oliver, Historia de Lloret de Vista Alegre i del seu convent (1975), p. 120",
+   "stated_by": "scholar",
+   "page": "pp. 115 y 120"
+  },
+  {
+   "event": "gaspar-1",
+   "source": "riera78",
+   "reference": "Arxiu Municipal de Felanitx, «Sumaria criminal sobre robo y rompimiento de puertas executado en las casas de Gaspar Fuster y de Antonio Fuster alias Camia», 1824",
+   "stated_by": "scholar",
+   "page": "p. 117"
+  },
+  {
+   "event": "felanitx-1824",
+   "source": "riera78",
+   "reference": "Arxiu Municipal de Felanitx, «Sumaria criminal sobre robo y rompimiento de puertas executado en las casas de Gaspar Fuster y de Antonio Fuster alias Camia», 1824",
+   "stated_by": "scholar",
+   "page": "pp. 115-120"
+  },
+  {
+   "event": "causa-1824",
+   "source": "riera78",
+   "reference": "Arxiu Municipal de Felanitx, «Sumaria criminal sobre robo y rompimiento de puertas executado en las casas de Gaspar Fuster y de Antonio Fuster alias Camia», 1824",
+   "stated_by": "scholar",
+   "page": "pp. 116-120"
+  },
+  {
+   "event": "auli-1827",
+   "source": "riera78",
+   "reference": "Arxiu Municipal de Felanitx, expediente contra Miquel Aulí, 1827",
+   "stated_by": "scholar",
+   "page": "pp. 120-121"
+  },
+  {
+   "event": "E-7354323ef99a",
+   "source": "riera78",
+   "reference": "AHN, Inquisición, leg. 1723, núm. 25",
+   "page": "p. 112",
+   "stated_by": "scholar",
+   "note": "Es la signatura que da Riera para la causa de 1817. La base la ha leído en AHN, Inquisición, 3723, Exp.102. Puede ser una errata o una signatura antigua."
+  }
+ ],
+ "not_same": [
+  {
+   "ids": [
+    "cristofol",
+    "cristofol-p"
+   ],
+   "reason": "Uno es el abuelo y otro el nieto, según las pp. 116 y 117"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Alborotos contra los chuetas en Porreres y Felanitx en el siglo XIX, con uno en Felanitx en 1841",
+   "place": "Mallorca",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "seen_in": "Nota 1 de Riera, BSAL 62 (2006), p. 277",
+   "cited_work": "Francesc Riera Montserrat, «Avalots antixuetes a Porreres i a Felanitx en el segle XIX», BSAL 56 (2000), pp. 383-396",
+   "note": "No lo hemos leído. El número del tomo se lee mal en el texto automático."
+  }
+ ]
+}

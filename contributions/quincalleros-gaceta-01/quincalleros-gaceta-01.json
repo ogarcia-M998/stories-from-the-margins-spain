@@ -1,0 +1,2123 @@
+{
+ "schema": 3,
+ "batch": "quincalleros-gaceta-01",
+ "study": "quinquis",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "quincalleros-gaceta-01/report.md"
+ ],
+ "sources": {
+  "g1890-151": {
+   "shelfmark": "Gaceta de Madrid, 1890/151",
+   "type": "gazette",
+   "date": "1890-05-31",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1890/151/A00589-00592.pdf",
+   "method": "image"
+  },
+  "g1891-165": {
+   "shelfmark": "Gaceta de Madrid, 1891/165",
+   "type": "gazette",
+   "date": "1891-06-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1891/165/A00899-00903.pdf",
+   "method": "image"
+  },
+  "g1891-204": {
+   "shelfmark": "Gaceta de Madrid, 1891/204",
+   "type": "gazette",
+   "date": "1891-07-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1891/204/A00285-00289.pdf",
+   "method": "image"
+  },
+  "g1893-094": {
+   "shelfmark": "Gaceta de Madrid, 1893/094",
+   "type": "gazette",
+   "date": "1893-04-04",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1893/094/A00032-00035.pdf",
+   "method": "image"
+  },
+  "g1893-255": {
+   "shelfmark": "Gaceta de Madrid, 1893/255",
+   "type": "gazette",
+   "date": "1893-09-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1893/255/A00991-00993.pdf",
+   "method": "image"
+  },
+  "g1895-283": {
+   "shelfmark": "Gaceta de Madrid, 1895/283",
+   "type": "gazette",
+   "date": "1895-10-10",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1895/283/A00118-00122.pdf",
+   "method": "image"
+  },
+  "g1895-345": {
+   "shelfmark": "Gaceta de Madrid, 1895/345",
+   "type": "gazette",
+   "date": "1895-12-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1895/345/A00804-00807.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "lavin": {
+   "name": "Vidal Lavín Barquín",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Quincallero ambulante de veinte años, natural de Miera. En mayo de 1890 lo buscaba por primera deserción el fiscal militar de la zona de Miranda de Ebro.",
+   "spellings": [
+    "Vidal Lavin Barquín",
+    "Vidal Lavin Barquin"
+   ],
+   "life_story_es": "Nació en Miera, hijo de Joaquín y de Carmen. A los veinte años era soltero y vendía quincalla de un sitio a otro. Lo alistaron como recluta en la caja de Miranda de Ebro. El 9 de mayo de 1890 el capitán Daniel Merino, fiscal de la causa, lo llamó por primera deserción y le dio treinta días para presentarse. El papel no dice si llegó a incorporarse, por qué faltó ni si lo encontraron."
+  },
+  "lavin-padre": {
+   "name": "Joaquín",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Padre de Vidal Lavín Barquín."
+  },
+  "lavin-madre": {
+   "name": "Carmen",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Madre de Vidal Lavín Barquín."
+  },
+  "lopezleal": {
+   "name": "Pedro López Leal",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Quincallero ambulante procesado en Cabra. En junio de 1891 lo buscaban para comunicarle una resolución de la Audiencia de Montilla. El papel no dice por qué delito.",
+   "life_story_es": "Era quincallero ambulante. El juzgado de Cabra lo procesó, no se dice por qué, y la Audiencia de Montilla dictó una resolución en su causa. El 2 de junio de 1891 el juez Federico Baudín no sabía dónde estaba ni conocía más datos suyos, y le dio diez días para presentarse. No se sabe qué decía la resolución."
+  },
+  "dubal": {
+   "name": "Nicasio Dubal Rodríguez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Quincallero ambulante de diecisiete años. En julio de 1891 lo buscaba el juzgado de Belchite por el hurto de un cordón de guitarra.",
+   "life_story_es": "Tenía diecisiete años, era soltero y vendía quincalla de un sitio a otro. Se decía que vivía en Zaragoza, en la calle de Perena, 10, o en Villamayor, en casa de Magdelena Lagorba, o en Villafranca de Ebro, en casa de Leonor Capapey, y que iba a menudo a Codo. En julio de 1891 el juzgado de Belchite le seguía causa por el hurto de un cordón de guitarra de Ramón Ramos. Lo habían buscado en esos sitios sin resultado. El 14 de julio el juez mandó prenderlo."
+  },
+  "lagorba": {
+   "name": "Magdelena Lagorba",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Tenía casa en Villamayor, donde se decía que vivía Nicasio Dubal."
+  },
+  "capapey": {
+   "name": "Leonor Capapey",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Tenía casa en Villafranca de Ebro, donde se decía que vivía Nicasio Dubal."
+  },
+  "ramos": {
+   "name": "Ramón Ramos",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Dueño del cordón de guitarra por cuyo hurto se buscaba a Nicasio Dubal en 1891."
+  },
+  "franlopez": {
+   "name": "Francisco López Rodríguez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Quincallero ambulante de cuarenta y cuatro años, casado. En marzo de 1893 el juez de Palencia lo llamó a declarar en la causa por el robo en casa de Jaime Jordán.",
+   "life_story_es": "Tenía cuarenta y cuatro años, estaba casado y era quincallero ambulante. El 22 de marzo de 1893 el juez de Palencia, que no sabía dónde estaba, lo llamó a declarar en la causa que buscaba a los autores del robo hecho el 2 de septiembre anterior en casa de Jaime Jordán. El papel lo cita para declarar y no lo acusa."
+  },
+  "jordan": {
+   "name": "Jaime Jordán",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Vecino de Palencia o con casa allí, robada el 2 de septiembre de 1892."
+  },
+  "chata": {
+   "name": "María Hernández",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Joven de unos dieciocho años, apodada la Chata. En marzo de 1893 la buscaba el juez de Santoña por la estafa al párroco de Saldes. El juez dice que su traje era «algo agitanado».",
+   "aliases": [
+    "La Chata",
+    "Francisca Bernal Gutiérrez",
+    "Encarnación Fernández García"
+   ],
+   "life_story_es": "La conocían por tres nombres, María Hernández, Francisca Bernal Gutiérrez y Encarnación Fernández García, y por el apodo de la Chata. Tenía unos dieciocho años. Vino de Valladolid a Santoña acompañando a Antonio Bautista Tripiana, un preso trasladado de un penal al otro. Hacia el 25 de abril de 1892 desapareció de Santoña. Según el juez, se llevó 3.500 pesetas sacadas con el timo del entierro al párroco de Saldes, Miguel Deop. El 22 de marzo de 1893 la procesaron, mandaron prenderla y la buscaban. El juez escribe que vestía como una modista, pero con traje algo agitanado. No dice que fuera gitana.",
+   "not_to_confuse_with": "No es la Chata, quinquillera de Andalucía buscada en Lerma en 1886: solo coincide el apodo."
+  },
+  "tripiana": {
+   "name": "Antonio Bautista Tripiana",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Preso trasladado del penal de Valladolid al de Santoña antes del 25 de abril de 1892."
+  },
+  "deop": {
+   "name": "Miguel Deop",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Párroco de Saldes, estafado con el timo del entierro."
+  },
+  "mediavilla": {
+   "name": "Tomás Mediavilla Enrique",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Cedacero y quincallero de cincuenta años, natural de Mérida. Condenado por robo de caballerías, se fugó de la cárcel de Carrascosa del Campo en julio de 1893.",
+   "life_story_es": "Nació en Mérida. A los cincuenta años estaba casado y hacía o vendía cedazos y quincalla. Usaba gafas, le faltaban dos dientes y tenía un dedo encorvado. Lo condenaron por robo de caballerías, junto a Antonio de la Cruz Expósito, a siete años y veinticuatro días de prisión. Los llevaban al correccional de Huete cuando se fugaron de la cárcel de Carrascosa del Campo, la noche del 12 al 13 de julio de 1893. El juez creía que irían acompañados de una anciana, una mujer de unos treinta y ocho años, una joven de dieciséis y tres niños. El 4 de agosto seguían buscándolos."
+  },
+  "cruz": {
+   "name": "Antonio de la Cruz Expósito",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Cedacero y quincallero de veintisiete años, natural de Albacete. Condenado por robo de caballerías, se fugó con Tomás Mediavilla de la cárcel de Carrascosa del Campo en julio de 1893.",
+   "life_story_es": "Nació en Albacete. A los veintisiete años era soltero y hacía o vendía cedazos y quincalla. Era alto, descolorido y con marcas de viruela. Lo condenaron por robo de caballerías a siete años y veinticuatro días de prisión, junto a Tomás Mediavilla. Camino del correccional de Huete se fugaron los dos de la cárcel de Carrascosa del Campo, la noche del 12 al 13 de julio de 1893. El 4 de agosto seguían buscándolos. El juez suponía que viajaban con dos mujeres, una joven y tres niños.",
+   "not_to_confuse_with": "No es Andrés de la Cruz Expósito, natural de Baeza, buscado en 1875."
+  },
+  "anciana": {
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "El juez de Huete creía probable que acompañara a los dos fugados de Carrascosa del Campo en 1893. El papel no dice qué parentesco tenía con ellos.",
+   "descriptor": "[anciana que iría con Mediavilla y De la Cruz]"
+  },
+  "mujer38": {
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "El juez de Huete creía probable que acompañara a los dos fugados de Carrascosa del Campo en 1893. El papel no dice qué parentesco tenía con ellos.",
+   "descriptor": "[mujer de unos treinta y ocho años que iría con Mediavilla y De la Cruz]"
+  },
+  "joven16": {
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "El juez de Huete creía probable que acompañara a los dos fugados de Carrascosa del Campo en 1893. El papel no dice qué parentesco tenía con ellos.",
+   "descriptor": "[joven de dieciséis años que iría con Mediavilla y De la Cruz]"
+  },
+  "nino12": {
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "El juez de Huete creía probable que acompañara a los dos fugados de Carrascosa del Campo en 1893. El papel no dice qué parentesco tenía con ellos.",
+   "descriptor": "[niño cojo de doce años que iría con Mediavilla y De la Cruz]"
+  },
+  "nino7": {
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "El juez de Huete creía probable que acompañara a los dos fugados de Carrascosa del Campo en 1893. El papel no dice qué parentesco tenía con ellos.",
+   "descriptor": "[niño de siete años que iría con Mediavilla y De la Cruz]"
+  },
+  "nino5": {
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "El juez de Huete creía probable que acompañara a los dos fugados de Carrascosa del Campo en 1893. El papel no dice qué parentesco tenía con ellos.",
+   "descriptor": "[niño de cinco años que iría con Mediavilla y De la Cruz]"
+  },
+  "garcia": {
+   "name": "Antonio García",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Quincallero de Zamora, de cuarenta años, casado. En 1895 el juez de Peñaranda lo llamó primero a declarar y después lo procesó por el hurto de una caballería y un disparo.",
+   "life_story_es": "Vivía en Zamora, era quincallero, estaba casado y tenía cuarenta años. Al anochecer del 26 de julio de 1895 pasó por Poveda de las Cintas en un macho pequeño, con Bernardo Castaño, vecino de Valladolid, y con un jornalero de Fuentesaúco llamado Francisco. El 4 de octubre el juez de Peñaranda de Bracamonte lo llamó a declarar en la causa contra Castaño por el hurto de una caballería y un disparo. El 5 de diciembre ya lo daba por procesado y mandaba prenderlo. No sabemos cómo acabó."
+  },
+  "francisco": {
+   "name": "Francisco",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Jornalero de treinta años, natural de Fuentesaúco, que llevaba ganado lanar a Medina. En 1895 lo procesaron en Peñaranda con Antonio García. El juez no sabía su apellido."
+  },
+  "castano": {
+   "name": "Bernardo Castaño Suárez",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Vecino de Valladolid, procesado en Peñaranda en 1895 por el hurto de una caballería y un disparo."
+  },
+  "iglesias": {
+   "name": "Maximino Iglesias",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Quincallero ambulante, natural de Palencia. En noviembre de 1895 el juez de Torrelavega lo llamó a declarar sobre un disparo que se atribuía a Saturnino Aragón.",
+   "life_story_es": "Lo conocían por Maximino Iglesias. Era natural de Palencia y quincallero ambulante. El 29 de noviembre de 1895 el juez de Torrelavega no sabía dónde estaba y lo llamó a declarar en la causa por un disparo atribuido a Saturnino Aragón. El papel no lo acusa de nada."
+  },
+  "aragon": {
+   "name": "Saturnino Aragón",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Se le atribuía un disparo en la causa que seguía el juez de Torrelavega en 1895."
+  }
+ },
+ "events": {
+  "e-lavin": {
+   "title_es": "Un fiscal militar llama a Vidal Lavín, quincallero ambulante, por deserción",
+   "type": "PROSECUTION",
+   "subtype": "requisitoria",
+   "date": "1890-05-09",
+   "place": "Miranda de Ebro (Burgos)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Causa por primera deserción que sigue el capitán Daniel Merino Martínez por orden del coronel de la zona de reclutamiento de Miranda de Ebro, núm. 59. Le da treinta días para comparecer y pide que, si lo encuentran, lo manden preso.",
+   "source": "g1890-151",
+   "page": "p. 590",
+   "offences": [
+    "desertion"
+   ],
+   "groups": [
+    "OCC.QUINCALLERO"
+   ]
+  },
+  "e-lopezleal": {
+   "title_es": "El juez de Cabra llama a Pedro López Leal, quincallero ambulante",
+   "type": "PROSECUTION",
+   "subtype": "requisitoria",
+   "date": "1891-06-02",
+   "place": "Cabra (Córdoba)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Le da diez días para que acuda a oír una resolución de la Audiencia de Montilla sobre su causa, y manda buscarlo y detenerlo. No dice de qué se le acusa ni qué resolvió la Audiencia.",
+   "source": "g1891-165",
+   "page": "p. 901",
+   "offences": [
+    "not_stated"
+   ],
+   "groups": [
+    "OCC.QUINCALLERO"
+   ]
+  },
+  "e-dubal": {
+   "title_es": "El juez de Belchite manda prender a Nicasio Dubal por el hurto de un cordón de guitarra",
+   "type": "PROSECUTION",
+   "subtype": "requisitoria",
+   "date": "1891-07-14",
+   "place": "Belchite (Zaragoza)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Pide su busca y captura y le da diez días para declarar. Dice que los exhortos enviados a los lugares donde se decía que vivía no dieron resultado.",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "offences": [
+    "theft"
+   ],
+   "groups": [
+    "OCC.QUINCALLERO"
+   ]
+  },
+  "robo-palencia": {
+   "title_es": "Robo en casa de Jaime Jordán, en Palencia",
+   "type": "VIOLENCE",
+   "date": "1892-09-02",
+   "place": "Palencia",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "background",
+   "description_es": "En marzo de 1893 aún se averiguaba quién lo había hecho.",
+   "source": "g1893-094",
+   "page": "p. 34",
+   "offences": [
+    "robbery"
+   ],
+   "speaker": "judge"
+  },
+  "e-franlopez": {
+   "title_es": "El juez de Palencia llama a declarar a Francisco López, quincallero ambulante",
+   "type": "PROSECUTION",
+   "subtype": "requisitoria",
+   "date": "1893-03-22",
+   "place": "Palencia",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Es un edicto, no una orden de captura: le da diez días para declarar en la causa por el robo en casa de Jaime Jordán. No lo acusa.",
+   "source": "g1893-094",
+   "page": "p. 34",
+   "offences": [
+    "robbery"
+   ],
+   "groups": [
+    "OCC.QUINCALLERO"
+   ]
+  },
+  "estafa-deop": {
+   "title_es": "Estafa al párroco de Saldes por el procedimiento del entierro",
+   "type": "VIOLENCE",
+   "date": "..1892-04-25",
+   "place_role": "unknown",
+   "reality": "alleged",
+   "level": "background",
+   "description_es": "Según el juez de Santoña, dejó 3.500 pesetas, que una mujer se llevó de Santoña hacia el 25 de abril de 1892. El papel no dice cuándo ni dónde se hizo.",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "offences": [
+    "fraud_forgery"
+   ],
+   "date_kind": "within",
+   "speaker": "judge"
+  },
+  "e-chata": {
+   "title_es": "El juez de Santoña manda prender a María Hernández, la Chata, por estafa",
+   "type": "PROSECUTION",
+   "subtype": "requisitoria",
+   "date": "1893-03-22",
+   "place": "Santoña (Cantabria)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La procesa, dicta prisión provisional y le da diez días para presentarse. La causa es por la estafa al párroco de Saldes.",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "offences": [
+    "fraud_forgery"
+   ]
+  },
+  "fuga-carrascosa": {
+   "title_es": "Dos cedaceros y quincalleros se fugan de la cárcel de Carrascosa del Campo",
+   "type": "OWN_ACTION",
+   "date": "1893-07-12..1893-07-13",
+   "place": "Carrascosa del Campo (Cuenca)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Tomás Mediavilla y Antonio de la Cruz iban de paso hacia el correccional de Huete para cumplir condena. Se fugaron la noche del 12 al 13 de julio.",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "offences": [
+    "escape"
+   ],
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "date_kind": "within"
+  },
+  "e-mediavilla": {
+   "title_es": "El juez de Huete manda buscar a dos quincalleros fugados",
+   "type": "PROSECUTION",
+   "subtype": "requisitoria",
+   "date": "1893-08-04",
+   "place": "Huete (Cuenca)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Da sus señas y diez días para comparecer. Pide que los prendan y los manden a su juzgado.",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "offences": [
+    "escape",
+    "robbery"
+   ],
+   "groups": [
+    "OCC.QUINCALLERO"
+   ]
+  },
+  "e-garcia1": {
+   "title_es": "El juez de Peñaranda llama a declarar a un quincallero de Zamora y a un jornalero",
+   "type": "PROSECUTION",
+   "subtype": "requisitoria",
+   "date": "1895-10-04",
+   "place": "Peñaranda de Bracamonte (Salamanca)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Los cita en la causa contra Bernardo Castaño por el hurto de una caballería y un disparo. En este edicto aún no los acusa.",
+   "source": "g1895-283",
+   "page": "p. 121",
+   "offences": [
+    "theft",
+    "weapons_gambling"
+   ],
+   "groups": [
+    "OCC.QUINCALLERO"
+   ]
+  },
+  "paso-poveda": {
+   "title_es": "Tres hombres pasan por Poveda de las Cintas al anochecer",
+   "type": "EVERYDAY",
+   "date": "1895-07-26",
+   "place": "Poveda de las Cintas (Salamanca)",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "description_es": "Antonio García, Francisco y Bernardo Castaño. García iba en un macho pequeño.",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "speaker": "judge"
+  },
+  "e-garcia2": {
+   "title_es": "El juez de Peñaranda manda prender a Antonio García y a Francisco",
+   "type": "PROSECUTION",
+   "subtype": "requisitoria",
+   "date": "1895-12-05",
+   "place": "Peñaranda de Bracamonte (Salamanca)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Dos meses después de llamarlos como testigos, los da por procesados en la misma causa y decreta su prisión.",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "offences": [
+    "theft",
+    "weapons_gambling"
+   ],
+   "groups": [
+    "OCC.QUINCALLERO"
+   ]
+  },
+  "e-iglesias": {
+   "title_es": "El juez de Torrelavega llama a declarar a Maximino Iglesias, quincallero ambulante",
+   "type": "PROSECUTION",
+   "subtype": "requisitoria",
+   "date": "1895-11-29",
+   "place": "Torrelavega (Cantabria)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Es un edicto para que declare en la causa por un disparo atribuido a Saturnino Aragón. No lo acusa.",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "offences": [
+    "weapons_gambling"
+   ],
+   "groups": [
+    "OCC.QUINCALLERO"
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "lavin",
+   "predicate": "takes_part_in",
+   "value": "accused",
+   "object": "e-lavin",
+   "source": "g1890-151",
+   "page": "p. 590",
+   "quote": "se le sigue por el delito de primera deserción",
+   "date": "1890-05-09",
+   "decided_by": "Daniel Merino Martínez, capitán y fiscal de la causa",
+   "offences": [
+    {
+     "code": "desertion",
+     "words": "primera deserción"
+    }
+   ],
+   "modality": "charged"
+  },
+  {
+   "subject": "lavin",
+   "predicate": "group",
+   "value": "OCC.QUINCALLERO",
+   "source": "g1890-151",
+   "page": "p. 590",
+   "term": "quincallero ambulante",
+   "date": "1890-05-09",
+   "speaker": "prosecutor",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "lavin",
+   "predicate": "group",
+   "value": "MOV.ITINERANT",
+   "source": "g1890-151",
+   "page": "p. 590",
+   "term": "quincallero ambulante",
+   "date": "1890-05-09",
+   "speaker": "prosecutor",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "lavin",
+   "predicate": "occupation",
+   "value": "quincallero ambulante",
+   "source": "g1890-151",
+   "page": "p. 590",
+   "term": "quincallero ambulante",
+   "date": "1890-05-09"
+  },
+  {
+   "subject": "lavin",
+   "predicate": "native_of",
+   "value": "Miera (Cantabria)",
+   "source": "g1890-151",
+   "page": "p. 590",
+   "quote": "natural de Miera"
+  },
+  {
+   "subject": "lavin",
+   "predicate": "age",
+   "value": "20",
+   "source": "g1890-151",
+   "page": "p. 590",
+   "quote": "de veinte años de edad",
+   "date": "1890-05-09"
+  },
+  {
+   "subject": "lavin",
+   "predicate": "marital_status",
+   "value": "soltero",
+   "source": "g1890-151",
+   "page": "p. 590",
+   "quote": "soltero",
+   "date": "1890-05-09"
+  },
+  {
+   "subject": "lavin-padre",
+   "predicate": "father_of",
+   "object": "lavin",
+   "source": "g1890-151",
+   "page": "p. 590",
+   "quote": "hijo de Joaquín y de Carmen",
+   "basis": "written"
+  },
+  {
+   "subject": "lavin-madre",
+   "predicate": "mother_of",
+   "object": "lavin",
+   "source": "g1890-151",
+   "page": "p. 590",
+   "quote": "hijo de Joaquín y de Carmen",
+   "basis": "written"
+  },
+  {
+   "subject": "lavin",
+   "predicate": "appearance",
+   "value": "un metro 600 milímetros, pelo anegrado, ojos garzos, barba naciente, color bueno, frente espaciosa, aire marcial",
+   "source": "g1890-151",
+   "page": "p. 590",
+   "quote": "estatura un metro 600 milímetros, pelo anegrado, cejas al pelo, ojos garzos, nariz regular, barba naciente, boca regular, color bueno, frente espaciosa, aire marcial, producción buena",
+   "date": "1890-05-09"
+  },
+  {
+   "subject": "lopezleal",
+   "predicate": "takes_part_in",
+   "value": "accused",
+   "object": "e-lopezleal",
+   "source": "g1891-165",
+   "page": "p. 901",
+   "quote": "donde ha sido procesado",
+   "date": "1891-06-02",
+   "decided_by": "Federico Baudín y Capelo, juez de instrucción de Cabra",
+   "offences": [
+    {
+     "code": "not_stated"
+    }
+   ],
+   "modality": "charged"
+  },
+  {
+   "subject": "lopezleal",
+   "predicate": "group",
+   "value": "OCC.QUINCALLERO",
+   "source": "g1891-165",
+   "page": "p. 901",
+   "term": "quincallero ambulante",
+   "date": "1891-06-02",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "lopezleal",
+   "predicate": "group",
+   "value": "MOV.ITINERANT",
+   "source": "g1891-165",
+   "page": "p. 901",
+   "term": "quincallero ambulante",
+   "date": "1891-06-02",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "lopezleal",
+   "predicate": "occupation",
+   "value": "quincallero ambulante",
+   "source": "g1891-165",
+   "page": "p. 901",
+   "term": "quincallero ambulante",
+   "date": "1891-06-02"
+  },
+  {
+   "subject": "dubal",
+   "predicate": "takes_part_in",
+   "value": "accused",
+   "object": "e-dubal",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "quote": "sobre hurto de un cordón para guitarra, de Ramón Ramos",
+   "date": "1891-07-14",
+   "decided_by": "Enrique Naval Garcés, juez municipal de Belchite",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto de un cordón para guitarra"
+    }
+   ],
+   "modality": "charged"
+  },
+  {
+   "subject": "ramos",
+   "predicate": "takes_part_in",
+   "value": "victim",
+   "object": "e-dubal",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "date": "1891-07-14",
+   "harms": [
+    {
+     "code": "dispossession",
+     "words": "hurto de un cordón para guitarra"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "ramos",
+   "predicate": "vecino_of",
+   "value": "Azuara (Zaragoza)",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "quote": "Ramón Ramos, vecino de Aznara",
+   "place_words": "Aznara",
+   "place_confidence": 92
+  },
+  {
+   "subject": "dubal",
+   "predicate": "group",
+   "value": "OCC.QUINCALLERO",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "term": "quincallero ambulante",
+   "date": "1891-07-14",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "dubal",
+   "predicate": "group",
+   "value": "MOV.ITINERANT",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "term": "quincallero ambulante",
+   "date": "1891-07-14",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "dubal",
+   "predicate": "occupation",
+   "value": "quincallero ambulante",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "term": "quincallero ambulante",
+   "date": "1891-07-14"
+  },
+  {
+   "subject": "dubal",
+   "predicate": "age",
+   "value": "17",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "quote": "de diez y siete años de edad",
+   "date": "1891-07-14"
+  },
+  {
+   "subject": "dubal",
+   "predicate": "marital_status",
+   "value": "soltero",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "quote": "soltero",
+   "date": "1891-07-14"
+  },
+  {
+   "subject": "dubal",
+   "predicate": "resides_in",
+   "value": "Zaragoza",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "quote": "se decía habitaba en Zaragoza, calle de Perena, núm. 10",
+   "date": "1891-07-14",
+   "modality": "alleged",
+   "speaker": "rumour"
+  },
+  {
+   "subject": "dubal",
+   "predicate": "resides_in",
+   "value": "Villamayor de Gállego (Zaragoza)",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "quote": "ó en Villamayor, casa de Magdelena Lagorba",
+   "date": "1891-07-14",
+   "modality": "alleged",
+   "speaker": "rumour",
+   "place_words": "Villamayor",
+   "place_confidence": 88
+  },
+  {
+   "subject": "dubal",
+   "predicate": "resides_in",
+   "value": "Villafranca de Ebro (Zaragoza)",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "quote": "ó en Villafranca de Ebro, casa de Leonor Capapey",
+   "date": "1891-07-14",
+   "modality": "alleged",
+   "speaker": "rumour"
+  },
+  {
+   "subject": "dubal",
+   "predicate": "was_in",
+   "value": "Codo (Zaragoza)",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "quote": "frecuentando el pueblo de Codo",
+   "date": "1891-07-14",
+   "presence": "present",
+   "modality": "alleged",
+   "speaker": "rumour"
+  },
+  {
+   "subject": "lagorba",
+   "predicate": "resides_in",
+   "value": "Villamayor de Gállego (Zaragoza)",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "quote": "ó en Villamayor, casa de Magdelena Lagorba",
+   "place_words": "Villamayor",
+   "place_confidence": 88
+  },
+  {
+   "subject": "capapey",
+   "predicate": "resides_in",
+   "value": "Villafranca de Ebro (Zaragoza)",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "quote": "ó en Villafranca de Ebro, casa de Leonor Capapey"
+  },
+  {
+   "subject": "dubal",
+   "predicate": "appearance",
+   "value": "alto, delgado, moreno, ojos negros, pelo negro largo, barba lampiña",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "quote": "es de estatura alta, delgado, color moreno, ojos negros, pelo ídem largo, barba lampiña",
+   "date": "1891-07-14"
+  },
+  {
+   "subject": "dubal",
+   "predicate": "dress",
+   "value": "pantalón de castor negro con rayas, chaleco de pana rayada, chaqueta de pana oscura, alpargatas a lo miñón y pañuelo de indias a cuadros encarnados en la cabeza",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "quote": "vestía pantalón de castor negro con rayas menudas, chaleco de pana rayada con botones de color, chaqueta de pana oscura de verano, alpargatas pasadas á lo miñón, y pañuelo de indias á cuadros encarnados á la cabeza",
+   "date": "1891-07-14"
+  },
+  {
+   "subject": "franlopez",
+   "predicate": "takes_part_in",
+   "value": "witness",
+   "object": "e-franlopez",
+   "source": "g1893-094",
+   "page": "p. 34",
+   "quote": "comparezca en este Juzgado á prestar declaración",
+   "date": "1893-03-22",
+   "decided_by": "Mariano García Bajo, juez de instrucción de Palencia"
+  },
+  {
+   "subject": "jordan",
+   "predicate": "takes_part_in",
+   "value": "victim",
+   "object": "robo-palencia",
+   "source": "g1893-094",
+   "page": "p. 34",
+   "quote": "robo verificado el día 2 de Septiembre último en la casa de D. Jaime Jordán",
+   "date": "1892-09-02",
+   "harms": [
+    {
+     "code": "dispossession",
+     "words": "robo"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "e-franlopez",
+   "predicate": "follows",
+   "object": "robo-palencia",
+   "source": "g1893-094",
+   "page": "p. 34"
+  },
+  {
+   "subject": "franlopez",
+   "predicate": "group",
+   "value": "OCC.QUINCALLERO",
+   "source": "g1893-094",
+   "page": "p. 34",
+   "term": "quincallero ambulante",
+   "date": "1893-03-22",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "franlopez",
+   "predicate": "group",
+   "value": "MOV.ITINERANT",
+   "source": "g1893-094",
+   "page": "p. 34",
+   "term": "quincallero ambulante",
+   "date": "1893-03-22",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "franlopez",
+   "predicate": "occupation",
+   "value": "quincallero ambulante",
+   "source": "g1893-094",
+   "page": "p. 34",
+   "term": "quincallero ambulante",
+   "date": "1893-03-22"
+  },
+  {
+   "subject": "franlopez",
+   "predicate": "age",
+   "value": "44",
+   "source": "g1893-094",
+   "page": "p. 34",
+   "quote": "de cuarenta y cuatro años de edad",
+   "date": "1893-03-22"
+  },
+  {
+   "subject": "franlopez",
+   "predicate": "marital_status",
+   "value": "casado",
+   "source": "g1893-094",
+   "page": "p. 34",
+   "quote": "casado",
+   "date": "1893-03-22"
+  },
+  {
+   "subject": "chata",
+   "predicate": "takes_part_in",
+   "value": "accused",
+   "object": "e-chata",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "quote": "contra la que se han dictado autos de procesamiento y prisión provisional",
+   "date": "1893-03-22",
+   "decided_by": "Miguel López y Ruiz de la Peña, juez de instrucción de Santoña",
+   "offences": [
+    {
+     "code": "fraud_forgery",
+     "words": "estafa por el procedimiento de entierro"
+    }
+   ],
+   "modality": "charged"
+  },
+  {
+   "subject": "tripiana",
+   "predicate": "takes_part_in",
+   "value": "mentioned",
+   "object": "e-chata",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "date": "1893-03-22"
+  },
+  {
+   "subject": "deop",
+   "predicate": "takes_part_in",
+   "value": "victim",
+   "object": "estafa-deop",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "quote": "delito de estafa á D. Miguel Deop, Párroco de Saldes, Barcelona",
+   "date": "..1892-04-25",
+   "harms": [
+    {
+     "code": "dispossession",
+     "words": "estafa"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "e-chata",
+   "predicate": "follows",
+   "object": "estafa-deop",
+   "source": "g1893-094",
+   "page": "p. 35"
+  },
+  {
+   "subject": "chata",
+   "predicate": "age",
+   "value": "18~",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "quote": "como de unos diez y ocho años de edad",
+   "date": "1893-03-22"
+  },
+  {
+   "subject": "chata",
+   "predicate": "dress",
+   "value": "viste como una modista, con traje «algo agitanado»",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "quote": "viste como una modista, pero con traje algo agitanado",
+   "date": "1893-03-22",
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "chata",
+   "predicate": "called",
+   "value": "de traje agitanado",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "term": "algo agitanado",
+   "date": "1893-03-22",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "affirms",
+   "note": "El juez lo dice del traje. No la llama gitana, y por eso no va como nombre de grupo."
+  },
+  {
+   "subject": "chata",
+   "predicate": "appearance",
+   "value": "morena, de ojos negros y boca grande",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "quote": "de color moreno, con ojos negros y boca grande",
+   "date": "1893-03-22"
+  },
+  {
+   "subject": "chata",
+   "predicate": "was_in",
+   "value": "Valladolid",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "quote": "la cual vino desde Valladolid acompañando al confinado Antonio Bautista Tripiana",
+   "presence": "left",
+   "journey": "valladolid-santona",
+   "sequence": 1,
+   "date": "..1892-04-25",
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "chata",
+   "predicate": "was_in",
+   "value": "Santoña (Cantabria)",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "quote": "dicha sujeta desapareció de esta población hacia el 25 de Abril de 1892",
+   "presence": "left",
+   "journey": "valladolid-santona",
+   "sequence": 2,
+   "date": "1892-04-25~",
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "chata",
+   "predicate": "property",
+   "value": "Se llevó 3.500 pesetas de la estafa, según el juez",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "quote": "llevándose consigo 3.500 pesetas procedentes de estafa",
+   "date": "1892-04-25~",
+   "speaker": "judge",
+   "modality": "alleged",
+   "money": [
+    {
+     "kind": "other",
+     "amount": "3500 peseta",
+     "direction": "in",
+     "words": "3.500 pesetas procedentes de estafa"
+    }
+   ]
+  },
+  {
+   "subject": "chata",
+   "predicate": "travels_with",
+   "object": "tripiana",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "quote": "vino desde Valladolid acompañando al confinado Antonio Bautista Tripiana",
+   "date": "..1892-04-25"
+  },
+  {
+   "subject": "tripiana",
+   "predicate": "was_in",
+   "value": "Valladolid",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "quote": "transferido desde el penal de dicha ciudad al de esta villa",
+   "presence": "left",
+   "journey": "penal",
+   "sequence": 1,
+   "date": "..1892-04-25"
+  },
+  {
+   "subject": "tripiana",
+   "predicate": "was_in",
+   "value": "Santoña (Cantabria)",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "quote": "transferido desde el penal de dicha ciudad al de esta villa",
+   "presence": "arrived",
+   "journey": "penal",
+   "sequence": 2,
+   "date": "..1892-04-25"
+  },
+  {
+   "subject": "tripiana",
+   "predicate": "group",
+   "value": "LEG.PRISONER",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "term": "confinado",
+   "date": "1893-03-22",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "deop",
+   "predicate": "resides_in",
+   "value": "Saldes (Barcelona)",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "quote": "Párroco de Saldes, Barcelona",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 85,
+   "arguments": [
+    "+ es el párroco del pueblo",
+    "- el papel no dice que viviera allí"
+   ]
+  },
+  {
+   "subject": "deop",
+   "predicate": "occupation",
+   "value": "párroco de Saldes",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "term": "Párroco de Saldes",
+   "date": "1893-03-22"
+  },
+  {
+   "subject": "mediavilla",
+   "predicate": "takes_part_in",
+   "value": "accused",
+   "object": "fuga-carrascosa",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "se fugaron de la cárcel de Carrascosa del Campo, en esta provincia de Cuenca, la noche del 12 al 13 de Julio último anterior",
+   "date": "1893-07-12..1893-07-13",
+   "date_kind": "within",
+   "presence": "present",
+   "modality": "recorded",
+   "offences": [
+    {
+     "code": "escape",
+     "words": "se fugaron de la cárcel"
+    }
+   ]
+  },
+  {
+   "subject": "mediavilla",
+   "predicate": "takes_part_in",
+   "value": "convicted",
+   "object": "e-mediavilla",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "para extinguir la pena de siete años y veinticuatro días de prisión correccional por el delito de robo de caballerías",
+   "date": "1893-08-04",
+   "outcomes": [
+    {
+     "code": "convicted"
+    },
+    {
+     "code": "escaped",
+     "words": "se fugaron de la cárcel"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "prison",
+     "amount": "7 year",
+     "state": "not_carried_out",
+     "words": "siete años y veinticuatro días de prisión correccional"
+    }
+   ],
+   "decided_by": "El papel no dice qué tribunal los condenó",
+   "presence": "not_there",
+   "modality": "recorded",
+   "offences": [
+    {
+     "code": "robbery",
+     "words": "robo de caballerías"
+    }
+   ]
+  },
+  {
+   "subject": "mediavilla",
+   "predicate": "group",
+   "value": "OCC.QUINCALLERO",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "term": "cedacero y quincallero",
+   "date": "1893-08-04",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "mediavilla",
+   "predicate": "occupation",
+   "value": "cedacero y quincallero",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "term": "cedacero y quincallero",
+   "date": "1893-08-04"
+  },
+  {
+   "subject": "cruz",
+   "predicate": "takes_part_in",
+   "value": "accused",
+   "object": "fuga-carrascosa",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "se fugaron de la cárcel de Carrascosa del Campo, en esta provincia de Cuenca, la noche del 12 al 13 de Julio último anterior",
+   "date": "1893-07-12..1893-07-13",
+   "date_kind": "within",
+   "presence": "present",
+   "modality": "recorded",
+   "offences": [
+    {
+     "code": "escape",
+     "words": "se fugaron de la cárcel"
+    }
+   ]
+  },
+  {
+   "subject": "cruz",
+   "predicate": "takes_part_in",
+   "value": "convicted",
+   "object": "e-mediavilla",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "para extinguir la pena de siete años y veinticuatro días de prisión correccional por el delito de robo de caballerías",
+   "date": "1893-08-04",
+   "outcomes": [
+    {
+     "code": "convicted"
+    },
+    {
+     "code": "escaped",
+     "words": "se fugaron de la cárcel"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "prison",
+     "amount": "7 year",
+     "state": "not_carried_out",
+     "words": "siete años y veinticuatro días de prisión correccional"
+    }
+   ],
+   "decided_by": "El papel no dice qué tribunal los condenó",
+   "presence": "not_there",
+   "modality": "recorded",
+   "offences": [
+    {
+     "code": "robbery",
+     "words": "robo de caballerías"
+    }
+   ]
+  },
+  {
+   "subject": "cruz",
+   "predicate": "group",
+   "value": "OCC.QUINCALLERO",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "term": "cedacero y quincallero",
+   "date": "1893-08-04",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "cruz",
+   "predicate": "occupation",
+   "value": "cedacero y quincallero",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "term": "cedacero y quincallero",
+   "date": "1893-08-04"
+  },
+  {
+   "subject": "mediavilla",
+   "predicate": "native_of",
+   "value": "Mérida (Badajoz)",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "natural de Mérida"
+  },
+  {
+   "subject": "cruz",
+   "predicate": "native_of",
+   "value": "Albacete",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "natural de Albacete"
+  },
+  {
+   "subject": "mediavilla",
+   "predicate": "age",
+   "value": "50",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "de cincuenta años de edad",
+   "date": "1893-08-04"
+  },
+  {
+   "subject": "cruz",
+   "predicate": "age",
+   "value": "27",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "de veintisiete años",
+   "date": "1893-08-04"
+  },
+  {
+   "subject": "mediavilla",
+   "predicate": "marital_status",
+   "value": "casado",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "casado",
+   "date": "1893-08-04"
+  },
+  {
+   "subject": "cruz",
+   "predicate": "marital_status",
+   "value": "soltero",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "soltero",
+   "date": "1893-08-04"
+  },
+  {
+   "subject": "mediavilla",
+   "predicate": "appearance",
+   "value": "estatura regular, pelo castaño, ojos pardos, sin dos dientes de arriba, con un dedo encorvado, con gafas",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "estatura regular, pelo castaño, ojos pardos, le faltan dos dientes incisivos superiores, tiene encorvada la primera falange del dedo índice de la mano derecha, usa gafas",
+   "date": "1893-08-04"
+  },
+  {
+   "subject": "mediavilla",
+   "predicate": "health",
+   "value": "quebrado de la ingle",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "es quebrado de la ingle",
+   "date": "1893-08-04"
+  },
+  {
+   "subject": "cruz",
+   "predicate": "appearance",
+   "value": "alto, pelo castaño, ojos pardos, picado de viruelas, barbilampiño, descolorido",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "pelo castaño, ojos pardos, picado de viruelas, barbilampiño, descolorido, de elevada estatura",
+   "date": "1893-08-04"
+  },
+  {
+   "subject": "nino12",
+   "predicate": "health",
+   "value": "cojo",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "de un niño de doce años, cojo",
+   "date": "1893-08-04"
+  },
+  {
+   "subject": "mujer38",
+   "predicate": "appearance",
+   "value": "pelo rubio y rizado, ojos pardos claros",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "de otra con pelo rubio y rizado, de unos treinta y ocho años de edad, con ojos pardos claros",
+   "date": "1893-08-04"
+  },
+  {
+   "subject": "cruz",
+   "predicate": "travels_with",
+   "object": "mediavilla",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "se fugaron de la cárcel de Carrascosa del Campo",
+   "date": "1893-07-12..1893-07-13",
+   "date_kind": "within"
+  },
+  {
+   "subject": "anciana",
+   "predicate": "travels_with",
+   "object": "mediavilla",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "cuyos sujetos probablemente irán acompañados",
+   "date": "1893-08-04",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "doubts",
+   "note": "El juez lo da por probable. No dice que los vieran juntos."
+  },
+  {
+   "subject": "mujer38",
+   "predicate": "age",
+   "value": "38~",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "de unos treinta y ocho años de edad",
+   "date": "1893-08-04"
+  },
+  {
+   "subject": "mujer38",
+   "predicate": "travels_with",
+   "object": "mediavilla",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "cuyos sujetos probablemente irán acompañados",
+   "date": "1893-08-04",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "doubts",
+   "note": "El juez lo da por probable. No dice que los vieran juntos."
+  },
+  {
+   "subject": "joven16",
+   "predicate": "age",
+   "value": "16",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "de una joven de diez y seis años edad",
+   "date": "1893-08-04"
+  },
+  {
+   "subject": "joven16",
+   "predicate": "travels_with",
+   "object": "mediavilla",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "cuyos sujetos probablemente irán acompañados",
+   "date": "1893-08-04",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "doubts",
+   "note": "El juez lo da por probable. No dice que los vieran juntos."
+  },
+  {
+   "subject": "nino12",
+   "predicate": "age",
+   "value": "12",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "de un niño de doce años, cojo",
+   "date": "1893-08-04"
+  },
+  {
+   "subject": "nino12",
+   "predicate": "travels_with",
+   "object": "mediavilla",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "cuyos sujetos probablemente irán acompañados",
+   "date": "1893-08-04",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "doubts",
+   "note": "El juez lo da por probable. No dice que los vieran juntos."
+  },
+  {
+   "subject": "nino7",
+   "predicate": "age",
+   "value": "7",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "de otros dos niños de cinco y siete años",
+   "date": "1893-08-04"
+  },
+  {
+   "subject": "nino7",
+   "predicate": "travels_with",
+   "object": "mediavilla",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "cuyos sujetos probablemente irán acompañados",
+   "date": "1893-08-04",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "doubts",
+   "note": "El juez lo da por probable. No dice que los vieran juntos."
+  },
+  {
+   "subject": "nino5",
+   "predicate": "age",
+   "value": "5",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "de otros dos niños de cinco y siete años",
+   "date": "1893-08-04"
+  },
+  {
+   "subject": "nino5",
+   "predicate": "travels_with",
+   "object": "mediavilla",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "quote": "cuyos sujetos probablemente irán acompañados",
+   "date": "1893-08-04",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "doubts",
+   "note": "El juez lo da por probable. No dice que los vieran juntos."
+  },
+  {
+   "subject": "garcia",
+   "predicate": "takes_part_in",
+   "value": "witness",
+   "object": "e-garcia1",
+   "source": "g1895-283",
+   "page": "p. 121",
+   "quote": "con el fin de rendir declaración en sumario criminal que se sigue contra Bernardo Castaño Suárez",
+   "date": "1895-10-04",
+   "decided_by": "José Margarida y Rodríguez, juez de instrucción de Peñaranda"
+  },
+  {
+   "subject": "francisco",
+   "predicate": "takes_part_in",
+   "value": "witness",
+   "object": "e-garcia1",
+   "source": "g1895-283",
+   "page": "p. 121",
+   "quote": "con el fin de rendir declaración en sumario criminal que se sigue contra Bernardo Castaño Suárez",
+   "date": "1895-10-04"
+  },
+  {
+   "subject": "castano",
+   "predicate": "takes_part_in",
+   "value": "accused",
+   "object": "e-garcia1",
+   "source": "g1895-283",
+   "page": "p. 121",
+   "quote": "sumario criminal que se sigue contra Bernardo Castaño Suárez, vecino de Valladolid, sobre hurto de una caballería y disparo de arma de fuego",
+   "date": "1895-10-04",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto de una caballería"
+    },
+    {
+     "code": "weapons_gambling",
+     "words": "disparo de arma de fuego"
+    }
+   ],
+   "modality": "charged"
+  },
+  {
+   "subject": "garcia",
+   "predicate": "appearance",
+   "value": "moreno, de estatura regular",
+   "source": "g1895-283",
+   "page": "p. 121",
+   "quote": "estatura regular, moreno",
+   "date": "1895-10-04"
+  },
+  {
+   "subject": "e-garcia2",
+   "predicate": "follows",
+   "object": "e-garcia1",
+   "source": "g1895-345",
+   "page": "p. 807"
+  },
+  {
+   "subject": "garcia",
+   "predicate": "takes_part_in",
+   "value": "accused",
+   "object": "e-garcia2",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "como procesados en sumario criminal de oficio sobre hurto de una caballería y disparo de arma de fuego",
+   "date": "1895-12-05",
+   "decided_by": "José Margarida y Rodríguez, juez de instrucción de Peñaranda",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto de una caballería"
+    },
+    {
+     "code": "weapons_gambling",
+     "words": "disparo de arma de fuego"
+    }
+   ],
+   "modality": "charged"
+  },
+  {
+   "subject": "francisco",
+   "predicate": "takes_part_in",
+   "value": "accused",
+   "object": "e-garcia2",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "como procesados en sumario criminal de oficio sobre hurto de una caballería y disparo de arma de fuego",
+   "date": "1895-12-05",
+   "decided_by": "José Margarida y Rodríguez, juez de instrucción de Peñaranda",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto de una caballería"
+    },
+    {
+     "code": "weapons_gambling",
+     "words": "disparo de arma de fuego"
+    }
+   ],
+   "modality": "charged"
+  },
+  {
+   "subject": "garcia",
+   "predicate": "takes_part_in",
+   "value": "mentioned",
+   "object": "paso-poveda",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "pasaron por el pueblo de Poveda de las Cintas al anochecer del día 26 de Julio último",
+   "date": "1895-07-26",
+   "presence": "present",
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "francisco",
+   "predicate": "takes_part_in",
+   "value": "mentioned",
+   "object": "paso-poveda",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "pasaron por el pueblo de Poveda de las Cintas al anochecer del día 26 de Julio último",
+   "date": "1895-07-26",
+   "presence": "present",
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "castano",
+   "predicate": "takes_part_in",
+   "value": "mentioned",
+   "object": "paso-poveda",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "pasaron por el pueblo de Poveda de las Cintas al anochecer del día 26 de Julio último",
+   "date": "1895-07-26",
+   "presence": "present",
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "castano",
+   "predicate": "vecino_of",
+   "value": "Valladolid",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "Bernardo Castaño Suárez, vecino de Valladolid"
+  },
+  {
+   "subject": "garcia",
+   "predicate": "group",
+   "value": "OCC.QUINCALLERO",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "term": "quincallero",
+   "date": "1895-12-05",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "garcia",
+   "predicate": "occupation",
+   "value": "quincallero",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "term": "quincallero",
+   "date": "1895-12-05"
+  },
+  {
+   "subject": "garcia",
+   "predicate": "resides_in",
+   "value": "Zamora",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "residente en Zamora",
+   "date": "1895-12-05"
+  },
+  {
+   "subject": "garcia",
+   "predicate": "age",
+   "value": "40",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "de cuarenta años de edad",
+   "date": "1895-12-05"
+  },
+  {
+   "subject": "garcia",
+   "predicate": "marital_status",
+   "value": "casado",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "de estado casado",
+   "date": "1895-12-05"
+  },
+  {
+   "subject": "garcia",
+   "predicate": "dress",
+   "value": "ropa y sombrero negros, borceguíes",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "viste ropa de paño negro, sombrero también negro y borceguíes, todo en regular estado",
+   "date": "1895-12-05"
+  },
+  {
+   "subject": "garcia",
+   "predicate": "other",
+   "value": "Montaba un macho pequeño el 26 de julio de 1895",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "montaba una caballería mular, macho pequeño",
+   "date": "1895-07-26",
+   "note": "El papel dice que lo montaba. No dice que fuera suyo."
+  },
+  {
+   "subject": "francisco",
+   "predicate": "native_of",
+   "value": "Fuentesaúco (Zamora)",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "natural y domiciliado en Fuentesaúco"
+  },
+  {
+   "subject": "francisco",
+   "predicate": "resides_in",
+   "value": "Fuentesaúco (Zamora)",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "natural y domiciliado en Fuentesaúco",
+   "date": "1895-12-05"
+  },
+  {
+   "subject": "francisco",
+   "predicate": "occupation",
+   "value": "jornalero que lleva ganado lanar a Medina",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "term": "ocupado en conducir ganado lanar á Medina como jornalero",
+   "date": "1895-12-05"
+  },
+  {
+   "subject": "francisco",
+   "predicate": "group",
+   "value": "OCC.DAY_LABOURER",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "term": "jornalero",
+   "date": "1895-12-05",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "francisco",
+   "predicate": "age",
+   "value": "30",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "de treinta años de edad",
+   "date": "1895-12-05"
+  },
+  {
+   "subject": "francisco",
+   "predicate": "marital_status",
+   "value": "soltero",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "de estado soltero",
+   "date": "1895-12-05"
+  },
+  {
+   "subject": "francisco",
+   "predicate": "dress",
+   "value": "pantalón de paño negro, blusa azul, sombrero negro y borceguíes blancos",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "viste pantalón de paño negro, blusa azul, sombrero negro y borceguíes blancos",
+   "date": "1895-12-05"
+  },
+  {
+   "subject": "iglesias",
+   "predicate": "takes_part_in",
+   "value": "witness",
+   "object": "e-iglesias",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "comparezca ante este Juzgado á prestar declaración",
+   "date": "1895-11-29",
+   "decided_by": "Santiago de la Escalera y Amblard, juez de instrucción de Torrelavega"
+  },
+  {
+   "subject": "aragon",
+   "predicate": "takes_part_in",
+   "value": "accused",
+   "object": "e-iglesias",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "disparo de arma de fuego atribuído á Saturnino Aragón",
+   "date": "1895-11-29",
+   "offences": [
+    {
+     "code": "weapons_gambling",
+     "words": "disparo de arma de fuego"
+    }
+   ],
+   "modality": "charged"
+  },
+  {
+   "subject": "iglesias",
+   "predicate": "group",
+   "value": "OCC.QUINCALLERO",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "term": "quincallero ambulante",
+   "date": "1895-11-29",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "iglesias",
+   "predicate": "group",
+   "value": "MOV.ITINERANT",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "term": "quincallero ambulante",
+   "date": "1895-11-29",
+   "speaker": "judge",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "iglesias",
+   "predicate": "occupation",
+   "value": "quincallero ambulante",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "term": "quincallero ambulante",
+   "date": "1895-11-29"
+  },
+  {
+   "subject": "iglesias",
+   "predicate": "native_of",
+   "value": "Palencia",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "quote": "natural de Palencia"
+  }
+ ],
+ "passages": [
+  {
+   "key": "t-lavin",
+   "source": "g1890-151",
+   "page": "p. 590",
+   "text": "D. Daniel Merino Martínez, Capitán del cuadro de reclutamiento de la zona de Miranda de Ebro, núm. 59, y Fiscal en la causa seguida de orden del Sr. Coronel Jefe de esta zona contra el recluta de esta Caja Vidal Lavin Barquín, por el delito de primera deserción. Por la presente requisitoria llamo, cito y emplazo al recluta Vidal Lavin Barquin, natural de Miera, Juzgado de primera instancia de Santoña, provincia de Santander, hijo de Joaquín y de Carmen, soltero, de veinte años de edad, de oficio quincallero ambulante, cuyas señas personales son las siguientes: estatura un metro 600 milímetros, pelo anegrado, cejas al pelo, ojos garzos, nariz regular, barba naciente, boca regular, color bueno, frente espaciosa, aire marcial, producción buena, para que en el preciso término de treinta días, contados desde la publicación de esta requisitoria en la GACETA DE MADRID, comparezca en esta villa y en las oficinas de este cuadro de reclutamiento á mi disposición, para responder á los cargos que le resultan en la causa que de orden del Sr. Coronel Jefe de esta zona se le sigue por el delito de primera deserción; bajo apercibimiento de que si no comparece en el plazo fijado será declarado rebelde, parándole el perjuicio que haya lugar. A su vez en nombre de S. M. el Rey (Q. D. G.), exhorto y requiero á todas las Autoridades, tanto civiles como militares y de policía judicial, para que practiquen activas diligencias en busca del referido procesado Vidal Lavín Barquín; y en caso de ser habido, lo remitan en clase de preso con las seguridades convenientes y á mi disposición; pues así lo tengo acordado en diligencia de este día. Dada en Miranda de Ebro á 9 de Mayo de 1890.=Daniel Merino Martínez.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "t-lopezleal",
+   "source": "g1891-165",
+   "page": "p. 901",
+   "text": "D. Federico Baudín y Capelo, Juez de instrucción de esta ciudad y su partido. Por la presente requisitoria se cita, llama y emplaza á Pedro López Leal, quincallero ambulante, cuyas demás circunstancias se ignoran, para que en el término de diez días, contados desde que aparezca la presente en la GACETA DE MADRID y Boletín oficial de esta provincia, comparezca ante este Juzgado, donde ha sido procesado, y en el que se le ha de comunicar una resolución de la Audiencia de Montilla respectiva á su causa; apercibiéndole que si no comparece será declarado rebelde y le parará el perjuicio á que hubiere lugar. Al propio tiempo ruego y encargo á las Autoridades, así civiles como militares é individuos de la policía judicial, procedan á la busca y detención del dicho procesado; y caso de ser habido, lo remitan á este Juzgado á mi disposición. Dada en Cabra á 2 de Junio de 1891.=Federico Baudín.=El actuario, Alfredo Muñoz.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "t-dubal",
+   "source": "g1891-204",
+   "page": "p. 286",
+   "text": "En nombre de S. M. la Reina Regente (Q. D. G.), D. Enrique Naval Garcés, Juez municipal de esta villa, ejerciendo la jurisdicción del de instrucción de este partido. A todas las Autoridades de la Nación y agentes de la policía judicial encargo y ruego dispongan la busca, captura y conducción á este Juzgado de Nicasio Dubal Rodríguez, de diez y siete años de edad, soltero, quincallero ambulante, se decía habitaba en Zaragoza, calle de Perena, núm. 10, ó en Villamayor, casa de Magdelena Lagorba, ó en Villafranca de Ebro, casa de Leonor Capapey, frecuentando el pueblo de Codo, pero librados exhortos no han dado resultado, es de estatura alta, delgado, color moreno, ojos negros, pelo ídem largo, barba lampiña; vestía pantalón de castor negro con rayas menudas, chaleco de pana rayada con botones de color, chaqueta de pana oscura de verano, alpargatas pasadas á lo miñón, y pañuelo de indias á cuadros encarnados á la cabeza, á cuyo sujeto á la vez se le cita, llama y emplaza para que en el término de diez días, contados desde la inserción de la presente en la GACETA DE MADRID y Boletín oficial de esta provincia, comparezca ante este Juzgado con objeto de recibirle declaración indagatoria en la causa que contra el mismo instruyo sobre hurto de un cordón para guitarra, de Ramón Ramos, vecino de Aznara; bajo apercibimiento de ser declarado rebelde, parándole el perjuicio que haya lugar, según acordé en providencia de ayer. Dada en Belchite á 14 de Julio de 1891.=Enrique Naval. De su orden, Miguel López.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "t-franlopez",
+   "source": "g1893-094",
+   "page": "p. 34",
+   "text": "D. Mariano García Bajo, Juez de instrucción de la ciudad de Palencia y su partido. En virtud del presente se cita, llama y emplaza á Francisco López Rodríguez, de cuarenta y cuatro años de edad, casado, de oficio quincallero ambulante, cuyo paradero se ignora, para que dentro del término de diez días, siguientes al en que aparezca inserto este edicto en la GACETA DE MADRID y Boletín oficial de esta provincia, comparezca en este Juzgado á prestar declaración en sumario que se instruye en averiguación del autor ó autores del robo verificado el día 2 de Septiembre último en la casa de D. Jaime Jordán, en esta ciudad. Dado en Palencia á 22 de Marzo de 1893.=Mariano García Bajo.=Por su mandado, Marcial Fernández Salomón.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "t-chata",
+   "source": "g1893-094",
+   "page": "p. 35",
+   "text": "D. Miguel López y Ruiz de la Peña, Juez de instrucción de esta villa de Santoña y su partido. Por la presente requisitoria se llama, cita y emplaza á María Hernández, conocida también por Francisca Bernal Gutiérrez y por Encarnación Fernández García y por apodo La Chata, como de unos diez y ocho años de edad, viste como una modista, pero con traje algo agitanado, de color moreno, con ojos negros y boca grande, la cual vino desde Valladolid acompañando al confinado Antonio Bautista Tripiana, transferido desde el penal de dicha ciudad al de esta villa, y que dicha sujeta desapareció de esta población hacia el 25 de Abril de 1892, llevándose consigo 3.500 pesetas procedentes de estafa por el procedimiento de entierro, ignorándose actualmente su paradero, y contra la que se han dictado autos de procesamiento y prisión provisional, para que dentro del término de diez días, á contar desde la inserción de la presente en la GACETA DE MADRID, comparezca ante este Juzgado á contestar á los cargos que la resultan en causa por el delito de estafa á D. Miguel Deop, Párroco de Saldes, Barcelona; apercibida de que si dejase de hacerlo será declarada rebelde y la pararán los perjuicios á que hubiere lugar. A su vez, y en nombre de S. M. el Rey (Q. D. G.), exhorto y requiero á todas las Autoridades, tanto civiles como militares y de policía judicial, para que practiquen activas diligencias en busca de la sujeta expresada, y en caso de ser habida la remitan en clase de presa con las seguridades debidas á las cárceles de este partido y á mi disposición; pues así lo tengo acordado en la referida causa. Santoña 22 de Marzo de 1893.=Miguel López.=Por mandado de S. S., Sebastián Olazábal.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "t-mediavilla",
+   "source": "g1893-255",
+   "page": "p. 992",
+   "text": "D. Vicente Cano Manuel Sánchez Covisa, Juez municipal de esta ciudad en funciones de primera instancia de la misma y su partido. Por la presente se cita, llama y emplaza para que en el término de diez días comparezcan en la sala Audiencia de este Juzgado para la practica de diligencias necesarias á la administración de justicia á Tomás Mediavilla Enrique, natural de Mérida, de cincuenta años de edad, casado, cedacero y quincallero, estatura regular, pelo castaño, ojos pardos, le faltan dos dientes incisivos superiores, tiene encorvada la primera falange del dedo índice de la mano derecha, usa gafas, y es quebrado de la ingle, y á Antonio de la Cruz Expósito, natural de Albacete, de veintisiete años, soltero, cedacero y quincallero, pelo castaño, ojos pardos, picado de viruelas, barbilampiño, descolorido, de elevada estatura, cuyos sujetos probablemente irán acompañados de una mujer anciana, de otra con pelo rubio y rizado, de unos treinta y ocho años de edad, con ojos pardos claros; de una joven de diez y seis años edad; de un niño de doce años, cojo, y de otros dos niños de cinco y siete años; los expresados dos sujetos Tomás Mediavilla Enrique y Antonio de la Cruz Expósito se fugaron de la cárcel de Carrascosa del Campo, en esta provincia de Cuenca, la noche del 12 al 13 de Julio último anterior, en donde se hallaban de tránsito hacia el correccional de esta ciudad para extinguir la pena de siete años y veinticuatro días de prisión correccional por el delito de robo de caballerías. Al mismo tiempo ruego y encargo á todas las Autoridades, así civiles como militares, dispongan la busca, prisión y remisión ante este Juzgado de los expresados Tomás Mediavilla Enrique y Antonio de la Cruz Expósito. Dada en Huete á 4 de Agosto de 1893.=Vicente Cano Manuel.=Por su mandado, Gervasio Gómez.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "t-garcia1",
+   "source": "g1895-283",
+   "page": "p. 121",
+   "text": "D. José Margarida y Rodríguez, Juez de instrucción de esta villa de Peñaranda de Bracamonte y su partido. Por el presente edicto se cita, llama y emplaza á un tal Antonio García, residente en Zamora, quincallero, de estado casado, de cuarenta años de edad, estatura regular, moreno, viste ropa de paño negro, sombrero también negro y brodequines, todo en regular estado, el cual montaba una caballería mular, macho pequeño el día 26 de Julio último, y á otro sujeto que se llama Francisco, cuyo apellido se ignora, natural y domiciliado en Fuentesaúco, de estado soltero, de treinta años de edad, ocupado en conducir ganado lanar á Medina como jornalero, es de estatura regular y viste pantalón de paño negro, blusa azul, sombrero negro y brodequines blancos, para que dentro del término de diez días, siguientes á la fecha en que este edicto sea inserto en la GACETA DE MADRID y Boletines oficiales de las provincias de Salamanca y Zamora, comparezcan ante este Juzgado y su sala de audiencia con el fin de rendir declaración en sumario criminal que se sigue contra Bernardo Castaño Suárez, vecino de Valladolid, sobre hurto de una caballería y disparo de arma de fuego; bajo apercibimiento que de no verificarlo les parará el perjuicio que haya lugar en derecho. Dado en Peñaranda de Bracamonte á 4 de Octubre de 1895=José Margarida y Rodríguez.=Por su mandado, Manuel Gil.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "t-garcia2",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "text": "D. José Margarida y Rodríguez, Juez de instrucción de esta villa de Peñaranda de Bracamonte y su partido. Por la presente requisitoria se cita, llama y emplaza á dos sujetos que en unión de Bernardo Castaño Suárez, vecino de Valladolid, pasaron por el pueblo de Poveda de las Cintas al anochecer del día 26 de Julio último, llamados uno Antonio García, residente en Zamora, quincallero, de estado casado, de cuarenta años de edad, estatura regular, viste ropa de paño negro, sombrero también negro y borceguíes, todo en regular estado, el cual montaba una caballería mular, macho pequeño, expresado día 26 de Julio último; y el otro, Francisco, cuyo apellido se ignora, natural y domiciliado en Fuentesaúco, de estado soltero, de treinta años de edad, ocupado en conducir ganado lanar á Medina como jornalero, es de estatura regular y viste pantalón de paño negro, blusa azul, sombrero negro y borceguíes blancos, para que comparezcan ante este Juzgado dentro del término de diez días, siguientes al en que sea inserta esta requisitoria en la GACETA DE MADRID, á fin de recibirles indagatoria y practicar otras diligencias, como procesados en sumario criminal de oficio sobre hurto de una caballería y disparo de arma de fuego; bajo apercibimiento que de no hacerlo les parará el perjuicio que haya lugar en derecho. Al mismo tiempo encargo á todas las Autoridades, así civiles como militares y demás agentes de la policía judicial, procedan á la busca y captura de los antedichos sujetos Antonio García y Francisco, cuyo apellido se ignora, poniéndoles, caso de ser habidos, á disposición de este Juzgado con las seguridades debidas, toda vez que se ha decretado la prisión de los mismos. Dada en Peñaranda de Bracamonte á 5 de Diciembre de 1895.=José Margarida y Rodríguez.=Por su mandado, Manuel Gil.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "t-iglesias",
+   "source": "g1895-345",
+   "page": "p. 807",
+   "text": "D. Santiago de la Escalera y Amblard, Juez de instrucción de esta ciudad y su partido. Por el presente edicto se cita y llama al conocido por Maximino Iglesias, natural de Palencia, quincallero ambulante, ignorándose las demás circunstancias personales del mismo, así como su actual paradero, á fin de que en el término de diez días, á contar desde el en que tenga lugar la inserción del presente en el Boletín oficial de esta provincia de Santander ó GACETA DE MADRID, comparezca ante este Juzgado á prestar declaración en la causa que sobre disparo de arma de fuego atribuído á Saturnino Aragón, se instruye; bajo apercibimiento en otro caso de pararle el perjuicio á que hubiere lugar. Dado en Torrelavega á 29 de Noviembre de 1895.=Santiago de la Escalera.=Por su mandado, Vicente M. Conde.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "as_written"
+   ]
+  }
+ ],
+ "readings": [
+  {
+   "source": "g1890-151",
+   "images_read": "solo los anuncios transcritos, en p. 590",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "report": "quincalleros-gaceta-01/report.md"
+  },
+  {
+   "source": "g1891-165",
+   "images_read": "solo los anuncios transcritos, en p. 901",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "report": "quincalleros-gaceta-01/report.md"
+  },
+  {
+   "source": "g1891-204",
+   "images_read": "solo los anuncios transcritos, en p. 286",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "report": "quincalleros-gaceta-01/report.md"
+  },
+  {
+   "source": "g1893-094",
+   "images_read": "solo los anuncios transcritos, en p. 34 y p. 35",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "report": "quincalleros-gaceta-01/report.md"
+  },
+  {
+   "source": "g1893-255",
+   "images_read": "solo los anuncios transcritos, en p. 992",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "report": "quincalleros-gaceta-01/report.md"
+  },
+  {
+   "source": "g1895-283",
+   "images_read": "solo los anuncios transcritos, en p. 121",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "report": "quincalleros-gaceta-01/report.md"
+  },
+  {
+   "source": "g1895-345",
+   "images_read": "solo los anuncios transcritos, en p. 807",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "report": "quincalleros-gaceta-01/report.md"
+  }
+ ],
+ "notes": "Anuncios de la Gaceta de Madrid, 1890-1895, leídos sobre la imagen."
+}
