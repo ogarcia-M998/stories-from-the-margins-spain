@@ -20,3 +20,5 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [corona-aragon-cautivos-02](corona-aragon-cautivos-02/report.md) | 6.0.11 | Captives and ransoms in the chancery registers of the Crown of Aragon, 1482-1516 |
 | [corona-aragon-cautivos-03](corona-aragon-cautivos-03/report.md) | 6.0.12 | Captives and slaves in the chancery registers of the Crown of Aragon, 1492-1555 |
 | [corona-aragon-ciutadella-1558-01](corona-aragon-ciutadella-1558-01/report.md) | 6.0.13 | The people of Ciutadella de Menorca carried off in 1558, and their ransoms |
+| [corona-aragon-ibiza-1536-01](corona-aragon-ibiza-1536-01/report.md) | 6.0.14 | The people taken captive in Ibiza in 1536, and the money for their ransoms |
+| [corona-aragon-cautivos-04](corona-aragon-cautivos-04/report.md) | 6.0.14 | Captives and ransoms in the chancery registers of the Crown of Aragon, 1484-1558 |
