@@ -41,3 +41,6 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [pares-fichas-01](pares-fichas-01/report.md) | 6.0.26 | The whole record of the archive for 134 documents known by one line: owners, buyers, sellers, prices, places |
 | [corona-aragon-mudejares-04](corona-aragon-mudejares-04/report.md) | 6.0.26 | Twenty-one letters on the Muslims of the Crown of Aragon, 1481-1506 |
 | [vaqueiros-prensa-02](vaqueiros-prensa-02/report.md) | 6.0.26 | The vaqueiros de alzada of Asturias in the press, 1882-1981 |
+| [pares-imagenes-01](pares-imagenes-01/report.md) | 6.0.27 | Three documents read whole in the images of PARES: Misol of Zamora 1487-1491, Miguel Diarte 1498, the women of the brothel of Medina del Campo 1489 |
+| [vaqueiros-navia-03](vaqueiros-navia-03/report.md) | 6.0.27 | The vaqueiros of Navia and their pastures of Busantiane and Caborno, 1485-1587 |
+| [corona-aragon-mudejares-05](corona-aragon-mudejares-05/report.md) | 6.0.27 | Twenty-two letters on Muslims, converts and enslaved people of the Crown of Aragon, 1480-1510 |
