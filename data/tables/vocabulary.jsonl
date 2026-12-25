@@ -168,6 +168,7 @@
 {"vocabulary": "decision_type", "code": "refute", "label_en": "refute", "label_es": "refuta", "definition_en": "targets: claims, events or collectives that were our error. Not for what somebody said and later denied: that is change_status, overruled"}
 {"vocabulary": "decision_type", "code": "same_collective", "label_en": "same collective", "label_es": "mismo colectivo", "definition_en": "ids, probability 95 or more"}
 {"vocabulary": "decision_type", "code": "same_event", "label_en": "same event", "label_es": "mismo evento", "definition_en": "ids, probability 95 or more"}
+{"vocabulary": "decision_type", "code": "same_life", "label_en": "same life", "label_es": "vida unida", "definition_en": "main, members, probability from 80 to 94 that all are one person. They stay apart as persons"}
 {"vocabulary": "decision_type", "code": "same_person", "label_en": "same person", "label_es": "misma persona", "definition_en": "ids, probability 95 or more"}
 {"vocabulary": "decision_type", "code": "text", "label_en": "text", "label_es": "texto", "definition_en": "person and the new text"}
 {"vocabulary": "decision_type", "code": "tie", "label_en": "tie", "label_es": "vínculo", "definition_en": "subject, predicate, object, probability, arguments"}
@@ -285,6 +286,11 @@
 {"vocabulary": "level", "code": "background", "label_en": "background", "label_es": "contexto", "definition_en": "Judges, officials, owners and others needed to understand the rest"}
 {"vocabulary": "level", "code": "connected", "label_en": "connected", "label_es": "relacionado", "definition_en": "Kin, neighbours and others we follow in part"}
 {"vocabulary": "level", "code": "main", "label_en": "main", "label_es": "principal", "definition_en": "A main subject of the record: we follow this life or this event"}
+{"vocabulary": "life_clash", "code": "age", "label_en": "age", "label_es": "edad", "definition_en": "Ages or dates of birth that cannot both hold"}
+{"vocabulary": "life_clash", "code": "date", "label_en": "date", "label_es": "fecha", "definition_en": "One is dead or not yet born when the other acts"}
+{"vocabulary": "life_clash", "code": "other", "label_en": "other", "label_es": "otro"}
+{"vocabulary": "life_clash", "code": "place", "label_en": "place", "label_es": "lugar", "definition_en": "Two places on one day"}
+{"vocabulary": "life_clash", "code": "sex", "label_en": "sex", "label_es": "sexo", "definition_en": "The papers class them differently"}
 {"vocabulary": "made_by", "code": "builder", "label_en": "builder", "label_es": "programa", "definition_en": "Taken by the builder from the block of an event or a collective"}
 {"vocabulary": "made_by", "code": "decision", "label_en": "decision", "label_es": "decisión", "definition_en": "Entered by a decision"}
 {"vocabulary": "made_by", "code": "reader", "label_en": "reader", "label_es": "lector", "definition_en": "Written by whoever read the document"}

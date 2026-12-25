@@ -212,3 +212,21 @@ With `event` or `claim` it backs only that one. If the document is already here,
 "discarded":[{"what":"Otra Lucía, de Cádiz","reason":"Solo coincide el nombre"}],
 "leads":[{"what":"Pleito de una lavandera liberta en Murcia, 1618","seen_in":"Buscador de PARES, solo el título","date":"1618","place":"Murcia"}]}
 ```
+
+## One life from several records
+
+When several people of the database are probably one, but it is not sure enough to merge them (95), they can form a **joined life**. Each keeps its identifier, its sources and its words. The website shows one profile and one route, says how sure we are, and draws differently the stretches between two records, because no source tells them. It can be undone, and nothing is lost.
+
+Three conditions: at least 80 that **all** the records are one person, and not only each pair; at least one reason beyond the name and the title (the same companion, the same relative, the same paper, a journey that fits in the days there were); and arguments for and against each link. Below that, only `possibly_same`. If a link is weak, leave that record out and join the rest.
+
+Put it in the file `lives.json` of your folder:
+
+```text
+[{"main":"P-0000000000a1","probability":80,
+  "reason":"La misma pareja de caldereros vuelve al mismo pueblo dos años después.",
+  "records":[{"person":"P-0000000000a2","linked_to":"P-0000000000a1","link_probability":85,"probability":80,
+    "arguments":["+ mismo oficio y la misma compañera, Marina","- dos años sin noticias, y el apellido es corriente"]}],
+  "clashes":[{"kind":"age","claims":["H-0000000000b1","H-0000000000b2"],"note":"Uno dice treinta años y el otro, cuarenta."}]}]
+```
+
+`main` is the one whose name stands for the life. `probability` of a record is the chance that it is the main person. `linked_to` is the record with which the link is argued. `clashes` says what does not fit, with the claims if there are any: both statements stay. Kinds: `place`, `age`, `sex`, `date`, `other`. The arguments are shown to readers, so write them in plain Spanish.

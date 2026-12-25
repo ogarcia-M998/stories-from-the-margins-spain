@@ -201,5 +201,5 @@ The people are invented.
 | Say that a claim is wrong | A decision `refute` ([decisions.md](decisions.md)). It stays, marked, with the reason |
 | Give a better reading of a passage | A new passage and a `checks` entry (above). The old one stays |
 | Contest what is said of somebody, as a descendant or a community | `objections`: `{"about":"P-…","kind":"harmful","raised_by":"…","raised_on":"…","text":"…","state":"open"}`. While it is open, the public copy leaves it out |
-| Join or separate people | Decisions `same_person` (95 or more), `not_same`, or `cancel` |
+| Join or separate people | Decisions `same_person` (95 or more), `same_life` (80 to 94: they stay apart and share one life), `not_same`, or `cancel` |
 | Withdraw a claim or a whole batch | A decision `withdraw`. The identifiers stay in the list `withdrawn`, with the reason |

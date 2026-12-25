@@ -946,10 +946,16 @@ before_baptism|antes del bautismo|
 nickname|apodo|
 false_name|nombre falso|
 married_name|nombre de casada|"""),
+life_clash=_v("""place|lugar|Two places on one day
+age|edad|Ages or dates of birth that cannot both hold
+sex|sexo|The papers class them differently
+date|fecha|One is dead or not yet born when the other acts
+other|otro|"""),
 hypothesis_side=_v("""for|a favor|
 against|en contra|"""),
 decision_type=_v("""same_person|misma persona|ids, probability 95 or more
 not_same|no es la misma|ids
+same_life|vida unida|main, members, probability from 80 to 94 that all are one person. They stay apart as persons
 same_event|mismo evento|ids, probability 95 or more
 not_same_event|no es el mismo evento|ids
 same_collective|mismo colectivo|ids, probability 95 or more

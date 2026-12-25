@@ -103,6 +103,8 @@ The same man may appear in three papers, or two men may share a name. Each appea
 
 Records are joined only at 95 out of 100 or more, and never on a name alone. Lower cases stay apart, linked by `possibly_same`.
 
+Between the two there is the **joined life** (`lives`, with an identifier V-…). It groups persons of whom it is at least 80 sure that all are one human being, with some reason beyond the name and the title. Nothing of theirs is moved: each person keeps its identifier, sources and words. `life_persons` gives the probability and the arguments of each one, `life_stops` and `life_route_steps` give one route in order of time, with the person of each stop, and `rests_on_join` marks the stretches that no source tells. `life_clashes` keeps what does not fit. To count human beings and not records, count `COALESCE(life_id, id)` in `persons`. A person is in one life at most, and cancelling the decision undoes it.
+
 Ties between people carry a `basis`. *Written* means that a source states the tie. *Inferred* means that we propose it, with a probability and arguments for and against. A written tie without an estimate shows "no estimate", not a number. A parent can be by birth, adoptive, foster or step. `tools/path_doubt.py` gives the doubt along a line of kinship, as a range.
 
 ## Identifiers

@@ -305,6 +305,123 @@ What a person is said to have suffered, in an event or during a stay.
 - `words`: Words of the source, found inside a quotation
 - `our_words`: The same in our words, or words that could not be confirmed
 
+## life_clashes
+
+What does not fit between the persons of one joined life. Both statements stay in claims: neither is corrected.
+
+- `life_id`: The life
+- `kind`: What clashes
+- `person_id`: One of the persons
+- `other_person_id`: The other
+- `claim_id`: One statement
+- `other_claim_id`: The other
+- `note`: In words, in Spanish
+- `found_by`: reader, or builder when the program found it by itself
+
+## life_persons
+
+Which persons a joined life holds.
+
+- `life_id`: The life
+- `person_id`: The person. In one life at most
+- `position`: Order in time, by the first date of each
+- `is_main`: 1 for the person whose name stands for the life
+- `probability`: The chance that this person is the main person of the life. 100 for the main one
+- `linked_to`: The person of the same life with whom the link is argued. Empty for the main one
+- `link_probability`: The chance that these two alone are one person
+- `arguments`: For (+) and against (-), in Spanish
+
+## life_route_steps
+
+
+
+- `who_id`
+- `who_kind`
+- `track`
+- `from_position`
+- `to_position`
+- `from_place`
+- `to_place`
+- `from_place_id`
+- `to_place_id`
+- `from_lat`
+- `from_lon`
+- `to_lat`
+- `to_lon`
+- `from_meaning`
+- `to_meaning`
+- `from_date`
+- `to_date`
+- `to_date_from`
+- `to_date_to`
+- `how`
+- `draw`
+- `another_stop_may_fall_between`
+- `weakest_presence`
+- `lowest_place_confidence`
+- `meaning_assumed`
+- `same_record`
+- `from_claim_id`
+- `to_claim_id`
+- `from_person_id`
+- `to_person_id`
+- `rests_on_join`
+
+## life_stops
+
+
+
+- `who_id`
+- `who_kind`
+- `position`
+- `order_from`
+- `meaning`
+- `was_there`
+- `stance`
+- `date_text`
+- `date_from`
+- `date_to`
+- `began_by`
+- `date_kind`
+- `date_said`
+- `sequence`
+- `duration`
+- `journey`
+- `place_words`
+- `place_text`
+- `place_id`
+- `place`
+- `place_type`
+- `lat`
+- `lon`
+- `radius_km`
+- `place_confidence`
+- `is_one_of_rival_places`
+- `meaning_assumed`
+- `event_id`
+- `claim_id`
+- `source_id`
+- `page`
+- `modality`
+- `status`
+- `standing`
+- `speaker_label`
+- `voice`
+- `stands`
+- `person_id`
+
+## lives
+
+A joined life: two or more persons that are probably one human being, below the 95 that merges records. The persons stay apart, each with its identifier, sources and words, and undoing the life changes nothing else.
+
+- `id`: Identifier V-…
+- `main_person_id`: The person whose name and summary stand for the life
+- `name`: Name to show
+- `probability`: From 80 to 100: the chance that ALL its persons are one, and not only each pair
+- `reason`: Why, in Spanish. There is always something beyond the name and the title
+- `n_persons`: How many persons it joins
+- `decided_on`: Date of the decision
+
 ## measures
 
 Figures that size an event or a collective: people, households, places, time. One row per figure, detail of a claim, so each has a speaker and a source. Rival figures are rival rows.
@@ -503,6 +620,7 @@ One row per person, after joining the records judged to be the same person. A su
 - `verification`: Best reading behind the person: reread (a comparison is recorded), image, htr_ocr or indirect
 - `n_sources`: Different sources behind the claims about the person
 - `disputed`: 1 if some claim about the person is disputed
+- `life_id`: The joined life this record belongs to, if any. To count human beings, count COALESCE(life_id, id): the records of one life are then one
 
 ## place_readings
 
@@ -692,7 +810,7 @@ Every controlled code used in the tables, with its label in both languages.
 
 - `v_life`: One person, everything in order: what, when, where, who says it and from which source. ORDER BY position. Rows with standing = 0 are shown so that nobody is surprised; leave them out to count. (denied) before what means that the speaker says it is NOT so. A place where nobody says they were is named for what it was: barred_from, sent_to, bound_for, sought_in or not_there, never was_in; was_there says it for every place, as in v_stops.
 - `v_stops`: SAVED also as the table stops, the same rows: use that one to count over everybody. EVERY PLACE in the record of a person, a collective or an event, one row each, for drawing it on a map and following it through time. meaning says what the place was for them; was_there says whether that puts them there: stated, implied (nobody says it in so many words, but something shows it: they married or took part in something that happened there, the text of the event shows them there, or we deduce it from what the source tells), origin, legal (a domicile in law), after_death, unknown or no. The seat of a court, the town where a notice was printed, a destination nobody says was reached and a place of banishment are "no"; so are a place somebody denies, an event held after the person had died or in their absence, and any place where another claim says that they were not_there on those dates (a wedding by proxy). The steps of one journey keep their own order, whatever paper tells each of them. The seat of a court is implied only for somebody whom the text brings before it, in an event with no other place. When only a program worked out what the place was (meaning_assumed = 1), was_there is unknown and no line is drawn. ORDER BY position; order_from says where the order comes from. began_by = the latest day on which it can have begun; for somebody who took part in a long event on an unknown day, its last day. A stop that WE deduced has no source_id: place_claim_id leads to the source of the place.
-- `v_route_steps`: From one stop to the next, for drawing lines. how says what joins them: recorded_journey (the source tells the journey), told_order (one speaker, or one document whose voices agree, gives the order), from_origin (from the only birthplace anybody states to the stop that is certainly the first of all we know), date_order (joined only by us, because one is known to have begun before the other), maybe_not_first (from the birthplace to a stop that may not be the first) or order_unknown. draw = 0 where no line should be drawn: the last two, or an end with no place on the map. another_stop_may_fall_between = 1: the order of these two is known, but another recorded stop, dated less closely or not at all, may belong between them: draw it as a broken line. No line leaves a place of death, and none leaves a birthplace when two are stated. Witnesses or papers that tell the same journey differently have a track each. A line is never the road they took. track keeps apart where they were (dated) and where they were domiciled in law (domicile): being a vecino of a town does not prove being in it. SAVED also as the table route_steps, the same rows: use that one to count over everybody. Rival places and stops where nobody puts them there are left out: see v_stops.
+- `v_route_steps`: From one stop to the next, for drawing lines. how says what joins them: recorded_journey (the source tells the journey), told_order (one speaker, or one document whose voices agree, gives the order), from_origin (from the only birthplace anybody states to the stop that is certainly the first of all we know), date_order (joined only by us, because one is known to have begun before the other, or they had left the one by the day they were in the other), maybe_not_first (from the birthplace to a stop that may not be the first) or order_unknown. draw = 0 where no line should be drawn: the last two, or an end with no place on the map. another_stop_may_fall_between = 1: the order of these two is known, but another recorded stop, dated less closely or not at all, may belong between them: draw it as a broken line. No line leaves a place of death, and none leaves a birthplace when two are stated. Witnesses or papers that tell the same journey differently have a track each. A line is never the road they took. track keeps apart where they were (dated) and where they were domiciled in law (domicile): being a vecino of a town does not prove being in it. SAVED also as the table route_steps, the same rows: use that one to count over everybody. Rival places and stops where nobody puts them there are left out: see v_stops.
 - `v_group_moves`: How the people of a group moved, between which places and in which decade of arrival. people is the number the answer rests on: those recorded here, never the size of a movement. A name is an attribution: named_by says whether the period or we gave it.
 - `v_same_place`: POSSIBLE coincidence of two people: same place, dates that overlap. It does not say that they met. same_event = 1 when both took part in one event. Look at place_type (a country is not a meeting place) and at the width of the dates.
 - `v_testimony`: Who said what about whom: every claim whose speaker is known by name, and every accusation. "not named in the report" means that somebody looked.
@@ -718,6 +836,8 @@ Every controlled code used in the tables, with its label in both languages.
 - `v_claim_evidence`: Each claim beside the words it rests on, in the whole passage and in the part that matters, with where they stand, whether they were read again and which reading is preferred. Start here to check a claim.
 - `v_to_transcribe`: What is missing in the source layer, document by document: claims whose words nobody has copied, quotations to confirm, and claims read in an image with no page. Those with most claims first.
 - `v_untranslated`: Free Spanish texts that a page would show and that have no English yet, by field. n = different texts.
+- `v_life_stops`: SAVED also as the table life_stops. The stops of every joined life in one order: who_id is the life (V-…) and person_id says which of its persons each stop belongs to. The rest as in v_stops. Each person keeps the order of its own stops: one without a date stays right after the stop it follows there. On one same day, what had already happened by then (..date) comes before what happened on it. A person without a life is only in v_stops.
+- `v_life_route_steps`: SAVED also as the table life_route_steps. The steps between the stops of a joined life, worked out as in v_route_steps. rests_on_join = 1 where the step goes from one person of the life to another: no source tells that stretch, it rests on our joining, so draw it differently.
 
 ## Example queries that run here
 

@@ -79,7 +79,7 @@ python3 tools/find.py show P-17cbc5f29c03             # everything we have on th
 ```
 
 - The document or a scholar says it is the same person, or name, date, place and a relative or trade all agree: use the existing `P-…` in place of a local key, and say why in the report.
-- It might be: create a new person and add the claim `possibly_same`, with `probability` and `arguments` for and against.
+- It might be: create a new person and add the claim `possibly_same`, with `probability` and `arguments` for and against. From 80 to 94, with something beyond the name, you may also propose a [joined life](recipes.md#one-life-from-several-records).
 - Only the name agrees: two people. Homonyms are common. Fill `not_to_confuse_with` if somebody could fall into it.
 
 Do the same with events (`find.py event "salvoconducto 1425"`), places (`find.py place "Écija"`) and sources.

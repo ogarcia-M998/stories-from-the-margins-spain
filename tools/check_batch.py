@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Checks a contribution.   python3 tools/check_batch.py contributions/<folder> [another folder…]
-It reads every batch (*.json, except places.json) of the folder, with the reports that the batch names, which are looked for inside contributions/.
+It reads every batch (*.json, except places.json, lives.json and arguments.json) of the folder, with the reports that the batch names, which are looked for inside contributions/.
 It says whether the batch is well formed and warns of what is unlikely. It cannot say whether it is true."""
 import sys,os,glob,json,re
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE)
@@ -9,7 +9,7 @@ import validate as VA, find
 from lib import source_key
 def files(arg):
     if os.path.isfile(arg): return [arg]
-    return sorted(p for p in glob.glob(os.path.join(arg,'*.json')) if os.path.basename(p)!='places.json')
+    return sorted(p for p in glob.glob(os.path.join(arg,'*.json')) if os.path.basename(p)not in('places.json','lives.json','arguments.json'))
 def places(p):
     """The coordinates of new places"""
     d=json.load(open(p,encoding='utf-8')); L=d.get('places') or []; bad=[]
@@ -93,5 +93,10 @@ def main(args):
         q=os.path.join(arg,'places.json')
         if os.path.isdir(arg) and os.path.exists(q):
             b=places(q); print(f'{q}: {len(b)} errors'); [print('  ERROR',x) for x in b]; wrong|=bool(b)
+        q=os.path.join(arg,'lives.json')
+        if os.path.isdir(arg) and os.path.exists(q):
+            z=json.load(open(q,encoding='utf-8')); b=VA.check_lives(z); W=[i for x in z if isinstance(x,dict) for i in [x.get('main')]+[r.get('person') for r in x.get('records') or [] if isinstance(r,dict)]] if isinstance(z,list) else []
+            b+=[f'{i} is not in the database' for i in W if not find.q('SELECT id FROM persons WHERE id=?',i)]
+            print(f'{q}: {len(b)} errors'); [print('  ERROR',x) for x in b]; wrong|=bool(b)
     return int(wrong)
 if __name__=='__main__': sys.exit(main(sys.argv[1:]))

@@ -88,3 +88,14 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [inquisicion-barcelona-10](inquisicion-barcelona-10/report.md) | 6.0.39 | the Inquisition in Barcelona, 1491: first batch |
 | [inquisicion-barcelona-11](inquisicion-barcelona-11/report.md) | 6.0.39 | the Inquisition in Barcelona, 1491-1492: second batch |
 | [inquisicion-barcelona-12](inquisicion-barcelona-12/report.md) | 6.0.39 | the Inquisition in Barcelona, June 1491: people condemned on 10 June |
+| [gitanos-siglo-xv-04](gitanos-siglo-xv-04/report.md) | 6.0.40 | The counts called Jacobo, Jaime or Jácomo, 1460 to 1499: one man or several |
+| [gitanos-siglo-xv-05](gitanos-siglo-xv-05/report.md) | 6.0.40 | Five joined lives of the 15th-century counts |
+| [inquisicion-barcelona-08](inquisicion-barcelona-08/report.md) | 6.0.40 | Inquisition in Barcelona, 1490, continued |
+| [inquisicion-barcelona-09](inquisicion-barcelona-09/report.md) | 6.0.40 | Inquisition in Barcelona, 1490, continued |
+| [inquisicion-barcelona-13](inquisicion-barcelona-13/report.md) | 6.0.40 | Inquisition in Barcelona, 1491, continued |
+| [inquisicion-barcelona-14](inquisicion-barcelona-14/report.md) | 6.0.40 | Inquisition in Barcelona, 1491, continued |
+| [inquisicion-barcelona-15](inquisicion-barcelona-15/report.md) | 6.0.40 | Inquisition in Barcelona, sentence of 23 March 1496 with six confessions |
+| [inquisicion-barcelona-16](inquisicion-barcelona-16/report.md) | 6.0.40 | Inquisition in Barcelona, 1495 |
+| [inquisicion-girona-02](inquisicion-girona-02/report.md) | 6.0.40 | Inquisition in Girona, 1495 |
+| [vaqueros-conde-luna-1527-1557-01](vaqueros-conde-luna-1527-1557-01/report.md) | 6.0.40 | The vaqueiros of Asturias against the Count of Luna, 1527 to 1557, the whole lawsuit |
+| [vaqueiros-acebadal-17](vaqueiros-acebadal-17/report.md) | 6.0.40 | The original papers of El Acebadal, 1583 and 1584 |
