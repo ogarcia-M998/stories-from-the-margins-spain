@@ -2,7 +2,7 @@
 
 Este lote guarda las razones que ocho documentos dan a favor o en contra de personas a las que llaman gitanos, egipcianos, moriscos, berberiscos, vaqueros, indios, moros, negras o esclavos. Dice quién dio cada razón, en nombre de quién, con qué palabras y a qué contesta. No añade personas, acontecimientos ni etiquetas.
 
-**Es una propuesta.** Las cuatro tablas no existen todavía en la base. Los campos y las reglas están en [docs/ARGUMENTS.es.md](../../docs/ARGUMENTS.es.md).
+**Aprobado el 25 de diciembre de 2026** por el dueño del proyecto (ogarcia-M998). Las cuatro tablas no existían en la base cuando se escribió este informe. Los campos y las reglas están en [docs/ARGUMENTS.es.md](../../docs/ARGUMENTS.es.md).
 
 ## Qué hay
 
@@ -28,7 +28,7 @@ Este lote guarda las razones que ocho documentos dan a favor o en contra de pers
 
 La primera prueba usaba una clase, ‹standing›, que mezclaba la condición de alguien con su derecho. Se separó en `status` y `right`, y Claude la repartió caso por caso. Los lectores no han comprobado ese reparto.
 
-Ninguna persona ha revisado todavía las paráfrasis ni las lecturas.
+El dueño del proyecto aceptó las 15 lecturas en conjunto el 25 de diciembre de 2026, sin comentarlas una por una. Ninguna persona ha revisado todavía las paráfrasis.
 
 ## Una lectura corregida
 
@@ -41,7 +41,7 @@ La imagen ampliada no pone ningún ‹no› delante de ‹aya caido›: lo habí
 
 ## Lecturas propuestas de lo que hacen los argumentos
 
-Son propuestas de Claude, y ninguna está aceptada.
+Las propuso Claude. El dueño del proyecto las aceptó en conjunto el 25 de diciembre de 2026.
 
 **r01** (1595-a011, 1595-a012; lo muestran las palabras). Hace dos cosas. Primero niega que el nombre de gitano le corresponda a Francisco Hernández. Después niega que ese nombre baste para castigar a nadie.
 - *En contra:* La segunda razón empieza por ‹en caso negado›: es una suposición, y no una confesión. Las palabras son del procurador, y no del preso.
