@@ -113,3 +113,24 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [errenteria-lepra-01](errenteria-lepra-01/report.md) | 6.0.41 | The leper house of Errenteria in its council books, 1561-1611 |
 | [argumentos-ocho-documentos-01](argumentos-ocho-documentos-01/report.md) | 6.0.41 | Arguments of eight documents, 1511-1655 |
 | [vaqueros-conde-luna-1527-1557-02](vaqueros-conde-luna-1527-1557-02/report.md) | 6.0.41 | Second reading of image 10 of the lawsuit against the Count of Luna, and its arguments |
+| [pares-imagenes-08](pares-imagenes-08/report.md) | 6.0.42 | 208 Indigenous people taken from León to Trujillo, 1529; Juan, freed by the Inquisition, 1494; Luis de Torrellas, 1495 (read in part) |
+| [xuetes-padron-1795-01](xuetes-padron-1795-01/report.md) | 6.0.42 | The roll of the chuetas of Palma, 1795, part 1 |
+| [xuetes-padron-1795-02](xuetes-padron-1795-02/report.md) | 6.0.42 | The roll of 1795, part 2 |
+| [xuetes-padron-1795-03](xuetes-padron-1795-03/report.md) | 6.0.42 | The roll of 1795, part 3 |
+| [xuetes-padron-1795-04](xuetes-padron-1795-04/report.md) | 6.0.42 | The roll of 1795, part 4 |
+| [xuetes-padron-1795-05](xuetes-padron-1795-05/report.md) | 6.0.42 | The roll of 1795, part 5 |
+| [xuetes-padron-1795-06](xuetes-padron-1795-06/report.md) | 6.0.42 | The roll of 1795, part 6 |
+| [xuetes-padron-1795-07](xuetes-padron-1795-07/report.md) | 6.0.42 | The roll of 1795, part 7 |
+| [xuetes-marina-1795-01](xuetes-marina-1795-01/report.md) | 6.0.42 | Chuetas and service in the navy, 1795 |
+| [xuetes-ataques-siglo-xix-01](xuetes-ataques-siglo-xix-01/report.md) | 6.0.42 | Attacks on the chuetas in the 19th century |
+| [quincalleros-gaceta-01](quincalleros-gaceta-01/report.md) | 6.0.42 | Quincalleros in the Gaceta de Madrid, first batch |
+| [quincalleros-gaceta-02](quincalleros-gaceta-02/report.md) | 6.0.42 | Quincalleros in the Gaceta de Madrid, second batch |
+| [la-guardia-proceso-1490-1491-01](la-guardia-proceso-1490-1491-01/report.md) | 6.0.42 | The trials of La Guardia, 1490-1491 |
+| [inquisicion-toledo-relacion-01](inquisicion-toledo-relacion-01/report.md) | 6.0.42 | The autos de fe of Toledo, 1485-1501, told by a neighbour |
+| [inquisicion-barcelona-enlaces-01](inquisicion-barcelona-enlaces-01/report.md) | 6.0.42 | Links between the lists of the Inquisition of Barcelona |
+| [redes-parentesco-01](redes-parentesco-01/report.md) | 6.0.42 | 163 family ties, most of them between people already here |
+| [xuetes-licencias-matrimonio-01](xuetes-licencias-matrimonio-01/report.md) | 6.0.42 | Marriage licences of 79 chueta couples of Mallorca |
+| [vaqueiros-fontes-19](vaqueiros-fontes-19/report.md) | 6.0.42 | The huts of las Fontes, Grado, 1549-1559 |
+| [vaqueiros-libros-20](vaqueiros-libros-20/report.md) | 6.0.42 | Eleven books on the vaqueiros, 1826-1906 |
+| [vaqueiros-madoz-21](vaqueiros-madoz-21/report.md) | 6.0.42 | Fourteen brañas in the dictionary of Madoz, 1845-1850 |
+| [quincalleros-gaceta-muestra-01](quincalleros-gaceta-muestra-01/report.md) | 6.0.42 | Sample of 1,170 issues of the Gaceta: how much of the rise comes from the source (no batch) |
