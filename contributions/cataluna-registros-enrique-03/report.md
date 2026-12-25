@@ -9,7 +9,7 @@
 
 - Reg. 3802: the headings of images 14 to 399, that is, the whole register after its index. They gave this letter and the two that the database already has (Juan de Costa, image 32; the count of Egypt, image 39). Nothing else on Egypt, Greeks, Jews, Moors, converts or slaves.
 - Only headings were read, not every letter. A letter without a heading, with a heading in the margin, or somebody named inside another person's letter is not seen this way. In the later leaves many letters have no heading.
-- With this, registers 3800 to 3806, 3858 and 3859 have been gone through by their headings. Registers 3860 to 3865 were not found in PARES by the catalogue numbers next to 3859, and were not looked for in any other way here.
+- With this, registers 3800 to 3806, 3858 and 3859 have been gone through by their headings. Registers 3860 to 3865 have not been read. They are in PARES as 2578420, 2578421, 2578417, 2578418, 2578419 and 2579431, in that order.
 
 ## Who is who
 
