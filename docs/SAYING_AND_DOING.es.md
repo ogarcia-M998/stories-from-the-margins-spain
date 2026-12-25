@@ -4,7 +4,7 @@ Un documento cuenta cosas, y también hace cosas. Decir que un hombre es judío 
 
 El sociólogo español **Jesús Ibáñez** (*Más allá de la sociología*, 1979) mira los dos lados de un discurso. Trabaja con lo que llama la «función "conativa"» del lenguaje: el efecto práctico sobre quien lo recibe (p. 323). De él tomamos esa pregunta. Las reglas que siguen son nuestras, y él no responde de ellas.
 
-*Esta página explica cómo leer las palabras que se citan en esta base de datos. La base no tiene todavía un campo para lo que hace una palabra. Se está probando una manera de anotarlo.*
+*Esta página explica cómo leer las palabras que se citan en esta base de datos. Desde la versión 6.0.41 la base puede guardar las razones que da un documento y, aparte, una lectura de lo que hacen ([cómo](ARGUMENTS.es.md)). De momento solo cubre ocho documentos.*
 
 *Traducción del original inglés, `SAYING_AND_DOING.md`, hecha por un sistema de IA y sin revisar por una persona. Si las dos versiones difieren, vale la inglesa.*
 
@@ -17,7 +17,7 @@ A Pedro Coen, quinquillero judío, lo procesó la Inquisición en 1753-54. Segú
 - **Lo que dicen las palabras:** que cambia de religión según con quién está.
 - **Lo que hacen:** consiguen que lo echen. El propio documento une una cosa con la otra.
 
-**Cómo lo guardaríamos:** como algo que cuenta el documento, con su fuente. Sigue siendo un relato hecho en un proceso, y no un hecho probado.
+**Cómo lo guardamos:** como algo que cuenta el documento (`document_tells`), con su fuente. Este proceso no se ha metido todavía así. Sigue siendo un relato hecho en un proceso, y no un hecho probado.
 
 ### Lo muestran las propias palabras
 
@@ -26,7 +26,7 @@ En 1595 acusaron a Francisco Hernández de gitano y vagabundo. Su parte respondi
 - **Lo que dicen las palabras:** que no es gitano y que no ha cometido delito.
 - **Lo que hacen:** dos cosas. Primero niegan que el nombre le corresponda. Después niegan que el nombre baste para castigar a nadie. Una ficha que solo dijera «niega ser gitano» perdería la segunda.
 
-**Cómo lo guardaríamos:** como una inferencia, con las palabras exactas y los pasos. El segundo argumento es una suposición, y nunca debe leerse como si lo admitiera.
+**Cómo lo guardamos:** como una inferencia (`words_show`), con las palabras exactas, lo que habla en su contra y lo que la desmentiría. Esta ya está en la base, y una persona la ha aceptado. El segundo argumento es una suposición, y nunca debe leerse como si lo admitiera.
 
 ### Con el texto solo no se puede saber
 
@@ -35,7 +35,7 @@ En 1761 Melchora Fernández Jiménez, presa de la Inquisición, dijo que varias 
 - **Lo que dicen las palabras:** que la llaman morisca.
 - **Lo que hacen:** no lo sabemos. La palabra puede ser la razón del golpe, una excusa para darlo o un golpe más.
 
-**Cómo lo guardaríamos:** como una pregunta abierta, o como una lectura firmada con otra lectura al lado.
+**Cómo lo guardamos:** como una pregunta abierta (`cannot_tell`), con lo que cada lectura tiene en contra. Este proceso no se ha metido todavía así.
 
 ## Qué preguntar a una cita
 
@@ -49,14 +49,15 @@ En 1761 Melchora Fernández Jiménez, presa de la Inquisición, dijo que varias 
 
 - **Quién dice cada nombre**, y si lo afirma, lo niega o solo lo repite. Cuando nadie lo anotó, la ficha dice que se supuso.
 - **Algunos documentos con su texto entero**, para poder leer una frase en su sitio.
+- **En ocho documentos, las razones que se dan**: 398, con quién las da, quién eligió las palabras, a quién se dirigen y qué razón responde a cuál. Quince lecturas dicen lo que hacen algunas de ellas. Las propuso una IA y las aceptó una persona.
 
-Y lo que no muestra todavía:
+Y lo que no muestra todavía, fuera de esos ocho documentos:
 
 - **La pregunta.** Hay una manera de marcar que algo se preguntó, y hasta ahora ninguna afirmación la usa. Ningún campo dice a quién hablaba alguien.
 - **La mano.** Se puede nombrar al escribano de un suceso, pero nada lo une a las palabras.
 - **El efecto.** Ningún campo une una palabra con lo que vino después.
 
-*Comprobado en la versión 6.0.38 (25 de diciembre de 2026).*
+*Comprobado en la versión 6.0.41 (25 de diciembre de 2026).*
 
 ## Lo que no hacemos
 

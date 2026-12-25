@@ -106,6 +106,8 @@ Para proteger a alguien, la orden necesitaba también una oficina que recibiera 
 
 El sociólogo español Jesús Ibáñez ayuda con la misma pregunta. Mira lo que un discurso hace a quien lo recibe, y no solo lo que dice (1979, p. 323). Las palabras de los hermanos dicen que temen que se les moleste. También piden una protección, y la consiguen. La orden que les responde muestra que las palabras tuvieron efecto. Donde no lo muestra una respuesta, una sentencia o un golpe, un efecto es solo una lectura nuestra ([tres ejemplos](SAYING_AND_DOING.es.md)).
 
+**¿Se hace al decirlo, o lo hace después otra persona?** Ibáñez toma una distinción del filósofo J. L. Austin (1979, pp. 160-161 y nota 59). Una promesa obliga porque se dice. Otros efectos necesitan que actúe otra persona: a quien grita por una causa prohibida lo pueden castigar, pero ese efecto lo cumple quien castiga. En 1595 la Chancillería de Valladolid mandó a Jorge de Soto tomar vecindad y guardarla, o ir seis años a galeras (ARCHV, Registro de Ejecutorias, caja 1794,35) [R]. La orden le impuso esa obligación en el acto. Si se quedó, o si llegaron a mandarlo, tiene que decirlo otro papel. También unas palabras suaves pueden llevar dentro un acto grave: Ibáñez recuerda a los clérigos que entregaban al reo «de palabra» al brazo secular, que era quien ejercía la violencia (p. 155, nota 42). Por eso hay que guardar la fórmula, y nombrar tanto a quien la pronunció como a quien la ejecutó.
+
 - *Pregunta.* ¿Quién dice la palabra, a quién y para qué? ¿Qué ley o qué formulario anterior se repite? ¿A la necesidad de quién respondía la medida?
 - *El riesgo aquí* es ver un cambio donde un escribano solo repite una frase vieja de un libro de modelos.
 
@@ -239,6 +241,8 @@ En 1696 las Juntas de Gipuzkoa ordenaron a los alcaldes buscar y expulsar a los 
 **Pueden hacerlo los vecinos, hablando.** El sociólogo Norbert Elias estudió con John Scotson dos barrios de clase muy parecida. El más antiguo, unido y dueño de los puestos locales, miraba por encima del hombro al más nuevo. El chisme hacía el trabajo diario, sin necesidad de expertos ni del Estado, que es donde Foucault nos haría mirar. En Legorreta, sin embargo, fue una orden oficial la que puso en marcha el chisme.
 
 **Puede hacerlo, o deshacerlo, una autoridad con un papel.** Una licencia vale más que la palabra de un vecino, porque los demás ya aceptan la autoridad que hay detrás. El sociólogo Pierre Bourdieu sostuvo que la gente deja de notar lo arbitraria que es esa autoridad, y que el título que otorga se convierte en algo valioso. Así que hay que preguntar qué permitía un certificado y cuánto costaba.
+
+**¿Qué nombre se eligió, cuando había varios?** Una misma persona puede ser albañil, gitano y de Ronda. Ibáñez observa que no es lo mismo dar la noticia de un delito con uno de esos nombres que con otro, y que en las noticias de su tiempo aparecían los «gitanos» o «negros», pero no los «payos» o «blancos» (1979, p. 341, nota 57). También en nuestros papeles hay que preguntar de qué otra manera se podía haber llamado a esa persona, y quién se queda sin un nombre de esta clase. El silencio se anota como silencio: no prueba por sí solo que a alguien se le favoreciera o se le borrara.
 
 **¿La diferencia se conocía, o podía salir a la luz?** El sociólogo Erving Goffman separó a las personas cuya marca todos conocen de aquellas cuya diferencia todavía podía descubrirse y que tienen que vigilar lo que dicen. Gran parte de nuestro material trata de las segundas: una información de limpieza convierte un posible secreto en un hecho público.
 
@@ -680,11 +684,13 @@ El primer grupo se pregunta ante cualquier documento; los demás, donde el papel
 
 **La palabra y el motivo que se da**
 - ¿Quién la dice primero, y para conseguir qué? ¿La usa, la cita, la niega o solo la archiva?
+- ¿Qué otro nombre se le podía haber dado a la misma persona, aquí o en otro papel?
 - ¿Es un nombre, una *comparación*, un oficio o un insulto? ¿El motivo es la fe, la ascendencia, el color, el lugar de nacimiento, la vecindad, el oficio, el modo de vida, la enfermedad o la conducta? ¿A qué motivo responde la autoridad?
 
 **La oficina y su formulario**
 - ¿Qué necesitaba saber la oficina, y cuánto costaba el procedimiento?
 - ¿Qué pregunta este formulario a *todo el mundo*, y qué palabras van más allá?
+- ¿Esta frase es una respuesta? Entonces, ¿quién hizo la pregunta, y está escrita?
 
 **Admitidos o excluidos**
 - ¿Qué se concedió, se compartió o se dejó en paz?
@@ -699,6 +705,7 @@ El primer grupo se pregunta ante cualquier documento; los demás, donde el papel
 - ¿Le habría pasado lo mismo a un hombre, o a una mujer? ¿Lo dice la fuente?
 
 **El silencio, y nosotros**
+- ¿Alguien calló o a alguien lo hicieron callar, y lo dice el papel? Eso es un suceso. Un hueco en nuestras fichas no lo es.
 - ¿Algo falta, no se ha leído, se perdió o nunca se anota en este tipo de fuente?
 - ¿Cómo encontramos este documento, y qué palabra buscamos?
 - ¿Qué palabra de nuestro registro es nuestra?
@@ -776,6 +783,8 @@ Las reglas se agrupan por tema. Sus números son fijos, para que otros archivos 
 - **11. Tomar muestras sin palabras de grupo.** De vez en cuando, leer todo lo que hay en una caja o un registro. Es el único control real sobre unas búsquedas que solo encuentran lo que nombramos.
 - **13. Cuidado con lo llamativo.** Las mejores historias son las menos típicas, también las nuestras.
 - **15. Decir quién leyó.** Dos lecturas de una página hechas por IA pueden coincidir porque las dos cometen el mismo error.
+- **16. Los datos se hacen, no se recogen.** Ibáñez critica la palabra «recogida»: observar es intervenir, y lo que sale es un producto de la observación. Vale también para los datos que ya existían, porque antes alguien los pidió (1979, pp. 38-39). Nuestros registros se hacen dos veces: los hace la oficina que escribió y los hacemos nosotros al buscar y leer. *Ejemplo:* de los 1.113 sucesos de quincalleros fechados entre 1850 y 1909, 1.106 salen de una sola fuente, la Gaceta de Madrid, que imprimía requisitorias de los juzgados y donde las buscamos (versión 6.0.41). La subida muestra dónde miramos y qué se imprimía allí. No muestra que hubiera más quincalleros, ni más causas. Por eso, con cada recuento hay que decir qué se buscó, cuánto se leyó y qué pedía el formulario.
+- **17. Antes de contar, decir quién hizo las unidades.** Solo se puede contar cuando alguien ha decidido ya qué es igual y qué es distinto (1979, p. 43). Un gráfico por grupos cuenta nombres que alguien aplicó. Hay que decir quién los aplicó, y qué deja fuera la cuenta.
 
 **Los nombres**
 
@@ -791,6 +800,10 @@ Las reglas se agrupan por tema. Sus números son fijos, para que otros archivos 
 
 **Capa 2, argumentos.** Interpretaciones que unen muchas afirmaciones: que una categoría tomó forma, que dos nombres abarcan a una misma población, que varias medidas funcionaron como una sola maquinaria. Van firmadas, llevan versión, tienen al menos una rival y dicen qué las haría cambiar. Nunca se escriben en la definición de un grupo ni en el registro de una persona.
 
+**Un paso entre las dos: las razones que da un documento.** Desde la versión 6.0.41 las guardan cuatro tablas ([cómo](ARGUMENTS.es.md)). La palabra «argumento» tiene aquí dos usos, y no hay que confundirlos. Los *argumentos* de esas tablas pertenecen a la capa 1: son razones que alguien da en un papel, con sus palabras exactas. Una *lectura* de lo que hace una de esas razones pertenece a la capa 2: va firmada, dice qué habla en su contra y qué la desmentiría, y solo una persona puede aceptarla.
+
+Ibáñez ayuda a ver por qué hacen falta las dos cosas. Cada región de un texto tiene su propia lógica, y hay que seguirla desde dentro (1979, p. 343). Pero un análisis que se queda ahí «disipa toda la fuerza», y hay que recuperar la situación (p. 344). Dicho a nuestra manera: razonar desde las palabras es un paso necesario, y lo que las palabras hicieron a alguien necesita una huella fuera de ellas.
+
 El vocabulario de Foucault pertenece casi por entero a la capa 2. Si tuviéramos un campo llamado *biopolítica*, lo llenaríamos con nuestra teoría y luego la encontraríamos allí.
 
 ### 9.2 De la teoría a los campos
@@ -800,6 +813,7 @@ El vocabulario de Foucault pertenece casi por entero a la capa 2. Si tuviéramos
 | Nadie *es* marginal sin más: alguien lo dice | Para cada etiqueta de grupo: quién habla (`speaker`, `speaker_id`), la palabra exacta (`term`), su postura (`stance`) y la fecha. La lista de grupos de una persona es solo un índice de estos datos |
 | Citar una palabra no es adoptarla | La postura: la refiere de otros (`reports`), la afirma (`affirms`), la niega (`denies`), la duda (`doubts`), o acepta la palabra pero discute sus motivos (`disputes_grounds`) |
 | La gente habla bajo presión | Si estaba coaccionada (`coercion`), cuándo se dijeron las palabras (`date_said`) y a quién se lo había oído (`heard_from`) |
+| Las palabras hacen cosas | La razón con sus palabras exactas, quién la da, a quién, y a qué responde (`arguments`, `argument_texts`, `argument_links`); si se dice solo como suposición (`even_if`); y, aparte, lo que hace (`argument_readings`), con un `level`: lo cuenta el documento, lo muestran las palabras, o no se puede saber |
 | Ordenado no es hecho | En las afirmaciones, su carácter (`modality`): consta, alegado, cargo, pedido, sentenciado, ordenado o deducido. En los sucesos (`reality`): entre otros, establecido, alegado, ordenado, intentado o discutido |
 | ¿Excluido *de qué*, y *por quién*? | Para cada efecto en una persona (un «impacto»): el lado de la vida (`domain`), el medio (`mechanism`), lo que se negó o se concedió (`target`), quién lo hizo (`agent`) y el motivo que se da (`grounds`) |
 | Cómo vivía la gente, le pusieran o no una etiqueta | Sumas debidas, pagadas o poseídas (`money`: salario, renta, préstamo, dote, impuesto, limosna y otras), con la cantidad y la unidad como las cuenta la fuente; vivienda, casa, alfabetización y hambre (`claim_codes`) |
@@ -824,7 +838,7 @@ Las cifras son las de la versión 6.0.2, de diciembre de 2026.
 - *Los impactos* no tienen un campo para su final. Por ahora va en la cita y en la nota. Quién puso en marcha un documento (`started_by`) y el motivo de un viaje (`why`) tienen su sitio, y sigue vacío. Los papeles `petitioner` y `complainant` ayudan en parte con lo primero.
 - *La respuesta a una petición* tiene un campo (`response`, con el valor `no_known_answer`), lleno hasta ahora en 608 de 4.529 sucesos.
 - *El motivo de una etiqueta* (`grounds`) sigue casi siempre vacío: lo tienen 180 de 7.619 etiquetas de grupo. Así que todavía no podemos decir en qué motivos se apoyan las etiquetas.
-- *Lo que hacen las palabras.* Ningún campo une una palabra con lo que vino después, ni dice a quién se dijo. La marca de que algo se preguntó (`modality: asked`) existe y ninguna afirmación la usa todavía, y solo 137 de 80.043 afirmaciones nombran el acto en que se dijo algo (`said_in`). Se puede nombrar al escribano de un suceso, pero no unirlo a las palabras. Estas cifras son de la versión 6.0.38. Se está probando una manera de anotarlo.
+- *Lo que hacen las palabras.* En una afirmación, ningún campo une una palabra con lo que vino después, ni dice a quién se dijo. La marca de que algo se preguntó (`modality: asked`) existe y ninguna afirmación la usa todavía, y solo 137 de 80.043 afirmaciones nombran el acto en que se dijo algo (`said_in`). Se puede nombrar al escribano de un suceso, pero no unirlo a las palabras. Estas cifras son de la versión 6.0.38. La versión 6.0.41 trajo las tablas de argumentos, que sí dicen a quién habla alguien, quién eligió las palabras y a qué responden. De momento solo cubren ocho documentos: 398 argumentos y 15 lecturas, todas aceptadas por el dueño del proyecto. En todo lo demás el hueco sigue: en esa versión 161 de 86.101 afirmaciones nombran el acto, y ninguna está marcada como pregunta.
 - *La lista de grupos* del registro de una persona no nombra a ningún hablante. Hay que leerla como un índice y no como una atribución. En los sucesos, `named_by` dice de quién es la palabra.
 
 Cada registro tiene además un nivel (`level`: principal, relacionado o contexto). Es una decisión nuestra sobre el alcance, y ahí es la propia base de datos la que traza una línea entre lo marginal y lo demás.
@@ -836,6 +850,8 @@ Las primeras hipótesis y búsquedas las introdujo una IA a partir de los inform
 Ninguna página muestra por sí sola quién y qué hacía marginal a la gente, así que registramos las partes: las prácticas, como sucesos con un medio y un resultado; los discursos, como palabras literales, motivos declarados y cadenas de normas; las instituciones, como emisoras de documentos *(previsto)*; y los agentes, cuando la fuente los nombra. Cómo funcionaron juntos es un argumento de la capa 2 (§9.1).
 
 La primera auditoría encontró un hablante con nombre detrás de la mayoría de las etiquetas que ponen los vecinos, y detrás de casi ninguna de las que ponen la Inquisición o los jueces. Se debe a cómo extrajimos los datos, y quizá al archivo. Esconde quién usó el poder.
+
+Ibáñez describe un peligro que corre toda compilación. Hablando de los textos sagrados y legales de la Iglesia, dice que compilar borra que «alguien dijo algo» en algún momento y lugar, y hace que parezca una verdad necesaria (1979, p. 194). Una base de datos también es una compilación. Por eso aquí una afirmación sin quien la dice, sin su fecha y sin su papel está incompleta, y por eso un resumen no debe convertir «un vecino dijo» en «era».
 
 ### 9.5 Lecciones de la auditoría de la primera carga
 
@@ -883,7 +899,9 @@ Estas son las objeciones más fuertes que conocemos.
 
 8. **Negarse a concluir también es una postura.** La neutralidad puede favorecer a quien se benefició del silencio. El proyecto evita conclusiones sobre *orígenes y causas*, pero no debe dudar en decir lo que muestra un documento: que la Inquisición azotó a un mendigo en 1569, o que a tres hermanos se les permitió quedarse. Y al etiquetar a la gente con más cuidado quizá solo estemos perfeccionando el tipo de registro que la señaló. Nuestra única respuesta es mantener nuestras etiquetas a la vista y abiertas a discusión.
 
-9. **Lo redactaron sistemas de IA a partir de búsquedas.** Esos sistemas reproducen la versión más conocida de cada autor y aplanan los desacuerdos. También tienden a dar la razón a quien encarga el trabajo. Hasta ahora sus críticos también han sido sistemas de IA. Hacen falta lectores humanos hostiles.
+9. **Lo redactaron sistemas de IA a partir de búsquedas.** Esos sistemas reproducen la versión más conocida de cada autor y aplanan los desacuerdos. También tienden a dar la razón a quien encarga el trabajo. Hasta ahora sus críticos también han sido sistemas de IA. Hacen falta lectores humanos hostiles. Ibáñez da otra razón: para él ningún procedimiento como los que usa un ordenador puede producir la unidad de un discurso. Una persona tiene que intuirla, y después hay que poner a prueba esa intuición (1979, p. 320). Por eso aquí una IA propone una lectura y no la da por cerrada.
+
+10. **Buscar la verdad sobre la gente puede ser repetir al inquisidor.** Ibáñez termina su libro de 1979 diciendo que toda persecución del bien y la verdad es inquisitorial, y que la encuesta, el examen y la confesión pertenecen a esa estrategia (pp. 360-361). Nosotros buscamos a personas a las que buscaron unas oficinas, con los papeles de esas mismas oficinas, y preguntamos cómo de segura es cada cosa. *No lo seguimos hasta el final.* Sin preguntar qué es seguro, un cargo y un hecho parecerían iguales, y eso favorecería a quien acusa. Pero la objeción pone límites: la ficha de una persona no es un veredicto, una duda se queda escrita, y a nadie se le da un grupo para completar una tabla.
 
 ### Cómo cambiar este documento
 

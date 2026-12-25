@@ -4,7 +4,7 @@ A document tells us things, and it also does things. To say that a man is a Jew 
 
 The Spanish sociologist **Jesús Ibáñez** (*Más allá de la sociología*, 1979) looks at both sides of a discourse. He works on what he calls the "función «conativa»" of language: the practical effect on the person who receives it (p. 323). We take that question from him. The rules below are ours, and he is not responsible for them.
 
-*This page explains how to read the words quoted in this database. The database does not yet have a field for what a word does. A way of recording it is being tested.*
+*This page explains how to read the words quoted in this database. Since release 6.0.41 the database can keep the reasons that a document gives and, apart, a reading of what they do ([how](ARGUMENTS.md)). So far this covers only eight documents.*
 
 ## Three cases
 
@@ -15,7 +15,7 @@ Pedro Coen, a Jewish pedlar of small wares, was tried by the Inquisition in 1753
 - **What the words say:** that he changes religion with his company.
 - **What they do:** they get him thrown out. The document itself makes the link.
 
-**How we would keep it:** as something the document tells, with its source. It is still a story told in a trial, and not a proven fact.
+**How we keep it:** as something the document tells (`document_tells`), with its source. This trial has not been entered in that way yet. It is still a story told in a trial, and not a proven fact.
 
 ### The words themselves show it
 
@@ -24,7 +24,7 @@ In 1595 Francisco Hernández was accused of being a gitano and a vagrant. His si
 - **What the words say:** that he is not a gitano, and has committed no crime.
 - **What they do:** two things. First they deny that the name fits him. Then they deny that the name is enough to punish anybody. A record that said only "denies being a gitano" would lose the second.
 
-**How we would keep it:** as an inference, with the exact words and the steps. The second argument is a supposition, and must never be read as an admission.
+**How we keep it:** as an inference (`words_show`), with the exact words, what speaks against it and what would disprove it. This one is in the database, and a person has accepted it. The second argument is a supposition, and must never be read as an admission.
 
 ### We cannot tell from the text alone
 
@@ -33,7 +33,7 @@ In 1761 Melchora Fernández Jiménez, a prisoner of the Inquisition, said that s
 - **What the words say:** that they call her morisca.
 - **What they do:** we do not know. The word may be the reason for the blow, an excuse for it, or one more blow.
 
-**How we would keep it:** as an open question, or as a signed reading with another reading beside it.
+**How we keep it:** as an open question (`cannot_tell`), with what each reading has against it. This trial has not been entered in that way yet.
 
 ## What to ask of a quotation
 
@@ -47,14 +47,15 @@ In 1761 Melchora Fernández Jiménez, a prisoner of the Inquisition, said that s
 
 - **Who says each name**, and whether they affirm it, deny it or only repeat it. When nobody noted this, the record says that it was assumed.
 - **Some documents with their whole text**, so that a sentence can be read in its place.
+- **In eight documents, the reasons given**: 398 of them, with who gives them, who chose the words, to whom, and which reason answers which. Fifteen readings say what some of them do. An AI proposed them and a person accepted them.
 
-And what it does not show yet:
+And what it does not show yet, outside those eight documents:
 
 - **The question.** There is a way to mark that something was asked, and no statement uses it so far. No field says to whom somebody was speaking.
 - **The hand.** The clerk of an event can be named, but nothing ties the clerk to the words.
 - **The effect.** No field ties a word to what followed.
 
-*Checked in release 6.0.38 (25 December 2026).*
+*Checked in release 6.0.41 (25 December 2026).*
 
 ## What we do not do
 
