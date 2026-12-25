@@ -70,3 +70,9 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [gitanos-mombeltran-1595-01](gitanos-mombeltran-1595-01/report.md) | 6.0.36 | The lawsuit of Jorge de Soto and Francisco Hernández, Mombeltrán, 1595: whole text |
 | [inquisicion-barcelona-01](inquisicion-barcelona-01/report.md) | 6.0.36 | The first penitents of the Inquisition in Barcelona, 1487-1488 |
 | [inquisicion-barcelona-02](inquisicion-barcelona-02/report.md) | 6.0.36 | The people burnt by the Inquisition in Barcelona in January and May 1488 |
+| [segundas-lecturas-02](segundas-lecturas-02/report.md) | 6.0.37 | second reading of the register of Majorca: the family of Juanot Forteza |
+| [cedulas-gitanos-moriscos-1545-1592-01](cedulas-gitanos-moriscos-1545-1592-01/report.md) | 6.0.37 | six royal letters on egipcianos, gitanos, berberiscos and moriscos, 1545-1592 |
+| [pares-imagenes-06](pares-imagenes-06/report.md) | 6.0.37 | three lawsuits of the Chancillería of Valladolid read in their images: Violante 1508, the woman sold by Francisco Cardoso 1516, Cristóbal de Cantalapiedra 1578 |
+| [inquisicion-barcelona-03](inquisicion-barcelona-03/report.md) | 6.0.37 | the Inquisition in Barcelona, August 1488: the condemned and the second procession |
+| [inquisicion-barcelona-04](inquisicion-barcelona-04/report.md) | 6.0.37 | the Inquisition in Barcelona, 1489 |
+| [vaqueiros-prensa-15](vaqueiros-prensa-15/report.md) | 6.0.37 | 23 press pieces on the vaqueiros de alzada, 1879-1935 |
