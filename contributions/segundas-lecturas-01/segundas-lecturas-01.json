@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "batch": "segundas-lecturas-01",
+ "study": "several",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-25",
+ "reports": [
+  "segundas-lecturas-01/report.md"
+ ],
+ "sources": {
+  "barbara": {
+   "id": "F-0c05c3bcf254",
+   "shelfmark": "AHN, Inquisición, 93, Exp.7",
+   "type": "case_file",
+   "date": "1625-09-20",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4441984",
+   "pares_id": "4441984",
+   "method": "image"
+  }
+ },
+ "persons": {},
+ "collectives": {},
+ "events": {},
+ "claims": [
+  {
+   "subject": "P-f530a1df5cc6",
+   "predicate": "testimony",
+   "value": "pidió una compañera de cárcel por sus achaques de corazón",
+   "date": "1625-09-20",
+   "place": "Madrid",
+   "source": "barbara",
+   "page": "imagen 2",
+   "method": "image",
+   "quote": "me a pedido, que atento unos achaques de coraçon, se le de compañera de carcel",
+   "speaker": "inquisition",
+   "heard_from": "P-f530a1df5cc6",
+   "coercion": "prisoner",
+   "modality": "recorded",
+   "speaker_id": "not named in the report",
+   "said_in": "E-de1b4ab5b77d",
+   "reading_confidence": 93,
+   "note": "Lo cuenta el inquisidor de Madrid, el doctor Alonso Téllez Girón, en la carta con la que envía la confesión."
+  },
+  {
+   "subject": "P-f530a1df5cc6",
+   "predicate": "testimony",
+   "value": "el inquisidor duda de que alguien se atreva a estar con ella en la celda",
+   "date": "1625-09-20",
+   "place": "Madrid",
+   "source": "barbara",
+   "page": "imagen 2",
+   "method": "image",
+   "quote": "yo dudo que a de aber quien se atreba a estar con ella",
+   "speaker": "inquisition",
+   "modality": "recorded",
+   "speaker_id": "not named in the report",
+   "said_in": "E-de1b4ab5b77d",
+   "reading_confidence": 90,
+   "note": "No dice por qué."
+  }
+ ],
+ "checks": [
+  {
+   "passage": "T-40fb18cdf942",
+   "second_passage": "T-6048a0da792c",
+   "blind": false,
+   "result": "differs",
+   "differing_words": "«e se echo con ella syendo xpiana» / «e se echo con ella no syendo xpiana»",
+   "preferred": "T-6048a0da792c",
+   "reason": "Se ha mirado otra vez la imagen 110: el «no» está escrito y se lee bien. A la primera lectura le falta, y sin él la acusación dice lo contrario. El resto de esa lectura no se ha vuelto a comprobar entero.",
+   "reader": "ai_model",
+   "checked_on": "2026-12-25"
+  }
+ ]
+}

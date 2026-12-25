@@ -74,7 +74,7 @@ def main(args):
         for p in F:
             try: d=json.load(open(p,encoding='utf-8'))
             except Exception as x: print(f'{p}: unreadable JSON: {x}'); wrong=1; continue
-            E,A=VA.validate(d,p,known); lost=[r for r in d.get('reports') or [] if not os.path.isfile(os.path.join(BASE,'contributions',str(r)))]
+            E,A=VA.validate(d,p,known,new=True); lost=[r for r in d.get('reports') or [] if not os.path.isfile(os.path.join(BASE,'contributions',str(r)))]
             when=loaded().get(str(d.get('batch')))   # its corrections are already made: "before" is no longer what the database says
             if when: print(f'{d["batch"]} is already in the database, since release {when}. To change it now, write a new batch with corrections')
             else: e,a=worse(d); E+=e; A+=a
