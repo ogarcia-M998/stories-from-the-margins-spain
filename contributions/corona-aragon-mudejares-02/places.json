@@ -1,0 +1,46 @@
+{
+ "places": [
+  {
+   "id": "L-monforte-del-cid-alicante",
+   "name": "Monforte del Cid",
+   "type": "town",
+   "province": "Alicante",
+   "region": "Comunidad Valenciana",
+   "country": "España",
+   "lat": 38.38027,
+   "lon": -0.7285,
+   "radius_km": 2,
+   "coordinate_origin": "gazetteer",
+   "checked": 1,
+   "note": "Monforte, lugar del rey entre Alicante y Elche."
+  },
+  {
+   "id": "L-cella-teruel",
+   "name": "Cella",
+   "type": "village",
+   "province": "Teruel",
+   "region": "Aragón",
+   "country": "España",
+   "lat": 40.45325,
+   "lon": -1.2875,
+   "radius_km": 2,
+   "coordinate_origin": "gazetteer",
+   "checked": 1,
+   "note": "Cella, donde estaban los inquisidores en febrero de 1485."
+  }
+ ],
+ "wordings": {
+  "Cella (Teruel)": {
+   "id": "L-cella-teruel",
+   "confidence": 95
+  },
+  "Monforte del Cid (Alicante)": {
+   "id": "L-monforte-del-cid-alicante",
+   "confidence": 92
+  },
+  "Annahuir (Xàtiva, Valencia)": {
+   "id": "L-xativa-valencia",
+   "confidence": 80
+  }
+ }
+}
