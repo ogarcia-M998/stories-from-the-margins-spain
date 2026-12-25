@@ -22,3 +22,4 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [corona-aragon-ciutadella-1558-01](corona-aragon-ciutadella-1558-01/report.md) | 6.0.13 | The people of Ciutadella de Menorca carried off in 1558, and their ransoms |
 | [corona-aragon-ibiza-1536-01](corona-aragon-ibiza-1536-01/report.md) | 6.0.14 | The people taken captive in Ibiza in 1536, and the money for their ransoms |
 | [corona-aragon-cautivos-04](corona-aragon-cautivos-04/report.md) | 6.0.14 | Captives and ransoms in the chancery registers of the Crown of Aragon, 1484-1558 |
+| [corona-aragon-teruel-1504-01](corona-aragon-teruel-1504-01/report.md) | 6.0.15 | The converted Muslims of Teruel and their agreement with the council, 1504 |
