@@ -1,0 +1,1717 @@
+{
+ "schema": 3,
+ "batch": "redes-vaqueiros-02",
+ "study": "vaqueiros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "redes-vaqueiros-02/report.md"
+ ],
+ "sources": {
+  "g": {
+   "id": "F-b556cd0c3b97",
+   "shelfmark": "M. Hernández Barrios, Los vaqueros de alzada de las brañas de invierno de Gozón (Ería, 2025-1)",
+   "type": "article",
+   "date": "2025",
+   "method": "study"
+  },
+  "h": {
+   "id": "F-f1249f297f5a",
+   "shelfmark": "ARCHV, Sala de Hijosdalgo, caja 1146,16",
+   "title": "Pleito de Pedro Álvarez, vecino de Saliencia, concejo de Somiedo (Asturias) y residente en el de Gozón (Asturias).",
+   "type": "case_file",
+   "date": "1773..1775",
+   "pares_id": "472002",
+   "method": "catalogue"
+  },
+  "l": {
+   "id": "F-489c566d8a64",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 3458,23",
+   "type": "case_file",
+   "date": "1780-11-18",
+   "method": "image"
+  },
+  "m": {
+   "id": "F-d7bff67a22fd",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 3371,35",
+   "type": "case_file",
+   "date": "1773-11-16",
+   "method": "image"
+  },
+  "d": {
+   "id": "F-503e7792a453",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 3914,24",
+   "type": "case_file",
+   "date": "1832-02-16",
+   "method": "image"
+  },
+  "z": {
+   "id": "F-90031ec28a1d",
+   "shelfmark": "ARCHV, Pl. Civiles, Zarandona y Balboa (Olv), caja 944,11",
+   "type": "case_file",
+   "date": "1583-12-06..1584-03-28",
+   "method": "image"
+  },
+  "e": {
+   "id": "F-63805eb554d9",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1508,47",
+   "type": "case_file",
+   "date": "1584-06-05",
+   "method": "image"
+  },
+  "t": {
+   "id": "F-cfd8defea519",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1599,12",
+   "type": "case_file",
+   "date": "1587-12-19",
+   "method": "image"
+  },
+  "o": {
+   "id": "F-727284367d5d",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 2395,30",
+   "type": "case_file",
+   "date": "1624-07-08",
+   "method": "image"
+  },
+  "a": {
+   "id": "F-a6ecce7c74d5",
+   "shelfmark": "BNE, 2/31995",
+   "title": "B. Acevedo y Huelves, Los vaqueiros de alzada en Asturias (Oviedo, 1893)",
+   "type": "book",
+   "date": "1893",
+   "method": "study"
+  },
+  "n": {
+   "id": "F-ec7da243697a",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1563,12",
+   "type": "case_file",
+   "date": "1586-10-13",
+   "method": "image"
+  },
+  "c": {
+   "shelfmark": "ARCHV, Sala de Hijosdalgo, caja 1293,6",
+   "title": "Pleito de hidalguía de Domingo de Gayo y Pedro, vecinos de la braña de la Candanosa, y de José, vecino de Madrid",
+   "type": "case_file",
+   "date": "1780..1785",
+   "pares_id": "478543",
+   "method": "catalogue"
+  }
+ },
+ "persons": {
+  "fgn": {
+   "name": "Fernando García, marido de María de Nio",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Marido de María de Nio, vaquera de la braña de Vildedo. Había muerto antes de julio de 1770."
+  },
+  "smy": {
+   "name": "Santiago Mayo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Marido de María García, vaquera de Revillinas. Había muerto antes de enero de 1768."
+  },
+  "jcb": {
+   "name": "Juan de Castro, marido de Catalina Barrera",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Marido de Catalina Barrera, de la braña de Vildedo. Había muerto antes de agosto de 1736."
+  },
+  "jbr": {
+   "name": "Juan Brabo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Marido de Magdalena Álvarez, vaquera de Las Cerezales. Había muerto antes de agosto de 1736."
+  },
+  "arv": {
+   "name": "Alonso Rubio, marido de Magdalena",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Marido de Magdalena Rubio, de la braña de Vildedo. Había muerto antes de agosto de 1736."
+  },
+  "mbu": {
+   "name": "Miguel Bueno",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Marido de Antonia Mayo, vaquera de Las Lindes y El Dibumal. Había muerto antes de junio de 1826."
+  },
+  "jgp": {
+   "name": "Juan García, marido de Manuela Parrondo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Marido de Manuela Parrondo, vaquera de Las Lindes y El Dibumal. Había muerto antes de junio de 1826."
+  },
+  "ibg": {
+   "name": "Isidoro Bueno Gayo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Marido de Bárbara Ardura, de Braña-Escardén. Había muerto antes de 1826. En otro papel del pleito lo llaman Isidro Gayo.",
+   "spellings": [
+    "Isidoro Bueno Gayo",
+    "Isidro Gayo"
+   ]
+  },
+  "jrr": {
+   "name": "Juan Rubio, marido de María Rubia",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Marido de María Rubia, de la braña de Cerecedo del Monte, en Tineo. Había muerto antes de 1577."
+  },
+  "pce": {
+   "name": "Pedro de Cerecedo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Marido de Mayor, de la braña de Cerecedo del Monte, en Tineo. Había muerto antes de 1579. Había pagado algo por los pastos.",
+   "spellings": [
+    "Pedro Cerecedo",
+    "Pedro Cerredo"
+   ]
+  },
+  "fgp": {
+   "name": "Fernando García, padre de Fernando",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Padre de un Fernando García al que apuntaron en 1698 con los vaqueros del coto de Lavio.",
+   "not_to_confuse_with": "Fernando García, su hijo, del padrón de 1698."
+  },
+  "jfb": {
+   "name": "Juan Fernández Balledor, el padre",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Padre de Juan Fernández Balledor, vecino del Vidural, en Navia, e hijo de Domingo. Solo lo nombra la lista de 1801."
+  },
+  "dfb": {
+   "name": "Domingo Fernández Balledor",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Abuelo de Juan Fernández Balledor, vecino del Vidural, en Navia. La lista de 1801 lo da por noble conocido."
+  },
+  "dbl": {
+   "name": "Domingo Blanco",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Padre de Antonia Blanco, que se casó en 1711 en San Salvador de Éndriga, en Somiedo. El catálogo no lo llama vaquero."
+  },
+  "dni": {
+   "name": "Dominga Nieto",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Madre de Antonia Blanco, que se casó en 1711 en San Salvador de Éndriga, en Somiedo. El catálogo no la llama vaquera."
+  },
+  "mal": {
+   "name": "María Álvarez, mujer de Miguel Álvarez",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Abuela de Pedro Álvarez Argüelles y mujer de Miguel Álvarez, vecino de Torrestío. Vivía a finales del siglo XVII."
+  },
+  "jac": {
+   "name": "Jacinto Álvarez Argüelles",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Hijo de Pedro Álvarez Argüelles, vaquero de alzada de Gozón. Su padre lo nombró en 1773 al probar que era noble.",
+   "spellings": [
+    "Jacinto",
+    "Jacinto Álvarez de Argüelles"
+   ]
+  },
+  "fra": {
+   "name": "Francisco Álvarez Argüelles",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Hijo de Pedro Álvarez Argüelles, vaquero de alzada de Gozón. Su padre lo nombró en 1773 al probar que era noble.",
+   "spellings": [
+    "Francisco",
+    "Francisco Álvarez Argüelles"
+   ]
+  },
+  "dgy": {
+   "name": "Domingo de Gayo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vecino de la braña de la Candanosa, en Valdés, que entre 1780 y 1785 probó con sus hermanos que era noble. El catálogo no lo llama vaquero.",
+   "spellings": [
+    "Domingo de Gayo"
+   ]
+  },
+  "pgy": {
+   "name": "Pedro de Gayo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vecino de la braña de la Candanosa, en Valdés, que entre 1780 y 1785 probó con sus hermanos que era noble. El catálogo no lo llama vaquero."
+  },
+  "jgy": {
+   "name": "José de Gayo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vecino de Madrid. Entre 1780 y 1785 probó, con Domingo y Pedro de la braña de la Candanosa, que era noble. Era hijo de Juan Gayo."
+  },
+  "jua": {
+   "name": "Juan Gayo, nacido en Naraval",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Nació en Naraval, en Tineo, en 1711, hijo de Clemente Gayo. Fue padre de los Gayo de la braña de la Candanosa que probaron su nobleza hacia 1780."
+  },
+  "cle": {
+   "name": "Clemente Gayo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Abuelo de los Gayo de la braña de la Candanosa que probaron su nobleza hacia 1780. Su hijo Juan nació en Naraval, en Tineo, en 1711."
+  },
+  "dvc": {
+   "name": "Diego Valdés Coalla",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Señor de la casa de Manzaneda, en Gozón. En 1706 cedió una casa y tierras al vaquero Torivio Lorenzo."
+  },
+  "hdl": {
+   "name": "[Hija de Domingo Lorenzo, casada con Francisco Riesgo]",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Hija de Domingo Lorenzo y mujer de Francisco Riesgo, vaqueros de alzada de Gozón. El papel de 1716 habla de yerno y suegro y no dice cómo se llamaba."
+  },
+  "and": {
+   "name": "Andrés Lorenzo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vaquero de alzada, vecino de Saliencia, establecido en Gozón. En 1731 arrendó con su hermano Juan un pasto de invierno en Ambiedes."
+  },
+  "jlo": {
+   "name": "Juan Lorenzo, hermano de Andrés",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vaquero de alzada, vecino de Saliencia, establecido en Gozón. En 1731 arrendó con su hermano Andrés un pasto de invierno en Ambiedes."
+  },
+  "amg": {
+   "name": "Antonio Menéndez Granda",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Cura. En 1731 arrendó a los hermanos Andrés y Juan Lorenzo, vaqueros, un pasto de invierno en Ambiedes, en Gozón."
+  },
+  "mfb": {
+   "name": "Manuel Fernández Balán",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vaquero de alzada de Las Cabañas, en Gozón. En 1773 tenía un caballo viejo y ciego de un ojo y un potro flaco."
+  },
+  "lul": {
+   "name": "Luisa Lorenzo",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Viuda de Manuel Fernández Balán, de Las Cabañas, en Gozón. Pedro Fernández Balán tenía que darle casa."
+  },
+  "pfb": {
+   "name": "Pedro Fernández Balán",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Inquilino de Las Cabañas, en Gozón, obligado a dar casa a Luisa Lorenzo, viuda de Manuel Fernández Balán."
+  },
+  "flo": {
+   "name": "Francisco López, inquilino en 1778",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vaquero de alzada, inquilino de la casa de Manzaneda en La Cabrera, en Gozón, en 1778, con su sobrino Antonio."
+  },
+  "alo": {
+   "name": "Antonio López, sobrino de Francisco",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vaquero de alzada, inquilino de la casa de Manzaneda en La Cabrera, en Gozón, en 1778, con su tío Francisco."
+  },
+  "frr": {
+   "name": "Francisca Rodríguez",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vaquera de alzada de Gozón. Se casó con Miguel Nieto en 1792."
+  },
+  "mni": {
+   "name": "Miguel Nieto",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vaquero de alzada de Gozón. Se casó con Francisca Rodríguez en 1792."
+  },
+  "pra": {
+   "name": "[Padre de Rosa Alonso]",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Padre de Rosa Alonso, vaquera de alzada de Gozón. En 1785 él y sus hijos se opusieron a que se casara con un hombre de Luanco."
+  },
+  "nov": {
+   "name": "[Novio de Rosa Alonso, de Luanco]",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Hombre de Luanco que en 1785 iba a casarse con Rosa Alonso, vaquera de alzada. La familia de ella se opuso."
+  },
+  "mfm": {
+   "name": "[Madre de Baltasar Fernández Maurín]",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Viuda, madre de Baltasar Fernández Maurín, de Las Cabañas, en Gozón, a quien la leva se llevó en 1762."
+  },
+  "mao": {
+   "name": "María Alonso, criada de Alejo de Ovies",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vaquera de alzada, criada del comerciante Alejo de Ovies. Se casó con un joven de Luanco. Fue la única boda fuera del grupo que halló el estudio."
+  },
+  "ovi": {
+   "name": "Alejo de Ovies",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Comerciante. Tenía de criada a María Alonso, vaquera de alzada, hacia 1765 o 1773."
+  },
+  "mzo": {
+   "name": "[Joven de Luanco casado con María Alonso]",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Joven de Luanco que se casó hacia 1765 o 1773 con María Alonso, vaquera de alzada y criada."
+  },
+  "mye": {
+   "name": "Martín, yerno de Marcos Antón",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Yerno del vaquero Marcos Antón, de la braña de Hordial, en Tineo. En 1583 salió fiador por los nueve reales que pedían a Juan Feito por sus cerdos."
+  },
+  "iva": {
+   "name": "Inés de Valdés",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Mujer de Lope de Miranda, señor del coto de Sangoñedo, en Tineo. En 1583 le leyeron un mandamiento dirigido a su marido."
+  },
+  "dgm": {
+   "name": "Diego García de Miranda",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Hijo de Lope de Miranda, señor del coto de Sangoñedo, en Tineo. En 1583 le leyeron un mandamiento dirigido a su padre."
+  }
+ },
+ "claims": [
+  {
+   "subject": "P-23d447fb64e8",
+   "predicate": "spouse_of",
+   "object": "fgn",
+   "source": "m",
+   "page": "img. 50",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Maria de Nio viuda de fernando Garcia"
+  },
+  {
+   "subject": "P-65f5428dea12",
+   "predicate": "spouse_of",
+   "object": "smy",
+   "source": "m",
+   "page": "img. 44",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Maria Garcia viuda de Santiago Maio"
+  },
+  {
+   "subject": "P-e351e09e9f82",
+   "predicate": "spouse_of",
+   "object": "jcb",
+   "source": "m",
+   "page": "img. 18",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Cathalina Barrera viuda de Juan De Castro"
+  },
+  {
+   "subject": "P-ee654f18ee21",
+   "predicate": "spouse_of",
+   "object": "jbr",
+   "source": "m",
+   "page": "img. 18",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Magdalena Albarez viuda de Juan Brabo"
+  },
+  {
+   "subject": "P-d3b315e5bed2",
+   "predicate": "spouse_of",
+   "object": "arv",
+   "source": "m",
+   "page": "img. 18",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Magdalena Ruvio viuda de Alonso Rubio"
+  },
+  {
+   "subject": "P-893b5072559a",
+   "predicate": "spouse_of",
+   "object": "mbu",
+   "source": "d",
+   "page": "img. 2 y 32",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-b1a8db100dca",
+   "predicate": "spouse_of",
+   "object": "jgp",
+   "source": "d",
+   "page": "img. 2 y 32",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-c12d7fd065de",
+   "predicate": "spouse_of",
+   "object": "ibg",
+   "source": "d",
+   "page": "img. 30 y 31",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-097f0bea47c7",
+   "predicate": "spouse_of",
+   "object": "jrr",
+   "source": "t",
+   "page": "img. 3",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-a9307d50defb",
+   "predicate": "spouse_of",
+   "object": "pce",
+   "source": "t",
+   "page": "img. 6",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "que fue de pedro cerredo su marido defunto"
+  },
+  {
+   "subject": "P-8666f4add2ef",
+   "predicate": "sibling_of",
+   "object": "P-8de74e8beb58",
+   "source": "m",
+   "page": "img. 12",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juan Rodriguez por si e Francisco Rodriguez su hermano"
+  },
+  {
+   "subject": "fgp",
+   "predicate": "father_of",
+   "object": "P-d094bb4d3a02",
+   "source": "l",
+   "page": "img. 47",
+   "basis": "written",
+   "modality": "recorded",
+   "tie_kind": "birth",
+   "note": "El padrón lo llama hijo legítimo de otro Fernando García."
+  },
+  {
+   "subject": "jfb",
+   "predicate": "father_of",
+   "object": "P-c0aa560b2ca4",
+   "source": "a",
+   "page": "p. 89",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juan Fernandez Balledor, hijo lejítimo de otro Juan Frz. Balledor y nieto de Domingo Frz. Balledor hijodalgo notorio",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "dfb",
+   "predicate": "father_of",
+   "object": "jfb",
+   "source": "a",
+   "page": "p. 89",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juan Fernandez Balledor, hijo lejítimo de otro Juan Frz. Balledor y nieto de Domingo Frz. Balledor hijodalgo notorio",
+   "tie_kind": "birth",
+   "note": "Dice nieto de Domingo e hijo de Juan. Se entiende abuelo por parte de padre, porque lleva su apellido."
+  },
+  {
+   "subject": "P-be6bfaf248f8",
+   "predicate": "mother_of",
+   "object": "P-740884566d51",
+   "source": "e",
+   "page": "img. 3",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 68,
+   "arguments": [
+    "+ El papel nombra a Pedro Martínez y enseguida «a mayor su madre».",
+    "- «Su madre» puede serlo de más de uno, y antes van tres Feito y otro hombre."
+   ],
+   "quote": "e pedro martinez «vecinos del acebadal» e «a mayor su madre»",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-740884566d51",
+   "predicate": "relative_of",
+   "object": "P-9854dd3ea2e4",
+   "source": "e",
+   "page": "img. 3",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 58,
+   "arguments": [
+    "+ Los dos se llaman Martínez en la misma braña, con cuatro años entre un papel y otro.",
+    "- Alonso Martínez es hermano de Martín Feito, así que allí el apellido no dice de qué casa era cada uno."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "dbl",
+   "predicate": "father_of",
+   "object": "P-8637f0f06774",
+   "source": "h",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Casó con Antonia Blanco, hija de Domingo Blanco y de Dominga Nieto, en San Salvador de Éndriga (Somiedo), el 13 de octubre de 1711",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "dni",
+   "predicate": "mother_of",
+   "object": "P-8637f0f06774",
+   "source": "h",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Casó con Antonia Blanco, hija de Domingo Blanco y de Dominga Nieto, en San Salvador de Éndriga (Somiedo), el 13 de octubre de 1711",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "dbl",
+   "predicate": "spouse_of",
+   "object": "dni",
+   "source": "h",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Casó con Antonia Blanco, hija de Domingo Blanco y de Dominga Nieto, en San Salvador de Éndriga (Somiedo), el 13 de octubre de 1711"
+  },
+  {
+   "subject": "P-8637f0f06774",
+   "predicate": "spouse_of",
+   "object": "P-1e90fa8b36cd",
+   "source": "h",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Casó con Antonia Blanco, hija de Domingo Blanco y de Dominga Nieto, en San Salvador de Éndriga (Somiedo), el 13 de octubre de 1711"
+  },
+  {
+   "subject": "P-52a212f67ee3",
+   "predicate": "spouse_of",
+   "object": "mal",
+   "source": "h",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Abuelo: Miguel Álvarez, vecino de Torrestío. Casó con María Álvarez"
+  },
+  {
+   "subject": "mal",
+   "predicate": "mother_of",
+   "object": "P-1e90fa8b36cd",
+   "source": "h",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Abuelo: Miguel Álvarez, vecino de Torrestío. Casó con María Álvarez",
+   "tie_kind": "birth",
+   "note": "La entrada la da por mujer del abuelo."
+  },
+  {
+   "subject": "P-4fb735115e40",
+   "predicate": "father_of",
+   "object": "jac",
+   "source": "h",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Hijos: Jacinto y Francisco",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-4fb735115e40",
+   "predicate": "father_of",
+   "object": "fra",
+   "source": "h",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Hijos: Jacinto y Francisco",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "jua",
+   "predicate": "father_of",
+   "object": "dgy",
+   "source": "c",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "tie_kind": "birth",
+   "note": "El informe anterior resume la entrada: padre, Juan Gayo, nacido en Naraval en 1711; abuelo, Clemente Gayo."
+  },
+  {
+   "subject": "jua",
+   "predicate": "father_of",
+   "object": "pgy",
+   "source": "c",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "tie_kind": "birth",
+   "note": "El informe anterior resume la entrada: padre, Juan Gayo, nacido en Naraval en 1711; abuelo, Clemente Gayo."
+  },
+  {
+   "subject": "jua",
+   "predicate": "father_of",
+   "object": "jgy",
+   "source": "c",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "tie_kind": "birth",
+   "note": "El informe anterior resume la entrada: padre, Juan Gayo, nacido en Naraval en 1711; abuelo, Clemente Gayo."
+  },
+  {
+   "subject": "cle",
+   "predicate": "father_of",
+   "object": "jua",
+   "source": "c",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "dgy",
+   "predicate": "possibly_same",
+   "object": "P-a7fe3c46346c",
+   "source": "c",
+   "page": "entrada del catálogo",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 30,
+   "arguments": [
+    "+ Mismo nombre, misma braña y los dos nobles.",
+    "- Pasan más de cuarenta años entre los dos papeles.",
+    "- Su padre nació en 1711: tendría unos ochenta años en 1824.",
+    "- En la lista de 1824 hay otro Domingo Gayo, hijo de José."
+   ]
+  },
+  {
+   "subject": "dvc",
+   "predicate": "father_of",
+   "object": "P-89fb87815ebb",
+   "source": "g",
+   "page": "p. 13, notas 18 y 19",
+   "basis": "written",
+   "modality": "recorded",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "dvc",
+   "predicate": "tied_to",
+   "object": "P-c038dcaee668",
+   "source": "g",
+   "page": "pp. 13-14, n. 22",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le cede una casa, chozas y tierra por una renta de dinero y manteca"
+  },
+  {
+   "subject": "P-89f7cd125601",
+   "predicate": "tied_to",
+   "object": "P-e6b52afeac3a",
+   "source": "g",
+   "page": "p. 14, n. 23",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le arrienda de por vida la finca en que vive, por dinero, manteca, vino y un viaje con un animal de carga"
+  },
+  {
+   "subject": "P-89f7cd125601",
+   "predicate": "tied_to",
+   "object": "P-2881a94bc1f8",
+   "source": "g",
+   "page": "p. 14, n. 23",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le arrienda de por vida la finca en que vive, por dinero, manteca, vino y un viaje con un animal de carga"
+  },
+  {
+   "subject": "P-51d33b67abbc",
+   "predicate": "tied_to",
+   "object": "P-43db0ec47179",
+   "source": "g",
+   "page": "p. 26, n. 56",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "los dos, de mancomunidad, a que, corridos los términos de la vía de Castilla, pagarán la cantidad",
+   "value": "sale fiador suyo cuando estaba preso por deudas en 1716"
+  },
+  {
+   "subject": "P-3da63b76e0d5",
+   "predicate": "tied_to",
+   "object": "P-43db0ec47179",
+   "source": "g",
+   "page": "p. 28, n. 68",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "sale fiador suyo cuando lo prendieron por desertor en 1726"
+  },
+  {
+   "subject": "P-51d33b67abbc",
+   "predicate": "father_of",
+   "object": "hdl",
+   "source": "g",
+   "page": "p. 26, n. 56",
+   "basis": "written",
+   "modality": "recorded",
+   "tie_kind": "birth",
+   "note": "Se sabe porque Domingo era suegro de Francisco."
+  },
+  {
+   "subject": "hdl",
+   "predicate": "spouse_of",
+   "object": "P-43db0ec47179",
+   "source": "g",
+   "page": "p. 26, n. 56",
+   "basis": "written",
+   "modality": "recorded",
+   "note": "Se sabe porque Domingo era suegro de Francisco."
+  },
+  {
+   "subject": "P-bb159d5e9c9d",
+   "predicate": "tied_to",
+   "object": "P-b0620ae936bd",
+   "source": "g",
+   "page": "pp. 8-9, n. 4",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le da ganado a medias (comuña): una vaca y dos terneros",
+   "date": "1734"
+  },
+  {
+   "subject": "P-bb159d5e9c9d",
+   "predicate": "tied_to",
+   "object": "P-25399283f562",
+   "source": "g",
+   "page": "pp. 8-9, n. 4",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le da ganado a medias (comuña): una vaca y un ternero",
+   "date": "1734"
+  },
+  {
+   "subject": "P-bb159d5e9c9d",
+   "predicate": "tied_to",
+   "object": "P-2fa445cc3533",
+   "source": "g",
+   "page": "pp. 8-9, n. 4",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le da ganado a medias (comuña): cinco vacas, una novilla y un ternero",
+   "date": "1734"
+  },
+  {
+   "subject": "P-bb159d5e9c9d",
+   "predicate": "tied_to",
+   "object": "P-3a80c51278b9",
+   "source": "g",
+   "page": "pp. 8-9, n. 4",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le da ganado a medias (comuña): cinco vacas y dos terneros",
+   "date": "1734"
+  },
+  {
+   "subject": "P-bb159d5e9c9d",
+   "predicate": "tied_to",
+   "object": "P-ef7732e14e64",
+   "source": "g",
+   "page": "pp. 8-9, n. 4",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le da ganado a medias (comuña): un buey, cinco vacas, tres terneros, una yegua y un potro",
+   "date": "1734"
+  },
+  {
+   "subject": "P-bb159d5e9c9d",
+   "predicate": "tied_to",
+   "object": "P-af1679b5e9bb",
+   "source": "g",
+   "page": "pp. 8-9, n. 4",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le da ganado a medias (comuña): tres vacas y cinco terneros",
+   "date": "1734"
+  },
+  {
+   "subject": "P-bb159d5e9c9d",
+   "predicate": "tied_to",
+   "object": "P-1cbb2085b5b6",
+   "source": "g",
+   "page": "pp. 8-9, n. 4",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le da ganado a medias (comuña): dos vacas y dos terneros",
+   "date": "1734"
+  },
+  {
+   "subject": "P-bb159d5e9c9d",
+   "predicate": "tied_to",
+   "object": "P-be3b531be6c1",
+   "source": "g",
+   "page": "pp. 8-9, n. 4",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le da ganado a medias (comuña): cuatro vacas y dos terneros",
+   "date": "1734"
+  },
+  {
+   "subject": "P-bb159d5e9c9d",
+   "predicate": "tied_to",
+   "object": "P-103d1db2642a",
+   "source": "g",
+   "page": "pp. 8-9, n. 4",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le da ganado a medias (comuña): dos bueyes, una vaca y un ternero",
+   "date": "1734"
+  },
+  {
+   "subject": "P-bb159d5e9c9d",
+   "predicate": "tied_to",
+   "object": "P-30677498ecd3",
+   "source": "g",
+   "page": "pp. 8-9, n. 4",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le da ganado a medias (comuña): seis vacas y once terneros",
+   "date": "1734"
+  },
+  {
+   "subject": "P-bb159d5e9c9d",
+   "predicate": "tied_to",
+   "object": "P-b3d4140d3667",
+   "source": "g",
+   "page": "pp. 8-9, n. 4",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le da ganado a medias (comuña): dos bueyes, dos vacas y una novilla",
+   "date": "1734"
+  },
+  {
+   "subject": "P-bb159d5e9c9d",
+   "predicate": "tied_to",
+   "object": "P-0e3ae5038987",
+   "source": "g",
+   "page": "pp. 8-9, n. 4",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le da ganado a medias (comuña): un potro",
+   "date": "1734"
+  },
+  {
+   "subject": "and",
+   "predicate": "sibling_of",
+   "object": "jlo",
+   "source": "g",
+   "page": "p. 20, n. 44",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "amg",
+   "predicate": "tied_to",
+   "object": "and",
+   "source": "g",
+   "page": "p. 20, n. 44",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le arrienda un pasto de invierno por dinero y manteca"
+  },
+  {
+   "subject": "amg",
+   "predicate": "tied_to",
+   "object": "jlo",
+   "source": "g",
+   "page": "p. 20, n. 44",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le arrienda un pasto de invierno por dinero y manteca"
+  },
+  {
+   "subject": "lul",
+   "predicate": "spouse_of",
+   "object": "mfb",
+   "source": "g",
+   "page": "p. 11, n. 13",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pfb",
+   "predicate": "tied_to",
+   "object": "lul",
+   "source": "g",
+   "page": "p. 11, n. 13",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "tiene que darle casa cuando ella queda viuda"
+  },
+  {
+   "subject": "mfb",
+   "predicate": "father_of",
+   "object": "pfb",
+   "source": "g",
+   "page": "p. 11, n. 13",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 62,
+   "arguments": [
+    "+ Mismo apellido, poco común, y Pedro tiene la obligación de dar casa a la viuda de Manuel.",
+    "- El estudio no dice qué parentesco tenían: puede ser hermano o sobrino."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "flo",
+   "predicate": "relative_of",
+   "object": "alo",
+   "source": "g",
+   "page": "pp. 14-15, n. 26",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "tío"
+  },
+  {
+   "subject": "frr",
+   "predicate": "spouse_of",
+   "object": "mni",
+   "source": "g",
+   "page": "p. 17, n. 38",
+   "basis": "written",
+   "modality": "recorded",
+   "date": "1792-04-24"
+  },
+  {
+   "subject": "P-630fe2434450",
+   "predicate": "spouse_of",
+   "object": "P-cf77c475ba43",
+   "source": "g",
+   "page": "p. 17, n. 37",
+   "basis": "written",
+   "modality": "recorded",
+   "date": "1757"
+  },
+  {
+   "subject": "pra",
+   "predicate": "father_of",
+   "object": "P-17028af18368",
+   "source": "g",
+   "page": "p. 30, n. 79",
+   "basis": "written",
+   "modality": "recorded",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-17028af18368",
+   "predicate": "betrothed_to",
+   "object": "nov",
+   "source": "g",
+   "page": "p. 30, n. 79",
+   "basis": "written",
+   "modality": "recorded",
+   "note": "Las amonestaciones se habían leído tres veces."
+  },
+  {
+   "subject": "mfm",
+   "predicate": "mother_of",
+   "object": "P-34092240d8b7",
+   "source": "g",
+   "page": "pp. 28-29, n. 69",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "hijo de viuda",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "ovi",
+   "predicate": "master_of",
+   "object": "mao",
+   "source": "g",
+   "page": "p. 30, n. 78",
+   "basis": "written",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mao",
+   "predicate": "spouse_of",
+   "object": "mzo",
+   "source": "g",
+   "page": "p. 30, n. 78",
+   "basis": "written",
+   "modality": "recorded",
+   "note": "La nota da el año 1765 y el texto, 1773."
+  },
+  {
+   "subject": "P-661bdd4c202d",
+   "predicate": "tied_to",
+   "object": "P-0f4e541c69f8",
+   "source": "g",
+   "page": "p. 16, n. 35",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le vende el uso de una finca y luego le pide el justo precio"
+  },
+  {
+   "subject": "P-f5ba4e44d7ba",
+   "predicate": "tied_to",
+   "object": "P-0f4e541c69f8",
+   "source": "g",
+   "page": "p. 16, n. 35",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "dueño de la tierra que compró, se conforma con un azumbre de manteca al año"
+  },
+  {
+   "subject": "P-82aaeeae4207",
+   "predicate": "father_of",
+   "object": "P-078c1290d507",
+   "source": "g",
+   "page": "p. 29, n. 74",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 56,
+   "arguments": [
+    "+ Lo llaman «menor», así que había otro Torivio Lorenzo mayor que él, y el estudio habla de los hijos de Torivio Lorenzo.",
+    "- En Gozón hay varios Torivio Lorenzo, y uno es hijo de Antonio Lorenzo."
+   ],
+   "quote": "por no se lo querer dar a Thorivio Lorenzo, menor",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "and",
+   "predicate": "group",
+   "value": "COM.VAQUEIRO",
+   "source": "g",
+   "page": "p. 20, n. 44",
+   "modality": "recorded",
+   "term": "vaqueros de alzada",
+   "stance": "affirms",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "jlo",
+   "predicate": "group",
+   "value": "COM.VAQUEIRO",
+   "source": "g",
+   "page": "p. 20, n. 44",
+   "modality": "recorded",
+   "term": "vaqueros de alzada",
+   "stance": "affirms",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mfb",
+   "predicate": "group",
+   "value": "COM.VAQUEIRO",
+   "source": "g",
+   "page": "p. 27, n. 62",
+   "modality": "recorded",
+   "term": "vaqueros de alzada",
+   "stance": "affirms",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "lul",
+   "predicate": "group",
+   "value": "COM.VAQUEIRO",
+   "source": "g",
+   "page": "p. 11, n. 13",
+   "modality": "recorded",
+   "term": "vaqueros de alzada",
+   "stance": "affirms",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "pfb",
+   "predicate": "group",
+   "value": "COM.VAQUEIRO",
+   "source": "g",
+   "page": "p. 11, n. 13",
+   "modality": "recorded",
+   "term": "vaqueros de alzada",
+   "stance": "affirms",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "flo",
+   "predicate": "group",
+   "value": "COM.VAQUEIRO",
+   "source": "g",
+   "page": "pp. 14-15, n. 26",
+   "modality": "recorded",
+   "term": "vaqueros de alzada",
+   "stance": "affirms",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "alo",
+   "predicate": "group",
+   "value": "COM.VAQUEIRO",
+   "source": "g",
+   "page": "pp. 14-15, n. 26",
+   "modality": "recorded",
+   "term": "vaqueros de alzada",
+   "stance": "affirms",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "frr",
+   "predicate": "group",
+   "value": "COM.VAQUEIRO",
+   "source": "g",
+   "page": "p. 17, n. 38",
+   "modality": "recorded",
+   "term": "vaqueros de alzada",
+   "stance": "affirms",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mni",
+   "predicate": "group",
+   "value": "COM.VAQUEIRO",
+   "source": "g",
+   "page": "p. 17, n. 38",
+   "modality": "recorded",
+   "term": "vaqueros de alzada",
+   "stance": "affirms",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mao",
+   "predicate": "group",
+   "value": "COM.VAQUEIRO",
+   "source": "g",
+   "page": "p. 30, n. 78",
+   "modality": "recorded",
+   "term": "vaqueros de alzada",
+   "stance": "affirms",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "P-e351e09e9f82",
+   "predicate": "mother_of",
+   "object": "P-4c68b8a028e6",
+   "source": "m",
+   "page": "img. 18",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ En la lista de Vildedo de 1736 Francisco de Castro va justo detrás de Catalina Barrera, viuda de Juan de Castro.",
+    "+ Francisco declaró en 1750 que tenía cincuenta años y que había nacido en esa braña.",
+    "- La lista no dice que fuera su hijo."
+   ],
+   "quote": "Cathalina Barrera viuda de Juan De Castro y Francisco de Castro",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-d3b315e5bed2",
+   "predicate": "mother_of",
+   "object": "P-6ede941e7b25",
+   "source": "m",
+   "page": "imgs. 26 y 27",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 58,
+   "arguments": [
+    "+ Magdalena, viuda de Alonso Rubio, es la única de ese apellido en Vildedo en 1736, y Domingo Rubio declaró en 1750 que había nacido allí hacía unos cuarenta años.",
+    "- Ningún papel dice que fuera su madre, y los dos llevan el mismo apellido, que es muy común entre los vaqueiros."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-23d447fb64e8",
+   "predicate": "relative_of",
+   "object": "P-5f8443872808",
+   "source": "m",
+   "page": "img. 50",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 62,
+   "arguments": [
+    "+ Mismo apellido, muy raro, en la misma braña y en el mismo poder de 1770.",
+    "- El poder no dice qué eran entre sí."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-b3e41245dbf6",
+   "predicate": "relative_of",
+   "object": "P-f77e43e2b0f9",
+   "source": "l",
+   "page": "img. 8 y 9",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 62,
+   "arguments": [
+    "+ Mismo apellido raro en la misma braña, las Gallinas, en 1761 y 1766.",
+    "- No hay papel que lo diga."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-55884ea533a6",
+   "predicate": "relative_of",
+   "object": "P-b53cfc2c7dca",
+   "source": "a",
+   "page": "p. 87",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 64,
+   "arguments": [
+    "+ Los dos Gayo de Caborno van juntos en las listas de 1620 y 1624, y los dos son nobles, cosa que se heredaba del padre.",
+    "- La lista no dice qué eran entre sí."
+   ],
+   "quote": "Fonso del gayo, ydalgo. Pedro del gayo, ydalgo",
+   "value": "pariente, quizá hermanos o padre e hijo"
+  },
+  {
+   "subject": "P-aed4af578211",
+   "predicate": "relative_of",
+   "object": "P-834d8c438722",
+   "source": "a",
+   "page": "p. 89",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 64,
+   "arguments": [
+    "+ Los dos Gancedo de Busmente van juntos en la lista de 1704, y los dos son nobles, cosa que se heredaba del padre.",
+    "- La lista no dice qué eran entre sí."
+   ],
+   "quote": "Alonso Gancedo yjo dalgo. “Thomas Gancedo yjo dalgo",
+   "value": "pariente, quizá hermanos o padre e hijo"
+  },
+  {
+   "subject": "P-4277a12ce1cd",
+   "predicate": "tied_to",
+   "object": "P-a85c861b7428",
+   "source": "z",
+   "page": "img. 20",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "sale fiador suyo ante Lope de Miranda por el rescate de sus cerdos"
+  },
+  {
+   "subject": "P-4277a12ce1cd",
+   "predicate": "tied_to",
+   "object": "P-9854dd3ea2e4",
+   "source": "z",
+   "page": "img. 47",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "sale fiador suyo ante Lope de Miranda por el rescate de sus cerdos"
+  },
+  {
+   "subject": "mye",
+   "predicate": "relative_of",
+   "object": "P-4277a12ce1cd",
+   "source": "z",
+   "page": "img. 14",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "quedo Martin yerno de Marcos Anton",
+   "value": "yerno"
+  },
+  {
+   "subject": "mye",
+   "predicate": "tied_to",
+   "object": "P-f3b532f55216",
+   "source": "z",
+   "page": "img. 14",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "quedo Martin yerno de Marcos Anton «por los dichos nueve reales»",
+   "value": "sale fiador suyo por nueve reales"
+  },
+  {
+   "subject": "P-e54f50a79b68",
+   "predicate": "tied_to",
+   "object": "P-ba97897f066f",
+   "source": "z",
+   "page": "img. 13",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "son renteros e caseros del dicho Diego Garcia de Tineo",
+   "value": "le arrienda la braña del Acebadal y pleitea por él"
+  },
+  {
+   "subject": "P-e54f50a79b68",
+   "predicate": "tied_to",
+   "object": "P-f3b532f55216",
+   "source": "z",
+   "page": "img. 13",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le arrienda la braña del Acebadal y pleitea por él"
+  },
+  {
+   "subject": "P-e54f50a79b68",
+   "predicate": "tied_to",
+   "object": "P-ab5942954bc0",
+   "source": "z",
+   "page": "img. 13",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le arrienda la braña del Acebadal y pleitea por él"
+  },
+  {
+   "subject": "P-e54f50a79b68",
+   "predicate": "tied_to",
+   "object": "P-a85c861b7428",
+   "source": "z",
+   "page": "img. 13",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le arrienda la braña del Acebadal y pleitea por él"
+  },
+  {
+   "subject": "P-e54f50a79b68",
+   "predicate": "tied_to",
+   "object": "P-87a0d4a04013",
+   "source": "z",
+   "page": "img. 13",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le arrienda la braña del Acebadal y pleitea por él"
+  },
+  {
+   "subject": "P-e54f50a79b68",
+   "predicate": "tied_to",
+   "object": "P-9854dd3ea2e4",
+   "source": "z",
+   "page": "img. 13",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "le arrienda la braña del Acebadal y pleitea por él"
+  },
+  {
+   "subject": "iva",
+   "predicate": "spouse_of",
+   "object": "P-910c98d5db23",
+   "source": "z",
+   "page": "img. 25",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "aziendolo saver a doña Ynes de Baldes su muger y a Diego Garcia de Miranda su yjo"
+  },
+  {
+   "subject": "P-910c98d5db23",
+   "predicate": "father_of",
+   "object": "dgm",
+   "source": "z",
+   "page": "img. 25",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "aziendolo saver a doña Ynes de Baldes su muger y a Diego Garcia de Miranda su yjo",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-9dd968a07eeb",
+   "predicate": "tied_to",
+   "object": "P-fbec6c801122",
+   "source": "o",
+   "page": "img. 4",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "dice que le arrienda la braña de Modreros"
+  },
+  {
+   "subject": "P-103758e47f0d",
+   "predicate": "tied_to",
+   "object": "P-fbec6c801122",
+   "source": "o",
+   "page": "img. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fiadores de saneamiento e depositarios del dicho domingo rrubio",
+   "value": "sale fiador suyo y guarda el ganado embargado"
+  },
+  {
+   "subject": "P-16eda9497e58",
+   "predicate": "tied_to",
+   "object": "P-fbec6c801122",
+   "source": "o",
+   "page": "img. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fiadores de saneamiento e depositarios del dicho domingo rrubio",
+   "value": "sale fiador suyo y guarda el ganado embargado"
+  },
+  {
+   "subject": "P-35985dcfb112",
+   "predicate": "tied_to",
+   "object": "P-f9a28c4711b5",
+   "source": "d",
+   "page": "img. 12",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "a Pedro Lopez, a Domingo Arias, y a Juan Corral, vecinos de la Braña de las Lindes",
+   "value": "arriendan juntos la braña de Las Lindes, y cada uno responde por todos"
+  },
+  {
+   "subject": "P-35985dcfb112",
+   "predicate": "tied_to",
+   "object": "P-532f0d7c6f42",
+   "source": "d",
+   "page": "img. 12",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "a Pedro Lopez, a Domingo Arias, y a Juan Corral, vecinos de la Braña de las Lindes",
+   "value": "arriendan juntos la braña de Las Lindes, y cada uno responde por todos"
+  },
+  {
+   "subject": "P-f9a28c4711b5",
+   "predicate": "tied_to",
+   "object": "P-532f0d7c6f42",
+   "source": "d",
+   "page": "img. 12",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "a Pedro Lopez, a Domingo Arias, y a Juan Corral, vecinos de la Braña de las Lindes",
+   "value": "arriendan juntos la braña de Las Lindes, y cada uno responde por todos"
+  },
+  {
+   "subject": "P-05f5261b5ce0",
+   "predicate": "tied_to",
+   "object": "P-8b49bcab2879",
+   "source": "l",
+   "page": "imgs. 8 y 9",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "elegidos juntos en 1761 para llevar el pleito de los vaqueros"
+  },
+  {
+   "subject": "P-05f5261b5ce0",
+   "predicate": "tied_to",
+   "object": "P-8880a34230aa",
+   "source": "l",
+   "page": "imgs. 8 y 9",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "elegidos juntos en 1761 para llevar el pleito de los vaqueros"
+  },
+  {
+   "subject": "P-8b49bcab2879",
+   "predicate": "tied_to",
+   "object": "P-8880a34230aa",
+   "source": "l",
+   "page": "imgs. 8 y 9",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "elegidos juntos en 1761 para llevar el pleito de los vaqueros"
+  }
+ ],
+ "discarded": [
+  {
+   "what": "Los vaqueros nombrados en las escrituras de Villar de Vildas de 1601 y 1641: Juan y Francisco de Castro, hermanos; Juan y Pedro Pataro; Domingo y Pedro de Nio; Juan Feito; Santiago y Francisco Parrondo; Juan y Pedro Cano; Pedro y Juan García",
+   "reason": "Cinco de los papeles viejos que sacó Villar se declararon falsos. No se puede probar una familia con ellos."
+  },
+  {
+   "what": "Unir por el solo apellido a gente de la misma braña en siglos distintos",
+   "reason": "El apellido se repite, pero no dice quién era hijo de quién. Va en una tabla del informe."
+  }
+ ],
+ "leads": [
+  {
+   "what": "ARCHV, Sala de Hijosdalgo: pleitos de Juan y Miguel Nieto (caja 938,63, con imágenes), Domingo, Francisco y Toribio Blanco (936,68), Francisco Alonso y hermanos (946,77), Toribio Lorenzo (945,51), José, Juan y Toribio Riesco (1244,3) y Jacinto Álvarez de Argüelles (1111,55). Cada uno da padres, abuelos y lugar de nacimiento.",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "seen_in": "catálogo de PARES, 25 de diciembre de 2026"
+  }
+ ],
+ "readings": [
+  {
+   "source": "m",
+   "images_read": "lo que guardan nuestros informes; no se han vuelto a abrir las imágenes",
+   "images_not_read": "ninguna imagen se ha mirado de nuevo",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "redes-vaqueiros-02/report.md"
+  },
+  {
+   "source": "d",
+   "images_read": "lo que guardan nuestros informes; no se han vuelto a abrir las imágenes",
+   "images_not_read": "ninguna imagen se ha mirado de nuevo",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "redes-vaqueiros-02/report.md"
+  },
+  {
+   "source": "z",
+   "images_read": "lo que guardan nuestros informes; no se han vuelto a abrir las imágenes",
+   "images_not_read": "ninguna imagen se ha mirado de nuevo",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "redes-vaqueiros-02/report.md"
+  },
+  {
+   "source": "g",
+   "images_read": "lo que guardan nuestros informes; no se han vuelto a abrir las imágenes",
+   "images_not_read": "ninguna imagen se ha mirado de nuevo",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "redes-vaqueiros-02/report.md"
+  }
+ ]
+}
