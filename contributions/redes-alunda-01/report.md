@@ -1,0 +1,505 @@
+# The Alunda families: 46 couples joined into generations, 1808-1900
+
+Work of 26 December 2026, for the study of family networks. No new document was opened.
+
+- **What this uses:** the couples in which one bears the surname Alunda, from the on-line index of baptisms of the Basque Country (1815-1897). They were already in the database as couples, each one alone. The year is that of the baptism of one child.
+- **Who they are:** some members of these families are called gitanos by the priest (Leaburu 1808, Berastegi 1847, Hernani 1849 and 1854). Others are called quinquilleros by the courts (1882-1900). **For most of them no paper says anything.** This batch gives them no name and no trade: only parents.
+- **How the generations are joined:** in Spain a child bears the first surname of the father and then the first surname of the mother. When a couple of the index has exactly those two surnames, in that order, and the years fit, the couple is proposed as the parents.
+- **The limit of the list:** it has only the couples in which somebody is called Alunda. For a surname such as Echepare Larralde there may be other couples that it leaves out.
+- **How sure it is:** nobody has seen the entries of the parish books, which would name the four grandparents. Every tie of this batch is a proposal, with its probability and its reasons for and against. None is written in a document.
+
+## What the trees look like, if the proposals are right
+
+1. **Domingo Alunda Urrutia and Micaela Larralde Yturbide** (1823). Children: Joaquina, Juana Martina, María Francisca and Pedro José Alunda Larralde (1850-1859). María Francisca and José Antonio Berrio Azpiroz: Victorina, Ezequiel, Fermina and José Ángel Berrio Alunda (1882-1897). Victorina, a quinquillera from Aézcoa, and José María Valdés Alunda had José Gabriel. That is four generations.
+2. **Antonio Alunda Echarte and Rafaela Eguiza Insiarte** (1829). Children: Francisco Antonio and María Estebania Alunda Eguiza, who each married an Echeverria Carriquiri. María Estebania and Sebastián Echeverria: Dolores, Polonia, Martina and one or two called María. Polonia and Bautista Baldes: Bautista and Santos Valdés Echevarría, whom the courts looked for as quinquilleros. That is four generations, and five with the children of Santos.
+3. **José Echepare Alunda and Micaela Larralde Zaragoza** (1832). Their son Bautista Echepare Larralde, called gitano in 1854, and Ramona Berrio Echeverria had José. That is three generations.
+4. **Francisco Echepare Alunda and Josefa Antonia Berrio Larralde** (1834). Children: Francisco, Romualda Micaela, José Francisco and Manuel Echepare Berrio. José Francisco married Polonia Alunda Echepare, of tree 5.
+5. **Francisco Alunda and Josefa Echepare**, called gitanos in 1849: Petra and Polonia.
+6. **The Alunda Yza**: Catalina, Estefanía, Pedro José and Josefa Antonia, brothers and sisters of unknown parents.
+
+**What it shows:** Alunda, Larralde, Echepare, Berrio, Echeverria, Valdés, Giménez and Urrutia marry one another for four generations. The families called gitanos and the families called quinquilleros are, in this corner, the same web of kin. That is a reading of ours, and it rests on the proposals.
+
+## The proposals
+
+- **Francisco Alunda (P-6c05ac76a51d), father of, Polonia Alunda Echepare (P-3a139698841f): 78 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Francisco Alunda y Josefa Echepare.
+  - + Los años encajan: ellos bautizan un hijo en 1849, y este hijo suyo sería padre o madre en 1872.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - + Tenían otra hija con esos apellidos, Petra, de 1849.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Josefa Echepare (P-ce9d9a6f12f0), mother of, Polonia Alunda Echepare (P-3a139698841f): 78 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Francisco Alunda y Josefa Echepare.
+  - + Los años encajan: ellos bautizan un hijo en 1849, y este hijo suyo sería padre o madre en 1872.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - + Tenían otra hija con esos apellidos, Petra, de 1849.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Pedro José Alunda Yza (P-1267183a82ee), father of, Balbina Alunda Altuberes (P-d9652a895c43): 85 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Pedro José Alunda Yza y Ana Graciosa Altuberes Echeverria.
+  - + Los años encajan: ellos bautizan un hijo en 1855, y este hijo suyo sería padre o madre en 1887.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - + Es una combinación muy rara.
+  - - Nadie ha visto la partida: solo el índice.
+- **Ana Graciosa Altuberes Echeverria (P-87864a06372e), mother of, Balbina Alunda Altuberes (P-d9652a895c43): 85 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Pedro José Alunda Yza y Ana Graciosa Altuberes Echeverria.
+  - + Los años encajan: ellos bautizan un hijo en 1855, y este hijo suyo sería padre o madre en 1887.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - + Es una combinación muy rara.
+  - - Nadie ha visto la partida: solo el índice.
+- **Antonio Alunda Echarte (P-1fb8af15c4e8), father of, Francisco Antonio Alunda Eguiza (P-a7cdf094b3e9): 73 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Antonio Alunda Echarte y Rafaela Eguiza Insiarte.
+  - + Ellos aún bautizan un hijo en 1829 y pudieron tener otros unos veinte años antes.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - + Es una combinación muy rara.
+  - - Padres e hijos bautizan niños casi el mismo año.
+  - - Nadie ha visto la partida: solo el índice.
+- **Rafaela Eguiza Insiarte (P-abf8e9990fcd), mother of, Francisco Antonio Alunda Eguiza (P-a7cdf094b3e9): 73 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Antonio Alunda Echarte y Rafaela Eguiza Insiarte.
+  - + Ellos aún bautizan un hijo en 1829 y pudieron tener otros unos veinte años antes.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - + Es una combinación muy rara.
+  - - Padres e hijos bautizan niños casi el mismo año.
+  - - Nadie ha visto la partida: solo el índice.
+- **Antonio Alunda Echarte (P-1fb8af15c4e8), father of, María Estebania Alunda Eguiza (P-8d273fb98185): 73 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Antonio Alunda Echarte y Rafaela Eguiza Insiarte.
+  - + Ellos aún bautizan un hijo en 1829 y pudieron tener otros unos veinte años antes.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - + Es una combinación muy rara.
+  - - Padres e hijos bautizan niños casi el mismo año.
+  - - Nadie ha visto la partida: solo el índice.
+- **Rafaela Eguiza Insiarte (P-abf8e9990fcd), mother of, María Estebania Alunda Eguiza (P-8d273fb98185): 73 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Antonio Alunda Echarte y Rafaela Eguiza Insiarte.
+  - + Ellos aún bautizan un hijo en 1829 y pudieron tener otros unos veinte años antes.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - + Es una combinación muy rara.
+  - - Padres e hijos bautizan niños casi el mismo año.
+  - - Nadie ha visto la partida: solo el índice.
+- **Domingo Alunda Urrutia (P-3b0f8e47cf95), father of, Joaquina Alonda Larralde (P-59031b3a6ad3): 80 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.
+  - + Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1859.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Micaela Larralde Yturbide (P-528431b569d6), mother of, Joaquina Alonda Larralde (P-59031b3a6ad3): 80 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.
+  - + Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1859.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Domingo Alunda Urrutia (P-3b0f8e47cf95), father of, Joaquina Alunda Larralde (P-5b926b97a5a6): 80 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.
+  - + Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1854.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Micaela Larralde Yturbide (P-528431b569d6), mother of, Joaquina Alunda Larralde (P-5b926b97a5a6): 80 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.
+  - + Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1854.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Domingo Alunda Urrutia (P-3b0f8e47cf95), father of, Juana Martina Alunda Larralde (P-92469c9c2528): 80 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.
+  - + Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1853.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Micaela Larralde Yturbide (P-528431b569d6), mother of, Juana Martina Alunda Larralde (P-92469c9c2528): 80 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.
+  - + Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1853.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Domingo Alunda Urrutia (P-3b0f8e47cf95), father of, María Francisca Alunda Larralde (P-9cfba3ed6f71): 80 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.
+  - + Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1850.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Micaela Larralde Yturbide (P-528431b569d6), mother of, María Francisca Alunda Larralde (P-9cfba3ed6f71): 80 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.
+  - + Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1850.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Domingo Alunda Urrutia (P-3b0f8e47cf95), father of, Pedro José Alunda Larralde (P-3b56ea3cdbc9): 80 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.
+  - + Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1855.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Micaela Larralde Yturbide (P-528431b569d6), mother of, Pedro José Alunda Larralde (P-3b56ea3cdbc9): 80 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.
+  - + Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1855.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Francisco Antonio Alunda Eguiza (P-a7cdf094b3e9), father of, Josefa Antonia Alunda Echeverria (P-807d4cd1b29e): 66 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Francisco Antonio Alunda Eguiza y María Echeverria Carriquidi.
+  - + Los años encajan: ellos bautizan un hijo en 1830, y este hijo suyo sería padre o madre en 1848.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Echeverria es un apellido muy corriente.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **María Echeverria Carriquidi (P-157d6f0d911e), mother of, Josefa Antonia Alunda Echeverria (P-807d4cd1b29e): 66 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Francisco Antonio Alunda Eguiza y María Echeverria Carriquidi.
+  - + Los años encajan: ellos bautizan un hijo en 1830, y este hijo suyo sería padre o madre en 1848.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Echeverria es un apellido muy corriente.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Pedro José Valdés Echeverria (P-678997a2533c), father of, Francisco Baldés Alunda (P-da1e38f348ab): 82 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Pedro José Valdés Echeverria y Josefa Antonia Alunda Yza.
+  - + Los años encajan: ellos bautizan un hijo en 1858, y este hijo suyo sería padre o madre en 1883.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - + Tuvieron otro hijo con esos apellidos, José María, que consta en su partida.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Josefa Antonia Alunda Yza (P-d3ed4276d6fc), mother of, Francisco Baldés Alunda (P-da1e38f348ab): 82 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Pedro José Valdés Echeverria y Josefa Antonia Alunda Yza.
+  - + Los años encajan: ellos bautizan un hijo en 1858, y este hijo suyo sería padre o madre en 1883.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - + Tuvieron otro hijo con esos apellidos, José María, que consta en su partida.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Pedro José Valdés Echeverria (P-678997a2533c), father of, José Miguel Baldés Alunda (P-c39cdf8d4b9e): 76 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Pedro José Valdés Echeverria y Josefa Antonia Alunda Yza.
+  - + Los años encajan: ellos bautizan un hijo en 1858, y este hijo suyo sería padre o madre en 1895.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - + Tuvieron otro hijo con esos apellidos, José María, que consta en su partida.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Josefa Antonia Alunda Yza (P-d3ed4276d6fc), mother of, José Miguel Baldés Alunda (P-c39cdf8d4b9e): 76 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Pedro José Valdés Echeverria y Josefa Antonia Alunda Yza.
+  - + Los años encajan: ellos bautizan un hijo en 1858, y este hijo suyo sería padre o madre en 1895.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - + Tuvieron otro hijo con esos apellidos, José María, que consta en su partida.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Ygnacio López Echebarri (P-4a9b61d2c619), father of, Braulio López Alunda (P-3f571a6d5b20): 83 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Ygnacio López Echebarri y Joaquina Alonda Larralde.
+  - + Los años encajan: ellos bautizan un hijo en 1859, y este hijo suyo sería padre o madre en 1879.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Joaquina Alonda Larralde (P-59031b3a6ad3), mother of, Braulio López Alunda (P-3f571a6d5b20): 83 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Ygnacio López Echebarri y Joaquina Alonda Larralde.
+  - + Los años encajan: ellos bautizan un hijo en 1859, y este hijo suyo sería padre o madre en 1879.
+  - + Es la única de las 46 parejas de la lista que junta esos dos apellidos.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Francisco Urrutia Huici (P-329b5bbc8df3), father of, José Francisco Urrutia Alunda (P-c9dc5aea7a76): 64 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Francisco Urrutia Huici y María Ramona Alunda Echarte.
+  - + Los años encajan: ellos bautizan un hijo en 1815, y este hijo suyo sería padre o madre en 1856.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Pasan 41 años entre los dos bautizos.
+  - - Nadie ha visto la partida: solo el índice.
+- **María Ramona Alunda Echarte (P-a6993c87fbf9), mother of, José Francisco Urrutia Alunda (P-c9dc5aea7a76): 64 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Francisco Urrutia Huici y María Ramona Alunda Echarte.
+  - + Los años encajan: ellos bautizan un hijo en 1815, y este hijo suyo sería padre o madre en 1856.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Pasan 41 años entre los dos bautizos.
+  - - Nadie ha visto la partida: solo el índice.
+- **Esteban Echepare Urrutia (P-f506f77e4332), father of, Pedro José Echepare Alunda (P-8f03b549c023): 60 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Esteban Echepare Urrutia y Estefanía Alunda Yza.
+  - + Los años encajan: ellos bautizan un hijo en 1846, y este hijo suyo sería padre o madre en 1872.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Francisco, José y Pedro Martín Echepare Alunda son mayores y tuvieron otros padres, así que hubo al menos una pareja más con esos apellidos.
+  - - Nadie ha visto la partida: solo el índice.
+- **Estefanía Alunda Yza (P-8eb2f8555865), mother of, Pedro José Echepare Alunda (P-8f03b549c023): 60 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Esteban Echepare Urrutia y Estefanía Alunda Yza.
+  - + Los años encajan: ellos bautizan un hijo en 1846, y este hijo suyo sería padre o madre en 1872.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Francisco, José y Pedro Martín Echepare Alunda son mayores y tuvieron otros padres, así que hubo al menos una pareja más con esos apellidos.
+  - - Nadie ha visto la partida: solo el índice.
+- **Esteban Echepare Urrutia (P-f506f77e4332), father of, Pedro José Echepare Alunda (P-1b773095a2dd): 60 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Esteban Echepare Urrutia y Estefanía Alunda Yza.
+  - + Los años encajan: ellos bautizan un hijo en 1846, y este hijo suyo sería padre o madre en 1879.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Francisco, José y Pedro Martín Echepare Alunda son mayores y tuvieron otros padres, así que hubo al menos una pareja más con esos apellidos.
+  - - Nadie ha visto la partida: solo el índice.
+- **Estefanía Alunda Yza (P-8eb2f8555865), mother of, Pedro José Echepare Alunda (P-1b773095a2dd): 60 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Esteban Echepare Urrutia y Estefanía Alunda Yza.
+  - + Los años encajan: ellos bautizan un hijo en 1846, y este hijo suyo sería padre o madre en 1879.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Francisco, José y Pedro Martín Echepare Alunda son mayores y tuvieron otros padres, así que hubo al menos una pareja más con esos apellidos.
+  - - Nadie ha visto la partida: solo el índice.
+- **Francisco Echepare Alunda (P-284f3764b87e), father of, Francisco Echepare Berrio (P-ddfa23b343c7): 79 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Francisco Echepare Alunda y Josefa Antonia Berrio Larralde.
+  - + Los años encajan: ellos bautizan un hijo en 1834, y este hijo suyo sería padre o madre en 1856.
+  - + La otra pareja con esos apellidos, Bautista Echepare Larralde y Ramona Berrio Echeverria, bautiza hijos en 1854 y 1856, demasiado tarde.
+  - - La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.
+  - - Nadie ha visto la partida: solo el índice.
+- **Josefa Antonia Berrio Larralde (P-752c8c69f319), mother of, Francisco Echepare Berrio (P-ddfa23b343c7): 79 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Francisco Echepare Alunda y Josefa Antonia Berrio Larralde.
+  - + Los años encajan: ellos bautizan un hijo en 1834, y este hijo suyo sería padre o madre en 1856.
+  - + La otra pareja con esos apellidos, Bautista Echepare Larralde y Ramona Berrio Echeverria, bautiza hijos en 1854 y 1856, demasiado tarde.
+  - - La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.
+  - - Nadie ha visto la partida: solo el índice.
+- **Francisco Echepare Alunda (P-284f3764b87e), father of, Romualda Micaela Echepare Berrio (P-6e7b7c6591af): 79 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Francisco Echepare Alunda y Josefa Antonia Berrio Larralde.
+  - + Los años encajan: ellos bautizan un hijo en 1834, y este hijo suyo sería padre o madre en 1856.
+  - + La otra pareja con esos apellidos, Bautista Echepare Larralde y Ramona Berrio Echeverria, bautiza hijos en 1854 y 1856, demasiado tarde.
+  - - La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.
+  - - Nadie ha visto la partida: solo el índice.
+- **Josefa Antonia Berrio Larralde (P-752c8c69f319), mother of, Romualda Micaela Echepare Berrio (P-6e7b7c6591af): 79 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Francisco Echepare Alunda y Josefa Antonia Berrio Larralde.
+  - + Los años encajan: ellos bautizan un hijo en 1834, y este hijo suyo sería padre o madre en 1856.
+  - + La otra pareja con esos apellidos, Bautista Echepare Larralde y Ramona Berrio Echeverria, bautiza hijos en 1854 y 1856, demasiado tarde.
+  - - La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.
+  - - Nadie ha visto la partida: solo el índice.
+- **Francisco Echepare Alunda (P-284f3764b87e), father of, José Francisco Echepare Berrio (P-7deb80f98fb9): 60 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Francisco Echepare Alunda y Josefa Antonia Berrio Larralde.
+  - + Los años encajan: ellos bautizan un hijo en 1834, y este hijo suyo sería padre o madre en 1872.
+  - - También podría ser de Bautista Echepare Larralde y Ramona Berrio Echeverria, que bautizan hijos en 1854 y 1856.
+  - - La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.
+  - - Nadie ha visto la partida: solo el índice.
+- **Josefa Antonia Berrio Larralde (P-752c8c69f319), mother of, José Francisco Echepare Berrio (P-7deb80f98fb9): 60 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Francisco Echepare Alunda y Josefa Antonia Berrio Larralde.
+  - + Los años encajan: ellos bautizan un hijo en 1834, y este hijo suyo sería padre o madre en 1872.
+  - - También podría ser de Bautista Echepare Larralde y Ramona Berrio Echeverria, que bautizan hijos en 1854 y 1856.
+  - - La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.
+  - - Nadie ha visto la partida: solo el índice.
+- **Francisco Echepare Alunda (P-284f3764b87e), father of, Manuel Echepare Berrio (P-9a1826683c28): 62 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Francisco Echepare Alunda y Josefa Antonia Berrio Larralde.
+  - - También podría ser de Bautista Echepare Larralde y Ramona Berrio Echeverria, que bautizan hijos en 1854 y 1856.
+  - - La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.
+  - - Nadie ha visto la partida: solo el índice.
+- **Josefa Antonia Berrio Larralde (P-752c8c69f319), mother of, Manuel Echepare Berrio (P-9a1826683c28): 62 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Francisco Echepare Alunda y Josefa Antonia Berrio Larralde.
+  - - También podría ser de Bautista Echepare Larralde y Ramona Berrio Echeverria, que bautizan hijos en 1854 y 1856.
+  - - La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.
+  - - Nadie ha visto la partida: solo el índice.
+- **José Antonio Berrio Azpiroz (P-b8d806fbed74), father of, Victorina Berrio Alunda (P-9d65e7f51f42): 85 %.** Gaceta de Madrid, 1900/074, p. 5
+  - + Lleva los apellidos de los dos, en su orden: José Antonio Berrio Azpiroz y María Francisca Alunda Larralde.
+  - + Los años encajan: ellos bautizan un hijo en 1850, y este hijo suyo sería padre o madre en 1882.
+  - + En 1900 dijo tener 35 años y ser hija de Antonio y Francisca: ellos se llaman José Antonio y María Francisca.
+  - - Era de Aézcoa, en Navarra, y el bautizo de 1850 está en el índice de Euskadi.
+  - - Nadie ha visto la partida: solo el índice.
+- **María Francisca Alunda Larralde (P-9cfba3ed6f71), mother of, Victorina Berrio Alunda (P-9d65e7f51f42): 85 %.** Gaceta de Madrid, 1900/074, p. 5
+  - + Lleva los apellidos de los dos, en su orden: José Antonio Berrio Azpiroz y María Francisca Alunda Larralde.
+  - + Los años encajan: ellos bautizan un hijo en 1850, y este hijo suyo sería padre o madre en 1882.
+  - + En 1900 dijo tener 35 años y ser hija de Antonio y Francisca: ellos se llaman José Antonio y María Francisca.
+  - - Era de Aézcoa, en Navarra, y el bautizo de 1850 está en el índice de Euskadi.
+  - - Nadie ha visto la partida: solo el índice.
+- **José Antonio Berrio Azpiroz (P-b8d806fbed74), father of, Ezequiel Berrio Alunda (P-49cc0cf58bb7): 72 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: José Antonio Berrio Azpiroz y María Francisca Alunda Larralde.
+  - + Los años encajan: ellos bautizan un hijo en 1850, y este hijo suyo sería padre o madre en 1886.
+  - - Hay otra pareja con esos apellidos, Juan Martín Berrio Larralde y Catalina Alunda Yza, pero bautiza en 1835, unos cincuenta años antes.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **María Francisca Alunda Larralde (P-9cfba3ed6f71), mother of, Ezequiel Berrio Alunda (P-49cc0cf58bb7): 72 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: José Antonio Berrio Azpiroz y María Francisca Alunda Larralde.
+  - + Los años encajan: ellos bautizan un hijo en 1850, y este hijo suyo sería padre o madre en 1886.
+  - - Hay otra pareja con esos apellidos, Juan Martín Berrio Larralde y Catalina Alunda Yza, pero bautiza en 1835, unos cincuenta años antes.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **José Antonio Berrio Azpiroz (P-b8d806fbed74), father of, Fermina Berrio Alunda (P-b18ce288d5c1): 72 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: José Antonio Berrio Azpiroz y María Francisca Alunda Larralde.
+  - + Los años encajan: ellos bautizan un hijo en 1850, y este hijo suyo sería padre o madre en 1885.
+  - - Hay otra pareja con esos apellidos, Juan Martín Berrio Larralde y Catalina Alunda Yza, pero bautiza en 1835, unos cincuenta años antes.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **María Francisca Alunda Larralde (P-9cfba3ed6f71), mother of, Fermina Berrio Alunda (P-b18ce288d5c1): 72 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: José Antonio Berrio Azpiroz y María Francisca Alunda Larralde.
+  - + Los años encajan: ellos bautizan un hijo en 1850, y este hijo suyo sería padre o madre en 1885.
+  - - Hay otra pareja con esos apellidos, Juan Martín Berrio Larralde y Catalina Alunda Yza, pero bautiza en 1835, unos cincuenta años antes.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **José Antonio Berrio Azpiroz (P-b8d806fbed74), father of, José Ángel Berrio Alunda (P-65bacbb645a2): 58 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: José Antonio Berrio Azpiroz y María Francisca Alunda Larralde.
+  - + Los años encajan: ellos bautizan un hijo en 1850, y este hijo suyo sería padre o madre en 1897.
+  - - Hay otra pareja con esos apellidos, Juan Martín Berrio Larralde y Catalina Alunda Yza, pero bautiza en 1835, unos cincuenta años antes.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **María Francisca Alunda Larralde (P-9cfba3ed6f71), mother of, José Ángel Berrio Alunda (P-65bacbb645a2): 58 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: José Antonio Berrio Azpiroz y María Francisca Alunda Larralde.
+  - + Los años encajan: ellos bautizan un hijo en 1850, y este hijo suyo sería padre o madre en 1897.
+  - - Hay otra pareja con esos apellidos, Juan Martín Berrio Larralde y Catalina Alunda Yza, pero bautiza en 1835, unos cincuenta años antes.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **José Echepare Alunda (P-5caa50a8b665), father of, Bautista Echepare Larralde (P-9f3a034d868c): 70 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: José Echepare Alunda y Micaela Larralde Zaragoza.
+  - + Los años encajan: ellos bautizan un hijo en 1832, y este hijo suyo sería padre o madre en 1856.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.
+  - - Nadie ha visto la partida: solo el índice.
+- **Micaela Larralde Zaragoza (P-f462d9901df0), mother of, Bautista Echepare Larralde (P-9f3a034d868c): 70 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: José Echepare Alunda y Micaela Larralde Zaragoza.
+  - + Los años encajan: ellos bautizan un hijo en 1832, y este hijo suyo sería padre o madre en 1856.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.
+  - - Nadie ha visto la partida: solo el índice.
+- **Sebastián Echeverria Carriquiri (P-6d1c2471d193), father of, Dolores Echeverria Alunda (P-8a3cc74c3be6): 70 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.
+  - + Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1850.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Echeverria es un apellido muy corriente.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **María Estebania Alunda Eguiza (P-8d273fb98185), mother of, Dolores Echeverria Alunda (P-8a3cc74c3be6): 70 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.
+  - + Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1850.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Echeverria es un apellido muy corriente.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Sebastián Echeverria Carriquiri (P-6d1c2471d193), father of, María Echeverria Alunda (P-422fe029bd30): 64 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.
+  - + Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1856.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Echeverria es un apellido muy corriente.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Hay dos María Echeverria Alunda con maridos distintos y un año de diferencia: dos hermanas no suelen llamarse igual.
+  - - Nadie ha visto la partida: solo el índice.
+- **María Estebania Alunda Eguiza (P-8d273fb98185), mother of, María Echeverria Alunda (P-422fe029bd30): 64 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.
+  - + Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1856.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Echeverria es un apellido muy corriente.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Hay dos María Echeverria Alunda con maridos distintos y un año de diferencia: dos hermanas no suelen llamarse igual.
+  - - Nadie ha visto la partida: solo el índice.
+- **Sebastián Echeverria Carriquiri (P-6d1c2471d193), father of, María Echeverria Alunda (P-94a19c989a27): 64 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.
+  - + Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1857.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Echeverria es un apellido muy corriente.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Hay dos María Echeverria Alunda con maridos distintos y un año de diferencia: dos hermanas no suelen llamarse igual.
+  - - Nadie ha visto la partida: solo el índice.
+- **María Estebania Alunda Eguiza (P-8d273fb98185), mother of, María Echeverria Alunda (P-94a19c989a27): 64 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.
+  - + Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1857.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Echeverria es un apellido muy corriente.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Hay dos María Echeverria Alunda con maridos distintos y un año de diferencia: dos hermanas no suelen llamarse igual.
+  - - Nadie ha visto la partida: solo el índice.
+- **Sebastián Echeverria Carriquiri (P-6d1c2471d193), father of, Polonia Echeverria Alunda (P-c1660896c37b): 66 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.
+  - + Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1864.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Echeverria es un apellido muy corriente.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **María Estebania Alunda Eguiza (P-8d273fb98185), mother of, Polonia Echeverria Alunda (P-c1660896c37b): 66 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.
+  - + Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1864.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Echeverria es un apellido muy corriente.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Sebastián Echeverria Carriquiri (P-6d1c2471d193), father of, Martina Echevarria Alonda (P-8ba3dfe32e12): 64 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.
+  - + Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1865.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Echeverria es un apellido muy corriente.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **María Estebania Alunda Eguiza (P-8d273fb98185), mother of, Martina Echevarria Alonda (P-8ba3dfe32e12): 64 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.
+  - + Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1865.
+  - + Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.
+  - - Echeverria es un apellido muy corriente.
+  - - El índice no cubre Navarra, por donde la familia también andaba.
+  - - Nadie ha visto la partida: solo el índice.
+- **Benito Altibezbere Yturbide (P-babcf32871fa), father of, Ana Graciosa Altuberes Echeverria (P-87864a06372e): 70 %.** Índice sacramental de Euskadi, 2527/002-01, ficha del índice
+  - + Tuvieron en 1829 un hijo con los mismos apellidos, Miguel Matías, y el primero es rarísimo.
+  - + Los años encajan: Ana Graciosa Altuberes Echeverria bautiza un hijo en 1855.
+  - - El índice escribe el apellido de muchas maneras: Altibezbere, Altuberes, Alturisberoz.
+  - - Nadie ha visto la partida: solo el índice.
+- **Paula Echeverria Garaicoechea (P-cdc09f4f7bda), mother of, Ana Graciosa Altuberes Echeverria (P-87864a06372e): 70 %.** Índice sacramental de Euskadi, 2527/002-01, ficha del índice
+  - + Tuvo en 1829 un hijo con los mismos apellidos, Miguel Matías, y el primero es rarísimo.
+  - + Los años encajan: Ana Graciosa Altuberes Echeverria bautiza un hijo en 1855.
+  - - El índice escribe el apellido de muchas maneras: Altibezbere, Altuberes, Alturisberoz.
+  - - Nadie ha visto la partida: solo el índice.
+- **Benito Altibezbere Yturbide (P-babcf32871fa), father of, Bernardo Alturisberoz Echeverria (P-f60daea4f906): 70 %.** Índice sacramental de Euskadi, 2527/002-01, ficha del índice
+  - + Tuvieron en 1829 un hijo con los mismos apellidos, Miguel Matías, y el primero es rarísimo.
+  - + Los años encajan: Bernardo Alturisberoz Echeverria bautiza un hijo en 1857.
+  - - El índice escribe el apellido de muchas maneras: Altibezbere, Altuberes, Alturisberoz.
+  - - Nadie ha visto la partida: solo el índice.
+- **Paula Echeverria Garaicoechea (P-cdc09f4f7bda), mother of, Bernardo Alturisberoz Echeverria (P-f60daea4f906): 70 %.** Índice sacramental de Euskadi, 2527/002-01, ficha del índice
+  - + Tuvo en 1829 un hijo con los mismos apellidos, Miguel Matías, y el primero es rarísimo.
+  - + Los años encajan: Bernardo Alturisberoz Echeverria bautiza un hijo en 1857.
+  - - El índice escribe el apellido de muchas maneras: Altibezbere, Altuberes, Alturisberoz.
+  - - Nadie ha visto la partida: solo el índice.
+- **Catalina Alunda Yza (P-718ac9f337da), brother or sister of, Estefanía Alunda Yza (P-8eb2f8555865): 72 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.
+  - + La combinación no sale en ninguna otra familia del índice.
+  - - No se conoce a los padres.
+  - - También podrían ser primos.
+- **Estefanía Alunda Yza (P-8eb2f8555865), brother or sister of, Pedro José Alunda Yza (P-1267183a82ee): 72 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.
+  - + La combinación no sale en ninguna otra familia del índice.
+  - - No se conoce a los padres.
+  - - También podrían ser primos.
+- **Pedro José Alunda Yza (P-1267183a82ee), brother or sister of, Josefa Antonia Alunda Yza (P-d3ed4276d6fc): 74 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.
+  - + La combinación no sale en ninguna otra familia del índice.
+  - - No se conoce a los padres.
+  - - También podrían ser primos.
+- **Antonio Alunda Echarte (P-1fb8af15c4e8), brother or sister of, María Ramona Alunda Echarte (P-a6993c87fbf9): 76 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.
+  - + La combinación no sale en ninguna otra familia del índice.
+  - - No se conoce a los padres.
+  - - También podrían ser primos.
+- **Miguel Alunda Berrio (P-f9108cec6bc8), brother or sister of, María Antonia Alunda Berrio (P-8b790ba90522): 68 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.
+  - + La combinación no sale en ninguna otra familia del índice.
+  - - No se conoce a los padres.
+  - - También podrían ser primos.
+- **José Echepare Alunda (P-5caa50a8b665), brother or sister of, Francisco Echepare Alunda (P-284f3764b87e): 72 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.
+  - - No se conoce a los padres.
+  - - También podrían ser primos.
+- **Francisco Echepare Alunda (P-284f3764b87e), brother or sister of, Pedro Martín Echepare Alunda (P-4e71835ebddc): 68 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.
+  - - No se conoce a los padres.
+  - - También podrían ser primos.
+- **Miguel Antonio Giménez Larralde (P-a1a92fde7624), brother or sister of, Bonifacio Giménez Larralde (P-a19f03ce6da4): 62 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.
+  - - No se conoce a los padres.
+  - - También podrían ser primos.
+- **Juan Martín Berrio Larralde (P-2b7bda8cb85d), brother or sister of, Josefa Antonia Berrio Larralde (P-752c8c69f319): 68 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.
+  - - No se conoce a los padres.
+  - - También podrían ser primos.
+- **Sebastián Echeverria Carriquiri (P-6d1c2471d193), brother or sister of, María Echeverria Carriquidi (P-157d6f0d911e): 72 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.
+  - + Él está con María Estebania Alunda Eguiza y ella con Francisco Antonio Alunda Eguiza: dos hermanos con dos hermanos, si la propuesta es buena.
+  - - El segundo apellido se lee Carriquiri en uno y Carriquidi en la otra.
+  - - No se conoce a los padres.
+  - - También podrían ser primos.
+- **Ygnacio Echeverria Urrutia (P-f6f2f37c952d), brother or sister of, José Antonio Echeverria Urrutia (P-ec3e15c550e9): 72 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.
+  - + Sus mujeres, Joaquina y Juana Martina Alunda Larralde, también parecen hermanas.
+  - - No se conoce a los padres.
+  - - También podrían ser primos.
+- **Joaquina Alonda Larralde (P-59031b3a6ad3), perhaps the same as, Joaquina Alunda Larralde (P-5b926b97a5a6): 45 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Mismo nombre y mismos dos apellidos, uno de ellos raro, con cinco años de diferencia.
+  - + Sus maridos se llaman los dos Ygnacio.
+  - - Los maridos llevan apellidos distintos: Echeverria Urrutia y López Echebarri.
+- **Pedro José Echepare Alunda (P-8f03b549c023), perhaps the same as, Pedro José Echepare Alunda (P-1b773095a2dd): 40 %.** Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897, fila de la pareja
+  - + Mismo nombre y mismos dos apellidos, con siete años de diferencia.
+  - - La mujer se llama Dolores Larralde Giménez en 1872 y Bárbara Giménez Larralde en 1879.
+- **Francisca Antonia Altimasberes Echevarria (P-fa457385f3b3), perhaps the same as, Francisca Antonia Alturisberoz Echeverria (P-14aa0770f8ba): 45 %.** Índice sacramental de Euskadi, 2527/002-01, ficha del índice
+  - + Mismo nombre doble y mismos apellidos, y el primero es rarísimo.
+  - - La bautizada en Legorreta en 1857 tendría 16 años cuando nació Hilaria en 1874.
+  - - El índice escribe Altimasberes en una y Alturisberoz en la otra.
+
+## Not entered, and why
+
+- **Antonio, Bartolomé and José Luis Echeverria Alunda** (1871, 1888, 1894): two, three or more couples could be their parents.
+- **Joaquina, Juan and María Joaquina Echeverria Baldés, Josefa Valdés Echeverria, Pedro José Valdés Echeverria:** no couple of the index has the right years, or several have.
+- **Dolores Larralde Giménez** (1872) has the surnames of Antonio Larralde Abadiano and Joaquina Ximénez Ernández, gitanos in Leaburu in 1808. Sixty-four years are too many for a daughter. She may be a granddaughter.
+
+## What has no field yet
+
+- Two brothers who marry two sisters, twice in this web (Echeverria Carriquiri with Alunda Eguiza, Echeverria Urrutia with Alunda Larralde).
+
+## Left to do
+
+- **See the entries in the Diocesan Archive of San Sebastián.** In that century the priests named the four grandparents (in Berastegi in 1847 the index says that they were left out «por ser gitanos trashumantes»): a few of them would prove or undo most of these proposals. First: the baptism of 1864 of a child of Bautista Baldes Echeverria and Polonia Echeverria Alunda, and that of 1850 of a child of José Antonio Berrio Azpiroz and María Francisca Alunda Larralde.
+- The same surnames in the parishes of Navarre (Aézcoa, Baztan), which this index does not cover.

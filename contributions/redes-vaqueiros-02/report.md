@@ -3,6 +3,7 @@
 - **Read by:** Claude (claude-opus-5-6), 26 December 2026.
 - **What was read:** the reports already in this repository on Lavio, Somiedo, Las Lindes, Gozón, El Acebadal, Modreros, Cerecedo and Navia, and the book of Acevedo. **No image was opened again**: today PARES answers "403 Forbidden" from here. The pages of the archives are copied in those reports: [Gozón](../vaqueiros-gozon-01/report.md), [Lavio](../vaqueiros-lavio-06/report.md), [Somiedo](../vaqueiros-somiedo-10/report.md) and [11](../vaqueiros-somiedo-11/report.md), [Las Lindes](../vaqueiros-lindes-07/report.md), [El Acebadal](../vaqueiros-acebadal-17/report.md) and [16](../vaqueiros-acebadal-16/report.md), [Modreros](../vaqueiros-modreros-14/report.md), [Cerecedo](../vaqueiros-tineo-12/report.md), [Navia](../vaqueiros-navia-03/report.md), [Acevedo](../vaqueiros-acevedo-04/report.md).
 - **Why:** those reports named husbands, parents, sureties, landlords and partners that were left out of the database, or put in a sentence and not in a tie.
+- **Words:** M. Hernández Barrios, Los vaqueros de alzada de las brañas de invierno de Gozón (Ería, 2025-1), calls its people «vaqueros de alzada» on every page cited here.
 - **What a tie is here:** kin; and also who stood surety for whom, who let a braña or animals to whom, who rented together, who was chosen with whom to carry a lawsuit, who served whom.
 
 ## The family trees

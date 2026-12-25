@@ -1,0 +1,953 @@
+{
+ "schema": 3,
+ "batch": "redes-gitanos-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "redes-gitanos-01/report.md"
+ ],
+ "sources": {
+  "hu": {
+   "id": "F-22e3bda5b461",
+   "title": "J. Giménez Giménez, Historia de los gitanos de Huesca y su comarca (siglos XV al XVII), Argensola, 111 (1997), pp. 91-116",
+   "type": "article",
+   "date": "1997",
+   "method": "ocr"
+  },
+  "ga": {
+   "id": "F-d4c86f7676d2",
+   "shelfmark": "AGS, CCA, CED, 112",
+   "type": "royal_order",
+   "date": "1545",
+   "pares_id": "5316556",
+   "method": "image"
+  },
+  "ma": {
+   "id": "F-3e4fa5782405",
+   "shelfmark": "ACA, Diversos, Bailía Cardona, 57, n.º 12",
+   "type": "case_file",
+   "date": "1545",
+   "pares_id": "13004226",
+   "method": "catalogue"
+  },
+  "fo": {
+   "id": "F-719755a2711b",
+   "shelfmark": "AGS, CCA, CED, 143",
+   "type": "royal_order",
+   "date": "1565",
+   "pares_id": "5360541",
+   "method": "image"
+  },
+  "pu": {
+   "id": "F-db649bb6b59f",
+   "shelfmark": "AGS, CCA, CED, 141",
+   "type": "royal_order",
+   "date": "1566",
+   "pares_id": "5360539",
+   "method": "image"
+  },
+  "ut": {
+   "id": "F-74ea9d6a0df2",
+   "shelfmark": "AGS, CCA, CED, 153",
+   "type": "royal_order",
+   "date": "1573",
+   "pares_id": "5360552",
+   "method": "image"
+  },
+  "a1": {
+   "id": "F-704bc25c60bb",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1273,61",
+   "type": "case_file",
+   "date": "1573-09-28",
+   "pares_id": "4728298",
+   "method": "image"
+  },
+  "a2": {
+   "id": "F-4e4bfe6d4cce",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1282,7",
+   "type": "case_file",
+   "date": "1574-02",
+   "pares_id": "4741042",
+   "method": "image"
+  },
+  "ca": {
+   "id": "F-c98d86cd553c",
+   "shelfmark": "ARCHV, Pleitos Civiles, Fernando Alonso (F), caja 561,4",
+   "type": "case_file",
+   "date": "1580..1581",
+   "pares_id": "204530",
+   "method": "study"
+  },
+  "to": {
+   "id": "F-8ad730719c12",
+   "shelfmark": "AGS, CCA, CED, 165",
+   "type": "royal_order",
+   "date": "1597",
+   "pares_id": "5360564",
+   "method": "image"
+  },
+  "ar": {
+   "id": "F-eec8fd858596",
+   "shelfmark": "AGS, CCA, CED, 206",
+   "type": "royal_order",
+   "pares_id": "5361981",
+   "method": "image"
+  },
+  "ba": {
+   "id": "F-0c05c3bcf254",
+   "shelfmark": "AHN, Inquisición, 93, Exp.7",
+   "type": "case_file",
+   "date": "1625-09-20",
+   "pares_id": "4441984",
+   "method": "image"
+  },
+  "lu": {
+   "id": "F-17d12e5b5e35",
+   "shelfmark": "AHN, Inquisición, 26, Exp. 20",
+   "type": "case_file",
+   "date": "1626",
+   "pares_id": "4335616",
+   "method": "image"
+  },
+  "hi": {
+   "id": "F-d4f7d267af98",
+   "shelfmark": "AHNob, OSUNA, C.336, D.26-27",
+   "type": "case_file",
+   "date": "1629-01-05",
+   "pares_id": "5119925",
+   "method": "image"
+  },
+  "mj": {
+   "id": "F-4ec1b1994f9a",
+   "shelfmark": "AGS, CCA, CED, 197",
+   "type": "royal_order",
+   "date": "1629..1630",
+   "pares_id": "5361972",
+   "method": "image"
+  },
+  "mr": {
+   "id": "F-4cc8fe402d7f",
+   "shelfmark": "Gaceta de Madrid, 1873/290",
+   "type": "gazette",
+   "date": "1873-10-17",
+   "method": "image"
+  },
+  "rz": {
+   "id": "F-cc9412e54620",
+   "shelfmark": "Gaceta de Madrid, 1877/294",
+   "type": "gazette",
+   "date": "1877-10-21",
+   "method": "image"
+  },
+  "ri": {
+   "id": "F-40a2f16de9fa",
+   "shelfmark": "Gaceta de Madrid, 1906/059",
+   "type": "gazette",
+   "date": "1906-02-28",
+   "method": "image"
+  },
+  "re": {
+   "id": "F-4e2688646335",
+   "shelfmark": "Gaceta de Madrid, 1908/285",
+   "type": "gazette",
+   "date": "1908-10-11",
+   "method": "image"
+  }
+ },
+ "persons": {},
+ "claims": [
+  {
+   "subject": "P-f3ab8363ca79",
+   "predicate": "accuses",
+   "object": "P-c96a7e0fe409",
+   "source": "hu",
+   "page": "pp. 93-94",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "haber dado malas hierbas a su marido",
+   "date": "..1501-07-30",
+   "note": "Lo resume el estudio. Ella retiró la acusación y los acusados la perdonaron. Es su hijo."
+  },
+  {
+   "subject": "P-f3ab8363ca79",
+   "predicate": "accuses",
+   "object": "P-6968326444cc",
+   "source": "hu",
+   "page": "pp. 93-94",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "haber dado malas hierbas a su marido",
+   "date": "..1501-07-30",
+   "note": "Lo resume el estudio. Ella retiró la acusación y los acusados la perdonaron."
+  },
+  {
+   "subject": "P-f3ab8363ca79",
+   "predicate": "accuses",
+   "object": "P-8b5541489fab",
+   "source": "hu",
+   "page": "pp. 93-94",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "haber dado malas hierbas a su marido",
+   "date": "..1501-07-30",
+   "note": "Lo resume el estudio. Ella retiró la acusación y los acusados la perdonaron."
+  },
+  {
+   "subject": "P-f3ab8363ca79",
+   "predicate": "accuses",
+   "object": "P-a3ae34009a75",
+   "source": "hu",
+   "page": "pp. 93-94",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "haber dado malas hierbas a su marido",
+   "date": "..1501-07-30",
+   "note": "Lo resume el estudio. Ella retiró la acusación y los acusados la perdonaron."
+  },
+  {
+   "subject": "P-ec437ef6fcc0",
+   "predicate": "tied_to",
+   "object": "P-3a734c6d886a",
+   "source": "ga",
+   "page": "ff. 90v-91v",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "presos juntos en las galizabras por andar en los reinos",
+   "date": "1545"
+  },
+  {
+   "subject": "P-ec437ef6fcc0",
+   "predicate": "tied_to",
+   "object": "P-dd6c6350885f",
+   "source": "ga",
+   "page": "ff. 90v-91v",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "presos juntos en las galizabras por andar en los reinos",
+   "date": "1545"
+  },
+  {
+   "subject": "P-3a734c6d886a",
+   "predicate": "tied_to",
+   "object": "P-dd6c6350885f",
+   "source": "ga",
+   "page": "ff. 90v-91v",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "presos juntos en las galizabras por andar en los reinos",
+   "date": "1545"
+  },
+  {
+   "subject": "P-474f6078778f",
+   "predicate": "tied_to",
+   "object": "P-675508addbde",
+   "source": "ga",
+   "page": "ff. 90v-91v",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "piden juntas la libertad de sus maridos",
+   "date": "1545"
+  },
+  {
+   "subject": "P-474f6078778f",
+   "predicate": "tied_to",
+   "object": "P-ec2674f4a4ec",
+   "source": "ga",
+   "page": "ff. 90v-91v",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "piden juntas la libertad de sus maridos",
+   "date": "1545"
+  },
+  {
+   "subject": "P-675508addbde",
+   "predicate": "tied_to",
+   "object": "P-ec2674f4a4ec",
+   "source": "ga",
+   "page": "ff. 90v-91v",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "piden juntas la libertad de sus maridos",
+   "date": "1545"
+  },
+  {
+   "subject": "P-29642ead38f5",
+   "predicate": "tied_to",
+   "object": "P-532ce2f1c225",
+   "source": "ma",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "declara en la causa por sus heridas",
+   "date": "1545"
+  },
+  {
+   "subject": "P-ef4666a1581b",
+   "predicate": "tied_to",
+   "object": "P-532ce2f1c225",
+   "source": "ma",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "declara en la causa por sus heridas",
+   "date": "1545"
+  },
+  {
+   "subject": "P-6b65f38b8028",
+   "predicate": "tied_to",
+   "object": "P-f97ef92ed10e",
+   "source": "fo",
+   "page": "f. 146",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "condenados juntos en Fuente Obejuna y compañeros de galeras",
+   "date": "..1565-09-20",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-6b65f38b8028",
+   "predicate": "tied_to",
+   "object": "P-ef5b7d18cc7a",
+   "source": "fo",
+   "page": "f. 146",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "condenados juntos en Fuente Obejuna y compañeros de galeras",
+   "date": "..1565-09-20",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-f97ef92ed10e",
+   "predicate": "tied_to",
+   "object": "P-ef5b7d18cc7a",
+   "source": "fo",
+   "page": "f. 146",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "condenados juntos en Fuente Obejuna y compañeros de galeras",
+   "date": "..1565-09-20",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-6b65f38b8028",
+   "predicate": "relative_of",
+   "object": "P-f97ef92ed10e",
+   "source": "fo",
+   "page": "f. 146",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 48,
+   "arguments": [
+    "+ Se llaman igual, Diego de Torres, y los condenaron juntos por lo mismo.",
+    "- La cédula no dice que fueran parientes.",
+    "- Torres es un apellido corriente."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-7d5e22337dc3",
+   "predicate": "tied_to",
+   "object": "P-fb48e1e02e61",
+   "source": "pu",
+   "page": "CCA_CED_0141_0514",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "condenados a lo mismo en El Puerto de Santa María y compañeros de galeras",
+   "date": "1563~..1566-05",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-df42119bcb03",
+   "predicate": "tied_to",
+   "object": "P-df4dcffaad14",
+   "source": "pu",
+   "page": "CCA_CED_0141_0514",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Quiteria de Villanueva y Maria de Egipto",
+   "value": "piden juntas la libertad de sus maridos",
+   "date": "1566-05"
+  },
+  {
+   "subject": "P-0b328f3b4bee",
+   "predicate": "tied_to",
+   "object": "P-afbe925467ec",
+   "source": "ut",
+   "page": "cédula de 12 de mayo de 1573",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "a titulo de que heran gitanos",
+   "value": "presos a la vez por gitanos, los dos herreros y de sesenta años; una misma cédula los ampara",
+   "date": "1573-05-12"
+  },
+  {
+   "subject": "P-8c07cf75f0dc",
+   "predicate": "tied_to",
+   "object": "P-b73d231dd774",
+   "source": "a2",
+   "page": "img. 2",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "acusados juntos de encubrir los hurtos de un esclavo",
+   "date": "1573"
+  },
+  {
+   "subject": "P-8c07cf75f0dc",
+   "predicate": "tied_to",
+   "object": "P-5943d5b4774f",
+   "source": "a2",
+   "page": "img. 2",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "acusados juntos de encubrir los hurtos de un esclavo",
+   "date": "1573"
+  },
+  {
+   "subject": "P-b73d231dd774",
+   "predicate": "tied_to",
+   "object": "P-42d09e6a0051",
+   "source": "a1",
+   "page": "img. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "acusado de encubrir lo que el esclavo hurtaba a su amo",
+   "date": "1573-06-23"
+  },
+  {
+   "subject": "P-5943d5b4774f",
+   "predicate": "tied_to",
+   "object": "P-42d09e6a0051",
+   "source": "a1",
+   "page": "img. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "acusado de encubrir lo que el esclavo hurtaba a su amo",
+   "date": "1573-06-23"
+  },
+  {
+   "subject": "P-8c07cf75f0dc",
+   "predicate": "tied_to",
+   "object": "P-42d09e6a0051",
+   "source": "a2",
+   "page": "img. 2",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "acusado de encubrir lo que el esclavo hurtaba a su amo",
+   "date": "1573-06-23"
+  },
+  {
+   "subject": "P-14bbbf182a8e",
+   "predicate": "tied_to",
+   "object": "P-89619b59a71c",
+   "source": "ca",
+   "page": "según el estudio, pp. 424-425 y n. 66",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "vecinos del mismo lugar; los expulsan juntos y juntos ganan el pleito",
+   "date": "1580..1581-02",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-ed74c418c90c",
+   "predicate": "tied_to",
+   "object": "P-d997614d6d42",
+   "source": "to",
+   "page": "f. 168",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "compañeros de galeras; una misma cédula manda soltarlos",
+   "date": "1597-03-27"
+  },
+  {
+   "subject": "P-ed74c418c90c",
+   "predicate": "tied_to",
+   "object": "P-e63032a8c488",
+   "source": "to",
+   "page": "f. 168",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "compañeros de galeras; una misma cédula manda soltarlos",
+   "date": "1597-03-27"
+  },
+  {
+   "subject": "P-d997614d6d42",
+   "predicate": "tied_to",
+   "object": "P-e63032a8c488",
+   "source": "to",
+   "page": "f. 168",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "compañeros de galeras; una misma cédula manda soltarlos",
+   "date": "1597-03-27"
+  },
+  {
+   "subject": "P-aa58477157bc",
+   "predicate": "tied_to",
+   "object": "P-d62e8b86b9ef",
+   "source": "to",
+   "page": "f. 168",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "piden juntas la libertad de sus maridos",
+   "date": "1597-03-27"
+  },
+  {
+   "subject": "P-0fe7ad6e4d06",
+   "predicate": "tied_to",
+   "object": "P-9248b6b951ac",
+   "source": "ar",
+   "page": "f. 209",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "acusado de querer forzarla"
+  },
+  {
+   "subject": "P-f530a1df5cc6",
+   "predicate": "tied_to",
+   "object": "P-4b6e7c4e58b7",
+   "source": "ba",
+   "page": "declaración de Bárbara Pérez",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "curan juntas a un enfermo y se reparten el dinero",
+   "date": "..1625",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-c147690f3f37",
+   "predicate": "tied_to",
+   "object": "P-d7049d1f2eea",
+   "source": "lu",
+   "page": "img. 6",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "los delata el mismo gitano por lo mismo, casarse dos veces",
+   "date": "1626"
+  },
+  {
+   "subject": "P-4443f7bfe751",
+   "predicate": "tied_to",
+   "object": "P-db1e6e7fc42b",
+   "source": "hi",
+   "page": "auto del corregidor",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "prendiendo por su persona a Juan de Figueroa y Sebastian Martin",
+   "value": "vecinos por la misma provisión del duque de Béjar; los prenden juntos",
+   "date": "1629-01-05"
+  },
+  {
+   "subject": "P-0f0276bb2cba",
+   "predicate": "tied_to",
+   "object": "P-16aba3f8fd76",
+   "source": "mj",
+   "page": "f. 200",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "perdonado por su muerte",
+   "date": "1630-04-09"
+  },
+  {
+   "subject": "P-3c153d71b1de",
+   "predicate": "tied_to",
+   "object": "P-6ea0ff0d50ae",
+   "source": "mr",
+   "page": "p. 149",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "procesadas juntas",
+   "date": "1873-10-17"
+  },
+  {
+   "subject": "P-3c153d71b1de",
+   "predicate": "tied_to",
+   "object": "P-244a905ff9f5",
+   "source": "mr",
+   "page": "p. 149",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "procesadas juntas",
+   "date": "1873-10-17"
+  },
+  {
+   "subject": "P-6ea0ff0d50ae",
+   "predicate": "tied_to",
+   "object": "P-244a905ff9f5",
+   "source": "mr",
+   "page": "p. 149",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "procesadas juntas",
+   "date": "1873-10-17"
+  },
+  {
+   "subject": "P-31b049a4cd2b",
+   "predicate": "tied_to",
+   "object": "P-3e8d231b3d9c",
+   "source": "rz",
+   "page": "p. 230",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "procesadas juntas",
+   "date": "1877-10-21"
+  },
+  {
+   "subject": "P-31b049a4cd2b",
+   "predicate": "tied_to",
+   "object": "P-b3a4a26a4151",
+   "source": "rz",
+   "page": "p. 230",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "procesadas juntas",
+   "date": "1877-10-21"
+  },
+  {
+   "subject": "P-3e8d231b3d9c",
+   "predicate": "tied_to",
+   "object": "P-b3a4a26a4151",
+   "source": "rz",
+   "page": "p. 230",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "procesadas juntas",
+   "date": "1877-10-21"
+  },
+  {
+   "subject": "P-6c1c32fc132b",
+   "predicate": "travels_with",
+   "object": "P-b43d37c67fba",
+   "source": "ri",
+   "page": "p. 805",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "todos gitanos, sin residencia conocida",
+   "date": "1906-02-28",
+   "note": "El edicto busca a los cinco juntos."
+  },
+  {
+   "subject": "P-6c1c32fc132b",
+   "predicate": "travels_with",
+   "object": "P-0cdd1b75f837",
+   "source": "ri",
+   "page": "p. 805",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "todos gitanos, sin residencia conocida",
+   "date": "1906-02-28",
+   "note": "El edicto busca a los cinco juntos."
+  },
+  {
+   "subject": "P-6c1c32fc132b",
+   "predicate": "travels_with",
+   "object": "P-805ef663a3ba",
+   "source": "ri",
+   "page": "p. 805",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "todos gitanos, sin residencia conocida",
+   "date": "1906-02-28",
+   "note": "El edicto busca a los cinco juntos."
+  },
+  {
+   "subject": "P-6c1c32fc132b",
+   "predicate": "travels_with",
+   "object": "P-d6b507ef585b",
+   "source": "ri",
+   "page": "p. 805",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "todos gitanos, sin residencia conocida",
+   "date": "1906-02-28",
+   "note": "El edicto busca a los cinco juntos."
+  },
+  {
+   "subject": "P-b43d37c67fba",
+   "predicate": "travels_with",
+   "object": "P-0cdd1b75f837",
+   "source": "ri",
+   "page": "p. 805",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "todos gitanos, sin residencia conocida",
+   "date": "1906-02-28",
+   "note": "El edicto busca a los cinco juntos."
+  },
+  {
+   "subject": "P-b43d37c67fba",
+   "predicate": "travels_with",
+   "object": "P-805ef663a3ba",
+   "source": "ri",
+   "page": "p. 805",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "todos gitanos, sin residencia conocida",
+   "date": "1906-02-28",
+   "note": "El edicto busca a los cinco juntos."
+  },
+  {
+   "subject": "P-b43d37c67fba",
+   "predicate": "travels_with",
+   "object": "P-d6b507ef585b",
+   "source": "ri",
+   "page": "p. 805",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "todos gitanos, sin residencia conocida",
+   "date": "1906-02-28",
+   "note": "El edicto busca a los cinco juntos."
+  },
+  {
+   "subject": "P-0cdd1b75f837",
+   "predicate": "travels_with",
+   "object": "P-805ef663a3ba",
+   "source": "ri",
+   "page": "p. 805",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "todos gitanos, sin residencia conocida",
+   "date": "1906-02-28",
+   "note": "El edicto busca a los cinco juntos."
+  },
+  {
+   "subject": "P-0cdd1b75f837",
+   "predicate": "travels_with",
+   "object": "P-d6b507ef585b",
+   "source": "ri",
+   "page": "p. 805",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "todos gitanos, sin residencia conocida",
+   "date": "1906-02-28",
+   "note": "El edicto busca a los cinco juntos."
+  },
+  {
+   "subject": "P-805ef663a3ba",
+   "predicate": "travels_with",
+   "object": "P-d6b507ef585b",
+   "source": "ri",
+   "page": "p. 805",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "todos gitanos, sin residencia conocida",
+   "date": "1906-02-28",
+   "note": "El edicto busca a los cinco juntos."
+  },
+  {
+   "subject": "P-8c4559749d30",
+   "predicate": "tied_to",
+   "object": "P-bf581532282e",
+   "source": "re",
+   "page": "p. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "procesados juntos por una reyerta entre gitanos y quinquilleros",
+   "date": "1908-10-11"
+  },
+  {
+   "subject": "P-8c4559749d30",
+   "predicate": "tied_to",
+   "object": "P-ea7d9376f900",
+   "source": "re",
+   "page": "p. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "procesados juntos por una reyerta entre gitanos y quinquilleros",
+   "date": "1908-10-11"
+  },
+  {
+   "subject": "P-8c4559749d30",
+   "predicate": "tied_to",
+   "object": "P-8cd899b50fc4",
+   "source": "re",
+   "page": "p. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "procesados juntos por una reyerta entre gitanos y quinquilleros",
+   "date": "1908-10-11"
+  },
+  {
+   "subject": "P-8c4559749d30",
+   "predicate": "tied_to",
+   "object": "P-8cf180425593",
+   "source": "re",
+   "page": "p. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "procesados juntos por una reyerta entre gitanos y quinquilleros",
+   "date": "1908-10-11"
+  },
+  {
+   "subject": "P-bf581532282e",
+   "predicate": "tied_to",
+   "object": "P-ea7d9376f900",
+   "source": "re",
+   "page": "p. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "procesados juntos por una reyerta entre gitanos y quinquilleros",
+   "date": "1908-10-11"
+  },
+  {
+   "subject": "P-bf581532282e",
+   "predicate": "tied_to",
+   "object": "P-8cd899b50fc4",
+   "source": "re",
+   "page": "p. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "procesados juntos por una reyerta entre gitanos y quinquilleros",
+   "date": "1908-10-11"
+  },
+  {
+   "subject": "P-bf581532282e",
+   "predicate": "tied_to",
+   "object": "P-8cf180425593",
+   "source": "re",
+   "page": "p. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "procesados juntos por una reyerta entre gitanos y quinquilleros",
+   "date": "1908-10-11"
+  },
+  {
+   "subject": "P-ea7d9376f900",
+   "predicate": "tied_to",
+   "object": "P-8cd899b50fc4",
+   "source": "re",
+   "page": "p. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "procesados juntos por una reyerta entre gitanos y quinquilleros",
+   "date": "1908-10-11"
+  },
+  {
+   "subject": "P-ea7d9376f900",
+   "predicate": "tied_to",
+   "object": "P-8cf180425593",
+   "source": "re",
+   "page": "p. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "procesados juntos por una reyerta entre gitanos y quinquilleros",
+   "date": "1908-10-11"
+  },
+  {
+   "subject": "P-8cd899b50fc4",
+   "predicate": "tied_to",
+   "object": "P-8cf180425593",
+   "source": "re",
+   "page": "p. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "procesados juntos por una reyerta entre gitanos y quinquilleros",
+   "date": "1908-10-11"
+  },
+  {
+   "subject": "P-e64905df96bc",
+   "predicate": "relative_of",
+   "object": "P-6c1c32fc132b",
+   "source": "re",
+   "page": "p. 3",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ Mismos dos apellidos, Hernández Escudero, dos años después y en comarcas vecinas.",
+    "- Es una combinación corriente entre los gitanos de Castilla."
+   ],
+   "value": "pariente, quizá hermano"
+  },
+  {
+   "subject": "P-0cdd1b75f837",
+   "predicate": "relative_of",
+   "object": "P-d6b507ef585b",
+   "source": "ri",
+   "page": "p. 805",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 48,
+   "arguments": [
+    "+ Domingo Hernández Borja, de 12 años, y Nicanor Gabarri Borja tienen el mismo segundo apellido y van juntos.",
+    "- El edicto no dice con quién va el niño.",
+    "- Borja es un apellido corriente entre los gitanos."
+   ],
+   "value": "pariente por la madre, quizá sobrino"
+  },
+  {
+   "subject": "P-805ef663a3ba",
+   "predicate": "relative_of",
+   "object": "P-d6b507ef585b",
+   "source": "ri",
+   "page": "p. 805",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 42,
+   "arguments": [
+    "+ La madre de uno y el padre del otro se apellidan Gabarri, y van juntos.",
+    "- Gabarri es un apellido corriente entre los gitanos."
+   ],
+   "value": "pariente, quizá primo o sobrino"
+  },
+  {
+   "subject": "P-bf581532282e",
+   "predicate": "relative_of",
+   "object": "P-ea7d9376f900",
+   "source": "re",
+   "page": "p. 3",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 68,
+   "arguments": [
+    "+ El edicto los nombra seguidos con un solo apellido para los tres: «Basilio, Félix y Francisco Hernández».",
+    "- No dice que sean parientes.",
+    "- Hernández es un apellido corriente."
+   ],
+   "quote": "Basilio, Félix y Francisco Hernández",
+   "value": "pariente, quizá hermano"
+  },
+  {
+   "subject": "P-bf581532282e",
+   "predicate": "relative_of",
+   "object": "P-8cd899b50fc4",
+   "source": "re",
+   "page": "p. 3",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 68,
+   "arguments": [
+    "+ El edicto los nombra seguidos con un solo apellido para los tres: «Basilio, Félix y Francisco Hernández».",
+    "- No dice que sean parientes.",
+    "- Hernández es un apellido corriente."
+   ],
+   "quote": "Basilio, Félix y Francisco Hernández",
+   "value": "pariente, quizá hermano"
+  },
+  {
+   "subject": "P-ea7d9376f900",
+   "predicate": "relative_of",
+   "object": "P-8cd899b50fc4",
+   "source": "re",
+   "page": "p. 3",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 68,
+   "arguments": [
+    "+ El edicto los nombra seguidos con un solo apellido para los tres: «Basilio, Félix y Francisco Hernández».",
+    "- No dice que sean parientes.",
+    "- Hernández es un apellido corriente."
+   ],
+   "quote": "Basilio, Félix y Francisco Hernández",
+   "value": "pariente, quizá hermano"
+  }
+ ]
+}

@@ -1,0 +1,1066 @@
+{
+ "schema": 3,
+ "batch": "redes-agotes-01",
+ "study": "agotes",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "redes-agotes-01/report.md"
+ ],
+ "sources": {
+  "r1": {
+   "id": "F-42b36d985ed1",
+   "shelfmark": "AD Gers, 5 E 362, registro 0001",
+   "type": "register",
+   "date": "1603..1616",
+   "method": "image"
+  },
+  "r2": {
+   "id": "F-fcb7612cbb9d",
+   "shelfmark": "AD Gers, 5 E 362, registro 0002",
+   "type": "register",
+   "date": "1617..1625",
+   "method": "image"
+  },
+  "r3": {
+   "id": "F-d5ee3bb2ca68",
+   "shelfmark": "AD Gers, 5 E 362, registro 0003",
+   "type": "register",
+   "date": "1626..1635",
+   "method": "image"
+  },
+  "r4": {
+   "id": "F-3d4737b315fb",
+   "shelfmark": "AD Gers, 5 E 362, registro 0004",
+   "type": "register",
+   "date": "1636..1645",
+   "method": "image"
+  },
+  "r6": {
+   "id": "F-31efc5e545b5",
+   "shelfmark": "AD Gers, 5 E 362, registro 0006",
+   "type": "register",
+   "date": "1656..1666",
+   "method": "image"
+  },
+  "r7": {
+   "id": "F-09c310d924c1",
+   "shelfmark": "AD Gers, 5 E 362, registro 0007",
+   "type": "register",
+   "date": "1667..1673",
+   "method": "image"
+  },
+  "r8": {
+   "id": "F-262fd99bddf4",
+   "shelfmark": "AD Gers, 5 E 362, registro 0008",
+   "type": "register",
+   "date": "1674..1680",
+   "method": "image"
+  },
+  "r9": {
+   "id": "F-ec82601d9ffe",
+   "shelfmark": "AD Gers, 5 E 362, registro 0009",
+   "type": "register",
+   "date": "1681..1690",
+   "method": "image"
+  },
+  "r10": {
+   "id": "F-563fae5f10f7",
+   "shelfmark": "AD Gers, 5 E 362, registro 0010",
+   "type": "register",
+   "date": "1691..1701",
+   "method": "image"
+  },
+  "s1": {
+   "id": "F-1a3a6176f617",
+   "shelfmark": "AD Gers, 5 E 362, registro 1_0001",
+   "type": "register",
+   "date": "1702..1706",
+   "method": "image"
+  },
+  "s2": {
+   "id": "F-0b07ddf8acad",
+   "shelfmark": "AD Gers, 5 E 362, registro 1_0002",
+   "type": "register",
+   "date": "1707..1710",
+   "method": "image"
+  },
+  "s5": {
+   "id": "F-2a1ddc54ebf4",
+   "shelfmark": "AD Gers, 5 E 362, registro 1_0005",
+   "type": "register",
+   "date": "1736..1747",
+   "method": "image"
+  },
+  "s6": {
+   "id": "F-89e898892d58",
+   "shelfmark": "AD Gers, 5 E 362, registro 1_0006",
+   "type": "register",
+   "date": "1748..1759",
+   "method": "image"
+  },
+  "ri": {
+   "id": "F-3bc462f68017",
+   "title": "Comptes consulaires de la ville de Riscle de 1441 à 1507 (Archives historiques de la Gascogne, 1886-92)",
+   "type": "early_print",
+   "date": "1441..1507",
+   "method": "ocr"
+  },
+  "ur": {
+   "id": "F-886d9bd09e9b",
+   "shelfmark": "AGN, F017/103396",
+   "type": "case_file",
+   "date": "1612..1655",
+   "method": "catalogue"
+  },
+  "co": {
+   "id": "F-ca3cc4ba14d5",
+   "shelfmark": "AGN, F146/214336",
+   "type": "case_file",
+   "date": "1627",
+   "method": "catalogue"
+  },
+  "al": {
+   "id": "F-98d978ff1604",
+   "shelfmark": "AGN, F017/070879",
+   "type": "case_file",
+   "date": "1591..1592",
+   "method": "catalogue"
+  },
+  "le": {
+   "id": "F-e0f5f4dee667",
+   "shelfmark": "AGN, F017/002543",
+   "type": "case_file",
+   "date": "1616..1617",
+   "method": "catalogue"
+  },
+  "la": {
+   "id": "F-12e88a3ea3ff",
+   "shelfmark": "AGN, F146/201062",
+   "type": "case_file",
+   "date": "1617",
+   "method": "catalogue"
+  },
+  "bz": {
+   "id": "F-1a7958352b1f",
+   "shelfmark": "AGN, F017/079332",
+   "type": "case_file",
+   "date": "1661..1718",
+   "method": "catalogue"
+  },
+  "du": {
+   "id": "F-a8f63b870a66",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 2095,88",
+   "type": "case_file",
+   "date": "1611",
+   "method": "catalogue"
+  },
+  "mi": {
+   "id": "F-47b972e50d59",
+   "title": "F. Michel, Histoire des races maudites de la France et de l’Espagne (1847)",
+   "type": "book",
+   "date": "1847",
+   "method": "study"
+  },
+  "lu": {
+   "id": "F-efc9d5646052",
+   "shelfmark": "AD64, E 1298",
+   "type": "register",
+   "date": "1613..1618",
+   "method": "catalogue"
+  }
+ },
+ "persons": {
+  "tst": {
+   "name": "[¿Testet?], mujer de Jean Bonnegarde",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Sainte-Colome, en Gascuña. Se casó en Lialores el 5 de febrero de 1702 con el carpintero Jean Bonnegarde. Su apellido se lee mal y su nombre no se lee."
+  }
+ },
+ "claims": [
+  {
+   "subject": "P-1d7a0239cc26",
+   "predicate": "tied_to",
+   "object": "P-f344ee92610a",
+   "source": "r9",
+   "page": "v. 20",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "pnts Jean bastens charpantier et ioseph bonegarde",
+   "value": "testigo de su entierro"
+  },
+  {
+   "subject": "P-f940e265ae02",
+   "predicate": "tied_to",
+   "object": "P-f344ee92610a",
+   "source": "r9",
+   "page": "v. 20",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "pnts Jean bastens charpantier et ioseph bonegarde",
+   "value": "testigo de su entierro"
+  },
+  {
+   "subject": "P-f29f1de80c86",
+   "predicate": "tied_to",
+   "object": "P-4d07346045a5",
+   "source": "r9",
+   "page": "v. 24",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "testigo de su bautizo",
+   "note": "El informe anterior resume el acta: testigos Jean Arboucau, Bernad Bastens y Jean Baise."
+  },
+  {
+   "subject": "P-863dba9ac450",
+   "predicate": "tied_to",
+   "object": "P-4d07346045a5",
+   "source": "r9",
+   "page": "v. 24",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "testigo de su bautizo",
+   "note": "El informe anterior resume el acta: testigos Jean Arboucau, Bernad Bastens y Jean Baise."
+  },
+  {
+   "subject": "P-d68f89fd154a",
+   "predicate": "tied_to",
+   "object": "P-4d07346045a5",
+   "source": "r9",
+   "page": "v. 24",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "testigo de su bautizo",
+   "note": "El informe anterior resume el acta: testigos Jean Arboucau, Bernad Bastens y Jean Baise."
+  },
+  {
+   "subject": "P-1d7a0239cc26",
+   "predicate": "tied_to",
+   "object": "P-d68f89fd154a",
+   "source": "r9",
+   "page": "v. 34",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "testigo de su boda",
+   "note": "El informe anterior resume el acta: testigos Jean Betens, que es Bastens, y Joseph Bonnegarde, carpinteros."
+  },
+  {
+   "subject": "P-f940e265ae02",
+   "predicate": "tied_to",
+   "object": "P-d68f89fd154a",
+   "source": "r9",
+   "page": "v. 34",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "testigo de su boda",
+   "note": "El informe anterior resume el acta: testigos Jean Betens, que es Bastens, y Joseph Bonnegarde, carpinteros."
+  },
+  {
+   "subject": "P-f29f1de80c86",
+   "predicate": "tied_to",
+   "object": "P-6fea5cef67f8",
+   "source": "r9",
+   "page": "v. 44",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "en presance de iean arboucau charpantier et de ioseph bonegarde charpantier",
+   "value": "testigo de su entierro"
+  },
+  {
+   "subject": "P-f940e265ae02",
+   "predicate": "tied_to",
+   "object": "P-6fea5cef67f8",
+   "source": "r9",
+   "page": "v. 44",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "en presance de iean arboucau charpantier et de ioseph bonegarde charpantier",
+   "value": "testigo de su entierro"
+  },
+  {
+   "subject": "P-f940e265ae02",
+   "predicate": "tied_to",
+   "object": "P-14bfd565947a",
+   "source": "r10",
+   "page": "v. 11",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "testigo de su entierro",
+   "note": "El informe anterior resume el acta: testigos Joseph Bonegarde y Janet Bastens, carpinteros."
+  },
+  {
+   "subject": "P-f940e265ae02",
+   "predicate": "tied_to",
+   "object": "P-b0fc1f4a0cd4",
+   "source": "r10",
+   "page": "v. 27",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "testigo de su entierro",
+   "note": "El informe anterior resume el acta: testigo Joseph Bonegarde."
+  },
+  {
+   "subject": "P-1a343806ff6d",
+   "predicate": "tied_to",
+   "object": "P-67c090f72479",
+   "source": "r10",
+   "page": "v. 86",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "et de janet arboucau charpantier et pierre fayet marechal",
+   "value": "testigo de su entierro"
+  },
+  {
+   "subject": "P-f940e265ae02",
+   "predicate": "tied_to",
+   "object": "P-5b956024bffb",
+   "source": "r10",
+   "page": "v. 87",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "ioseph bonegarde charpantier",
+   "value": "testigo de su boda"
+  },
+  {
+   "subject": "P-5c5bbcb32772",
+   "predicate": "tied_to",
+   "object": "P-5b956024bffb",
+   "source": "s2",
+   "page": "v. 25",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "de ioseph bounegarde charpantier et de iean bounegarde aussi charpantier",
+   "value": "testigo de su entierro en el cementerio común"
+  },
+  {
+   "subject": "P-f940e265ae02",
+   "predicate": "tied_to",
+   "object": "P-48e20c541304",
+   "source": "s1",
+   "page": "v. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "testigo de su bautizo",
+   "note": "El informe anterior resume el acta: testigos Joseph Bonnegarde y Arnaud Montaut."
+  },
+  {
+   "subject": "P-b322bacefec2",
+   "predicate": "tied_to",
+   "object": "P-48e20c541304",
+   "source": "s1",
+   "page": "v. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Arnaud montaut aussi charpantier de la parroisse de moncrabau",
+   "value": "testigo de su bautizo"
+  },
+  {
+   "subject": "P-f940e265ae02",
+   "predicate": "tied_to",
+   "object": "P-50bc4d72eaa3",
+   "source": "s1",
+   "page": "v. 12",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "testigo de su bautizo",
+   "note": "El informe anterior resume el acta: testigos Joseph y Jean Bonnegarde, carpinteros."
+  },
+  {
+   "subject": "P-5c5bbcb32772",
+   "predicate": "tied_to",
+   "object": "P-50bc4d72eaa3",
+   "source": "s1",
+   "page": "v. 12",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "testigo de su bautizo",
+   "note": "El informe anterior resume el acta: testigos Joseph y Jean Bonnegarde, carpinteros."
+  },
+  {
+   "subject": "P-5c5bbcb32772",
+   "predicate": "spouse_of",
+   "object": "tst",
+   "source": "s1",
+   "page": "v. 2",
+   "basis": "written",
+   "modality": "recorded",
+   "reading_confidence": 60,
+   "date": "1702-02-05",
+   "note": "La vista está cortada por ese lado."
+  },
+  {
+   "subject": "P-f29f1de80c86",
+   "predicate": "father_of",
+   "object": "P-e8e81fe9866e",
+   "source": "r6",
+   "page": "v. 48",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 88,
+   "arguments": [
+    "+ El Joseph que murió en 1686 con unos 25 años es hijo de Jean Arboucau, y este bautizo de 1663 da la edad.",
+    "- En nuestras notas del bautizo no constan los padres."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-aa03fa726221",
+   "predicate": "mother_of",
+   "object": "P-e8e81fe9866e",
+   "source": "r6",
+   "page": "v. 48",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 84,
+   "arguments": [
+    "+ Era la mujer de Jean Arboucau desde febrero de 1661, y vivía en 1676.",
+    "- En nuestras notas del bautizo no constan los padres."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-aa03fa726221",
+   "predicate": "mother_of",
+   "object": "P-73b1bf3f63c6",
+   "source": "r7",
+   "page": "v. 4",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 75,
+   "arguments": [
+    "+ Era la mujer de Jean Arboucau antes y después de 1667.",
+    "- El apellido de la madre se lee mal en el acta: Demu o Bonnegarde."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-f29f1de80c86",
+   "predicate": "father_of",
+   "object": "P-3bdcdadd6f1c",
+   "source": "r9",
+   "page": "v. 34",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 75,
+   "arguments": [
+    "+ Tuvo una hija Jeanne en 1667, que en la boda de 1688 tendría 21 años.",
+    "+ Es el único Arboucau que bautiza hijos en Lialores en esos años.",
+    "- En nuestras notas de la boda no constan los padres."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-f29f1de80c86",
+   "predicate": "father_of",
+   "object": "P-5b956024bffb",
+   "source": "s2",
+   "page": "v. 25",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 50,
+   "arguments": [
+    "+ Es el único Arboucau que bautiza hijos en Lialores entre 1661 y 1676.",
+    "+ Los dos son carpinteros, y Laurens nació hacia 1680.",
+    "- Los registros de 1674 a 1690 se leyeron y no se vio su bautizo.",
+    "- Jean y su mujer llevaban ya unos veinte años casados."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-f29f1de80c86",
+   "predicate": "father_of",
+   "object": "P-9f776ff7c8e3",
+   "source": "s5",
+   "page": "v. 23",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 42,
+   "arguments": [
+    "+ Es el único Arboucau que bautiza hijos en Lialores en el siglo XVII, y ella nació hacia 1679.",
+    "- Los registros de 1674 a 1690 se leyeron y no se vio su bautizo.",
+    "- Tuvo otra hija Marie, que murió en 1690: dos hermanas vivas con el mismo nombre serían raras."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-9f776ff7c8e3",
+   "predicate": "relative_of",
+   "object": "P-5b956024bffb",
+   "source": "s5",
+   "page": "v. 23",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 75,
+   "arguments": [
+    "+ Mismo apellido, misma parroquia y casi la misma edad.",
+    "+ El registro no muestra más que una casa Arboucau.",
+    "- Ningún papel los une."
+   ],
+   "value": "pariente, quizá hermana"
+  },
+  {
+   "subject": "P-aa03fa726221",
+   "predicate": "possibly_same",
+   "object": "P-b7068252740a",
+   "source": "r6",
+   "page": "v. 39",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ Gouaillardine de Mun, madre de la niña bautizada en 1635, fue la madrina del primer hijo de esta Jeanne en 1661: papel propio de una abuela.",
+    "+ La niña de 1635 tendría 26 años en la boda de 1661.",
+    "- Hubo otras Jeanne Bonnegarde bautizadas en 1627, 1633, 1637, 1643 y 1644.",
+    "- Una tía también podía ser madrina."
+   ]
+  },
+  {
+   "subject": "P-568a3441b961",
+   "predicate": "mother_of",
+   "object": "P-aa03fa726221",
+   "source": "r6",
+   "page": "v. 39",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 52,
+   "arguments": [
+    "+ Fue madrina de Jean Arboucau, el primer hijo de Jeanne que se conoce, en diciembre de 1661.",
+    "+ Tuvo hijas llamadas Jehanne en 1627 y 1635.",
+    "- La boda de 1661 no da los padres en nuestras notas.",
+    "- Regonde de Mun también tuvo una Jehanne, en 1633."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-58d7e085e692",
+   "predicate": "father_of",
+   "object": "P-d7672b5cfe5b",
+   "source": "r4",
+   "page": "v. 4",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ La madre, Gouaillardine de Mun, era su mujer desde 1626 y tuvo hijos con él antes y después.",
+    "- En nuestras notas el acta llama Guillem al padre."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-231cb84c79d1",
+   "predicate": "possibly_same",
+   "object": "P-47ae199d1ed4",
+   "source": "r3",
+   "page": "v. 55",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Mismo nombre, poco común, y misma parroquia.",
+    "- Pasan 23 años entre un papel y otro.",
+    "- En 1619 una Anne de Caumont vuelve a casarse: si era la mujer de Miqueu, él ya había muerto."
+   ]
+  },
+  {
+   "subject": "P-438ad2876fa1",
+   "predicate": "possibly_same",
+   "object": "P-e5d127744df5",
+   "source": "r3",
+   "page": "v. 47",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 35,
+   "arguments": [
+    "+ Guilhamet es forma familiar de Guillem, y el bautizado en 1612 tendría 21 años en 1633.",
+    "- Guilhem, el marido de Marie de Mun, encaja igual de bien.",
+    "- Hubo varios Guillem Bonnegarde a la vez."
+   ]
+  },
+  {
+   "subject": "P-6b89ae60eb19",
+   "predicate": "possibly_same",
+   "object": "P-e5d127744df5",
+   "source": "r4",
+   "page": "v. 30",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 35,
+   "arguments": [
+    "+ Mismo nombre, y el bautizado en 1612 tendría 28 años en la boda de 1640.",
+    "- Guilhamet, el marido de Regonde de Mun, encaja igual de bien.",
+    "- Hubo varios Guillem Bonnegarde a la vez."
+   ]
+  },
+  {
+   "subject": "P-f940e265ae02",
+   "predicate": "father_of",
+   "object": "P-6df4b7b633c4",
+   "source": "r9",
+   "page": "v. 39",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ Joseph y Antonie Montaut bautizan hijos en Lialores entre 1667 y 1686.",
+    "+ El padrino es un Montaut, como la madre.",
+    "- En nuestras notas del bautizo no constan los padres.",
+    "- Joseph ya tenía una hija Jeane, de 1683."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-67c090f72479",
+   "predicate": "mother_of",
+   "object": "P-6df4b7b633c4",
+   "source": "r9",
+   "page": "v. 39",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ El padrino, Arnaud Montaut, lleva su apellido.",
+    "+ Tuvo hijos con Joseph Bonnegarde entre 1667 y 1686.",
+    "- En nuestras notas del bautizo no constan los padres."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-5c5bbcb32772",
+   "predicate": "father_of",
+   "object": "P-60fddf3a1f78",
+   "source": "s5",
+   "page": "v. 22",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 42,
+   "arguments": [
+    "+ Es el único Bonnegarde que se casa en Lialores en 1702, y Marie tiene hijos desde 1725.",
+    "- No hemos visto el bautizo de Marie, y los registros de 1702 a 1710 no se leyeron enteros.",
+    "- También podría ser hija tardía de Joseph."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-60fddf3a1f78",
+   "predicate": "mother_of",
+   "object": "P-a549d20ab050",
+   "source": "s6",
+   "page": "v. 2",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 76,
+   "arguments": [
+    "+ Pierre nació hacia 1728, y Marie bautizó hijos con Jean Lissaute desde 1725 hasta 1743.",
+    "- El entierro no nombra a la madre en nuestras notas."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-4211d694449d",
+   "predicate": "relative_of",
+   "object": "P-67c090f72479",
+   "source": "r7",
+   "page": "v. 6",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 74,
+   "arguments": [
+    "+ Fue padrino o madrina de un hijo de ella y lleva su mismo apellido.",
+    "+ Le dio su nombre al niño, Daniel.",
+    "- Ningún papel dice que fueran parientes."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-a61035eabebe",
+   "predicate": "relative_of",
+   "object": "P-67c090f72479",
+   "source": "r9",
+   "page": "v. 24",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ Fue padrino o madrina de un hijo de ella y lleva su mismo apellido.",
+    "+ También era carpintero.",
+    "- Ningún papel dice que fueran parientes."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-bab3d8dc421b",
+   "predicate": "relative_of",
+   "object": "P-67c090f72479",
+   "source": "r8",
+   "page": "v. 22",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ Fue padrino o madrina de un hijo de ella y lleva su mismo apellido.",
+    "- Vivía en otra parroquia, La Sauvetat.",
+    "- Ningún papel dice que fueran parientes."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-a315c94abf76",
+   "predicate": "relative_of",
+   "object": "P-67c090f72479",
+   "source": "r9",
+   "page": "v. 39",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 62,
+   "arguments": [
+    "+ Lleva su apellido, y fue padrino de una niña Bonnegarde que probablemente era hija de ella.",
+    "- Vivía en Goualard.",
+    "- Ningún papel dice que fueran parientes."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-d574eb29ab80",
+   "predicate": "relative_of",
+   "object": "P-67c090f72479",
+   "source": "r9",
+   "page": "v. 10",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ Fue padrino o madrina de un hijo de ella y lleva su mismo apellido.",
+    "+ Después Antonie fue madrina de una hija de Jeane.",
+    "- Ningún papel dice que fueran parientes."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-863dba9ac450",
+   "predicate": "relative_of",
+   "object": "P-1d7a0239cc26",
+   "source": "r9",
+   "page": "v. 24",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ Mismo apellido, mismo oficio, misma parroquia y los mismos actos.",
+    "- Ningún papel dice que fuera su hijo."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-b0fc1f4a0cd4",
+   "predicate": "relative_of",
+   "object": "P-1d7a0239cc26",
+   "source": "r10",
+   "page": "v. 27",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 62,
+   "arguments": [
+    "+ Mismo apellido y misma parroquia. Ella nació hacia 1654 y él hacia 1613.",
+    "- Ningún papel dice que fueran parientes."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-5345087d496e",
+   "predicate": "relative_of",
+   "object": "P-1d7a0239cc26",
+   "source": "r8",
+   "page": "v. 17",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 74,
+   "arguments": [
+    "+ Fue padrino de un hijo de él, le dio su nombre y lleva su mismo apellido.",
+    "+ También era carpintero.",
+    "- Vivía en Francescas.",
+    "- Ningún papel dice que fueran parientes."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-c05663e67dfe",
+   "predicate": "relative_of",
+   "object": "P-568a3441b961",
+   "source": "r3",
+   "page": "v. 12",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ Fue padrino o madrina de un hijo de ella y lleva su mismo apellido.",
+    "- Ningún papel dice que fueran parientes."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-e6521dd752b2",
+   "predicate": "relative_of",
+   "object": "P-cd92a1a18805",
+   "source": "r3",
+   "page": "v. 47",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ Fue padrino o madrina de un hijo de ella y lleva su mismo apellido.",
+    "- Ningún papel dice que fueran parientes."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-cd92a1a18805",
+   "predicate": "relative_of",
+   "object": "P-568a3441b961",
+   "source": "r4",
+   "page": "v. 4",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 68,
+   "arguments": [
+    "+ Regonde fue madrina de un hijo de Gouaillardine y lleva su mismo apellido.",
+    "+ Las dos se casaron con un Bonnegarde.",
+    "- Ningún papel dice que fueran parientes."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-cefa161dbf57",
+   "predicate": "relative_of",
+   "object": "P-cd92a1a18805",
+   "source": "r4",
+   "page": "v. 30",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 55,
+   "arguments": [
+    "+ Mismo apellido, misma parroquia, y las dos casadas con un Bonnegarde por los mismos años.",
+    "- Ningún papel dice que fueran parientes."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-ba9ac9142e4a",
+   "predicate": "relative_of",
+   "object": "P-63918fa67737",
+   "source": "r2",
+   "page": "v. 44",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 74,
+   "arguments": [
+    "+ Fue padrino o madrina de un hijo de ella y lleva su mismo apellido.",
+    "- Ningún papel dice que fueran parientes."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-452e3e89a77a",
+   "predicate": "relative_of",
+   "object": "P-8e0bc01e2dd4",
+   "source": "r1",
+   "page": "v. 35",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ Mismo apellido, misma parroquia, y las dos con hijos Bonnegarde entre 1609 y 1612.",
+    "- Caumont es también nombre de lugar, y era corriente."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-da0a7f1bb38d",
+   "predicate": "relative_of",
+   "object": "P-ec12b2aaa978",
+   "source": "lu",
+   "page": "entrada del catálogo",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 35,
+   "arguments": [
+    "+ Mismo apellido, los dos llamados cagotes, con unos sesenta años entre un papel y otro.",
+    "- Du Luy viene de un río, y lo pudieron llevar familias distintas."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-ebacd1d1cb4f",
+   "predicate": "tied_to",
+   "object": "P-e77d794ad8b0",
+   "source": "ur",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "pleitean juntos contra el valle para que los admitan en la iglesia entre los demás vecinos",
+   "date_kind": "unknown",
+   "date": "1612..1655"
+  },
+  {
+   "subject": "P-e77d794ad8b0",
+   "predicate": "tied_to",
+   "object": "P-275439ee2ebe",
+   "source": "co",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "pleitean juntos por el reparto de las costas del pleito contra el valle",
+   "date": "1627"
+  },
+  {
+   "subject": "P-7b91649ceb49",
+   "predicate": "tied_to",
+   "object": "P-2f9823ca1457",
+   "source": "al",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "pleitean juntos porque los llamaron agotes",
+   "date_kind": "unknown",
+   "date": "1591..1592"
+  },
+  {
+   "subject": "P-c91c5c19a00a",
+   "predicate": "tied_to",
+   "object": "P-bde52db68df7",
+   "source": "le",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "pleitean juntos porque los llamaron agotes",
+   "date_kind": "unknown",
+   "date": "1616..1617"
+  },
+  {
+   "subject": "P-fa51700f3a35",
+   "predicate": "tied_to",
+   "object": "P-eab990c065c1",
+   "source": "la",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "pleitean juntos contra la villa por el uso de los montes",
+   "date": "1617"
+  },
+  {
+   "subject": "P-79636c1fc9c6",
+   "predicate": "tied_to",
+   "object": "P-f6ec2cf1c6d3",
+   "source": "bz",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "pleitean juntos contra el valle de Baztan y el lugar de Arizkun",
+   "date_kind": "unknown",
+   "date": "1661..1718"
+  },
+  {
+   "subject": "P-3264d14872e5",
+   "predicate": "tied_to",
+   "object": "P-b256ab55854a",
+   "source": "du",
+   "page": "entrada del catálogo",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "pleitean juntos porque los llamaron agotes",
+   "date_kind": "unknown",
+   "date": "..1611"
+  },
+  {
+   "subject": "P-1a190c77ad9f",
+   "predicate": "tied_to",
+   "object": "P-fab14989fba3",
+   "source": "mi",
+   "page": "suplicación a León X",
+   "basis": "written",
+   "modality": "recorded",
+   "value": "piden juntos al papa León X en nombre de los agotes"
+  },
+  {
+   "subject": "P-b256ab55854a",
+   "predicate": "relative_of",
+   "object": "P-3264d14872e5",
+   "source": "du",
+   "page": "entrada del catálogo",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 85,
+   "arguments": [
+    "+ Llevan el mismo apellido doble, Uriondo Zarra, y pleitean juntos por el mismo insulto.",
+    "- La entrada del catálogo no dice qué parentesco tenían."
+   ],
+   "value": "pariente, sin que se sepa el grado"
+  },
+  {
+   "subject": "P-e527b87cc272",
+   "predicate": "business_partner_of",
+   "object": "P-73f865de9554",
+   "source": "ri",
+   "page": "p. 588, art. 28",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Johan, crestia de Betloc, e au filh de Bernad, lo crestia de sta bila",
+   "date": "1504",
+   "note": "El concejo les paga juntos la obra de la torre."
+  },
+  {
+   "subject": "P-e527b87cc272",
+   "predicate": "possibly_same",
+   "object": "P-f86ea64fbf3a",
+   "source": "ri",
+   "page": "p. 588, art. 28",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ Los dos se llaman Johan, son cristianos de Betloc y hacen obras de madera para Riscle.",
+    "+ Johanet es forma familiar de Johan.",
+    "- Pasan más de veinte años entre un papel y otro.",
+    "- Johan era el nombre más corriente."
+   ]
+  }
+ ]
+}

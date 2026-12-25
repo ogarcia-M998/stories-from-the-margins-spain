@@ -1,0 +1,1504 @@
+{
+ "schema": 3,
+ "batch": "redes-alunda-01",
+ "study": "quinquis",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "redes-alunda-01/report.md"
+ ],
+ "notes": "Propuestas de filiación por los dos apellidos. Ningún parentesco de este lote está escrito en un documento. No se asigna oficio ni comunidad a nadie.",
+ "sources": {
+  "x": {
+   "id": "F-f42183b4d0e9",
+   "shelfmark": "Índice sacramental de Euskadi: parejas con el apellido Alunda, 1815-1897",
+   "type": "database",
+   "method": "index"
+  },
+  "g": {
+   "id": "F-0ee6eaf68203",
+   "shelfmark": "Gaceta de Madrid, 1900/074",
+   "type": "gazette",
+   "date": "1900-03-15",
+   "method": "image"
+  },
+  "m": {
+   "id": "F-5b2b180287b1",
+   "shelfmark": "Índice sacramental de Euskadi, 2527/002-01",
+   "type": "parish_entry",
+   "date": "1829-08-03",
+   "method": "index"
+  }
+ },
+ "persons": {},
+ "claims": [
+  {
+   "subject": "P-6c05ac76a51d",
+   "predicate": "father_of",
+   "object": "P-3a139698841f",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 78,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Francisco Alunda y Josefa Echepare.",
+    "+ Los años encajan: ellos bautizan un hijo en 1849, y este hijo suyo sería padre o madre en 1872.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "+ Tenían otra hija con esos apellidos, Petra, de 1849.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-ce9d9a6f12f0",
+   "predicate": "mother_of",
+   "object": "P-3a139698841f",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 78,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Francisco Alunda y Josefa Echepare.",
+    "+ Los años encajan: ellos bautizan un hijo en 1849, y este hijo suyo sería padre o madre en 1872.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "+ Tenían otra hija con esos apellidos, Petra, de 1849.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-1267183a82ee",
+   "predicate": "father_of",
+   "object": "P-d9652a895c43",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 85,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Pedro José Alunda Yza y Ana Graciosa Altuberes Echeverria.",
+    "+ Los años encajan: ellos bautizan un hijo en 1855, y este hijo suyo sería padre o madre en 1887.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "+ Es una combinación muy rara.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-87864a06372e",
+   "predicate": "mother_of",
+   "object": "P-d9652a895c43",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 85,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Pedro José Alunda Yza y Ana Graciosa Altuberes Echeverria.",
+    "+ Los años encajan: ellos bautizan un hijo en 1855, y este hijo suyo sería padre o madre en 1887.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "+ Es una combinación muy rara.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-1fb8af15c4e8",
+   "predicate": "father_of",
+   "object": "P-a7cdf094b3e9",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 73,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Antonio Alunda Echarte y Rafaela Eguiza Insiarte.",
+    "+ Ellos aún bautizan un hijo en 1829 y pudieron tener otros unos veinte años antes.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "+ Es una combinación muy rara.",
+    "- Padres e hijos bautizan niños casi el mismo año.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-abf8e9990fcd",
+   "predicate": "mother_of",
+   "object": "P-a7cdf094b3e9",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 73,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Antonio Alunda Echarte y Rafaela Eguiza Insiarte.",
+    "+ Ellos aún bautizan un hijo en 1829 y pudieron tener otros unos veinte años antes.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "+ Es una combinación muy rara.",
+    "- Padres e hijos bautizan niños casi el mismo año.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-1fb8af15c4e8",
+   "predicate": "father_of",
+   "object": "P-8d273fb98185",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 73,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Antonio Alunda Echarte y Rafaela Eguiza Insiarte.",
+    "+ Ellos aún bautizan un hijo en 1829 y pudieron tener otros unos veinte años antes.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "+ Es una combinación muy rara.",
+    "- Padres e hijos bautizan niños casi el mismo año.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-abf8e9990fcd",
+   "predicate": "mother_of",
+   "object": "P-8d273fb98185",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 73,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Antonio Alunda Echarte y Rafaela Eguiza Insiarte.",
+    "+ Ellos aún bautizan un hijo en 1829 y pudieron tener otros unos veinte años antes.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "+ Es una combinación muy rara.",
+    "- Padres e hijos bautizan niños casi el mismo año.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-3b0f8e47cf95",
+   "predicate": "father_of",
+   "object": "P-59031b3a6ad3",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.",
+    "+ Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1859.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-528431b569d6",
+   "predicate": "mother_of",
+   "object": "P-59031b3a6ad3",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.",
+    "+ Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1859.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-3b0f8e47cf95",
+   "predicate": "father_of",
+   "object": "P-5b926b97a5a6",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.",
+    "+ Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1854.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-528431b569d6",
+   "predicate": "mother_of",
+   "object": "P-5b926b97a5a6",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.",
+    "+ Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1854.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-3b0f8e47cf95",
+   "predicate": "father_of",
+   "object": "P-92469c9c2528",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.",
+    "+ Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1853.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-528431b569d6",
+   "predicate": "mother_of",
+   "object": "P-92469c9c2528",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.",
+    "+ Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1853.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-3b0f8e47cf95",
+   "predicate": "father_of",
+   "object": "P-9cfba3ed6f71",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.",
+    "+ Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1850.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-528431b569d6",
+   "predicate": "mother_of",
+   "object": "P-9cfba3ed6f71",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.",
+    "+ Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1850.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-3b0f8e47cf95",
+   "predicate": "father_of",
+   "object": "P-3b56ea3cdbc9",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.",
+    "+ Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1855.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-528431b569d6",
+   "predicate": "mother_of",
+   "object": "P-3b56ea3cdbc9",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Domingo Alunda Urrutia y Micaela Larralde Yturbide.",
+    "+ Los años encajan: ellos bautizan un hijo en 1823, y este hijo suyo sería padre o madre en 1855.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-a7cdf094b3e9",
+   "predicate": "father_of",
+   "object": "P-807d4cd1b29e",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 66,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Francisco Antonio Alunda Eguiza y María Echeverria Carriquidi.",
+    "+ Los años encajan: ellos bautizan un hijo en 1830, y este hijo suyo sería padre o madre en 1848.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Echeverria es un apellido muy corriente.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-157d6f0d911e",
+   "predicate": "mother_of",
+   "object": "P-807d4cd1b29e",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 66,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Francisco Antonio Alunda Eguiza y María Echeverria Carriquidi.",
+    "+ Los años encajan: ellos bautizan un hijo en 1830, y este hijo suyo sería padre o madre en 1848.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Echeverria es un apellido muy corriente.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-678997a2533c",
+   "predicate": "father_of",
+   "object": "P-da1e38f348ab",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 82,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Pedro José Valdés Echeverria y Josefa Antonia Alunda Yza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1858, y este hijo suyo sería padre o madre en 1883.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "+ Tuvieron otro hijo con esos apellidos, José María, que consta en su partida.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-d3ed4276d6fc",
+   "predicate": "mother_of",
+   "object": "P-da1e38f348ab",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 82,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Pedro José Valdés Echeverria y Josefa Antonia Alunda Yza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1858, y este hijo suyo sería padre o madre en 1883.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "+ Tuvieron otro hijo con esos apellidos, José María, que consta en su partida.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-678997a2533c",
+   "predicate": "father_of",
+   "object": "P-c39cdf8d4b9e",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 76,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Pedro José Valdés Echeverria y Josefa Antonia Alunda Yza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1858, y este hijo suyo sería padre o madre en 1895.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "+ Tuvieron otro hijo con esos apellidos, José María, que consta en su partida.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-d3ed4276d6fc",
+   "predicate": "mother_of",
+   "object": "P-c39cdf8d4b9e",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 76,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Pedro José Valdés Echeverria y Josefa Antonia Alunda Yza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1858, y este hijo suyo sería padre o madre en 1895.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "+ Tuvieron otro hijo con esos apellidos, José María, que consta en su partida.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-4a9b61d2c619",
+   "predicate": "father_of",
+   "object": "P-3f571a6d5b20",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 83,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Ygnacio López Echebarri y Joaquina Alonda Larralde.",
+    "+ Los años encajan: ellos bautizan un hijo en 1859, y este hijo suyo sería padre o madre en 1879.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-59031b3a6ad3",
+   "predicate": "mother_of",
+   "object": "P-3f571a6d5b20",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 83,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Ygnacio López Echebarri y Joaquina Alonda Larralde.",
+    "+ Los años encajan: ellos bautizan un hijo en 1859, y este hijo suyo sería padre o madre en 1879.",
+    "+ Es la única de las 46 parejas de la lista que junta esos dos apellidos.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-329b5bbc8df3",
+   "predicate": "father_of",
+   "object": "P-c9dc5aea7a76",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 64,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Francisco Urrutia Huici y María Ramona Alunda Echarte.",
+    "+ Los años encajan: ellos bautizan un hijo en 1815, y este hijo suyo sería padre o madre en 1856.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Pasan 41 años entre los dos bautizos.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-a6993c87fbf9",
+   "predicate": "mother_of",
+   "object": "P-c9dc5aea7a76",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 64,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Francisco Urrutia Huici y María Ramona Alunda Echarte.",
+    "+ Los años encajan: ellos bautizan un hijo en 1815, y este hijo suyo sería padre o madre en 1856.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Pasan 41 años entre los dos bautizos.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-f506f77e4332",
+   "predicate": "father_of",
+   "object": "P-8f03b549c023",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Esteban Echepare Urrutia y Estefanía Alunda Yza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1846, y este hijo suyo sería padre o madre en 1872.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Francisco, José y Pedro Martín Echepare Alunda son mayores y tuvieron otros padres, así que hubo al menos una pareja más con esos apellidos.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-8eb2f8555865",
+   "predicate": "mother_of",
+   "object": "P-8f03b549c023",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Esteban Echepare Urrutia y Estefanía Alunda Yza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1846, y este hijo suyo sería padre o madre en 1872.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Francisco, José y Pedro Martín Echepare Alunda son mayores y tuvieron otros padres, así que hubo al menos una pareja más con esos apellidos.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-f506f77e4332",
+   "predicate": "father_of",
+   "object": "P-1b773095a2dd",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Esteban Echepare Urrutia y Estefanía Alunda Yza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1846, y este hijo suyo sería padre o madre en 1879.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Francisco, José y Pedro Martín Echepare Alunda son mayores y tuvieron otros padres, así que hubo al menos una pareja más con esos apellidos.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-8eb2f8555865",
+   "predicate": "mother_of",
+   "object": "P-1b773095a2dd",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Esteban Echepare Urrutia y Estefanía Alunda Yza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1846, y este hijo suyo sería padre o madre en 1879.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Francisco, José y Pedro Martín Echepare Alunda son mayores y tuvieron otros padres, así que hubo al menos una pareja más con esos apellidos.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-284f3764b87e",
+   "predicate": "father_of",
+   "object": "P-ddfa23b343c7",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 79,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Francisco Echepare Alunda y Josefa Antonia Berrio Larralde.",
+    "+ Los años encajan: ellos bautizan un hijo en 1834, y este hijo suyo sería padre o madre en 1856.",
+    "+ La otra pareja con esos apellidos, Bautista Echepare Larralde y Ramona Berrio Echeverria, bautiza hijos en 1854 y 1856, demasiado tarde.",
+    "- La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-752c8c69f319",
+   "predicate": "mother_of",
+   "object": "P-ddfa23b343c7",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 79,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Francisco Echepare Alunda y Josefa Antonia Berrio Larralde.",
+    "+ Los años encajan: ellos bautizan un hijo en 1834, y este hijo suyo sería padre o madre en 1856.",
+    "+ La otra pareja con esos apellidos, Bautista Echepare Larralde y Ramona Berrio Echeverria, bautiza hijos en 1854 y 1856, demasiado tarde.",
+    "- La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-284f3764b87e",
+   "predicate": "father_of",
+   "object": "P-6e7b7c6591af",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 79,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Francisco Echepare Alunda y Josefa Antonia Berrio Larralde.",
+    "+ Los años encajan: ellos bautizan un hijo en 1834, y este hijo suyo sería padre o madre en 1856.",
+    "+ La otra pareja con esos apellidos, Bautista Echepare Larralde y Ramona Berrio Echeverria, bautiza hijos en 1854 y 1856, demasiado tarde.",
+    "- La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-752c8c69f319",
+   "predicate": "mother_of",
+   "object": "P-6e7b7c6591af",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 79,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Francisco Echepare Alunda y Josefa Antonia Berrio Larralde.",
+    "+ Los años encajan: ellos bautizan un hijo en 1834, y este hijo suyo sería padre o madre en 1856.",
+    "+ La otra pareja con esos apellidos, Bautista Echepare Larralde y Ramona Berrio Echeverria, bautiza hijos en 1854 y 1856, demasiado tarde.",
+    "- La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-284f3764b87e",
+   "predicate": "father_of",
+   "object": "P-7deb80f98fb9",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Francisco Echepare Alunda y Josefa Antonia Berrio Larralde.",
+    "+ Los años encajan: ellos bautizan un hijo en 1834, y este hijo suyo sería padre o madre en 1872.",
+    "- También podría ser de Bautista Echepare Larralde y Ramona Berrio Echeverria, que bautizan hijos en 1854 y 1856.",
+    "- La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-752c8c69f319",
+   "predicate": "mother_of",
+   "object": "P-7deb80f98fb9",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Francisco Echepare Alunda y Josefa Antonia Berrio Larralde.",
+    "+ Los años encajan: ellos bautizan un hijo en 1834, y este hijo suyo sería padre o madre en 1872.",
+    "- También podría ser de Bautista Echepare Larralde y Ramona Berrio Echeverria, que bautizan hijos en 1854 y 1856.",
+    "- La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-284f3764b87e",
+   "predicate": "father_of",
+   "object": "P-9a1826683c28",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 62,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Francisco Echepare Alunda y Josefa Antonia Berrio Larralde.",
+    "- También podría ser de Bautista Echepare Larralde y Ramona Berrio Echeverria, que bautizan hijos en 1854 y 1856.",
+    "- La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-752c8c69f319",
+   "predicate": "mother_of",
+   "object": "P-9a1826683c28",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 62,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Francisco Echepare Alunda y Josefa Antonia Berrio Larralde.",
+    "- También podría ser de Bautista Echepare Larralde y Ramona Berrio Echeverria, que bautizan hijos en 1854 y 1856.",
+    "- La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-b8d806fbed74",
+   "predicate": "father_of",
+   "object": "P-9d65e7f51f42",
+   "source": "g",
+   "page": "p. 5",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 85,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: José Antonio Berrio Azpiroz y María Francisca Alunda Larralde.",
+    "+ Los años encajan: ellos bautizan un hijo en 1850, y este hijo suyo sería padre o madre en 1882.",
+    "+ En 1900 dijo tener 35 años y ser hija de Antonio y Francisca: ellos se llaman José Antonio y María Francisca.",
+    "- Era de Aézcoa, en Navarra, y el bautizo de 1850 está en el índice de Euskadi.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-9cfba3ed6f71",
+   "predicate": "mother_of",
+   "object": "P-9d65e7f51f42",
+   "source": "g",
+   "page": "p. 5",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 85,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: José Antonio Berrio Azpiroz y María Francisca Alunda Larralde.",
+    "+ Los años encajan: ellos bautizan un hijo en 1850, y este hijo suyo sería padre o madre en 1882.",
+    "+ En 1900 dijo tener 35 años y ser hija de Antonio y Francisca: ellos se llaman José Antonio y María Francisca.",
+    "- Era de Aézcoa, en Navarra, y el bautizo de 1850 está en el índice de Euskadi.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-b8d806fbed74",
+   "predicate": "father_of",
+   "object": "P-49cc0cf58bb7",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: José Antonio Berrio Azpiroz y María Francisca Alunda Larralde.",
+    "+ Los años encajan: ellos bautizan un hijo en 1850, y este hijo suyo sería padre o madre en 1886.",
+    "- Hay otra pareja con esos apellidos, Juan Martín Berrio Larralde y Catalina Alunda Yza, pero bautiza en 1835, unos cincuenta años antes.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-9cfba3ed6f71",
+   "predicate": "mother_of",
+   "object": "P-49cc0cf58bb7",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: José Antonio Berrio Azpiroz y María Francisca Alunda Larralde.",
+    "+ Los años encajan: ellos bautizan un hijo en 1850, y este hijo suyo sería padre o madre en 1886.",
+    "- Hay otra pareja con esos apellidos, Juan Martín Berrio Larralde y Catalina Alunda Yza, pero bautiza en 1835, unos cincuenta años antes.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-b8d806fbed74",
+   "predicate": "father_of",
+   "object": "P-b18ce288d5c1",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: José Antonio Berrio Azpiroz y María Francisca Alunda Larralde.",
+    "+ Los años encajan: ellos bautizan un hijo en 1850, y este hijo suyo sería padre o madre en 1885.",
+    "- Hay otra pareja con esos apellidos, Juan Martín Berrio Larralde y Catalina Alunda Yza, pero bautiza en 1835, unos cincuenta años antes.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-9cfba3ed6f71",
+   "predicate": "mother_of",
+   "object": "P-b18ce288d5c1",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: José Antonio Berrio Azpiroz y María Francisca Alunda Larralde.",
+    "+ Los años encajan: ellos bautizan un hijo en 1850, y este hijo suyo sería padre o madre en 1885.",
+    "- Hay otra pareja con esos apellidos, Juan Martín Berrio Larralde y Catalina Alunda Yza, pero bautiza en 1835, unos cincuenta años antes.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-b8d806fbed74",
+   "predicate": "father_of",
+   "object": "P-65bacbb645a2",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 58,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: José Antonio Berrio Azpiroz y María Francisca Alunda Larralde.",
+    "+ Los años encajan: ellos bautizan un hijo en 1850, y este hijo suyo sería padre o madre en 1897.",
+    "- Hay otra pareja con esos apellidos, Juan Martín Berrio Larralde y Catalina Alunda Yza, pero bautiza en 1835, unos cincuenta años antes.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-9cfba3ed6f71",
+   "predicate": "mother_of",
+   "object": "P-65bacbb645a2",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 58,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: José Antonio Berrio Azpiroz y María Francisca Alunda Larralde.",
+    "+ Los años encajan: ellos bautizan un hijo en 1850, y este hijo suyo sería padre o madre en 1897.",
+    "- Hay otra pareja con esos apellidos, Juan Martín Berrio Larralde y Catalina Alunda Yza, pero bautiza en 1835, unos cincuenta años antes.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-5caa50a8b665",
+   "predicate": "father_of",
+   "object": "P-9f3a034d868c",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: José Echepare Alunda y Micaela Larralde Zaragoza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1832, y este hijo suyo sería padre o madre en 1856.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-f462d9901df0",
+   "predicate": "mother_of",
+   "object": "P-9f3a034d868c",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: José Echepare Alunda y Micaela Larralde Zaragoza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1832, y este hijo suyo sería padre o madre en 1856.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- La lista solo recoge parejas en que uno lleva el apellido Alunda: puede haber otras.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-6d1c2471d193",
+   "predicate": "father_of",
+   "object": "P-8a3cc74c3be6",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1850.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Echeverria es un apellido muy corriente.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-8d273fb98185",
+   "predicate": "mother_of",
+   "object": "P-8a3cc74c3be6",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1850.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Echeverria es un apellido muy corriente.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-6d1c2471d193",
+   "predicate": "father_of",
+   "object": "P-422fe029bd30",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 64,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1856.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Echeverria es un apellido muy corriente.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Hay dos María Echeverria Alunda con maridos distintos y un año de diferencia: dos hermanas no suelen llamarse igual.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-8d273fb98185",
+   "predicate": "mother_of",
+   "object": "P-422fe029bd30",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 64,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1856.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Echeverria es un apellido muy corriente.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Hay dos María Echeverria Alunda con maridos distintos y un año de diferencia: dos hermanas no suelen llamarse igual.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-6d1c2471d193",
+   "predicate": "father_of",
+   "object": "P-94a19c989a27",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 64,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1857.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Echeverria es un apellido muy corriente.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Hay dos María Echeverria Alunda con maridos distintos y un año de diferencia: dos hermanas no suelen llamarse igual.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-8d273fb98185",
+   "predicate": "mother_of",
+   "object": "P-94a19c989a27",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 64,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1857.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Echeverria es un apellido muy corriente.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Hay dos María Echeverria Alunda con maridos distintos y un año de diferencia: dos hermanas no suelen llamarse igual.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-6d1c2471d193",
+   "predicate": "father_of",
+   "object": "P-c1660896c37b",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 66,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1864.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Echeverria es un apellido muy corriente.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-8d273fb98185",
+   "predicate": "mother_of",
+   "object": "P-c1660896c37b",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 66,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1864.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Echeverria es un apellido muy corriente.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-6d1c2471d193",
+   "predicate": "father_of",
+   "object": "P-8ba3dfe32e12",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 64,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1865.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Echeverria es un apellido muy corriente.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-8d273fb98185",
+   "predicate": "mother_of",
+   "object": "P-8ba3dfe32e12",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 64,
+   "arguments": [
+    "+ Lleva los apellidos de los dos, en su orden: Sebastián Echeverria Carriquiri y María Estebania Alunda Eguiza.",
+    "+ Los años encajan: ellos bautizan un hijo en 1831, y este hijo suyo sería padre o madre en 1865.",
+    "+ Es la única de las 46 parejas de la lista que los junta en los años que hacen falta.",
+    "- Echeverria es un apellido muy corriente.",
+    "- El índice no cubre Navarra, por donde la familia también andaba.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-babcf32871fa",
+   "predicate": "father_of",
+   "object": "P-87864a06372e",
+   "source": "m",
+   "page": "ficha del índice",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ Tuvieron en 1829 un hijo con los mismos apellidos, Miguel Matías, y el primero es rarísimo.",
+    "+ Los años encajan: Ana Graciosa Altuberes Echeverria bautiza un hijo en 1855.",
+    "- El índice escribe el apellido de muchas maneras: Altibezbere, Altuberes, Alturisberoz.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-cdc09f4f7bda",
+   "predicate": "mother_of",
+   "object": "P-87864a06372e",
+   "source": "m",
+   "page": "ficha del índice",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ Tuvo en 1829 un hijo con los mismos apellidos, Miguel Matías, y el primero es rarísimo.",
+    "+ Los años encajan: Ana Graciosa Altuberes Echeverria bautiza un hijo en 1855.",
+    "- El índice escribe el apellido de muchas maneras: Altibezbere, Altuberes, Alturisberoz.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-babcf32871fa",
+   "predicate": "father_of",
+   "object": "P-f60daea4f906",
+   "source": "m",
+   "page": "ficha del índice",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ Tuvieron en 1829 un hijo con los mismos apellidos, Miguel Matías, y el primero es rarísimo.",
+    "+ Los años encajan: Bernardo Alturisberoz Echeverria bautiza un hijo en 1857.",
+    "- El índice escribe el apellido de muchas maneras: Altibezbere, Altuberes, Alturisberoz.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-cdc09f4f7bda",
+   "predicate": "mother_of",
+   "object": "P-f60daea4f906",
+   "source": "m",
+   "page": "ficha del índice",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ Tuvo en 1829 un hijo con los mismos apellidos, Miguel Matías, y el primero es rarísimo.",
+    "+ Los años encajan: Bernardo Alturisberoz Echeverria bautiza un hijo en 1857.",
+    "- El índice escribe el apellido de muchas maneras: Altibezbere, Altuberes, Alturisberoz.",
+    "- Nadie ha visto la partida: solo el índice."
+   ],
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "P-718ac9f337da",
+   "predicate": "sibling_of",
+   "object": "P-8eb2f8555865",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.",
+    "+ La combinación no sale en ninguna otra familia del índice.",
+    "- No se conoce a los padres.",
+    "- También podrían ser primos."
+   ]
+  },
+  {
+   "subject": "P-8eb2f8555865",
+   "predicate": "sibling_of",
+   "object": "P-1267183a82ee",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.",
+    "+ La combinación no sale en ninguna otra familia del índice.",
+    "- No se conoce a los padres.",
+    "- También podrían ser primos."
+   ]
+  },
+  {
+   "subject": "P-1267183a82ee",
+   "predicate": "sibling_of",
+   "object": "P-d3ed4276d6fc",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 74,
+   "arguments": [
+    "+ Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.",
+    "+ La combinación no sale en ninguna otra familia del índice.",
+    "- No se conoce a los padres.",
+    "- También podrían ser primos."
+   ]
+  },
+  {
+   "subject": "P-1fb8af15c4e8",
+   "predicate": "sibling_of",
+   "object": "P-a6993c87fbf9",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 76,
+   "arguments": [
+    "+ Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.",
+    "+ La combinación no sale en ninguna otra familia del índice.",
+    "- No se conoce a los padres.",
+    "- También podrían ser primos."
+   ]
+  },
+  {
+   "subject": "P-f9108cec6bc8",
+   "predicate": "sibling_of",
+   "object": "P-8b790ba90522",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 68,
+   "arguments": [
+    "+ Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.",
+    "+ La combinación no sale en ninguna otra familia del índice.",
+    "- No se conoce a los padres.",
+    "- También podrían ser primos."
+   ]
+  },
+  {
+   "subject": "P-5caa50a8b665",
+   "predicate": "sibling_of",
+   "object": "P-284f3764b87e",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.",
+    "- No se conoce a los padres.",
+    "- También podrían ser primos."
+   ]
+  },
+  {
+   "subject": "P-284f3764b87e",
+   "predicate": "sibling_of",
+   "object": "P-4e71835ebddc",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 68,
+   "arguments": [
+    "+ Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.",
+    "- No se conoce a los padres.",
+    "- También podrían ser primos."
+   ]
+  },
+  {
+   "subject": "P-a1a92fde7624",
+   "predicate": "sibling_of",
+   "object": "P-a19f03ce6da4",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 62,
+   "arguments": [
+    "+ Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.",
+    "- No se conoce a los padres.",
+    "- También podrían ser primos."
+   ]
+  },
+  {
+   "subject": "P-2b7bda8cb85d",
+   "predicate": "sibling_of",
+   "object": "P-752c8c69f319",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 68,
+   "arguments": [
+    "+ Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.",
+    "- No se conoce a los padres.",
+    "- También podrían ser primos."
+   ]
+  },
+  {
+   "subject": "P-6d1c2471d193",
+   "predicate": "sibling_of",
+   "object": "P-157d6f0d911e",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.",
+    "+ Él está con María Estebania Alunda Eguiza y ella con Francisco Antonio Alunda Eguiza: dos hermanos con dos hermanos, si la propuesta es buena.",
+    "- El segundo apellido se lee Carriquiri en uno y Carriquidi en la otra.",
+    "- No se conoce a los padres.",
+    "- También podrían ser primos."
+   ]
+  },
+  {
+   "subject": "P-f6f2f37c952d",
+   "predicate": "sibling_of",
+   "object": "P-ec3e15c550e9",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ Llevan los mismos dos apellidos, en el mismo orden, y bautizan hijos por los mismos años.",
+    "+ Sus mujeres, Joaquina y Juana Martina Alunda Larralde, también parecen hermanas.",
+    "- No se conoce a los padres.",
+    "- También podrían ser primos."
+   ]
+  },
+  {
+   "subject": "P-59031b3a6ad3",
+   "predicate": "possibly_same",
+   "object": "P-5b926b97a5a6",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ Mismo nombre y mismos dos apellidos, uno de ellos raro, con cinco años de diferencia.",
+    "+ Sus maridos se llaman los dos Ygnacio.",
+    "- Los maridos llevan apellidos distintos: Echeverria Urrutia y López Echebarri."
+   ]
+  },
+  {
+   "subject": "P-8f03b549c023",
+   "predicate": "possibly_same",
+   "object": "P-1b773095a2dd",
+   "source": "x",
+   "page": "fila de la pareja",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 40,
+   "arguments": [
+    "+ Mismo nombre y mismos dos apellidos, con siete años de diferencia.",
+    "- La mujer se llama Dolores Larralde Giménez en 1872 y Bárbara Giménez Larralde en 1879."
+   ]
+  },
+  {
+   "subject": "P-fa457385f3b3",
+   "predicate": "possibly_same",
+   "object": "P-14aa0770f8ba",
+   "source": "m",
+   "page": "ficha del índice",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ Mismo nombre doble y mismos apellidos, y el primero es rarísimo.",
+    "- La bautizada en Legorreta en 1857 tendría 16 años cuando nació Hilaria en 1874.",
+    "- El índice escribe Altimasberes en una y Alturisberoz en la otra."
+   ]
+  }
+ ]
+}
