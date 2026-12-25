@@ -173,6 +173,18 @@ A group of people acting or named together: confraternity, gang, brothel, tribun
 - `source_id`: Source
 - `standing`: 1 if it can be counted
 
+## corrections
+
+Errors found and corrected, with their cause.
+
+- `about`: What it corrects: a person, event, collective, source (F-) or claim (H-)
+- `what`: What was wrong
+- `before`: Before
+- `after`: After
+- `cause`: Cause
+- `reason`: Reason
+- `corrected_on`: Date
+
 ## entities
 
 Every person, event and collective in one list, so that any claim can point to any of them.
