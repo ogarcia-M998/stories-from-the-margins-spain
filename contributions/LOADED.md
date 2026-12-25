@@ -79,3 +79,12 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [pleitos-libertad-segovia-1511-1632-01](pleitos-libertad-segovia-1511-1632-01/report.md) | 6.0.38 | two lawsuits for freedom, Isabel de Salamanca 1511 and Catalina González 1629-1632, whole text |
 | [inquisicion-barcelona-05](inquisicion-barcelona-05/report.md) | 6.0.38 | the Inquisition in Barcelona, 16 August 1488: women of the second procession |
 | [inquisicion-barcelona-06](inquisicion-barcelona-06/report.md) | 6.0.38 | the Inquisition in Barcelona: women of the second procession, 1488, and the condemned of October 1489 |
+| [pares-imagenes-07](pares-imagenes-07/report.md) | 6.0.39 | four lawsuits about enslaved women, read whole in their images: Juana de Toro (1506), Catalina (1516), Felipa (1516) and Guiomar (1527) |
+| [pedro-mendoza-jolo-1655-01](pedro-mendoza-jolo-1655-01/report.md) | 6.0.39 | Pedro de Mendoza, enslaved in Jolo, against Hurtado de Corcuera, 1655: the whole file |
+| [inquisicion-tarragona-02](inquisicion-tarragona-02/report.md) | 6.0.39 | the Inquisition in Tarragona, 1489-1490 |
+| [inquisicion-barcelona-07](inquisicion-barcelona-07/report.md) | 6.0.39 | the Inquisition in Barcelona, March 1490 |
+| [inquisicion-girona-01](inquisicion-girona-01/report.md) | 6.0.39 | the Inquisition in Girona |
+| [vaqueiros-acebadal-16](vaqueiros-acebadal-16/report.md) | 6.0.39 | two lawsuits over the rented brañas of El Acebadal and Solago, 1553-1592 |
+| [inquisicion-barcelona-10](inquisicion-barcelona-10/report.md) | 6.0.39 | the Inquisition in Barcelona, 1491: first batch |
+| [inquisicion-barcelona-11](inquisicion-barcelona-11/report.md) | 6.0.39 | the Inquisition in Barcelona, 1491-1492: second batch |
+| [inquisicion-barcelona-12](inquisicion-barcelona-12/report.md) | 6.0.39 | the Inquisition in Barcelona, June 1491: people condemned on 10 June |
