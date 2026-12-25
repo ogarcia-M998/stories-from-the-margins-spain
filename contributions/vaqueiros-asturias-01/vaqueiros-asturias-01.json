@@ -1,0 +1,689 @@
+{
+ "schema": 3,
+ "batch": "vaqueiros-asturias-01",
+ "study": "vaqueiros",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vaqueiros-asturias-01/report.md"
+ ],
+ "sources": {
+  "v1751": {
+   "id": "F-7e7db2d1279b",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 3216,15",
+   "method": "image"
+  },
+  "s1485": {
+   "id": "F-69542257817c",
+   "shelfmark": "AGS, RGS, 1485-02, 238",
+   "type": "case_file",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "mallo": {
+   "name": "Pedro Mallo",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de la braña de Pulede, en Somiedo. En 1746 los vecinos de Veigas lo denunciaron por quitar prendas a un rebaño merino en unos pastos que decían suyos.",
+   "life_story_es": "Pedro Mallo era vaquero de alzada y vivía en la braña de Pulede, en Somiedo. Según los vecinos de Veigas, los vaqueros no pasaban allí más de tres meses al año. En junio de 1746 él y Nicolás Braña tomaron prendas a los pastores de un rebaño merino de Segovia, que había arrendado el pasto a Veigas. En julio, Veigas lo denunció ante la Audiencia de Oviedo y pidió para él cárcel y embargo. El documento no copia ninguna defensa suya. Las sentencias de 1747 y 1750 dieron la razón a Veigas y no lo nombran. No sabemos si llegó a estar preso."
+  },
+  "brana": {
+   "name": "Nicolás Braña",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de alzada de la braña de Pulede, en Somiedo. En 1746 los vecinos de Veigas lo denunciaron, con Pedro Mallo, por quitar prendas a un rebaño merino.",
+   "spellings": [
+    "Nicolas Braña",
+    "Nicolas Braño"
+   ],
+   "life_story_es": "Nicolás Braña era vaquero de alzada y vivía en la braña de Pulede, en Somiedo. En junio de 1746 él y Pedro Mallo tomaron prendas a los pastores de un rebaño merino que había arrendado un pasto a los vecinos de Veigas. Veigas dijo que ningún vaquero de alzada tenía derecho a hacerlo, y en julio lo denunció ante la Audiencia de Oviedo. El documento no copia ninguna defensa suya, y las sentencias no lo nombran."
+  },
+  "florez": {
+   "name": "Pedro Flórez Valdés",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de Veigas, en Somiedo. Encabezó la denuncia de 1746 contra los vecinos de otros lugares y dos vaqueros de alzada, y ganó el pleito."
+  },
+  "gut": {
+   "name": "Joaquín Gutiérrez",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de Santiago del Hermo, en Somiedo. Veigas lo denunció en 1746 junto a dos vaqueros de alzada. El apellido se lee con duda.",
+   "names": [
+    {
+     "wording": "Joaquín Gutiérrez",
+     "type": "main",
+     "source": "v1751",
+     "doubtful": true
+    }
+   ]
+  },
+  "lana": {
+   "name": "Pedro Lana",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de Villarús, en el concejo de Somiedo. Veigas lo denunció en 1746 junto a dos vaqueros de alzada, y perdió el pleito."
+  }
+ },
+ "collectives": {
+  "pul": {
+   "description_es": "Vaqueros de alzada moradores de la braña de Pulede, en Somiedo",
+   "type": "community",
+   "place": "Braña de Pulede (Somiedo, Asturias)",
+   "date": "1746",
+   "level": "main",
+   "source": "v1751",
+   "page": "imgs 2-6"
+  },
+  "vei": {
+   "description_es": "Vecinos de Veigas, en Somiedo, que pleitean por los pastos de la Sierra entre 1746 y 1751",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Veigas (Asturias)",
+   "date": "1746..1751",
+   "level": "connected",
+   "source": "v1751",
+   "page": "imgs 2-7"
+  }
+ },
+ "events": {
+  "prenda": {
+   "title_es": "Dos vaqueros de alzada toman prendas a un rebaño merino en un pasto de Veigas",
+   "type": "OWN_ACTION",
+   "date": "1746-06",
+   "place": "Somiedo (Asturias)",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "v1751",
+   "page": "imgs 2, 5 y 6",
+   "description_es": "Según los vecinos de Veigas, gente de otros lugares y los vaqueros Pedro Mallo y Nicolás Braña tomaron prendas a los pastores de don Diego Ochoa, de Segovia, que tenía arrendado el pasto. Tomar prendas era quedarse con algo del otro por usar un terreno ajeno. Dicen que a los vaqueros los ayudaron los demás.",
+   "speaker": "complainant"
+  },
+  "poder": {
+   "title_es": "Los vecinos de Veigas niegan derechos a los vaqueros porque viven allí tres meses al año",
+   "type": "LAWSUIT",
+   "date": "1746-06-30",
+   "place": "Veigas (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "v1751",
+   "page": "img 6",
+   "description_es": "Dan poder a sus abogados para pleitear. Se presentan como los que residen en la parroquia todo el año. De los «vecinos Baqueros» dicen que no pueden tomar prendas ni arrendar los pastos, ni lo hicieron sus antepasados, porque no viven allí más de tres meses al año.",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "querella": {
+   "title_es": "Veigas denuncia a dos vaqueros de alzada y pide para ellos cárcel y embargo",
+   "type": "LAWSUIT",
+   "date": "1746-07-07",
+   "place": "Oviedo (Asturias)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "v1751",
+   "page": "img 2",
+   "description_es": "La denuncia nombra a Joaquín Gutiérrez, a Pedro Lana y a los vaqueros Pedro Mallo y Nicolás Braña. Sostiene que ningún vaquero de alzada ha tenido parte en esos pastos. Pero también cuenta que Veigas los arrendaba a los vaqueros, que pagaban por ellos con dinero y otras cosas.",
+   "places_affected": [
+    {
+     "place": "Somiedo (Asturias)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "sent": {
+   "title_es": "La Audiencia de Oviedo mantiene a Veigas en los pastos de la Sierra",
+   "type": "LAWSUIT",
+   "date": "1747-09-30",
+   "place": "Oviedo (Asturias)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "v1751",
+   "page": "img 5",
+   "description_es": "Reconoce a Veigas la posesión de los pastos y el derecho a arrendarlos. Manda a los vecinos de los otros lugares devolver lo que tomaron y pagar las costas. No nombra a los vaqueros ni decide sobre ellos.",
+   "places_affected": [
+    {
+     "place": "Somiedo (Asturias)"
+    }
+   ]
+  },
+  "chanc": {
+   "title_es": "La Chancillería de Valladolid confirma la sentencia a favor de Veigas",
+   "type": "LAWSUIT",
+   "date": "1750-10-06",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "v1751",
+   "page": "img 7",
+   "description_es": "Confirma lo que decidió Oviedo en 1747, salvo las costas. Tampoco nombra a los vaqueros. La carta que ordena cumplirlo es del 31 de agosto de 1751.",
+   "places_affected": [
+    {
+     "place": "Somiedo (Asturias)"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "poder",
+   "predicate": "follows",
+   "source": "v1751",
+   "page": "img 6",
+   "object": "prenda",
+   "speaker": "complainant"
+  },
+  {
+   "subject": "querella",
+   "predicate": "follows",
+   "source": "v1751",
+   "page": "img 2",
+   "object": "poder",
+   "modality": "deduced"
+  },
+  {
+   "subject": "sent",
+   "predicate": "follows",
+   "source": "v1751",
+   "page": "img 5",
+   "object": "querella"
+  },
+  {
+   "subject": "chanc",
+   "predicate": "follows",
+   "source": "v1751",
+   "page": "img 7",
+   "object": "sent"
+  },
+  {
+   "subject": "E-e60f0381f2e5",
+   "predicate": "follows",
+   "source": "v1751",
+   "page": "img 7",
+   "object": "chanc"
+  },
+  {
+   "subject": "E-e60f0381f2e5",
+   "predicate": "occurred_on",
+   "source": "v1751",
+   "page": "img 7",
+   "date": "1751-08-31",
+   "quote": "Dada en Valladolid a treinta y vn dias del mes de Agosto de mill setecientos y cinquenta y vn años"
+  },
+  {
+   "subject": "mallo",
+   "predicate": "takes_part_in",
+   "source": "v1751",
+   "page": "img 2",
+   "object": "prenda",
+   "value": "author",
+   "quote": "lo mismo executaron los dichos dos vaqueros Pedro Mallo y Nicolas Braño",
+   "speaker": "complainant",
+   "speaker_id": "vei",
+   "modality": "alleged"
+  },
+  {
+   "subject": "mallo",
+   "predicate": "takes_part_in",
+   "source": "v1751",
+   "page": "img 2",
+   "object": "querella",
+   "value": "accused",
+   "quote": "lo mismo executaron los dichos dos vaqueros Pedro Mallo y Nicolas Braño",
+   "speaker": "complainant",
+   "speaker_id": "vei",
+   "modality": "alleged"
+  },
+  {
+   "subject": "mallo",
+   "predicate": "group",
+   "source": "v1751",
+   "page": "img 2",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros de Alzada",
+   "stance": "affirms",
+   "date": "1746-07-07",
+   "quote": "vaqueros de Alzada residentes en el lugar de Villarin",
+   "speaker": "complainant",
+   "speaker_id": "vei"
+  },
+  {
+   "subject": "mallo",
+   "predicate": "resides_in",
+   "source": "v1751",
+   "page": "img 2",
+   "value": "Villarín (Somiedo, Asturias)",
+   "date": "1746-07-07",
+   "quote": "vaqueros de Alzada residentes en el lugar de Villarin",
+   "speaker": "complainant",
+   "speaker_id": "vei"
+  },
+  {
+   "subject": "mallo",
+   "predicate": "resides_in",
+   "source": "v1751",
+   "page": "img 5",
+   "value": "Braña de Pulede (Somiedo, Asturias)",
+   "date": "1746",
+   "quote": "moradores en dicha Braña",
+   "speaker": "complainant",
+   "speaker_id": "vei"
+  },
+  {
+   "subject": "mallo",
+   "predicate": "member_of",
+   "source": "v1751",
+   "page": "img 5",
+   "object": "pul",
+   "speaker": "complainant",
+   "speaker_id": "vei"
+  },
+  {
+   "subject": "brana",
+   "predicate": "takes_part_in",
+   "source": "v1751",
+   "page": "img 2",
+   "object": "prenda",
+   "value": "author",
+   "quote": "lo mismo executaron los dichos dos vaqueros Pedro Mallo y Nicolas Braño",
+   "speaker": "complainant",
+   "speaker_id": "vei",
+   "modality": "alleged"
+  },
+  {
+   "subject": "brana",
+   "predicate": "takes_part_in",
+   "source": "v1751",
+   "page": "img 2",
+   "object": "querella",
+   "value": "accused",
+   "quote": "lo mismo executaron los dichos dos vaqueros Pedro Mallo y Nicolas Braño",
+   "speaker": "complainant",
+   "speaker_id": "vei",
+   "modality": "alleged"
+  },
+  {
+   "subject": "brana",
+   "predicate": "group",
+   "source": "v1751",
+   "page": "img 2",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros de Alzada",
+   "stance": "affirms",
+   "date": "1746-07-07",
+   "quote": "vaqueros de Alzada residentes en el lugar de Villarin",
+   "speaker": "complainant",
+   "speaker_id": "vei"
+  },
+  {
+   "subject": "brana",
+   "predicate": "resides_in",
+   "source": "v1751",
+   "page": "img 2",
+   "value": "Villarín (Somiedo, Asturias)",
+   "date": "1746-07-07",
+   "quote": "vaqueros de Alzada residentes en el lugar de Villarin",
+   "speaker": "complainant",
+   "speaker_id": "vei"
+  },
+  {
+   "subject": "brana",
+   "predicate": "resides_in",
+   "source": "v1751",
+   "page": "img 5",
+   "value": "Braña de Pulede (Somiedo, Asturias)",
+   "date": "1746",
+   "quote": "moradores en dicha Braña",
+   "speaker": "complainant",
+   "speaker_id": "vei"
+  },
+  {
+   "subject": "brana",
+   "predicate": "member_of",
+   "source": "v1751",
+   "page": "img 5",
+   "object": "pul",
+   "speaker": "complainant",
+   "speaker_id": "vei"
+  },
+  {
+   "subject": "pul",
+   "predicate": "group",
+   "source": "v1751",
+   "page": "img 5",
+   "value": "COM.VAQUEIRO",
+   "term": "Baqueros",
+   "stance": "affirms",
+   "date": "1746",
+   "quote": "y tambien dichos Baqueros, que los son de alzada y no tienen parte en las cañamas y arriendo",
+   "speaker": "complainant",
+   "speaker_id": "vei"
+  },
+  {
+   "subject": "pul",
+   "predicate": "custom",
+   "source": "v1751",
+   "page": "img 6",
+   "value": "No viven en la parroquia de Veigas más de tres meses al año, según los vecinos de Veigas",
+   "date": "1746-06-30",
+   "quote": "por no bibir ni residir en esta parroquia mas que tres meses de año",
+   "speaker": "complainant",
+   "speaker_id": "vei",
+   "modality": "alleged"
+  },
+  {
+   "subject": "pul",
+   "predicate": "other",
+   "source": "v1751",
+   "page": "img 2",
+   "value": "Pagan a Veigas por los pastos arrendados, con dinero y otras cosas",
+   "date": "..1746-07-07",
+   "quote": "los dieron en ariendo a ganados merinos y otros y a los vaqueros de Alzada, cobrando y perciuiendo de ellos las cantidades de maravedis y otros efectos",
+   "speaker": "complainant",
+   "speaker_id": "vei",
+   "note": "La denuncia habla de los vaqueros de alzada en general, y no solo de los de Pulede."
+  },
+  {
+   "subject": "pul",
+   "predicate": "takes_part_in",
+   "source": "v1751",
+   "page": "img 6",
+   "object": "poder",
+   "value": "affected",
+   "quote": "contra ciertos vecinos Baqueros de dicha parroquia de Beigas",
+   "speaker": "complainant",
+   "speaker_id": "vei"
+  },
+  {
+   "subject": "pul",
+   "predicate": "takes_part_in",
+   "source": "v1751",
+   "page": "img 2",
+   "object": "querella",
+   "value": "affected",
+   "quote": "para efecto de tomar cañamas ni perciuir los moradores de su Braña de Pulede ni otro ningun vaquero de alzada",
+   "speaker": "complainant",
+   "speaker_id": "vei"
+  },
+  {
+   "subject": "vei",
+   "predicate": "takes_part_in",
+   "source": "v1751",
+   "page": "img 6",
+   "object": "poder",
+   "value": "author"
+  },
+  {
+   "subject": "florez",
+   "predicate": "takes_part_in",
+   "source": "v1751",
+   "page": "img 6",
+   "object": "poder",
+   "value": "author"
+  },
+  {
+   "subject": "vei",
+   "predicate": "takes_part_in",
+   "source": "v1751",
+   "page": "img 2",
+   "object": "querella",
+   "value": "complainant"
+  },
+  {
+   "subject": "florez",
+   "predicate": "takes_part_in",
+   "source": "v1751",
+   "page": "img 2",
+   "object": "querella",
+   "value": "complainant"
+  },
+  {
+   "subject": "vei",
+   "predicate": "takes_part_in",
+   "source": "v1751",
+   "page": "img 5",
+   "object": "sent",
+   "value": "claimant",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ]
+  },
+  {
+   "subject": "florez",
+   "predicate": "takes_part_in",
+   "source": "v1751",
+   "page": "img 5",
+   "object": "sent",
+   "value": "claimant",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ]
+  },
+  {
+   "subject": "vei",
+   "predicate": "takes_part_in",
+   "source": "v1751",
+   "page": "img 7",
+   "object": "chanc",
+   "value": "claimant",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ]
+  },
+  {
+   "subject": "florez",
+   "predicate": "takes_part_in",
+   "source": "v1751",
+   "page": "img 7",
+   "object": "chanc",
+   "value": "claimant",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ]
+  },
+  {
+   "subject": "gut",
+   "predicate": "takes_part_in",
+   "source": "v1751",
+   "page": "img 2",
+   "object": "querella",
+   "value": "accused",
+   "speaker": "complainant",
+   "speaker_id": "vei",
+   "modality": "alleged"
+  },
+  {
+   "subject": "lana",
+   "predicate": "takes_part_in",
+   "source": "v1751",
+   "page": "img 2",
+   "object": "querella",
+   "value": "accused",
+   "speaker": "complainant",
+   "speaker_id": "vei",
+   "modality": "alleged"
+  },
+  {
+   "subject": "lana",
+   "predicate": "takes_part_in",
+   "source": "v1751",
+   "page": "img 5",
+   "object": "sent",
+   "value": "defendant",
+   "outcomes": [
+    {
+     "code": "lost_as_defendant"
+    }
+   ]
+  },
+  {
+   "subject": "florez",
+   "predicate": "vecino_of",
+   "source": "v1751",
+   "page": "img 6",
+   "value": "Veigas (Asturias)",
+   "date": "1746-06-30"
+  },
+  {
+   "subject": "gut",
+   "predicate": "vecino_of",
+   "source": "v1751",
+   "page": "img 2",
+   "value": "Somiedo (Asturias)",
+   "date": "1746-07-07"
+  },
+  {
+   "subject": "lana",
+   "predicate": "vecino_of",
+   "source": "v1751",
+   "page": "img 2",
+   "value": "Somiedo (Asturias)",
+   "date": "1746-07-07"
+  },
+  {
+   "subject": "C-d7b1f52c22ec",
+   "predicate": "takes_part_in",
+   "source": "s1485",
+   "page": "img 1",
+   "object": "E-dfb468d7470f",
+   "value": "petitioner",
+   "quote": "los vaqueros que guardan ganado en el dicho prinçipado de Asturias de Ouiedo nos enbiaron faser relaçion por su petiçion",
+   "speaker": "administration"
+  },
+  {
+   "subject": "C-d7b1f52c22ec",
+   "predicate": "testimony",
+   "source": "s1485",
+   "page": "img 1",
+   "object": "E-dfb468d7470f",
+   "value": "Temen que algunos caballeros, escuderos y otras personas del Principado, que les tienen mala voluntad, los quieran matar, herir, lisiar o prender",
+   "quote": "ellos se themen e reçelan de algunos caualleros, escuderos e otras personas del dicho prinçipado",
+   "speaker": "complainant",
+   "modality": "alleged",
+   "date": "1485-02-07"
+  },
+  {
+   "subject": "C-d7b1f52c22ec",
+   "predicate": "other",
+   "source": "s1485",
+   "page": "img 1",
+   "value": "No se atreverían a andar con sus ganados por el Principado",
+   "quote": "no osarian andar seguros con los dichos sus ganados en el dicho prinçipado",
+   "speaker": "complainant",
+   "modality": "alleged",
+   "date": "1485-02-07"
+  },
+  {
+   "subject": "C-d7b1f52c22ec",
+   "predicate": "takes_part_in",
+   "source": "s1485",
+   "page": "img 1",
+   "object": "E-dfb468d7470f",
+   "value": "beneficiary",
+   "quote": "tomamos e reçebimos a los dichos vaqueros e pastores e a sus mugeres e fijos e criados e ganados e bienes so nuestra guarda",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-dfb468d7470f",
+   "predicate": "threatens",
+   "source": "s1485",
+   "page": "img 2",
+   "value": "Las mayores penas civiles y criminales para quien rompa el seguro",
+   "quote": "a las mayores penas çeuiles e criminales que fallardes por fuero e por derecho",
+   "speaker": "administration",
+   "date": "1485-02-07",
+   "penalties": [
+    {
+     "kind": "not_stated",
+     "state": "threatened",
+     "our_words": "las mayores penas civiles y criminales"
+    }
+   ]
+  }
+ ],
+ "corrections": [
+  {
+   "about": "E-dfb468d7470f",
+   "what": "description_es",
+   "before": "Los vaqueros que guardan ganado en el Principado dijeron temer a caballeros, escuderos y otras personas. La carta los toma bajo seguro real junto con sus mujeres, hijos, criados, ganados y bienes.",
+   "after": "Los vaqueros que guardan ganado en el Principado dijeron en el Consejo que temían a algunos caballeros, escuderos y otras personas, que les tenían mala voluntad y los querían matar, herir o prender. No se atrevían a andar con sus ganados, y ofrecieron dar los nombres a los jueces. La carta los toma bajo seguro real junto con sus mujeres, hijos, criados, ganados y bienes. Manda pregonarlo en plazas y mercados y castigar a quien lo rompa. No nombra a ningún vaquero ni a ninguno de los caballeros.",
+   "cause": "omitted_context",
+   "reason": "Se ha leído entera la carta, imágenes 1 y 2. Se conserva todo lo que decía el texto y se añade el motivo del miedo, el pregón y la pena."
+  },
+  {
+   "about": "E-e60f0381f2e5",
+   "what": "title_es",
+   "before": "Pleito de Veigas por un pasto arrendado a vaqueiros de alzada",
+   "after": "Orden de cumplir la sentencia de Veigas por un pasto arrendado a vaqueiros de alzada",
+   "cause": "omitted_context",
+   "reason": "Leído el documento, es la ejecutoria del 31 de agosto de 1751. El pleito tiene ahora sus propios pasos, desde 1746."
+  },
+  {
+   "about": "E-e60f0381f2e5",
+   "what": "description_es",
+   "before": "El catálogo usa las palabras «vaqueiros de alzada». No se ha leído.",
+   "after": "Es la carta que ordena cumplir las sentencias de 1747 y 1750 y copia el pleito. El catálogo usa las palabras «vaqueiros de alzada»; el documento dice «vaqueros de alzada» y «baqueros». Veigas ganó a otros lugares de Somiedo los pastos de la Sierra, que arrendaba a rebaños merinos y a vaqueros. En 1746 había denunciado también a dos vaqueros, Pedro Mallo y Nicolás Braña. Las sentencias no los nombran.",
+   "cause": "omitted_context",
+   "reason": "«No se ha leído» deja de ser cierto: se han leído las imágenes 2 a 7. Lo que decía del catálogo se conserva."
+  }
+ ],
+ "readings": [
+  {
+   "source": "v1751",
+   "images_read": "2-7",
+   "images_not_read": "1 (portadilla) y 8 (en blanco)",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "s1485",
+   "images_read": "1-2",
+   "images_not_read": "ninguna",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}
