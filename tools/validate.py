@@ -35,6 +35,44 @@ _x=BASE+'audit/excluded_paths.json'; EXCLUDED=read_json(_x) if os.path.exists(_x
 @functools.lru_cache(None)
 def _text(p): return norm(re.sub(r'<br ?/?>',' ',open(p,encoding='utf-8',errors='replace').read())).replace(' ','')
 def as_list(v): return v if isinstance(v,list) else [v]
+def check_life(x):
+    """A joined life, as in the decisions same_life"""
+    E=[]; M=x['members']; pc=lambda v:isinstance(v,(int,float)) and not isinstance(v,bool)
+    if not str(x['main']).startswith('P-') or not ANY_ID.fullmatch(str(x['main'])): E.append('main must be P-…')
+    if not pc(x['probability']) or not 80<=x['probability']<95: E.append('a joined life needs a probability from 80 to 94 that ALL its persons are one. From 95, use same_person; below 80, a claim possibly_same')
+    if not(isinstance(M,list) and all(isinstance(m,dict) for m in M)): return E+['members must be a list of objects']
+    ids=[x['main']]+[m.get('person') for m in M]
+    if len(set(ids))<len(ids): E.append('somebody is twice in the life')
+    for m in M:
+        w=f'member {m.get("person")}: '; E+=[w+f'unknown key "{k}"' for k in m if k not in('person','linked_to','link_probability','probability','arguments')]
+        if not ANY_ID.fullmatch(str(m.get('person'))) or str(m['person'])[0]!='P': E.append(w+'person must be P-…')
+        if m.get('linked_to') not in ids or m.get('linked_to')==m.get('person'): E.append(w+'linked_to must be another person of the same life')
+        for k in('link_probability','probability'):
+            if not pc(m.get(k)) or not 80<=m[k]<=100: E.append(w+k+' must be from 80 to 100')
+        a=m.get('arguments')
+        if not isinstance(a,list) or not any(str(i).startswith('+') for i in a) or not any(str(i).startswith('-') for i in a): E.append(w+'arguments for (+) and against (-) are required')
+    for c in x.get('clashes') or []:
+        if not isinstance(c,dict) or c.get('kind') not in V.VOCAB['life_clash'] or not c.get('note') or set(c)-{'kind','claims','note'}: E.append('clashes: kind, claims and note')
+    return E
+def life_from_file(z):
+    """One entry of lives.json, as a contribution brings it, turned into the fields of a decision same_life"""
+    q=dict(main=z.get('main'),probability=z.get('probability'),reason=z.get('reason'),members=z.get('records'))
+    if z.get('clashes'): q['clashes']=z['clashes']
+    return q
+def check_lives(L):
+    """The file lives.json of a contribution: a list of joined lives. -> errors"""
+    if not isinstance(L,list): return ['lives.json must be a list']
+    E=[]; seen={}
+    for n,z in enumerate(L):
+        if not isinstance(z,dict): E.append(f'lives[{n}] must be an object'); continue
+        E+=[f'lives[{n}]: unknown key "{k}"' for k in z if k not in('main','probability','reason','records','clashes')]
+        lack=[k for k in('main','probability','reason','records') if not z.get(k)]
+        if lack: E.append(f'lives[{n}]: missing {lack}'); continue
+        E+=[f'lives[{n}]: {m}' for m in check_life(life_from_file(z))]
+        for i in [z['main']]+[r.get('person') for r in z['records'] if isinstance(r,dict)]:
+            if i in seen: E.append(f'lives[{n}]: {i} is also in lives[{seen[i]}]')
+            seen.setdefault(i,n)
+    return E
 def validate(d,path='',known=None,new=False):
     """known: identifiers that exist in the rest of the database; None = not checked here (the build checks them).
     new: the batch is not in the database yet. What we now ask of everybody, and old batches do not have, is an error only here."""

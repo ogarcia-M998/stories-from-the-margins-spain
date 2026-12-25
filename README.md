@@ -33,16 +33,16 @@ This repository contains the ongoing work of documenting people, families, event
    - Open, queryable dataset  
    - Clear documentation of uncertainty and source criticism
 
-### The database today: release 6.0.39
+### The database today: release 6.0.40
 
 | | |
 |---|---|
-| People | 12,531 (11,366 with a name) |
-| Events | 5,574 |
-| Statements, each with its source | 81,980 |
-| Sources | 3,576 |
-| Passages copied from documents | 8,347 |
-| Sums of money | 2,366 |
+| People | 12,911 (11,710 with a name) |
+| Events | 5,597 |
+| Statements, each with its source | 84,262 |
+| Sources | 3,577 |
+| Passages copied from documents | 8,693 |
+| Sums of money | 2,414 |
 
 People appear with their full names, as the sources give them.
 
@@ -59,7 +59,7 @@ People appear with their full names, as the sources give them.
 
 - `data/` → the database: one SQLite file, the same tables as JSON Lines, a graph, and a dictionary. Start with [data/README.md](data/README.md)
 - `prompts/` → [complete instructions, for an AI model or a person](prompts/README.md), to find and add people, events, groups, places and sources
-- `docs/` → [how the database is built and why](docs/SCHEMA.md), [how each thing is entered](docs/EXTRACTION_GUIDE.md), [what to do in doubt](docs/DECISION_RULES.md), [every field and code](docs/data-dictionary.md), and the [theoretical framework](docs/THEORETICAL_FRAMEWORK.md) with its [authors and terms](docs/AUTHORS_AND_TERMS.md), both also [in Spanish](docs/THEORETICAL_FRAMEWORK.es.md). [What is missing and why](docs/BLANK_SPACES.md), also [in Spanish](docs/BLANK_SPACES.es.md). [What a word says and what it does](docs/SAYING_AND_DOING.md), on how to read a quotation, also [in Spanish](docs/SAYING_AND_DOING.es.md)
+- `docs/` → [how the database is built and why](docs/SCHEMA.md), [how each thing is entered](docs/EXTRACTION_GUIDE.md), [what to do in doubt](docs/DECISION_RULES.md), [every field and code](docs/data-dictionary.md), and the [theoretical framework](docs/THEORETICAL_FRAMEWORK.md) with its [authors and terms](docs/AUTHORS_AND_TERMS.md), both also [in Spanish](docs/THEORETICAL_FRAMEWORK.es.md). [What is missing and why](docs/BLANK_SPACES.md), also [in Spanish](docs/BLANK_SPACES.es.md)
 - `tools/` → `find.py` looks things up in the database; `check_batch.py` checks new material; `no_worse.py` checks that a change loses nothing. They need only Python 3
 - `contributions/` → [new material, waiting to be loaded](contributions/README.md), with a worked example
 - [CONTRIBUTING.md](CONTRIBUTING.md) → how to correct or add something
@@ -81,4 +81,4 @@ The design has passed through five rounds of critical review. The data keeps gro
 Words copied from archives and books keep the terms of whoever holds them.
 
 ### Citation
-If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.39. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.
+If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.40. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.

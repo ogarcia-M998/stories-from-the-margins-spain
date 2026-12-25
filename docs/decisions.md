@@ -43,6 +43,34 @@ ids.
 }
 ```
 
+## same_life
+
+main, members, probability from 80 to 94 that all are one person. They stay apart as persons.
+
+```json
+{
+ "id": "example-same-life",
+ "type": "same_life",
+ "decided_on": "2026-12-24",
+ "author": "Name of the person",
+ "main": "P-0000000000a1",
+ "probability": 80,
+ "members": [
+  {
+   "person": "P-0000000000a2",
+   "linked_to": "P-0000000000a1",
+   "link_probability": 85,
+   "probability": 80,
+   "arguments": [
+    "+ el mismo compañero de viaje las dos veces",
+    "- siete años sin noticias"
+   ]
+  }
+ ],
+ "reason": "Vuelve la misma pareja de condes"
+}
+```
+
 ## same_event
 
 ids, probability 95 or more.
