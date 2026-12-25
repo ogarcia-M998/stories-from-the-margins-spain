@@ -16,7 +16,7 @@ Three marks show how far a statement has been checked.
 
 **A statement without a mark is not therefore verified.** Statements about books and scholars were seen in at least one search result, usually a summary, review or abstract. Those about historical documents or events come from project reports that rely on published work. Our own proposals say "we", or appear as a *stance*, *question* or *precaution*.
 
-**No theoretical book was read as a whole for this version.** Three quotations were compared on 23 December 2026 with reproductions of the texts (see Appendix A). Section 11 lists what must be read before anyone cites this document as an authority.
+**No theoretical book was read as a whole for this version.** Three quotations were compared on 23 December 2026 with reproductions of the texts (see Appendix A). One book has been read since, on 25 December 2026: Jesús Ibáñez, *Más allá de la sociología* (1979), by AI readers and in the machine text of a scan that lacks two pages. Section 11 lists what must be read before anyone cites this document as an authority.
 
 Names of database fields are given in `code`, and are explained in its data dictionary. Archive abbreviations are explained at the end of section 12. Appendix A, with short entries on authors and technical terms, is a separate companion file, `AUTHORS_AND_TERMS.md`, in the same folder.
 
@@ -101,6 +101,8 @@ In 1592 three brothers, blacksmiths in Quirós (Asturias), petitioned the king. 
 One word does three jobs here. For the brothers it is an excuse that others might use against them. In the report it is a line of descent. In the margin it is a filing label. Foucault looks at each use of a word as an act: who could say it, where, and with what result.
 
 To protect anybody, the order also needed an office that received petitions, a report, a messenger and magistrates who would obey. How such different things come to work together on one problem is what we call *the whole machinery*.
+
+The Spanish sociologist Jesús Ibáñez helps with the same question. He looks at what a discourse does to whoever receives it, and not only at what it says (1979, p. 323). The brothers' words say that they fear being troubled. They also ask for a protection, and they get it. The order that answers them shows that the words had an effect. Where no reply, sentence or blow shows it, an effect is only our reading ([three examples](SAYING_AND_DOING.md)).
 
 - *Ask.* Who says the word, to whom, and what for? Which earlier law or form is being repeated? Whose need did the measure answer?
 - *The risk here* is to see change where a scribe only repeats an old phrase from a book of model documents.
@@ -267,6 +269,8 @@ In April 1678 Francisca Cortés asked the Inquisition's tribunal in Mallorca for
 **Did the request have a road to travel?** The literary theorist Gayatri Spivak does not call everyone who is oppressed *subaltern*. She keeps the word for people cut off from the channels through which a claim can be heard. Many people in our files had a channel: a lawyer, a confraternity, a patron. In the case of the notary Victoria (§4.2), we see none for the gitana. She is not named, and only the man accused of *estupro* against her says that she forgave him.
 
 **Can a careful reader recover something?** The historian Carlo Ginzburg thinks so. He values the moments when judge and accused fail to understand each other, because something unexpected may show through. For Spivak, the wish to recover a voice is part of the problem. So a database field called "voice" would already have taken a side: it promises that the words are the person's own.
+
+**Who asked?** Much of what people say in these files answers a question that somebody else chose. Ibáñez, following Foucault, sees the Inquisition as the finished model of the judicial inquiry (1979, p. 115). So an answer is the person's, inside a frame set by whoever asks. The form shapes the answer, and does not by that alone invent it.
 
 **Stance.** Store words with their speaker, scribe and copyist, any coercion, and the purpose of the paper. Ask through whom a request travelled, and who in the same file had no one.
 
@@ -818,6 +822,7 @@ The figures are those of release 6.0.2, of December 2026.
 - *Impacts* have no field for their end. For now it goes in the quotation and the note. Who set a document in motion (`started_by`) and the reason for a journey (`why`) have a place, and it is still empty. The roles `petitioner` and `complainant` help in part with the first.
 - *The answer to a request* has a field (`response`, with the value `no_known_answer`), filled so far in 608 of 4,529 events.
 - *The ground of a label* (`grounds`) is still almost always empty: 180 of 7,619 group labels have one. So we cannot yet say on what grounds labels rest.
+- *What words do.* No field ties a word to what followed it, or says to whom it was said. The mark for a question put to somebody (`modality: asked`) exists and no claim uses it yet, and only 137 of 80,043 claims name the act in which something was said (`said_in`). A clerk can be named in an event, but not tied to the words. These figures are from release 6.0.38. A way of recording this is being tested.
 - *The list of groups* on a person's record names no speaker. Read it as an index and not as an attribution. On events, `named_by` says whose word the name is.
 
 Every record also has a level (`level`: main, connected or background). That is our decision about scope, and there this database itself draws a line between the marginal and the rest.
@@ -904,6 +909,7 @@ In order of usefulness. Full references are in section 12 where we have them.
 14. Pérez-Rodríguez on the concept of the *quinqui*.
 15. The pragmatics of 1499, 1633 and 1783 and the decrees of 1782-1788, from originals.
 16. Every quotation marked † and every claim marked ‡.
+17. Ibáñez, *Del algoritmo al sujeto* and *El regreso del sujeto*, not read; *Por una sociología de la vida cotidiana* (1994), read in part. Malaina's criticism of him, known only from a summary.
 
 ---
 
@@ -933,7 +939,7 @@ Unless a note says otherwise, these works were **not opened** for this version. 
 
 **Theory, sources and archives** (works mentioned only in Appendix A are listed there)
 - G. Agamben, *Homo sacer* (1995); *Stato di eccezione* (2003). F. Barth (ed.), *Ethnic Groups and Boundaries* (1969). P. Bourdieu, "Les rites comme actes d'institution" (1982); *Language and Symbolic Power* (1991). R. Brubaker, "Ethnicity without Groups" (2002). J. Butler, *Excitable Speech* (1997). S. Castro-Gómez, *La hybris del punto cero* (2005). G. Deleuze and F. Guattari, *Mille plateaux* (1980).
-- N. Elias, *Über den Prozess der Zivilisation* (1939). N. Elias and J. Scotson, *The Established and the Outsiders* (1965; with Elias's later introduction, 1994 ed.). N. Fraser, "Foucault on Modern Power", *Praxis International* 1:3 (1981); "Rethinking Recognition" (2000). C. Ginzburg, *Il formaggio e i vermi* (1976); "The Inquisitor as Anthropologist" (1989). E. Goffman, *Stigma* (1963).
+- N. Elias, *Über den Prozess der Zivilisation* (1939). N. Elias and J. Scotson, *The Established and the Outsiders* (1965; with Elias's later introduction, 1994 ed.). N. Fraser, "Foucault on Modern Power", *Praxis International* 1:3 (1981); "Rethinking Recognition" (2000). C. Ginzburg, *Il formaggio e i vermi* (1976); "The Inquisitor as Anthropologist" (1989). E. Goffman, *Stigma* (1963). J. Ibáñez, *Más allá de la sociología. El grupo de discusión: teoría y crítica* (1979), read in a scan as said above; *Por una sociología de la vida cotidiana* (1994).
 - E. Said, *Orientalism* (1978; prologue to the Spanish edition, 2002). J. C. Scott, *The Art of Not Being Governed* (2009). G. Spivak, "Can the Subaltern Speak?" (1988).
 
 **Exclusion, blood, belonging and tribunal**
