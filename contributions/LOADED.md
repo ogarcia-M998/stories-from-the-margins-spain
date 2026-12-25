@@ -33,3 +33,6 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [corona-aragon-cautivos-06](corona-aragon-cautivos-06/report.md) | 6.0.21 | captives in North Africa and licences to beg for their ransoms, 1530-1535 |
 | [vaqueiros-asturias-01](vaqueiros-asturias-01/report.md) | 6.0.22 | the royal protection of 1485 and the lawsuit of Veigas, 1746-1751 |
 | [vaqueiros-gozon-01](vaqueiros-gozon-01/report.md) | 6.0.22 | the vaqueiros of Gozón, 1706-1796, and the burial refused in Verdicio in 1793 |
+| [corona-aragon-cautivos-07](corona-aragon-cautivos-07/report.md) | 6.0.23 | captives in North Africa and licences to beg for their ransoms, 1531-1533 |
+| [corona-aragon-cautivos-08](corona-aragon-cautivos-08/report.md) | 6.0.23 | captives in North Africa and licences to beg for their ransoms, 1530-1532 |
+| [corona-aragon-cautivos-09](corona-aragon-cautivos-09/report.md) | 6.0.23 | captives in North Africa and licences to beg for their ransoms, 1530-1536 |
