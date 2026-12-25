@@ -1,0 +1,3087 @@
+{
+ "schema": 3,
+ "batch": "quincalleros-pares-23",
+ "study": "quinquis",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "quincalleros-pares-23/report.md"
+ ],
+ "sources": {
+  "gor": {
+   "shelfmark": "ARCHV, Salas de lo Criminal, cajas 293,4 y 294,1",
+   "type": "case_file",
+   "date": "1780..1788",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/535615",
+   "method": "catalogue"
+  },
+  "ast": {
+   "id": "F-356f1413ca1f",
+   "shelfmark": "ARCHV, SALAS,CAJA 1725,2",
+   "type": "case_file",
+   "date": "1786",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12651943",
+   "method": "catalogue"
+  },
+  "tre": {
+   "shelfmark": "AHN, Consejos, 31297, Exp.33",
+   "type": "case_file",
+   "date": "1787",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6047808",
+   "method": "catalogue"
+  },
+  "rio": {
+   "id": "F-8187691c94af",
+   "shelfmark": "ARCHV, PL. CIVILES, LAPUERTA, CAJA 1670,3",
+   "type": "case_file",
+   "date": "1792",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12965501",
+   "method": "catalogue"
+  },
+  "sim": {
+   "shelfmark": "AGS, SGU, LEG, 7321,1",
+   "type": "letter",
+   "date": "1796-01-03",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1311065",
+   "method": "image"
+  },
+  "fue": {
+   "shelfmark": "ARCHV, Salas de lo Criminal, caja 79,2",
+   "type": "case_file",
+   "date": "1794..1796",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/534750",
+   "method": "catalogue"
+  },
+  "lar": {
+   "shelfmark": "ACA, Real Patrimonio, BGRP, Procesos, 1798, nº 5, G",
+   "type": "case_file",
+   "date": "1798",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3432173",
+   "method": "catalogue"
+  },
+  "pal": {
+   "id": "F-de383fbcc419",
+   "shelfmark": "ARCHV, JUSTICIA CONTEMPORÁNEA,CAJA 3496,15",
+   "type": "case_file",
+   "date": "1818..1819",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12800510",
+   "method": "catalogue"
+  },
+  "mat": {
+   "shelfmark": "AGI, Ultramar, 496, N.57",
+   "type": "case_file",
+   "date": "1829",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4264558",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "cas": {
+   "name": "Esteban Casarejos",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Quincallero, natural de San Leonardo, y criado de Juan de Villanueva en Madrid. En 1782 lo condenaron a 6 años en África por robos cerca de San Esteban de Gormaz."
+  },
+  "jvi": {
+   "name": "Juan de Villanueva",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Vivía en Madrid hacia 1781 y tenía de criado al quincallero Esteban Casarejos."
+  },
+  "fve": {
+   "name": "Félix Velázquez",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Guarda de los montes de Valdecastilla, soltero, natural de Osma. Acusado de los robos de San Esteban de Gormaz. Lo absolvieron en 1782 y en 1783."
+  },
+  "all": {
+   "name": "Agustín Llorente",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Lo llamaban el Lono. Guarda en Aldealuenga, natural del Soto de San Esteban de Gormaz y residente en Piquera. Acusado de los robos de San Esteban de Gormaz. En 1782 lo condenaron a pagar costas, y en 1783 le subieron la pena.",
+   "aliases": [
+    "el Lono"
+   ]
+  },
+  "jlo": {
+   "name": "José López",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de San Esteban de Gormaz. Acusado de los robos de San Esteban de Gormaz. En 1782 lo condenaron a pagar costas, y en 1783 le subieron la pena."
+  },
+  "fol": {
+   "name": "Francisco Olalla",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Jornalero, vecino del Burgo de Osma. Acusado de los robos de San Esteban de Gormaz. En 1782 lo absolvieron, pero en 1783 anularon su absolución."
+  },
+  "jel": {
+   "name": "Juan de Elvira",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Peón, vecino del Burgo de Osma. Acusado de los robos de San Esteban de Gormaz. En 1782 lo condenaron a pagar costas, y en 1783 le subieron la pena."
+  },
+  "pca": {
+   "name": "Paulino del Campo",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Cerrajero, natural de Peroniel y vecino del Burgo de Osma. Acusado de los robos de San Esteban de Gormaz. Lo absolvieron en 1782 y en 1783."
+  },
+  "pol": {
+   "name": "Pablo de Olalla",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Buhonero y mancebo de sastrería, natural de Cilleruelo y residente en Castiltierra. Lo investigaron por los robos de San Esteban de Gormaz, pero no lo procesaron."
+  },
+  "rol": {
+   "name": "Ramón de Olalla",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Natural de Valvieja y vecino de Castiltierra. Lo investigaron por los robos de San Esteban de Gormaz, pero no lo procesaron."
+  },
+  "fto": {
+   "name": "Francisco Tomé",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Jornalero, vecino de Grajera. Lo investigaron por los robos de San Esteban de Gormaz, pero no lo procesaron."
+  },
+  "lma": {
+   "name": "Lorenzo Martínez del Pozo",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Receptor de la Chancillería de Valladolid. En 1780 le encargaron en secreto investigar los robos de San Esteban de Gormaz."
+  },
+  "jap": {
+   "name": "Juan Antonio Pérez",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Cura en Noviercas. El 10 de noviembre de 1780 le asaltaron la casa, se llevaron el dinero y murió su sobrina Magdalena Ruiz."
+  },
+  "mru": {
+   "name": "Magdalena Ruiz",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Sobrina de Juan Antonio Pérez, cura en Noviercas. Murió cuando asaltaron la casa, el 10 de noviembre de 1780."
+  },
+  "mar": {
+   "name": "Manuel Arranz",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Vecino de Sequera. Lo llamaban “Tobilla”. El 3 de diciembre de 1780 intentaron robarle en casa.",
+   "aliases": [
+    "Tobilla"
+   ]
+  },
+  "ahi": {
+   "name": "Antonio Hilario de Medina",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Natural de Bilbao. Era criado del librero y quincallero José de Haro Arriaga. Los detuvieron juntos en Astorga en 1786."
+  },
+  "tre1": {
+   "name": "Juan Francisco Trenque",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vidriero. En 1787 pidió en Madrid, con el quincallero Juan Antonio Laporta, un pasaporte para ir de unos pueblos a otros."
+  },
+  "lap": {
+   "name": "Juan Antonio Laporta",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Quincallero. En 1787 pidió en Madrid, con el vidriero Juan Francisco Trenque, un pasaporte para ir de unos pueblos a otros."
+  },
+  "vel": {
+   "name": "Andrés Velasco Lombillo",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Comerciante de Medina de Rioseco. En 1792 reclamó un vale al quincallero José Pérez. En 1796 una carta del rey lo llama quinquillero y cuenta que pegó a un escribano.",
+   "spellings": [
+    "Andrés Velasco Lambillo"
+   ],
+   "life_story_es": "Andrés Velasco Lombillo era comerciante en Medina de Rioseco. En 1792 pleiteó para cobrar antes que otros un vale de 500 reales al quincallero gallego José Pérez. En enero de 1796 una carta escrita por orden del rey lo llama “Quinquillero”. Cuenta la queja de un escribano, Antonio Varona Coloma. Fue a notificarle una orden del Consejo de la Guerra, y Andrés le cogió el papel como para romperlo y le dio un golpe en el brazo izquierdo. No sabemos cómo acabó."
+  },
+  "mrj": {
+   "name": "Marcos Rojo",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Vecino de Hacinas. En 1792 el quincallero José Pérez le debía dinero."
+  },
+  "agb": {
+   "name": "Antonio González Bermejo",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Vecino de Burgos. En 1792 el quincallero José Pérez le debía dinero."
+  },
+  "var": {
+   "name": "Antonio Varona Coloma",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Escribano del número de Medina de Rioseco. En 1796 se quejó al rey de que Andrés Velasco Lombillo le había pegado en un brazo."
+  },
+  "agu": {
+   "name": "Águeda Losa Arenillas",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Quincallera, vecina de Fuentes de Don Bermudo y mujer de Manuel Ibáñez Torres. En 1794 la acusaron de ayudar a esconder un trigo robado."
+  },
+  "jde": {
+   "name": "Juan Díez Escobar",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Escribiente de su padre, el escribano Francisco Díez Bodero. En 1794 lo acusaron de robar trigo de una panera en Fuentes de Don Bermudo, donde vivía."
+  },
+  "lal": {
+   "name": "Luis Alonso de la Fuente",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Jornalero. También lo acusaron de querer fugarse de la cárcel en la noche del 8 al 9 de mayo de 1794. En 1794 lo acusaron de robar trigo de una panera en Fuentes de Don Bermudo, donde vivía."
+  },
+  "fse": {
+   "name": "Francisco Sevilla Bodero",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Labrador. En 1794 lo acusaron de robar trigo de una panera en Fuentes de Don Bermudo, donde vivía."
+  },
+  "mro": {
+   "name": "Miguel Rodríguez Beña",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Labrador. En 1794 lo acusaron de robar trigo de una panera en Fuentes de Don Bermudo, donde vivía."
+  },
+  "mib": {
+   "name": "Manuel Ibáñez Torres",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Marido de la quincallera Águeda Losa Arenillas. En 1794 lo acusaron de ayudar a esconder un trigo robado en Fuentes de Don Bermudo, donde vivía."
+  },
+  "mfu": {
+   "name": "Manuela de la Fuente Rodríguez",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "En 1794 la acusaron de ayudar a esconder un trigo robado en Fuentes de Don Bermudo, donde vivía."
+  },
+  "fdi": {
+   "name": "Francisco Díez Bodero",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Escribano del número en Fuentes de Don Bermudo y padre de Juan Díez Escobar."
+  },
+  "apo": {
+   "name": "Apolonio Matías Herrán",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Dueño de la panera de Fuentes de Don Bermudo de donde robaron 12 cuartos de trigo en 1794."
+  },
+  "lrr": {
+   "name": "Antonio Larrosa",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Quincallero, vecino de Barcelona. En 1798 tenía una barraca en el Born y pidió permiso para poner allí su casa."
+  },
+  "fga": {
+   "name": "Francisco García",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Sargento retirado, en Palencia. En 1818 lo acusaron de esconder 4.000 reales que habían robado sus parientes Juan García y María Salas, quincalleros."
+  },
+  "mpi": {
+   "name": "Manuel Pinto",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Arriero, vecino de Astudillo. En la noche del 11 de noviembre de 1818 le robaron 4.000 reales en la Venta de Trigueros."
+  },
+  "seg1": {
+   "name": "Pablo Segalás y Bataller",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Quinquillero y comerciante de Mataró, nacido en Bellcaire en 1793. Vivió y comerció en Puerto Rico, y en 1829 le dieron permiso para volver con su mujer y su hijo.",
+   "spellings": [
+    "Pablo Sagalás",
+    "Pablo Santiago Julián Segalás"
+   ],
+   "life_story_es": "Pablo Segalás y Bataller nació en Bellcaire, en el obispado de Urgel, el 27 de abril de 1793, a las ocho de la tarde. Sus padres, Pablo Segalás y Antonia Batallé, eran labradores. El 1 de abril de 1820 se casó en Mataró con Cayetana Macaya, hija de un comerciante. Vivió unos años en Puerto Rico y dejó allí mercancías y negocios. En enero de 1827 nació en Mataró su hijo Antonio. En agosto de 1829 el ayuntamiento de Mataró, que lo llama quinquillero, certificó que era persona de buena vida, fama y costumbres. Con ese papel y las partidas de bautismo y de boda pidió permiso para volver a Puerto Rico con su mujer y su hijo. El Consejo de Indias se lo dio el 26 de septiembre de 1829."
+  },
+  "cay": {
+   "name": "Cayetana Macaya",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Nacida en Mataró el 7 de agosto de 1789, hija de un comerciante. Se casó en 1820 con el quinquillero Pablo Segalás, y en 1829 les dieron permiso para ir con su hijo a Puerto Rico.",
+   "spellings": [
+    "Catalina Cayetana Coloma"
+   ]
+  },
+  "ant": {
+   "name": "Antonio Segalás",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Hijo de Pablo Segalás y Cayetana Macaya, nacido en Mataró el 12 de enero de 1827. En 1829 les dieron permiso a los tres para ir a Puerto Rico.",
+   "spellings": [
+    "Antonio Pedro Thomás"
+   ]
+  },
+  "pse": {
+   "name": "Pablo Segalás, padre",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Labrador de Bellcaire. Padre del quinquillero Pablo Segalás y Bataller."
+  },
+  "aba": {
+   "name": "Antonia Batallé",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Labradora de Bellcaire. Madre del quinquillero Pablo Segalás y Bataller.",
+   "spellings": [
+    "Antonia Bataller"
+   ]
+  },
+  "fma": {
+   "name": "Francisco de Asís Macaya",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Comerciante de Mataró, padre de Cayetana Macaya. Había muerto en enero de 1827."
+  },
+  "sro": {
+   "name": "Serafina Rodón",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Natural de Mataró, madre de Cayetana Macaya. En 1827, ya viuda, fue madrina de su nieto Antonio."
+  },
+  "jba": {
+   "name": "Joseph Batallé",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Natural de Bellcaire. Padrino de Pablo Segalás en 1793."
+  },
+  "mps": {
+   "name": "María Paula Simó",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Natural de Mollerussa. Madrina de Pablo Segalás en 1793."
+  },
+  "jro": {
+   "name": "José Rodón",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Padrino de Cayetana Macaya en 1789, en Mataró."
+  },
+  "ctf": {
+   "name": "Catalina",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Mujer de Joaquín Ferrer. Madrina de Cayetana Macaya en 1789, en Mataró."
+  },
+  "ama": {
+   "name": "Antonio Malgá",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Padrino de Antonio Segalás en 1827 y testigo de la boda de sus padres en 1820, en Mataró. Quizá era cirujano.",
+   "spellings": [
+    "Antonio Malga"
+   ]
+  },
+  "fes": {
+   "name": "Fulgencio Estrach",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Testigo de la boda de Pablo Segalás y Cayetana Macaya en Mataró, en 1820."
+  },
+  "isa": {
+   "name": "Isidro Sanmartí",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Comerciante de Barcelona, de 25 años. En 1829 declaró que se escribía por amistad con Pablo Segalás cuando este vivía en Puerto Rico."
+  },
+  "jbo": {
+   "name": "Juan Boet",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Comerciante de Barcelona, de 30 años. En 1829 declaró que había tenido negocios con Pablo Segalás cuando este vivía en Puerto Rico."
+  }
+ },
+ "collectives": {},
+ "events": {
+  "gar": {
+   "title_es": "Causa contra siete hombres por robos y muertes cerca de San Esteban de Gormaz",
+   "type": "PROSECUTION",
+   "date": "1780-11-29..1788",
+   "place": "San Esteban de Gormaz (Soria)",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "description_es": "Una orden secreta de 29 de noviembre de 1780 manda investigar el robo de la iglesia y de la casa del cura de Matanza de Soria. Acusan a siete hombres, entre ellos un quincallero. La primera sentencia es de 6 de julio de 1782 y la segunda, más dura, de 8 de abril de 1783. Hasta 1788 venden sus bienes para pagar las costas.",
+   "speaker": "cataloguer",
+   "date_kind": "duration"
+  },
+  "mat1": {
+   "title_es": "Asaltan la iglesia y la casa del cura de Matanza de Soria",
+   "type": "VIOLENCE",
+   "date": "1780-11-05",
+   "place": "Matanza de Soria (Soria)",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "background",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "description_es": "Fue de noche. Gente armada rompió las puertas y se llevó el dinero, la plata, la comida y las armas.",
+   "speaker": "cataloguer"
+  },
+  "seq": {
+   "title_es": "Intentan robar en casa de Manuel Arranz, en Sequera",
+   "type": "VIOLENCE",
+   "date": "1780-12-03",
+   "place": "Sequera de Fresno (Segovia)",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "background",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "description_es": "Fue de noche. A Manuel Arranz lo llamaban “Tobilla”.",
+   "speaker": "cataloguer"
+  },
+  "nov": {
+   "title_es": "Asaltan la casa del cura de Noviercas y muere su sobrina Magdalena Ruiz",
+   "type": "VIOLENCE",
+   "date": "1780-11-10",
+   "place": "Noviercas (Soria)",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "background",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "description_es": "Se llevaron todo el dinero de Juan Antonio Pérez, el cura. Al principio lo investigaron con la causa de Matanza, pero el Consejo de Castilla lo separó y lo pasó al corregidor de Soria. La ficha no dice quién lo hizo.",
+   "speaker": "cataloguer"
+  },
+  "pas": {
+   "title_es": "Un vidriero y un quincallero piden permiso para ir de pueblo en pueblo",
+   "type": "OWN_ACTION",
+   "date": "1787",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "source": "tre",
+   "page": "ficha del catálogo",
+   "description_es": "Juan Francisco Trenque y Juan Antonio Laporta piden al Consejo de Castilla un despacho auxiliatorio o pasaporte. La ficha no dice si se lo dieron.",
+   "speaker": "cataloguer"
+  },
+  "rio2": {
+   "title_es": "Un escribano se queja de que un quinquillero de Medina de Rioseco le pegó al notificarle una orden",
+   "type": "VIOLENCE",
+   "date": "1796",
+   "date_kind": "published",
+   "place": "Medina de Rioseco (Valladolid)",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "source": "sim",
+   "page": "imagen 1 (f. 2r)",
+   "speaker": "administration",
+   "description_es": "El 3 de enero de 1796, desde San Lorenzo, mandan al capitán general de Castilla la Vieja la queja del escribano Antonio Varona Coloma y le piden un informe en secreto. El escribano llevaba una orden del Consejo de la Guerra para Andrés Velasco Lombillo. No sabemos el día del golpe: fue antes de la carta."
+  },
+  "tri": {
+   "title_es": "Causa por el robo de trigo de una panera en Fuentes de Don Bermudo",
+   "type": "PROSECUTION",
+   "date": "1794-03-27..1796",
+   "place": "Fuentes de Don Bermudo, hoy Fuentes de Nava (Palencia)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "description_es": "La noche del 24 de marzo de 1794 roban 12 cuartos de trigo a Apolonio Matías Herrán. Acusan a cuatro vecinos del robo, y a un matrimonio y a otra mujer de esconderlo. Ella, Águeda Losa Arenillas, era quincallera. La ficha no dice cómo acabó.",
+   "speaker": "cataloguer",
+   "date_kind": "duration"
+  },
+  "brr": {
+   "title_es": "Un quincallero pide vivir en su barraca del Born, en Barcelona",
+   "type": "OWN_ACTION",
+   "date": "1798",
+   "place": "El Born, en Barcelona",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "source": "lar",
+   "page": "ficha del catálogo",
+   "description_es": "Antonio Larrosa ya tenía la barraca. La ficha no dice qué le contestaron.",
+   "speaker": "cataloguer"
+  },
+  "ven": {
+   "title_es": "Roban 4.000 reales al arriero Manuel Pinto en la Venta de Trigueros",
+   "type": "VIOLENCE",
+   "date": "1818-11-11",
+   "place": "Venta de Trigueros, cerca de Palencia",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "background",
+   "source": "pal",
+   "page": "ficha del catálogo",
+   "description_es": "Fue de noche. Acusan a Juan García y a María Salas, su mujer.",
+   "speaker": "cataloguer"
+  },
+  "lic": {
+   "title_es": "Dan permiso al quinquillero Pablo Segalás para volver a Puerto Rico con su mujer y su hijo",
+   "type": "GRACE",
+   "date": "1829-09-26",
+   "place": "Madrid",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Mataró"
+    },
+    {
+     "place": "Puerto Rico"
+    }
+   ],
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "source": "mat",
+   "page": "imagen 4 (f. 563v)",
+   "speaker": "administration",
+   "description_es": "Pablo quería arreglar negocios que había dejado allí y seguir comerciando. Presentó dos testigos, las partidas de bautismo de los tres, la de boda y un certificado de buena conducta del ayuntamiento de Mataró. El juez de arribadas de Barcelona lo apoyó el 19 de septiembre de 1829, y el Consejo de Indias lo concedió el 26. La ficha del archivo da la fecha de 28 de septiembre, que es cuando se escribió el permiso."
+  }
+ },
+ "claims": [
+  {
+   "subject": "mat1",
+   "predicate": "part_of",
+   "object": "gar",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "seq",
+   "predicate": "part_of",
+   "object": "gar",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "cas",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "gar",
+   "value": "convicted",
+   "date": "1782-07-06",
+   "modality": "ruled",
+   "decided_by": "Chancillería de Valladolid",
+   "offences": [
+    {
+     "code": "robbery",
+     "our_words": "robos, agresiones y muertes en la zona de San Esteban de Gormaz"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1782-07-06"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "forced_labour",
+     "amount": "6 year",
+     "state": "changed",
+     "our_words": "6 años en África"
+    }
+   ],
+   "note": "La sentencia de 8 de abril de 1783 subió las penas a los condenados. La ficha no dice cuánto.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "cas",
+   "predicate": "occupation",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Quincallero y criado",
+   "term": "quincallero y criado al servicio de Juan de Villanueva en Madrid",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "cas",
+   "predicate": "group",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "OCC.QUINCALLERO",
+   "term": "quincallero",
+   "stance": "affirms",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "cas",
+   "predicate": "native_of",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "San Leonardo (Soria)",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "cas",
+   "predicate": "resides_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Madrid",
+   "date": "1781",
+   "modality": "deduced",
+   "basis": "inferred",
+   "speaker": "researcher",
+   "probability": 75,
+   "arguments": [
+    "+ Servía en Madrid a Juan de Villanueva",
+    "- Los robos se cometieron en Soria y Segovia"
+   ]
+  },
+  {
+   "subject": "jvi",
+   "predicate": "master_of",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "cas",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fve",
+   "predicate": "occupation",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Guarda de los montes de Valdecastilla",
+   "term": "guarda de los montes de Valdecastilla",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fve",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "gar",
+   "value": "accused",
+   "date": "1783-04-08",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "robbery",
+     "our_words": "robos, agresiones y muertes en la zona de San Esteban de Gormaz"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "acquitted",
+     "date": "1782-07-06"
+    },
+    {
+     "code": "acquitted",
+     "date": "1783-04-08"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fve",
+   "predicate": "tied_to",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "cas",
+   "value": "Acusados de los mismos robos",
+   "tie_kind": "complicity",
+   "modality": "alleged",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "all",
+   "predicate": "occupation",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Guarda en Aldealuenga",
+   "term": "guarda en Aldealuenga",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "all",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "gar",
+   "value": "convicted",
+   "date": "1782-07-06",
+   "modality": "ruled",
+   "decided_by": "Chancillería de Valladolid",
+   "offences": [
+    {
+     "code": "robbery",
+     "our_words": "robos, agresiones y muertes en la zona de San Esteban de Gormaz"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1782-07-06"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "costs",
+     "state": "changed"
+    }
+   ],
+   "note": "La sentencia de 8 de abril de 1783 subió las penas. La ficha no dice cuánto.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "all",
+   "predicate": "tied_to",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "cas",
+   "value": "Acusados de los mismos robos",
+   "tie_kind": "complicity",
+   "modality": "alleged",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "jlo",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "gar",
+   "value": "convicted",
+   "date": "1782-07-06",
+   "modality": "ruled",
+   "decided_by": "Chancillería de Valladolid",
+   "offences": [
+    {
+     "code": "robbery",
+     "our_words": "robos, agresiones y muertes en la zona de San Esteban de Gormaz"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1782-07-06"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "costs",
+     "state": "changed"
+    }
+   ],
+   "note": "La sentencia de 8 de abril de 1783 subió las penas. La ficha no dice cuánto.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "jlo",
+   "predicate": "tied_to",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "cas",
+   "value": "Acusados de los mismos robos",
+   "tie_kind": "complicity",
+   "modality": "alleged",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fol",
+   "predicate": "occupation",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Jornalero",
+   "term": "jornalero",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fol",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "gar",
+   "value": "accused",
+   "date": "1783-04-08",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "robbery",
+     "our_words": "robos, agresiones y muertes en la zona de San Esteban de Gormaz"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "acquitted",
+     "date": "1782-07-06"
+    },
+    {
+     "code": "revoked",
+     "date": "1783-04-08",
+     "our_words": "anularon su absolución"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fol",
+   "predicate": "tied_to",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "cas",
+   "value": "Acusados de los mismos robos",
+   "tie_kind": "complicity",
+   "modality": "alleged",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "jel",
+   "predicate": "occupation",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Peón",
+   "term": "peón",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "jel",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "gar",
+   "value": "convicted",
+   "date": "1782-07-06",
+   "modality": "ruled",
+   "decided_by": "Chancillería de Valladolid",
+   "offences": [
+    {
+     "code": "robbery",
+     "our_words": "robos, agresiones y muertes en la zona de San Esteban de Gormaz"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1782-07-06"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "costs",
+     "state": "changed"
+    }
+   ],
+   "note": "La sentencia de 8 de abril de 1783 subió las penas. La ficha no dice cuánto.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "jel",
+   "predicate": "tied_to",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "cas",
+   "value": "Acusados de los mismos robos",
+   "tie_kind": "complicity",
+   "modality": "alleged",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "pca",
+   "predicate": "occupation",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Cerrajero",
+   "term": "cerrajero",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "pca",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "gar",
+   "value": "accused",
+   "date": "1783-04-08",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "robbery",
+     "our_words": "robos, agresiones y muertes en la zona de San Esteban de Gormaz"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "acquitted",
+     "date": "1782-07-06"
+    },
+    {
+     "code": "acquitted",
+     "date": "1783-04-08"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "pca",
+   "predicate": "tied_to",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "cas",
+   "value": "Acusados de los mismos robos",
+   "tie_kind": "complicity",
+   "modality": "alleged",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fve",
+   "predicate": "native_of",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "El Burgo de Osma (Soria)",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "all",
+   "predicate": "native_of",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Soto de San Esteban (Soria)",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "all",
+   "predicate": "resides_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Piquera de San Esteban (Soria)",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "jlo",
+   "predicate": "vecino_of",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "San Esteban de Gormaz (Soria)",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fol",
+   "predicate": "vecino_of",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "El Burgo de Osma (Soria)",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "jel",
+   "predicate": "vecino_of",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "El Burgo de Osma (Soria)",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "pca",
+   "predicate": "vecino_of",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "El Burgo de Osma (Soria)",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "pca",
+   "predicate": "native_of",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Peroniel del Campo (Soria)",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "pol",
+   "predicate": "occupation",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Buhonero",
+   "term": "buhonero",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "pol",
+   "predicate": "group",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "OCC.PEDLAR",
+   "term": "buhonero",
+   "stance": "affirms",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "pol",
+   "predicate": "occupation",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Ayudante de sastre",
+   "term": "mancebo de sastrería",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fto",
+   "predicate": "occupation",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Jornalero",
+   "term": "jornalero",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "pol",
+   "predicate": "resides_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Castiltierra (Segovia)",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "pol",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "gar",
+   "value": "mentioned",
+   "date": "1781",
+   "note": "Lo investigaron, sin procesarlo.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "rol",
+   "predicate": "resides_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Castiltierra (Segovia)",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "rol",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "gar",
+   "value": "mentioned",
+   "date": "1781",
+   "note": "Lo investigaron, sin procesarlo.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fto",
+   "predicate": "resides_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Grajera (Segovia)",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fto",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "gar",
+   "value": "mentioned",
+   "date": "1781",
+   "note": "Lo investigaron, sin procesarlo.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "lma",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "gar",
+   "value": "enforcer",
+   "date": "1780-11-29",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "lma",
+   "predicate": "occupation",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Receptor de la Chancillería de Valladolid",
+   "term": "receptor de la Chancillería",
+   "date": "1780",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "jap",
+   "predicate": "relative_of",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "mru",
+   "value": "tío",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "jap",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "nov",
+   "value": "victim",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "dispossession"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "mru",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "nov",
+   "value": "victim",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "killing"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "jap",
+   "predicate": "occupation",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Cura",
+   "term": "cura en Noviercas",
+   "date": "1780",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "mar",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "seq",
+   "value": "victim",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "threat"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "ahi",
+   "predicate": "native_of",
+   "source": "ast",
+   "page": "ficha del catálogo",
+   "value": "Bilbao",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "P-cd2b12608c38",
+   "predicate": "master_of",
+   "source": "ast",
+   "page": "ficha del catálogo",
+   "object": "ahi",
+   "date": "1786",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "ahi",
+   "predicate": "occupation",
+   "source": "ast",
+   "page": "ficha del catálogo",
+   "value": "Criado",
+   "term": "criado",
+   "date": "1786",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "P-a52daff01540",
+   "predicate": "native_of",
+   "source": "ast",
+   "page": "ficha del catálogo",
+   "value": "un lugar cerca de Ourense",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "P-cd2b12608c38",
+   "predicate": "takes_part_in",
+   "source": "ast",
+   "page": "ficha del catálogo",
+   "object": "E-668a7c6acb4e",
+   "value": "accused",
+   "date": "1786",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "other",
+     "our_words": "sospechosos de mal vivir"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "P-cd2b12608c38",
+   "predicate": "was_in",
+   "source": "ast",
+   "page": "ficha del catálogo",
+   "value": "Astorga (León)",
+   "date": "1786",
+   "presence": "present",
+   "note": "Allí los detuvieron.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "P-a52daff01540",
+   "predicate": "takes_part_in",
+   "source": "ast",
+   "page": "ficha del catálogo",
+   "object": "E-668a7c6acb4e",
+   "value": "accused",
+   "date": "1786",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "other",
+     "our_words": "sospechosos de mal vivir"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "P-a52daff01540",
+   "predicate": "was_in",
+   "source": "ast",
+   "page": "ficha del catálogo",
+   "value": "Astorga (León)",
+   "date": "1786",
+   "presence": "present",
+   "note": "Allí los detuvieron.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "ahi",
+   "predicate": "takes_part_in",
+   "source": "ast",
+   "page": "ficha del catálogo",
+   "object": "E-668a7c6acb4e",
+   "value": "accused",
+   "date": "1786",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "other",
+     "our_words": "sospechosos de mal vivir"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "ahi",
+   "predicate": "was_in",
+   "source": "ast",
+   "page": "ficha del catálogo",
+   "value": "Astorga (León)",
+   "date": "1786",
+   "presence": "present",
+   "note": "Allí los detuvieron.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "P-cd2b12608c38",
+   "predicate": "property",
+   "source": "ast",
+   "page": "ficha del catálogo",
+   "value": "Llevaba libros. En el pleito está la lista",
+   "date": "1786",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "P-3ab40f6d0d8c",
+   "predicate": "vecino_of",
+   "source": "ast",
+   "page": "ficha del catálogo",
+   "value": "Lisboa",
+   "date": "1786",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "P-fae908a757ff",
+   "predicate": "vecino_of",
+   "source": "ast",
+   "page": "ficha del catálogo",
+   "value": "Lisboa",
+   "date": "1786",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "tre1",
+   "predicate": "takes_part_in",
+   "source": "tre",
+   "page": "ficha del catálogo",
+   "object": "pas",
+   "value": "petitioner",
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "lap",
+   "predicate": "takes_part_in",
+   "source": "tre",
+   "page": "ficha del catálogo",
+   "object": "pas",
+   "value": "petitioner",
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "tre1",
+   "predicate": "occupation",
+   "source": "tre",
+   "page": "ficha del catálogo",
+   "value": "Vidriero",
+   "term": "vidriero",
+   "date": "1787",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "lap",
+   "predicate": "occupation",
+   "source": "tre",
+   "page": "ficha del catálogo",
+   "value": "Quincallero",
+   "term": "quincallero",
+   "date": "1787",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "lap",
+   "predicate": "group",
+   "source": "tre",
+   "page": "ficha del catálogo",
+   "value": "OCC.QUINCALLERO",
+   "term": "quincallero",
+   "stance": "affirms",
+   "date": "1787",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "tre1",
+   "predicate": "group",
+   "source": "tre",
+   "page": "ficha del catálogo",
+   "value": "MOV.ITINERANT",
+   "term": "ir de unos pueblos a otros",
+   "stance": "affirms",
+   "date": "1787",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "lap",
+   "predicate": "group",
+   "source": "tre",
+   "page": "ficha del catálogo",
+   "value": "MOV.ITINERANT",
+   "term": "ir de unos pueblos a otros",
+   "stance": "affirms",
+   "date": "1787",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "tre1",
+   "predicate": "tied_to",
+   "source": "tre",
+   "page": "ficha del catálogo",
+   "object": "lap",
+   "value": "Pidieron juntos el pasaporte",
+   "tie_kind": "work",
+   "date": "1787",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "vel",
+   "predicate": "takes_part_in",
+   "source": "rio",
+   "page": "ficha del catálogo",
+   "object": "E-15bce01c693e",
+   "value": "claimant",
+   "date": "1792",
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "P-597a7bd2197b",
+   "predicate": "takes_part_in",
+   "source": "rio",
+   "page": "ficha del catálogo",
+   "object": "E-15bce01c693e",
+   "value": "defendant",
+   "date": "1792",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "P-597a7bd2197b",
+   "predicate": "native_of",
+   "source": "rio",
+   "page": "ficha del catálogo",
+   "value": "Galicia",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "vel",
+   "predicate": "occupation",
+   "source": "rio",
+   "page": "ficha del catálogo",
+   "value": "Comerciante",
+   "term": "comerciante",
+   "date": "1792",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "vel",
+   "predicate": "vecino_of",
+   "source": "rio",
+   "page": "ficha del catálogo",
+   "value": "Medina de Rioseco (Valladolid)",
+   "date": "1792",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "mrj",
+   "predicate": "vecino_of",
+   "source": "rio",
+   "page": "ficha del catálogo",
+   "value": "Hacinas (Burgos)",
+   "date": "1792",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "agb",
+   "predicate": "vecino_of",
+   "source": "rio",
+   "page": "ficha del catálogo",
+   "value": "Burgos",
+   "date": "1792",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "P-597a7bd2197b",
+   "predicate": "property",
+   "source": "rio",
+   "page": "ficha del catálogo",
+   "value": "Le embargaron un caballo y el género de quincalla",
+   "date": "1792",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "vel",
+   "predicate": "tied_to",
+   "source": "rio",
+   "page": "ficha del catálogo",
+   "object": "P-597a7bd2197b",
+   "value": "Tenía un vale suyo de 500 reales",
+   "tie_kind": "credit",
+   "date": "1792",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "mrj",
+   "predicate": "tied_to",
+   "source": "rio",
+   "page": "ficha del catálogo",
+   "object": "P-597a7bd2197b",
+   "value": "Le había prestado o fiado dinero",
+   "tie_kind": "credit",
+   "date": "1792",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "agb",
+   "predicate": "tied_to",
+   "source": "rio",
+   "page": "ficha del catálogo",
+   "object": "P-597a7bd2197b",
+   "value": "Le había prestado o fiado dinero",
+   "tie_kind": "credit",
+   "date": "1792",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "vel",
+   "predicate": "takes_part_in",
+   "source": "sim",
+   "page": "imagen 1 (f. 2r)",
+   "object": "rio2",
+   "value": "accused",
+   "modality": "alleged",
+   "speaker": "complainant",
+   "speaker_id": "var",
+   "offences": [
+    {
+     "code": "wounding",
+     "words": "sacudiendole un golpe en el brazo siniestro"
+    },
+    {
+     "code": "disobedience",
+     "words": "cogió dicho Despacho con ademanes de romperlo"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "quote": "cogió dicho Despacho con ademanes de romperlo, sacudiendole un golpe en el brazo siniestro",
+   "date": "1796"
+  },
+  {
+   "subject": "var",
+   "predicate": "takes_part_in",
+   "source": "sim",
+   "page": "imagen 1 (f. 2r)",
+   "object": "rio2",
+   "value": "victim",
+   "modality": "alleged",
+   "speaker": "self",
+   "harms": [
+    {
+     "code": "blows"
+    }
+   ],
+   "date": "1796"
+  },
+  {
+   "subject": "var",
+   "predicate": "occupation",
+   "source": "sim",
+   "page": "imagen 1 (f. 2r)",
+   "value": "Escribano del número de Medina de Rioseco",
+   "term": "Escribano del numero de la Ciudad de Rioseco",
+   "date": "1796",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vel",
+   "predicate": "occupation",
+   "source": "sim",
+   "page": "imagen 1 (f. 2r)",
+   "value": "Quinquillero",
+   "term": "Quinquillero en la misma",
+   "date": "1796",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vel",
+   "predicate": "group",
+   "source": "sim",
+   "page": "imagen 1 (f. 2r)",
+   "value": "OCC.QUINCALLERO",
+   "term": "Quinquillero",
+   "stance": "affirms",
+   "date": "1796",
+   "speaker": "administration",
+   "quote": "Andres Velasco Lombillo, Quinquillero en la misma"
+  },
+  {
+   "subject": "agu",
+   "predicate": "occupation",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "value": "Quincallera",
+   "term": "quincallera",
+   "date": "1794",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "agu",
+   "predicate": "group",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "value": "OCC.QUINCALLERO",
+   "term": "quincallera",
+   "stance": "affirms",
+   "date": "1794",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "jde",
+   "predicate": "occupation",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "value": "Escribiente de su padre",
+   "term": "amanuense de su padre",
+   "date": "1794",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "lal",
+   "predicate": "occupation",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "value": "Jornalero",
+   "term": "jornalero",
+   "date": "1794",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fse",
+   "predicate": "occupation",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "value": "Labrador",
+   "term": "labrador",
+   "date": "1794",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "mro",
+   "predicate": "occupation",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "value": "Labrador",
+   "term": "también labrador",
+   "date": "1794",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "jde",
+   "predicate": "takes_part_in",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "object": "tri",
+   "value": "accused",
+   "date": "1794",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "theft",
+     "our_words": "12 cuartos de trigo"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "jde",
+   "predicate": "vecino_of",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "value": "Fuentes de Don Bermudo, hoy Fuentes de Nava (Palencia)",
+   "date": "1794",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "lal",
+   "predicate": "takes_part_in",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "object": "tri",
+   "value": "accused",
+   "date": "1794",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "theft",
+     "our_words": "12 cuartos de trigo"
+    },
+    {
+     "code": "escape",
+     "our_words": "lo acusaron de intentarlo"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "lal",
+   "predicate": "vecino_of",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "value": "Fuentes de Don Bermudo, hoy Fuentes de Nava (Palencia)",
+   "date": "1794",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fse",
+   "predicate": "takes_part_in",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "object": "tri",
+   "value": "accused",
+   "date": "1794",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "theft",
+     "our_words": "12 cuartos de trigo"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fse",
+   "predicate": "vecino_of",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "value": "Fuentes de Don Bermudo, hoy Fuentes de Nava (Palencia)",
+   "date": "1794",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "mro",
+   "predicate": "takes_part_in",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "object": "tri",
+   "value": "accused",
+   "date": "1794",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "theft",
+     "our_words": "12 cuartos de trigo"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "mro",
+   "predicate": "vecino_of",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "value": "Fuentes de Don Bermudo, hoy Fuentes de Nava (Palencia)",
+   "date": "1794",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "mib",
+   "predicate": "takes_part_in",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "object": "tri",
+   "value": "accused",
+   "date": "1794",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "harbouring",
+     "our_words": "esconder y ayudar en el robo"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "mib",
+   "predicate": "vecino_of",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "value": "Fuentes de Don Bermudo, hoy Fuentes de Nava (Palencia)",
+   "date": "1794",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "mfu",
+   "predicate": "takes_part_in",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "object": "tri",
+   "value": "accused",
+   "date": "1794",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "harbouring",
+     "our_words": "esconder y ayudar en el robo"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "mfu",
+   "predicate": "vecino_of",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "value": "Fuentes de Don Bermudo, hoy Fuentes de Nava (Palencia)",
+   "date": "1794",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "agu",
+   "predicate": "takes_part_in",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "object": "tri",
+   "value": "accused",
+   "date": "1794",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "harbouring",
+     "our_words": "esconder y ayudar en el robo"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "agu",
+   "predicate": "vecino_of",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "value": "Fuentes de Don Bermudo, hoy Fuentes de Nava (Palencia)",
+   "date": "1794",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "mib",
+   "predicate": "spouse_of",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "object": "agu",
+   "date": "1794",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fdi",
+   "predicate": "occupation",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "value": "Escribano del número",
+   "term": "escribano del número",
+   "date": "1794",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fdi",
+   "predicate": "father_of",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "object": "jde",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "apo",
+   "predicate": "takes_part_in",
+   "source": "fue",
+   "page": "ficha del catálogo",
+   "object": "tri",
+   "value": "victim",
+   "date": "1794-03-24",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "dispossession"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "lrr",
+   "predicate": "takes_part_in",
+   "source": "lar",
+   "page": "ficha del catálogo",
+   "object": "brr",
+   "value": "petitioner",
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "lrr",
+   "predicate": "occupation",
+   "source": "lar",
+   "page": "ficha del catálogo",
+   "value": "Quincallero",
+   "term": "quincallero",
+   "date": "1798",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "lrr",
+   "predicate": "group",
+   "source": "lar",
+   "page": "ficha del catálogo",
+   "value": "OCC.QUINCALLERO",
+   "term": "quincallero",
+   "stance": "affirms",
+   "date": "1798",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "lrr",
+   "predicate": "vecino_of",
+   "source": "lar",
+   "page": "ficha del catálogo",
+   "value": "Barcelona",
+   "date": "1798",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "lrr",
+   "predicate": "property",
+   "source": "lar",
+   "page": "ficha del catálogo",
+   "value": "Una barraca en el Born",
+   "date": "1798",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fga",
+   "predicate": "occupation",
+   "source": "pal",
+   "page": "ficha del catálogo",
+   "value": "Sargento retirado",
+   "term": "sargento retirado a dispersos en Palencia",
+   "date": "1818",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "mpi",
+   "predicate": "occupation",
+   "source": "pal",
+   "page": "ficha del catálogo",
+   "value": "Arriero",
+   "term": "arriero",
+   "date": "1818",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "mpi",
+   "predicate": "vecino_of",
+   "source": "pal",
+   "page": "ficha del catálogo",
+   "value": "Astudillo (Palencia)",
+   "date": "1818",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fga",
+   "predicate": "resides_in",
+   "source": "pal",
+   "page": "ficha del catálogo",
+   "value": "Palencia",
+   "date": "1818",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fga",
+   "predicate": "takes_part_in",
+   "source": "pal",
+   "page": "ficha del catálogo",
+   "object": "E-24a8abf9b2e1",
+   "value": "accused",
+   "date": "1818..1819",
+   "date_kind": "within",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "harbouring",
+     "our_words": "esconder 4.000 reales robados"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "ven",
+   "predicate": "part_of",
+   "object": "E-24a8abf9b2e1",
+   "source": "pal",
+   "page": "ficha del catálogo",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "mpi",
+   "predicate": "takes_part_in",
+   "source": "pal",
+   "page": "ficha del catálogo",
+   "object": "ven",
+   "value": "victim",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "dispossession"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "P-cec0b618d619",
+   "predicate": "takes_part_in",
+   "source": "pal",
+   "page": "ficha del catálogo",
+   "object": "ven",
+   "value": "accused",
+   "modality": "alleged",
+   "offences": [
+    {
+     "code": "robbery",
+     "our_words": "4.000 reales de Manuel Pinto"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fga",
+   "predicate": "relative_of",
+   "source": "pal",
+   "page": "ficha del catálogo",
+   "object": "P-cec0b618d619",
+   "value": "pariente",
+   "note": "La ficha dice “familiares del acusado”, sin decir qué parentesco.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "P-349a6e4d4351",
+   "predicate": "takes_part_in",
+   "source": "pal",
+   "page": "ficha del catálogo",
+   "object": "ven",
+   "value": "accused",
+   "modality": "alleged",
+   "offences": [
+    {
+     "code": "robbery",
+     "our_words": "4.000 reales de Manuel Pinto"
+    }
+   ],
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fga",
+   "predicate": "relative_of",
+   "source": "pal",
+   "page": "ficha del catálogo",
+   "object": "P-349a6e4d4351",
+   "value": "pariente",
+   "note": "La ficha dice “familiares del acusado”, sin decir qué parentesco.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "seg1",
+   "predicate": "takes_part_in",
+   "source": "mat",
+   "page": "imagen 4 (f. 563v)",
+   "object": "lic",
+   "value": "petitioner",
+   "speaker": "administration",
+   "outcomes": [
+    {
+     "code": "claim_won",
+     "date": "1829-09-26"
+    }
+   ]
+  },
+  {
+   "subject": "cay",
+   "predicate": "takes_part_in",
+   "source": "mat",
+   "page": "imagen 4 (f. 563v)",
+   "object": "lic",
+   "value": "beneficiary",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ant",
+   "predicate": "takes_part_in",
+   "source": "mat",
+   "page": "imagen 4 (f. 563v)",
+   "object": "lic",
+   "value": "beneficiary",
+   "speaker": "administration"
+  },
+  {
+   "subject": "seg1",
+   "predicate": "occupation",
+   "source": "mat",
+   "page": "imagen 23 (f. 573r)",
+   "value": "Quinquillero",
+   "term": "Quinquillero",
+   "date": "1829-08-14",
+   "speaker": "administration"
+  },
+  {
+   "subject": "seg1",
+   "predicate": "group",
+   "source": "mat",
+   "page": "imagen 23 (f. 573r)",
+   "value": "OCC.QUINCALLERO",
+   "term": "Quinquillero",
+   "stance": "affirms",
+   "date": "1829-08-14",
+   "speaker": "administration",
+   "quote": "Pablo Segalás Quinquillero Vicino dela misma es Sugeto de buena vida, fama y costumbres"
+  },
+  {
+   "subject": "seg1",
+   "predicate": "testimony",
+   "source": "mat",
+   "page": "imagen 23 (f. 573r)",
+   "value": "El ayuntamiento de Mataró certifica que es de buena vida, fama y costumbres, y que nunca ha tenido queja de su conducta",
+   "date": "1829-08-14",
+   "speaker": "administration",
+   "quote": "es Sugeto de buena vida, fama y costumbres"
+  },
+  {
+   "subject": "seg1",
+   "predicate": "occupation",
+   "source": "mat",
+   "page": "imagen 19 (f. 571r)",
+   "value": "Comerciante",
+   "term": "Comerciante",
+   "date": "1820-04-01",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "seg1",
+   "predicate": "occupation",
+   "source": "mat",
+   "page": "imagen 21 (f. 572r)",
+   "value": "Comerciante",
+   "term": "Comerciante",
+   "date": "1827-01-13",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "seg1",
+   "predicate": "resides_in",
+   "source": "mat",
+   "page": "imagen 5 (f. 564r)",
+   "value": "Puerto Rico",
+   "speaker": "self",
+   "modality": "alleged",
+   "note": "Dice que vivió allí algunos años, antes de 1829. La información de testigos lo confirma (imagen 9)."
+  },
+  {
+   "subject": "seg1",
+   "predicate": "vecino_of",
+   "source": "mat",
+   "page": "imagen 5 (f. 564r)",
+   "value": "Mataró",
+   "date": "1829",
+   "speaker": "self"
+  },
+  {
+   "subject": "seg1",
+   "predicate": "birth",
+   "source": "mat",
+   "page": "imagen 15 (f. 569r)",
+   "date": "1793-04-27",
+   "place": "Bellcaire (Lleida)",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "seg1",
+   "predicate": "baptism",
+   "source": "mat",
+   "page": "imagen 15 (f. 569r)",
+   "date": "1793-04-29",
+   "place": "Bellcaire (Lleida)",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pse",
+   "predicate": "father_of",
+   "source": "mat",
+   "page": "imagen 15 (f. 569r)",
+   "object": "seg1",
+   "tie_kind": "birth",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "aba",
+   "predicate": "mother_of",
+   "source": "mat",
+   "page": "imagen 15 (f. 569r)",
+   "object": "seg1",
+   "tie_kind": "birth",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pse",
+   "predicate": "spouse_of",
+   "source": "mat",
+   "page": "imagen 15 (f. 569r)",
+   "object": "aba",
+   "date": "1793",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pse",
+   "predicate": "occupation",
+   "source": "mat",
+   "page": "imagen 15 (f. 569r)",
+   "value": "Labradores",
+   "term": "Labradores",
+   "date": "1793",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pse",
+   "predicate": "vecino_of",
+   "source": "mat",
+   "page": "imagen 15 (f. 569r)",
+   "value": "Bellcaire (Lleida)",
+   "date": "1793",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "aba",
+   "predicate": "occupation",
+   "source": "mat",
+   "page": "imagen 15 (f. 569r)",
+   "value": "Labradores",
+   "term": "Labradores",
+   "date": "1793",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "aba",
+   "predicate": "vecino_of",
+   "source": "mat",
+   "page": "imagen 15 (f. 569r)",
+   "value": "Bellcaire (Lleida)",
+   "date": "1793",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jba",
+   "predicate": "godparent_of",
+   "source": "mat",
+   "page": "imagen 15 (f. 569r)",
+   "object": "seg1",
+   "date": "1793-04-29",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mps",
+   "predicate": "godparent_of",
+   "source": "mat",
+   "page": "imagen 15 (f. 569r)",
+   "object": "seg1",
+   "date": "1793-04-29",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jba",
+   "predicate": "native_of",
+   "source": "mat",
+   "page": "imagen 15 (f. 569r)",
+   "value": "Bellcaire (Lleida)",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mps",
+   "predicate": "native_of",
+   "source": "mat",
+   "page": "imagen 15 (f. 569r)",
+   "value": "Mollerussa (Lleida)",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jba",
+   "predicate": "relative_of",
+   "source": "mat",
+   "page": "imagen 15 (f. 569r)",
+   "object": "aba",
+   "value": "pariente",
+   "modality": "deduced",
+   "basis": "inferred",
+   "speaker": "researcher",
+   "probability": 65,
+   "arguments": [
+    "+ Tienen el mismo apellido, son del mismo pueblo pequeño y él es padrino del niño",
+    "- La partida no dice que sean parientes"
+   ]
+  },
+  {
+   "subject": "cay",
+   "predicate": "birth",
+   "source": "mat",
+   "page": "imagen 17 (f. 570r)",
+   "date": "1789-08-07",
+   "place": "Mataró",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cay",
+   "predicate": "baptism",
+   "source": "mat",
+   "page": "imagen 17 (f. 570r)",
+   "date": "1789-08-07",
+   "place": "Mataró",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "fma",
+   "predicate": "father_of",
+   "source": "mat",
+   "page": "imagen 17 (f. 570r)",
+   "object": "cay",
+   "tie_kind": "birth",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "sro",
+   "predicate": "mother_of",
+   "source": "mat",
+   "page": "imagen 17 (f. 570r)",
+   "object": "cay",
+   "tie_kind": "birth",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "fma",
+   "predicate": "spouse_of",
+   "source": "mat",
+   "page": "imagen 17 (f. 570r)",
+   "object": "sro",
+   "date": "1789",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "fma",
+   "predicate": "occupation",
+   "source": "mat",
+   "page": "imagen 17 (f. 570r)",
+   "value": "Comerciante",
+   "term": "Comerciante",
+   "date": "1789",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "fma",
+   "predicate": "native_of",
+   "source": "mat",
+   "page": "imagen 17 (f. 570r)",
+   "value": "Mataró",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "sro",
+   "predicate": "native_of",
+   "source": "mat",
+   "page": "imagen 17 (f. 570r)",
+   "value": "Mataró",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jro",
+   "predicate": "godparent_of",
+   "source": "mat",
+   "page": "imagen 17 (f. 570r)",
+   "object": "cay",
+   "date": "1789-08-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ctf",
+   "predicate": "godparent_of",
+   "source": "mat",
+   "page": "imagen 17 (f. 570r)",
+   "object": "cay",
+   "date": "1789-08-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "seg1",
+   "predicate": "spouse_of",
+   "source": "mat",
+   "page": "imagen 19 (f. 571r)",
+   "object": "cay",
+   "date": "1820-04-01",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "seg1",
+   "predicate": "marriage",
+   "source": "mat",
+   "page": "imagen 19 (f. 571r)",
+   "date": "1820-04-01",
+   "place": "Mataró",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cay",
+   "predicate": "marriage",
+   "source": "mat",
+   "page": "imagen 19 (f. 571r)",
+   "date": "1820-04-01",
+   "place": "Mataró",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ama",
+   "predicate": "tied_to",
+   "source": "mat",
+   "page": "imagen 19 (f. 571r)",
+   "object": "seg1",
+   "value": "Fue testigo de su boda",
+   "tie_kind": "other",
+   "date": "1820-04-01",
+   "note": "La partida no dice qué relación tenían. Después fue padrino de su hijo.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ama",
+   "predicate": "occupation",
+   "source": "mat",
+   "page": "imagen 21 (f. 572r)",
+   "value": "Cirujano",
+   "term": "Sirajano",
+   "date": "1827-01-13",
+   "modality": "deduced",
+   "basis": "inferred",
+   "speaker": "researcher",
+   "probability": 75,
+   "arguments": [
+    "+ Detrás de su nombre las dos partidas escriben “Sirajano”, que parece “cirujano” mal escrito",
+    "- Podría ser un segundo apellido"
+   ]
+  },
+  {
+   "subject": "fes",
+   "predicate": "tied_to",
+   "source": "mat",
+   "page": "imagen 19 (f. 571r)",
+   "object": "seg1",
+   "value": "Fue testigo de su boda",
+   "tie_kind": "other",
+   "date": "1820-04-01",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ant",
+   "predicate": "birth",
+   "source": "mat",
+   "page": "imagen 21 (f. 572r)",
+   "date": "1827-01-12",
+   "place": "Mataró",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ant",
+   "predicate": "baptism",
+   "source": "mat",
+   "page": "imagen 21 (f. 572r)",
+   "date": "1827-01-13",
+   "place": "Mataró",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "seg1",
+   "predicate": "father_of",
+   "source": "mat",
+   "page": "imagen 21 (f. 572r)",
+   "object": "ant",
+   "tie_kind": "birth",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cay",
+   "predicate": "mother_of",
+   "source": "mat",
+   "page": "imagen 21 (f. 572r)",
+   "object": "ant",
+   "tie_kind": "birth",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ama",
+   "predicate": "godparent_of",
+   "source": "mat",
+   "page": "imagen 21 (f. 572r)",
+   "object": "ant",
+   "date": "1827-01-13",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "sro",
+   "predicate": "godparent_of",
+   "source": "mat",
+   "page": "imagen 21 (f. 572r)",
+   "object": "ant",
+   "date": "1827-01-13",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "sro",
+   "predicate": "marital_status",
+   "source": "mat",
+   "page": "imagen 21 (f. 572r)",
+   "value": "Viuda",
+   "term": "Viuda",
+   "date": "1827-01-13",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "sro",
+   "predicate": "relative_of",
+   "source": "mat",
+   "page": "imagen 21 (f. 572r)",
+   "object": "ant",
+   "value": "abuela",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "isa",
+   "predicate": "tied_to",
+   "source": "mat",
+   "page": "imagen 9 (f. 566r)",
+   "object": "seg1",
+   "value": "Se escribía por amistad con él cuando vivía en Puerto Rico",
+   "tie_kind": "friendship",
+   "speaker": "witness",
+   "speaker_id": "isa",
+   "date": "1829-08-25",
+   "quote": "tubo correspondencia de amistad con el interesado Sagalás"
+  },
+  {
+   "subject": "jbo",
+   "predicate": "tied_to",
+   "source": "mat",
+   "page": "imagen 10 (f. 566v)",
+   "object": "seg1",
+   "value": "Había tenido con él asuntos de comercio",
+   "tie_kind": "work",
+   "speaker": "witness",
+   "speaker_id": "jbo",
+   "date": "1829-08-25",
+   "quote": "haber tenido asuntos de comercio con el mismo"
+  },
+  {
+   "subject": "isa",
+   "predicate": "age",
+   "source": "mat",
+   "page": "imagen 9 (f. 566r)",
+   "value": "25",
+   "date": "1829-08-25",
+   "speaker": "self"
+  },
+  {
+   "subject": "jbo",
+   "predicate": "age",
+   "source": "mat",
+   "page": "imagen 10 (f. 566v)",
+   "value": "30",
+   "date": "1829-08-25",
+   "speaker": "self"
+  },
+  {
+   "subject": "isa",
+   "predicate": "takes_part_in",
+   "source": "mat",
+   "page": "imagen 9 (f. 566r)",
+   "object": "lic",
+   "value": "witness",
+   "speaker": "clerk",
+   "date": "1829-08-25"
+  },
+  {
+   "subject": "isa",
+   "predicate": "occupation",
+   "source": "mat",
+   "page": "imagen 9 (f. 566r)",
+   "value": "Comerciante",
+   "term": "de este Comercio",
+   "date": "1829-08-25",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "jbo",
+   "predicate": "takes_part_in",
+   "source": "mat",
+   "page": "imagen 10 (f. 566v)",
+   "object": "lic",
+   "value": "witness",
+   "speaker": "clerk",
+   "date": "1829-08-25"
+  },
+  {
+   "subject": "jbo",
+   "predicate": "occupation",
+   "source": "mat",
+   "page": "imagen 10 (f. 566v)",
+   "value": "Comerciante",
+   "term": "de este Com.º",
+   "date": "1829-08-25",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "seg1",
+   "predicate": "signature",
+   "source": "mat",
+   "page": "imagen 6 (f. 564v)",
+   "value": "Firma él mismo: Pablo Segalás y Bataller",
+   "date": "1829-08-25",
+   "speaker": "not_recorded"
+  },
+  {
+   "subject": "jro",
+   "predicate": "was_in",
+   "source": "mat",
+   "page": "imagen 17 (f. 570r)",
+   "value": "Mataró",
+   "date": "1789-08-07",
+   "presence": "present",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ctf",
+   "predicate": "was_in",
+   "source": "mat",
+   "page": "imagen 17 (f. 570r)",
+   "value": "Mataró",
+   "date": "1789-08-07",
+   "presence": "present",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ama",
+   "predicate": "was_in",
+   "source": "mat",
+   "page": "imagen 19 (f. 571r)",
+   "value": "Mataró",
+   "date": "1820-04-01",
+   "presence": "present",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "fes",
+   "predicate": "was_in",
+   "source": "mat",
+   "page": "imagen 19 (f. 571r)",
+   "value": "Mataró",
+   "date": "1820-04-01",
+   "presence": "present",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "isa",
+   "predicate": "was_in",
+   "source": "mat",
+   "page": "imagen 9 (f. 566r)",
+   "value": "Barcelona",
+   "date": "1829-08-25",
+   "presence": "present",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "jbo",
+   "predicate": "was_in",
+   "source": "mat",
+   "page": "imagen 10 (f. 566v)",
+   "value": "Barcelona",
+   "date": "1829-08-25",
+   "presence": "present",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "jba",
+   "predicate": "was_in",
+   "source": "mat",
+   "page": "imagen 15 (f. 569r)",
+   "value": "Bellcaire (Lleida)",
+   "date": "1793-04-29",
+   "presence": "present",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mps",
+   "predicate": "was_in",
+   "source": "mat",
+   "page": "imagen 15 (f. 569r)",
+   "value": "Bellcaire (Lleida)",
+   "date": "1793-04-29",
+   "presence": "present",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jvi",
+   "predicate": "resides_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "value": "Madrid",
+   "date": "1781",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "cas",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "mat1",
+   "value": "accused",
+   "modality": "alleged",
+   "note": "La ficha acusa a todo el grupo de estos robos, sin decir quién estuvo en cada uno.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fve",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "mat1",
+   "value": "accused",
+   "modality": "alleged",
+   "note": "La ficha acusa a todo el grupo de estos robos, sin decir quién estuvo en cada uno.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "all",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "mat1",
+   "value": "accused",
+   "modality": "alleged",
+   "note": "La ficha acusa a todo el grupo de estos robos, sin decir quién estuvo en cada uno.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "jlo",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "mat1",
+   "value": "accused",
+   "modality": "alleged",
+   "note": "La ficha acusa a todo el grupo de estos robos, sin decir quién estuvo en cada uno.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "fol",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "mat1",
+   "value": "accused",
+   "modality": "alleged",
+   "note": "La ficha acusa a todo el grupo de estos robos, sin decir quién estuvo en cada uno.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "jel",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "mat1",
+   "value": "accused",
+   "modality": "alleged",
+   "note": "La ficha acusa a todo el grupo de estos robos, sin decir quién estuvo en cada uno.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "pca",
+   "predicate": "takes_part_in",
+   "source": "gor",
+   "page": "ficha del catálogo",
+   "object": "mat1",
+   "value": "accused",
+   "modality": "alleged",
+   "note": "La ficha acusa a todo el grupo de estos robos, sin decir quién estuvo en cada uno.",
+   "speaker": "cataloguer"
+  },
+  {
+   "subject": "seg1",
+   "predicate": "was_in",
+   "source": "mat",
+   "page": "imagen 4 (f. 563v)",
+   "value": "Puerto Rico",
+   "date": "1829",
+   "presence": "bound_for",
+   "speaker": "administration",
+   "note": "Les dieron permiso para ir. No sabemos si fueron."
+  },
+  {
+   "subject": "cay",
+   "predicate": "was_in",
+   "source": "mat",
+   "page": "imagen 4 (f. 563v)",
+   "value": "Puerto Rico",
+   "date": "1829",
+   "presence": "bound_for",
+   "speaker": "administration",
+   "note": "Les dieron permiso para ir. No sabemos si fueron."
+  },
+  {
+   "subject": "ant",
+   "predicate": "was_in",
+   "source": "mat",
+   "page": "imagen 4 (f. 563v)",
+   "value": "Puerto Rico",
+   "date": "1829",
+   "presence": "bound_for",
+   "speaker": "administration",
+   "note": "Les dieron permiso para ir. No sabemos si fueron."
+  }
+ ],
+ "corrections": [
+  {
+   "about": "E-668a7c6acb4e",
+   "what": "title_es",
+   "before": "Causa de Chancillería de Valladolid: causa en Astorga",
+   "after": "La justicia de Astorga procesa a un librero y quincallero, a su mujer y a su criado por parecerle sospechosos",
+   "cause": "omitted_context",
+   "reason": "Leída la ficha completa del catálogo de PARES. El pleito no tiene imágenes en línea. El título anterior no contaba lo que pasó. Quedan fuera las palabras Chancillería de Valladolid, que siguen en el lugar y en la descripción del suceso.",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "E-668a7c6acb4e",
+   "what": "description_es",
+   "before": "ARCHV, SALAS,CAJA 1725,2. Asuntos recogidos: causa en Astorga",
+   "after": "José de Haro Arriaga, librero y quincallero, había sido vecino de Estremoz, Vila Viçosa y Évora, en Portugal. Viajaba con su mujer, María Teresa Arsbet Reinarte, y su criado, Antonio Hilario de Medina. Los acusan en Astorga de ser sospechosos de mal vivir. En el pleito hay una lista de los libros que llevaban cuando los detuvieron. La ficha no dice cómo acabó. ARCHV, SALAS,CAJA 1725,2.",
+   "cause": "omitted_context",
+   "reason": "Leída la ficha completa del catálogo de PARES. El pleito no tiene imágenes en línea.",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "E-15bce01c693e",
+   "what": "title_es",
+   "before": "Causa de Chancillería de Valladolid: pleito civil",
+   "after": "Un comerciante de Medina de Rioseco reclama 500 reales al quincallero gallego José Pérez",
+   "cause": "omitted_context",
+   "reason": "Leída la ficha completa del catálogo de PARES. El pleito no tiene imágenes en línea. El título anterior no contaba lo que pasó. Quedan fuera las palabras Chancillería de Valladolid, que siguen en el lugar y en la descripción del suceso.",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "E-15bce01c693e",
+   "what": "description_es",
+   "before": "ARCHV, PL. CIVILES, LAPUERTA, CAJA 1670,3. Asuntos recogidos: pleito civil",
+   "after": "Andrés Velasco Lombillo quiere cobrar antes que otros un vale de 500 reales. A José Pérez le habían embargado un caballo y el género de quincalla, porque también debía dinero a Marcos Rojo, vecino de Hacinas, y a Antonio González Bermejo, vecino de Burgos. La ficha no dice quién cobró. ARCHV, PL. CIVILES, LAPUERTA, CAJA 1670,3.",
+   "cause": "omitted_context",
+   "reason": "Leída la ficha completa del catálogo de PARES. El pleito no tiene imágenes en línea.",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "E-24a8abf9b2e1",
+   "what": "title_es",
+   "before": "Causa de Chancillería de Valladolid: causa criminal",
+   "after": "Acusan a un sargento de esconder 4.000 reales que dos quincalleros, parientes suyos, robaron a un arriero",
+   "cause": "omitted_context",
+   "reason": "Leída la ficha completa del catálogo de PARES. El pleito no tiene imágenes en línea. El título anterior no contaba lo que pasó. Quedan fuera las palabras Chancillería de Valladolid, que siguen en el lugar y en la descripción del suceso.",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "E-24a8abf9b2e1",
+   "what": "description_es",
+   "before": "ARCHV, JUSTICIA CONTEMPORÁNEA,CAJA 3496,15. Asuntos recogidos: causa criminal",
+   "after": "Roban a Manuel Pinto, arriero de Astudillo, en la noche del 11 de noviembre de 1818, en la Venta de Trigueros, a cuatro leguas de Palencia. Dicen que fueron Juan García y su mujer María Salas, quincalleros y vecinos de Palencia. Esta causa es contra su pariente Francisco García, sargento retirado, por esconder el dinero. La lleva el juzgado de guerra de Valladolid. La ficha no dice cómo acabó. ARCHV, JUSTICIA CONTEMPORÁNEA,CAJA 3496,15.",
+   "cause": "omitted_context",
+   "reason": "Leída la ficha completa del catálogo de PARES. El pleito no tiene imágenes en línea.",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "F-356f1413ca1f",
+   "what": "url",
+   "before": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12651943",
+   "after": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12651943",
+   "cause": "entry",
+   "reason": "El enlace anterior lleva al visor de imágenes, que da error porque el documento no está digitalizado. Este abre la ficha.",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "F-8187691c94af",
+   "what": "url",
+   "before": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12965501",
+   "after": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12965501",
+   "cause": "entry",
+   "reason": "El enlace anterior lleva al visor de imágenes, que da error porque el documento no está digitalizado. Este abre la ficha.",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "F-de383fbcc419",
+   "what": "url",
+   "before": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12800510",
+   "after": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12800510",
+   "cause": "entry",
+   "reason": "El enlace anterior lleva al visor de imágenes, que da error porque el documento no está digitalizado. Este abre la ficha.",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "F-948fcb433a4c",
+   "what": "url",
+   "before": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/7301362",
+   "after": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7301362",
+   "cause": "entry",
+   "reason": "El enlace anterior lleva al visor de imágenes, que da error porque el documento no está digitalizado. Este abre la ficha.",
+   "corrected_on": "2026-12-25"
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Queja del escribano Antonio Varona Coloma contra Andrés Velasco Lombillo, y el informe del capitán general de Castilla la Vieja",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "place": "Medina de Rioseco (Valladolid)",
+   "seen_in": "AGS, SGU, LEG, 7321,1: la carta dice que va adjunta, pero en las imágenes solo está la carta"
+  }
+ ],
+ "readings": [
+  {
+   "source": "gor",
+   "images_read": "none: only the catalogue card, read whole",
+   "images_not_read": "all: the file has no images in PARES",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "ast",
+   "images_read": "none: only the catalogue card, read whole",
+   "images_not_read": "all: the file has no images in PARES",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "tre",
+   "images_read": "none: only the catalogue card, read whole",
+   "images_not_read": "all: the file has no images in PARES",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rio",
+   "images_read": "none: only the catalogue card, read whole",
+   "images_not_read": "all: the file has no images in PARES",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "fue",
+   "images_read": "none: only the catalogue card, read whole",
+   "images_not_read": "all: the file has no images in PARES",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "lar",
+   "images_read": "none: only the catalogue card, read whole",
+   "images_not_read": "all: the file has no images in PARES",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "pal",
+   "images_read": "none: only the catalogue card, read whole",
+   "images_not_read": "all: the file has no images in PARES",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "sim",
+   "images_read": "1-6, all (images 3, 4 and 6 are blank)",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "mat",
+   "images_read": "1-24, all",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}
