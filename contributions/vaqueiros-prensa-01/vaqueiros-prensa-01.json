@@ -1,0 +1,2491 @@
+{
+ "schema": 3,
+ "batch": "vaqueiros-prensa-01",
+ "study": "vaqueiros",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vaqueiros-prensa-01/report.md"
+ ],
+ "sources": {
+  "carta": {
+   "shelfmark": "Jovellanos, Carta novena a Antonio Ponz, sobre los vaqueros de alzada (Obras publicadas é inéditas, tomo 2, 1859)",
+   "type": "letter",
+   "date": "1859",
+   "url": "https://archive.org/details/bub_gb_KOFFAAAAcAAJ",
+   "method": "ocr",
+   "note": "La carta no lleva fecha. Es posterior al viaje de Ponz de 1782. La edición la toma de un manuscrito de la Real Academia de la Historia."
+  },
+  "pleito": {
+   "shelfmark": "Pleito de los vaqueros con el concejo de Valdés, 1524-1530 (copia en las obras de Jovellanos)",
+   "type": "case_file",
+   "date": "1524-12-01..1530",
+   "url": "https://archive.org/details/bub_gb_KOFFAAAAcAAJ",
+   "method": "study",
+   "note": "Copia impresa al final de la carta novena, pp. 307-308, leída entera en la imagen. No dice en qué archivo estaban los papeles."
+  },
+  "real70": {
+   "shelfmark": "L. García del Real, Bocetos sociales. Los vaqueros de Asturias (Revista de España, tomo 14, marzo de 1870)",
+   "type": "article",
+   "date": "1870-03",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=3aed395a-6eb7-437b-a873-f8657ca88685&page=555",
+   "method": "ocr"
+  },
+  "arias71": {
+   "shelfmark": "J. Arias de Miranda, Los vaqueros de alzada en Asturias (Revista de España, tomo 23, noviembre de 1871)",
+   "type": "article",
+   "date": "1871-11",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=4d85538a-4815-49ec-9be0-d9df7508ed83&page=90",
+   "method": "ocr"
+  },
+  "pidal77": {
+   "shelfmark": "A. Pidal y Mon, El Campo en Astúrias (El Campo, 1 de julio de 1877)",
+   "type": "press",
+   "date": "1877-07-01",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=ba0639cc-d03c-4383-b93b-9bb14a12d302&page=6",
+   "method": "ocr"
+  },
+  "universo08": {
+   "shelfmark": "El Universo, 2 de septiembre de 1908, el santuario del Acebo",
+   "type": "press",
+   "date": "1908-09-02",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=234933ba-3dff-4dde-8e00-a6f491aad52e&page=2",
+   "method": "ocr"
+  },
+  "acevedo09": {
+   "shelfmark": "B. Acevedo, ¡Redimidos! (Asturias, Madrid, octubre de 1909)",
+   "type": "press",
+   "date": "1909-10",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=ab992ab4-312a-4ce1-9ab2-92526572d635&page=8",
+   "method": "ocr"
+  },
+  "muniz1": {
+   "shelfmark": "B. Muñiz, Los vaqueiros de alzada, I (Revista de escuelas normales, mayo de 1925)",
+   "type": "article",
+   "date": "1925-05",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=5551c199-9901-4644-8ee7-895476fc7a0c&page=5",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "muniz2": {
+   "shelfmark": "B. Muñiz, Los vaqueiros de alzada, II (Revista de escuelas normales, junio de 1925)",
+   "type": "article",
+   "date": "1925-06",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=6ee1cfff-04b0-47aa-a277-40a33725278f&page=2",
+   "method": "ocr",
+   "reuse": "unknown"
+  },
+  "bello26": {
+   "shelfmark": "L. Bello, Visita de escuelas. El concejo de Valdés (El Sol, 8 de mayo de 1926)",
+   "type": "press",
+   "date": "1926-05-08",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=4e6a454f-29ea-4b67-97c4-bb0205c6699b&page=1",
+   "method": "image",
+   "reuse": "unknown"
+  }
+ },
+ "persons": {
+  "rio": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero que hacia 1524 pidió en su nombre y en el de otros que el concejo de Valdés no les cobrara como a vecinos.",
+   "name": "Martín del Río",
+   "spellings": [
+    "Martin del Rio"
+   ]
+  },
+  "ondura": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero que pleiteó con el concejo de Valdés entre 1524 y 1530, con sus hijos Pedro y Juan. La sentencia de 1527 lo llama Juan de Audiana.",
+   "name": "Juan Ondura",
+   "spellings": [
+    "Juan de Audiana"
+   ],
+   "reason": "La sentencia de 1527 nombra a «Juan de Audiana (sic) é sus consortes», y el primero de la petición es Juan Ondura."
+  },
+  "opedro": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hijo de Juan Ondura. Vaquero que pleiteó con el concejo de Valdés hacia 1524.",
+   "name": "Pedro"
+  },
+  "ojuan": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hijo de Juan Ondura. Vaquero que pleiteó con el concejo de Valdés hacia 1524.",
+   "name": "Juan"
+  },
+  "bermejo": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero que pleiteó con el concejo de Valdés hacia 1524. La copia solo da su apodo.",
+   "name": "El Bermejo"
+  },
+  "nio": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero que pleiteó con el concejo de Valdés hacia 1524.",
+   "name": "Alonso del Nio"
+  },
+  "elgano": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero que pleiteó con el concejo de Valdés hacia 1524, con su hermano Alonso Pérez.",
+   "name": "Pedro Elgano"
+  },
+  "aperez": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero que pleiteó con el concejo de Valdés hacia 1524, con su hermano Pedro Elgano.",
+   "name": "Alonso Pérez"
+  },
+  "basurto": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Licenciado y teniente de corregidor. En 1527 declaró que los vaqueros no eran vecinos de Valdés y no tenían que pagar como tales.",
+   "name": "Luis de Basurto"
+  },
+  "nuevo": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Apeló, con Fernando García Carreño, la sentencia de 1527 entre los vaqueros y el concejo de Valdés. La copia no dice por qué parte.",
+   "name": "Juan Nuevo"
+  },
+  "carreno": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Apeló, con Juan Nuevo, la sentencia de 1527 entre los vaqueros y el concejo de Valdés. La copia no dice por qué parte.",
+   "name": "Fernando García Carreño"
+  },
+  "jove": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Autor de una carta a Antonio Ponz sobre los vaqueros de alzada. Defendió que no tenían otro origen que el resto de los asturianos y criticó que los apartaran en la iglesia.",
+   "name": "Jovellanos"
+  },
+  "ponz": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Viajero a quien Jovellanos escribió sus cartas sobre Asturias. Una de ellas trata de los vaqueros de alzada.",
+   "name": "Antonio Ponz",
+   "spellings": [
+    "Antonio Ponce"
+   ]
+  },
+  "armesto": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Párroco de La Espina. En 1774 enterró a un vaqueiro en sepultura de noble e hizo que un vaqueiro llevara el estandarte en las fiestas durante dieciocho años.",
+   "name": "Manuel Rodríguez Armesto"
+  },
+  "riesgo": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Llevó el estandarte de la parroquia de La Espina en las fiestas religiosas dieciocho años seguidos, por decisión del párroco. Muñiz lo cuenta entre los gestos en favor de los vaqueiros.",
+   "name": "Domingo Riesgo"
+  },
+  "muerto74": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaqueiro enterrado en 1774 en La Espina en una sepultura de noble, que le señaló el párroco. El autor no da su nombre.",
+   "descriptor": "Vaqueiro enterrado en La Espina en 1774"
+  },
+  "menendez": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de Brañalonga. En 1844 una petición suya sobre el sitio de los vaqueiros en la iglesia llevó al gobierno de Asturias a prohibir que los separaran. No está claro qué pedía.",
+   "name": "Manuel Menéndez"
+  },
+  "cermeno": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Jefe político de Asturias. En 1844 mandó quitar de todas las iglesias cualquier señal que separara a los vaqueiros.",
+   "name": "Juan Ruiz y Cermeño",
+   "spellings": [
+    "Juan Ruíz y Cermeño"
+   ]
+  },
+  "arranca": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero que arrancó de una iglesia de Asturias el letrero que señalaba el sitio de los suyos. El autor no dice su nombre ni el año.",
+   "descriptor": "Vaquero que arrancó el letrero de la iglesia"
+  },
+  "novio": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero que huyó con una joven de un pueblo. Los detuvieron, la gente del pueblo lo atacó y quedó sin poder trabajar, viviendo de limosna. El autor no dice su nombre.",
+   "descriptor": "Vaquero atacado por huir con una joven del pueblo"
+  },
+  "novia": {
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Joven de un pueblo de Asturias que huyó con un vaquero. El cura no quiso casarlos, su familia la abandonó y los vaqueros quisieron vengarse en ella. El autor no dice su nombre.",
+   "descriptor": "Joven que huyó con un vaquero"
+  },
+  "rica": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Joven vaquera rica que quiso a un pastor pobre. Su padre ofreció pagar para librarlo del ejército, y él la despreció delante de todos. El autor no dice su nombre.",
+   "descriptor": "Vaquera que quiso librar a un pastor del ejército"
+  },
+  "pastor": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Pastor pobre, que no era vaquero. Rechazó el dinero que una vaquera ofrecía para librarlo del ejército. El autor no dice su nombre.",
+   "descriptor": "Pastor que rechazó a una vaquera"
+  },
+  "acevedo": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Autor de estudios sobre los vaqueiros de alzada. En 1909 celebró que por primera vez los invitaran a una fiesta de la capital de Asturias.",
+   "name": "Bernardo Acevedo"
+  },
+  "trelles": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Ayudó a llevar a los vaqueiros de alzada a la fiesta de Oviedo de septiembre de 1909. Bernardo Acevedo se lo agradece.",
+   "name": "Vicente Trelles"
+  },
+  "erico": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Ayudó a llevar a los vaqueiros de alzada a la fiesta de Oviedo de septiembre de 1909. Bernardo Acevedo se lo agradece.",
+   "name": "Eladio Rico"
+  },
+  "mrico": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Ayudó a llevar a los vaqueiros de alzada a la fiesta de Oviedo de septiembre de 1909. Bernardo Acevedo se lo agradece.",
+   "name": "Marcelino Rico"
+  },
+  "barza": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Juez municipal que ayudó a llevar a los vaqueiros de alzada a la fiesta de Oviedo de septiembre de 1909.",
+   "name": "Barzanallada",
+   "names": [
+    {
+     "wording": "Barzanallada",
+     "type": "main",
+     "source": "acevedo09"
+    }
+   ]
+  },
+  "sabugo": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Alcalde que ayudó a llevar a los vaqueiros de alzada a la fiesta de Oviedo de septiembre de 1909.",
+   "name": "R. Sabugo"
+  }
+ },
+ "collectives": {
+  "vaq24": {
+   "description_es": "Vaqueros que pleitearon con el concejo de Valdés entre 1524 y 1530",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Valdés (Asturias)",
+   "level": "main",
+   "source": "pleito",
+   "page": "pp. 307-308"
+  },
+  "concejo": {
+   "description_es": "Concejo de Valdés, con sus jueces",
+   "type": "town_council",
+   "sex": "mixed",
+   "place": "Valdés (Asturias)",
+   "level": "connected",
+   "source": "pleito",
+   "page": "pp. 307-308"
+  },
+  "costa": {
+   "description_es": "Vaqueiros de alzada de las brañas de la costa occidental de Asturias, según Jovellanos",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Principado de Asturias",
+   "level": "main",
+   "source": "carta",
+   "page": "pp. 302-307"
+  },
+  "gayo": {
+   "description_es": "Familia de los Gayos, de las brañas de la costa de Asturias",
+   "type": "family",
+   "sex": "mixed",
+   "place": "Principado de Asturias",
+   "level": "main",
+   "source": "carta",
+   "page": "p. 307"
+  },
+  "inter": {
+   "description_es": "Vaqueiros de La Focella, Saliencia, Torrestío y Cogollo, según Jovellanos",
+   "type": "community",
+   "sex": "mixed",
+   "place": "La Focella (Teverga, Asturias)",
+   "level": "main",
+   "source": "carta",
+   "page": "p. 307"
+  },
+  "novell": {
+   "description_es": "Vaqueiros de la parroquia de Novellana, en Cudillero",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Novellana (Cudillero, Asturias)",
+   "level": "main",
+   "source": "muniz2",
+   "page": "p. 202"
+  },
+  "todos": {
+   "description_es": "Vaqueiros de alzada de Asturias",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Principado de Asturias",
+   "level": "main",
+   "source": "muniz2",
+   "page": "pp. 202-204"
+  },
+  "v70": {
+   "description_es": "Vaqueros de Asturias, según García del Real y Arias de Miranda",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Principado de Asturias",
+   "level": "main",
+   "source": "real70",
+   "page": "pp. 559-570"
+  },
+  "v77": {
+   "description_es": "Vaqueros de Asturias, según Alejandro Pidal en 1877",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Principado de Asturias",
+   "level": "main",
+   "source": "pidal77",
+   "page": "p. 198"
+  },
+  "leir": {
+   "description_es": "Niños vaqueiros de Leiriella, Caborno, Candanosa y otros pueblos de Valdés",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Leiriella (Valdés, Asturias)",
+   "level": "main",
+   "source": "bello26",
+   "page": "p. 1"
+  }
+ },
+ "events": {
+  "sent27": {
+   "title_es": "Declaran que los vaqueros no son vecinos de Valdés ni tienen que pagar como tales",
+   "type": "LAWSUIT",
+   "date": "1527-02-18",
+   "place": "Valdés (Asturias)",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "pleito",
+   "page": "pp. 307-308",
+   "description_es": "Luis de Basurto manda que no los molesten ni los prendan y que les devuelvan las prendas. A cambio, no pueden usar los pastos del concejo. Si los quieren usar, tienen que pagar como los demás. Cada parte paga sus costas. La copia no dice en qué ciudad se dio.",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "eases",
+     "mechanism": "exempt",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    },
+    {
+     "domain": "institutional_access",
+     "direction": "maintains",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO",
+     "grounds": [
+      "residence"
+     ]
+    }
+   ]
+  },
+  "sent30": {
+   "title_es": "En la apelación mandan a los vaqueros pagar a Valdés cuando usen los pastos comunes",
+   "type": "LAWSUIT",
+   "date": "1530",
+   "place": "Valdés (Asturias)",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "pleito",
+   "page": "p. 308",
+   "description_es": "Otro teniente de corregidor confirma la sentencia de 1527. Como los vaqueros habían llevado el ganado a tierras del concejo fuera de sus brañas arrendadas, deben pagar por el tiempo pasado. En adelante solo pagarán si salen de ellas, menos al entrar y al salir del arriendo. Se apeló otra vez, y el pleito quedó parado en la Audiencia. No sabemos cuándo.",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "mixed",
+     "mechanism": "tax",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO",
+     "grounds": [
+      "residence"
+     ]
+    }
+   ]
+  },
+  "mudanza": {
+   "title_es": "Las familias vaqueiras se mudan cada año a los puertos con todo lo que tienen",
+   "type": "EVERYDAY",
+   "date": "1782..",
+   "place": "Principado de Asturias",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "carta",
+   "page": "pp. 302-303",
+   "description_es": "Salen en primavera y vuelven en otoño. Llevan el ganado, los cerdos, las gallinas, los perros y los gatos. Entre los cuernos de los bueyes van los muebles y hasta los niños pequeños. En los puertos viven de leche y no tienen casas. Las familias con mejores tierras no se mueven o mandan solo a algunos. Lo cuenta Jovellanos.",
+   "speaker": "scholar",
+   "speaker_id": "jove",
+   "note": "La carta no lleva fecha; es posterior al viaje de Ponz de 1782.",
+   "date_kind": "unknown"
+  },
+  "baranda": {
+   "title_es": "En algunas iglesias una baranda separa a los vaqueiros de los demás, también después de muertos",
+   "type": "EVERYDAY",
+   "date": "1782..",
+   "place": "Principado de Asturias",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "carta",
+   "page": "p. 305",
+   "description_es": "Los de las aldeas se ponen junto al altar y los de las brañas, detrás de la madera. A los vaqueiros los entierran en el mismo sitio que ocupaban vivos. Jovellanos lo llama un abuso y no dice en qué parroquias pasaba.",
+   "speaker": "scholar",
+   "speaker_id": "jove",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "separate",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "note": "La carta no lleva fecha; es posterior al viaje de Ponz de 1782.",
+   "date_kind": "unknown"
+  },
+  "nov92": {
+   "title_es": "En Novellana quieren dar la comunión a los vaqueiros solo en la puerta de la iglesia",
+   "type": "LAWSUIT",
+   "date": "1792-07-26",
+   "place": "Novellana (Cudillero, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "muniz2",
+   "page": "p. 202",
+   "description_es": "Hay pleitos en la parroquia recién creada. Los nobles tienen el mejor sitio, los demás vecinos quieren estar por delante de los vaqueiros, y estos luchan por no ser menos que ellos. Tampoco los dejan entrar a los oficios. Lo anotó Jovellanos en su diario. No sabemos cómo acabaron los pleitos.",
+   "speaker": "witness",
+   "speaker_id": "jove",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "separate",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "note": "Es el día de la anotación en el diario. Los pleitos ya estaban en marcha."
+  },
+  "espina74": {
+   "title_es": "El párroco de La Espina entierra a un vaqueiro en sepultura de noble",
+   "type": "EVERYDAY",
+   "date": "1774",
+   "place": "La Espina (Salas, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "muniz2",
+   "page": "p. 203",
+   "description_es": "Manuel Rodríguez Armesto hizo además que Domingo Riesgo llevara el estandarte en las fiestas dieciocho años seguidos. Los rezos por los difuntos empezaban por las tumbas de los de las brañas. Lo cuenta Benigno Muñiz en 1925, sin decir de dónde lo toma.",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "exp44": {
+   "title_es": "Un vecino de Brañalonga pide que se decida el sitio de los vaqueiros en la iglesia",
+   "type": "OWN_ACTION",
+   "date": "..1844-06-07",
+   "place": "Brañalonga (Tineo, Asturias)",
+   "place_role": "lived_there",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "muniz2",
+   "page": "p. 204",
+   "description_es": "Según Benigno Muñiz, Manuel Menéndez pidió que se colocaran en un sitio distinto del de los demás. La frase es confusa y quizá quiera decir que se quejaba de eso. El gobierno de la provincia contestó prohibiendo toda separación.",
+   "note": "La frase se puede entender de dos maneras. Hay que ver el expediente.",
+   "date_kind": "unknown"
+  },
+  "circ44": {
+   "title_es": "Mandan quitar de todas las iglesias de Asturias las señales que separan a los vaqueiros",
+   "type": "RULE",
+   "date": "1844-06-07",
+   "place": "Oviedo (Asturias)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "muniz2",
+   "page": "p. 204",
+   "description_es": "Es la circular 117, publicada en el Boletín Oficial de la provincia y firmada por el jefe político, que era el gobernador de entonces. Benigno Muñiz dice que es la primera orden general en favor de los vaqueiros y que no se cumplió como mandaba.",
+   "places_affected": [
+    {
+     "place": "Principado de Asturias"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "eases",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "letrero": {
+   "title_es": "Un vaquero arranca el letrero que apartaba a los suyos en la iglesia, y hay pleito",
+   "type": "OWN_ACTION",
+   "date": "..1870-03",
+   "place": "Principado de Asturias",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "real70",
+   "page": "p. 563",
+   "description_es": "La parroquia y la braña pleitean. Cuando los vaqueros iban ganando, se decidió suspender el pleito, y en 1870 seguía así. Lo cuenta Luciano García del Real, que calla el año y el pueblo.",
+   "note": "El autor calla a propósito nombres, lugar y fecha. La revista es de marzo de 1870 según la biblioteca, y de junio según quien le contesta.",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "mixed",
+     "mechanism": "separate",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "date_kind": "unknown"
+  },
+  "fuga": {
+   "title_es": "Un vaquero y una joven del pueblo huyen juntos, los detienen y el pueblo ataca al vaquero",
+   "type": "VIOLENCE",
+   "date": "..1870-03",
+   "place": "Principado de Asturias",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "real70",
+   "page": "pp. 566-568",
+   "description_es": "Un sargento de la Guardia Civil los atrapa y lleva al vaquero a pie y atado. La gente del pueblo lo ataca y lo deja incapaz de trabajar. El cura se niega a casarlos, y la familia de ella la abandona. Nadie protestó, dice el autor, que cuenta el caso como verdadero.",
+   "note": "El autor calla a propósito nombres, lugar y fecha. La revista es de marzo de 1870 según la biblioteca, y de junio según quien le contesta.",
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "attack",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    },
+    {
+     "domain": "family",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "date_kind": "unknown",
+   "speaker": "scholar"
+  },
+  "quinta": {
+   "title_es": "Todo el pueblo se burla de una vaquera que quiere librar del ejército al hombre que ama",
+   "type": "EVERYDAY",
+   "date": "..1870-03",
+   "place": "Principado de Asturias",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "real70",
+   "page": "pp. 568-570",
+   "description_es": "Él era pastor y sus amos amenazaban con echarlo si le hacía caso. Cuando le tocó ser soldado, el padre de ella fue al ayuntamiento a pagar la fianza con los ahorros de muchos años. El pueblo se rio y él la insultó. El padre retiró el dinero.",
+   "note": "El autor calla a propósito nombres, lugar y fecha. La revista es de marzo de 1870 según la biblioteca, y de junio según quien le contesta.",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "insult",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "date_kind": "unknown",
+   "speaker": "scholar"
+  },
+  "madrid71": {
+   "title_es": "Los jóvenes vaqueros de la costa de Valdés se van a trabajar a Madrid",
+   "type": "EVERYDAY",
+   "date": "1871-11",
+   "place": "Valdés (Asturias)",
+   "place_role": "lived_there",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "arias71",
+   "page": "p. 93",
+   "description_es": "Trabajan en mataderos, carnicerías y tabernas. Ahorran, vuelven y siguen viviendo como antes. Buscan esposa entre las vaqueras. Arias de Miranda dice que es cosa reciente.",
+   "places_affected": [
+    {
+     "place": "Madrid"
+    }
+   ]
+  },
+  "cotos": {
+   "title_es": "Algunos pueblos de vaqueros tienen su propio juez hasta 1827",
+   "type": "JURISDICTION",
+   "date": "..1827",
+   "place": "Principado de Asturias",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "arias71",
+   "page": "pp. 98-99",
+   "description_es": "Pasaba en el Puerto de Somiedo, Leitariegos y Sangoñedo, entre otros. Quien llegaba con una orden de fuera tenía que enseñársela antes al juez vaquero. Lo cuenta Arias de Miranda para defender que no estaban oprimidos.",
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "date_kind": "unknown"
+  },
+  "piedra77": {
+   "title_es": "En algunos mercados dejan el dinero sobre una piedra para no tocar al vaquero",
+   "type": "EVERYDAY",
+   "date": "1877-07-01",
+   "place": "Principado de Asturias",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "pidal77",
+   "page": "p. 198",
+   "description_es": "También dice que hay iglesias con una viga que separa a labradores y vaqueros. Lo escribe Alejandro Pidal en una revista de Madrid y lo compara con el trato a los leprosos. No dice dónde lo vio, y en parte sigue a otros autores.",
+   "speaker": "press",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "separate",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "acebo08": {
+   "title_es": "Los vaqueiros van en peregrinación a la Virgen del Acebo",
+   "type": "EVERYDAY",
+   "date": "1908-09-02",
+   "place": "Cangas del Narcea (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "universo08",
+   "page": "p. 2",
+   "description_es": "Dan buena parte de las limosnas. El periódico dice que allí nunca los separaron de los demás, mientras que en alguna parroquia unas líneas gruesas en la pared marcaban antes su sitio.",
+   "note": "Es el día del periódico.",
+   "speaker": "press"
+  },
+  "fest09": {
+   "title_es": "Vaqueiros de alzada bailan por primera vez en una fiesta de la capital de Asturias",
+   "type": "EVERYDAY",
+   "date": "1909-09-26",
+   "place": "Oviedo (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "muniz2",
+   "page": "p. 204",
+   "description_es": "La fiesta fue en la plaza de toros de Oviedo, en favor de los heridos de la guerra de Marruecos. Los vaqueiros tuvieron un sitio preferente. Bernardo Acevedo lo celebró como el final de un largo desprecio. Ayudaron a traerlos varios vecinos y el ayuntamiento de Luarca.",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "cuerno": {
+   "title_es": "En la taberna sirven el vino al vaqueiro en un vaso de cuerno y a los demás en cristal",
+   "type": "EVERYDAY",
+   "date": "..1925-06",
+   "place": "Principado de Asturias",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "muniz2",
+   "page": "p. 203",
+   "description_es": "En el mercado, si una vaqueira pedía una peseta por la manteca, le decían que se notaba que no eran cristianos. Les cantaban coplas insultantes cuando se iban a los puertos. Lo cuenta Benigno Muñiz en 1925, sin dar fechas.",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "insult",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO",
+     "grounds": [
+      "religion"
+     ]
+    }
+   ],
+   "date_kind": "unknown"
+  },
+  "mayo": {
+   "title_es": "Cada mayo los alguaciles mandan a los vaqueiros dejar sus casas en un día fijo",
+   "type": "MEASURE",
+   "date": "..1925-06",
+   "place": "Principado de Asturias",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "muniz2",
+   "page": "p. 203",
+   "description_es": "Debían marcharse a los puertos y dejar las cabañas sin puertas. Muñiz lo cuenta en 1925 como cosa pasada, sin decir en qué años ni quién lo ordenaba.",
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "date_kind": "unknown"
+  },
+  "valla": {
+   "title_es": "Vigas, arcos y rayas marcan el sitio de los vaqueiros en las iglesias de Asturias",
+   "type": "EVERYDAY",
+   "date": "..1925-06",
+   "place": "Principado de Asturias",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "muniz2",
+   "page": "p. 203",
+   "description_es": "Había una viga en Naraval y en Polavieja y un arco en Anleo. En Novellana no los dejaban entrar. No podían subir a la tribuna ni llevar la cruz o el estandarte. Los enterraban en andas, con una cruz de madera y en las últimas tumbas. Los párrocos anotaban que eran vaqueiros. Las mujeres lucharon por pasar la raya y lo consiguieron pocos años antes de 1925.",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "separate",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    },
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "register",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "date_kind": "unknown"
+  },
+  "tallas": {
+   "title_es": "Miden a los mozos vaqueiros llamados al ejército y los comparan como raza",
+   "type": "MEASURE",
+   "date": "1910..1915",
+   "place": "Principado de Asturias",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "muniz1",
+   "page": "pp. 165-168",
+   "description_es": "La comisión que medía a los reclutas da una altura media de 1,657 metros en 320 personas. A 112 les midieron también la cabeza. Varios científicos subieron a las brañas a medir gente. Las medidas no explican nada sobre su origen.",
+   "date_kind": "within"
+  },
+  "escuela26": {
+   "title_es": "Niños vaqueiros de nueve pueblos van a la escuela de Leiriella con los demás",
+   "type": "EVERYDAY",
+   "date": "1926-05-08",
+   "place": "Leiriella (Valdés, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "bello26",
+   "page": "p. 1",
+   "description_es": "Un vecino construyó los edificios y los regaló al ayuntamiento de Valdés. Es una escuela para niños y niñas. Lo cuenta el periodista Luis Bello, que no llegó a visitarla y no da el nombre del vecino.",
+   "speaker": "press",
+   "note": "Es el día del periódico.",
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "E-1af327ddfede",
+   "predicate": "occurred_on",
+   "source": "pleito",
+   "page": "p. 307",
+   "date": "1524-12-01",
+   "quote": "En primero de diciembre de 1524 se mandó dar mandamiento",
+   "note": "Es el día en que se dio la orden sobre la petición. La petición misma no lleva fecha."
+  },
+  {
+   "subject": "E-1af327ddfede",
+   "predicate": "at_stake",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "Que los borren de los repartos y padrones, que no los prendan y que les devuelvan las prendas",
+   "speaker": "self",
+   "speaker_id": "rio",
+   "quote": "que nos quiten y testen de los dichos repartimientos y padrones que hicieron"
+  },
+  {
+   "subject": "rio",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "E-1af327ddfede",
+   "value": "claimant"
+  },
+  {
+   "subject": "ondura",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "E-1af327ddfede",
+   "value": "claimant"
+  },
+  {
+   "subject": "opedro",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "E-1af327ddfede",
+   "value": "claimant"
+  },
+  {
+   "subject": "ojuan",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "E-1af327ddfede",
+   "value": "claimant"
+  },
+  {
+   "subject": "bermejo",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "E-1af327ddfede",
+   "value": "claimant"
+  },
+  {
+   "subject": "nio",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "E-1af327ddfede",
+   "value": "claimant"
+  },
+  {
+   "subject": "elgano",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "E-1af327ddfede",
+   "value": "claimant"
+  },
+  {
+   "subject": "aperez",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "E-1af327ddfede",
+   "value": "claimant"
+  },
+  {
+   "subject": "vaq24",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "E-1af327ddfede",
+   "value": "claimant"
+  },
+  {
+   "subject": "concejo",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "E-1af327ddfede",
+   "value": "defendant"
+  },
+  {
+   "subject": "rio",
+   "predicate": "testimony",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "E-1af327ddfede",
+   "date": "..1524-12-01",
+   "value": "Dice que los tratan como a forasteros de paso: los ultrajan, los prenden y no los dejan gozar de lo que gozan los vecinos",
+   "speaker": "self",
+   "quote": "ansí como extrangeros viandantes nos ultrajan é prenden, no dejándonos gozar de las libertades e cosas que los vecinos gozan"
+  },
+  {
+   "subject": "vaq24",
+   "predicate": "testimony",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "E-1af327ddfede",
+   "date": "..1524-12-01",
+   "value": "Llevan sus ganados a brañas de particulares, que pagan con su dinero, y nunca les habían cobrado como a vecinos",
+   "speaker": "self",
+   "speaker_id": "rio",
+   "quote": "con nuestros ganados pazimos en los términos del concejo de Valdés en brañas y hervages de algunos particulares que pagamos por nuestros dineros"
+  },
+  {
+   "subject": "rio",
+   "predicate": "group",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "..1524-12-01",
+   "speaker": "self"
+  },
+  {
+   "subject": "ondura",
+   "predicate": "group",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "..1524-12-01",
+   "speaker": "litigant",
+   "speaker_id": "rio"
+  },
+  {
+   "subject": "opedro",
+   "predicate": "group",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "..1524-12-01",
+   "speaker": "litigant",
+   "speaker_id": "rio"
+  },
+  {
+   "subject": "ojuan",
+   "predicate": "group",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "..1524-12-01",
+   "speaker": "litigant",
+   "speaker_id": "rio"
+  },
+  {
+   "subject": "bermejo",
+   "predicate": "group",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "..1524-12-01",
+   "speaker": "litigant",
+   "speaker_id": "rio"
+  },
+  {
+   "subject": "nio",
+   "predicate": "group",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "..1524-12-01",
+   "speaker": "litigant",
+   "speaker_id": "rio"
+  },
+  {
+   "subject": "elgano",
+   "predicate": "group",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "..1524-12-01",
+   "speaker": "litigant",
+   "speaker_id": "rio"
+  },
+  {
+   "subject": "aperez",
+   "predicate": "group",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "..1524-12-01",
+   "speaker": "litigant",
+   "speaker_id": "rio"
+  },
+  {
+   "subject": "vaq24",
+   "predicate": "group",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "..1524-12-01",
+   "speaker": "self",
+   "speaker_id": "rio"
+  },
+  {
+   "subject": "rio",
+   "predicate": "was_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "Valdés (Asturias)",
+   "presence": "present",
+   "date": "..1524-12-01",
+   "speaker": "self",
+   "quote": "con nuestros ganados pazimos en los términos del concejo de Valdés",
+   "note": "Llevaba allí su ganado. No dice que viviera allí todo el año."
+  },
+  {
+   "subject": "ondura",
+   "predicate": "was_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "Valdés (Asturias)",
+   "presence": "present",
+   "date": "..1524-12-01",
+   "speaker": "litigant",
+   "speaker_id": "rio",
+   "quote": "con nuestros ganados pazimos en los términos del concejo de Valdés",
+   "note": "Llevaba allí su ganado. No dice que viviera allí todo el año."
+  },
+  {
+   "subject": "opedro",
+   "predicate": "was_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "Valdés (Asturias)",
+   "presence": "present",
+   "date": "..1524-12-01",
+   "speaker": "litigant",
+   "speaker_id": "rio",
+   "quote": "con nuestros ganados pazimos en los términos del concejo de Valdés",
+   "note": "Llevaba allí su ganado. No dice que viviera allí todo el año."
+  },
+  {
+   "subject": "ojuan",
+   "predicate": "was_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "Valdés (Asturias)",
+   "presence": "present",
+   "date": "..1524-12-01",
+   "speaker": "litigant",
+   "speaker_id": "rio",
+   "quote": "con nuestros ganados pazimos en los términos del concejo de Valdés",
+   "note": "Llevaba allí su ganado. No dice que viviera allí todo el año."
+  },
+  {
+   "subject": "bermejo",
+   "predicate": "was_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "Valdés (Asturias)",
+   "presence": "present",
+   "date": "..1524-12-01",
+   "speaker": "litigant",
+   "speaker_id": "rio",
+   "quote": "con nuestros ganados pazimos en los términos del concejo de Valdés",
+   "note": "Llevaba allí su ganado. No dice que viviera allí todo el año."
+  },
+  {
+   "subject": "nio",
+   "predicate": "was_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "Valdés (Asturias)",
+   "presence": "present",
+   "date": "..1524-12-01",
+   "speaker": "litigant",
+   "speaker_id": "rio",
+   "quote": "con nuestros ganados pazimos en los términos del concejo de Valdés",
+   "note": "Llevaba allí su ganado. No dice que viviera allí todo el año."
+  },
+  {
+   "subject": "elgano",
+   "predicate": "was_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "Valdés (Asturias)",
+   "presence": "present",
+   "date": "..1524-12-01",
+   "speaker": "litigant",
+   "speaker_id": "rio",
+   "quote": "con nuestros ganados pazimos en los términos del concejo de Valdés",
+   "note": "Llevaba allí su ganado. No dice que viviera allí todo el año."
+  },
+  {
+   "subject": "aperez",
+   "predicate": "was_in",
+   "source": "pleito",
+   "page": "p. 307",
+   "value": "Valdés (Asturias)",
+   "presence": "present",
+   "date": "..1524-12-01",
+   "speaker": "litigant",
+   "speaker_id": "rio",
+   "quote": "con nuestros ganados pazimos en los términos del concejo de Valdés",
+   "note": "Llevaba allí su ganado. No dice que viviera allí todo el año."
+  },
+  {
+   "subject": "ondura",
+   "predicate": "father_of",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "opedro",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "ondura",
+   "predicate": "father_of",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "ojuan",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "elgano",
+   "predicate": "sibling_of",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "aperez"
+  },
+  {
+   "subject": "ondura",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "pp. 307-308",
+   "object": "sent27",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ],
+   "quote": "declaro el dicho Juan de Audiana (sic) é sus consortes, vaqueros, no ser vecinos del dicho concejo de Valdes, é como tales no ser obligados á pagar ni contribuir en las cosas que los vecinos del dicho concejo suelen pagar y contribuir"
+  },
+  {
+   "subject": "vaq24",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "pp. 307-308",
+   "object": "sent27",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "claim_won"
+    }
+   ],
+   "quote": "declaro el dicho Juan de Audiana (sic) é sus consortes, vaqueros, no ser vecinos del dicho concejo de Valdes, é como tales no ser obligados á pagar ni contribuir en las cosas que los vecinos del dicho concejo suelen pagar y contribuir"
+  },
+  {
+   "subject": "concejo",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "pp. 307-308",
+   "object": "sent27",
+   "value": "defendant"
+  },
+  {
+   "subject": "basurto",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "p. 308",
+   "object": "sent27",
+   "value": "judge",
+   "quote": "guarden y cumplan la sentencia de licenciado Luis de Basurto, theniente de corregidor que fué de este juzgado en este proceso"
+  },
+  {
+   "subject": "sent27",
+   "predicate": "follows",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "E-1af327ddfede"
+  },
+  {
+   "subject": "basurto",
+   "predicate": "occupation",
+   "source": "pleito",
+   "page": "p. 308",
+   "value": "Teniente de corregidor",
+   "term": "theniente de corregidor",
+   "date": "1527-02-18"
+  },
+  {
+   "subject": "nuevo",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "p. 308",
+   "object": "sent30",
+   "value": "mentioned",
+   "quote": "se apeló por parte de Juan Nuevo é Fernando García Carreño para ante el theniente de corregidor de la misma ciudad",
+   "note": "La copia no dice por qué parte apelaban."
+  },
+  {
+   "subject": "carreno",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "p. 308",
+   "object": "sent30",
+   "value": "mentioned",
+   "quote": "se apeló por parte de Juan Nuevo é Fernando García Carreño para ante el theniente de corregidor de la misma ciudad",
+   "note": "La copia no dice por qué parte apelaban."
+  },
+  {
+   "subject": "vaq24",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "p. 308",
+   "object": "sent30",
+   "value": "claimant",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "not_final"
+    }
+   ],
+   "quote": "pues hasta agora los dichos vaqueros han pazido con sus ganados en los términos concejiles del concejo de Valdés, fuera de las brañas que tenian arrendadas"
+  },
+  {
+   "subject": "concejo",
+   "predicate": "takes_part_in",
+   "source": "pleito",
+   "page": "p. 308",
+   "object": "sent30",
+   "value": "defendant",
+   "outcomes": [
+    {
+     "code": "not_final"
+    }
+   ]
+  },
+  {
+   "subject": "sent30",
+   "predicate": "follows",
+   "source": "pleito",
+   "page": "p. 308",
+   "object": "sent27"
+  },
+  {
+   "subject": "ondura",
+   "predicate": "possibly_same",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "P-3b18997ca85f",
+   "probability": 45,
+   "speaker": "researcher",
+   "arguments": [
+    "Mismo nombre de pila, mismo concejo y mismo mes de febrero de 1527. Ondura, Audiana y Arduña pueden ser lecturas de un solo apellido. El otro lleva además el apellido Martínez."
+   ]
+  },
+  {
+   "subject": "bermejo",
+   "predicate": "possibly_same",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "P-8b5e9d156693",
+   "probability": 60,
+   "speaker": "researcher",
+   "arguments": [
+    "Mismo apodo, mismo concejo y la misma época. La copia del pleito no da el nombre de pila."
+   ]
+  },
+  {
+   "subject": "opedro",
+   "predicate": "possibly_same",
+   "source": "pleito",
+   "page": "p. 307",
+   "object": "P-a5feb73176f6",
+   "probability": 30,
+   "speaker": "researcher",
+   "arguments": [
+    "Mismo nombre de pila y mismo concejo. Depende de que Ondura sea Arduña."
+   ]
+  },
+  {
+   "subject": "costa",
+   "predicate": "group",
+   "source": "carta",
+   "page": "p. 302",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1782..",
+   "speaker": "scholar",
+   "speaker_id": "jove"
+  },
+  {
+   "subject": "inter",
+   "predicate": "group",
+   "source": "carta",
+   "page": "p. 307",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1782..",
+   "speaker": "scholar",
+   "speaker_id": "jove"
+  },
+  {
+   "subject": "costa",
+   "predicate": "takes_part_in",
+   "source": "carta",
+   "page": "pp. 302-303",
+   "object": "mudanza",
+   "value": "affected",
+   "quote": "cada familia entera, hombres y mujeres, viejos y niños, con sus ganados, sus puercos, sus gallinas y hasta sus perros y sus gatos, forma una caravana y emprende alegremente su viaje"
+  },
+  {
+   "subject": "costa",
+   "predicate": "takes_part_in",
+   "source": "carta",
+   "page": "p. 305",
+   "object": "baranda",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "exclusion",
+     "our_words": "sitio aparte en la iglesia y en el entierro"
+    },
+    {
+     "code": "insult",
+     "our_words": "los señalan como infames"
+    }
+   ],
+   "speaker": "scholar",
+   "speaker_id": "jove",
+   "quote": "no concediendo á los vaqueiros difuntos otro lugar que el que pueden ocupar vivos, y notándolos como de infames hasta en el sepulcro"
+  },
+  {
+   "subject": "costa",
+   "predicate": "size",
+   "source": "carta",
+   "page": "p. 302",
+   "value": "Cada braña suele tener entre 20 y 30 casas. Alguna llega a 50, y otras tienen solo 6, 8, 14 o 16",
+   "date": "1782..",
+   "speaker": "scholar",
+   "speaker_id": "jove",
+   "quote": "fuera de alguna otra que llega á 50 hogares, están por lo comun entre 20 y 30, y aun las hay de 16, 14, 8 y 6 vecinos solamente",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "6..50 household",
+     "origin": "stated",
+     "words": "cada braña"
+    }
+   ]
+  },
+  {
+   "subject": "costa",
+   "predicate": "custom",
+   "source": "carta",
+   "page": "p. 303",
+   "value": "En invierno, y a veces en verano, compran pescado, frutas secas y grano en la costa y lo venden tierra adentro",
+   "date": "1782..",
+   "speaker": "scholar",
+   "speaker_id": "jove",
+   "quote": "nuestros vaqueiros se meten en el invierno y aun en el verano á traficantes, comprando en los puertos y mercados de la costa pescados, frutas secas, granos y legumbres para venderlas en otros de tierra adentro"
+  },
+  {
+   "subject": "costa",
+   "predicate": "custom",
+   "source": "carta",
+   "page": "p. 304",
+   "value": "Mientras los hombres comercian, los viejos y las mujeres cuidan los prados y el ganado",
+   "date": "1782..",
+   "speaker": "scholar",
+   "speaker_id": "jove",
+   "quote": "el cuidado de prados y armentio queda al cargo de viejos y mujeres"
+  },
+  {
+   "subject": "costa",
+   "predicate": "custom",
+   "source": "carta",
+   "page": "p. 304",
+   "value": "Toda la braña va a las bodas, y en los entierros come reunida con el muerto a la cabecera de la mesa",
+   "date": "1782..",
+   "speaker": "scholar",
+   "speaker_id": "jove"
+  },
+  {
+   "subject": "costa",
+   "predicate": "custom",
+   "source": "carta",
+   "page": "p. 305",
+   "value": "Se casan entre ellos porque los de las aldeas no los quieren. Casi siempre necesitan dispensa por ser parientes",
+   "date": "1782..",
+   "speaker": "scholar",
+   "speaker_id": "jove",
+   "quote": "Los vaqueiros no tienen mas mujeres á que aspirar que las de sus brañas"
+  },
+  {
+   "subject": "costa",
+   "predicate": "dress",
+   "source": "carta",
+   "page": "p. 306",
+   "value": "Montera, sayo, jubón, cinto, calzón ajustado, medias y zapatos o albarcas de cuero, como los demás aldeanos",
+   "date": "1782..",
+   "speaker": "scholar",
+   "speaker_id": "jove",
+   "quote": "Su traje, compuesto de montera, sayo, jubon, cinto, calzon ajustado, medias de punto ó de paño, y zapatos ó albarcas"
+  },
+  {
+   "subject": "costa",
+   "predicate": "language",
+   "source": "carta",
+   "page": "p. 306",
+   "value": "La misma que la de todo el pueblo de Asturias",
+   "date": "1782..",
+   "speaker": "scholar",
+   "speaker_id": "jove",
+   "quote": "La lengua de los vaqueiros es enteramente la misma que la de todo el pueblo de Astúrias"
+  },
+  {
+   "subject": "costa",
+   "predicate": "group",
+   "source": "carta",
+   "page": "p. 306",
+   "value": "REL.MORISCO",
+   "term": "moriscos",
+   "stance": "denies",
+   "date": "1782..",
+   "speaker": "scholar",
+   "speaker_id": "jove",
+   "grounds": [
+    "descent"
+   ],
+   "quote": "que descienden de árabes ó de moriscos es lo que cree el vulgo",
+   "note": "Jovellanos recoge la creencia y la rechaza: dice que había contratos de vaqueiros anteriores a la expulsión."
+  },
+  {
+   "subject": "gayo",
+   "predicate": "other",
+   "source": "carta",
+   "page": "p. 307",
+   "value": "Única familia de las brañas de la costa con sentencia que reconoce su nobleza",
+   "date": "1782..",
+   "speaker": "scholar",
+   "speaker_id": "jove",
+   "quote": "la familia de los Gayos, única que tiene ejecutoriada su hidalguía en las brañas de hácia el mar"
+  },
+  {
+   "subject": "inter",
+   "predicate": "other",
+   "source": "carta",
+   "page": "p. 307",
+   "value": "Figuran como nobles en los padrones, tienen cargos públicos y sus vecinos no los desprecian",
+   "date": "1782..",
+   "speaker": "scholar",
+   "speaker_id": "jove",
+   "quote": "ni trafican, ni son tenidos en tan poco de los aldeanos sus vecinos, con quienes no solo tratan, sino que alternan en el goce de oficios públicos, honores y derechos sin distincion alguna"
+  },
+  {
+   "subject": "gayo",
+   "predicate": "group",
+   "source": "carta",
+   "page": "p. 307",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1782..",
+   "speaker": "scholar",
+   "speaker_id": "jove"
+  },
+  {
+   "subject": "jove",
+   "predicate": "testimony",
+   "source": "carta",
+   "page": "p. 306",
+   "value": "Rechaza que los vaqueiros tengan un origen distinto del de los demás asturianos",
+   "date": "1782..",
+   "speaker": "self",
+   "quote": "el intento de dar á estas gentes un orígen distinto del que tienen los demás pueblos de Astúrias, es tan ridículo"
+  },
+  {
+   "subject": "jove",
+   "predicate": "tied_to",
+   "source": "carta",
+   "page": "p. 302",
+   "object": "ponz",
+   "value": "Le escribe cartas sobre Asturias",
+   "tie_kind": "other",
+   "date": "1782.."
+  },
+  {
+   "subject": "novell",
+   "predicate": "takes_part_in",
+   "source": "muniz2",
+   "page": "p. 202",
+   "object": "nov92",
+   "value": "victim",
+   "speaker": "witness",
+   "speaker_id": "jove",
+   "harms": [
+    {
+     "code": "exclusion",
+     "our_words": "comunión en la puerta y sin entrar en la iglesia"
+    }
+   ],
+   "quote": "a quien no se les quiere dar la Sagrada Comunión sino a la puerta de la iglesia, ni dejar internarse a ella a los oficios divinos"
+  },
+  {
+   "subject": "novell",
+   "predicate": "group",
+   "source": "muniz2",
+   "page": "p. 202",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1792-07-26",
+   "speaker": "witness",
+   "speaker_id": "jove"
+  },
+  {
+   "subject": "armesto",
+   "predicate": "takes_part_in",
+   "source": "muniz2",
+   "page": "p. 203",
+   "object": "espina74",
+   "value": "protector",
+   "quote": "señaló en 1774 sepultura de hidalgo al cadáver de un vaqueiro"
+  },
+  {
+   "subject": "muerto74",
+   "predicate": "takes_part_in",
+   "source": "muniz2",
+   "page": "p. 203",
+   "object": "espina74",
+   "value": "beneficiary",
+   "quote": "señaló en 1774 sepultura de hidalgo al cadáver de un vaqueiro"
+  },
+  {
+   "subject": "riesgo",
+   "predicate": "takes_part_in",
+   "source": "muniz2",
+   "page": "p. 203",
+   "object": "espina74",
+   "value": "beneficiary",
+   "quote": "hizo que Domingo Riesgo llevase el pendón en las fiestas religiosas, diez y ocho años seguidos"
+  },
+  {
+   "subject": "armesto",
+   "predicate": "occupation",
+   "source": "muniz2",
+   "page": "p. 203",
+   "value": "Párroco de La Espina",
+   "term": "párroco",
+   "date": "1774"
+  },
+  {
+   "subject": "armesto",
+   "predicate": "resides_in",
+   "source": "muniz2",
+   "page": "p. 203",
+   "value": "La Espina (Salas, Asturias)",
+   "date": "1774",
+   "modality": "deduced"
+  },
+  {
+   "subject": "muerto74",
+   "predicate": "burial",
+   "source": "muniz2",
+   "page": "p. 203",
+   "value": "La Espina (Salas, Asturias)",
+   "date": "1774"
+  },
+  {
+   "subject": "muerto74",
+   "predicate": "group",
+   "source": "muniz2",
+   "page": "p. 203",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiro",
+   "stance": "affirms",
+   "date": "1774",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "riesgo",
+   "predicate": "group",
+   "source": "muniz2",
+   "page": "p. 203",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1774",
+   "speaker": "scholar",
+   "modality": "deduced",
+   "note": "El texto no lo dice con esas palabras. Lo nombra entre los gestos del párroco en favor de los vaqueiros."
+  },
+  {
+   "subject": "menendez",
+   "predicate": "takes_part_in",
+   "source": "muniz2",
+   "page": "p. 204",
+   "object": "exp44",
+   "value": "petitioner",
+   "quote": "consecuencia de un expediente incoado a instancias de D. Manuel Menéndez, vecino de Brañalonga, para que los vaqueiros se colocasen en lugar diverso de los demás fieles en la iglesia parroquial"
+  },
+  {
+   "subject": "todos",
+   "predicate": "takes_part_in",
+   "source": "muniz2",
+   "page": "p. 204",
+   "object": "exp44",
+   "value": "affected"
+  },
+  {
+   "subject": "menendez",
+   "predicate": "vecino_of",
+   "source": "muniz2",
+   "page": "p. 204",
+   "value": "Brañalonga (Tineo, Asturias)",
+   "date": "..1844-06-07"
+  },
+  {
+   "subject": "cermeno",
+   "predicate": "takes_part_in",
+   "source": "muniz2",
+   "page": "p. 204",
+   "object": "circ44",
+   "value": "author",
+   "quote": "Firma esta orden el jefe político D. Juan Ruíz y Cermeño"
+  },
+  {
+   "subject": "todos",
+   "predicate": "takes_part_in",
+   "source": "muniz2",
+   "page": "p. 204",
+   "object": "circ44",
+   "value": "beneficiary",
+   "quote": "en todas las iglesias se quite toda señal de división, sea cual fuese"
+  },
+  {
+   "subject": "circ44",
+   "predicate": "follows",
+   "source": "muniz2",
+   "page": "p. 204",
+   "object": "exp44"
+  },
+  {
+   "subject": "cermeno",
+   "predicate": "occupation",
+   "source": "muniz2",
+   "page": "p. 204",
+   "value": "Jefe político de Asturias",
+   "term": "jefe político",
+   "date": "1844-06-07"
+  },
+  {
+   "subject": "arranca",
+   "predicate": "takes_part_in",
+   "source": "real70",
+   "page": "p. 563",
+   "object": "letrero",
+   "value": "author",
+   "quote": "tuvo un vaquero la oportuna ocurrencia de arrancar una de las inscripciones"
+  },
+  {
+   "subject": "arranca",
+   "predicate": "group",
+   "source": "real70",
+   "page": "p. 563",
+   "value": "COM.VAQUEIRO",
+   "term": "vaquero",
+   "stance": "affirms",
+   "date": "..1870-03",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "novio",
+   "predicate": "takes_part_in",
+   "source": "real70",
+   "page": "pp. 566-568",
+   "object": "fuga",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "blows",
+     "our_words": "el pueblo lo ataca y queda inválido"
+    },
+    {
+     "code": "confinement",
+     "our_words": "preso y atado"
+    }
+   ],
+   "quote": "quedó el vaquero inútil para toda suerte de trabajo corporal, y precisado á vivir de limosna en medio de los suyos",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "novia",
+   "predicate": "takes_part_in",
+   "source": "real70",
+   "page": "pp. 566-568",
+   "object": "fuga",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "exclusion",
+     "our_words": "el cura no los casa y su familia la abandona"
+    },
+    {
+     "code": "threat",
+     "our_words": "los vaqueros quieren vengarse en ella"
+    }
+   ],
+   "quote": "abandonada por su misma familia, que se fué á vivir á otro pueblo",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "novio",
+   "predicate": "group",
+   "source": "real70",
+   "page": "pp. 566-568",
+   "value": "COM.VAQUEIRO",
+   "term": "vaquero",
+   "stance": "affirms",
+   "date": "..1870-03",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "novio",
+   "predicate": "partner_of",
+   "source": "real70",
+   "page": "pp. 566-568",
+   "object": "novia",
+   "date": "..1870-03"
+  },
+  {
+   "subject": "rica",
+   "predicate": "takes_part_in",
+   "source": "real70",
+   "page": "pp. 568-570",
+   "object": "quinta",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "insult",
+     "our_words": "burlas de todo el pueblo y desprecio del pastor"
+    }
+   ],
+   "quote": "el escarnio de todo el pueblo y el desprecio insultante de quien esperaban la gratitud más afectuosa",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "pastor",
+   "predicate": "takes_part_in",
+   "source": "real70",
+   "page": "pp. 568-570",
+   "object": "quinta",
+   "value": "author",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "rica",
+   "predicate": "group",
+   "source": "real70",
+   "page": "pp. 568-570",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "..1870-03",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "v70",
+   "predicate": "other",
+   "source": "real70",
+   "page": "p. 564",
+   "value": "Ninguno ha tenido nunca un cargo en un ayuntamiento",
+   "date": "1870",
+   "speaker": "scholar",
+   "quote": "No ha habido ejemplo hasta ahora de alcanzar un vaquero cargo alguno municipal, ni otro cualquiera honorífico",
+   "note": "Arias de Miranda dice lo contrario en 1871."
+  },
+  {
+   "subject": "v70",
+   "predicate": "other",
+   "source": "arias71",
+   "page": "p. 98",
+   "value": "Pueden votar y ser concejales, y algunos lo son",
+   "date": "1871-11",
+   "speaker": "scholar",
+   "quote": "pueden ser y lo son concejales",
+   "note": "Contesta a García del Real, que en 1870 decía que ninguno había tenido cargo."
+  },
+  {
+   "subject": "v70",
+   "predicate": "group",
+   "source": "real70",
+   "page": "p. 562",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1870",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "v70",
+   "predicate": "other",
+   "source": "arias71",
+   "page": "pp. 96-97",
+   "value": "Arias de Miranda niega que los maltrataran. Admite que los apartaban en la iglesia y que la gente no los quería",
+   "date": "1871-11",
+   "speaker": "scholar",
+   "quote": "nunca con actos ostensibles los vaqueros fueron vilipendiados brutalmente, como dio en decirse, ni sufrieron malos tratamientos en sus personas é intereses"
+  },
+  {
+   "subject": "v70",
+   "predicate": "custom",
+   "source": "arias71",
+   "page": "p. 92",
+   "value": "Las mujeres cuidan el ganado pequeño, venden leche, huevos y gallinas, hilan lino por encargo y hacen medias de lana",
+   "date": "1871-11",
+   "speaker": "scholar",
+   "quote": "hilan lino á la rueca por encargo de las señoras de los pueblos, que dan un tanto en libra"
+  },
+  {
+   "subject": "v70",
+   "predicate": "custom",
+   "source": "arias71",
+   "page": "p. 93",
+   "value": "Los hombres prefieren ser arrieros. Los caminos nuevos y los carros han arruinado ese comercio",
+   "date": "1871-11",
+   "speaker": "scholar",
+   "quote": "La arriería es el ejercicio predilecto de los vaqueros"
+  },
+  {
+   "subject": "v70",
+   "predicate": "custom",
+   "source": "arias71",
+   "page": "p. 94",
+   "value": "Se casan entre ellos, y las familias no dejan a sus hijos casarse con gente de fuera",
+   "date": "1871-11",
+   "speaker": "scholar",
+   "quote": "miran con desdeño y aversión y niegan el consentimiento paterno á los hijos que ponen los ojos en esposas de distinto linaje"
+  },
+  {
+   "subject": "v70",
+   "predicate": "language",
+   "source": "arias71",
+   "page": "p. 95",
+   "value": "Como la de cada concejo, con algunas palabras y un acento propios. Acaban los infinitivos en -e",
+   "date": "1871-11",
+   "speaker": "scholar",
+   "quote": "andare, traere, pedire"
+  },
+  {
+   "subject": "v70",
+   "predicate": "dress",
+   "source": "arias71",
+   "page": "p. 95",
+   "value": "Los hombres, bragas y chaqueta de paño grueso. Las mujeres, falda estrecha, jubón ajustado, delantal y abarcas o zapatos gruesos",
+   "date": "1871-11",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "v70",
+   "predicate": "other",
+   "source": "arias71",
+   "page": "p. 92",
+   "value": "Su tierra es mala y está en sitios que los pueblos de alrededor no usan",
+   "date": "1871-11",
+   "speaker": "scholar",
+   "quote": "los vaqueros no poseen una pulgada de tierra de mediana calidad"
+  },
+  {
+   "subject": "v70",
+   "predicate": "takes_part_in",
+   "source": "arias71",
+   "page": "p. 93",
+   "object": "madrid71",
+   "value": "affected",
+   "quote": "marchan á Madrid los mozos, donde encuentran colocación en los mataderos, carnicerías, tabernas"
+  },
+  {
+   "subject": "v70",
+   "predicate": "takes_part_in",
+   "source": "arias71",
+   "page": "pp. 98-99",
+   "object": "cotos",
+   "value": "beneficiary",
+   "quote": "cuyo vecindario era todo de vaqueros, como el Puerto de Somiedo, el de Leitariegos, Sangoñedo, etc., con jurisdicción local en nada inferior á las demás del principado"
+  },
+  {
+   "subject": "E-3ce48771d000",
+   "predicate": "reality_is",
+   "source": "arias71",
+   "page": "p. 96",
+   "value": "disputed",
+   "speaker": "rumour",
+   "quote": "hubo cierto fiscal de Chancilleria que en un informe legal sobre materias graves que tenian relación con los brañeros, pedia que se les redujese al estado de Orígenes",
+   "note": "Otra versión del mismo rumor: aquí lo pide un fiscal sin nombre y no el señor de Grado. Arias de Miranda la llama vulgaridad."
+  },
+  {
+   "subject": "v77",
+   "predicate": "takes_part_in",
+   "source": "pidal77",
+   "page": "p. 198",
+   "object": "piedra77",
+   "value": "victim",
+   "speaker": "press",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "exclusion",
+     "our_words": "evitan tocarlos y los separan en la iglesia"
+    }
+   ],
+   "quote": "áun hay mercados en los que el precio de la res se deposita sobre una piedra, de donde lo recoge el vaquero"
+  },
+  {
+   "subject": "v77",
+   "predicate": "group",
+   "source": "pidal77",
+   "page": "p. 198",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1877-07-01",
+   "speaker": "press"
+  },
+  {
+   "subject": "todos",
+   "predicate": "takes_part_in",
+   "source": "universo08",
+   "page": "p. 2",
+   "object": "acebo08",
+   "value": "affected",
+   "quote": "siendo notable contingente de concurso y limosnas el de las humildes tribus",
+   "speaker": "press"
+  },
+  {
+   "subject": "todos",
+   "predicate": "takes_part_in",
+   "source": "muniz2",
+   "page": "p. 204",
+   "object": "fest09",
+   "value": "beneficiary",
+   "quote": "vinieron los vaqueiros y ocuparon lugar preferente"
+  },
+  {
+   "subject": "acevedo",
+   "predicate": "takes_part_in",
+   "source": "acevedo09",
+   "page": "p. 153",
+   "object": "fest09",
+   "value": "witness",
+   "quote": "ver hoy, por primera vez y en la capital del Principado, á esa joven representación de la braña"
+  },
+  {
+   "subject": "acevedo",
+   "predicate": "testimony",
+   "source": "acevedo09",
+   "page": "p. 152",
+   "object": "fest09",
+   "date": "1909-09",
+   "value": "Dice que los despreciaron durante siglos y que la viga que los separaba en la iglesia ya se quitó",
+   "speaker": "scholar",
+   "quote": "la viga que los separaba en la iglesia del resto de los fieles fué arrancada por manos piadosas"
+  },
+  {
+   "subject": "trelles",
+   "predicate": "takes_part_in",
+   "source": "acevedo09",
+   "page": "p. 153",
+   "object": "fest09",
+   "value": "protector"
+  },
+  {
+   "subject": "erico",
+   "predicate": "takes_part_in",
+   "source": "acevedo09",
+   "page": "p. 153",
+   "object": "fest09",
+   "value": "protector"
+  },
+  {
+   "subject": "mrico",
+   "predicate": "takes_part_in",
+   "source": "acevedo09",
+   "page": "p. 153",
+   "object": "fest09",
+   "value": "protector"
+  },
+  {
+   "subject": "barza",
+   "predicate": "takes_part_in",
+   "source": "acevedo09",
+   "page": "p. 153",
+   "object": "fest09",
+   "value": "protector"
+  },
+  {
+   "subject": "sabugo",
+   "predicate": "takes_part_in",
+   "source": "acevedo09",
+   "page": "p. 153",
+   "object": "fest09",
+   "value": "protector"
+  },
+  {
+   "subject": "todos",
+   "predicate": "takes_part_in",
+   "source": "muniz2",
+   "page": "p. 203",
+   "object": "cuerno",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "insult",
+     "our_words": "vaso de cuerno, coplas y burlas"
+    }
+   ],
+   "quote": "sirviendo a todos el vino en vaso de cristal y para el vaqueiro en vaso de cuerno",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "todos",
+   "predicate": "takes_part_in",
+   "source": "muniz2",
+   "page": "p. 203",
+   "object": "mayo",
+   "value": "affected",
+   "quote": "los alguaciles con el mandamiento en que se ordenaba abandonar la vivienda en día fijo y las cabañas sin puertas",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "todos",
+   "predicate": "takes_part_in",
+   "source": "muniz2",
+   "page": "p. 203",
+   "object": "valla",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "exclusion",
+     "our_words": "sitio aparte en la iglesia, en el entierro y en los cargos"
+    }
+   ],
+   "quote": "fueron la valla que el vaqueiro no podía franquear",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "todos",
+   "predicate": "other",
+   "source": "muniz2",
+   "page": "p. 203",
+   "value": "Las mujeres vaqueiras defendieron siempre su derecho a pasar la raya de la iglesia",
+   "date": "..1925-06",
+   "speaker": "scholar",
+   "object": "valla",
+   "quote": "La mujer vaqueira sostuvo siempre con tesón su derecho a pasar la valla y hasta hace pocos años no ha podido saborear el triunfo"
+  },
+  {
+   "subject": "todos",
+   "predicate": "called",
+   "source": "muniz2",
+   "page": "p. 203",
+   "value": "vaqueiro o vaqueira, anotado por los párrocos en los libros de la parroquia",
+   "term": "vaqueiro o vaqueira",
+   "date": "..1925-06",
+   "speaker": "clergy",
+   "quote": "Jamás se olvidaron los párrocos de anotar la cualidad de vaqueiro o vaqueira en las partidas sacramentales"
+  },
+  {
+   "subject": "todos",
+   "predicate": "group",
+   "source": "muniz2",
+   "page": "p. 203",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1925-06",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "todos",
+   "predicate": "custom",
+   "source": "muniz2",
+   "page": "p. 202",
+   "value": "Los que emigran a Madrid o América se casan con cualquiera. Los que se quedan se casan en la braña, y a veces lo acuerdan los padres",
+   "date": "1925-06",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "todos",
+   "predicate": "takes_part_in",
+   "source": "muniz1",
+   "page": "pp. 165-168",
+   "object": "tallas",
+   "value": "affected"
+  },
+  {
+   "subject": "tallas",
+   "predicate": "size",
+   "source": "muniz1",
+   "page": "pp. 165-168",
+   "value": "320 mozos medidos",
+   "date": "1910..1915",
+   "date_kind": "within",
+   "speaker": "scholar",
+   "measures": [
+    {
+     "aspect": "affected",
+     "amount": "320 person",
+     "origin": "stated"
+    }
+   ]
+  },
+  {
+   "subject": "leir",
+   "predicate": "takes_part_in",
+   "source": "bello26",
+   "page": "p. 1",
+   "object": "escuela26",
+   "value": "beneficiary",
+   "speaker": "press",
+   "quote": "sus hijos van a la escuela con los otros"
+  },
+  {
+   "subject": "leir",
+   "predicate": "group",
+   "source": "bello26",
+   "page": "p. 1",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiro",
+   "stance": "affirms",
+   "date": "1926-05-08",
+   "speaker": "press"
+  },
+  {
+   "subject": "novell",
+   "predicate": "other",
+   "source": "bello26",
+   "page": "p. 1",
+   "value": "En la iglesia de Novellana los pescadores aún saben dónde estaba la raya que los vaqueiros no podían pasar",
+   "date": "1926-05-08",
+   "speaker": "press",
+   "quote": "los pescadores de Cudillero saben cuál era el sitio reservado a los vaqueiros y la raya de donde no debían pasar"
+  }
+ ],
+ "passages": [
+  {
+   "key": "peticion",
+   "source": "pleito",
+   "read_in_source": "carta",
+   "page": "p. 307",
+   "text": "Martin del Rio, por mí y en nombre de Juan Ondura é Pedro é Juan sus hijos é del Bermejo é de Alonso del Nio é de Pedro Elgano é de Alonso Perez su hermano, vaqueros, y de los otros sus consortes de esta causa, por lo que les hago caucion derrato, digo que yo é mis consortes con nuestros ganados pazimos en los términos del concejo de Valdés en brañas y hervages de algunos particulares que pagamos por nuestros dineros, e no gozamos de las cosas comunes como vecinos, ni lo somos, y ansí como extrangeros viandantes nos ultrajan é prenden, no dejándonos gozar de las libertades e cosas que los vecinos gozan, e por esto e por ser extrangeros y viandantes, y no vecinos, nunca nos repartieron, en las derramas y pagas del concejo, ni hasta agora nos fué demandado ni repartido, y agora los jueces é otras personas del dicho concejo ynjusta é no devidamente, por nos hacer molestia é fatiga, han repartido en nosotros ciertas derramas y pagas como á vecinos del concejo, no lo seyendo ni gozando como ellos, ni habiendo causa para nos repartir, é por ende pido por mí y en el dicho nombre me haga en este caso cumplimiento de justicia por aquella via que de derecho mejor lugar haya, y haciéndolo, condene y compela por todo rigor de derecho á los dichos jueces é otras personas del dicho concejo que en esto entendieron, que nos quiten y testen de los dichos repartimientos y padrones que hicieron, é non nos pidan ni demanden cosa alguna como á vecinos, nin nos prendan ni fatiguen sobre ello, é que nos buelvan las prendas é otros bienes si nos han tomado, é para ello me mande dar su mandamiento en forma; y estoy presto de dar ynformacion si fuere necesario, para lo cual su oficio ymploro, las costas pido é protesto, juro en forma que esto no lo pido por malicia, é que lo entiendo probar",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "fallo27",
+   "source": "pleito",
+   "read_in_source": "carta",
+   "page": "pp. 307-308",
+   "text": "Fallo que debo declarar é declaro el dicho Juan de Audiana (sic) é sus consortes, vaqueros, no ser vecinos del dicho concejo de Valdes, é como tales no ser obligados á pagar ni contribuir en las cosas que los vecinos del dicho concejo suelen pagar y contribuir, por ende que devo de mandar é mando que agora dende aquí adelante los susodichos no sean molestados, ni ynquietados, ni prendados á que paguen ni contribuian como vecinos del dicho concejo en los repartimientos é derramas que se ficieren y haya fecho en el dicho concejo, así en el su barrio é merindad, como en las otras cosas; é si algunas prendas les han tomado sobre lo susodicho, se las buelvan é restituian libremente y sin costa alguna, con tal que los susodichos vaqueros no gozen de los términos é pastos, ni las otras cosas que los vecinos del dicho concejo suelen pagar; é si quisieren gozar, que paguen é contribuian segun é como los otros vecinos lo suelen hacer; é no hago condenacion de costas ningunas de las partes, salbo que cada una de ellas pague las que hizo, é por esta mi sentencia juzgando, así lo pronuncio.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "fallo30",
+   "source": "pleito",
+   "read_in_source": "carta",
+   "page": "p. 308",
+   "text": "Fallo que debo de condenar y condeno á todas las dichas partes á que guarden y cumplan la sentencia de licenciado Luis de Basurto, theniente de corregidor que fué de este juzgado en este proceso; que pues hasta agora los dichos vaqueros han pazido con sus ganados en los términos concejiles del concejo de Valdés, fuera de las brañas que tenian arrendadas, les debo de condenar y condeno á que conforme á la dicha sentencia, paguen é contribuian con los dichos vecinos por el tiempo pasado é hasta agora; é si de aquí adelante pacieren en los dichos términos fuera de las dichas brañas, é rozaren é bevieren las aguas, eceto cuando entraren en principio de su arrendamiento é salieren al fin de el, paguen como los otros vecinos, é sino que no paguen ninguna cosa, conforme á la dicha sentencia, é por algunas cosas que me á ello mueven, no hago condenacion de costas, é por esta mi sentencia definitivamente juzgando, asi lo pronuncio y mando.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "carta",
+   "primary_source": "pleito",
+   "stated_by": "scholar"
+  },
+  {
+   "source": "pleito",
+   "reference": "Autos en compulsa ante la Real Audiencia de Asturias, «donde se hallan suspensos». La copia no da signatura",
+   "page": "p. 308",
+   "stated_by": "clerk"
+  },
+  {
+   "event": "nov92",
+   "source": "muniz2",
+   "reference": "Jovellanos, Diario, jueves 26 de julio de 1792",
+   "page": "p. 202",
+   "stated_by": "scholar",
+   "note": "Muñiz copia la entrada. No hemos visto el diario."
+  },
+  {
+   "event": "circ44",
+   "source": "muniz2",
+   "reference": "Boletín Oficial de la provincia de Oviedo, 7 de junio de 1844, circular núm. 117",
+   "page": "p. 204",
+   "stated_by": "scholar",
+   "note": "No hemos encontrado digitalizado ese número."
+  }
+ ],
+ "leads": [
+  {
+   "what": "Boletín Oficial de la provincia de Oviedo, 7 de junio de 1844, circular 117, y el expediente de Manuel Menéndez, de Brañalonga",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Oviedo (Asturias)",
+   "seen_in": "B. Muñiz, Revista de escuelas normales, junio de 1925, p. 204"
+  },
+  {
+   "what": "Papeles originales del pleito de los vaqueros con el concejo de Valdés (1524-1530), que quedó en la Audiencia de Oviedo",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Valdés (Asturias)",
+   "seen_in": "Copia en las obras de Jovellanos, tomo 2, 1859, p. 308"
+  },
+  {
+   "what": "Miguel de Lardizábal, Apología de los agotes y chuetas, 1786, con una digresión sobre los vaqueros de Asturias",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Principado de Asturias",
+   "seen_in": "Título del libro en catálogos"
+  },
+  {
+   "what": "Libros parroquiales de La Espina, 1774: entierro de un vaqueiro en sepultura de noble",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "La Espina (Salas, Asturias)",
+   "seen_in": "B. Muñiz, Revista de escuelas normales, junio de 1925, p. 203"
+  },
+  {
+   "what": "Diario de Jovellanos, otras entradas sobre vaqueiros",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Principado de Asturias",
+   "seen_in": "B. Muñiz, Revista de escuelas normales, junio de 1925, p. 202"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "E-1af327ddfede",
+   "what": "description_es",
+   "before": "Alegan que no son vecinos para no pagar como tales. Es el argumento contrario al de los de Somiedo en 1561.",
+   "after": "Martín del Río y otros vaqueros llevan su ganado a brañas que arriendan a particulares. Dicen que no usan lo común, que los tratan como a forasteros de paso y que por eso nunca les habían cobrado. Ahora el concejo les cobra como a vecinos y les quita bienes. Alegan que no son vecinos para no pagar como tales. Es el argumento contrario al de los de Somiedo en 1561. Un estudio da el año 1523; la copia del pleito, una orden del 1 de diciembre de 1524.",
+   "cause": "omitted_context",
+   "reason": "Se ha leído la petición entera en la copia impresa en las obras de Jovellanos (tomo 2, 1859, p. 307)."
+  }
+ ],
+ "readings": [
+  {
+   "source": "carta",
+   "images_read": "pp. 302-308, enteras",
+   "images_not_read": "el resto del tomo",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "pleito",
+   "images_read": "pp. 307-308, enteras en la imagen",
+   "images_not_read": "los papeles originales",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "real70",
+   "images_read": "pp. 559-570, enteras",
+   "images_not_read": "ninguna",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "arias71",
+   "images_read": "pp. 90-104, enteras",
+   "images_not_read": "ninguna",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "pidal77",
+   "images_read": "el pasaje de la p. 198",
+   "images_not_read": "el resto del artículo, solo por encima",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "universo08",
+   "images_read": "el pasaje sobre los vaqueiros",
+   "images_not_read": "el resto de la columna",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "acevedo09",
+   "images_read": "pp. 152-153, enteras",
+   "images_not_read": "ninguna",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "muniz1",
+   "images_read": "pp. 165-168",
+   "images_not_read": "el final de esta parte",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "muniz2",
+   "images_read": "pp. 202-204, enteras",
+   "images_not_read": "ninguna",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "bello26",
+   "images_read": "la columna, salvo unas líneas borradas por el pliegue",
+   "images_not_read": "esas líneas",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}
