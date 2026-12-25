@@ -10,6 +10,8 @@
 
 En Torayo ningún vaquero es parte del pleito. En El Acebadal habla por ellos quien les arrienda la braña. En Veigas no se copia ningún escrito suyo.
 
+En Solago el papel llama a los vaqueros acusados «vaqueros del rrio de dagueno y de las brañas de la troncada y las folgueras» (caja 1730,76, img. 2).
+
 ## ¿Alguien habla de linaje antes de 1720?
 
 **No, en lo que copian estos papeles.** En las transcripciones no aparecen las palabras linaje, sangre, casta, nobles ni hidalgo.
