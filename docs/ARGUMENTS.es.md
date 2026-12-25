@@ -4,7 +4,7 @@
 
 Un documento puede llamar a alguien gitano, esclava o vaquero. También puede dar **razones**: esta gente no tiene oficio, aquella mujer nació libre, quien tiene un esclavo debe mostrar los papeles. Esta página explica cómo guarda la base esas razones, quién las dio y quién las contestó.
 
-*Las cuatro tablas son una propuesta. El primer archivo es [argumentos-ocho-documentos-01](../contributions/argumentos-ocho-documentos-01/report.md).*
+*El dueño del proyecto aprobó estas cuatro tablas el 25 de diciembre de 2026. El primer archivo es [argumentos-ocho-documentos-01](../contributions/argumentos-ocho-documentos-01/report.md).*
 
 ## Seis reglas
 
@@ -77,6 +77,8 @@ Va de un argumento (`from`) a otro (`to`): `answers` (contesta en el mismo punto
 Se escriben `contributions/<area>-<tema>-NN/arguments.json` y un `report.md`. El documento y su transcripción tienen que estar ya en la base o en otra contribución. Después se ejecuta:
 
     python3 tools/check_arguments.py contributions/<area>-<tema>-NN
+
+Un argumento puede responder a otro que está en un archivo distinto. Se nombra con la carpeta y la clave: `argumentos-ocho-documentos-01/1557-a049`.
 
 Tiene que dar 0 errores. Comprueba cada cita letra por letra, cada código, cada enlace y su orden en el tiempo. No puede decir si una paráfrasis es buena. Para eso, un segundo lector trabaja sin ver al primero.
 

@@ -4,7 +4,7 @@
 
 A document can call somebody a gitano, a slave or a vaquero. It can also give **reasons**: these people have no trade, that woman was born free, whoever holds a slave must show papers. This page explains how the database keeps those reasons, who gave them, and who answered them.
 
-*The four tables below are a proposal. The first file is [argumentos-ocho-documentos-01](../contributions/argumentos-ocho-documentos-01/report.md).*
+*The owner of the project approved these four tables on 25 December 2026. The first file is [argumentos-ocho-documentos-01](../contributions/argumentos-ocho-documentos-01/report.md).*
 
 ## Six rules
 
@@ -77,6 +77,8 @@ It turns on somebody belonging to a group, or on what follows from it, and could
 Write `contributions/<area>-<topic>-NN/arguments.json` and a `report.md`. The document and its transcription must already be in the database or in another contribution. Then run:
 
     python3 tools/check_arguments.py contributions/<area>-<topic>-NN
+
+An argument can answer one that is in another file. Name it with the folder and the key: `argumentos-ocho-documentos-01/1557-a049`.
 
 It must report 0 errors. It checks every quotation letter by letter, every code, every link and its order in time. It cannot tell whether a paraphrase is good. For that, a second reader works without seeing the first.
 
