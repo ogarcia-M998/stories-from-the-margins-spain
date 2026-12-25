@@ -1,0 +1,49 @@
+{
+ "schema": 3,
+ "batch": "gitanos-siglo-xv-05",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-siglo-xv-05/report.md"
+ ],
+ "sources": {
+  "so": {
+   "id": "F-abc59c39e51a",
+   "title": "M. H. Sánchez Ortega, Los gitanos españoles desde su salida de la India hasta los primeros conflictos en la península, Espacio, Tiempo y Forma, serie IV, 7 (1994), pp. 319-354",
+   "type": "article",
+   "date": "1994",
+   "method": "study",
+   "url": "https://core.ac.uk/download/475129935.pdf"
+  }
+ },
+ "claims": [
+  {
+   "subject": "P-43c4be265b51",
+   "predicate": "possibly_same",
+   "source": "so",
+   "object": "P-f253a1745513",
+   "probability": 65,
+   "arguments": [
+    "+ mismo nombre y título, tres años después",
+    "+ en 1471 y 1472 el mismo rey da cartas a los condes Jacobo, Martín y Miguel, y en 1475 el conde Juan nombra como enemigos a los condes Martín, Miguel y Jacobo: los mismos tres",
+    "- las cartas de 1471 y 1472 solo se conocen por estudios",
+    "- Martín es nombre corriente entre estos condes"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "H-45e8f1af45ef",
+   "what": "probability",
+   "before": "75.0",
+   "after": "80",
+   "cause": "omitted_context",
+   "reason": "En las noticias reunidas aquí solo aparece un duque llamado Pablo o Paulo. Si la carta de Zaragoza es de 1470, el viaje encaja: en Murcia, el 5 de enero de 1471, dice que ha visitado Santiago y Guadalupe. De Zaragoza a Santiago, Guadalupe y Murcia hay unos 1.509 kilómetros en línea recta, y pasaron 191 días. Un estudio da a la carta el año 1471, y entonces este argumento no vale."
+  }
+ ]
+}
