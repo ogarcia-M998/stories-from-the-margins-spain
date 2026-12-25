@@ -10,6 +10,7 @@ These are complete instructions for an AI model, or for a person, to find new ma
 | Know what to look for, in which archives and with which words | [find-sources.md](find-sources.md) |
 | Read and copy a document, and write the report on it | [read-a-document.md](read-a-document.md) |
 | Enter an event, a person, a group, a place, a journey, a tie, a sum… | [recipes.md](recipes.md) |
+| Record the reasons that a document gives for or against a group, and who answers them | [How arguments are recorded](../docs/ARGUMENTS.md) |
 | Fill the gaps of a record that is already here | [complete-a-record.md](complete-a-record.md) |
 | Check what somebody else entered | [check-the-work.md](check-the-work.md) |
 

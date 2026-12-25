@@ -8,6 +8,7 @@ contributions/
     report.md      what was read, with the transcription between «…»
     <area>-<topic>-NN.json   the same, entered field by field
     places.json    only if there are places that the database does not know
+    arguments.json only if the work records arguments: docs/ARGUMENTS.md, checked with tools/check_arguments.py
     lives.json     only if several people of the database are probably one (see prompts/recipes.md)
 ```
 
