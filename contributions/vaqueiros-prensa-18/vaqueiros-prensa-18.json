@@ -1,0 +1,1117 @@
+{
+ "schema": 3,
+ "batch": "vaqueiros-prensa-18",
+ "study": "vaqueiros",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vaqueiros-prensa-18/report.md"
+ ],
+ "sources": {
+  "ti82": {
+   "shelfmark": "El Tiempo (Madrid), 16 de abril de 1882, anuncio de la Academia Demológica",
+   "type": "press",
+   "date": "1882-04-16",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=f9e174cf-436a-4cdb-8199-68c59cc293fa&page=3",
+   "method": "image"
+  },
+  "co82": {
+   "shelfmark": "La Correspondencia de España, 17 de abril de 1882, Reuniones",
+   "type": "press",
+   "date": "1882-04-17",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=43fc3ed8-0a73-4d93-a17c-d5871df02be4&page=4",
+   "method": "image"
+  },
+  "fe82": {
+   "shelfmark": "La Fe (Madrid), 17 de abril de 1882, anuncio de la Academia Demológica",
+   "type": "press",
+   "date": "1882-04-17",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=d3a53d8f-178e-448b-8b07-d67de7043d2e&page=2",
+   "method": "image"
+  },
+  "li82": {
+   "shelfmark": "El Liberal (Madrid), 9 de mayo de 1882, la sesión que no se celebró",
+   "type": "press",
+   "date": "1882-05-09",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=cea5e635-3177-4125-b00b-b74d1f19b9b0&page=3",
+   "method": "image"
+  },
+  "as03": {
+   "shelfmark": "Abate-Morón, Las romerías en Asturias (Asturias, Madrid, septiembre de 1903)",
+   "type": "press",
+   "date": "1903-09",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=fc37fbf9-9e65-43c8-b8f4-31b7aab145a5&page=2",
+   "method": "image"
+  },
+  "pr07": {
+   "shelfmark": "La Prensa (Madrid), 8 de noviembre de 1907, artículo sobre los maoríes",
+   "type": "press",
+   "date": "1907-11-08",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=d02617fb-9d7e-4363-aaf8-50ccb52e6215&page=1",
+   "method": "image"
+  },
+  "as18": {
+   "shelfmark": "Agar Infanzón, artículo sobre Eva Canel (Asturias, Madrid, abril de 1918)",
+   "type": "press",
+   "date": "1918-04",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=64da6b97-10cc-4607-aa6f-df147ee2d755&page=2",
+   "method": "image"
+  },
+  "sf19": {
+   "shelfmark": "El Siglo futuro, 26 de noviembre de 1919, Concertación de Geografía en Gijón",
+   "type": "press",
+   "date": "1919-11-26",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=2a2f2088-b289-4928-b0ba-b4655a64fa97&page=4",
+   "method": "image"
+  },
+  "as19": {
+   "shelfmark": "Antonio Balbín y Villaverde, obras sobre Asturias (Asturias, Madrid, diciembre de 1919)",
+   "type": "press",
+   "date": "1919-12",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=0c2a9aa8-d743-470a-b213-6438b7d39c74&page=5",
+   "method": "image"
+  },
+  "ar22": {
+   "shelfmark": "Arquitectura, junio de 1922, artículo sobre las casas de León",
+   "type": "press",
+   "date": "1922-06",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=71885d44-ebca-47a5-a603-09c09dd73c6f&page=3",
+   "method": "image"
+  },
+  "im27": {
+   "shelfmark": "Luis Santullano, Las Permanencias femeninas (El Imparcial, 7 de octubre de 1927)",
+   "type": "press",
+   "date": "1927-10-07",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=6af936b3-997d-4917-af2b-42d4819919bc&page=3",
+   "method": "image"
+  },
+  "li28": {
+   "shelfmark": "El Liberal (Madrid), 1 de diciembre de 1928, Sesión científica de la Sociedad Española de Antropología",
+   "type": "press",
+   "date": "1928-12-01",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=5dd00ef3-a444-4a25-88b5-d15a552d6a9d&page=2",
+   "method": "image"
+  },
+  "ll28": {
+   "shelfmark": "La Libertad (Madrid), 5 de diciembre de 1928, sesión de la Sociedad Española de Antropología",
+   "type": "press",
+   "date": "1928-12-05",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=09cf083b-2641-4382-aab8-bc2ea1025096&page=2",
+   "method": "image"
+  },
+  "vo30": {
+   "shelfmark": "La Voz (Madrid), 24 de septiembre de 1930, Una publicación de Peñalara",
+   "type": "press",
+   "date": "1930-09-24",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=e8979ffb-2f32-47a6-9691-028c1a1b4a33&page=7",
+   "method": "image"
+  },
+  "im30": {
+   "shelfmark": "El Imparcial (Madrid), 1 de octubre de 1930, Sociedad Española de Antropología",
+   "type": "press",
+   "date": "1930-10-01",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=05aef058-0f3c-49a5-8076-9420dd2e741d&page=2",
+   "method": "image"
+  },
+  "so30": {
+   "shelfmark": "El Sol (Madrid), 1 de octubre de 1930, Sociedad Española de Antropología",
+   "type": "press",
+   "date": "1930-10-01",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=797480dd-8d02-481e-bd87-011b3380ac9b&page=3",
+   "method": "image"
+  },
+  "so32": {
+   "shelfmark": "Eugenia Astur, reseña de un folleto de Juan Uría y Ríu (El Sol, 13 de abril de 1932)",
+   "type": "press",
+   "date": "1932-04-13",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=5d99fd2e-5ec8-4339-9bc8-e94fabd47957&page=2",
+   "method": "image"
+  },
+  "es34": {
+   "shelfmark": "J. E. Casariego, Vaqueiros de la Alzada (Estampa, 20 de enero de 1934)",
+   "type": "press",
+   "date": "1934-01-20",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=8f91330d-6e0d-48ed-bc15-5eee07ddb45d&page=23",
+   "method": "image"
+  },
+  "ee35": {
+   "shelfmark": "Escuelas de España, noviembre de 1935, canciones de la montaña de Laciana",
+   "type": "press",
+   "date": "1935-11",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=24ca124e-6d77-4936-8167-fb5c9ee0c4e0&page=34",
+   "method": "image"
+  },
+  "rb36": {
+   "shelfmark": "Federica Montseny, A través de Asturias la Heroica (La Revista blanca, 15 de julio de 1936)",
+   "type": "press",
+   "date": "1936-07-15",
+   "url": "https://hemerotecadigital.bne.es/hd/es/viewer?id=bd5906ab-d7b4-42fd-833d-800e1c75a33a&page=33",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "rog": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Dirigía los coros de los vaqueiros cerca de Luarca e inventaba coplas. En 1928 organizó el baile de un grupo de vaqueiros en el palacio real de Madrid. Después siguió bajando a Luarca en su mula a vender huevos y manteca.",
+   "name": "Rogelia"
+  },
+  "ave": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Estaba en Mieres en 1936 con Federica Montseny. Contaba con orgullo que la familia de su madre venía de vaqueiras de alzada.",
+   "name": "Avelino Mallada"
+  },
+  "fed": {
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Escribió en 1936 sobre un viaje a las cuencas mineras de Asturias. Allí oyó hablar de los vaqueiros y escuchó sus canciones.",
+   "name": "Federica Montseny"
+  },
+  "uria": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Estudió a los vaqueiros de alzada. En 1930 presentó en Madrid un trabajo contra la idea de que descendían de moriscos.",
+   "name": "Juan Uría y Ríu"
+  },
+  "eug": {
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Firma en 1932 una reseña del trabajo de Juan Uría sobre los vaqueiros. Los compara con los agotes y los chuetas.",
+   "name": "Eugenia Astur"
+  },
+  "cas": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Vivió de niño en Luarca. En 1934 publicó un reportaje sobre los vaqueiros, con recuerdos de sus fiestas.",
+   "name": "J. E. Casariego"
+  },
+  "san": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Escribió en 1927 que en algunas iglesias del norte todavía se leía la señal que no podían pasar los vaqueiros.",
+   "name": "Luis Santullano"
+  },
+  "rico": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Profesor y escritor asturiano. Creía que una parte de los vaqueiros venía de los normandos.",
+   "name": "Ubaldo Rico"
+  }
+ },
+ "collectives": {},
+ "events": {
+  "no82": {
+   "title_es": "Se anuncia en Madrid otra charla sobre el origen de los vaqueiros y no se celebra",
+   "type": "EVERYDAY",
+   "date": "1882-05-08",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "absence",
+   "level": "main",
+   "source": "li82",
+   "page": "p. 3",
+   "description_es": "La convocaba la Academia Demológica Asturiana. El público que acudió se marchó sin oír nada. El periódico no dice por qué.",
+   "speaker": "press",
+   "places_affected": [
+    {
+     "place": "Principado de Asturias"
+    }
+   ],
+   "absent_groups": [
+    "COM.VAQUEIRO"
+   ]
+  },
+  "gij19": {
+   "title_es": "Unos escolares de Gijón hablan de los vaqueiros en un acto de su colegio",
+   "type": "EVERYDAY",
+   "date": "1919-11-30",
+   "place": "Gijón (Asturias)",
+   "place_role": "happened",
+   "reality": "ordered",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "sf19",
+   "page": "p. 4",
+   "description_es": "Era una prueba de geografía en el colegio de los jesuitas. J. Migoya y Alfonso V.-Escalera debían competir con preguntas, entre ellas la de los vaqueiros. Es el programa: no sabemos cómo fue.",
+   "speaker": "press"
+  },
+  "uria30": {
+   "title_es": "En Madrid presentan un trabajo contra el origen morisco de los vaqueiros",
+   "type": "EVERYDAY",
+   "date": "..1930-10-01",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "im30",
+   "page": "p. 2",
+   "description_es": "Lo recibió la Sociedad Española de Antropología. Su autor era Juan Uría y Ríu. Después se imprimió como folleto.",
+   "speaker": "press",
+   "date_kind": "unknown",
+   "places_affected": [
+    {
+     "place": "Principado de Asturias"
+    }
+   ]
+  },
+  "figal": {
+   "title_es": "Las burlas hacen que los vaqueiros se lleven su fiesta de Luarca a una aldea",
+   "type": "OWN_ACTION",
+   "date": "..1934-01-20",
+   "place": "Luarca (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "es34",
+   "page": "p. 23",
+   "description_es": "La celebraban en un merendero llamado La Capitana, el día de la Virgen de Covadonga. La gente de Luarca iba a verla y muchos se reían de ellos. La pasaron a La Figal. El autor lo recuerda de cuando era niño y no da el año.",
+   "speaker": "press",
+   "date_kind": "unknown",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "insult",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "pal28": {
+   "title_es": "Los vaqueiros bailan en el palacio real de Madrid",
+   "type": "EVERYDAY",
+   "date": "1928",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "source": "es34",
+   "page": "p. 24",
+   "description_es": "Fue en las fiestas por los cinco años de la dictadura de Primo de Rivera. Los vaqueiros enviaron un grupo y lo organizó Rogelia, que dirigía sus coros.",
+   "speaker": "press"
+  }
+ },
+ "claims": [
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "fe82",
+   "page": "p. 2",
+   "value": "COM.VAQUEIRO",
+   "term": "Vaqueiros",
+   "stance": "affirms",
+   "date": "1882-04-17",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "ti82",
+   "page": "p. 3",
+   "object": "E-886ccaa03c28",
+   "value": "mentioned",
+   "quote": "Origen de los vaqueiros en el Principado de Asturias"
+  },
+  {
+   "subject": "P-1a535c6eaac6",
+   "predicate": "takes_part_in",
+   "source": "co82",
+   "page": "p. 4",
+   "object": "E-886ccaa03c28",
+   "value": "mentioned",
+   "quote": "rectificando el Sr. D. Bernardo Acebedo y Huelves",
+   "note": "Es el anuncio, del día anterior. Dice que la reunión era a las ocho y media de la noche en el Centro de Asturianos, y que la discusión venía de una sesión anterior."
+  },
+  {
+   "subject": "P-84d4081b7e07",
+   "predicate": "takes_part_in",
+   "source": "fe82",
+   "page": "p. 2",
+   "object": "E-886ccaa03c28",
+   "value": "mentioned",
+   "quote": "haciendo uso de la palabra sobre el mismo tema el Sr. D. Juan Menendez Pidal",
+   "note": "Es el anuncio, del día anterior."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "li82",
+   "page": "p. 3",
+   "object": "no82",
+   "value": "mentioned",
+   "quote": "Los socios atraídos por el anuncio se fueron sin conocer el origen de los vaqueiros."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "as03",
+   "page": "p. 2",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1903-09",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "as03",
+   "page": "p. 2",
+   "value": "Van a las romerías de Asturias como los demás vecinos",
+   "date": "1903-09",
+   "speaker": "press",
+   "quote": "desde el primer personaje de la provincia hasta los caldereros del Nalón ó los vaqueiros de la más alta braña"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "pr07",
+   "page": "p. 1",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1907-11-08",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "pr07",
+   "page": "p. 1",
+   "value": "Hacen dibujos en los zuecos, en las cucharas de madera y en los palos de los cayados",
+   "date": "1907-11-08",
+   "speaker": "press",
+   "quote": "esos dibujos de los vaqueiros de Asturias, que hacen éstos en los zuecos, en las cucharas de madera y en los palos de las cayadas",
+   "note": "El periódico habla de los tatuajes de los maoríes y los compara con esos dibujos."
+  },
+  {
+   "subject": "P-1a535c6eaac6",
+   "predicate": "other",
+   "source": "as18",
+   "page": "p. 2",
+   "value": "En 1918 una revista lo llama el cronista de los vaqueiros",
+   "date": "1918-04",
+   "speaker": "press",
+   "quote": "el cronista de los vaqueiros"
+  },
+  {
+   "subject": "P-1a535c6eaac6",
+   "predicate": "other",
+   "source": "as19",
+   "page": "p. 5",
+   "value": "En 1919 su libro sobre los vaqueiros está en una lista de obras principales sobre Asturias",
+   "date": "1919-12",
+   "speaker": "press",
+   "speaker_id": "P-68ca975921ab",
+   "quote": "Los Vaqueiros de Alzada en Asturias"
+  },
+  {
+   "subject": "P-68ca975921ab",
+   "predicate": "other",
+   "source": "as19",
+   "page": "p. 5",
+   "value": "En 1919 firma con su nombre entero, Antonio Balbín y Villaverde",
+   "note": "En 1916 firmaba en la misma revista «A. Balbín» y reseñó el mismo libro. Que sea la misma persona se deduce de eso.",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 85,
+   "speaker": "researcher",
+   "arguments": [
+    "Misma revista, mismo apellido e inicial, y mismo libro en 1916 y en 1919"
+   ]
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "sf19",
+   "page": "p. 4",
+   "object": "gij19",
+   "value": "mentioned",
+   "quote": "Los Vaqueiros de alzada, etc."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "ar22",
+   "page": "p. 3",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1922-06",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "ar22",
+   "page": "p. 3",
+   "value": "Sus casas de las brañas son chozas de piedra sin labrar con techo de paja, como las de Susañe, en León",
+   "date": "1922-06",
+   "speaker": "scholar",
+   "quote": "de las brañas asturianas, en que viven los vaqueiros de alzada",
+   "note": "El artículo describe las casas de Susañe y las llama hermanas de las gallegas y de las brañas."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "im27",
+   "page": "p. 3",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1927-10-07",
+   "speaker": "press",
+   "speaker_id": "san"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "im27",
+   "page": "p. 3",
+   "object": "E-182b3c003ad2",
+   "value": "affected",
+   "speaker": "press",
+   "speaker_id": "san",
+   "quote": "“De aquí no pasarán los vaqueiros” se puede aún leer borrosamente en las piedras que allí limitan el pórtico y el lugar sagrado",
+   "note": "Habla de «algunas iglesucas del Norte» y no nombra ninguna."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "im27",
+   "page": "p. 3",
+   "value": "En 1927 ya entran en la iglesia mezclados con los demás, y también las mujeres",
+   "date": "1927-10-07",
+   "speaker": "press",
+   "speaker_id": "san",
+   "quote": "Y los vaqueiros han pasado. Y también las vaqueiras, entremezcladas con ellos"
+  },
+  {
+   "subject": "san",
+   "predicate": "other",
+   "source": "im27",
+   "page": "p. 3",
+   "value": "Firma un artículo sobre las mujeres en la iglesia",
+   "date": "1927-10-07"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "li28",
+   "page": "p. 2",
+   "object": "E-16022c5af146",
+   "value": "mentioned",
+   "quote": "una comunicación sobre antiguas costumbres extinguidas ya de los vaqueros de Alzada en Asturias"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "ll28",
+   "page": "p. 2",
+   "object": "E-16022c5af146",
+   "value": "mentioned",
+   "quote": "antiguas costumbres, extinguidas ya, de los Vaqueros de Alzada en Asturias"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "vo30",
+   "page": "p. 7",
+   "value": "La revista de montaña Peñalara publica en 1930 un artículo sobre ellos, de un autor llamado Barras",
+   "date": "1930-09-24",
+   "speaker": "press",
+   "quote": "el de Barras sobre los Vaqueiros de Alzada"
+  },
+  {
+   "subject": "uria",
+   "predicate": "takes_part_in",
+   "source": "im30",
+   "page": "p. 2",
+   "object": "uria30",
+   "value": "author",
+   "quote": "Origen de la tradición o leyenda que atribuye ascendencia morisca a los vaqueros de alzada de Asturias"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "so30",
+   "page": "p. 3",
+   "object": "uria30",
+   "value": "mentioned"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "so32",
+   "page": "p. 2",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1932-04-13",
+   "speaker": "press",
+   "speaker_id": "eug"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "so32",
+   "page": "p. 2",
+   "value": "REL.MORISCO",
+   "term": "origen morisco",
+   "stance": "reports",
+   "date": "1932-04-13",
+   "speaker": "press",
+   "speaker_id": "eug",
+   "modality": "alleged",
+   "grounds": [
+    "descent"
+   ],
+   "quote": "La versión vulgar que le asigna origen morisco fué aceptada por muchos escritores."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "so32",
+   "page": "p. 2",
+   "value": "REL.MORISCO",
+   "term": "morisca",
+   "stance": "denies",
+   "date": "1932-04-13",
+   "speaker": "scholar",
+   "speaker_id": "uria",
+   "grounds": [
+    "descent"
+   ],
+   "quote": "las causas que debieron concurrir para formar la leyenda morisca que impugna",
+   "note": "Lo cuenta la reseña de Eugenia Astur. Dice que Uría se apoya en documentos del Archivo de Simancas. El folleto no se ha leído."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "so32",
+   "page": "p. 2",
+   "value": "Según una reseña de 1932, vivieron siempre aparte y despreciados hasta hacía muy poco",
+   "date": "1932-04-13",
+   "speaker": "press",
+   "speaker_id": "eug",
+   "quote": "que vivió siempre aislada y denigrada hasta muy cercanos tiempos"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "so32",
+   "page": "p. 2",
+   "value": "COM.AGOTE",
+   "term": "agotes",
+   "stance": "compares",
+   "date": "1932-04-13",
+   "speaker": "press",
+   "speaker_id": "eug"
+  },
+  {
+   "subject": "P-1a535c6eaac6",
+   "predicate": "other",
+   "source": "so32",
+   "page": "p. 2",
+   "value": "En 1932 dicen que su libro tiene algunos errores, pero mucha autoridad y varias ediciones",
+   "date": "1932-04-13",
+   "speaker": "press",
+   "speaker_id": "eug"
+  },
+  {
+   "subject": "eug",
+   "predicate": "other",
+   "source": "so32",
+   "page": "p. 2",
+   "value": "Firma una reseña del trabajo de Juan Uría sobre los vaqueiros",
+   "date": "1932-04-13"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "es34",
+   "page": "p. 23",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1934-01-20",
+   "speaker": "press",
+   "speaker_id": "cas"
+  },
+  {
+   "subject": "cas",
+   "predicate": "resides_in",
+   "source": "es34",
+   "page": "p. 23",
+   "value": "Luarca (Asturias)",
+   "date": "..1934-01-20",
+   "speaker": "self",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "cas",
+   "predicate": "other",
+   "source": "es34",
+   "page": "pp. 23 y 24",
+   "value": "Firma un reportaje sobre los vaqueiros, con fotografías de Camilo Gómez",
+   "date": "1934-01-20"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "es34",
+   "page": "p. 23",
+   "value": "Bajaban a Luarca varias veces por semana en grupos pequeños, casi todos de mujeres",
+   "date": "..1934-01-20",
+   "speaker": "witness",
+   "speaker_id": "cas",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "es34",
+   "page": "p. 23",
+   "value": "Bailaban al son de castañuelas, un pandero y una sartén que tocaban con una llave",
+   "date": "..1934-01-20",
+   "speaker": "witness",
+   "speaker_id": "cas",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "es34",
+   "page": "p. 23",
+   "object": "figal",
+   "value": "author",
+   "speaker": "witness",
+   "speaker_id": "cas",
+   "quote": "como muchos se mofaban de ella, los austeros hijos de la montaña acordaron irse más lejos"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "es34",
+   "page": "p. 23",
+   "object": "E-182b3c003ad2",
+   "value": "affected",
+   "speaker": "press",
+   "speaker_id": "cas",
+   "quote": "tenían un lugar señalado para ellos, limitado por una raya que no podían pasar",
+   "note": "Habla de «algunas aldeas» y no las nombra."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "es34",
+   "page": "p. 23",
+   "value": "En 1934 dicen que el desprecio ya ha desaparecido: se los recibe bien, se les compra ganado y manteca, y los llaman para bailar en fiestas",
+   "date": "1934-01-20",
+   "speaker": "press",
+   "speaker_id": "cas"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "es34",
+   "page": "p. 23",
+   "value": "Ubaldo Rico cree que una parte de ellos viene de los normandos. Otros los tienen por descendientes de celtas o de mozárabes",
+   "date": "1934-01-20",
+   "speaker": "press",
+   "speaker_id": "cas",
+   "modality": "alleged",
+   "note": "Son teorías que el reportaje cuenta sin pruebas."
+  },
+  {
+   "subject": "rico",
+   "predicate": "occupation",
+   "source": "es34",
+   "page": "p. 23",
+   "value": "Profesor y escritor",
+   "term": "profesor y literato",
+   "date": "1934-01-20"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "es34",
+   "page": "p. 23",
+   "object": "E-2bfa0905c509",
+   "value": "affected",
+   "speaker": "press",
+   "speaker_id": "cas",
+   "note": "Dice que bajaron de sus montañas para rendir homenaje al hijo mayor de Alfonso XIII, nueve o diez años antes. Que sea la visita de 1925 a Luarca se deduce de la fecha."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "takes_part_in",
+   "source": "es34",
+   "page": "p. 24",
+   "object": "pal28",
+   "value": "affected"
+  },
+  {
+   "subject": "rog",
+   "predicate": "takes_part_in",
+   "source": "es34",
+   "page": "p. 24",
+   "object": "pal28",
+   "value": "author",
+   "quote": "La organizadora de todos estos festejos fué la popular Rogelia"
+  },
+  {
+   "subject": "rog",
+   "predicate": "group",
+   "source": "es34",
+   "page": "p. 24",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1934-01-20",
+   "speaker": "press",
+   "speaker_id": "cas",
+   "note": "Es el pie de una fotografía de vaqueiros con traje de fiesta."
+  },
+  {
+   "subject": "rog",
+   "predicate": "occupation",
+   "source": "es34",
+   "page": "p. 24",
+   "value": "Dirige coros e inventa coplas",
+   "term": "directora de coros",
+   "date": "..1934-01-20",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "rog",
+   "predicate": "occupation",
+   "source": "es34",
+   "page": "p. 24",
+   "value": "Vende huevos y manteca en Luarca",
+   "term": "vender los huevos y la manteca",
+   "date": "1928..1934-01-20",
+   "date_kind": "within"
+  },
+  {
+   "subject": "rog",
+   "predicate": "possibly_same",
+   "source": "es34",
+   "page": "p. 24",
+   "object": "P-f37b51532485",
+   "date": "1934-01-20",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 60,
+   "arguments": [
+    "El mismo nombre poco común, el mismo papel de directora de los bailes y la misma comarca de Luarca",
+    "En contra: en 1909 bailó también otra Rogelia, Rogelia Redruello Acero, de Caborno"
+   ],
+   "note": "En 1909 un periódico la llamó «Da. Rogelio Gayo»."
+  },
+  {
+   "subject": "rog",
+   "predicate": "was_in",
+   "source": "es34",
+   "page": "p. 24",
+   "value": "Luarca (Asturias)",
+   "date": "..1934-01-20",
+   "note": "Bajaba a vender. No vivía allí.",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "es34",
+   "page": "p. 24",
+   "value": "Traje de los hombres: calzón corto, medias de lana blanca, chaqueta corta, chaleco de pana y montera. En 1934 solo se lo ponen en las grandes fiestas",
+   "date": "1934-01-20",
+   "speaker": "press",
+   "speaker_id": "cas"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "es34",
+   "page": "p. 24",
+   "value": "En las bodas, unos jóvenes a caballo van detrás del carro con las cosas de la novia y disparan al aire",
+   "date": "1934-01-20",
+   "speaker": "press",
+   "speaker_id": "cas"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "es34",
+   "page": "p. 24",
+   "value": "Una canción suya habla de los jóvenes que se marchan y de las vaqueiras que lloran",
+   "date": "1934-01-20",
+   "speaker": "press",
+   "speaker_id": "cas",
+   "note": "El reportaje dice que la cantaban las niñas cuando los jóvenes se iban a la guerra."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "ee35",
+   "page": "p. 34",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros de alzada",
+   "stance": "affirms",
+   "date": "1935-11",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "ee35",
+   "page": "p. 34",
+   "value": "Sus canciones y bailes son muy conocidos en Laciana y en el valle de Fornela, en León. En el verano de 1935 los pusieron allí en discos de gramófono",
+   "date": "1935",
+   "speaker": "press"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "group",
+   "source": "rb36",
+   "page": "p. 33",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1936-07-15",
+   "speaker": "press",
+   "speaker_id": "fed"
+  },
+  {
+   "subject": "ave",
+   "predicate": "group",
+   "source": "rb36",
+   "page": "p. 33",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiras",
+   "stance": "affirms",
+   "date": "1936-07-15",
+   "speaker": "self",
+   "grounds": [
+    "descent"
+   ],
+   "note": "Lo cuenta Federica Montseny, que se lo oyó decir. Se refiere a la familia de su madre."
+  },
+  {
+   "subject": "ave",
+   "predicate": "other",
+   "source": "rb36",
+   "page": "p. 33",
+   "value": "Explicaba que su segundo apellido, Mallada, venía de majada y de los rebaños de los vaqueiros",
+   "date": "1936-07-15",
+   "speaker": "self",
+   "quote": "De ahí su segundo apellido, Mallada, derivado de majada",
+   "note": "Es lo que él creía. Un apellido no prueba el origen de nadie. El artículo no da su primer apellido en la página leída."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "other",
+   "source": "rb36",
+   "page": "p. 33",
+   "value": "En 1936 una anarquista cuenta que vivían libres, «sin dios y sin ley», y ella misma lo llama leyenda",
+   "date": "1936-07-15",
+   "speaker": "press",
+   "speaker_id": "fed",
+   "modality": "alleged",
+   "quote": "¡Bella leyenda, que escuché con encanto!",
+   "note": "El artículo dice que no eran cristianos. Otras fuentes de esta base los muestran en la iglesia, en un sitio aparte."
+  },
+  {
+   "subject": "fed",
+   "predicate": "other",
+   "source": "rb36",
+   "page": "p. 35",
+   "value": "Firma el relato de un viaje por Mieres y Turón",
+   "date": "1936-07-15",
+   "quote": "FEDERICA MONTSENY"
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Juan Uría y Ríu, folleto sobre la leyenda del origen morisco de los vaqueros de alzada, Sociedad Española de Antropología, Etnografía y Prehistoria. Usa documentos del Archivo de Simancas",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Asturias",
+   "seen_in": "El Sol, 13 de abril de 1932, p. 2"
+  },
+  {
+   "what": "Notas de Francisco Martínez Marina sobre los vaqueiros, siglo XVIII",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Asturias",
+   "seen_in": "El Sol, 13 de abril de 1932, p. 2"
+  },
+  {
+   "what": "Revista Peñalara, 1930: artículo de Barras sobre los vaqueiros de alzada",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Asturias",
+   "seen_in": "La Voz, 24 de septiembre de 1930, p. 7"
+  }
+ ],
+ "readings": [
+  {
+   "source": "ti82",
+   "images_read": "el anuncio",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "co82",
+   "images_read": "la sección de reuniones",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "fe82",
+   "images_read": "el anuncio",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "li82",
+   "images_read": "la noticia",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "as03",
+   "images_read": "el pasaje de la p. 2 y la firma",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "pr07",
+   "images_read": "el pasaje de la p. 1",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "as18",
+   "images_read": "el pasaje de la p. 2 y la firma",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "sf19",
+   "images_read": "el programa entero del acto",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "as19",
+   "images_read": "la lista de obras y la firma",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "ar22",
+   "images_read": "el pasaje de la p. 3",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "im27",
+   "images_read": "el pasaje de la p. 3 y la firma",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "li28",
+   "images_read": "la noticia entera de la sesión",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "ll28",
+   "images_read": "la noticia de la sesión",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "vo30",
+   "images_read": "la noticia sobre la revista",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "im30",
+   "images_read": "la noticia de la sesión",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "so30",
+   "images_read": "la noticia de la sesión",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "so32",
+   "images_read": "la reseña entera",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "es34",
+   "images_read": "las dos páginas del reportaje",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "ee35",
+   "images_read": "el pasaje de la p. 34",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rb36",
+   "images_read": "la p. 33 y el final con la firma, p. 35",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}
