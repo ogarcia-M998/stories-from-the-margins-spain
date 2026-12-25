@@ -1,4 +1,4 @@
-# Data, release 6.0.5
+# Data, release 6.0.6
 
 | File | What it is |
 |---|---|
