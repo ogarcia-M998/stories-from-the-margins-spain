@@ -67,3 +67,6 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [vaqueiros-torayo-13](vaqueiros-torayo-13/report.md) | 6.0.34 | The lawsuit over the pastures of Torayo, 1581-1589, read whole |
 | [vaqueiros-modreros-14](vaqueiros-modreros-14/report.md) | 6.0.34 | The cattle and the braña of Domingo Rubio, Los Cuartos and Modreros, 1619-1624 |
 | [inquisicion-tarragona-01](inquisicion-tarragona-01/report.md) | 6.0.35 | People condemned and reconciled by the Inquisition in Tarragona, 1501 |
+| [gitanos-mombeltran-1595-01](gitanos-mombeltran-1595-01/report.md) | 6.0.36 | The lawsuit of Jorge de Soto and Francisco Hernández, Mombeltrán, 1595: whole text |
+| [inquisicion-barcelona-01](inquisicion-barcelona-01/report.md) | 6.0.36 | The first penitents of the Inquisition in Barcelona, 1487-1488 |
+| [inquisicion-barcelona-02](inquisicion-barcelona-02/report.md) | 6.0.36 | The people burnt by the Inquisition in Barcelona in January and May 1488 |
