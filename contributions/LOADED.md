@@ -66,3 +66,4 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [vaqueiros-tineo-12](vaqueiros-tineo-12/report.md) | 6.0.34 | Who is a vaquero de alzada? The braña of Cerecedo del Monte, Tineo, 1577-1587 |
 | [vaqueiros-torayo-13](vaqueiros-torayo-13/report.md) | 6.0.34 | The lawsuit over the pastures of Torayo, 1581-1589, read whole |
 | [vaqueiros-modreros-14](vaqueiros-modreros-14/report.md) | 6.0.34 | The cattle and the braña of Domingo Rubio, Los Cuartos and Modreros, 1619-1624 |
+| [inquisicion-tarragona-01](inquisicion-tarragona-01/report.md) | 6.0.35 | People condemned and reconciled by the Inquisition in Tarragona, 1501 |
