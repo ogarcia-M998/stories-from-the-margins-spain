@@ -134,3 +134,16 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [vaqueiros-libros-20](vaqueiros-libros-20/report.md) | 6.0.42 | Eleven books on the vaqueiros, 1826-1906 |
 | [vaqueiros-madoz-21](vaqueiros-madoz-21/report.md) | 6.0.42 | Fourteen brañas in the dictionary of Madoz, 1845-1850 |
 | [quincalleros-gaceta-muestra-01](quincalleros-gaceta-muestra-01/report.md) | 6.0.42 | Sample of 1,170 issues of the Gaceta: how much of the rise comes from the source (no batch) |
+| [pares-imagenes-09](pares-imagenes-09/report.md) | 6.0.43 | Three lawsuits for freedom read in their images: 1513, 1546 and 1555 |
+| [gitanos-cataluna-1729-01](gitanos-cataluna-1729-01/report.md) | 6.0.43 | The census of the Gitanos of Catalonia, 1729 |
+| [gitanos-1684-1816-01](gitanos-1684-1816-01/report.md) | 6.0.43 | Eight papers on Gitanos, 1684-1816 |
+| [gitanos-puerto-real-1783-1785-01](gitanos-puerto-real-1783-1785-01/report.md) | 6.0.43 | The Gitanos of Puerto Real, 1783-1785 |
+| [presas-madrid-24](presas-madrid-24/report.md) | 6.0.43 | Women locked up in Madrid, 1815-1817 |
+| [presas-valladolid-25](presas-valladolid-25/report.md) | 6.0.43 | Women locked up in the Galera of Valladolid, 1820-1833 |
+| [quincalleros-valladolid-22](quincalleros-valladolid-22/report.md) | 6.0.43 | Ten criminal cases of quincalleros in Valladolid |
+| [quincalleros-pares-23](quincalleros-pares-23/report.md) | 6.0.43 | Nine documents on quincalleros outside the police notices, 1771-1833 |
+| [redes-vaqueiros-01](redes-vaqueiros-01/report.md) | 6.0.43 | Family ties of the vaqueiros, first batch |
+| [redes-vaqueiros-02](redes-vaqueiros-02/report.md) | 6.0.43 | Family ties of the vaqueiros, second batch |
+| [redes-agotes-01](redes-agotes-01/report.md) | 6.0.43 | Family ties of the agotes |
+| [redes-gitanos-01](redes-gitanos-01/report.md) | 6.0.43 | Ties between Gitanos already here |
+| [redes-alunda-01](redes-alunda-01/report.md) | 6.0.43 | Proposals of kinship in the Alunda families, from double surnames |
