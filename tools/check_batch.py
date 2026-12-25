@@ -61,6 +61,10 @@ def worse(d):
             if len(b)<0.8*len(a): A.append(f'{w}: the new text is shorter ({len(a)} to {len(b)} letters). Is everything still there?')
         if a and f and 'date' in f and a!=b and a.startswith(b): E.append(f'{w}: {b} is vaguer than {a}')
     return E,A
+def loaded():
+    """-> the batches that are already in the database, and since which release"""
+    p=os.path.join(BASE,'contributions','LOADED.md')
+    return dict(re.findall(r'^\| \[?`?([\w-]+)`?(?:\]\([^)]*\))? \| ([\d.]+) \|',open(p,encoding='utf-8').read(),re.M)) if os.path.exists(p) else {}
 def main(args):
     if not args: print(__doc__); return 2
     known=find.identifiers(); wrong=0
@@ -71,7 +75,9 @@ def main(args):
             try: d=json.load(open(p,encoding='utf-8'))
             except Exception as x: print(f'{p}: unreadable JSON: {x}'); wrong=1; continue
             E,A=VA.validate(d,p,known); lost=[r for r in d.get('reports') or [] if not os.path.isfile(os.path.join(BASE,'contributions',str(r)))]
-            e,a=worse(d); E+=e; A+=a
+            when=loaded().get(str(d.get('batch')))   # its corrections are already made: "before" is no longer what the database says
+            if when: print(f'{d["batch"]} is already in the database, since release {when}. To change it now, write a new batch with corrections')
+            else: e,a=worse(d); E+=e; A+=a
             E+=[f'reports: contributions/{r} is not there' for r in lost]
             print(f'{p}: {len(E)} errors, {len(A)} warnings | '+', '.join(f'{len(d.get(k) or [])} {k}' for k in('sources','persons','collectives','events','claims')))
             for n,L in(('ERROR',E),('warning',A)):

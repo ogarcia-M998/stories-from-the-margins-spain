@@ -196,6 +196,7 @@ The people are invented.
 |---|---|
 | Correct a slip of ours: a shelfmark, a page, a date | `python3 tools/correct.py F-… shelfmark="…" --cause entry --reason "…"`, then build. It changes every batch that holds it, keeps the identifier and leaves a note |
 | Add facts to a batch already in | Copy it from `data/batches/` to `incoming/`, add, keep every `id`, bring it in |
+| Correct a claim that the builder made from the fields of an event | Change the field. If the old claim must stay beside the new one, write it out in `claims` with its `id`, its old value and source, `status: corrected`, `reason` and `superseded_by`: the builder then does not make it again |
 | Say that a claim is wrong | A decision `refute` ([decisions.md](decisions.md)). It stays, marked, with the reason |
 | Give a better reading of a passage | A new passage and a `checks` entry (above). The old one stays |
 | Contest what is said of somebody, as a descendant or a community | `objections`: `{"about":"P-…","kind":"harmful","raised_by":"…","raised_on":"…","text":"…","state":"open"}`. While it is open, the public copy leaves it out |
