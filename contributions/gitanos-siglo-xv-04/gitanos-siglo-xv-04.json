@@ -1,0 +1,206 @@
+{
+ "schema": 3,
+ "batch": "gitanos-siglo-xv-04",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-siglo-xv-04/report.md"
+ ],
+ "sources": {
+  "so": {
+   "id": "F-abc59c39e51a",
+   "title": "M. H. Sánchez Ortega, Los gitanos españoles desde su salida de la India hasta los primeros conflictos en la península, Espacio, Tiempo y Forma, serie IV, 7 (1994), pp. 319-354",
+   "type": "article",
+   "date": "1994",
+   "method": "study",
+   "url": "https://core.ac.uk/download/475129935.pdf"
+  },
+  "mus": {
+   "id": "F-48ffa1fb0fc6",
+   "title": "Museu Virtual del Poble Gitano a Catalunya",
+   "type": "other",
+   "method": "study",
+   "url": "https://www.museuvirtualgitano.cat/en/history/roma-in-catalonia/"
+  },
+  "sz": {
+   "id": "F-e3ddcf9c8520",
+   "title": "I. Szászdi León-Borja, Consideraciones sobre las cartas de seguro húngaras e hispanas a favor de los egipcianos, En la España Medieval, 28 (2005), pp. 213-227",
+   "type": "article",
+   "date": "2005",
+   "method": "study",
+   "url": "https://revistas.ucm.es/index.php/ELEM/article/download/ELEM0505110213A/21859/23020"
+  }
+ },
+ "claims": [
+  {
+   "subject": "P-15cedab915ca",
+   "predicate": "called",
+   "source": "so",
+   "value": "Hacques",
+   "term_unconfirmed": "Hacques",
+   "speaker": "administration",
+   "date": "1460-03-04",
+   "page": "p. 328"
+  },
+  {
+   "subject": "P-547e73004d63",
+   "predicate": "called",
+   "source": "mus",
+   "value": "en Jacme",
+   "term_unconfirmed": "en Jacme",
+   "speaker": "administration",
+   "date": "1460-05-23"
+  },
+  {
+   "subject": "P-15cedab915ca",
+   "predicate": "possibly_same",
+   "source": "so",
+   "object": "P-d102cc7ff4aa",
+   "probability": 40,
+   "arguments": [
+    "+ mismo nombre y título; unas cien personas en 1460 y hasta cincuenta en 1470, que es una compañía de tamaño parecido si se había partido",
+    "- diez años sin noticia; en 1460 va a Santiago y en 1470 alega una penitencia del papa; en 1460 no se nombra a su mujer",
+    "- ningún papel leído cita al otro; Jacobo es el nombre más repetido entre estos condes y pudo pasar de padre a hijo"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "P-15cedab915ca",
+   "predicate": "possibly_same",
+   "source": "so",
+   "object": "P-1aa90512a505",
+   "probability": 25,
+   "arguments": [
+    "+ una lista del estudio llama Jacobo al conde de Tarazona",
+    "+ diecinueve días y unos 92 kilómetros en línea recta, hacia el noroeste, que es camino de Santiago",
+    "- el texto del mismo estudio y otro autor lo llaman Tomás",
+    "- quien ya tenía carta del rey del 4 de marzo no necesitaba otra el 23"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "P-546bcf61ec40",
+   "predicate": "possibly_same",
+   "source": "so",
+   "object": "P-8e6e7677313e",
+   "probability": 70,
+   "arguments": [
+    "+ mismo nombre y título, cuatro años y medio después",
+    "+ en 1471 y 1472 el mismo rey da cartas a los condes Jacobo, Martín y Miguel, y en 1475 el conde Juan nombra como enemigos a los condes Martín, Miguel y Jacobo: los mismos tres",
+    "- las cartas solo se conocen por estudios"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "P-8e6e7677313e",
+   "predicate": "possibly_same",
+   "source": "so",
+   "object": "P-995c820354ff",
+   "probability": 50,
+   "arguments": [
+    "+ mismo nombre y título, cinco años después",
+    "+ la carta que nombra al Jacobo de 1475 se da en Burgos, y la de 1480 en Medina del Campo: los dos andan en asuntos de Castilla",
+    "- en 1475 solo lo nombra su enemigo, sin decir dónde está",
+    "- ningún papel leído cita al otro; Jacobo es el nombre más repetido entre estos condes y pudo pasar de padre a hijo"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "P-d102cc7ff4aa",
+   "predicate": "possibly_same",
+   "source": "sz",
+   "object": "P-715067937d62",
+   "probability": 40,
+   "arguments": [
+    "+ el estudio cree posible que sean el mismo",
+    "+ mismo nombre y título; los dos alegan una penitencia mandada por el papa",
+    "- veintiún años; la mujer, Luisa, no aparece en 1491",
+    "- la petición de 1491 es la misma que presentan los condes Felipo y Luis: es un formulario y no un recuerdo propio",
+    "- ningún papel leído cita al otro; Jacobo es el nombre más repetido entre estos condes y pudo pasar de padre a hijo"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "H-db3a81478de9",
+   "what": "probability",
+   "before": "60.0",
+   "after": "70",
+   "cause": "omitted_context",
+   "reason": "Hay unos 258 kilómetros en línea recta de Daroca a Igualada, y ochenta días. Al ir en dirección contraria, no pudo llegar a Santiago y volver con mujeres y niños: serían cerca de 1.470 kilómetros en línea recta. Pero en Igualada dicen que sigue de camino a Santiago, así que cabe que el viaje no tuviera prisa o que sirviera de razón para moverse. El conde Martín hace el mismo giro: de Daroca, el 4 de abril, a Castelló, el 21."
+  },
+  {
+   "about": "H-c6ce4599336e",
+   "what": "probability",
+   "before": "50.0",
+   "after": "65",
+   "cause": "omitted_context",
+   "reason": "En Murcia pidió ayuda para volver a su tierra, y Zaragoza está en ese camino, a unos 409 kilómetros en línea recta y seis meses. El duque Paulo, que en 1470 va detrás de Jacobo en Andújar, tiene también carta de Zaragoza, de junio de 1470, y pasa también por Murcia, en enero de 1471."
+  },
+  {
+   "about": "H-681e867caa4f",
+   "what": "probability",
+   "before": "45.0",
+   "after": "50",
+   "cause": "omitted_context",
+   "reason": "Entre 1470 y 1480 hay dos noticias más de un conde Jacobo, en 1471 y en 1475: ningún silencio pasa de cinco años. I. Szászdi cree posible que el Jacobo de 1470 y el de 1480 sean el de 1491."
+  },
+  {
+   "about": "H-0c0fa6e89216",
+   "what": "probability",
+   "before": "55.0",
+   "after": "70",
+   "cause": "omitted_context",
+   "reason": "Un conde Luis tiene carta en Barcelona el 24 de enero de 1486, como Jacobo, según la lista de Sánchez Ortega. En marzo de 1491 un conde Luis pide en Sevilla la misma carta que Jácomo. Que se repita la pareja pesa más que el nombre solo. La carta de Luis de 1486 no se ha visto."
+  },
+  {
+   "about": "H-61fd4e0f5fa1",
+   "what": "probability",
+   "before": "40.0",
+   "after": "50",
+   "cause": "omitted_context",
+   "reason": "La noticia de 1486 parte en dos el silencio de once años. I. Szászdi cree posible que sean el mismo, «o un hijo con el mismo nombre»."
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "so",
+   "reference": "A. López de Meneses, La inmigración gitana en España en el siglo XV (1968), con los registros de la Cancillería de Juan II",
+   "stated_by": "scholar",
+   "event": "E-a6102def63fb"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Carta del infante Enrique al conde Luis de Egipto Menor, Barcelona, 24 de enero de 1486, el mismo día que la de Jacobo",
+   "seen_in": "M. H. Sánchez Ortega (1994), p. 331, n. 18",
+   "date": "1486-01-24",
+   "place": "Barcelona",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "note": "Buscar en ACA, Cancillería, reg. 3802, junto a los ff. 13v-14v, y en los registros vecinos"
+  },
+  {
+   "what": "Texto de las cartas de Juan II a los condes Jacobo de 1460, 1471 y 1475: si citan una carta anterior, dirían si es el mismo hombre",
+   "seen_in": "G. Navarro Espinach (2022), p. 120",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "note": "ACA, Cancillería, regs. 3371, 3442, 3971, 3385-3390, 3512, 3514 y 3519: no están en línea"
+  }
+ ]
+}
