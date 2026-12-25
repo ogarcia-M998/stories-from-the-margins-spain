@@ -1,0 +1,1511 @@
+{
+ "schema": 3,
+ "batch": "vaqueiros-madoz-21",
+ "study": "vaqueiros",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vaqueiros-madoz-21/report.md"
+ ],
+ "sources": {
+  "sil": {
+   "shelfmark": "P. Madoz, Diccionario geográfico-estadístico-histórico de España, tomo XIV (Madrid, 1845-1850), art. SILVAMAYOR",
+   "type": "book",
+   "date": "1845..1850",
+   "url": "https://archive.org/details/diccionariogeogr14mado/page/399/mode/1up",
+   "method": "image"
+  },
+  "art": {
+   "shelfmark": "P. Madoz, Diccionario geográfico-estadístico-histórico de España, tomo II (Madrid, 1845-1850), art. ARTOSA",
+   "type": "book",
+   "date": "1845..1850",
+   "url": "https://archive.org/details/diccionariogeogr02mado/page/607/mode/1up",
+   "method": "image"
+  },
+  "bst": {
+   "shelfmark": "P. Madoz, Diccionario geográfico-estadístico-histórico de España, tomo IV (Madrid, 1845-1850), art. BUSANTIANE",
+   "type": "book",
+   "date": "1845..1850",
+   "url": "https://archive.org/details/diccionariogeogr04mado/page/670/mode/1up",
+   "method": "image"
+  },
+  "bsc": {
+   "shelfmark": "P. Madoz, Diccionario geográfico-estadístico-histórico de España, tomo IV (Madrid, 1845-1850), art. BUSECO",
+   "type": "book",
+   "date": "1845..1850",
+   "url": "https://archive.org/details/diccionariogeogr04mado/page/671/mode/1up",
+   "method": "image"
+  },
+  "bsm": {
+   "shelfmark": "P. Madoz, Diccionario geográfico-estadístico-histórico de España, tomo IV (Madrid, 1845-1850), art. BUSMENTE",
+   "type": "book",
+   "date": "1845..1850",
+   "url": "https://archive.org/details/diccionariogeogr04mado/page/671/mode/1up",
+   "method": "image"
+  },
+  "brn": {
+   "shelfmark": "P. Madoz, Diccionario geográfico-estadístico-histórico de España, tomo IV (Madrid, 1845-1850), art. BRAÑUAS",
+   "type": "book",
+   "date": "1845..1850",
+   "url": "https://archive.org/details/diccionariogeogr04mado/page/433/mode/1up",
+   "method": "image"
+  },
+  "fol": {
+   "shelfmark": "P. Madoz, Diccionario geográfico-estadístico-histórico de España, tomo VIII (Madrid, 1845-1850), art. FOLGUERUN",
+   "type": "book",
+   "date": "1845..1850",
+   "url": "https://archive.org/details/diccionariogeogr08mado/page/117/mode/1up",
+   "method": "image"
+  },
+  "gal": {
+   "shelfmark": "P. Madoz, Diccionario geográfico-estadístico-histórico de España, tomo VIII (Madrid, 1845-1850), art. GALLINERO",
+   "type": "book",
+   "date": "1845..1850",
+   "url": "https://archive.org/details/diccionariogeogr08mado/page/284/mode/1up",
+   "method": "image"
+  },
+  "pue": {
+   "shelfmark": "P. Madoz, Diccionario geográfico-estadístico-histórico de España, tomo XIII (Madrid, 1845-1850), art. PUERCA (LA)",
+   "type": "book",
+   "date": "1845..1850",
+   "url": "https://archive.org/details/diccionariogeogr13mado/page/276/mode/1up",
+   "method": "image"
+  },
+  "tei": {
+   "shelfmark": "P. Madoz, Diccionario geográfico-estadístico-histórico de España, tomo XIV (Madrid, 1845-1850), art. TEIGEDIELLO",
+   "type": "book",
+   "date": "1845..1850",
+   "url": "https://archive.org/details/diccionariogeogr14mado/page/682/mode/1up",
+   "method": "image"
+  },
+  "gay": {
+   "shelfmark": "P. Madoz, Diccionario geográfico-estadístico-histórico de España, tomo VIII (Madrid, 1845-1850), art. GAYUELOS (LOS)",
+   "type": "book",
+   "date": "1845..1850",
+   "url": "https://archive.org/details/diccionariogeogr08mado/page/340/mode/1up",
+   "method": "image"
+  },
+  "lle": {
+   "shelfmark": "P. Madoz, Diccionario geográfico-estadístico-histórico de España, tomo X (Madrid, 1845-1850), art. LLENDEPIN",
+   "type": "book",
+   "date": "1845..1850",
+   "url": "https://archive.org/details/diccionariogeogr10madouoft/page/492/mode/1up",
+   "method": "image"
+  },
+  "rei": {
+   "shelfmark": "P. Madoz, Diccionario geográfico-estadístico-histórico de España, tomo XIII (Madrid, 1845-1850), art. REISIELLAS",
+   "type": "book",
+   "date": "1845..1850",
+   "url": "https://archive.org/details/diccionariogeogr13mado/page/408/mode/1up",
+   "method": "image"
+  },
+  "vus": {
+   "shelfmark": "P. Madoz, Diccionario geográfico-estadístico-histórico de España, tomo XVI (Madrid, 1845-1850), art. VUSPOULIN",
+   "type": "book",
+   "date": "1845..1850",
+   "url": "https://archive.org/details/diccionariogeogr16mado/page/416/mode/1up",
+   "method": "image"
+  },
+  "mun": {
+   "shelfmark": "P. Madoz, Diccionario geográfico-estadístico-histórico de España, tomo XI (Madrid, 1845-1850), art. MUÑAS (SAN JUAN DE)",
+   "type": "book",
+   "date": "1845..1850",
+   "url": "https://archive.org/details/diccionariogeogr11mado/page/690/mode/1up",
+   "method": "image"
+  },
+  "abe": {
+   "shelfmark": "P. Madoz, Diccionario geográfico-estadístico-histórico de España, tomo I (Madrid, 1845-1850), art. ABEDUL",
+   "type": "book",
+   "date": "1845..1850",
+   "url": "https://archive.org/details/diccionariogeogr01mado/page/43/mode/1up",
+   "method": "image"
+  }
+ },
+ "persons": {},
+ "collectives": {
+  "sil": {
+   "description_es": "Vecinos de la braña de Silvamayor, en la parroquia de San Miguel de Trevías, en Valdés",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Silvamayor (Valdés, Asturias)",
+   "level": "main",
+   "source": "sil",
+   "page": "p. 399"
+  },
+  "art": {
+   "description_es": "Vecinos de la braña de Artosa, en la parroquia de San Salvador de la Montaña de Rionegro, en Valdés",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Artosa (Valdés, Asturias)",
+   "level": "main",
+   "source": "art",
+   "page": "p. 607"
+  },
+  "bst": {
+   "description_es": "Vecinos de la braña de Busantiane, en la parroquia de San Salvador de la Montaña de Rionegro, en Navia",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Busantiane (Navia, Asturias)",
+   "level": "main",
+   "source": "bst",
+   "page": "p. 670"
+  },
+  "bsc": {
+   "description_es": "Vecinos de la braña de Buseco, en la parroquia de San Salvador de la Montaña de Rionegro, en Navia",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Buseco (Navia, Asturias)",
+   "level": "main",
+   "source": "bsc",
+   "page": "p. 671"
+  },
+  "bsm": {
+   "description_es": "Vecinos de la braña de Busmente, en la parroquia de San Pedro de Villayón, entonces en Navia",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Busmente (Villayón, Asturias)",
+   "level": "main",
+   "source": "bsm",
+   "page": "p. 671"
+  },
+  "brn": {
+   "description_es": "Vecinos de la braña de Brañuas, en la parroquia de Santa María de Oneta, entonces en Navia",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Brañuas (Villayón, Asturias)",
+   "level": "main",
+   "source": "brn",
+   "page": "p. 433"
+  },
+  "fol": {
+   "description_es": "Vecinos de la braña de Folguerun, en la parroquia de San Martín de Luiña, en Cudillero",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Folguerun (Cudillero, Asturias)",
+   "level": "main",
+   "source": "fol",
+   "page": "p. 117"
+  },
+  "gal": {
+   "description_es": "Vecinos de la braña de Gallinero, en la parroquia de San Martín de Luiña, en Cudillero",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Gallinero (Cudillero, Asturias)",
+   "level": "main",
+   "source": "gal",
+   "page": "p. 284"
+  },
+  "pue": {
+   "description_es": "Vecinos de la braña de La Puerca, en la parroquia de San Martín de Luiña, en Cudillero",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de La Puerca (Cudillero, Asturias)",
+   "level": "main",
+   "source": "pue",
+   "page": "p. 276"
+  },
+  "tei": {
+   "description_es": "Vecinos de la braña de Teigediello, en la parroquia de San Martín de Luiña, en Cudillero",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Teigediello (Cudillero, Asturias)",
+   "level": "main",
+   "source": "tei",
+   "page": "p. 682"
+  },
+  "gay": {
+   "description_es": "Vecinos de la braña de Los Gayuelos, en la parroquia de San Martín de Luiña, en Cudillero",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Los Gayuelos (Cudillero, Asturias)",
+   "level": "main",
+   "source": "gay",
+   "page": "p. 340"
+  },
+  "lle": {
+   "description_es": "Vecinos de la braña de Llendepín, en la parroquia de San Martín de Luiña, en Cudillero",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Llendepín (Cudillero, Asturias)",
+   "level": "main",
+   "source": "lle",
+   "page": "p. 492"
+  },
+  "rei": {
+   "description_es": "Vecinos de la braña de Reisiellas, en la parroquia de Santiago de Novellana, en Cudillero",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Reisiellas (Cudillero, Asturias)",
+   "level": "main",
+   "source": "rei",
+   "page": "p. 408"
+  },
+  "vus": {
+   "description_es": "Vecinos de la braña de Vuspoulin, en la parroquia de San Salvador de Brañalonga, en Tineo",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Vuspoulin (Tineo, Asturias)",
+   "level": "main",
+   "source": "vus",
+   "page": "p. 416"
+  },
+  "mun": {
+   "description_es": "Vaqueiros de las seis brañas de la parroquia de Muñas, en Valdés",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Muñas (Valdés, Asturias)",
+   "level": "main",
+   "source": "mun",
+   "page": "p. 690"
+  },
+  "abe": {
+   "description_es": "Vaqueros de la braña de Abedul, en Miranda",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Braña de Abedul (Miranda, Asturias)",
+   "level": "main",
+   "source": "abe",
+   "page": "p. 43"
+  }
+ },
+ "events": {},
+ "claims": [
+  {
+   "subject": "sil",
+   "predicate": "size",
+   "source": "sil",
+   "page": "p. 399",
+   "value": "60 vecinos y 301 almas",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "60 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "301 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Es la cifra que da el diccionario. No dice de qué año es la cuenta.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "sil",
+   "predicate": "group",
+   "source": "sil",
+   "page": "p. 399",
+   "value": "COM.VAQUEIRO",
+   "term": "braña de baqueiros",
+   "stance": "affirms",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "sil",
+   "predicate": "part_of",
+   "source": "sil",
+   "page": "p. 399",
+   "object": "C-e87c5d84acdd",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "art",
+   "predicate": "size",
+   "source": "art",
+   "page": "p. 607",
+   "value": "27 vecinos y 93 almas",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "27 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "93 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Es la cifra que da el diccionario. No dice de qué año es la cuenta.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "art",
+   "predicate": "group",
+   "source": "art",
+   "page": "p. 607",
+   "value": "COM.VAQUEIRO",
+   "term": "braña",
+   "stance": "affirms",
+   "grounds": [
+    "residence"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "art",
+   "predicate": "part_of",
+   "source": "art",
+   "page": "p. 607",
+   "object": "C-e87c5d84acdd",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "bst",
+   "predicate": "size",
+   "source": "bst",
+   "page": "p. 670",
+   "value": "23 vecinos y 200 almas",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "23 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "200 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Es la cifra que da el diccionario. No dice de qué año es la cuenta.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "bst",
+   "predicate": "group",
+   "source": "bst",
+   "page": "p. 670",
+   "value": "COM.VAQUEIRO",
+   "term": "braña",
+   "stance": "affirms",
+   "grounds": [
+    "residence"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "bst",
+   "predicate": "part_of",
+   "source": "bst",
+   "page": "p. 670",
+   "object": "C-e87c5d84acdd",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "bsc",
+   "predicate": "size",
+   "source": "bsc",
+   "page": "p. 671",
+   "value": "26 vecinos y 181 almas",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "26 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "181 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Es la cifra que da el diccionario. No dice de qué año es la cuenta.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "bsc",
+   "predicate": "group",
+   "source": "bsc",
+   "page": "p. 671",
+   "value": "COM.VAQUEIRO",
+   "term": "braña",
+   "stance": "affirms",
+   "grounds": [
+    "residence"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "bsc",
+   "predicate": "part_of",
+   "source": "bsc",
+   "page": "p. 671",
+   "object": "C-e87c5d84acdd",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "bsm",
+   "predicate": "size",
+   "source": "bsm",
+   "page": "p. 671",
+   "value": "56 vecinos y 282 almas",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "56 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "282 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Es la cifra que da el diccionario. No dice de qué año es la cuenta.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "bsm",
+   "predicate": "group",
+   "source": "bsm",
+   "page": "p. 671",
+   "value": "COM.VAQUEIRO",
+   "term": "braña",
+   "stance": "affirms",
+   "grounds": [
+    "residence"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "bsm",
+   "predicate": "part_of",
+   "source": "bsm",
+   "page": "p. 671",
+   "object": "C-e87c5d84acdd",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "brn",
+   "predicate": "size",
+   "source": "brn",
+   "page": "p. 433",
+   "value": "21 vecinos y 107 almas",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "21 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "107 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Es la cifra que da el diccionario. No dice de qué año es la cuenta.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "brn",
+   "predicate": "group",
+   "source": "brn",
+   "page": "p. 433",
+   "value": "COM.VAQUEIRO",
+   "term": "braña",
+   "stance": "affirms",
+   "grounds": [
+    "residence"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "brn",
+   "predicate": "part_of",
+   "source": "brn",
+   "page": "p. 433",
+   "object": "C-e87c5d84acdd",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fol",
+   "predicate": "size",
+   "source": "fol",
+   "page": "p. 117",
+   "value": "10 vecinos y 44 almas",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "10 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "44 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Es la cifra que da el diccionario. No dice de qué año es la cuenta.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "fol",
+   "predicate": "group",
+   "source": "fol",
+   "page": "p. 117",
+   "value": "COM.VAQUEIRO",
+   "term": "braña",
+   "stance": "affirms",
+   "grounds": [
+    "residence"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fol",
+   "predicate": "part_of",
+   "source": "fol",
+   "page": "p. 117",
+   "object": "C-e87c5d84acdd",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fol",
+   "predicate": "custom",
+   "source": "fol",
+   "page": "p. 117",
+   "value": "Cultivan escanda, maíz y otras cosas en una tierra pobre, y tienen hierba para el ganado",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "gal",
+   "predicate": "size",
+   "source": "gal",
+   "page": "p. 284",
+   "value": "16 vecinos y 67 almas",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "16 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "67 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Es la cifra que da el diccionario. No dice de qué año es la cuenta.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "gal",
+   "predicate": "group",
+   "source": "gal",
+   "page": "p. 284",
+   "value": "COM.VAQUEIRO",
+   "term": "braña",
+   "stance": "affirms",
+   "grounds": [
+    "residence"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "gal",
+   "predicate": "part_of",
+   "source": "gal",
+   "page": "p. 284",
+   "object": "C-e87c5d84acdd",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "gal",
+   "predicate": "custom",
+   "source": "gal",
+   "page": "p. 284",
+   "value": "Cultivan escanda, maíz y otras cosas en una tierra pobre, y tienen hierba para el ganado",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "pue",
+   "predicate": "size",
+   "source": "pue",
+   "page": "p. 276",
+   "value": "9 vecinos y 38 almas",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "9 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "38 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Es la cifra que da el diccionario. No dice de qué año es la cuenta.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "pue",
+   "predicate": "group",
+   "source": "pue",
+   "page": "p. 276",
+   "value": "COM.VAQUEIRO",
+   "term": "braña",
+   "stance": "affirms",
+   "grounds": [
+    "residence"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "pue",
+   "predicate": "part_of",
+   "source": "pue",
+   "page": "p. 276",
+   "object": "C-e87c5d84acdd",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "pue",
+   "predicate": "custom",
+   "source": "pue",
+   "page": "p. 276",
+   "value": "Cultivan escanda, maíz y otras cosas en una tierra pobre, y tienen hierba para el ganado",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "tei",
+   "predicate": "size",
+   "source": "tei",
+   "page": "p. 682",
+   "value": "9 vecinos y 37 almas",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "9 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "37 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Es la cifra que da el diccionario. No dice de qué año es la cuenta.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "tei",
+   "predicate": "group",
+   "source": "tei",
+   "page": "p. 682",
+   "value": "COM.VAQUEIRO",
+   "term": "braña",
+   "stance": "affirms",
+   "grounds": [
+    "residence"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "tei",
+   "predicate": "part_of",
+   "source": "tei",
+   "page": "p. 682",
+   "object": "C-e87c5d84acdd",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "tei",
+   "predicate": "custom",
+   "source": "tei",
+   "page": "p. 682",
+   "value": "Cultivan maíz, patatas, habas, trigo y escanda, y la tierra es fértil",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "gay",
+   "predicate": "size",
+   "source": "gay",
+   "page": "p. 340",
+   "value": "7 vecinos y 31 almas",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "7 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "31 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Es la cifra que da el diccionario. No dice de qué año es la cuenta.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "gay",
+   "predicate": "group",
+   "source": "gay",
+   "page": "p. 340",
+   "value": "COM.VAQUEIRO",
+   "term": "braña",
+   "stance": "affirms",
+   "grounds": [
+    "residence"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "gay",
+   "predicate": "part_of",
+   "source": "gay",
+   "page": "p. 340",
+   "object": "C-e87c5d84acdd",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "gay",
+   "predicate": "custom",
+   "source": "gay",
+   "page": "p. 340",
+   "value": "Cultivan escanda, maíz y otras cosas en una tierra pobre, y tienen hierba para el ganado",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "lle",
+   "predicate": "size",
+   "source": "lle",
+   "page": "p. 492",
+   "value": "15 vecinos y 55 almas",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "15 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "55 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Es la cifra que da el diccionario. No dice de qué año es la cuenta.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "lle",
+   "predicate": "group",
+   "source": "lle",
+   "page": "p. 492",
+   "value": "COM.VAQUEIRO",
+   "term": "braña",
+   "stance": "affirms",
+   "grounds": [
+    "residence"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "lle",
+   "predicate": "part_of",
+   "source": "lle",
+   "page": "p. 492",
+   "object": "C-e87c5d84acdd",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "lle",
+   "predicate": "custom",
+   "source": "lle",
+   "page": "p. 492",
+   "value": "Cultivan patatas, escanda y un poco de maíz, y tienen pastos",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "rei",
+   "predicate": "size",
+   "source": "rei",
+   "page": "p. 408",
+   "value": "40 vecinos y 150 almas",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "40 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "150 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Es la cifra que da el diccionario. No dice de qué año es la cuenta.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "rei",
+   "predicate": "group",
+   "source": "rei",
+   "page": "p. 408",
+   "value": "COM.VAQUEIRO",
+   "term": "braña",
+   "stance": "affirms",
+   "grounds": [
+    "residence"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "rei",
+   "predicate": "part_of",
+   "source": "rei",
+   "page": "p. 408",
+   "object": "C-e87c5d84acdd",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "rei",
+   "predicate": "custom",
+   "source": "rei",
+   "page": "p. 408",
+   "value": "Viven en casas o chozas muy separadas unas de otras. Cultivan patatas, maíz y un poco de escanda, y tienen mucha hierba para el ganado",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "vus",
+   "predicate": "size",
+   "source": "vus",
+   "page": "p. 416",
+   "value": "15 vecinos y 75 almas",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "15 household",
+     "origin": "stated"
+    },
+    {
+     "aspect": "population",
+     "amount": "75 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Es la cifra que da el diccionario. No dice de qué año es la cuenta.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "vus",
+   "predicate": "group",
+   "source": "vus",
+   "page": "p. 416",
+   "value": "COM.VAQUEIRO",
+   "term": "braña",
+   "stance": "affirms",
+   "grounds": [
+    "residence"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "vus",
+   "predicate": "part_of",
+   "source": "vus",
+   "page": "p. 416",
+   "object": "C-e87c5d84acdd",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 75,
+   "arguments": [
+    "+ El mismo diccionario llama “braña de baqueiros” a la de Silvamayor y “braña de Vaqueros” a la de Abedul",
+    "+ Tiene vecinos fijos y está en los concejos de la costa occidental, donde vivían los vaqueiros",
+    "- La entrada dice solo “braña” y no usa la palabra vaqueiro",
+    "- En otros concejos el diccionario llama braña a sitios donde solo hay pastores en verano"
+   ],
+   "date": "1845..1850",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mun",
+   "predicate": "part_of",
+   "source": "mun",
+   "page": "p. 690",
+   "object": "C-e87c5d84acdd",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mun",
+   "predicate": "group",
+   "source": "mun",
+   "page": "p. 690",
+   "value": "COM.VAQUEIRO",
+   "term": "baqueros",
+   "stance": "affirms",
+   "grounds": [
+    "residence"
+   ],
+   "quote": "los que hay en las brañas que se llaman baqueros",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mun",
+   "predicate": "group",
+   "source": "mun",
+   "page": "p. 690",
+   "value": "REL.MORISCO",
+   "term": "árabes espulsos de las Alpujarras",
+   "stance": "reports",
+   "modality": "alleged",
+   "grounds": [
+    "descent",
+    "dress",
+    "language"
+   ],
+   "quote": "descienden de los árabes espulsos de las Alpujarras",
+   "note": "El diccionario lo da por cierto y no dice de dónde lo saca. Jovellanos, Miñano y otros lo niegan.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mun",
+   "predicate": "dress",
+   "source": "mun",
+   "page": "p. 690",
+   "value": "Dicen que usan cierto vestido «a lo morisco»",
+   "modality": "alleged",
+   "quote": "usan cierto vestido á lo morisco",
+   "note": "El diccionario de Miñano, de 1826, dice que vestían igual que los aldeanos.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mun",
+   "predicate": "language",
+   "source": "mun",
+   "page": "p. 690",
+   "value": "Dicen que conservan algunas palabras árabes",
+   "modality": "alleged",
+   "quote": "conservan algunas voces de aquel dialecto",
+   "note": "El diccionario de Miñano, de 1826, dice que hablaban igual que los aldeanos.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mun",
+   "predicate": "other",
+   "source": "mun",
+   "page": "p. 690",
+   "value": "La gente de los pueblos los mira con cierto desprecio",
+   "quote": "se les mira con cierto desden por los moradores de los pueblos",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mun",
+   "predicate": "other",
+   "source": "mun",
+   "page": "p. 690",
+   "value": "Casi todos los vecinos de la parroquia son nobles, pero ellos no",
+   "quote": "sus hab. casi todos son nobles; escepto los que hay en las brañas",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mun",
+   "predicate": "other",
+   "source": "mun",
+   "page": "p. 690",
+   "value": "El diccionario los llama desaliñados y sucios",
+   "quote": "en lo general son desaliñados y sucios",
+   "note": "Es la opinión de quien escribió la entrada.",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mun",
+   "predicate": "other",
+   "source": "mun",
+   "page": "p. 690",
+   "value": "Sus brañas son Faedal, Sangoñedal, Espiniella de Abajo, Candanosa, Espiniella de Arriba y Peña",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "abe",
+   "predicate": "group",
+   "source": "abe",
+   "page": "p. 43",
+   "value": "COM.VAQUEIRO",
+   "term": "braña de Vaqueros",
+   "stance": "affirms",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "abe",
+   "predicate": "part_of",
+   "source": "abe",
+   "page": "p. 43",
+   "object": "C-e87c5d84acdd",
+   "date": "1845..1850",
+   "date_kind": "within",
+   "speaker": "scholar"
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Respuestas originales que los párrocos y corresponsales mandaron a Pascual Madoz sobre Muñas, San Martín de Luiña y otras parroquias con brañas",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Asturias",
+   "seen_in": "P. Madoz, Diccionario, tomo XI, art. Muñas: no nombra a quien escribió la entrada"
+  }
+ ],
+ "readings": [
+  {
+   "source": "sil",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "art",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "bst",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "bsc",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "bsm",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "brn",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "fol",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "gal",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "pue",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "tei",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "gay",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "lle",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rei",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "vus",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "mun",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "abe",
+   "images_read": "the entry",
+   "images_not_read": "the rest of the volume, searched only by words in the OCR text",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}
