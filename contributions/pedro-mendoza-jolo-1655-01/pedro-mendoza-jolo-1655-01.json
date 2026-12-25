@@ -1,0 +1,763 @@
+{
+ "schema": 3,
+ "batch": "pedro-mendoza-jolo-1655-01",
+ "study": "indies",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-25",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "pedro-mendoza-jolo-1655-01/report.md"
+ ],
+ "notes": "Expediente entero de Pedro de Mendoza, indio de Joló, contra Sebastián Hurtado de Corcuera (1655). La base tenía fragmentos.",
+ "sources": {
+  "s": {
+   "id": "F-e21b62e2ceeb",
+   "shelfmark": "AGI, FILIPINAS, 4, N.40",
+   "type": "case_file",
+   "date": "1655-10",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/419606",
+   "pares_id": "419606",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "varona": {
+   "name": "Mateo Varona",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Castellano, pariente de Corcuera, con casa en Madrid hacia 1653. Según Corcuera, Pedro de Mendoza le robó una fuente de plata.",
+   "spellings": [
+    "Matheo Varona",
+    "Mateo de Baraona"
+   ]
+  },
+  "barreda": {
+   "name": "Pedro de Barreda Ceballos",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Del Consejo de Indias. En octubre de 1655 tomó declaración a Pedro de Mendoza y a Corcuera. Nombre de pila según el catálogo del archivo.",
+   "spellings": [
+    "Barreda Ceballos"
+   ]
+  },
+  "leguia": {
+   "name": "Gregorio de Leguía",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Secretario que recibió en octubre de 1655 las diligencias sobre Pedro de Mendoza.",
+   "spellings": [
+    "Gregorio de Leguia"
+   ]
+  },
+  "penaranda": {
+   "descriptor": "conde de Peñaranda, presidente del Consejo de Indias en 1655",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "El rey le envió en octubre de 1655 el memorial de Pedro de Mendoza."
+  }
+ },
+ "events": {
+  "madrid": {
+   "title_es": "Condenan a Pedro de Mendoza en Madrid y lo devuelven a Corcuera como esclavo",
+   "type": "PROSECUTION",
+   "date": "1653~",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "alleged",
+   "speaker": "master",
+   "speaker_id": "P-80a8718bd965",
+   "level": "main",
+   "groups": [
+    "ORI.INDIGENOUS",
+    "LEG.ENSLAVED"
+   ],
+   "description_es": "Corcuera cuenta que robó una fuente de plata en casa de un pariente suyo y huyó. El teniente de corregidor lo condenó a azotes y galera. Después el Consejo de Castilla mandó entregárselo a él. Pedro no habla de esto en su declaración.",
+   "source": "s",
+   "page": "img. 8",
+   "method": "image",
+   "quote": "el theniente de corregidor desta corte le sentencio a açotar y echar en una galera; y en visita de carcel el Consejo de Castilla se le mando entregar como su esclavo"
+  }
+ },
+ "claims": [
+  {
+   "subject": "P-3b272a81ba09",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "img. 4",
+   "method": "image",
+   "quote": "muestre papeles por donde soy su [e]sclavo",
+   "reading_confidence": 92,
+   "value": "pide que sea Corcuera quien pruebe con papeles que es su esclavo",
+   "note": "El memorial habla de él en tercera persona. Aquí se le escapa la primera: «soy».",
+   "modality": "alleged",
+   "speaker": "self",
+   "on_behalf_of": "P-3b272a81ba09",
+   "date": "1655-10"
+  },
+  {
+   "subject": "P-3b272a81ba09",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "img. 4",
+   "method": "image",
+   "quote": "por sedulas de su Magestad son libres todos los yndios",
+   "reading_confidence": 92,
+   "value": "por cédulas del rey son libres todos los indios",
+   "modality": "alleged",
+   "speaker": "self",
+   "on_behalf_of": "P-3b272a81ba09",
+   "date": "1655-10"
+  },
+  {
+   "subject": "P-3b272a81ba09",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "img. 4",
+   "method": "image",
+   "quote": "salio de su cassa para yrse a su tierra",
+   "reading_confidence": 92,
+   "value": "huyó para irse a su tierra, por los malos tratos",
+   "modality": "alleged",
+   "speaker": "self",
+   "on_behalf_of": "P-3b272a81ba09",
+   "date": "1655-10"
+  },
+  {
+   "subject": "P-3b272a81ba09",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "img. 11",
+   "method": "image",
+   "quote": "este le dijo como sus padres eran de Jolo",
+   "reading_confidence": 92,
+   "value": "su padrino, Pedro Díaz de Mendoza, le dijo que sus padres eran de Joló",
+   "modality": "alleged",
+   "speaker": "self",
+   "on_behalf_of": "P-3b272a81ba09",
+   "date": "1655-10"
+  },
+  {
+   "subject": "P-80a8718bd965",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "img. 8",
+   "method": "image",
+   "quote": "en guerra viva, justa, y mandada hacer por V.M. a estos indios maometanos",
+   "reading_confidence": 92,
+   "value": "los cautivó en guerra justa y mandada por el rey: allí son esclavos perpetuos, y en España deben serlo también",
+   "modality": "alleged",
+   "speaker": "master",
+   "on_behalf_of": "P-80a8718bd965",
+   "date": "1655-10"
+  },
+  {
+   "subject": "P-80a8718bd965",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "img. 12",
+   "method": "image",
+   "quote": "no pueden tener mas titulo que ser la guerra justa",
+   "reading_confidence": 92,
+   "value": "no tiene papeles que mostrar: quien cautiva a otros no tiene más título que la guerra justa",
+   "note": "Es la respuesta a lo que pide Pedro. La recoge quien hizo las diligencias.",
+   "modality": "alleged",
+   "speaker": "master",
+   "on_behalf_of": "P-80a8718bd965",
+   "date": "1655-10"
+  },
+  {
+   "subject": "P-80a8718bd965",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "img. 7",
+   "method": "image",
+   "quote": "sirviendose de ellos mas como de hijos que esclavos",
+   "reading_confidence": 92,
+   "value": "los trata más como a hijos que como a esclavos",
+   "modality": "alleged",
+   "speaker": "master",
+   "on_behalf_of": "P-80a8718bd965",
+   "date": "1655-10"
+  },
+  {
+   "subject": "P-80a8718bd965",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "img. 9",
+   "method": "image",
+   "quote": "el demassiado cariño que les muestra les hace ser ingratos, poniendole pleitos tan injustos",
+   "reading_confidence": 92,
+   "value": "si pleitean es por ingratos, porque les muestra demasiado cariño",
+   "modality": "alleged",
+   "speaker": "master",
+   "on_behalf_of": "P-80a8718bd965",
+   "date": "1655-10"
+  },
+  {
+   "subject": "P-80a8718bd965",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "img. 9",
+   "method": "image",
+   "quote": "unos nuevos christianos, ayer moros, desacrediten la opinion de christiano y buen vassallo de V.M.",
+   "reading_confidence": 92,
+   "value": "unos cristianos nuevos, que ayer eran moros, no deben quitarle a él su buena fama",
+   "modality": "alleged",
+   "speaker": "master",
+   "on_behalf_of": "P-80a8718bd965",
+   "date": "1655-10"
+  },
+  {
+   "subject": "P-80a8718bd965",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "img. 9",
+   "method": "image",
+   "quote": "le son de mayor gasto que servicio",
+   "reading_confidence": 92,
+   "value": "los entregará de buena gana si el Consejo los da por libres; le cuestan más de lo que le sirven",
+   "modality": "alleged",
+   "speaker": "master",
+   "on_behalf_of": "P-80a8718bd965",
+   "date": "1655-10"
+  },
+  {
+   "subject": "P-80a8718bd965",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "img. 9",
+   "method": "image",
+   "quote": "porque no se pierdan y buelvan a su tierra con tanto peligro de condenarse",
+   "reading_confidence": 92,
+   "value": "los conserva para que no vuelvan a su tierra y se condenen",
+   "modality": "alleged",
+   "speaker": "master",
+   "on_behalf_of": "P-80a8718bd965",
+   "date": "1655-10"
+  },
+  {
+   "subject": "P-80a8718bd965",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "img. 8",
+   "method": "image",
+   "quote": "les a prometido livertad para despues de sus dias",
+   "reading_confidence": 92,
+   "value": "les ha prometido la libertad para cuando él muera, si viven cristianamente en su casa",
+   "modality": "alleged",
+   "speaker": "master",
+   "on_behalf_of": "P-80a8718bd965",
+   "date": "1655-10"
+  },
+  {
+   "subject": "P-80a8718bd965",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "img. 11",
+   "method": "image",
+   "quote": "dellos se bendieron, como es costumbre asentada, para pagar",
+   "reading_confidence": 92,
+   "value": "vendió a parte de los cautivos de Joló para pagar los gastos de la expedición",
+   "modality": "alleged",
+   "speaker": "master",
+   "on_behalf_of": "P-80a8718bd965",
+   "date": "1655-10"
+  },
+  {
+   "subject": "P-80a8718bd965",
+   "predicate": "accuses",
+   "source": "s",
+   "page": "img. 8",
+   "method": "image",
+   "quote": "volvio a hacer otros hurtos a sus mismos compañeros, y una cruz de una custodia",
+   "reading_confidence": 92,
+   "object": "P-3b272a81ba09",
+   "value": "hurtos a sus compañeros y una cruz de una custodia",
+   "modality": "alleged",
+   "speaker": "master",
+   "on_behalf_of": "P-80a8718bd965",
+   "date": "1655-10"
+  },
+  {
+   "subject": "varona",
+   "predicate": "tied_to",
+   "source": "s",
+   "page": "img. 8",
+   "method": "image",
+   "quote": "en cassa de el castellano don Matheo Varona, su deudo",
+   "reading_confidence": 92,
+   "object": "P-80a8718bd965",
+   "value": "pariente de Corcuera. En su casa estaba Pedro cuando desapareció la fuente de plata",
+   "date": "1653~",
+   "modality": "alleged",
+   "speaker": "master"
+  },
+  {
+   "subject": "P-3b272a81ba09",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img. 8",
+   "method": "image",
+   "quote": "le sentencio a açotar y echar en una galera",
+   "reading_confidence": 92,
+   "object": "madrid",
+   "value": "convicted",
+   "modality": "alleged",
+   "speaker": "master"
+  },
+  {
+   "subject": "P-80a8718bd965",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img. 8",
+   "method": "image",
+   "quote": "se le mando entregar como su esclavo",
+   "reading_confidence": 92,
+   "object": "madrid",
+   "value": "beneficiary",
+   "modality": "alleged",
+   "speaker": "master"
+  },
+  {
+   "subject": "madrid",
+   "predicate": "other",
+   "source": "s",
+   "page": "img. 8",
+   "method": "image",
+   "quote": "en visita de carcel el Consejo de Castilla se le mando entregar como su esclavo",
+   "reading_confidence": 92,
+   "value": "el Consejo de Castilla lo trató como esclavo de Corcuera, unos dos años antes de que Pedro pidiera la libertad",
+   "modality": "alleged",
+   "speaker": "master"
+  },
+  {
+   "subject": "E-4eafac639a74",
+   "predicate": "other",
+   "source": "s",
+   "page": "img. 8",
+   "method": "image",
+   "quote": "donde el theniente del Asistente le mando prender por fugitivo",
+   "reading_confidence": 92,
+   "value": "lo mandó prender el teniente del asistente de Sevilla, por fugitivo",
+   "modality": "alleged",
+   "speaker": "master"
+  },
+  {
+   "subject": "E-4eafac639a74",
+   "predicate": "other",
+   "source": "s",
+   "page": "img. 8",
+   "method": "image",
+   "quote": "fue remitido con un arriero hordinario, a costa de don Sevastian",
+   "reading_confidence": 92,
+   "value": "lo devolvieron a Corcuera con un arriero, y él pagó el viaje",
+   "modality": "alleged",
+   "speaker": "master"
+  },
+  {
+   "subject": "P-86c36ba1553c",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "img. 8",
+   "method": "image",
+   "quote": "todos los de su tierra se dan por esclavos lexitimos quando se cauptivan peleando",
+   "reading_confidence": 92,
+   "value": "Corcuera dice que los de Ternate son esclavos legítimos si se los cautiva peleando",
+   "modality": "alleged",
+   "speaker": "master",
+   "on_behalf_of": "P-80a8718bd965",
+   "date": "1655-10"
+  },
+  {
+   "subject": "E-dd03ef7f176a",
+   "predicate": "other",
+   "source": "s",
+   "page": "img. 8",
+   "method": "image",
+   "quote": "a puesto pleito de livertad, aviendo 19 años que sirve como esclavo que es",
+   "reading_confidence": 92,
+   "value": "el pleito ya estaba en marcha en octubre de 1655, a los diecinueve años de servir",
+   "modality": "alleged",
+   "speaker": "master",
+   "date": "1655-10"
+  },
+  {
+   "subject": "E-135a55a90ddf",
+   "predicate": "other",
+   "source": "s",
+   "page": "img. 2",
+   "method": "image",
+   "quote": "Bisto todo, y se acuerdo no embarazar a su Magestad en lo que don Sebastian representa",
+   "reading_confidence": 75,
+   "value": "el Consejo, visto todo, acuerda no molestar al rey con lo que alega Corcuera",
+   "date": "1655-12-04",
+   "modality": "recorded",
+   "speaker": "administration",
+   "alternative_reading": "El mes está abreviado «Xe»: se entiende diciembre",
+   "note": "Es una nota de despacho de dos líneas y muy abreviada. No dice si Pedro es libre o esclavo. No es una sentencia. El sentido no es seguro."
+  },
+  {
+   "subject": "E-135a55a90ddf",
+   "predicate": "other",
+   "source": "s",
+   "page": "img. 12",
+   "method": "image",
+   "quote": "este Pedro de Mendoça hasta aora no a hecho delijencia ni dado quenta al Consejo",
+   "reading_confidence": 92,
+   "value": "quien hizo las diligencias anota que Pedro no había acudido antes al Consejo",
+   "modality": "recorded",
+   "speaker": "administration",
+   "date": "1655-10-13"
+  },
+  {
+   "subject": "varona",
+   "predicate": "was_in",
+   "source": "s",
+   "page": "img. 12",
+   "method": "image",
+   "quote": "al castellano don Mateo de Baraona en esta corte",
+   "reading_confidence": 92,
+   "value": "Madrid",
+   "date": "1653~",
+   "modality": "alleged",
+   "speaker": "master"
+  },
+  {
+   "subject": "barreda",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img. 3",
+   "method": "image",
+   "quote": "se hicieron las diligencias que bera Vm. por la rrelaçion que ymbio",
+   "reading_confidence": 92,
+   "object": "E-135a55a90ddf",
+   "value": "author",
+   "note": "Tomó las dos declaraciones y las envió al secretario.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "leguia",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img. 3",
+   "method": "image",
+   "quote": "Gregorio de Leguia",
+   "reading_confidence": 92,
+   "object": "E-135a55a90ddf",
+   "value": "clerk",
+   "modality": "recorded"
+  },
+  {
+   "subject": "penaranda",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "img. 1",
+   "method": "image",
+   "quote": "Al Conde de Peñaranda",
+   "reading_confidence": 92,
+   "object": "E-135a55a90ddf",
+   "value": "mentioned",
+   "note": "Recibe el decreto del rey. Según el catálogo, era presidente del Consejo de Indias.",
+   "modality": "recorded"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "E-135a55a90ddf",
+   "what": "description_es",
+   "before": "El rey remite el memorial al Consejo de Indias. Declaran Pedro y Corcuera. A Pedro se le ofrece la defensa del letrado y procurador de pobres. No consta sentencia.",
+   "after": "El rey remite el memorial al Consejo de Indias. Declaran Pedro y Corcuera. A Pedro se le ofrece la defensa del letrado y procurador de pobres. No consta sentencia. El 4 de diciembre, al parecer, el Consejo lo vio todo y acordó no molestar al rey con lo que alega Corcuera.",
+   "cause": "omitted_context",
+   "reason": "La nota está al dorso del decreto (img. 2) y no se había leído. El mes está abreviado «Xe».",
+   "corrected_on": "2026-12-25"
+  }
+ ],
+ "passages": [
+  {
+   "key": "s1",
+   "source": "s",
+   "page": "img. 1",
+   "image_from": 1,
+   "image_to": 1,
+   "position": "body",
+   "text": "Remito al Consejo de Indias el memorial que va aqui de Pedro de Mendoza, indio de nazion, y sobre su pretension se me consultara lo que se ofreciere y pareciere. En Madrid, a 4 de octubre 1655. Al Conde de Peñaranda.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "s2",
+   "source": "s",
+   "page": "img. 2",
+   "image_from": 2,
+   "image_to": 2,
+   "position": "body",
+   "text": "Madrid, 4 de octubre 1655. Su Magestad. Con un memorial de Pedro de Mendoça, yndio de nacion. En el Consejo, a 4 de Xe 655. Bisto todo, y se acuerdo no embarazar a su Magestad en lo que don Sebastian representa",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "s3",
+   "source": "s",
+   "page": "img. 3",
+   "image_from": 3,
+   "image_to": 3,
+   "position": "body",
+   "text": "Señor don [?] Gregorio de Leguia. En conformidad del decreto de su Magestad que va con este, se hicieron las diligencias que bera Vm. por la rrelaçion que ymbio con el decreto de su Magestad y memorial que dio Pedro de Mendoça. Guarde nuestro Señor a Vm. muchos años. De la posada, y otubre 13 de 1655 = Licenciado [?] don Pedro [?] de Barreda [?] Ceballos",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "s4",
+   "source": "s",
+   "page": "img. 4",
+   "image_from": 4,
+   "image_to": 4,
+   "position": "body",
+   "text": "Señor. Pedro de Mendosça, yndio de nacion, natural de las Filipinas en Yndias, = dice que bino con don Sebastian Vrtado de Corcuera a España, y por el maltratamiento que le ascia salio de su cassa para yrse a su tierra, y en Sebilla le coquieron y le eraron, e ysieron muchas molestias y beiaciones, solo por dessir el dicho don Sebastian Vrtado de Corcuera ser su [e]sclavo = Suplica a su Magestad vmildemente mande al dicho don Sebastian muestre papeles por donde soy su [e]sclavo, y siendo assi que por sedulas de su Magestad son libres todos los yndios. Esto suplica a su Magestad vmildemente Pedro de Mendossa, y en todo espera recivir merced de la liberal mano y grandessa de su Magestad con justicia. =",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "s5",
+   "source": "s",
+   "page": "img. 5",
+   "image_from": 5,
+   "image_to": 5,
+   "position": "body",
+   "text": "Para pobres de solemnidad dos maravedis. Sello quarto, año de mil y seiscientos y cinquenta y cinco. Dice que es natural de Philipinas, de donde vino con don Sebastian Hurtado de Corcuera, y que por los malos tratamientos que le hacia se salio de su casa, y en Sevilla le cogieron y erraron por decir el dicho don Sebastian que era su esclavo; y suplica a V. Magestad le mande que muestre papeles por donde conste, pues por cedulas de V. Magestad son libres todos los indios. Señor. Pedro de Mendossa, indio de nacion. Yndio",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "s6",
+   "source": "s",
+   "page": "img. 6",
+   "image_from": 6,
+   "image_to": 6,
+   "position": "body",
+   "text": "Sello quarto, diez maravedis, año de mil y seiscientos y cinquenta y cinco. Señor. Don Sevastian de Corcuera. Dice que V.M. fue servido mandarle por una su Real cedula, su fecha en Madrid a 16 de febrero de 1635 años, refrendada del secretario don Gabriel de Ocaña y Alarcon, y señalada en seis rubricas, que por aver tenido noticia de los oydores de aquella Real audiencia de Philipinas que los indios maometanos de las islas de Mindanao, Jolo y Borney, demas de veinte y tantos años, hacian rrovos en las de la ovediencia de V.M., y se llevavan los indios christianos cautivos, niños y mugeres; y que los governadores, aunque V.M. se lo avia mandado, no avian puesto el calor necessario para el rremedio y castigar estas desordenes, y otras rraçones que constan de dicha rreal cedula, cuyo original esta pressentado en su rressidencia [?]; y por aver embiado a castigarlos don Juan Niño de Tavora a el maestro de campo don Lorenço de Olasso, y a el general don Christoval de Lugo y Montalvo, en dos diferentes ocassiones, y no aver podido executar las ordenes que llevaron por la mucha fuerça de los moros de Mindanao y Jolo, en que estavan fortificados en unos cerros mui altos; y que antes destas jornadas avian ido Estevan Rodriguez de Figueroa, a quien mataron en Mindanao los moros, y despues de el, el maestro de campo Gallinato, soldado de Flandes, que tampoco tubo efecto su jornada; tomo resolucion de ir en perssona a executar y ovedecer lo que V.M. le mando, y tubieron tam buena suerte sus Reales armas, que el año de 37 fue castigado el Rey de Mindanao, echado de su cerro y de sus fortificaciones, y desarmado de mas de 40 pieças de artilleria, veinte y tantos bersos, y mas de 200 mosquetes y arcabuces, de que V.M. fue servido, aviendole dado quenta del sucesso, mandarle dar las gracias, como consta de sus Reales cedulas que tiene en su poder. Y el año siguiente de 38 passo ansimismo a castigar el Rey de Jolo, que por estar tan fortificado en su cerro, no se pudo asaltar como el de Mindanao, y se le pusso sitio por hambre, que duro tres meses y diez y siete dias, a el cavo de los quales se rrindio, vajando devajo de seguro de las capitulaciones que se hicieron",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "s7",
+   "source": "s",
+   "page": "img. 7",
+   "image_from": 7,
+   "image_to": 7,
+   "position": "body",
+   "text": "de que seria vassallo de V.M. y pagaria tributo el y sus moros, estando devajo de la fuerça de la artilleria de V.M.; y por aver sobrevenido un grande aguacero quando ya estavan fuera de la estacada para entrar en los quarteles que se les avian señalado, un moro capitan de el exercito del Rey, llamado Dato Ache, temiendo ser castigado, se valio de la ocassion, y haciendo de la rretroguardia abanguardia, huyo con todos los moros y mugeres, dejando toda su rropa y los niños en aquella campaña, que pasaron de doscientos, desde tres meses a quatro años, los quales, por la priessa que los soldados de V.M. les dieron en su fuga por los montes y asperezas de la tierra, fueron recojidos todos los niños, y dellos fueron baupticados 33, mui pequeños, que no savian comer, y acavandolos de baupticar se murieron; los demas se trajeron a Manila y fueron repartidos en todos los combentos e yglesias, a dos en cada una, por esclavos del santissimo sacramento, y en su capilla real de V.M. se pusieron seis, y en el ospital real doce; otros se dieron a el Arçobispo y a personas particulares, con obligacion de que les enseñasen la doctrina y los hiciesen baupticar y enseñar en la enseñança de nuestra santa fee catholica, como se hiço con 41 principales, hombres y mugeres, que fueron cautibos por no poder huir como los demas; y aviendose baupticado y prometido vassallage y fidelidad a V.M., dandoles donativos sus padrinos, fueron embiados y bueltos a sus tierras, con calidad que viviesen en el pueblo devajo de la fuerça de V.M. de San Joseph de Zanboanga; y los niños que quedaron en su cassa se an criado y enseñado lo mejor que a sido posible; y aviendolos embiado a la Nueva España el año de 42 con doña Maria de Francia, muger que fue de su sobrino don Pedro [?] Simon de Corcuera (a quien mataron en el asalto de el cerro de Mindanao), que despues casso segunda vez en la Nueva España con don Andres de Medina, y murio dentro de poco tiempo, començo a venderlos el dicho don Andres a el Arçobispo, el Maestro de campo don Antonio de Vergara, el Correo mayor y a el Fiscal de aquella Audiencia, y metido algunas indias en los combentos por sus esclavas; los que quedaron los hiço recojer don Sebastian, y trajo a estos reinos, sirviendose de ellos mas como de hijos que esclavos; siendo anssi",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "s8",
+   "source": "s",
+   "page": "img. 8",
+   "image_from": 8,
+   "image_to": 8,
+   "position": "body",
+   "text": "que en guerra viva, justa, y mandada hacer por V.M. a estos indios maometanos, de la manera que alla son esclavos perpetuos en todas las indias, parece que lo deven ser en España; y sin embargo les a prometido livertad para despues de sus dias, solo porque vivan christianamente en su cassa; y los que en ella an muerto, que pasan de siete, a sido con mucha demostracion de su salvacion = Aora parece que Pedro Jolo, que se llama Mendoça por aver sido su padrino don Pedro Dias de Mendoça quando le baupticaron, a dado memorial a V.M. diciendo ser indio libre, y que le herraron en Sevilla por la fuga que hiço; es assi verdad, en que aviendole embiado aqui con unos cavallos, abra dos años, quando trajeron los de V.M. de su Real cavalleriça de Cordova, estando en cassa de el castellano don Matheo Varona, su deudo, hurto una fuente de plata y se huyo; con las diligencias que se hicieron fue presso, parecio la fuente, y el theniente de corregidor desta corte le sentencio a açotar y echar en una galera; y en visita de carcel el Consejo de Castilla se le mando entregar como su esclavo; teniendole despues en cassa y tratandole con la humanidad que los demas, volvio a hacer otros hurtos a sus mismos compañeros, y una cruz de una custodia; por lo qual, temiendo el castigo, se huyo a Sevilla, donde el theniente del Asistente le mando prender por fugitivo; y aviendose pedido que le condenase a galeras perpetuas de V.M., o que se herrase en el rrostro porque no se bolviese a huir, se hiço esto ultimo, y fue remitido con un arriero hordinario, a costa de don Sevastian = Anssimismo Manuel de San Juan, de nacion Terrenate, y que siendo moro fue cautibo de la gente de guerra de V.M. en aquellas sus fuerças de las islas Malucas, y comprado por el general don Pedro de Mendiola por 130 pesos de plata, que es el precio asentado en que se venden los tales esclavos para las galeras de V.M., a puesto pleito de livertad, aviendo 19 años que sirve como esclavo que es; y se dara bastante ynformacion de que todos los de su tierra se dan por esclavos lexitimos quando se cauptivan peleando = A querido hacer esta relacion a V.M. para ynformarle de la rraçon y",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "s9",
+   "source": "s",
+   "page": "img. 9",
+   "image_from": 9,
+   "image_to": 9,
+   "position": "body",
+   "text": "Diez maravedis. Sello quarto, diez maravedis, año de mil y seiscientos y cinquenta y cinco. Justicia con que tiene estos indios esclavos en su cassa, tratados con el amor y enseñança que si fueran hijos, como es vien notorio; y que el demassiado cariño que les muestra les hace ser ingratos, poniendole pleitos tan injustos; y supuesto que V.M. lo a cometido a el Consejo Real de las Indias, dara en el raçon y alegara de su justicia con la verdad y satisfacion que acostumbra; que no es raçon que unos nuevos christianos, ayer moros, desacrediten la opinion de christiano y buen vassallo de V.M. que en tantos años a adquerido; y si el Consejo juzgare, aviendole oido, que deven ser dados por libres, ellos y todos los demas que tiene en su cassa, los entregara y embiara de ella con mui buena voluntad, porque le son de mayor gasto que servicio, y solo los sufre y a sufrido porque no se pierdan y buelvan a su tierra con tanto peligro de condenarse =",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "s10",
+   "source": "s",
+   "page": "img. 10",
+   "image_from": 10,
+   "image_to": 10,
+   "position": "body",
+   "text": "Señor. Don Sebastian de Corcuera satisface a la queja de sus indios =",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "s11",
+   "source": "s",
+   "page": "img. 11",
+   "image_from": 11,
+   "image_to": 11,
+   "position": "body",
+   "text": "Pedro de Mendoça, en declaraçion que le rreçiui [?], declara que el lunes pasado dio a su Magestad el memorial que Vm. me rremitio, y que de seis años de edad entro en poder de don Sebastian Hurtado de Corcuera en las Filipinas; que no save quien se le dio; que es yndio natural de Jolo; que no conocio a sus padres; y que le saco de pila don Pedro Diaz de Mendoça, y tomo su rrenombre, y que este le dijo como sus padres eran de Jolo; que don Sebastian le dio por esclavo a doña Maria de Francia, la qual le trajo a Mexico, y le tubo hasta el año de 51, que pasando por alli don Sebastian le trajo a estos rreynos; y que por darle mala vida se huyo y fue a Sivilla, donde le prendieron y herraron por orden de don Sebastian, y se le rremitieron; que como indio debe goçar de libertad = Y abiendo ordenado a don Sebastian de Corcuera que diese raçon del titulo que tenia para tenerle por esclabo = a rrespondido que el año de 35 su Magestad se sirbio de dar zedula para que el dicho don Sebastian ymbiase persona a castigar los indios de la isla de Jolo y Mindanao y Camucones, por los muchos rrobos, muertes y cautiberios que hacian a los obedientes a su Magestad; y en birtud de la dicha cedula fue a la isla de Jolo por su persona, donde abiendola conquistado y rrendido los indios naturales, que son moros, tomo muchos dellos por esclabos, y dellos se bendieron, como es costumbre asentada, para pagar",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "s12",
+   "source": "s",
+   "page": "img. 12",
+   "image_from": 12,
+   "image_to": 12,
+   "position": "body",
+   "text": "la costa de la jornada; y algunas criaturas que dejaron en el campo quando huyeron, las trujo el dicho don Sebastian cautibas, y las dio y rrepartio entre combentos y rrelijiones, y se quedo con algunas dellas, y tambien con algunos esclavos y esclabas de la dicha presa = y que en quanto a tener titulos, los capitanes generales [?] o soldados que cautiban a otros no pueden tener mas titulo que ser la guerra justa = Y en quanto a Pedro de Mendoça, que es su esclavo, hijo de una esclava mora de la rreyna de Jolo, la qual hiço bauticar el dicho don Sebastian, y murio en su poder siendo su esclava, por aberla cautibado en Jolo, y traya al pecho al dicho Pedro de Mendoça, el qual fue baupticado de edad de año y medio, y le trujo con otros que tenia a España; y que por haver hecho diferentes hurtos domesticos, y aber hurtado una fuente de plata al castellano don Mateo de Baraona en esta corte, se huyo y fue a la ciudad de Sivilla, y con orden del dicho don Sebastian le prendieron y erraron; y una de las esclavas que tiene en su cassa el dicho don Sebastian, llamada Mariana, dice que fue compañera de la madre del dicho Pedro de Mendoça, y que ambas eran esclabas de la rreyna de Jolo. Esto es lo que se a podido ajustar; y este Pedro de Mendoça hasta aora no a hecho delijencia ni dado quenta al Consejo; y un conpañero suyo llamado Manuel de San Juan letiga pleyto con el dicho don Sebastian sobre libertad; y a Pedro de Mendoça se le a dicho que si en justicia tubiere",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "s13",
+   "source": "s",
+   "page": "img. 13",
+   "image_from": 13,
+   "image_to": 13,
+   "position": "body",
+   "text": "que pedir, se le guardara, y defendera por el letrado y procurador de pobres.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "passage": "T-f550dce150b0",
+   "second_passage": "s7",
+   "blind": false,
+   "result": "agrees",
+   "reason": "Se añade lo que faltaba de la hoja.",
+   "reader": "ai_model",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "passage": "T-eb667d5a573b",
+   "second_passage": "s12",
+   "blind": false,
+   "result": "agrees",
+   "reason": "Se añade lo que faltaba de la hoja.",
+   "reader": "ai_model",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "passage": "T-a2aa3415a462",
+   "second_passage": "s11",
+   "blind": false,
+   "result": "agrees",
+   "reason": "Se añade lo omitido: su padrino le dijo que sus padres eran de Joló.",
+   "reader": "ai_model",
+   "checked_on": "2026-12-25"
+  }
+ ],
+ "readings": [
+  {
+   "source": "s",
+   "images_read": "1 a 13",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "report": "pedro-mendoza-jolo-1655-01/report.md",
+   "not_found": "si Pedro quedó libre; las cédulas que citan los dos; el pleito de Manuel de San Juan"
+  }
+ ]
+}
