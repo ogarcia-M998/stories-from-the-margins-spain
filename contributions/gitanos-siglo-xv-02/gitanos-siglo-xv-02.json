@@ -1,0 +1,2382 @@
+{
+ "schema": 3,
+ "batch": "gitanos-siglo-xv-02",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-siglo-xv-02/report.md"
+ ],
+ "sources": {
+  "navarro": {
+   "title": "G. Navarro Espinach, La historia de los gitanos en la Edad Media (2022), pp. 112-126",
+   "type": "article",
+   "date": "2022",
+   "url": "https://zaguan.unizar.es/record/134877/files/texto_completo.pdf",
+   "method": "study"
+  },
+  "jaca": {
+   "shelfmark": "AHPHuesca, protocolos de Jaca, 7907",
+   "type": "register",
+   "date": "1435-05-23",
+   "method": "study",
+   "page": "ff. 41v-45r",
+   "url": "https://zaguan.unizar.es/record/134877/files/texto_completo.pdf",
+   "note": "Leído en la transcripción de G. Navarro Espinach (2022), pp. 117-119. El enlace abre ese estudio; el protocolo no se ha visto en imagen."
+  },
+  "olite": {
+   "shelfmark": "AGN, Comptos, caja 138, n. 4, 20",
+   "type": "register",
+   "date": "1435-04-27",
+   "method": "study",
+   "url": "https://revistas.navarra.es/index.php/PV/article/download/1614/1205",
+   "note": "Leído en las transcripciones parciales de D. Martín Sánchez (Príncipe de Viana, 280, 2021, p. 554) y de gitanos.org. El enlace abre el primer estudio; el recibo no se ha visto en imagen."
+  },
+  "blogm": {
+   "id": "F-474987bb3530",
+   "title": "M. Martínez Martínez, blog adonay55, El conde/duque Miguel de Egipto Menor (enero de 2025)",
+   "type": "article",
+   "date": "2025",
+   "method": "study",
+   "url": "https://adonay55.blogspot.com/2025/01/el-condeduque-miguel-de-egipto-menor-en.html"
+  },
+  "blogp": {
+   "id": "F-5819049d4bcc",
+   "title": "M. Martínez Martínez, blog adonay55, Una propuesta para que el 25 de marzo (enero de 2025)",
+   "type": "article",
+   "date": "2025",
+   "method": "study",
+   "url": "https://adonay55.blogspot.com/2025/01/una-propuesta-para-que-el-25-de-marzo.html"
+  },
+  "blogt": {
+   "title": "M. Martínez Martínez, blog adonay55, El conde Tomás y el Día del Gitano (noviembre de 2024)",
+   "type": "article",
+   "date": "2024-11",
+   "url": "https://adonay55.blogspot.com/2024/11/el-conde-tomas-y-el-dia-del-gitano.html",
+   "method": "study"
+  },
+  "blogs": {
+   "title": "M. Martínez Martínez, blog adonay55, La polémica de la llegada del primer gitano a Cataluña (octubre de 2019)",
+   "type": "article",
+   "date": "2019-10",
+   "url": "https://adonay55.blogspot.com/2019/10/la-polemica-de-la-llegada-del-primer.html",
+   "method": "study"
+  },
+  "perp": {
+   "shelfmark": "ACA, Cancillería, reg. 2452",
+   "type": "register",
+   "date": "1415-11-26",
+   "method": "study",
+   "page": "ff. 82r-82v",
+   "url": "https://adonay55.blogspot.com/2019/10/la-polemica-de-la-llegada-del-primer.html",
+   "note": "Leído en la transcripción latina que publica M. Martínez Martínez en su blog, octubre de 2019. El enlace abre esa entrada; el registro no se ha visto."
+  },
+  "leonest": {
+   "title": "L. Martínez Ángel, Convivencia de pueblos diversos y riqueza etnográfica: gitanos en León en 1425, Revista de Folklore, 247 (2001)",
+   "type": "article",
+   "date": "2001",
+   "url": "https://www.lluisvives.com/obra/convivencia-de-pueblos-diversos-y-riqueza-etnografica-gitanos-en-leon-en-1425/",
+   "method": "study"
+  },
+  "gimenez": {
+   "title": "J. Giménez Giménez, Historia de los gitanos de Huesca y su comarca (siglos XV al XVII), Argensola, 111 (1997), pp. 91-116",
+   "type": "article",
+   "date": "1997",
+   "url": "https://revistas.iea.es/index.php/ARG/article/view/1461/1455",
+   "method": "study",
+   "note": "Leído a través de una herramienta que resume; los nombres necesitan una mirada a la página impresa."
+  },
+  "leblon": {
+   "title": "B. Leblon, El gran fichero de los gitanos de España",
+   "type": "book",
+   "url": "https://www.aecgit.org/downloads/publicaciones/1/el-gran-fichero-de-los-gitanos-de-espana.pdf",
+   "method": "study"
+  },
+  "sortega": {
+   "title": "M. H. Sánchez Ortega, Los gitanos españoles desde su salida de la India hasta los primeros conflictos en la península, Espacio, Tiempo y Forma, serie IV, 7 (1994), pp. 319-354",
+   "type": "article",
+   "date": "1994",
+   "url": "https://core.ac.uk/download/475129935.pdf",
+   "method": "study"
+  },
+  "melen": {
+   "title": "M. C. Melendreras Gimeno, Aportación al estudio de un grupo marginado: los gitanos en Murcia durante el siglo XVIII, a través de las diferentes pragmáticas",
+   "type": "article",
+   "url": "https://digitum.um.es/bitstreams/6f305a0d-e305-4d15-8313-b89b42c94608/download",
+   "method": "study"
+  },
+  "garcia": {
+   "title": "E. García Fernández, La vida política y financiera de Vitoria, Studia Historica. Historia Medieval, 30 (2012), pp. 99-127",
+   "type": "article",
+   "date": "2012",
+   "url": "https://revistas.usal.es/uno/index.php/Studia_H_Historia_Medieval/article/download/9460/9751/34433",
+   "method": "study",
+   "page": "pp. 102-103"
+  },
+  "martins": {
+   "title": "D. Martín Sánchez, El pueblo gitano vasco en el siglo XIX, entre la asimilación y la reafirmación, Historia y Política, 40 (2018), pp. 53-81",
+   "type": "article",
+   "date": "2018",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/6697869.pdf",
+   "method": "study"
+  },
+  "rindias": {
+   "title": "I. Szászdi León-Borja, La condición jurídica de las primeras pobladoras europeas del Nuevo Mundo, Revista de Indias, 53/198 (1993)",
+   "type": "article",
+   "date": "1993",
+   "url": "https://revistadeindias.revistas.csic.es/index.php/revistadeindias/article/download/1254/1693/2116",
+   "method": "study",
+   "page": "pp. 618-619"
+  },
+  "indias10": {
+   "title": "M. Martínez Martínez, Los gitanos y la prohibición de pasar a las Indias españolas, Revista de la CECEL, 10 (2010)",
+   "type": "article",
+   "date": "2010",
+   "url": "https://uw.pressbooks.pub/app/uploads/sites/91/2020/05/LOS-GITANOS-Y-LA-PROHIBICION-DE-PASAR-A-LAS-INDIAS-ESPANOLAS.pdf",
+   "method": "study"
+  }
+ },
+ "persons": {
+  "blanca": {
+   "name": "Blanca",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Reina de Navarra. En abril de 1435 mandó dar en Olite veinticuatro florines al conde Tomás de Egipto Menor."
+  },
+  "sarasa": {
+   "name": "Gil Pérez de Sarasa",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Tesorero de la reina Blanca de Navarra en 1435.",
+   "spellings": [
+    "Gil Periz de Sarasa"
+   ]
+  },
+  "barasoain": {
+   "name": "Miguel García de Barasoain",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Secretario de la reina Blanca de Navarra. Firmó el recibo del conde Tomás en 1435."
+  },
+  "sala": {
+   "name": "Johan de la Sala",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Mercader y ciudadano de Jaca. En 1435 cobraba el peaje de la ciudad y pidió al conde Tomás que lo pagara."
+  },
+  "arnalt": {
+   "name": "Arnalt de la Sala",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Mercader y ciudadano de Jaca, arrendador del peaje de Jaca y Canfranc en 1435."
+  },
+  "arto": {
+   "name": "Sancho de Arto",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Notario de Jaca. Ante él se escribió en 1435 el acto del peaje del conde Tomás."
+  },
+  "padules": {
+   "name": "Belenguer de Padules",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Testigo en Jaca, en 1435, del acto del peaje del conde Tomás."
+  },
+  "capalbo": {
+   "name": "Pero Miguel Capalbo",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Testigo en Jaca, en 1435, del acto del peaje del conde Tomás."
+  },
+  "saules": {
+   "name": "Johan de Saules",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Ciudadano de Jaca, testigo en 1435 de la declaración de bienes del conde Tomás."
+  },
+  "cabat": {
+   "name": "Pedro Cabaterii",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Notario que en noviembre de 1434 sacó la copia del salvoconducto del conde Tomás.",
+   "spellings": [
+    "Pedro Zapatero"
+   ]
+  },
+  "mallol": {
+   "name": "Geraldi Mallol",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Veguer (vicarius) del lugar donde se copió en 1434 el salvoconducto del conde Tomás."
+  },
+  "texon": {
+   "name": "Jacobo Texoneres",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Cónsul, en 1434, de la villa donde se copió el salvoconducto del conde Tomás."
+  },
+  "blanch": {
+   "name": "Thoma Blanch",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Cónsul, en 1434, de la villa donde se copió el salvoconducto del conde Tomás."
+  },
+  "basurto": {
+   "name": "Ruy Sánchez de Basurto",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Arcediano de Cea. En marzo de 1425 pagó por el cabildo de León trescientos maravedís a un caballero de Egipto Menor."
+  },
+  "sanno": {
+   "name": "Tomás de Sanno",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Peregrino a Santiago que en noviembre de 1415 obtuvo en Perpiñán una carta de paso. Decía ser hijo del duque Bartolomé de Sanno, de la India mayor de Etiopía. Nadie lo llama egipcio en la carta.",
+   "spellings": [
+    "Thoma",
+    "Thomas de Sanno"
+   ],
+   "not_to_confuse_with": "Tomás de Sabba, hijo de Antonio de Sabba, con carta de Barcelona de 1431"
+  },
+  "bsanno": {
+   "name": "Bartolomé de Sanno",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Duque, según su hijo Tomás, en la India mayor de Etiopía. Citado en 1415.",
+   "spellings": [
+    "Bartholomei de Sanno"
+   ]
+  },
+  "asabba": {
+   "name": "Antonio de Sabba",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Padre de Tomás de Sabba, según una carta de paso de 1431."
+  },
+  "andres": {
+   "name": "Andrés de Egipto",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Conde. Había muerto en julio de 1501, cuando su viuda Bellute, en Huesca, acusó a varias personas de envenenarlo y luego retiró la acusación.",
+   "life_story_es": "Andrés de Egipto es conocido por un papel escrito después de su muerte. Fue conde, estuvo casado con Bellute de Egipto y tuvo con ella un hijo, Pinto. Murió antes del 30 de julio de 1501. Bellute sostuvo que lo habían matado con hierbas venenosas y acusó en Huesca a su propio hijo, a otro conde, don Juan Moyna, a Juan de León y a Bartolomé Mirle. Todos lo negaron. Ella se apartó de la acusación, se perdonaron y el prior de los jurados les impuso una paz de ciento un años. Un estudioso buscó el proceso entre los que se conservan de aquel año y no lo halló. No hay prueba de que muriera envenenado. Medio siglo antes hubo un duque Andrés en Barcelona; nada los une salvo el nombre.",
+   "not_to_confuse_with": "El duque Andrés de Barcelona, 1447: cincuenta y cuatro años antes"
+  },
+  "bellute": {
+   "name": "Bellute de Egipto",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Viuda del conde Andrés de Egipto. En Huesca, en julio de 1501, acusó a su hijo Pinto y a otros tres de haber envenenado a su marido, y después retiró la acusación.",
+   "life_story_es": "Bellute de Egipto estuvo casada con el conde Andrés y fue madre de Pinto de Egipto. Cuando su marido murió, sostuvo que le habían dado malas hierbas. En Huesca acusó de ello a su hijo, a don Juan Moyna, llamado también conde de Egipto, a Juan de León y a Bartolomé Mirle. Los cuatro lo negaron. El 30 de julio de 1501, ante notario, Bellute se apartó de la acusación y unos y otros se perdonaron; el prior de los jurados, Juan de San Vicente, les impuso una paz de ciento un años. El papel no explica por qué cambió de parecer. Es la mujer de estas compañías de la que más se sabe en Aragón antes de 1502: aparece con nombre propio, actúa ante la justicia y se opone a dos hombres con mando o parentesco. Se conoce por un estudio que resume el acta."
+  },
+  "pinto": {
+   "name": "Pinto de Egipto",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hijo del conde Andrés de Egipto y de Bellute. En 1501 su madre lo acusó en Huesca, con otros tres, de haber envenenado a su padre. Lo negó y ella retiró la acusación."
+  },
+  "moyna": {
+   "name": "Juan Moyna",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Llamado don y conde de Egipto. En 1501 fue acusado en Huesca, con otros tres, de haber envenenado al conde Andrés. Lo negó y la acusación se retiró. La lectura del apellido es del estudio.",
+   "not_to_confuse_with": "El conde Juan de 1474-1475: solo coincide el nombre"
+  },
+  "leon": {
+   "name": "Juan de León",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Acusado en Huesca en 1501, con otros tres, de haber envenenado al conde Andrés de Egipto. Lo negó y la acusación se retiró. El estudio no dice que fuera gitano."
+  },
+  "mirle": {
+   "name": "Bartolomé Mirle",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Acusado en Huesca en 1501, con otros tres, de haber envenenado al conde Andrés de Egipto. Lo negó y la acusación se retiró. El estudio no dice que fuera gitano."
+  },
+  "sanvic": {
+   "name": "Juan de San Vicente",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Prior de los jurados de Huesca. En julio de 1501 impuso una paz de ciento un años entre Bellute de Egipto y los que ella había acusado."
+  },
+  "almor": {
+   "name": "Almorabú",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Notario del concejo de Huesca en 1501. El estudio cita con él el acta sobre la muerte del conde Andrés."
+  },
+  "catalina": {
+   "name": "Catalina de Egipto",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Una de las cuatro personas llamadas «de Egipto» en el rol del tercer viaje de Colón, en 1498."
+  },
+  "maria": {
+   "name": "María de Egipto",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Una de las cuatro personas llamadas «de Egipto» en el rol del tercer viaje de Colón, en 1498."
+  },
+  "antoni": {
+   "name": "Antoni de Egipte",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Llamado bohemio en Lleida en 1482, cuando Pere Soldevila denunció amenazas y un robo."
+  },
+  "nicholau": {
+   "name": "Nicholau de Egipte",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Llamado bohemio en Lleida en 1482, cuando Pere Soldevila denunció amenazas y un robo."
+  },
+  "gil": {
+   "name": "Johan Gil",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Llamado bohemio en Lleida en 1482. Según una ficha moderna, lo condenaron por intentar robar en el camino de Balaguer."
+  },
+  "soldevila": {
+   "name": "Pere Soldevila",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecino de Lleida que en septiembre de 1482 denunció que unos bohemios lo habían amenazado de muerte y le habían robado ocho libras."
+  },
+  "bohmir": {
+   "descriptor": "[mujer bohemia llevada de Mirambel a Cantavieja, 1480]",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Mujer llamada bohemia a la que un vecino de Mirambel llevó a Cantavieja en julio de 1480, pagado por el concejo. No se dice por qué."
+  },
+  "torres": {
+   "name": "Gonzalo Torres",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Prohombre de Mirambel enviado en 1480 a tratar con unos bohemios para que no fueran a la villa."
+  },
+  "camar": {
+   "name": "Juan Camarillas",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Vecino de Mirambel que en 1480 llevó a una mujer bohemia a Cantavieja."
+  }
+ },
+ "collectives": {
+  "bohlle": {
+   "description_es": "Bohemios denunciados en Lleida por Pere Soldevila",
+   "type": "community",
+   "place": "Lleida",
+   "date": "1482",
+   "level": "main",
+   "source": "navarro"
+  },
+  "bohmi": {
+   "description_es": "Bohemios que acampaban cerca de Mirambel en 1480",
+   "type": "community",
+   "date": "1480-07",
+   "level": "main",
+   "source": "navarro",
+   "page": "p. 112"
+  }
+ },
+ "events": {
+  "copia": {
+   "title_es": "Copian ante notario el salvoconducto del conde Tomás",
+   "type": "EVERYDAY",
+   "date": "1434-11-26",
+   "description_es": "Nueve años después de recibirlo, el conde hace copiar su salvoconducto ante el veguer y dos cónsules de la villa. El lugar está escrito «villa Montisalbi». El acto de Jaca dice Montalbán. Los cargos de veguer y cónsules y los nombres catalanes apuntan a Montblanc.",
+   "source": "jaca",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "place_role": "happened",
+   "place_words": "villa Montisalbi",
+   "places": [
+    {
+     "place": "Montblanc (Tarragona)",
+     "confidence": 70,
+     "reason": "veguer, veguería y cónsules son cargos catalanes; así lo leen Giménez y Martínez"
+    },
+    {
+     "place": "Montalbán (Teruel)",
+     "confidence": 30,
+     "reason": "así lo dice el acto de Jaca y lo entiende Navarro Espinach"
+    }
+   ],
+   "page": "ff. 41v-45r",
+   "quote": "Hoc est traslatum fideliter sumptum in villa Montisalbi die veneris intitulata XXVIª die mensis novembris"
+  },
+  "olite35": {
+   "title_es": "El conde Tomás recibe veinticuatro florines de la reina de Navarra en Olite",
+   "type": "RELIEF",
+   "date": "1435-04-27",
+   "description_es": "Recibo del propio conde al tesorero Gil Pérez de Sarasa, por orden de la reina Blanca. Dice que él y su compañía van a cumplir las penitencias que les mandó el papa. Autores modernos añaden que eran unas cincuenta personas, que iban a Santiago y que el dinero era para trigo; no está en las palabras leídas. Un blog escribe veintitrés florines.",
+   "source": "olite",
+   "reality": "established",
+   "level": "main",
+   "place": "Olite (Navarra)",
+   "place_role": "happened",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "response": "granted"
+  },
+  "jaca35": {
+   "title_es": "El conde Tomás pasa el peaje de Jaca sin pagar",
+   "type": "EVERYDAY",
+   "date": "1435-05-23",
+   "description_es": "El cobrador le pide el peaje. El conde responde que va por el mundo en peregrinación por la fe y muestra la copia de su salvoconducto de 1425. Declara sus bienes bajo juramento: cinco caballos, cinco ropas de seda y cuatro tazas de plata.",
+   "source": "jaca",
+   "reality": "established",
+   "level": "main",
+   "place": "Jaca (Huesca)",
+   "place_role": "happened",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "page": "ff. 41v-45r",
+   "reading_confidence": 80,
+   "interpretation_confidence": 90
+  },
+  "sabba31": {
+   "title_es": "Carta de paso de Barcelona para Tomás de Sabba, que va a Roma",
+   "type": "GRACE",
+   "date": "1431-06-06",
+   "description_es": "Tomás, hijo de Antonio de Sabba, viene de la parte de la India, ha visitado santuarios de Occidente y va a Roma. Vive de limosna. Pena de mil florines. Otro autor da el año 1432. La carta no lo llama egipcio ni gitano.",
+   "source": "blogs",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "speaker": "scholar",
+   "response": "granted"
+  },
+  "lleida": {
+   "title_es": "Pere Soldevila denuncia en Lleida a unos bohemios por amenazas y robo",
+   "type": "PROSECUTION",
+   "date": "1482-09-30",
+   "description_es": "Dice que lo amenazaron de muerte y le robaron ocho libras. Es una denuncia: solo se conoce el final de uno, y por una ficha moderna.",
+   "source": "sortega",
+   "reality": "alleged",
+   "level": "main",
+   "place": "Lleida",
+   "place_role": "happened",
+   "speaker": "complainant",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "insult_threat",
+    "robbery"
+   ]
+  },
+  "mir80": {
+   "title_es": "Mirambel paga a unos bohemios para que vayan a Tronchón y no a la villa",
+   "type": "MEASURE",
+   "date": "1480-07-02",
+   "description_es": "El concejo envía a un prohombre a La Mata de Morella a tratar con ellos y les da un florín de oro para comer y beber. También paga a un vecino por llevar a una mujer bohemia a Cantavieja y da tres sueldos a los bohemios para rescatar a unos cautivos de Hungría.",
+   "source": "navarro",
+   "reality": "established",
+   "level": "main",
+   "place": "Mirambel (Teruel)",
+   "place_role": "happened",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "speaker": "scholar",
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "group_code": "COM.GITANO",
+     "basis": "inference"
+    },
+    {
+     "domain": "property",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text"
+    }
+   ]
+  },
+  "mir91": {
+   "title_es": "Mirambel da diez sueldos a unos bohemios acampados en Tronchón",
+   "type": "RELIEF",
+   "date": "1491-10-14",
+   "description_es": "El concejo de Mirambel les paga cuando están en el término de Tronchón. No hay nombres.",
+   "source": "navarro",
+   "reality": "established",
+   "level": "main",
+   "place": "Tronchón (Teruel)",
+   "place_role": "happened",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "speaker": "scholar"
+  },
+  "vit64": {
+   "title_es": "Vitoria da limosna al conde de los gitanos",
+   "type": "RELIEF",
+   "date": "1464",
+   "description_es": "El estudio usa estas palabras modernas y no da el nombre del conde ni la cantidad. Es la noticia más antigua que conocemos en el País Vasco.",
+   "source": "garcia",
+   "reality": "established",
+   "level": "main",
+   "place": "Vitoria (Álava)",
+   "place_role": "happened",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "speaker": "scholar",
+   "page": "pp. 102-103"
+  },
+  "vit84": {
+   "title_es": "Vitoria paga a gitanos para que no entren en la ciudad",
+   "type": "MEASURE",
+   "date": "1484..1499",
+   "description_es": "Pagos de 1484, 1488, 1490, 1491, 1494, 1495, 1498 y 1499, sin nombres ni cantidades en el estudio. La serie sigue hasta 1552.",
+   "source": "martins",
+   "reality": "established",
+   "level": "main",
+   "place": "Vitoria (Álava)",
+   "place_role": "happened",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "speaker": "scholar",
+   "date_kind": "several_dates"
+  },
+  "vila": {
+   "title_es": "Vila-real paga cuatro veces a unos bohemios para que se marchen",
+   "type": "MEASURE",
+   "date": "1495..1501",
+   "description_es": "Cuatro pagos, sin nombres ni cantidades en el estudio leído, que cita la palabra como «bomians» o «bomials».",
+   "source": "navarro",
+   "reality": "established",
+   "level": "main",
+   "place": "Villarreal (Castellón)",
+   "place_role": "happened",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "speaker": "scholar",
+   "date_kind": "several_dates"
+  },
+  "cas84": {
+   "title_es": "Castelló de la Plana expulsa a los bohemios",
+   "type": "MEASURE",
+   "date": "1484-09-02",
+   "description_es": "El consejo los echa por el daño que hacen a la villa y su término. Un blog los une a los condes Martín, Luis y Felipe; otra autora dice que no hay nombres. Los tres condes habían estado, por carta de mayo, bajo la protección del infante en Castelló d'Empúries, que es otra población.",
+   "source": "melen",
+   "reality": "ordered",
+   "level": "main",
+   "place": "Castellón de la Plana (Castellón)",
+   "place_role": "decided",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "speaker": "scholar",
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "group_code": "COM.GITANO",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "hu01": {
+   "title_es": "Bellute de Egipto retira en Huesca la acusación de haber envenenado al conde Andrés",
+   "type": "PROSECUTION",
+   "date": "1501-07-30",
+   "description_es": "Había acusado a su hijo Pinto, a don Juan Moyna, a Juan de León y a Bartolomé Mirle de dar malas hierbas a su marido. Ellos lo negaron. Se perdonaron y el prior de los jurados les impuso una paz de ciento un años. La retirada no prueba ni que hubiera veneno ni que no lo hubiera.",
+   "source": "gimenez",
+   "reality": "established",
+   "level": "main",
+   "place": "Huesca",
+   "place_role": "happened",
+   "speaker": "scholar",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "homicide"
+   ],
+   "page": "pp. 93-94",
+   "reading_confidence": 60,
+   "interpretation_confidence": 80
+  }
+ },
+ "claims": [
+  {
+   "subject": "E-e52a925f72aa",
+   "predicate": "occurred_on",
+   "source": "jaca",
+   "date": "1425-05-08",
+   "page": "f. 42r-v",
+   "speaker": "administration",
+   "quote": "Datum Cesarauguste VIII die madii anno a Nativitate Domini millesimo CCCC vicesimo quinto"
+  },
+  {
+   "subject": "E-e52a925f72aa",
+   "predicate": "occurred_at",
+   "source": "jaca",
+   "value": "decided",
+   "place": "Zaragoza",
+   "page": "f. 42r-v",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "takes_part_in",
+   "source": "jaca",
+   "object": "E-e52a925f72aa",
+   "value": "beneficiary",
+   "quote": "inclitus Thomas, comes in Egipto parvo"
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "group",
+   "source": "jaca",
+   "value": "COM.GITANO",
+   "term": "comes in Egipto parvo",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1425-05-08"
+  },
+  {
+   "subject": "E-e52a925f72aa",
+   "predicate": "threatens",
+   "source": "jaca",
+   "value": "Pena para quien contravenga la carta",
+   "speaker": "administration",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "words": "decem milium florinorum",
+     "our_words": "diez mil florines"
+    }
+   ]
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "testimony",
+   "source": "jaca",
+   "value": "Los infieles lo echaron de su tierra con toda su familia por la fe de Cristo; viaja de vuelta a su patria",
+   "speaker": "self",
+   "modality": "alleged",
+   "date_said": "1425-05-08",
+   "said_in": "E-e52a925f72aa",
+   "quote": "ab infidelibus propter fidem Christi fuere a proprio territorio et dominio eorum expulsi"
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "takes_part_in",
+   "source": "jaca",
+   "object": "copia",
+   "value": "petitioner",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 85,
+   "arguments": [
+    "+ la copia es de su propia carta y él la lleva en 1435",
+    "- el acto, por lo leído, no dice que estuviera delante"
+   ]
+  },
+  {
+   "subject": "cabat",
+   "predicate": "takes_part_in",
+   "source": "jaca",
+   "object": "copia",
+   "value": "clerk"
+  },
+  {
+   "subject": "mallol",
+   "predicate": "takes_part_in",
+   "source": "jaca",
+   "object": "copia",
+   "value": "judge"
+  },
+  {
+   "subject": "texon",
+   "predicate": "takes_part_in",
+   "source": "jaca",
+   "object": "copia",
+   "value": "witness"
+  },
+  {
+   "subject": "blanch",
+   "predicate": "takes_part_in",
+   "source": "jaca",
+   "object": "copia",
+   "value": "witness"
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "takes_part_in",
+   "source": "olite",
+   "object": "olite35",
+   "value": "beneficiary",
+   "presence": "present",
+   "sequence": 2,
+   "quote": "yo, Thomas, comte de Egipto menor",
+   "place": "Olite (Navarra)"
+  },
+  {
+   "subject": "blanca",
+   "predicate": "takes_part_in",
+   "source": "olite",
+   "object": "olite35",
+   "value": "protector"
+  },
+  {
+   "subject": "sarasa",
+   "predicate": "takes_part_in",
+   "source": "olite",
+   "object": "olite35",
+   "value": "mentioned"
+  },
+  {
+   "subject": "barasoain",
+   "predicate": "takes_part_in",
+   "source": "olite",
+   "object": "olite35",
+   "value": "clerk"
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "property",
+   "source": "olite",
+   "value": "Recibe veinticuatro florines, pagados en carlines prietos que valen treinta y seis libras",
+   "date": "1435-04-27",
+   "speaker": "self",
+   "quote": "veynte e quatro florines en dineros carlines prietos",
+   "money": [
+    {
+     "kind": "alms",
+     "amount": "36 libra",
+     "system": "NAV",
+     "direction": "in",
+     "payment": "paid",
+     "words": "valen XXXVI libras de la dicha moneda"
+    }
+   ]
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "testimony",
+   "source": "olite",
+   "value": "Va con su compañía a cumplir las penitencias que les mandó el papa",
+   "speaker": "self",
+   "date_said": "1435-04-27",
+   "modality": "alleged",
+   "said_in": "olite35",
+   "quote": "las penitencias que por el Padre Santo nos a mandado"
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "takes_part_in",
+   "source": "jaca",
+   "object": "jaca35",
+   "value": "claimant",
+   "presence": "present",
+   "sequence": 3,
+   "page": "ff. 41v-45r",
+   "quote": "ante la presencia del muyt honrado et inclito Thomas, comte de Egipto menor",
+   "place": "Jaca (Huesca)"
+  },
+  {
+   "subject": "sala",
+   "predicate": "takes_part_in",
+   "source": "jaca",
+   "object": "jaca35",
+   "value": "enforcer",
+   "presence": "present",
+   "place": "Jaca (Huesca)"
+  },
+  {
+   "subject": "arnalt",
+   "predicate": "takes_part_in",
+   "source": "jaca",
+   "object": "jaca35",
+   "value": "mentioned"
+  },
+  {
+   "subject": "arto",
+   "predicate": "takes_part_in",
+   "source": "jaca",
+   "object": "jaca35",
+   "value": "clerk"
+  },
+  {
+   "subject": "padules",
+   "predicate": "takes_part_in",
+   "source": "jaca",
+   "object": "jaca35",
+   "value": "witness",
+   "presence": "present",
+   "place": "Jaca (Huesca)"
+  },
+  {
+   "subject": "capalbo",
+   "predicate": "takes_part_in",
+   "source": "jaca",
+   "object": "jaca35",
+   "value": "witness",
+   "presence": "present",
+   "place": "Jaca (Huesca)"
+  },
+  {
+   "subject": "saules",
+   "predicate": "takes_part_in",
+   "source": "jaca",
+   "object": "jaca35",
+   "value": "witness",
+   "presence": "present",
+   "place": "Jaca (Huesca)"
+  },
+  {
+   "subject": "sala",
+   "predicate": "vecino_of",
+   "source": "jaca",
+   "value": "Jaca (Huesca)",
+   "date": "1435-05-23"
+  },
+  {
+   "subject": "arnalt",
+   "predicate": "vecino_of",
+   "source": "jaca",
+   "value": "Jaca (Huesca)",
+   "date": "1435-05-23"
+  },
+  {
+   "subject": "sala",
+   "predicate": "occupation",
+   "source": "jaca",
+   "value": "mercader",
+   "term": "mercadero et ciudadano de la dita ciudat de Jacca",
+   "date": "1435-05-23"
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "testimony",
+   "source": "jaca",
+   "value": "Él y los suyos van por el mundo en peregrinación por la fe cristiana, y el rey Alfonso les dio licencia para pasar sin peaje",
+   "speaker": "self",
+   "modality": "alleged",
+   "date_said": "1435-05-23",
+   "said_in": "jaca35",
+   "quote": "por el mundo en pelegrinacion por la fe cristiana"
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "property",
+   "source": "jaca",
+   "value": "Cinco caballos de veinte florines cada uno para arriba",
+   "date": "1435-05-23",
+   "speaker": "self",
+   "quote": "cinquo cavallyos valientes de cadauno de vint florines asusso",
+   "money": [
+    {
+     "kind": "holding",
+     "amount": "5 caballo",
+     "direction": "in",
+     "words": "cadauno de vint florines asusso"
+    }
+   ]
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "property",
+   "source": "jaca",
+   "value": "Cinco ropas de seda",
+   "date": "1435-05-23",
+   "speaker": "self",
+   "quote": "cinquo robas de vestir que y eran de seda",
+   "money": [
+    {
+     "kind": "holding",
+     "amount": "5 ropa",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "property",
+   "source": "jaca",
+   "value": "Cuatro tazas de plata de un marco cada una, poco más o menos",
+   "date": "1435-05-23",
+   "speaker": "self",
+   "quote": "quatro taças d·argent pessantes cadauna sendos marcos poco mas o menos",
+   "money": [
+    {
+     "kind": "holding",
+     "amount": "4 taza de plata",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "subject": "E-f63fa084543e",
+   "predicate": "occurred_on",
+   "source": "navarro",
+   "key": "alagon-fecha",
+   "date": "1425-05-16..1425-05-26",
+   "date_kind": "within",
+   "speaker": "scholar",
+   "page": "pp. 119-120",
+   "note": "El blog da el robo el 16 de mayo y la orden el 24. Navarro Espinach da la orden el 26."
+  },
+  {
+   "subject": "E-f63fa084543e",
+   "predicate": "occurred_at",
+   "source": "navarro",
+   "key": "alagon-lugar",
+   "value": "happened",
+   "place": "Alagón (Zaragoza)",
+   "speaker": "scholar",
+   "page": "pp. 119-120"
+  },
+  {
+   "subject": "E-f63fa084543e",
+   "predicate": "reality_is",
+   "source": "navarro",
+   "key": "alagon-hecho",
+   "value": "established",
+   "speaker": "scholar",
+   "page": "pp. 119-120"
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "takes_part_in",
+   "source": "navarro",
+   "object": "E-f63fa084543e",
+   "value": "victim",
+   "key": "alagon-parte",
+   "speaker": "scholar",
+   "page": "pp. 119-120",
+   "harms": [
+    {
+     "code": "dispossession",
+     "our_words": "le robaron dos perros"
+    }
+   ]
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "property",
+   "source": "blogt",
+   "value": "Le robaron dos perros blancos: un alano con una oreja negra y un galgo",
+   "date": "1425-05-16",
+   "speaker": "scholar",
+   "money": [
+    {
+     "kind": "loss",
+     "amount": "2 perro",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "possibly_same",
+   "source": "jaca",
+   "object": "P-1fa1591658ee",
+   "probability": 45,
+   "arguments": [
+    "+ mismo nombre y título, y los dos alegan una penitencia del papa",
+    "- doce años entre Jaca y Barcelona; la carta de 1447 no recuerda la de 1425; nombre corriente"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "P-e568a69d8d25",
+   "predicate": "possibly_same",
+   "source": "navarro",
+   "object": "P-d2f975f82b7c",
+   "probability": 30,
+   "arguments": [
+    "+ mismo nombre y título; Navarro Espinach cree que debe de ser el mismo",
+    "- veintisiete años; ningún papel los enlaza"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "basurto",
+   "predicate": "takes_part_in",
+   "source": "leonest",
+   "object": "E-4be9b0fa6df7",
+   "value": "enforcer",
+   "speaker": "scholar",
+   "note": "Pagó por encargo del cabildo."
+  },
+  {
+   "subject": "basurto",
+   "predicate": "other",
+   "source": "leonest",
+   "value": "arcediano de Cea",
+   "date": "1425",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "P-a55a8312c631",
+   "predicate": "takes_part_in",
+   "source": "leonest",
+   "object": "E-4be9b0fa6df7",
+   "value": "beneficiary",
+   "quote": "a un caballero de Egipto la Menor e a otros ommes e mugieres que benían en su conpanía"
+  },
+  {
+   "subject": "P-a55a8312c631",
+   "predicate": "property",
+   "source": "leonest",
+   "value": "Limosna del cabildo de la catedral de León",
+   "date": "1425-03-25",
+   "money": [
+    {
+     "kind": "alms",
+     "amount": "300 maravedi",
+     "system": "CAS",
+     "direction": "in",
+     "payment": "paid"
+    }
+   ],
+   "speaker": "scholar"
+  },
+  {
+   "subject": "P-a55a8312c631",
+   "predicate": "possibly_same",
+   "source": "leonest",
+   "object": "P-17cbc5f29c03",
+   "probability": 35,
+   "arguments": [
+    "+ don Juan tenía una carta de tres meses dada diez semanas antes, y tampoco lleva título de conde",
+    "- en León no se da el nombre; la carta de Juan no habla de peregrinación"
+   ],
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "P-bdc035d94338",
+   "predicate": "takes_part_in",
+   "source": "blogs",
+   "object": "sabba31",
+   "value": "beneficiary",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "P-bdc035d94338",
+   "predicate": "was_in",
+   "source": "blogs",
+   "value": "Roma",
+   "presence": "bound_for",
+   "date_said": "1431-06-06",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "asabba",
+   "predicate": "father_of",
+   "source": "blogs",
+   "object": "P-bdc035d94338",
+   "basis": "written",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "P-bdc035d94338",
+   "predicate": "group",
+   "source": "blogs",
+   "value": "COM.GITANO",
+   "speaker": "scholar",
+   "stance": "denies",
+   "term_unconfirmed": "gitano",
+   "date": "1431-06-06",
+   "note": "El blog y los autores que cita rechazan que lo fuera: solo se habla de la India."
+  },
+  {
+   "subject": "sanno",
+   "predicate": "takes_part_in",
+   "source": "perp",
+   "object": "E-709eb4324aa1",
+   "value": "beneficiary",
+   "quote": "Thoma, filio, ut asserit, ducir Bartholomei de Sanno, Indie majoris Ethiopie"
+  },
+  {
+   "subject": "bsanno",
+   "predicate": "father_of",
+   "source": "perp",
+   "object": "sanno",
+   "basis": "written",
+   "speaker": "family",
+   "modality": "alleged"
+  },
+  {
+   "subject": "sanno",
+   "predicate": "was_in",
+   "source": "perp",
+   "value": "Santiago de Compostela (A Coruña)",
+   "presence": "bound_for",
+   "speaker": "administration",
+   "date_said": "1415-11-26",
+   "quote": "pro liminibus beati Jacobi"
+  },
+  {
+   "subject": "sanno",
+   "predicate": "group",
+   "source": "blogs",
+   "value": "COM.GITANO",
+   "speaker": "scholar",
+   "stance": "denies",
+   "term_unconfirmed": "gitano",
+   "date": "1415-11-26",
+   "note": "Atribución discutida: la carta habla de la India mayor de Etiopía, no de Egipto."
+  },
+  {
+   "subject": "E-709eb4324aa1",
+   "predicate": "occurred_on",
+   "source": "perp",
+   "date": "1415-11-26",
+   "speaker": "administration",
+   "quote": "die xxvi, novembris, anno a Nativitate Domini mccccxv"
+  },
+  {
+   "subject": "soldevila",
+   "predicate": "takes_part_in",
+   "source": "sortega",
+   "object": "lleida",
+   "value": "complainant",
+   "presence": "present",
+   "place": "Lleida"
+  },
+  {
+   "subject": "bohlle",
+   "predicate": "group",
+   "source": "navarro",
+   "value": "COM.GITANO",
+   "term": "boemians",
+   "speaker": "complainant",
+   "stance": "affirms",
+   "date": "1482-09-30",
+   "quote": "uns boemians que venuts a la present ciutat, moguts per lo sperit maligne, no tement Déu ni la correcció temporal"
+  },
+  {
+   "subject": "bohlle",
+   "predicate": "takes_part_in",
+   "source": "navarro",
+   "object": "lleida",
+   "value": "accused",
+   "speaker": "complainant",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "robbery",
+     "our_words": "ocho libras"
+    },
+    {
+     "code": "insult_threat",
+     "our_words": "amenazas de muerte"
+    }
+   ]
+  },
+  {
+   "subject": "antoni",
+   "predicate": "group",
+   "source": "leblon",
+   "value": "COM.GITANO",
+   "term": "boemià",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1482-09-30"
+  },
+  {
+   "subject": "antoni",
+   "predicate": "member_of",
+   "source": "leblon",
+   "object": "bohlle",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "nicholau",
+   "predicate": "group",
+   "source": "leblon",
+   "value": "COM.GITANO",
+   "term": "boemià",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1482-09-30"
+  },
+  {
+   "subject": "nicholau",
+   "predicate": "member_of",
+   "source": "leblon",
+   "object": "bohlle",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "gil",
+   "predicate": "group",
+   "source": "leblon",
+   "value": "COM.GITANO",
+   "term": "boemià",
+   "speaker": "administration",
+   "stance": "affirms",
+   "date": "1482-09-30"
+  },
+  {
+   "subject": "gil",
+   "predicate": "member_of",
+   "source": "leblon",
+   "object": "bohlle",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "gil",
+   "predicate": "sentence",
+   "source": "leblon",
+   "value": "Condenado por intentar robar en el camino de Balaguer",
+   "speaker": "scholar",
+   "date": "1482~",
+   "penalties": [
+    {
+     "kind": "not_stated",
+     "state": "ordered"
+    }
+   ]
+  },
+  {
+   "subject": "bohmi",
+   "predicate": "group",
+   "source": "navarro",
+   "value": "COM.GITANO",
+   "term_unconfirmed": "bohemianos",
+   "speaker": "scholar",
+   "stance": "affirms",
+   "date": "1480-07-02"
+  },
+  {
+   "subject": "bohmi",
+   "predicate": "takes_part_in",
+   "source": "navarro",
+   "object": "mir80",
+   "value": "affected",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "bohmi",
+   "predicate": "was_in",
+   "source": "navarro",
+   "value": "La Mata de Morella (Castellón)",
+   "presence": "present",
+   "date": "1480-07",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "bohmi",
+   "predicate": "was_in",
+   "source": "navarro",
+   "value": "Tronchón (Teruel)",
+   "presence": "bound_for",
+   "date": "1480-07",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "bohmi",
+   "predicate": "property",
+   "source": "navarro",
+   "value": "El concejo les da un florín de oro, que vale dieciséis sueldos, para comer y beber",
+   "date": "1480-07-02",
+   "speaker": "scholar",
+   "money": [
+    {
+     "kind": "alms",
+     "amount": "16 sueldo",
+     "system": "JAQ",
+     "direction": "in",
+     "payment": "paid"
+    }
+   ]
+  },
+  {
+   "subject": "bohmi",
+   "predicate": "property",
+   "source": "navarro",
+   "value": "El concejo les da tres sueldos para el rescate de unos cautivos de Hungría",
+   "date": "1480-07-02",
+   "speaker": "scholar",
+   "money": [
+    {
+     "kind": "alms",
+     "amount": "3 sueldo",
+     "system": "JAQ",
+     "direction": "in",
+     "payment": "paid"
+    }
+   ]
+  },
+  {
+   "subject": "bohmir",
+   "predicate": "takes_part_in",
+   "source": "navarro",
+   "object": "mir80",
+   "value": "affected",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "bohmir",
+   "predicate": "was_in",
+   "source": "navarro",
+   "value": "Mirambel (Teruel)",
+   "presence": "left",
+   "date": "1480-07",
+   "sequence": 1,
+   "speaker": "scholar"
+  },
+  {
+   "subject": "bohmir",
+   "predicate": "was_in",
+   "source": "navarro",
+   "value": "Cantavieja (Teruel)",
+   "presence": "sent_to",
+   "date": "1480-07",
+   "sequence": 2,
+   "speaker": "scholar"
+  },
+  {
+   "subject": "bohmir",
+   "predicate": "group",
+   "source": "navarro",
+   "value": "COM.GITANO",
+   "term_unconfirmed": "bohemiana",
+   "speaker": "scholar",
+   "stance": "affirms",
+   "date": "1480-07"
+  },
+  {
+   "subject": "torres",
+   "predicate": "takes_part_in",
+   "source": "navarro",
+   "object": "mir80",
+   "value": "enforcer",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "camar",
+   "predicate": "takes_part_in",
+   "source": "navarro",
+   "object": "mir80",
+   "value": "enforcer",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "camar",
+   "predicate": "was_in",
+   "source": "navarro",
+   "value": "Cantavieja (Teruel)",
+   "presence": "bound_for",
+   "date": "1480-07",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "camar",
+   "predicate": "property",
+   "source": "navarro",
+   "value": "Cobra un sueldo y seis dineros por llevar a la mujer a Cantavieja",
+   "date": "1480-07-02",
+   "speaker": "scholar",
+   "money": [
+    {
+     "kind": "wage",
+     "amount": "1 sueldo 6 dinero",
+     "system": "JAQ",
+     "direction": "in",
+     "payment": "paid"
+    }
+   ]
+  },
+  {
+   "subject": "torres",
+   "predicate": "property",
+   "source": "navarro",
+   "value": "El concejo gasta tres sueldos en su viaje",
+   "date": "1480-07-02",
+   "speaker": "scholar",
+   "note": "Paga el concejo; él los recibe para el camino.",
+   "money": [
+    {
+     "kind": "expense",
+     "amount": "3 sueldo",
+     "system": "JAQ",
+     "direction": "in",
+     "payment": "paid"
+    }
+   ]
+  },
+  {
+   "subject": "bellute",
+   "predicate": "takes_part_in",
+   "source": "gimenez",
+   "object": "hu01",
+   "value": "complainant",
+   "page": "pp. 93-94",
+   "presence": "present",
+   "outcomes": [
+    {
+     "code": "complaint_withdrawn"
+    }
+   ],
+   "speaker": "scholar",
+   "place": "Huesca"
+  },
+  {
+   "subject": "pinto",
+   "predicate": "takes_part_in",
+   "source": "gimenez",
+   "object": "hu01",
+   "value": "accused",
+   "page": "pp. 93-94",
+   "modality": "charged",
+   "speaker": "complainant",
+   "speaker_id": "bellute",
+   "offences": [
+    {
+     "code": "homicide",
+     "act": "dar malas hierbas al conde Andrés, según la acusación retirada"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "complaint_withdrawn"
+    }
+   ]
+  },
+  {
+   "subject": "pinto",
+   "predicate": "testimony",
+   "source": "gimenez",
+   "value": "Niega haber envenenado al conde Andrés",
+   "speaker": "self",
+   "modality": "alleged",
+   "stance": "denies",
+   "date_said": "1501",
+   "page": "pp. 93-94"
+  },
+  {
+   "subject": "moyna",
+   "predicate": "takes_part_in",
+   "source": "gimenez",
+   "object": "hu01",
+   "value": "accused",
+   "page": "pp. 93-94",
+   "modality": "charged",
+   "speaker": "complainant",
+   "speaker_id": "bellute",
+   "offences": [
+    {
+     "code": "homicide",
+     "act": "dar malas hierbas al conde Andrés, según la acusación retirada"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "complaint_withdrawn"
+    }
+   ]
+  },
+  {
+   "subject": "moyna",
+   "predicate": "testimony",
+   "source": "gimenez",
+   "value": "Niega haber envenenado al conde Andrés",
+   "speaker": "self",
+   "modality": "alleged",
+   "stance": "denies",
+   "date_said": "1501",
+   "page": "pp. 93-94"
+  },
+  {
+   "subject": "leon",
+   "predicate": "takes_part_in",
+   "source": "gimenez",
+   "object": "hu01",
+   "value": "accused",
+   "page": "pp. 93-94",
+   "modality": "charged",
+   "speaker": "complainant",
+   "speaker_id": "bellute",
+   "offences": [
+    {
+     "code": "homicide",
+     "act": "dar malas hierbas al conde Andrés, según la acusación retirada"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "complaint_withdrawn"
+    }
+   ]
+  },
+  {
+   "subject": "leon",
+   "predicate": "testimony",
+   "source": "gimenez",
+   "value": "Niega haber envenenado al conde Andrés",
+   "speaker": "self",
+   "modality": "alleged",
+   "stance": "denies",
+   "date_said": "1501",
+   "page": "pp. 93-94"
+  },
+  {
+   "subject": "mirle",
+   "predicate": "takes_part_in",
+   "source": "gimenez",
+   "object": "hu01",
+   "value": "accused",
+   "page": "pp. 93-94",
+   "modality": "charged",
+   "speaker": "complainant",
+   "speaker_id": "bellute",
+   "offences": [
+    {
+     "code": "homicide",
+     "act": "dar malas hierbas al conde Andrés, según la acusación retirada"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "complaint_withdrawn"
+    }
+   ]
+  },
+  {
+   "subject": "mirle",
+   "predicate": "testimony",
+   "source": "gimenez",
+   "value": "Niega haber envenenado al conde Andrés",
+   "speaker": "self",
+   "modality": "alleged",
+   "stance": "denies",
+   "date_said": "1501",
+   "page": "pp. 93-94"
+  },
+  {
+   "subject": "andres",
+   "predicate": "takes_part_in",
+   "source": "gimenez",
+   "object": "hu01",
+   "value": "victim",
+   "page": "pp. 93-94",
+   "modality": "alleged",
+   "speaker": "complainant",
+   "speaker_id": "bellute",
+   "harms": [
+    {
+     "code": "poisoning"
+    }
+   ],
+   "presence": "not_there"
+  },
+  {
+   "subject": "sanvic",
+   "predicate": "takes_part_in",
+   "source": "gimenez",
+   "object": "hu01",
+   "value": "judge",
+   "speaker": "scholar",
+   "page": "pp. 93-94"
+  },
+  {
+   "subject": "almor",
+   "predicate": "takes_part_in",
+   "source": "gimenez",
+   "object": "hu01",
+   "value": "clerk",
+   "speaker": "scholar",
+   "page": "pp. 93-94",
+   "interpretation_confidence": 70
+  },
+  {
+   "subject": "andres",
+   "predicate": "death",
+   "source": "gimenez",
+   "date": "..1501-07-30",
+   "speaker": "scholar",
+   "page": "pp. 93-94"
+  },
+  {
+   "subject": "bellute",
+   "predicate": "spouse_of",
+   "source": "gimenez",
+   "object": "andres",
+   "basis": "written",
+   "speaker": "scholar",
+   "page": "pp. 93-94"
+  },
+  {
+   "subject": "andres",
+   "predicate": "father_of",
+   "source": "gimenez",
+   "object": "pinto",
+   "basis": "written",
+   "speaker": "scholar",
+   "page": "pp. 93-94"
+  },
+  {
+   "subject": "bellute",
+   "predicate": "mother_of",
+   "source": "gimenez",
+   "object": "pinto",
+   "basis": "written",
+   "speaker": "scholar",
+   "page": "pp. 93-94"
+  },
+  {
+   "subject": "andres",
+   "predicate": "other",
+   "source": "gimenez",
+   "value": "conde",
+   "date": "1501",
+   "speaker": "scholar",
+   "page": "pp. 93-94"
+  },
+  {
+   "subject": "moyna",
+   "predicate": "other",
+   "source": "gimenez",
+   "value": "conde de Egipto",
+   "date": "1501",
+   "speaker": "scholar",
+   "page": "pp. 93-94"
+  },
+  {
+   "subject": "andres",
+   "predicate": "group",
+   "source": "gimenez",
+   "value": "COM.GITANO",
+   "term_unconfirmed": "de Egipto",
+   "speaker": "scholar",
+   "stance": "affirms",
+   "date": "1501-07-30",
+   "page": "pp. 93-94"
+  },
+  {
+   "subject": "bellute",
+   "predicate": "group",
+   "source": "gimenez",
+   "value": "COM.GITANO",
+   "term_unconfirmed": "de Egipto",
+   "speaker": "scholar",
+   "stance": "affirms",
+   "date": "1501-07-30",
+   "page": "pp. 93-94"
+  },
+  {
+   "subject": "pinto",
+   "predicate": "group",
+   "source": "gimenez",
+   "value": "COM.GITANO",
+   "term_unconfirmed": "de Egipto",
+   "speaker": "scholar",
+   "stance": "affirms",
+   "date": "1501-07-30",
+   "page": "pp. 93-94"
+  },
+  {
+   "subject": "moyna",
+   "predicate": "group",
+   "source": "gimenez",
+   "value": "COM.GITANO",
+   "term_unconfirmed": "de Egipto",
+   "speaker": "scholar",
+   "stance": "affirms",
+   "date": "1501-07-30",
+   "page": "pp. 93-94"
+  },
+  {
+   "subject": "E-18936be5c2da",
+   "predicate": "occurred_on",
+   "source": "indias10",
+   "key": "colon-fecha",
+   "date": "1498-05-30",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "E-18936be5c2da",
+   "predicate": "reality_is",
+   "source": "rindias",
+   "key": "colon-hecho",
+   "value": "established",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "E-18936be5c2da",
+   "predicate": "size",
+   "source": "rindias",
+   "value": "Cuatro personas llamadas «de Egipto»",
+   "speaker": "scholar",
+   "page": "pp. 618-619",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "4 person",
+     "origin": "stated"
+    }
+   ]
+  },
+  {
+   "subject": "P-8ad1a2ecbf1c",
+   "predicate": "takes_part_in",
+   "source": "indias10",
+   "object": "E-18936be5c2da",
+   "value": "mentioned",
+   "key": "anton-parte",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "P-8ad1a2ecbf1c",
+   "predicate": "group",
+   "source": "indias10",
+   "key": "anton-grupo",
+   "value": "COM.GITANO",
+   "term_unconfirmed": "de Egipto",
+   "speaker": "scholar",
+   "stance": "affirms",
+   "date": "1498-05-30"
+  },
+  {
+   "subject": "P-9f6cd443bd96",
+   "predicate": "takes_part_in",
+   "source": "indias10",
+   "object": "E-18936be5c2da",
+   "value": "mentioned",
+   "key": "macias-parte",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "P-9f6cd443bd96",
+   "predicate": "group",
+   "source": "indias10",
+   "key": "macias-grupo",
+   "value": "COM.GITANO",
+   "term_unconfirmed": "de Egipto",
+   "speaker": "scholar",
+   "stance": "affirms",
+   "date": "1498-05-30"
+  },
+  {
+   "subject": "catalina",
+   "predicate": "takes_part_in",
+   "source": "rindias",
+   "object": "E-18936be5c2da",
+   "value": "mentioned",
+   "speaker": "scholar",
+   "page": "pp. 618-619"
+  },
+  {
+   "subject": "catalina",
+   "predicate": "group",
+   "source": "rindias",
+   "value": "COM.GITANO",
+   "term_unconfirmed": "de Egipto",
+   "speaker": "scholar",
+   "stance": "affirms",
+   "date": "1498",
+   "page": "pp. 618-619",
+   "note": "El rol solo da el apellido; que fueran gitanas es lectura de los historiadores."
+  },
+  {
+   "subject": "maria",
+   "predicate": "takes_part_in",
+   "source": "rindias",
+   "object": "E-18936be5c2da",
+   "value": "mentioned",
+   "speaker": "scholar",
+   "page": "pp. 618-619"
+  },
+  {
+   "subject": "maria",
+   "predicate": "group",
+   "source": "rindias",
+   "value": "COM.GITANO",
+   "term_unconfirmed": "de Egipto",
+   "speaker": "scholar",
+   "stance": "affirms",
+   "date": "1498",
+   "page": "pp. 618-619",
+   "note": "El rol solo da el apellido; que fueran gitanas es lectura de los historiadores."
+  },
+  {
+   "subject": "P-c1e437c296a7",
+   "predicate": "group",
+   "source": "sortega",
+   "key": "negropont",
+   "value": "ORI.GREEK",
+   "term_unconfirmed": "de Negropont",
+   "speaker": "scholar",
+   "stance": "affirms",
+   "date": "1491"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "E-e52a925f72aa",
+   "what": "title_es",
+   "before": "Documento sobre el conde Tomás de Egipto Menor en Zaragoza",
+   "after": "Salvoconducto de Alfonso V al conde Tomás de Egipto Menor",
+   "cause": "omitted_context",
+   "reason": "Se conoce el texto por su copia en un protocolo de Jaca de 1435. «Documento» y «Zaragoza» quedan en la descripción y en el lugar."
+  },
+  {
+   "about": "E-e52a925f72aa",
+   "what": "description_es",
+   "before": "El informe no da el contenido.",
+   "after": "Dado en Zaragoza. El rey manda dejar pasar y estar al conde, a su familia y criados, con monturas, oro, plata y equipaje, sin pagar peajes, y ayudarlos con limosnas, porque los infieles los echaron de su tierra. Pena de diez mil florines. El original no se ha localizado: el texto está copiado en un acto de Jaca de 1435.",
+   "cause": "omitted_context",
+   "reason": "Ya hay contenido, así que «El informe» deja de ser cierto."
+  },
+  {
+   "about": "E-e52a925f72aa",
+   "what": "place_role",
+   "before": "unknown",
+   "after": "decided",
+   "cause": "omitted_context",
+   "reason": "La data dice «Datum Cesarauguste»: es donde se dio la carta."
+  },
+  {
+   "about": "E-e52a925f72aa",
+   "what": "source",
+   "before": "F-474987bb3530",
+   "after": "jaca",
+   "cause": "entry",
+   "reason": "Fuente más cercana: la copia del documento, transcrita por Navarro Espinach."
+  },
+  {
+   "about": "H-f3789967ca3e",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "Que la carta se diera en Zaragoza no prueba que él estuviera allí. El lugar queda en el acto."
+  },
+  {
+   "about": "P-e568a69d8d25",
+   "what": "summary_es",
+   "before": "Conde de Egipto Menor en Zaragoza en mayo de 1425. Un resumen de buscador lo relaciona con un robo de perros en Alagón ese mes.",
+   "after": "Conde de Egipto Menor. En mayo de 1425 obtuvo en Zaragoza un salvoconducto de Alfonso V y le robaron dos perros en Alagón. Diez años después, en abril y mayo de 1435, estuvo en Olite, donde la reina de Navarra le dio dinero, y en Jaca, donde mostró aquel mismo salvoconducto para no pagar el peaje.",
+   "cause": "omitted_context",
+   "reason": "El «resumen de buscador» se sustituye por los estudios y las transcripciones."
+  },
+  {
+   "about": "P-e568a69d8d25",
+   "what": "life_story_es",
+   "before": null,
+   "after": "Tomás se titulaba conde de Egipto Menor y contaba que los infieles lo habían echado de su tierra con toda su familia. El 8 de mayo de 1425 el rey Alfonso V le dio en Zaragoza un salvoconducto para pasar sin peajes. Ese mes le robaron en Alagón dos perros blancos, un alano y un galgo, y el rey mandó al justicia ayudar a recobrarlos. El 26 de noviembre de 1434 hizo copiar su carta ante notario, en una villa que parece Montblanc, aunque también se ha leído Montalbán. El 27 de abril de 1435, en Olite, firmó un recibo por veinticuatro florines que le dio la reina Blanca, camino de cumplir penitencias del papa. El 23 de mayo pasó por Jaca. Enseñó la copia, juró que llevaba cinco caballos, cinco ropas de seda y cuatro tazas de plata, y pasó sin pagar. Que el Tomás de 1425 y el de 1435 son uno lo muestra la propia carta. Otros condes Tomás aparecen en Barcelona en 1447 y en Jaén en 1462, sin prueba de que sean él.",
+   "cause": "omitted_context",
+   "reason": "No tenía relato de vida. Los tres documentos están enlazados por la carta que él muestra."
+  },
+  {
+   "about": "E-f63fa084543e",
+   "what": "title_es",
+   "before": "Robo de perros en Alagón en un asunto del conde Tomás de Egipto Menor",
+   "after": "Roban dos perros al conde Tomás de Egipto Menor en Alagón",
+   "cause": "omitted_context",
+   "reason": "Los estudios aclaran que él fue la víctima. «Robo» pasa a verbo."
+  },
+  {
+   "about": "E-f63fa084543e",
+   "what": "description_es",
+   "before": "Orden de 24-5-1425. Visto solo en búsqueda; el resumen no aclara quién robó a quién.",
+   "after": "El robado es el conde. El rey Alfonso V manda al justicia de Alagón que procure devolverle los perros. La orden es del 24 de mayo de 1425 según unos estudios y del 26 según otro. El documento, ACA, reg. 2483, f. 136r, no está en línea.",
+   "cause": "omitted_context",
+   "reason": "Se han abierto los estudios: ya no es «Visto» solo en búsqueda y se sabe quién robó a quién. El 24-5-1425 se conserva escrito en letra."
+  },
+  {
+   "about": "E-f63fa084543e",
+   "what": "source",
+   "before": "F-8e3a8d32d6d5",
+   "after": "navarro",
+   "cause": "entry",
+   "reason": "Estudio abierto que cita el documento con su signatura."
+  },
+  {
+   "about": "H-5a90c8a1abff",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "entry",
+   "reason": "Se acota la fecha. Descansaba en resúmenes de buscador (F-8e3a8d32d6d5); la sustituye en este lote alagon-fecha."
+  },
+  {
+   "about": "H-2fa66272fe2c",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "entry",
+   "reason": "El estudio lo confirma. Descansaba en resúmenes de buscador (F-8e3a8d32d6d5); la sustituye en este lote alagon-lugar."
+  },
+  {
+   "about": "H-3fccf6b3f3e2",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "entry",
+   "reason": "El estudio lo confirma. Descansaba en resúmenes de buscador (F-8e3a8d32d6d5); la sustituye en este lote alagon-hecho."
+  },
+  {
+   "about": "H-206ed67b3466",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "entry",
+   "reason": "No solo se lo menciona: es la víctima. Descansaba en resúmenes de buscador (F-8e3a8d32d6d5); la sustituye en este lote alagon-parte."
+  },
+  {
+   "about": "E-4be9b0fa6df7",
+   "what": "title_es",
+   "before": "León da trescientos maravedís de limosna a un caballero de Egipto Menor y su compañía",
+   "after": "El cabildo de la catedral de León da trescientos maravedís de limosna a un caballero de Egipto Menor y su compañía",
+   "cause": "omitted_context",
+   "reason": "Quien da es el cabildo de la catedral, no la ciudad."
+  },
+  {
+   "about": "E-4be9b0fa6df7",
+   "what": "description_es",
+   "before": "Con una bula atribuida a Martín V.",
+   "after": "El cabildo encarga el pago al arcediano de Cea, Ruy Sánchez de Basurto, por una bula atribuida a Martín V que traían. El caballero no tiene nombre; iban hombres y mujeres.",
+   "cause": "omitted_context",
+   "reason": "Se añade quién paga y quiénes eran."
+  },
+  {
+   "about": "E-709eb4324aa1",
+   "what": "title_es",
+   "before": "Guiaje a Tomàs de Sabba, peregrino a Santiago",
+   "after": "Guiaje a Tomás, hijo del duque Bartolomé de Sanno, peregrino a Santiago",
+   "cause": "identity",
+   "reason": "La Enciclopèdia Catalana juntó a dos hombres. El de Perpiñán en 1415 es Tomás de Sanno, según el texto latino; «Tomàs de Sabba» es de una carta de Barcelona de 1431."
+  },
+  {
+   "about": "E-709eb4324aa1",
+   "what": "source",
+   "before": "F-9ccaa0a61053",
+   "after": "perp",
+   "cause": "entry",
+   "reason": "Fuente más cercana: el texto latino del registro, transcrito."
+  },
+  {
+   "about": "E-709eb4324aa1",
+   "what": "date",
+   "before": "1415",
+   "after": "1415-11-26",
+   "cause": "omitted_context",
+   "reason": "Día que da el texto latino."
+  },
+  {
+   "about": "E-709eb4324aa1",
+   "what": "description_es",
+   "before": "Fecha y vínculo gitano discutidos.",
+   "after": "Dado en Perpiñán por el primogénito de Aragón a un hombre que dice ser hijo de un duque de la India mayor de Etiopía. Vuelve a su tierra con familia, monturas, oro y plata. La fecha discutida se debe a que se lo confundió con Tomàs de Sabba, de 1431. El vínculo gitano también está discutido: el texto no nombra Egipto.",
+   "cause": "omitted_context",
+   "reason": "Se aclara por qué estaban «discutidos» la «Fecha» y el vínculo."
+  },
+  {
+   "about": "H-f415191d1fbe",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "identity",
+   "reason": "La carta de 1415 es para Tomás de Sanno, no para Tomás de Sabba, que aparece en 1431."
+  },
+  {
+   "about": "P-bdc035d94338",
+   "what": "summary_es",
+   "before": "Peregrino a Santiago con guiaje del futuro Alfonso el Magnánimo en Perpiñán, 1415. Se discute que fuera gitano.",
+   "after": "Hijo de Antonio de Sabba, venido de la parte de la India. En junio de 1431 obtuvo en Barcelona una carta de paso para ir a Roma. Una enciclopedia le atribuyó por error el guiaje del futuro Alfonso el Magnánimo en Perpiñán, 1415, para un peregrino a Santiago, que es de Tomás de Sanno. Se discute que fuera gitano.",
+   "cause": "identity",
+   "reason": "Eran dos hombres de nombre parecido."
+  },
+  {
+   "about": "P-8ad1a2ecbf1c",
+   "what": "summary_es",
+   "before": "Embarcado con su mujer en el tercer viaje de Colón, en 1498. Visto solo en búsqueda.",
+   "after": "Una de las cuatro personas llamadas «de Egipto» en el rol del tercer viaje de Colón, en 1498. Las otras tres son Macías, Catalina y María. Que embarcara con su mujer lo dice un autor sin citar documento, y otros estudios no lo confirman.",
+   "cause": "omitted_context",
+   "reason": "Se han abierto los estudios («Visto» solo en búsqueda ya no vale). El matrimonio queda como dudoso."
+  },
+  {
+   "about": "P-9f6cd443bd96",
+   "what": "summary_es",
+   "before": "Embarcado con su mujer en el tercer viaje de Colón, en 1498. Visto solo en búsqueda.",
+   "after": "Una de las cuatro personas llamadas «de Egipto» en el rol del tercer viaje de Colón, en 1498. Las otras tres son Antón, Catalina y María. Que embarcara con su mujer lo dice un autor sin citar documento, y otros estudios no lo confirman.",
+   "cause": "omitted_context",
+   "reason": "Se han abierto los estudios («Visto» solo en búsqueda ya no vale). El matrimonio queda como dudoso."
+  },
+  {
+   "about": "E-18936be5c2da",
+   "what": "title_es",
+   "before": "Dos hombres llamados «de Egipto» embarcan con sus mujeres en el tercer viaje de Colón",
+   "after": "Cuatro personas llamadas «de Egipto», dos hombres y dos mujeres, en el rol del tercer viaje de Colón",
+   "cause": "omitted_context",
+   "reason": "Las mujeres tienen nombre, Catalina y María. Que fueran las mujeres de los dos hombres no está confirmado."
+  },
+  {
+   "about": "E-18936be5c2da",
+   "what": "date",
+   "before": "1498",
+   "after": "1498-05-30",
+   "cause": "omitted_context",
+   "reason": "Fecha que da el estudio de 2010."
+  },
+  {
+   "about": "E-18936be5c2da",
+   "what": "description_es",
+   "before": "Visto solo en búsqueda.",
+   "after": "Antón, Macías, Catalina y María de Egipto. En el rol hay diez personas alistadas como homicianos, y cuatro son ellas. No consta su salario. Un autor dice que Antón y Macías eran de El Puerto de Santa María y las mujeres, sus esposas, sin citar documento. El rol, editado por Juan Gil en 1985, no se ha visto.",
+   "cause": "omitted_context",
+   "reason": "Se han abierto dos estudios que citan el rol; ya no «Visto» solo en búsqueda."
+  },
+  {
+   "about": "E-18936be5c2da",
+   "what": "source",
+   "before": "F-8e3a8d32d6d5",
+   "after": "rindias",
+   "cause": "entry",
+   "reason": "Estudio abierto que cita el rol por asientos."
+  },
+  {
+   "about": "H-38e0efb63ce0",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "entry",
+   "reason": "Se da el día. Descansaba en resúmenes de buscador (F-8e3a8d32d6d5); la sustituye en este lote colon-fecha."
+  },
+  {
+   "about": "H-cc663ca616bb",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "entry",
+   "reason": "Los estudios lo confirman. Descansaba en resúmenes de buscador (F-8e3a8d32d6d5); la sustituye en este lote colon-hecho."
+  },
+  {
+   "about": "H-4b572453883c",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "entry",
+   "reason": "Los estudios lo confirman. Descansaba en resúmenes de buscador (F-8e3a8d32d6d5); la sustituye en este lote macias-parte."
+  },
+  {
+   "about": "H-7626befc3e4a",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "entry",
+   "reason": "Los estudios lo confirman. Descansaba en resúmenes de buscador (F-8e3a8d32d6d5); la sustituye en este lote anton-parte."
+  },
+  {
+   "about": "H-7d3bd1a67ecb",
+   "what": "status",
+   "before": "provisional",
+   "after": "corrected",
+   "cause": "entry",
+   "reason": "Los estudios lo confirman. Descansaba en resúmenes de buscador (F-8e3a8d32d6d5); la sustituye en este lote macias-grupo."
+  },
+  {
+   "about": "H-230a8e1caf4f",
+   "what": "status",
+   "before": "provisional",
+   "after": "corrected",
+   "cause": "entry",
+   "reason": "Los estudios lo confirman. Descansaba en resúmenes de buscador (F-8e3a8d32d6d5); la sustituye en este lote anton-grupo."
+  },
+  {
+   "about": "H-497341463fef",
+   "what": "status",
+   "before": "provisional",
+   "after": "corrected",
+   "cause": "entry",
+   "reason": "Descansaba en resúmenes de buscador (F-8e3a8d32d6d5). El estudio abierto lo pone entre los griegos; la sustituye en este lote negropont."
+  },
+  {
+   "about": "P-c1e437c296a7",
+   "what": "summary_es",
+   "before": "Citado en 1491 en la bibliografía sobre los primeros gitanos. Visto solo en búsqueda.",
+   "after": "Griego citado en 1491 en la bibliografía sobre los primeros gitanos. Un blog dice que era caballero y que lo protegió el infante Enrique. No se ha visto el documento.",
+   "cause": "omitted_context",
+   "reason": "Se han abierto los estudios; ya no «Visto» solo en búsqueda."
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "navarro",
+   "reference": "AHPHuesca, protocolos de Jaca, 7907, ff. 41v-45r",
+   "stated_by": "scholar",
+   "event": "jaca35"
+  },
+  {
+   "source": "navarro",
+   "reference": "ACA, Cancillería, reg. 2483, f. 136r",
+   "stated_by": "scholar",
+   "event": "E-f63fa084543e",
+   "page": "f. 136r",
+   "note": "El registro no está en línea en PARES."
+  },
+  {
+   "source": "blogt",
+   "reference": "ACA, Cancillería, reg. 2483, f. 136r",
+   "stated_by": "scholar",
+   "event": "E-f63fa084543e",
+   "note": "El blog cita aquí el reg. 3197, f. 101, que es otro asunto; la signatura es la de Navarro Espinach."
+  },
+  {
+   "source": "leonest",
+   "reference": "M. Bautista Bautista, M. T. García García y M. I. Nicolás Crispín, Documentación medieval de la Iglesia Catedral de León (1419-1426), Salamanca, 1990, p. 155",
+   "stated_by": "scholar",
+   "event": "E-4be9b0fa6df7",
+   "page": "p. 155"
+  },
+  {
+   "source": "blogm",
+   "reference": "Arxiu Diocesà de València, Colaciones de beneficios, caja 139/1, f. 100r; ed. M. Cárcel Ortí, La lengua vulgar en la administración episcopal valentina (Castelló, 1994), p. 99",
+   "stated_by": "scholar",
+   "event": "E-8eee01a036fd",
+   "page": "f. 100r"
+  },
+  {
+   "source": "blogs",
+   "reference": "ACA, Cancillería, reg. 2581, f. 130r",
+   "stated_by": "scholar",
+   "event": "sabba31",
+   "page": "f. 130r"
+  },
+  {
+   "source": "blogs",
+   "reference": "ACA, Cancillería, reg. 2452, ff. 82r-82v",
+   "stated_by": "scholar",
+   "event": "E-709eb4324aa1",
+   "page": "ff. 82r-82v"
+  },
+  {
+   "source": "perp",
+   "reference": "ACA, Cancillería, reg. 2452, ff. 82r-82v, leído en M. Martínez Martínez (2019)",
+   "stated_by": "scholar"
+  },
+  {
+   "source": "olite",
+   "reference": "AGN, Comptos, caja 138, n. 4, 20, leído en D. Martín Sánchez (2021)",
+   "stated_by": "scholar",
+   "event": "olite35"
+  },
+  {
+   "source": "jaca",
+   "reference": "AHPHuesca, protocolos de Jaca, 7907, ff. 41v-45r, leído en G. Navarro Espinach (2022)",
+   "stated_by": "scholar",
+   "event": "copia"
+  },
+  {
+   "source": "sortega",
+   "reference": "Arxiu de la Paeria de Lleida, reg. 823, ff. 71-74",
+   "stated_by": "scholar",
+   "event": "lleida",
+   "page": "ff. 71-74"
+  },
+  {
+   "source": "leblon",
+   "reference": "Arxiu de la Paeria de Lleida, a través de A. López de Meneses (1968)",
+   "stated_by": "scholar"
+  },
+  {
+   "source": "navarro",
+   "reference": "Libros de cuentas del concejo de Mirambel, ed. G. Navarro Espinach (2008), pp. 167-168 y 191-192",
+   "stated_by": "scholar",
+   "event": "mir80"
+  },
+  {
+   "source": "navarro",
+   "reference": "Libros de cuentas del concejo de Mirambel, ed. G. Navarro Espinach (2008), pp. 167-168 y 191-192",
+   "stated_by": "scholar",
+   "event": "mir91"
+  },
+  {
+   "source": "garcia",
+   "reference": "Cuentas municipales de Vitoria de 1464; el estudio no da signatura",
+   "stated_by": "scholar",
+   "event": "vit64"
+  },
+  {
+   "source": "martins",
+   "reference": "I. Bazán Díaz, Delincuencia y criminalidad en el País Vasco (1995), p. 180, según las cuentas de la ciudad",
+   "stated_by": "scholar",
+   "event": "vit84"
+  },
+  {
+   "source": "navarro",
+   "reference": "J. M. Doñate Sebastià, Boletín de la Sociedad Castellonense de Cultura, 40 (1964), pp. 172-182, docs. I-II",
+   "stated_by": "scholar",
+   "event": "vila"
+  },
+  {
+   "source": "melen",
+   "reference": "Archivo municipal de Castelló, según M. Revest Corzo, Boletín de la Sociedad Castellonense de Cultura, 40 (1964), pp. 7-8",
+   "stated_by": "scholar",
+   "event": "cas84"
+  },
+  {
+   "source": "gimenez",
+   "reference": "AHPHuesca, protocolo 336, ff. 140r-143r",
+   "stated_by": "scholar",
+   "event": "hu01",
+   "page": "ff. 140r-143r",
+   "note": "La nota no deja del todo claro que esta sea la referencia del acta."
+  },
+  {
+   "source": "rindias",
+   "reference": "Rol del tercer viaje, asiento 106, ed. J. Gil, El rol del tercer viaje colombino, Historiografía y Bibliografía Americanistas, XXIX/1 (1985)",
+   "stated_by": "scholar",
+   "event": "E-18936be5c2da"
+  },
+  {
+   "source": "rindias",
+   "reference": "Rol del tercer viaje, asiento 107, ed. J. Gil, El rol del tercer viaje colombino, Historiografía y Bibliografía Americanistas, XXIX/1 (1985)",
+   "stated_by": "scholar",
+   "event": "E-18936be5c2da"
+  },
+  {
+   "source": "indias10",
+   "reference": "Rol del tercer viaje, ed. J. Gil (1985), p. 102; citado a través de A. Julián, Bancos, ingenios y esclavos en la época colonial (1997), p. 65",
+   "stated_by": "scholar",
+   "event": "E-18936be5c2da"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Madrid, 1493: diez reales a unas trescientas personas para que pasen de largo",
+   "seen_in": "Navarro Espinach 2022, p. 122",
+   "date": "1493",
+   "place": "Madrid",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "Madrid, 24 de mayo de 1484: mil maravedís a un grupo de peregrinos",
+   "seen_in": "L. Suárez Ávila, Revista de Historia de El Puerto, 70 (2023), sin citar documento",
+   "date": "1484-05-24",
+   "place": "Madrid",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "María Cabrera, madre de Martín de Mendoza, y su origen gitano: tradición posterior sin documento contemporáneo hallado",
+   "seen_in": "L. Suárez Ávila 2023; G. Navarro Espinach 2022",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "Antonio de Egipto, vecino de Sevilla por una supuesta bula de 1494",
+   "seen_in": "M. Aresu, White Rose eprints 160054: alegación de descendientes, muy posterior",
+   "place": "Sevilla",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "Epistolari de la València medieval II, pp. 326-327 y 419: carta de Valencia de 4 de julio de 1471",
+   "seen_in": "M. Martínez Martínez, blog adonay55",
+   "date": "1471-07-04",
+   "place": "Valencia",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "Condes homónimos fuera de España: duque Andreas, 1419-1422; Miguel, 1421-1422; Tomás, Amiens, 1427",
+   "seen_in": "Resúmenes modernos del Consejo de Europa y otros; no se abrió ningún documento",
+   "groups": [
+    "COM.GITANO"
+   ]
+  }
+ ],
+ "discarded": [
+  {
+   "what": "Camellos y arrobas de seda del conde Tomás en Jaca",
+   "reason": "Lecturas antiguas: el texto transcrito dice cinco caballos y cinco ropas de seda."
+  },
+  {
+   "what": "Dos marcos por taza en Jaca",
+   "reason": "El texto dice «sendos marcos»: uno cada una."
+  }
+ ],
+ "not_same": [
+  {
+   "ids": [
+    "P-bdc035d94338",
+    "sanno"
+   ],
+   "reason": "Padres distintos, Antonio de Sabba y Bartolomé de Sanno, y cartas de 1431 y 1415."
+  }
+ ]
+}
