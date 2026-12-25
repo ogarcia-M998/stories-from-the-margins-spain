@@ -31,8 +31,7 @@ The pages were read enlarged, line by line. 24 March 1490 was a Wednesday, as th
 - The streets are given in the past tense («morabatur»), because the people had gone. The names of the streets are kept as the book writes them when we could not be sure which street of today they are.
 - That all of them were converts and had fled is said once, of all together, at the end of the list.
 - «Laurentius Salt ipsius Laurentii»: the word that would say «son» is missing.
-- «Curritor socalium»: we do not know what this broker sold.
-- «sutrarius», the trade of Joannes Caderona, may be shoemaker.
+- «sucrarius», the trade of Joannes Caderona, is taken to be somebody who worked or sold sugar. The list of June 1491 writes the word more clearly.
 - «sive de ver», said of the father of Franciscus Badia, is not clear.
 - The garments: the book tells what the inquisitor ordered on 27 March, and ends by saying that all of it was done and that Carbonell saw it and heard it. It does not give the day of the journey. The second day of Easter was 12 April in 1490.
 
@@ -102,13 +101,13 @@ After the two names: «tanquam heretici sepulti In prefato loco del Canyet».
 
 - «Antonius Serra. Morabatur in vico de mari»
 - «Marcus de parets mercator, filius Bartholomei de parets»
-- «Quidam cognomento Bonanatus Curritor socalium. Morabatur In Callo dicto vulgo den Sanahuja» («socalium»: the reading is certain, the meaning is not)
+- «Quidam cognomento Bonanatus Curritor Jocalium. Morabatur In Callo dicto vulgo den Sanahuja»
 - «Isabel uxor Baltasaris foguet barbitonsoris. Morabatur In vico vulgo dicto dels Banys nous»
 - «Elionor filia Francisci Scales soror Raimundi Scales Reconsiliati»
 - «Joanna Besaluna uxor que fuit cuiusdam cognomento Besalu senioris»
 - «Raphael Besalu, Franciscus Besalu fratres germani filii predicte Joanne»
 - «Quidam cognomento Bombarda valentinus socius Isabelis Valentine»
-- «Elionor uxor Joannis Caderona sutrarii. Morabatur prope domum de mossen Capell»
+- «Elionor uxor Joannis Caderona sucrarii. Morabatur prope domum de mossen Capell»
 - «Jacobus Bonanatus curritor auris Morabatur prope plateam dela Trinitat In vico per quem itur als Ollers»
 - «Laurentius Benet. Morabatur in vico de Montcada»
 - «Uxor Laurentii salt quondam senioris Morabatur In vico den Gimnas»
