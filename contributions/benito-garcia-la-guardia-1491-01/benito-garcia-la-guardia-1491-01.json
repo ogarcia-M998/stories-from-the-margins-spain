@@ -1,0 +1,862 @@
+{
+ "schema": 3,
+ "batch": "benito-garcia-la-guardia-1491-01",
+ "study": "several",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "benito-garcia-la-guardia-1491-01/report.md"
+ ],
+ "sources": {
+  "r3684": {
+   "shelfmark": "ACA, Cancillería, reg. 3684",
+   "type": "register",
+   "date": "1491",
+   "pares_id": "2561294",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2561294",
+   "method": "image",
+   "note": "Leído en este lote: págs. 262, 263, 264, 265, 266 de la digitalización. La fecha es la de las cartas leídas.",
+   "id": "F-62a9cb70090c"
+  }
+ },
+ "persons": {
+  "ben": {
+   "name": "Benet Garcia",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Cardador de La Guardia, en el arzobispado de Toledo. Había nacido judío y se bautizó. En 1491 la Inquisición lo sentenció en Ávila por volver a la ley de Moisés y dio por probado que había crucificado a un niño, que la sentencia no nombra.",
+   "life_story_es": "La sentencia lo llama Benet, porque está traducida al catalán. Era cardador y vivía en La Guardia, en el arzobispado de Toledo. Nació judío y recibió el bautismo. Según los jueces, vivió treinta años como cristiano y los cinco últimos volvió a la ley de Moisés: guardaba los sábados y las pascuas, ayunaba, rezaba en hebreo y comía carne en días prohibidos en casa de judíos. Le contó a un judío que la maldición de su padre lo había llevado a la cárcel, por haberse hecho cristiano. Le dijo que, si salía, se iría con sus hijos a Judea. Primero lo procesó en Astorga el doctor Pedro de Villada. En Ávila lo acusaron además de haber crucificado a un niño con otros cristianos y judíos, para hacer un hechizo con su corazón y una hostia. Él confesó una parte de la acusación y negó otra, y quiso apartar a los testigos. El texto no separa siempre lo que confesó de lo que dijeron los testigos. Tampoco nombra al niño ni dice cuándo ni dónde ocurrió, y afirma que nadie pudo tener noticia de él. Los jueces dieron la acusación por probada. El ejemplar impreso que se guarda en Barcelona acaba ahí, sin la pena.",
+   "spellings": [
+    "Benet garcia",
+    "benet garcia alias gartia"
+   ]
+  },
+  "vil": {
+   "name": "Pera de Villada",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Doctor, abad de San Millán y de San Marcial. Fue inquisidor en Ávila en 1491. Antes había procesado a Benet Garcia en Astorga.",
+   "spellings": [
+    "Pera de villada",
+    "pere de villada"
+   ]
+  },
+  "fsd": {
+   "name": "Ferrando de Sant Domingo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Fraile dominico, inquisidor en Ávila en 1491 en la causa de Benet Garcia.",
+   "spellings": [
+    "ferrando de sant domingo"
+   ]
+  },
+  "men": {
+   "name": "Pere Gonçales de Mendoça",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Cardenal de España y arzobispo de Toledo. Los jueces de Benet Garcia, vecino de su arzobispado, actuaron también en su nombre en 1491.",
+   "spellings": [
+    "pere goncales de mendoca"
+   ]
+  },
+  "gue": {
+   "name": "Bertomeu Alonso de Guevara",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Procurador fiscal de la Inquisición de Ávila en 1491. Acusó a Benet Garcia.",
+   "spellings": [
+    "bertomeu alonso de guevara"
+   ]
+  },
+  "pad": {
+   "descriptor": "Padre de Benet Garcia, de La Guardia",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Judío. Según la sentencia, maldijo a su hijo cuando se hizo cristiano. No se dice su nombre."
+  },
+  "jud": {
+   "descriptor": "Judío con quien hablaba Benet Garcia",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Benet Garcia le habló de la ley de Moisés y le pidió que rezara por él. La sentencia no dice su nombre, y no deja claro si se trata siempre de la misma persona."
+  }
+ },
+ "collectives": {
+  "hij": {
+   "description_es": "Hijos de Benet Garcia. Uno de los testimonios dice que quería llevárselos a Judea. No se dice cuántos eran ni sus nombres",
+   "type": "family",
+   "sex": "mixed",
+   "place": "La Guardia (Toledo)",
+   "date": "..1491",
+   "level": "main",
+   "source": "r3684",
+   "page": "pág. 264"
+  },
+  "aco": {
+   "description_es": "Cristianos y judíos a los que acusaron con Benet Garcia. La sentencia no los nombra",
+   "type": "other",
+   "sex": "mixed",
+   "date": "..1491",
+   "level": "main",
+   "source": "r3684",
+   "page": "pág. 265"
+  }
+ },
+ "events": {
+  "ast": {
+   "title_es": "El doctor Villada procesa en Astorga a Benet Garcia",
+   "type": "PROSECUTION",
+   "date": "..1491",
+   "description_es": "Era una causa por la misma acusación, llevada en el obispado de Astorga. El fiscal de Ávila la presentó después en la suya.",
+   "source": "r3684",
+   "reality": "established",
+   "level": "main",
+   "place": "Astorga (León)",
+   "place_role": "happened",
+   "page": "pág. 263",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Benet Garcia"
+    }
+   ],
+   "date_kind": "unknown",
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "sen": {
+   "title_es": "La Inquisición de Ávila sentencia a Benet Garcia, cardador de La Guardia",
+   "type": "PROSECUTION",
+   "date": "1491",
+   "description_es": "Dieron por probado que había vuelto a la ley de Moisés y que había crucificado a un niño con otros cristianos y judíos, para hacer un hechizo contra los inquisidores. La sentencia no nombra al niño, no dice cuándo ni dónde murió, y añade que lo enterraron donde nadie pudiera saber de él. El acusado negó una parte. Este ejemplar acaba sin la pena.",
+   "source": "r3684",
+   "reality": "established",
+   "level": "main",
+   "place": "Ávila",
+   "place_role": "decided",
+   "page": "pág. 266",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Los judíos y los conversos a quienes la sentencia atribuye el crimen"
+    },
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Benet Garcia"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "La Guardia (Toledo)",
+     "confidence": 92,
+     "reason": "Era vecino de allí"
+    },
+    {
+     "place": "Ávila",
+     "confidence": 92,
+     "reason": "Los jueces lo eran de Ávila"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "imp": {
+   "title_es": "El inquisidor general manda a Barcelona la sentencia de Benet Garcia, impresa en catalán",
+   "type": "PROSECUTION",
+   "date": "1491~",
+   "description_es": "La envió el prior de Santa Cruz a los inquisidores de Barcelona. El archivero del rey guardó un ejemplar entre sus papeles y le puso un título y una nota a mano. En esa nota lo que destaca es lo del niño.",
+   "source": "r3684",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "happened",
+   "page": "pág. 262",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Los judíos y los conversos a quienes la sentencia atribuye el crimen"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Barcelona",
+     "confidence": 90,
+     "reason": "Se la mandaron a los inquisidores de esa ciudad"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "imp",
+   "predicate": "follows",
+   "source": "r3684",
+   "object": "sen",
+   "page": "pág. 262",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sen",
+   "predicate": "follows",
+   "source": "r3684",
+   "object": "ast",
+   "page": "pág. 263",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ben",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "sen",
+   "value": "accused",
+   "page": "pág. 262",
+   "quote": "avie hereticat apostatat: e iudaycat: e guardat la ley de moyses",
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "haber vuelto a la ley de Moisés, estando bautizado"
+    },
+    {
+     "code": "homicide",
+     "our_words": "haber crucificado a un niño con otros cristianos y judíos"
+    },
+    {
+     "code": "sorcery",
+     "our_words": "hechizos con una hostia y un corazón de niño"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "prosecutor"
+  },
+  {
+   "subject": "ben",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ast",
+   "value": "accused",
+   "page": "pág. 263",
+   "quote": "contra lo dit benet garcia enla mateixa causa ordinariament agut e tractat",
+   "modality": "recorded",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila"
+  },
+  {
+   "subject": "ben",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "sen",
+   "value": "convicted",
+   "page": "pág. 266",
+   "quote": "divulgam e declaram la intencio: e acusacio del dit fiscal per ben provada e verificada",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1491"
+    }
+   ],
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "haber vuelto a la ley de Moisés, estando bautizado"
+    },
+    {
+     "code": "homicide",
+     "our_words": "haber crucificado a un niño con otros cristianos y judíos"
+    },
+    {
+     "code": "sorcery",
+     "our_words": "hechizos con una hostia y un corazón de niño"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila"
+  },
+  {
+   "subject": "vil",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "ast",
+   "value": "judge",
+   "page": "pág. 263",
+   "quote": "devant de mi lo dit doctor pere de villada"
+  },
+  {
+   "subject": "vil",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "sen",
+   "value": "judge",
+   "page": "pág. 262",
+   "quote": "doctor Pera de villada"
+  },
+  {
+   "subject": "fsd",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "sen",
+   "value": "judge",
+   "page": "pág. 262",
+   "quote": "fra ferrando de sant domingo"
+  },
+  {
+   "subject": "gue",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "sen",
+   "value": "complainant",
+   "page": "pág. 262",
+   "quote": "bertomeu alonso de guevara procurador fiscal"
+  },
+  {
+   "subject": "men",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "sen",
+   "value": "mentioned",
+   "page": "pág. 262",
+   "quote": "per lo reverent senyor don pere goncales de mendoca cardenal despanya"
+  },
+  {
+   "subject": "ben",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "imp",
+   "value": "mentioned",
+   "page": "pág. 262",
+   "quote": "contra un nomenat Benet garcia"
+  },
+  {
+   "subject": "aco",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "sen",
+   "value": "accused",
+   "page": "pág. 265",
+   "quote": "fou e vigue personal e actualment ab los dits altres crestians e iuheus",
+   "offences": [
+    {
+     "code": "homicide",
+     "our_words": "haber crucificado a un niño con otros cristianos y judíos"
+    },
+    {
+     "code": "sorcery",
+     "our_words": "hechizos con una hostia y un corazón de niño"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila"
+  },
+  {
+   "subject": "hij",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "sen",
+   "value": "mentioned",
+   "page": "pág. 264"
+  },
+  {
+   "subject": "jud",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "sen",
+   "value": "mentioned",
+   "page": "pág. 264"
+  },
+  {
+   "subject": "ben",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "cardador",
+   "term": "cardador",
+   "date": "1491",
+   "page": "pág. 262",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ben",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "La Guardia (Toledo)",
+   "quote": "vehi e habitador enla vila dela guardia",
+   "date": "1491",
+   "page": "pág. 262",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vil",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "abad de San Millán y de San Marcial",
+   "term": "abat de sant millan: e sant marcial",
+   "date": "1491",
+   "page": "pág. 262",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vil",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "inquisidor",
+   "term": "Jutges inquesidors",
+   "date": "1491",
+   "page": "pág. 262",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fsd",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "inquisidor",
+   "term": "Jutges inquesidors",
+   "date": "1491",
+   "page": "pág. 262",
+   "speaker": "administration"
+  },
+  {
+   "subject": "men",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "arzobispo de Toledo",
+   "term": "archebisbe de toledo",
+   "date": "1491",
+   "page": "pág. 262",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gue",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "procurador fiscal de la Inquisición",
+   "term": "procurador fiscal",
+   "date": "1491",
+   "page": "pág. 262",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vil",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "lugarteniente en la iglesia y obispado de Astorga",
+   "term": "loctinent enla sglesia e bisbat de astorga",
+   "date": "..1491",
+   "page": "pág. 263",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ben",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.CONVERSO",
+   "term": "esser naturalment iueu rebe lo sant babtisme",
+   "stance": "affirms",
+   "date": "1491",
+   "page": "pág. 263",
+   "speaker": "inquisition",
+   "modality": "recorded",
+   "speaker_id": "Inquisición de Ávila"
+  },
+  {
+   "subject": "ben",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.JEW",
+   "term": "enla voluntat es iueu",
+   "stance": "affirms",
+   "date": "1491",
+   "page": "pág. 264",
+   "speaker": "self",
+   "modality": "alleged",
+   "coercion": "prisoner"
+  },
+  {
+   "subject": "pad",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.JEW",
+   "term": "son pare iueu",
+   "stance": "affirms",
+   "date": "..1491",
+   "page": "pág. 264",
+   "date_kind": "unknown",
+   "speaker": "family",
+   "modality": "alleged",
+   "coercion": "prisoner"
+  },
+  {
+   "subject": "jud",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.JEW",
+   "term": "un iueu",
+   "stance": "affirms",
+   "date": "..1491",
+   "page": "pág. 264",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "aco",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.JEW",
+   "term": "iuheus",
+   "stance": "affirms",
+   "date": "1491",
+   "page": "pág. 265",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ben",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "LEG.PRISONER",
+   "term": "ales presons enque stave",
+   "stance": "affirms",
+   "date": "1491",
+   "page": "pág. 264",
+   "speaker": "self",
+   "modality": "alleged",
+   "coercion": "prisoner"
+  },
+  {
+   "subject": "pad",
+   "predicate": "father_of",
+   "source": "r3684",
+   "object": "ben",
+   "page": "pág. 264",
+   "quote": "la maladiccio de son pare iueu",
+   "speaker": "administration"
+  },
+  {
+   "subject": "hij",
+   "predicate": "tied_to",
+   "source": "r3684",
+   "object": "ben",
+   "page": "pág. 264",
+   "quote": "pendria sos fills",
+   "speaker": "administration",
+   "value": "hijos",
+   "tie_kind": "kin"
+  },
+  {
+   "subject": "ben",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Confesó una parte de la acusación y negó otra de forma expresa",
+   "quote": "confessa part del que en ella se contenia. e part spressament nega",
+   "page": "pág. 263",
+   "date": "1491",
+   "modality": "ruled",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila"
+  },
+  {
+   "subject": "ben",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Le dieron copia de lo que habían dicho los testigos, y él quiso apartarlos",
+   "quote": "esforcant se de posar tachas e obiectes pera ells declarar",
+   "page": "pág. 263",
+   "date": "1491",
+   "modality": "ruled",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila"
+  },
+  {
+   "subject": "ben",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Según la sentencia, vivió treinta años como cristiano",
+   "quote": "viscut e perseverat per spai de trenta anys enla ley e fe catholica",
+   "page": "pág. 263",
+   "date": "1491",
+   "modality": "ruled",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila"
+  },
+  {
+   "subject": "ben",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Según la sentencia, llevaba cinco años guardando la ley de Moisés",
+   "quote": "persevera per spai de cinc anys continuus",
+   "page": "pág. 263",
+   "date": "1491",
+   "modality": "ruled",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila"
+  },
+  {
+   "subject": "ben",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Según la sentencia, guardaba sábados, pascuas, fiestas y ayunos cuando podía hacerlo sin que lo notaran",
+   "quote": "guardant disaptes pasquas festas e deiunys quant bonament lo podia fer sens esser sentit",
+   "page": "pág. 263",
+   "date": "1491",
+   "modality": "ruled",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila"
+  },
+  {
+   "subject": "ben",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Según la sentencia, comía carne en viernes y en cuaresma en casa de judíos",
+   "quote": "meniant carn en divendres e quaresma e altresdies vedats en casa de iueus",
+   "page": "pág. 263",
+   "date": "1491",
+   "modality": "ruled",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila"
+  },
+  {
+   "subject": "ben",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Según la sentencia, escupía en secreto al ver la hostia",
+   "quote": "secretament scupie e li fehie figas",
+   "page": "pág. 263",
+   "date": "1491",
+   "modality": "ruled",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila"
+  },
+  {
+   "subject": "ben",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Según la sentencia, decía oraciones judías en hebreo",
+   "quote": "dehia oracions de Juheus en abraych",
+   "page": "pág. 265",
+   "date": "1491",
+   "modality": "ruled",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila"
+  },
+  {
+   "subject": "ben",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Según la sentencia, pedía a un judío que rezara por él",
+   "quote": "pregava a un iueu que pregas per ell al creador",
+   "page": "pág. 265",
+   "date": "1491",
+   "modality": "ruled",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila"
+  },
+  {
+   "subject": "ben",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Según la sentencia, lo prendieron en un camino con una hostia, un corazón y una carta firmada por algunos compañeros",
+   "quote": "fon pres enlo cami per voluntat de deu ligat",
+   "page": "pág. 266",
+   "date": "1491",
+   "modality": "ruled",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila"
+  },
+  {
+   "subject": "sen",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Los jueces dicen que nadie pudo tener noticia del niño, porque lo enterraron de noche en un lugar desierto",
+   "quote": "en un loch desert hon nos pogues aver noticia dell",
+   "page": "pág. 266",
+   "date": "1491",
+   "modality": "ruled",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila"
+  },
+  {
+   "subject": "sen",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "El archivero anota que entre otras herejías estuvo con otros en crucificar a un niño cristiano",
+   "quote": "entre les altres heregias es stat ab altres en crucificar un Infant christia",
+   "page": "pág. 262",
+   "date": "1491",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "ben",
+   "predicate": "testimony",
+   "source": "r3684",
+   "value": "La sentencia dice que le contó a un judío que la maldición de su padre judío lo había llevado a aquel estado, por hacerse cristiano",
+   "quote": "la maladiccio de son pare iueu lo avia portat en aquell stat perque se avia tornat crestia",
+   "page": "pág. 264",
+   "date": "1491",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila",
+   "modality": "alleged"
+  },
+  {
+   "subject": "ben",
+   "predicate": "testimony",
+   "source": "r3684",
+   "value": "La sentencia dice que quería morir en la ley de Moisés, aunque lo quemaran vivo",
+   "quote": "encara que lo cremen viu de morir en aquella",
+   "page": "pág. 264",
+   "date": "1491",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila",
+   "modality": "alleged"
+  },
+  {
+   "subject": "ben",
+   "predicate": "testimony",
+   "source": "r3684",
+   "value": "La sentencia dice que se mostraba cristiano y era judío en la voluntad",
+   "quote": "encara que mostra esser crestia enla voluntat es iueu",
+   "page": "pág. 264",
+   "date": "1491",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila",
+   "modality": "alleged"
+  },
+  {
+   "subject": "ben",
+   "predicate": "testimony",
+   "source": "r3684",
+   "value": "La sentencia dice que las imágenes de Santiago le parecieron ídolos",
+   "quote": "quant lo dit benet garcia fou a sant Jaume totes les images que hi avia li paregueren idoles",
+   "page": "pág. 264",
+   "date": "1491",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila",
+   "modality": "alleged"
+  },
+  {
+   "subject": "ben",
+   "predicate": "testimony",
+   "source": "r3684",
+   "value": "La sentencia dice que, si Dios lo libraba de la cárcel, se llevaría a sus hijos a Judea",
+   "quote": "si deu lon desliuras que pendria sos fills e sen iria aiudea",
+   "page": "pág. 264",
+   "date": "1491",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila",
+   "modality": "alleged"
+  },
+  {
+   "subject": "ben",
+   "predicate": "testimony",
+   "source": "r3684",
+   "value": "La sentencia dice que una vez pensó sacrificar a un hijo, como Abraham",
+   "quote": "sacrificar la hu dels dits fills seus axi com feu abraam",
+   "page": "pág. 264",
+   "date": "1491",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila",
+   "modality": "alleged"
+  },
+  {
+   "subject": "ben",
+   "predicate": "was_in",
+   "source": "r3684",
+   "value": "Santiago de Compostela (A Coruña)",
+   "quote": "fou a sant Jaume",
+   "page": "pág. 264",
+   "date": "..1491",
+   "date_kind": "unknown",
+   "modality": "alleged",
+   "speaker": "inquisition",
+   "speaker_id": "Inquisición de Ávila",
+   "interpretation_confidence": 80
+  },
+  {
+   "subject": "ben",
+   "predicate": "was_in",
+   "source": "r3684",
+   "value": "Astorga (León)",
+   "quote": "enla sglesia e bisbat de astorga",
+   "page": "pág. 263",
+   "date": "..1491",
+   "date_kind": "unknown",
+   "interpretation_confidence": 70,
+   "speaker": "administration"
+  }
+ ],
+ "readings": [
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 1 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 1 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 1 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 1 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 1 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}
