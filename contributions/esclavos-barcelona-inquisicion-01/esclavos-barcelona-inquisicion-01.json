@@ -1,0 +1,818 @@
+{
+ "schema": 3,
+ "batch": "esclavos-barcelona-inquisicion-01",
+ "study": "several",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "esclavos-barcelona-inquisicion-01/report.md"
+ ],
+ "sources": {
+  "r3684": {
+   "shelfmark": "ACA, Cancillería, reg. 3684",
+   "type": "register",
+   "date": "1492-12-05..1501-02-05",
+   "pares_id": "2561294",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2561294",
+   "method": "image",
+   "note": "Leído en este lote: págs. 318, 319, 319, 319, 319 de la digitalización. La fecha es la de las cartas leídas.",
+   "id": "F-62a9cb70090c"
+  }
+ },
+ "persons": {
+  "m1": {
+   "name": "Martinus",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Esclavo del mercader Bernardus Campells, de Barcelona. Quedó libre el 5 de diciembre de 1492, después de que la Inquisición reconciliara a su amo por hereje.",
+   "life_story_es": "Martinus era esclavo de Bernardus Campells, un mercader converso de Barcelona. El libro de la Inquisición lo llama negro. A Campells lo reconciliaron el 1 de mayo de 1492 y lo condenaron a cárcel perpetua. El 5 de diciembre de ese año dieron la libertad a Martinus «por los crímenes heréticos» de su amo. El libro no dice de dónde era, qué edad tenía ni qué fue de él después.",
+   "spellings": [
+    "Martinus niger"
+   ],
+   "not_to_confuse_with": "El Martinus que era esclavo de Franciscus Requesens y quedó libre en 1500"
+  },
+  "bea": {
+   "name": "Beatrix",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Esclava que fue primero del mercader Joannes Bonanat, a quien el libro llama hereje, y después del canónigo de Girona Joannes Coll. Quedó libre el 11 de enero de 1500.",
+   "life_story_es": "Beatrix fue esclava del mercader de Barcelona Joannes Bonanat, a quien el libro de la Inquisición llama hereje. Después pasó a manos de un canónigo de Girona, Joannes Coll. No consta cómo cambió de amo. El 11 de enero de 1500 le dieron la libertad, aunque al dueño de entonces no lo acusan de nada. El libro la llama negra. Al margen la nombra como esclava de un «Jo. Fongos», sin explicarlo.",
+   "spellings": [
+    "Beatrix nigra"
+   ]
+  },
+  "m2": {
+   "name": "Martinus",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Esclavo del droguero Franciscus Requesens, de Barcelona. Quedó libre el 17 de octubre de 1500, un mes después de que la Inquisición reconciliara a su amo.",
+   "spellings": [
+    "Martinus niger"
+   ],
+   "not_to_confuse_with": "El Martinus que era esclavo de Bernardus Campells y quedó libre en 1492"
+  },
+  "ma2": {
+   "name": "Magdalena",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Esclava del droguero Franciscus Requesens, de Barcelona. Quedó libre el 17 de octubre de 1500, con otras dos personas de la misma casa.",
+   "spellings": [
+    "Magdalena nigra"
+   ],
+   "not_to_confuse_with": "La Magdalena que era esclava de Joannes Fortia"
+  },
+  "sic": {
+   "name": "Sicilia",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Esclava del droguero Franciscus Requesens, de Barcelona. El libro la llama «fusca», es decir, lora. Quedó libre el 17 de octubre de 1500.",
+   "spellings": [
+    "Sicilia fusca",
+    "Sicilia Lora"
+   ]
+  },
+  "ma3": {
+   "name": "Magdalena",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Esclava del mercader Joannes Fortia, de Barcelona, que huyó de la Inquisición. Una sentencia la declaró libre el 5 de febrero de 1501, con su hija Margarita.",
+   "life_story_es": "Magdalena era esclava del mercader Joannes Fortia, de Barcelona, y tenía una hija, Margarita. El libro de la Inquisición la llama negra. Fortia huyó, y en 1488 quemaron su estatua por hereje. Trece años después, el 5 de febrero de 1501, una sentencia declaró libres a la madre y a la hija. De Margarita el libro da la razón: nació después de que su amo cometiera el crimen. No dice dónde ni con quién vivieron entre 1488 y 1501, ni si pleitearon ellas mismas.",
+   "spellings": [
+    "Magdalena nigra"
+   ],
+   "not_to_confuse_with": "La Magdalena que era esclava de Franciscus Requesens"
+  },
+  "mar": {
+   "name": "Margarita",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Hija de Magdalena, esclava de Joannes Fortia. Una sentencia la declaró libre en Barcelona el 5 de febrero de 1501, porque había nacido después del crimen de su amo."
+  },
+  "col": {
+   "name": "Joannes Coll",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Canónigo de Girona. Tenía como esclava a Beatrix, que quedó libre en enero de 1500."
+  },
+  "bon": {
+   "name": "Joannes Bonanat",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Mercader de Barcelona. El libro de la Inquisición lo llama hereje. Había tenido como esclava a Beatrix."
+  }
+ },
+ "events": {
+  "e1": {
+   "title_es": "Martinus queda libre en Barcelona por la herejía de su amo",
+   "type": "TRAFFICKING",
+   "date": "1492-12-05",
+   "description_es": "Su amo, el mercader Bernardus Campells, había sido reconciliado en mayo. El archivero Carbonell abre con este caso la lista de los esclavos liberados por los delitos de sus dueños.",
+   "source": "r3684",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "page": "pág. 319",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "target": "Martinus",
+     "group_code": "LEG.ENSLAVED"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Barcelona",
+     "confidence": 75,
+     "reason": "El libro dice que los amos eran de esa ciudad, y no dice dónde estaban los esclavos"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "e2": {
+   "title_es": "Beatrix queda libre en Barcelona por los delitos de un amo anterior",
+   "type": "TRAFFICKING",
+   "date": "1500-01-11",
+   "description_es": "Cuando le dieron la libertad pertenecía a un canónigo de Girona. El hereje, según el libro, era un dueño anterior, mercader de Barcelona.",
+   "source": "r3684",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "page": "pág. 319",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "target": "Beatrix",
+     "group_code": "LEG.ENSLAVED"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Barcelona",
+     "confidence": 75,
+     "reason": "El libro dice que los amos eran de esa ciudad, y no dice dónde estaban los esclavos"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "e3": {
+   "title_es": "Los tres esclavos de Franciscus Requesens quedan libres en Barcelona",
+   "type": "TRAFFICKING",
+   "date": "1500-10-17",
+   "description_es": "Eran Martinus, Magdalena y Sicilia. A su amo, droguero, lo había reconciliado la Inquisición en septiembre.",
+   "source": "r3684",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "page": "pág. 319",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "target": "Martinus, Magdalena y Sicilia",
+     "group_code": "LEG.ENSLAVED"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Barcelona",
+     "confidence": 75,
+     "reason": "El libro dice que los amos eran de esa ciudad, y no dice dónde estaban los esclavos"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "e4": {
+   "title_es": "Una sentencia declara libres en Barcelona a Magdalena y a su hija Margarita",
+   "type": "TRAFFICKING",
+   "date": "1501-02-05",
+   "description_es": "Su amo, Joannes Fortia, había huido de la Inquisición, que quemó su estatua en 1488. La hija había nacido después del delito.",
+   "source": "r3684",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "page": "pág. 319",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "target": "Magdalena y Margarita",
+     "group_code": "LEG.ENSLAVED"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Barcelona",
+     "confidence": 75,
+     "reason": "El libro dice que los amos eran de esa ciudad, y no dice dónde estaban los esclavos"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "m1",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e1",
+   "value": "beneficiary",
+   "page": "pág. 319",
+   "quote": "Martinus niger qui fuit servus Bernardi Campells",
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "m1",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "ORI.NEGRO",
+   "term": "niger",
+   "stance": "affirms",
+   "date": "1492-12-05",
+   "page": "pág. 319",
+   "speaker": "administration"
+  },
+  {
+   "subject": "m1",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "LEG.ENSLAVED",
+   "term": "servus",
+   "stance": "affirms",
+   "date": "..1492-12-05",
+   "page": "pág. 319",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "m1",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "LEG.FREED",
+   "term": "a servitute liberatus",
+   "stance": "affirms",
+   "date": "1492-12-05",
+   "page": "pág. 319",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-f910fbccef28",
+   "predicate": "master_of",
+   "source": "r3684",
+   "object": "m1",
+   "page": "pág. 319",
+   "quote": "servus Bernardi Campells",
+   "speaker": "administration",
+   "date": "..1492-12-05",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-f910fbccef28",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e1",
+   "value": "mentioned",
+   "page": "pág. 319"
+  },
+  {
+   "subject": "bea",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e2",
+   "value": "beneficiary",
+   "page": "pág. 319",
+   "quote": "Beatrix nigra que erat serva Joannis Coll Canonici Gerunden.",
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bea",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "ORI.NEGRO",
+   "term": "nigra",
+   "stance": "affirms",
+   "date": "1500-01-11",
+   "page": "pág. 319",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bea",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "LEG.ENSLAVED",
+   "term": "serva",
+   "stance": "affirms",
+   "date": "..1500-01-11",
+   "page": "pág. 319",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "bea",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "LEG.FREED",
+   "term": "liberata a servitute",
+   "stance": "affirms",
+   "date": "1500-01-11",
+   "page": "pág. 319",
+   "speaker": "administration"
+  },
+  {
+   "subject": "col",
+   "predicate": "master_of",
+   "source": "r3684",
+   "object": "bea",
+   "page": "pág. 319",
+   "quote": "serva Joannis Coll",
+   "speaker": "administration",
+   "date": "..1500-01-11",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "col",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e2",
+   "value": "mentioned",
+   "page": "pág. 319"
+  },
+  {
+   "subject": "m2",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e3",
+   "value": "beneficiary",
+   "page": "pág. 319",
+   "quote": "fuerunt traditi libertati Martinus niger Magdalena nigra et Sicilia fusca sive Lora",
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "m2",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "ORI.NEGRO",
+   "term": "niger",
+   "stance": "affirms",
+   "date": "1500-10-17",
+   "page": "pág. 319",
+   "speaker": "administration"
+  },
+  {
+   "subject": "m2",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "LEG.ENSLAVED",
+   "term": "servi",
+   "stance": "affirms",
+   "date": "..1500-10-17",
+   "page": "pág. 319",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "m2",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "LEG.FREED",
+   "term": "traditi libertati",
+   "stance": "affirms",
+   "date": "1500-10-17",
+   "page": "pág. 319",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-78781eb12734",
+   "predicate": "master_of",
+   "source": "r3684",
+   "object": "m2",
+   "page": "pág. 319",
+   "quote": "servi francisci Requesens",
+   "speaker": "administration",
+   "date": "..1500-10-17",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-78781eb12734",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e3",
+   "value": "mentioned",
+   "page": "pág. 319"
+  },
+  {
+   "subject": "ma2",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e3",
+   "value": "beneficiary",
+   "page": "pág. 319",
+   "quote": "fuerunt traditi libertati Martinus niger Magdalena nigra et Sicilia fusca sive Lora",
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ma2",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "ORI.NEGRO",
+   "term": "nigra",
+   "stance": "affirms",
+   "date": "1500-10-17",
+   "page": "pág. 319",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ma2",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "LEG.ENSLAVED",
+   "term": "servi",
+   "stance": "affirms",
+   "date": "..1500-10-17",
+   "page": "pág. 319",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ma2",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "LEG.FREED",
+   "term": "traditi libertati",
+   "stance": "affirms",
+   "date": "1500-10-17",
+   "page": "pág. 319",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-78781eb12734",
+   "predicate": "master_of",
+   "source": "r3684",
+   "object": "ma2",
+   "page": "pág. 319",
+   "quote": "servi francisci Requesens",
+   "speaker": "administration",
+   "date": "..1500-10-17",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "sic",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e3",
+   "value": "beneficiary",
+   "page": "pág. 319",
+   "quote": "fuerunt traditi libertati Martinus niger Magdalena nigra et Sicilia fusca sive Lora",
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sic",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "ORI.LORO",
+   "term": "fusca sive Lora",
+   "stance": "affirms",
+   "date": "1500-10-17",
+   "page": "pág. 319",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sic",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "LEG.ENSLAVED",
+   "term": "servi",
+   "stance": "affirms",
+   "date": "..1500-10-17",
+   "page": "pág. 319",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "sic",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "LEG.FREED",
+   "term": "traditi libertati",
+   "stance": "affirms",
+   "date": "1500-10-17",
+   "page": "pág. 319",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-78781eb12734",
+   "predicate": "master_of",
+   "source": "r3684",
+   "object": "sic",
+   "page": "pág. 319",
+   "quote": "servi francisci Requesens",
+   "speaker": "administration",
+   "date": "..1500-10-17",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ma3",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e4",
+   "value": "beneficiary",
+   "page": "pág. 319",
+   "quote": "Magdalena nigra que fuit serva Joannis fortia Barcinone heretici",
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ma3",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "ORI.NEGRO",
+   "term": "nigra",
+   "stance": "affirms",
+   "date": "1501-02-05",
+   "page": "pág. 319",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ma3",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "LEG.ENSLAVED",
+   "term": "serva",
+   "stance": "affirms",
+   "date": "..1501-02-05",
+   "page": "pág. 319",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ma3",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "LEG.FREED",
+   "term": "pro liberta declarata",
+   "stance": "affirms",
+   "date": "1501-02-05",
+   "page": "pág. 319",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-8d6afc083647",
+   "predicate": "master_of",
+   "source": "r3684",
+   "object": "ma3",
+   "page": "pág. 319",
+   "quote": "serva Joannis fortia",
+   "speaker": "administration",
+   "date": "..1501-02-05",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-8d6afc083647",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e4",
+   "value": "mentioned",
+   "page": "pág. 319"
+  },
+  {
+   "subject": "mar",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e4",
+   "value": "beneficiary",
+   "page": "pág. 319",
+   "quote": "Margarita filia dicte Magdalene nata post crimen commissum per dictum fortia",
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mar",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "LEG.ENSLAVED",
+   "term": "servae",
+   "stance": "affirms",
+   "date": "..1501-02-05",
+   "page": "pág. 319",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "mar",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "LEG.FREED",
+   "term": "pro liberta declarata",
+   "stance": "affirms",
+   "date": "1501-02-05",
+   "page": "pág. 319",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-8d6afc083647",
+   "predicate": "master_of",
+   "source": "r3684",
+   "object": "mar",
+   "page": "pág. 319",
+   "quote": "servae Jo. fortia",
+   "speaker": "administration",
+   "date": "..1501-02-05",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "bon",
+   "predicate": "master_of",
+   "source": "r3684",
+   "object": "bea",
+   "page": "pág. 319",
+   "quote": "Jam prius fuerat serva Joannis Bonanat Mercatoris Barcin. heretici",
+   "speaker": "administration",
+   "date": "..1500-01-11",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ma3",
+   "predicate": "mother_of",
+   "source": "r3684",
+   "object": "mar",
+   "page": "pág. 319",
+   "quote": "Margarita filia dicte Magdalene",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bon",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e2",
+   "value": "mentioned",
+   "page": "pág. 319"
+  },
+  {
+   "subject": "bon",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "mercader",
+   "term": "Mercatoris",
+   "date": "..1500-01-11",
+   "page": "pág. 319",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "bon",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Mercatoris Barcin.",
+   "date": "..1500-01-11",
+   "page": "pág. 319",
+   "speaker": "administration",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "bon",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.HERETIC",
+   "term": "heretici",
+   "stance": "affirms",
+   "date": "1500-01-11",
+   "page": "pág. 319",
+   "speaker": "administration"
+  },
+  {
+   "subject": "col",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "canónigo de Girona",
+   "term": "Canonici Gerunden.",
+   "date": "1500-01-11",
+   "page": "pág. 319",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bea",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Al margen el libro la llama esclava de «Jo. fongos», sin explicar quién era",
+   "quote": "Beatrix serva Jo. fongos",
+   "page": "pág. 319",
+   "date": "1500-01-11",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mar",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Nació después de que su amo cometiera el delito de herejía",
+   "quote": "nata post crimen commissum per dictum fortia",
+   "page": "pág. 319",
+   "date": "..1501-02-05",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  },
+  {
+   "subject": "e1",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "El motivo que da el libro son los delitos de herejía del amo, y no un mérito ni un pago del esclavo",
+   "quote": "propter crimina hereticalia dicti B. Campells",
+   "page": "pág. 319",
+   "speaker": "administration"
+  }
+ ],
+ "readings": [
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 1 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 1 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 1 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 1 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 1 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}

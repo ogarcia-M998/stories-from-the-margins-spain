@@ -1,0 +1,976 @@
+{
+ "schema": 3,
+ "batch": "inquisicion-barcelona-18",
+ "study": "several",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "inquisicion-barcelona-18/report.md"
+ ],
+ "sources": {
+  "r3684": {
+   "shelfmark": "ACA, Cancillería, reg. 3684",
+   "type": "register",
+   "date": "1497-05-23..1497-06-05",
+   "pares_id": "2561294",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2561294",
+   "method": "image",
+   "note": "Leído en este lote: págs. 310, 311-312, 312-313, 313, 314-315, 315-316 de la digitalización. La fecha es la de las cartas leídas.",
+   "id": "F-62a9cb70090c"
+  }
+ },
+ "persons": {
+  "ang": {
+   "name": "Angelina",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Mujer del mercader de Barcelona Joan Vilella, criada en Falset. La Inquisición la tuvo presa por sospecha de ritos judíos. En junio de 1497 siete personas juraron por ella, abjuró y salió libre.",
+   "life_story_es": "Angelina se crio en Falset, en casa de sus abuelos, y se casó con Joan Vilella, mercader de Barcelona. En mayo de 1497 estaba en la cárcel de la Inquisición, denunciada por guardar ceremonias judías. El inquisidor Pere Pariente no la condenó. La declaró sospechosa y le dio quince días para limpiarse de la sospecha con siete católicos que la conocieran desde diez años antes de llegar la Inquisición. Ella presentó a la condesa que era señora de Falset, a otras dos damas Cabrera, a un maestro en teología, a un médico y a dos hermanos, uno de ellos vicario de San Cugat. El fiscal quiso apartar al teólogo porque tenía muchos parientes condenados, y el inquisidor lo admitió. El 2 de junio le leyeron las declaraciones contra ella sin los nombres de los testigos. De rodillas juró que nunca había dicho ni hecho aquello. Los siete dijeron que la creían. El 5 de junio abjuró en catalán. Dijo que, si había hecho algo, fue a una edad de la que no guardaba memoria. La sentencia la llama levemente sospechosa y le manda no guardar nunca esos ritos. El mismo día la dejaron libre.",
+   "spellings": [
+    "Angelina Vilella",
+    "Angelina viliella"
+   ]
+  },
+  "joa": {
+   "name": "Joan Vilella",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Mercader de Barcelona, marido de Angelina, a quien la Inquisición tuvo presa en 1497.",
+   "spellings": [
+    "Joannis Vilella",
+    "Juan Vilella",
+    "Juan viliella"
+   ]
+  },
+  "fra": {
+   "name": "Franciscus Vilella",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Procurador de Angelina, la mujer de Joan Vilella, ante la Inquisición de Barcelona en 1497. El libro no dice qué parentesco tenía con ella."
+  },
+  "com": {
+   "name": "Elisabet de Cabrera",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Condesa de Prades y de Cardona y señora de Falset. En 1497 juró ante la Inquisición por Angelina Vilella, a quien conocía desde que nació.",
+   "spellings": [
+    "helisabeth de cabrera",
+    "helisabeth de crabera"
+   ],
+   "not_to_confuse_with": "Elisabet de Cabrera, la mujer de Dionís Miquel, que juró el mismo día"
+  },
+  "mrg": {
+   "name": "Margarida de Cabrera",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Dama que vivía en Barcelona. En 1497 juró ante la Inquisición por Angelina Vilella.",
+   "spellings": [
+    "margarida cabrera",
+    "Margaritam de cabrera"
+   ]
+  },
+  "eli": {
+   "name": "Elisabet de Cabrera",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Mujer de mosén Dionís Miquel. Vivía en Barcelona y en 1497 juró ante la Inquisición por Angelina Vilella.",
+   "spellings": [
+    "helisabeth de cabrera",
+    "ysabelem de cabrera"
+   ],
+   "not_to_confuse_with": "Elisabet de Cabrera, condesa de Prades"
+  },
+  "len": {
+   "name": "Berenguer Lenis",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Maestro en teología. En 1497 juró por Angelina Vilella ante la Inquisición de Barcelona, aunque el fiscal lo rechazaba porque tenía muchos parientes reconciliados y condenados.",
+   "spellings": [
+    "Berenguer lenis",
+    "berengarium lenis"
+   ]
+  },
+  "mon": {
+   "name": "Miquel Montleó",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Maestro en medicina, de Barcelona. En 1497 juró ante la Inquisición por Angelina Vilella.",
+   "spellings": [
+    "miquel mont leo",
+    "Michaelem mont leo"
+   ]
+  },
+  "ant": {
+   "name": "Antoni Peyrona",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Presbítero, vicario de San Cugat, en Barcelona. En 1497 juró ante la Inquisición por Angelina Vilella.",
+   "spellings": [
+    "anthoni peyrona",
+    "Anthonium peyro"
+   ]
+  },
+  "pey": {
+   "name": "Pere Peyrona",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "summary_es": "Hermano del vicario Antoni Peyrona y familiar de un jurista llamado Guardiola. En 1497 juró ante la Inquisición por Angelina Vilella.",
+   "spellings": [
+    "pere peyrona",
+    "petrum peyro"
+   ]
+  },
+  "bua": {
+   "name": "Pere Buada",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Doctor en decretos, canónigo y vicario general del obispo de Barcelona. En 1497 sentenció con el inquisidor la causa de Angelina Vilella.",
+   "spellings": [
+    "Petro buada",
+    "Petrus buada"
+   ]
+  }
+ },
+ "events": {
+  "e1": {
+   "title_es": "La Inquisición de Barcelona exige a Angelina Vilella que siete católicos juren por ella",
+   "type": "PROSECUTION",
+   "date": "1497-05-23",
+   "description_es": "El inquisidor Pere Pariente la declaró sospechosa de herejía y no la condenó. Tenía quince días. Si no se presentaba, o si fallaba, la darían por convicta y confesa.",
+   "source": "r3684",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "happened",
+   "page": "pág. 310",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "demand_proof",
+     "basis": "text"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Barcelona",
+     "confidence": 95,
+     "reason": "Ocurrió allí"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "e2": {
+   "title_es": "Angelina Vilella y siete testigos juran ante la Inquisición de Barcelona",
+   "type": "PROSECUTION",
+   "date": "1497-06-02",
+   "description_es": "Le leyeron las declaraciones contra ella sin decir quién las había hecho. Lo negó todo de rodillas. Los siete dijeron, uno a uno, que creían que juraba la verdad.",
+   "source": "r3684",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "happened",
+   "page": "págs. 312-313",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Barcelona",
+     "confidence": 95,
+     "reason": "Ocurrió allí"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  },
+  "e3": {
+   "title_es": "La Inquisición de Barcelona hace abjurar a Angelina Vilella y la deja libre",
+   "type": "PROSECUTION",
+   "date": "1497-06-05",
+   "description_es": "La sentencia dice que hallaron ritos judíos que la hacían levemente sospechosa. Le mandó no guardarlos nunca más, con la amenaza de tratarla como relapsa. No perdió sus bienes. Salió de la cárcel el mismo día.",
+   "source": "r3684",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "happened",
+   "page": "págs. 315-316",
+   "reading_confidence": 94,
+   "interpretation_confidence": 93,
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text"
+    },
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Barcelona",
+     "confidence": 95,
+     "reason": "Ocurrió allí"
+    }
+   ],
+   "groups": [
+    "REL.PENANCED"
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "e2",
+   "predicate": "follows",
+   "source": "r3684",
+   "object": "e1",
+   "page": "págs. 312-313",
+   "speaker": "administration"
+  },
+  {
+   "subject": "e3",
+   "predicate": "follows",
+   "source": "r3684",
+   "object": "e2",
+   "page": "págs. 315-316",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ang",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e1",
+   "value": "accused",
+   "page": "pág. 310",
+   "quote": "dictam angelinam uxorem dicti Joannis vilella mercatoris Barchinon. captam et coram nobis de criminibus heresis delatam",
+   "offences": [
+    {
+     "code": "heresy_other",
+     "our_words": "herejía"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ang",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e2",
+   "value": "accused",
+   "page": "págs. 312-313",
+   "quote": "comparuit dicta angelina rea et delata",
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "guardar ceremonias y ritos de los judíos"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ang",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e3",
+   "value": "accused",
+   "page": "págs. 315-316",
+   "quote": "reperimus te tales cerimonias et ritus Judeorum comisisse et servasse que te reddunt leviter suspectam heresi",
+   "offences": [
+    {
+     "code": "judaizing",
+     "our_words": "guardar ceremonias y ritos de los judíos"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "warned",
+     "date": "1497-06-05"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "abjuration",
+     "state": "carried_out",
+     "our_words": "abjuró como levemente sospechosa"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fra",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e1",
+   "value": "mentioned",
+   "page": "pág. 310"
+  },
+  {
+   "subject": "joa",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e1",
+   "value": "mentioned",
+   "page": "pág. 310"
+  },
+  {
+   "subject": "bua",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e3",
+   "value": "judge",
+   "page": "págs. 315-316",
+   "quote": "P. buada vicarius"
+  },
+  {
+   "subject": "com",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e2",
+   "value": "witness",
+   "page": "págs. 312-313",
+   "quote": "dominam helisabeth de crabera Comittissam de cardona"
+  },
+  {
+   "subject": "com",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "omnes pro tunc habitatores Barchinone",
+   "date": "1497-06-02",
+   "page": "págs. 312-313",
+   "speaker": "administration"
+  },
+  {
+   "subject": "len",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e2",
+   "value": "witness",
+   "page": "págs. 312-313",
+   "quote": "magistrum berengarium lenis In sacra theologia magistrum"
+  },
+  {
+   "subject": "len",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "omnes pro tunc habitatores Barchinone",
+   "date": "1497-06-02",
+   "page": "págs. 312-313",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mrg",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e2",
+   "value": "witness",
+   "page": "págs. 312-313",
+   "quote": "magnificam dominam Margaritam de cabrera"
+  },
+  {
+   "subject": "mrg",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "omnes pro tunc habitatores Barchinone",
+   "date": "1497-06-02",
+   "page": "págs. 312-313",
+   "speaker": "administration"
+  },
+  {
+   "subject": "eli",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e2",
+   "value": "witness",
+   "page": "págs. 312-313",
+   "quote": "ysabelem de cabrera uxorem magnifici domini dionisi Miquel"
+  },
+  {
+   "subject": "eli",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "omnes pro tunc habitatores Barchinone",
+   "date": "1497-06-02",
+   "page": "págs. 312-313",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mon",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e2",
+   "value": "witness",
+   "page": "págs. 312-313",
+   "quote": "magistrum Michaelem mont leo In medecina magistrum"
+  },
+  {
+   "subject": "mon",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "omnes pro tunc habitatores Barchinone",
+   "date": "1497-06-02",
+   "page": "págs. 312-313",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ant",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e2",
+   "value": "witness",
+   "page": "págs. 312-313",
+   "quote": "Anthonium peyro presbiterum vicarium Sancti Cucufatis Barchinone"
+  },
+  {
+   "subject": "ant",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "omnes pro tunc habitatores Barchinone",
+   "date": "1497-06-02",
+   "page": "págs. 312-313",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pey",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e2",
+   "value": "witness",
+   "page": "págs. 312-313",
+   "quote": "petrum peyro familiarem magnifici domini guardiola Jurisperiti"
+  },
+  {
+   "subject": "pey",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "omnes pro tunc habitatores Barchinone",
+   "date": "1497-06-02",
+   "page": "págs. 312-313",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bua",
+   "predicate": "takes_part_in",
+   "source": "r3684",
+   "object": "e2",
+   "value": "judge",
+   "page": "págs. 312-313",
+   "quote": "Petro buada"
+  },
+  {
+   "subject": "joa",
+   "predicate": "spouse_of",
+   "source": "r3684",
+   "object": "ang",
+   "page": "pág. 310",
+   "quote": "Angeline uxoris Joannis Vilella mercatoris",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pey",
+   "predicate": "sibling_of",
+   "source": "r3684",
+   "object": "ant",
+   "page": "págs. 311-312",
+   "quote": "Lo Senyer en pere peyrona germa del sobredit",
+   "speaker": "administration"
+  },
+  {
+   "subject": "joa",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "mercader",
+   "term": "mercatoris",
+   "date": "1497-05-23",
+   "page": "pág. 310",
+   "speaker": "administration"
+  },
+  {
+   "subject": "joa",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "Joannis vilella mercatoris Barchinon.",
+   "date": "1497-05-23",
+   "page": "pág. 310",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ang",
+   "predicate": "resides_in",
+   "source": "r3684",
+   "value": "Barcelona",
+   "quote": "uxorem Joannis Vilella Civitatis Barchinon.",
+   "date": "1497-06-05",
+   "page": "págs. 315-316",
+   "speaker": "administration"
+  },
+  {
+   "subject": "len",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "maestro en teología",
+   "term": "In sacra theologia magistrum",
+   "date": "1497-06-02",
+   "page": "págs. 312-313",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mon",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "médico",
+   "term": "In medecina magistrum",
+   "date": "1497-06-02",
+   "page": "págs. 312-313",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ant",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "presbítero y vicario de San Cugat",
+   "term": "presbiterum vicarium Sancti Cucufatis",
+   "date": "1497-06-02",
+   "page": "págs. 312-313",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fra",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "procurador de Angelina",
+   "term": "procuratore dicte angeline",
+   "date": "1497-05-23",
+   "page": "pág. 310",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bua",
+   "predicate": "occupation",
+   "source": "r3684",
+   "value": "canónigo y vicario general del obispo de Barcelona",
+   "term": "Canonico et vicario generali",
+   "date": "1497-06-05",
+   "page": "págs. 314-315",
+   "speaker": "administration"
+  },
+  {
+   "subject": "com",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Era condesa de Prades",
+   "quote": "dona helisabeth de cabrera Comptessa de prades",
+   "page": "pág. 311",
+   "date": "1497-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "com",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "El notario la llama también condesa de Cardona",
+   "quote": "dominam helisabeth de crabera Comittissam de cardona",
+   "page": "pág. 312",
+   "date": "1497-06-02",
+   "speaker": "administration"
+  },
+  {
+   "subject": "com",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Era señora de Falset",
+   "quote": "en la villa de falset per que la terra es sua",
+   "page": "pág. 313",
+   "date": "1497-06-02",
+   "speaker": "self"
+  },
+  {
+   "subject": "com",
+   "predicate": "was_in",
+   "source": "r3684",
+   "value": "Falset (Tarragona)",
+   "quote": "la conex ella testis desque dita angelina naxque per conversacio en la villa de falset",
+   "page": "pág. 313",
+   "date": "..1497-06-02",
+   "date_kind": "unknown",
+   "speaker": "witness",
+   "modality": "alleged",
+   "speaker_id": "Elisabet de Cabrera"
+  },
+  {
+   "subject": "eli",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Mujer de mosén Dionís Miquel",
+   "quote": "helisabeth de cabrera muller de mossen dionis miquel",
+   "page": "pág. 311",
+   "date": "1497-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pey",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Familiar del jurista Guardiola",
+   "quote": "petrum peyro familiarem magnifici domini guardiola Jurisperiti",
+   "page": "pág. 312",
+   "date": "1497-06-02",
+   "speaker": "administration"
+  },
+  {
+   "subject": "len",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Muchos de su familia estaban reconciliados o condenados, según el fiscal",
+   "quote": "multi ex parentella illius sunt reconciliati et condempnati",
+   "page": "pág. 311",
+   "date": "1497-05-26",
+   "speaker": "complainant",
+   "modality": "alleged"
+  },
+  {
+   "subject": "len",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "El fiscal lo rechazó como testigo por ser muy afecto a la acusada",
+   "quote": "est clarissime affectatus delate",
+   "page": "pág. 311",
+   "date": "1497-05-26",
+   "speaker": "complainant",
+   "modality": "alleged"
+  },
+  {
+   "subject": "len",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "El inquisidor lo admitió: era cristiano, maestro en teología y de buena fama",
+   "quote": "vir apud bonos et vulgares bone fame et testimonii",
+   "page": "pág. 311",
+   "date": "1497-05-28",
+   "modality": "ruled",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ang",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Estaba presa en la cárcel de la Inquisición de Barcelona",
+   "quote": "ad carceres sancte Inquisicionis ubi dicta angelina rea et delata capta detinebatur",
+   "page": "pág. 310",
+   "date": "1497-05-23",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ang",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "LEG.PRISONER",
+   "term": "captam",
+   "stance": "affirms",
+   "date": "1497-05-23",
+   "page": "pág. 310",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ang",
+   "predicate": "group",
+   "source": "r3684",
+   "value": "REL.PENANCED",
+   "term": "penitenciamus",
+   "stance": "affirms",
+   "date": "1497-06-05",
+   "page": "págs. 315-316",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ang",
+   "predicate": "called",
+   "source": "r3684",
+   "value": "sospechosa en la fe católica",
+   "term": "de fide catholica suspectam",
+   "page": "pág. 310",
+   "date": "1497-05-23",
+   "speaker": "administration"
+  },
+  {
+   "subject": "e1",
+   "predicate": "threatens",
+   "source": "r3684",
+   "value": "Si no se limpiaba de la sospecha, la tendrían por convicta y confesa",
+   "quote": "habebitur pro convicta et pro confessa",
+   "page": "pág. 310",
+   "penalties": [
+    {
+     "kind": "not_stated",
+     "state": "threatened",
+     "our_words": "castigo según los cánones"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "e3",
+   "predicate": "threatens",
+   "source": "r3684",
+   "value": "Si volvía a guardar esos ritos, la tratarían como relapsa",
+   "quote": "alias tamquam relapsa nunc pro tunc habearis",
+   "page": "pág. 316",
+   "penalties": [
+    {
+     "kind": "not_stated",
+     "state": "threatened",
+     "our_words": "las penas de los relapsos"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "e2",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Le leyeron las declaraciones de los testigos sin sus nombres ni otras circunstancias",
+   "quote": "suppressis et tacitis nominibus et cognominibus testium",
+   "page": "pág. 312",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ang",
+   "predicate": "testimony",
+   "source": "r3684",
+   "value": "Respondió que nunca había dicho, hecho ni cometido nada de aquello",
+   "quote": "respondit se nunquam talia dixisse fecisse nec comisisse",
+   "page": "pág. 312",
+   "date": "1497-06-02",
+   "speaker": "self",
+   "modality": "alleged",
+   "coercion": "prisoner"
+  },
+  {
+   "subject": "ang",
+   "predicate": "testimony",
+   "source": "r3684",
+   "value": "No recordaba haber guardado ceremonias judías ni haber visto ni oído que nadie las guardara",
+   "quote": "yo no recort yo haver fet dit ne servat",
+   "page": "pág. 314",
+   "date": "1497-06-05",
+   "speaker": "self",
+   "modality": "alleged",
+   "coercion": "prisoner"
+  },
+  {
+   "subject": "ang",
+   "predicate": "testimony",
+   "source": "r3684",
+   "value": "Si las guardó, fue a una edad de la que no conservaba memoria",
+   "quote": "en tal edad que no tinch algun recort o memoria",
+   "page": "pág. 314",
+   "date": "1497-06-05",
+   "speaker": "self",
+   "modality": "alleged",
+   "coercion": "prisoner"
+  },
+  {
+   "subject": "ang",
+   "predicate": "testimony",
+   "source": "r3684",
+   "value": "Prometió denunciar a quien cayera en esa herejía o en otra",
+   "quote": "si sentire e sabre que algu sea caygut en la dita Specie de heregia",
+   "page": "pág. 315",
+   "date": "1497-06-05",
+   "speaker": "self",
+   "modality": "alleged",
+   "coercion": "prisoner"
+  },
+  {
+   "subject": "com",
+   "predicate": "testimony",
+   "source": "r3684",
+   "value": "Conocía a Angelina desde que nació, por trato en la villa de Falset",
+   "quote": "desque dita angelina naxque per conversacio en la villa de falset",
+   "page": "pág. 313",
+   "date": "1497-06-02",
+   "speaker": "witness",
+   "modality": "alleged",
+   "speaker_id": "Elisabet de Cabrera"
+  },
+  {
+   "subject": "ang",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Un testigo la conocía desde hacía veintiún o veintidós años, porque vivía en Falset en casa de sus abuelos",
+   "quote": "stave en falset en casa de sos avis",
+   "page": "pág. 313",
+   "date": "1497-06-02",
+   "speaker": "witness",
+   "modality": "alleged",
+   "speaker_id": "not named in the report"
+  },
+  {
+   "subject": "ang",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Un testigo la trataba desde que murió el padre de ella y desde que nació",
+   "quote": "del temps que son pare mori e del temps que naixque",
+   "page": "pág. 313",
+   "date": "1497-06-02",
+   "speaker": "witness",
+   "modality": "alleged",
+   "speaker_id": "not named in the report"
+  },
+  {
+   "subject": "ang",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "El último testigo la tenía por buena cristiana y nunca le vio hacer cosa de mala cristiana",
+   "quote": "la te per bona christiana ni may li ha vist fer",
+   "page": "pág. 313",
+   "date": "1497-06-02",
+   "speaker": "witness",
+   "modality": "alleged",
+   "speaker_id": "not named in the report"
+  },
+  {
+   "subject": "ang",
+   "predicate": "was_in",
+   "source": "r3684",
+   "value": "Falset (Tarragona)",
+   "quote": "stave en falset en casa de sos avis",
+   "date": "1475~",
+   "page": "pág. 313",
+   "speaker": "witness",
+   "modality": "alleged",
+   "speaker_id": "not named in the report",
+   "interpretation_confidence": 85
+  },
+  {
+   "subject": "ang",
+   "predicate": "birth",
+   "source": "r3684",
+   "value": "Nació probablemente en Falset, donde la condesa la conocía desde entonces",
+   "quote": "desque dita angelina naxque per conversacio en la villa de falset",
+   "page": "pág. 313",
+   "interpretation_confidence": 65,
+   "speaker": "witness",
+   "modality": "alleged",
+   "speaker_id": "Elisabet de Cabrera"
+  },
+  {
+   "subject": "ang",
+   "predicate": "other",
+   "source": "r3684",
+   "value": "Su padre ya había muerto en junio de 1497",
+   "quote": "del temps que son pare mori",
+   "page": "pág. 313",
+   "date": "..1497-06-02",
+   "date_kind": "unknown",
+   "speaker": "witness",
+   "modality": "alleged",
+   "speaker_id": "not named in the report"
+  }
+ ],
+ "readings": [
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 1 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 2 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 2 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 1 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 2 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "r3684",
+   "images_read": "Las páginas citadas, enteras: 2 imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ],
+ "not_same": [
+  {
+   "ids": [
+    "com",
+    "eli"
+   ],
+   "reason": "El notario nombra a las dos el mismo día: la condesa y la mujer de Dionís Miquel"
+  }
+ ]
+}
