@@ -1,6 +1,6 @@
 # What a word says and what it does
 
-A document tells us things, and it also does things. "He is a Jew with the Jews and a Christian with the Christians" describes a man. Said to an ambassador who had been giving that man alms, it can also close a door.
+A document tells us things, and it also does things. To say that a man is a Jew among Jews and a Christian among Christians is to describe him. Said to an ambassador who had given that man alms, it can also close a door.
 
 The Spanish sociologist **Jesús Ibáñez** (*Más allá de la sociología*, 1979) looks at both sides of a discourse. He works on what he calls the "función «conativa»" of language: the practical effect on the person who receives it (p. 323). We take that question from him. The rules below are ours, and he is not responsible for them.
 

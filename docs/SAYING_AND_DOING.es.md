@@ -1,6 +1,6 @@
 # Lo que una palabra dice y lo que hace
 
-Un documento cuenta cosas, y también hace cosas. «Es judío con los judíos y cristiano con los cristianos» describe a un hombre. Dicho a un embajador que le había dado limosna, puede además cerrarle una puerta.
+Un documento cuenta cosas, y también hace cosas. Decir que un hombre es judío entre los judíos y cristiano entre los cristianos es describirlo. Dicho a un embajador que le había dado limosna, puede además cerrarle una puerta.
 
 El sociólogo español **Jesús Ibáñez** (*Más allá de la sociología*, 1979) mira los dos lados de un discurso. Trabaja con lo que llama la «función "conativa"» del lenguaje: el efecto práctico sobre quien lo recibe (p. 323). De él tomamos esa pregunta. Las reglas que siguen son nuestras, y él no responde de ellas.
 
