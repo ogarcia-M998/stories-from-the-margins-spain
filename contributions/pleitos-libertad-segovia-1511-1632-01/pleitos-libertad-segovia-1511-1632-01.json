@@ -1,0 +1,1405 @@
+{
+ "schema": 3,
+ "batch": "pleitos-libertad-segovia-1511-1632-01",
+ "study": "enslaved",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-25",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "pleitos-libertad-segovia-1511-1632-01/report.md"
+ ],
+ "notes": "Texto entero de dos pleitos que ya estaban en la base en fragmentos: el de Isabel de Salamanca (1511) y el de Catalina González (1629-1632).",
+ "sources": {
+  "i": {
+   "id": "F-6a91a95dc9fe",
+   "shelfmark": "AGS, RGS, 1511-12, 384",
+   "type": "case_file",
+   "date": "1511-12-12",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "method": "image"
+  },
+  "c": {
+   "id": "F-4716e9012f39",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 2574,20",
+   "type": "case_file",
+   "date": "1632",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5759494",
+   "pares_id": "5759494",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "emina": {
+   "id": "P-52e12fd5bf62",
+   "descriptor": "hija de Isabel de Salamanca, cuyo nombre parece leerse Emyna, en poder de Francisco de Chaves",
+   "sex": "female",
+   "level": "main",
+   "names": [
+    {
+     "wording": "Emyna",
+     "type": "spelling",
+     "source": "i",
+     "speaker": "clerk",
+     "doubtful": true
+    },
+    {
+     "wording": "Amyna",
+     "type": "spelling",
+     "source": "i",
+     "speaker": "judge",
+     "doubtful": true
+    }
+   ]
+  },
+  "curador": {
+   "name": "[...]zuela",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Curador en juicio de los tres hombres que retenían a Isabel de Salamanca y a sus hijos, 1511. Apellido de lectura dudosa.",
+   "spellings": []
+  },
+  "gil": {
+   "name": "Gil González de Ávila",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Licenciado, alcalde de Casa y Corte. Firma en 1511 la sentencia que declara libres a Isabel de Salamanca y a sus hijos.",
+   "spellings": [
+    "Gil Gonçalez de Avila"
+   ],
+   "not_to_confuse_with": "Hay otros de este nombre en la época: aquí es un alcalde de Corte de 1511"
+  },
+  "lvanez": {
+   "name": "Váñez",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Licenciado, alcalde de Casa y Corte. Firma en 1511 la sentencia que declara libre a Isabel de Salamanca. Nombre de lectura dudosa.",
+   "spellings": [
+    "Vañez"
+   ]
+  },
+  "lfr": {
+   "descriptor": "licenciado de Fra[...], alcalde de Casa y Corte",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Firma el primero, en 1511, la sentencia que declara libre a Isabel de Salamanca. No se ha podido leer el apellido."
+  },
+  "ngomez": {
+   "name": "Nicolás Gómez",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Secretario que firma la ejecutoria de Isabel de Salamanca. Burgos, 12 de diciembre de 1511.",
+   "spellings": [
+    "Nicolas Gomez"
+   ]
+  },
+  "fvelasco": {
+   "name": "Fernando de Velasco",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Licenciado, teniente de corregidor de Segovia. En 1629 dejó pleitear a Catalina González como persona libre. En 1630 le negó más plazo de prueba.",
+   "spellings": []
+  },
+  "amesa": {
+   "name": "Antonio de Mesa Maldonado",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Licenciado. Juez acompañado en Segovia en el pleito de Catalina González por su libertad, 1630.",
+   "spellings": [
+    "Antonio de Messa Maldonado"
+   ]
+  },
+  "bsegovia": {
+   "name": "Bartolomé de Segovia Espinar",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Escribano del número de Segovia. Da fe de los autos de 1629 y 1630 en el pleito de Catalina González por su libertad.",
+   "spellings": [
+    "Bartolome de Ssegovia y Espinar"
+   ]
+  },
+  "jperez": {
+   "name": "Juan Pérez de San Juan",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Procurador en Segovia. En 1629 presentó la querella de Catalina González por su libertad.",
+   "spellings": [
+    "Juan Perez de San Juan",
+    "Juan Peres de San Juan"
+   ]
+  },
+  "jdiaz": {
+   "name": "Juan Díaz González",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Procurador en la Chancillería de Valladolid. Defendió a Catalina González desde 1630.",
+   "spellings": [
+    "Juan Dias Gonçales",
+    "Juan Diez Gonçalez"
+   ]
+  },
+  "gamboa": {
+   "name": "Gregorio Fernández de Gamboa",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Procurador del número de la Chancillería de Valladolid. Defendió a Antonio Fernández Castaño contra Catalina González.",
+   "spellings": [
+    "Gregorio de Ganboa"
+   ]
+  },
+  "lcalvo": {
+   "name": "León Calvo",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Fabricante de paños y mercader de Segovia. Fue fiador de Antonio Fernández Castaño al vender a Catalina González, en 1617, y al salir él de la prisión, en 1629.",
+   "spellings": [
+    "Leon Calbo"
+   ]
+  },
+  "asuarez": {
+   "name": "Antonio Suárez",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Portugués, vecino de La Rochela. Según el vendedor, Catalina González era esclava suya y la vendió por carta de él.",
+   "spellings": [
+    "Antonio Suareç"
+   ],
+   "not_to_confuse_with": "No es Antonio Fernández Castaño, que la vendió"
+  },
+  "fuentes": {
+   "name": "Pedro de Fuentes Méndez",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Vecino de Segovia. En 1630 firmó por Catalina González el poder con que apeló, porque ella no sabía firmar.",
+   "spellings": [
+    "Pedro de Fuentes Mendes"
+   ]
+  },
+  "santos": {
+   "name": "Andrés Santos",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Doctor, oidor de la Chancillería de Valladolid. Firma en 1632 la sentencia que declara libre a Catalina González.",
+   "spellings": []
+  },
+  "salas": {
+   "name": "Juan de Salas y Valdés",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Licenciado, oidor de la Chancillería de Valladolid. Firma en 1632 la sentencia que declara libre a Catalina González.",
+   "spellings": [
+    "Juan de Ssalas y Valdes"
+   ]
+  },
+  "valdemoros": {
+   "descriptor": "licenciado Valdemoros y Córdoba, oidor de Valladolid",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Firma en 1632 la sentencia que declara libre a Catalina González. Su nombre de pila no se ha podido leer."
+  },
+  "valtodano": {
+   "name": "Diego Rodríguez Valtodano",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Licenciado, oidor de la Chancillería de Valladolid. Firma las dos sentencias de 1632 a favor de Catalina González.",
+   "spellings": []
+  },
+  "vega": {
+   "name": "Pedro de Vega de la Peña",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Doctor, oidor de la Chancillería de Valladolid. Firma en 1632 la sentencia de revista a favor de Catalina González.",
+   "spellings": []
+  },
+  "daza": {
+   "name": "Diego Daza",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Licenciado, oidor de la Chancillería de Valladolid. Firma en 1632 la sentencia de revista a favor de Catalina González.",
+   "spellings": [
+    "Diego Daça"
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "P-52e12fd5bf62",
+   "predicate": "other",
+   "source": "i",
+   "page": "img. 1",
+   "method": "image",
+   "quote": "dos fijas suyas, la una que se llama Emyna [?] e la otra Ana",
+   "reading_confidence": 65,
+   "value": "Su nombre parece leerse Emyna, dos veces en la demanda, y Amyna en la sentencia",
+   "alternative_reading": "Ximena",
+   "note": "Las tres veces hay una inicial grande, «m» o «mi», «n» y «a». No hay letra que pueda ser x. Es una lectura de una sola persona y queda en duda.",
+   "modality": "recorded",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "P-1c05b6df98ee",
+   "predicate": "other",
+   "source": "i",
+   "page": "img. 4",
+   "method": "image",
+   "quote": "Christoval C[...]po [?], vezino de Segovia",
+   "reading_confidence": 50,
+   "value": "Tras su nombre hay una palabra abreviada, que parece un apellido y no la palabra «canónigo»",
+   "note": "En la img. 2 va seguida de «canonigo», escrito entero. Empieza por C y acaba en «po» o «pon». No se propone apellido.",
+   "modality": "recorded",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "P-1c05b6df98ee",
+   "predicate": "testimony",
+   "source": "i",
+   "page": "img. 2",
+   "method": "image",
+   "quote": "avia de ser convenido ante su juez eclesiastico",
+   "reading_confidence": 90,
+   "value": "pide que lo juzgue un juez eclesiástico, por ser clérigo de orden sacra, canónigo y beneficiado",
+   "on_behalf_of": "P-1c05b6df98ee",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "date": "1511",
+   "said_in": "E-973b78d1afb3"
+  },
+  {
+   "subject": "P-1ef3f1b3154a",
+   "predicate": "testimony",
+   "source": "i",
+   "page": "img. 3",
+   "method": "image",
+   "quote": "eran esclavos naçidos en su poder del dicho Pero de Chaves",
+   "reading_confidence": 90,
+   "value": "los hijos de Isabel nacieron esclavos en poder de su padre, Pedro de Chaves, y en público eran tenidos por tales",
+   "on_behalf_of": "P-1ef3f1b3154a",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "date": "1511",
+   "said_in": "E-973b78d1afb3"
+  },
+  {
+   "subject": "P-1ef3f1b3154a",
+   "predicate": "testimony",
+   "source": "i",
+   "page": "img. 3",
+   "method": "image",
+   "quote": "viendo que se syrvia della e la enbiava como esclava e la llamava esclava, no lo contradezia",
+   "reading_confidence": 90,
+   "value": "Isabel veía que la trataban y la llamaban esclava y no lo contradecía",
+   "on_behalf_of": "P-1ef3f1b3154a",
+   "note": "Lo dice el curador de los tres demandados. De su silencio saca un argumento contra ella.",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "date": "1511",
+   "said_in": "E-973b78d1afb3"
+  },
+  {
+   "subject": "P-6fcac925cd5c",
+   "predicate": "testimony",
+   "source": "i",
+   "page": "img. 1",
+   "method": "image",
+   "quote": "seyendo como ella es muger libre de toda servidunbre",
+   "reading_confidence": 90,
+   "value": "es mujer libre de toda servidumbre",
+   "on_behalf_of": "P-6fcac925cd5c",
+   "modality": "alleged",
+   "speaker": "self",
+   "date": "1511",
+   "said_in": "E-973b78d1afb3"
+  },
+  {
+   "subject": "curador",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "img. 2",
+   "method": "image",
+   "quote": "como curador ad liten que se mostro del dicho Françisco de Chaves",
+   "reading_confidence": 75,
+   "object": "E-973b78d1afb3",
+   "value": "defendant",
+   "note": "Defiende a los tres demandados. No es parte.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gil",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "img. 5",
+   "method": "image",
+   "quote": "El liçençiado Gil Gonçalez de Avila",
+   "reading_confidence": 90,
+   "object": "E-973b78d1afb3",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lvanez",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "img. 5",
+   "method": "image",
+   "quote": "El liçençiado Vañez [?]",
+   "reading_confidence": 55,
+   "object": "E-973b78d1afb3",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lfr",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "img. 5",
+   "method": "image",
+   "quote": "El liçençiado de Fra[...] [?]",
+   "reading_confidence": 55,
+   "object": "E-973b78d1afb3",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ngomez",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "img. 5",
+   "method": "image",
+   "quote": "Secretario Nicolas Gomez",
+   "reading_confidence": 90,
+   "object": "E-973b78d1afb3",
+   "value": "clerk",
+   "modality": "recorded"
+  },
+  {
+   "subject": "E-973b78d1afb3",
+   "predicate": "other",
+   "source": "i",
+   "page": "img. 5",
+   "method": "image",
+   "quote": "ninguna de las partes della suplico [?]",
+   "reading_confidence": 90,
+   "value": "ninguna de las partes recurrió la sentencia",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "E-973b78d1afb3",
+   "predicate": "threatens",
+   "source": "i",
+   "page": "img. 5",
+   "method": "image",
+   "quote": "so pena de la mi merçed e de diez mill maravedis para la mi camara e fisco",
+   "reading_confidence": 90,
+   "value": "diez mil maravedís a la justicia que no cumpla la ejecutoria",
+   "modality": "ordered",
+   "speaker": "administration",
+   "date": "1511-12-12",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "condition": "si las justicias no cumplen la ejecutoria",
+     "words": "diez mill maravedis para la mi camara e fisco",
+     "amount": "10000 maravedi"
+    }
+   ]
+  },
+  {
+   "subject": "P-056670d69fc6",
+   "predicate": "testimony",
+   "source": "c",
+   "page": "img. 4",
+   "method": "image",
+   "quote": "sienpre persseberando en que era libre y protestando avia de pedir su libertad",
+   "reading_confidence": 90,
+   "value": "desde la venta dijo siempre que era libre y que pediría su libertad",
+   "date": "1629",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-056670d69fc6"
+  },
+  {
+   "subject": "P-056670d69fc6",
+   "predicate": "property",
+   "source": "c",
+   "page": "img. 4",
+   "method": "image",
+   "quote": "a raçon de a doce ducados cada uno, que era lo que ganavan semexantes criadas en la dicha ciudad",
+   "reading_confidence": 90,
+   "value": "pide doce ducados por cada uno de los doce años que sirvió, lo que ganaban las criadas en Segovia",
+   "money": [
+    {
+     "kind": "wage",
+     "amount": "12 ducado",
+     "system": "CAS",
+     "direction": "in",
+     "per": "year",
+     "payment": "claimed"
+    }
+   ],
+   "date": "1629",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-056670d69fc6"
+  },
+  {
+   "subject": "P-056670d69fc6",
+   "predicate": "property",
+   "source": "c",
+   "page": "img. 10",
+   "method": "image",
+   "quote": "en los salarios, a raçon de a sseis ducados por año, desde la contestacion de [este] pleito",
+   "reading_confidence": 90,
+   "value": "seis ducados al año, y solo desde la contestación del pleito",
+   "money": [
+    {
+     "kind": "wage",
+     "amount": "6 ducado",
+     "system": "CAS",
+     "direction": "in",
+     "per": "year",
+     "payment": "ordered"
+    }
+   ],
+   "date": "1632",
+   "modality": "ruled",
+   "speaker": "judge",
+   "said_in": "E-421c4e73de34"
+  },
+  {
+   "subject": "P-056670d69fc6",
+   "predicate": "other",
+   "source": "c",
+   "page": "img. 11",
+   "method": "image",
+   "quote": "no avian condenado a la parte contraria en todos los salarios desde el dia que le avia vendido hasta agora",
+   "reading_confidence": 80,
+   "value": "recurre para que le paguen todos los salarios desde el día en que la vendieron",
+   "date": "1632",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-056670d69fc6"
+  },
+  {
+   "subject": "P-056670d69fc6",
+   "predicate": "other",
+   "source": "c",
+   "page": "img. 9",
+   "method": "image",
+   "quote": "perssona misserable y que tratava la caussa de su libertad",
+   "reading_confidence": 90,
+   "value": "su procurador la llama pobre y persona miserable, para que le reabran el plazo de prueba",
+   "date": "1630..1632",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-056670d69fc6",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "jperez",
+   "predicate": "testimony",
+   "source": "c",
+   "page": "img. 5",
+   "method": "image",
+   "quote": "era vender las personas libres por exclavos",
+   "reading_confidence": 90,
+   "value": "vender como esclavas a personas libres es delito grave y atroz, con pena capital y pérdida de bienes",
+   "date": "1629",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-056670d69fc6"
+  },
+  {
+   "subject": "P-1d00caf7de38",
+   "predicate": "testimony",
+   "source": "c",
+   "page": "img. 5",
+   "method": "image",
+   "quote": "el vender a ssu parte avia sido por carta de un Antonio Suareç, portuges, vecino de la Rochella",
+   "reading_confidence": 90,
+   "value": "declaró que la vendió por carta de Antonio Suárez, portugués de La Rochela, como esclava de Suárez",
+   "date": "1629",
+   "note": "Lo cuenta el procurador de ella. La declaración no se copia. En la escritura de 1617 él dijo que era suya propia.",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-056670d69fc6"
+  },
+  {
+   "subject": "P-1d00caf7de38",
+   "predicate": "other",
+   "source": "c",
+   "page": "img. 5",
+   "method": "image",
+   "quote": "fuesse suelto de la prission en que estava",
+   "reading_confidence": 90,
+   "value": "preso en Segovia y con los bienes embargados; suelto al dar un fiador",
+   "date": "1629",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lcalvo",
+   "predicate": "tied_to",
+   "source": "c",
+   "page": "img. 4",
+   "method": "image",
+   "quote": "Leon Calvo, vecino desta dicha ciudad de Ssegovia, como su fiador",
+   "reading_confidence": 90,
+   "object": "P-1d00caf7de38",
+   "value": "fiador en la venta, y después para salir de la prisión",
+   "date": "1617-07-04",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lcalvo",
+   "predicate": "occupation",
+   "source": "c",
+   "page": "img. 5",
+   "method": "image",
+   "quote": "fabricador de paños, vecino de la dicha ciudad",
+   "reading_confidence": 90,
+   "value": "fabricante de paños y mercader",
+   "term": "fabricador de paños",
+   "date": "1629",
+   "modality": "recorded"
+  },
+  {
+   "subject": "asuarez",
+   "predicate": "vecino_of",
+   "source": "c",
+   "page": "img. 5",
+   "method": "image",
+   "quote": "portuges, vecino de la Rochella, reyno de Francia",
+   "reading_confidence": 90,
+   "value": "La Rochela (Francia)",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-056670d69fc6"
+  },
+  {
+   "subject": "lcalvo",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "img. 4",
+   "method": "image",
+   "quote": "juntos de mancomun y a boz de uno",
+   "reading_confidence": 90,
+   "object": "E-9fffbf7ae762",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-56df24ca64ca",
+   "predicate": "testimony",
+   "source": "c",
+   "page": "img. 6",
+   "method": "image",
+   "quote": "no queria sservir la dicha negra por decir quera libre",
+   "reading_confidence": 90,
+   "value": "ella ya no quería servir porque decía que era libre",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-56df24ca64ca",
+   "date": "1629..1630",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-56df24ca64ca",
+   "predicate": "testimony",
+   "source": "c",
+   "page": "img. 6",
+   "method": "image",
+   "quote": "la dicha Catalina negra baldria mas de tres mill rreales",
+   "reading_confidence": 70,
+   "value": "reclama los 1.400 reales y los daños, porque ella valdría más de tres mil",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-56df24ca64ca",
+   "date": "1629..1630",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-56df24ca64ca",
+   "predicate": "testimony",
+   "source": "c",
+   "page": "img. 6",
+   "method": "image",
+   "quote": "avia cometido en no declararlo a su parte delito de engaño y dolo y estelionato y urto de perssona",
+   "reading_confidence": 90,
+   "value": "le vendieron con engaño, como esclava, a una mujer que era libre",
+   "note": "El comprador da por cierto que ella era libre, para recuperar su dinero.",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-56df24ca64ca",
+   "date": "1629..1630",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-1d00caf7de38",
+   "predicate": "testimony",
+   "source": "c",
+   "page": "img. 10",
+   "method": "image",
+   "quote": "la parte contraria xamas avia estado en el reyno de Francia",
+   "reading_confidence": 85,
+   "value": "ella nunca estuvo en Francia",
+   "date": "1630..1632",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-1d00caf7de38",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-1d00caf7de38",
+   "predicate": "testimony",
+   "source": "c",
+   "page": "img. 10",
+   "method": "image",
+   "quote": "quando hubiesse estado de passo o por pressa de piratas, no podia gocar de los previlexios del dicho rreyno",
+   "reading_confidence": 85,
+   "value": "si estuvo, sería de paso o como presa de piratas, y no le valdría el privilegio francés",
+   "date": "1630..1632",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-1d00caf7de38",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-1d00caf7de38",
+   "predicate": "testimony",
+   "source": "c",
+   "page": "img. 10",
+   "method": "image",
+   "quote": "devia praticar dentro del dicho reyno ssin estendersse a los nuestros",
+   "reading_confidence": 85,
+   "value": "la libertad de Francia no vale en los reinos de España",
+   "date": "1630..1632",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-1d00caf7de38",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-1d00caf7de38",
+   "predicate": "testimony",
+   "source": "c",
+   "page": "img. 10",
+   "method": "image",
+   "quote": "procedia ssolo en los exclavos que bolvian a su patria",
+   "reading_confidence": 85,
+   "value": "solo recobra la libertad quien vuelve a su patria",
+   "date": "1630..1632",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-1d00caf7de38",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-1d00caf7de38",
+   "predicate": "testimony",
+   "source": "c",
+   "page": "img. 9",
+   "method": "image",
+   "quote": "xamas en las ventas que de ella sse avian [hecho] avia reclamado ni dicho que hera libre",
+   "reading_confidence": 85,
+   "value": "ella nunca protestó en las ventas ni dijo que era libre",
+   "date": "1630..1632",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-1d00caf7de38",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-1d00caf7de38",
+   "predicate": "testimony",
+   "source": "c",
+   "page": "img. 11",
+   "method": "image",
+   "quote": "ni ella xamas avia mostrado sentimiento por conocer ser esclava",
+   "reading_confidence": 65,
+   "value": "ella nunca se quejó, porque sabía que era esclava",
+   "date": "1630..1632",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-1d00caf7de38",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "P-1d00caf7de38",
+   "predicate": "accuses",
+   "source": "c",
+   "page": "img. 11",
+   "method": "image",
+   "quote": "avia pedido a su parte la diese algun dinero con que no trataria del pleito y la causa",
+   "reading_confidence": 60,
+   "object": "P-056670d69fc6",
+   "value": "dice que ella le pidió dinero por no seguir el pleito",
+   "date": "1632",
+   "note": "Letra procesal difícil. El sentido parece claro; no todas las palabras.",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-1d00caf7de38"
+  },
+  {
+   "subject": "P-1d00caf7de38",
+   "predicate": "accuses",
+   "source": "c",
+   "page": "img. 11",
+   "method": "image",
+   "quote": "a persuasion del dotor Alcala, su amo",
+   "reading_confidence": 70,
+   "object": "P-56df24ca64ca",
+   "value": "dice que Alcalá la empujó a pleitear",
+   "date": "1632",
+   "modality": "alleged",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-1d00caf7de38"
+  },
+  {
+   "subject": "fvelasco",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "img. 3",
+   "method": "image",
+   "quote": "Lo proveyo el señor licenciado don Fernando de Velasco",
+   "reading_confidence": 90,
+   "object": "E-12e6cbeaf41d",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bsegovia",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "img. 3",
+   "method": "image",
+   "quote": "Ante mi, Bartolome de Ssegovia",
+   "reading_confidence": 90,
+   "object": "E-12e6cbeaf41d",
+   "value": "clerk",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fvelasco",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "img. 6",
+   "method": "image",
+   "quote": "por el señor licenciado don Fernando de Velasco, teniente de corregidor",
+   "reading_confidence": 90,
+   "object": "E-d562d169af92",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "amesa",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "img. 6",
+   "method": "image",
+   "quote": "el licenciado don Antonio de Mesa Maldonado, su aconpañado",
+   "reading_confidence": 90,
+   "object": "E-d562d169af92",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bsegovia",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "img. 7",
+   "method": "image",
+   "quote": "Ante mi, Bartolome de Segovia",
+   "reading_confidence": 90,
+   "object": "E-d562d169af92",
+   "value": "clerk",
+   "modality": "recorded"
+  },
+  {
+   "subject": "santos",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "img. 10",
+   "method": "image",
+   "quote": "El dotor Andres Santos",
+   "reading_confidence": 90,
+   "object": "E-421c4e73de34",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "salas",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "img. 10",
+   "method": "image",
+   "quote": "El licenciado don Juan de Ssalas y Valdes",
+   "reading_confidence": 85,
+   "object": "E-421c4e73de34",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "valdemoros",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "img. 10",
+   "method": "image",
+   "quote": "Valdemoros y Cordova",
+   "reading_confidence": 75,
+   "object": "E-421c4e73de34",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "valtodano",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "img. 10",
+   "method": "image",
+   "quote": "El licenciado don Diego Rodriguez Valtodano",
+   "reading_confidence": 90,
+   "object": "E-421c4e73de34",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "valtodano",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "img. 12",
+   "method": "image",
+   "quote": "El licenciado don Diego Rrodriguez Valtodano",
+   "reading_confidence": 80,
+   "object": "E-9fe38dfe64b9",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vega",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "img. 12",
+   "method": "image",
+   "quote": "Dotor don Pedro de Vega de la Peña",
+   "reading_confidence": 85,
+   "object": "E-9fe38dfe64b9",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "daza",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "img. 12",
+   "method": "image",
+   "quote": "Licenciado don Diego Daça",
+   "reading_confidence": 85,
+   "object": "E-9fe38dfe64b9",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jperez",
+   "predicate": "tied_to",
+   "source": "c",
+   "page": "img. 5",
+   "method": "image",
+   "quote": "Juan Pereç de San Juan, en nombre de la dicha Catalina Gonçales",
+   "reading_confidence": 90,
+   "object": "P-056670d69fc6",
+   "value": "procurador de ella en Segovia",
+   "date": "1629",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jdiaz",
+   "predicate": "tied_to",
+   "source": "c",
+   "page": "img. 7",
+   "method": "image",
+   "quote": "Juan Diaz Gonçalez, procurador de la real chancilleria de Valladolid",
+   "reading_confidence": 90,
+   "object": "P-056670d69fc6",
+   "value": "procurador de ella en la Chancillería",
+   "date": "1630-07-06..1632",
+   "modality": "recorded",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "gamboa",
+   "predicate": "tied_to",
+   "source": "c",
+   "page": "img. 8",
+   "method": "image",
+   "quote": "en Gregorio Fernandez de Ganboa, procurador del numero de esta Real Audiencia",
+   "reading_confidence": 90,
+   "object": "P-1d00caf7de38",
+   "value": "procurador de él en la Chancillería",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fuentes",
+   "predicate": "tied_to",
+   "source": "c",
+   "page": "img. 7",
+   "method": "image",
+   "quote": "a su ruego lo firmo un testigo. Pedro de Fuentes Mendez",
+   "reading_confidence": 90,
+   "object": "P-056670d69fc6",
+   "value": "firma por ella el poder, porque no sabe escribir",
+   "date": "1630-07-06",
+   "modality": "recorded"
+  },
+  {
+   "subject": "E-9fe38dfe64b9",
+   "predicate": "threatens",
+   "source": "c",
+   "page": "img. 12",
+   "method": "image",
+   "quote": "so pena de la nuestra merced y de cinquenta mil maravedis para la nuestra camara",
+   "reading_confidence": 90,
+   "value": "cincuenta mil maravedís a la justicia que no cumpla la ejecutoria",
+   "modality": "ordered",
+   "speaker": "administration",
+   "date": "1632-11",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "condition": "si las justicias no cumplen la ejecutoria",
+     "words": "cinquenta mil maravedis para la nuestra camara",
+     "amount": "50000 maravedi"
+    }
+   ]
+  }
+ ],
+ "corrections": [
+  {
+   "about": "E-421c4e73de34",
+   "what": "description_es",
+   "after": "Anula la escritura de 1617 y manda al vendedor que no la inquiete en su libertad. Le concede seis ducados al año desde la contestación del pleito. Ella había pedido doce por cada uno de los doce años servidos. No explica el motivo.",
+   "cause": "omitted_context",
+   "reason": "Se ha leído la sentencia entera (img. 10) y lo que pedía la demanda (img. 4).",
+   "corrected_on": "2026-12-25",
+   "before": "Le concede seis ducados al año desde la contestación del pleito. No explica el motivo."
+  },
+  {
+   "about": "E-9fe38dfe64b9",
+   "what": "description_es",
+   "after": "Habían recurrido los dos: él, contra la libertad y los salarios; ella, para cobrar desde el día en que la vendieron. Último acto firme: sentencia confirmada sin costas. El mes es de lectura dudosa.",
+   "cause": "omitted_context",
+   "reason": "Se han leído las dos peticiones de suplicación (img. 11).",
+   "corrected_on": "2026-12-25",
+   "before": "Último acto firme: sentencia confirmada sin costas. El mes es de lectura dudosa."
+  },
+  {
+   "about": "P-1d00caf7de38",
+   "what": "summary_es",
+   "after": "Portugués, vecino de Madrid. Vendió a Catalina González en Segovia en 1617. Ella lo demandó en 1629. Estuvo preso y salió con fianza. En 1632 la Chancillería anuló la venta y lo condenó a pagarle salarios.",
+   "cause": "omitted_context",
+   "reason": "No tenía resumen. Se ha leído el pleito entero.",
+   "corrected_on": "2026-12-25"
+  },
+  {
+   "about": "P-52e12fd5bf62",
+   "what": "summary_es",
+   "after": "Hija de Isabel de Salamanca. Declarada libre en 1511. Su nombre está muy abreviado: parece Emyna o Amyna.",
+   "cause": "misreading",
+   "reason": "Con la imagen ampliada se leen las tres veces que aparece. La lectura queda en duda.",
+   "corrected_on": "2026-12-25",
+   "before": "Hija de Isabel de Salamanca cuyo nombre no se ha podido leer. Declarada libre en 1511."
+  }
+ ],
+ "passages": [
+  {
+   "key": "c2",
+   "source": "c",
+   "page": "img. 2",
+   "image_from": 2,
+   "image_to": 2,
+   "position": "body",
+   "text": "Executoria en forma a pedimiento de Catalina Gonçalez, morena, natural de la ciudad de Monicongo en el reyno de Etiopia. [al margen: nobiembre (?) 1632. Secretario Cabreros (?)]\nDon Phelipe, a nuestro justicia mayor y a los del nuestro conssexo, pressidente y oydores de las nuestras audiencias, alcaldes, alguaciles de la nuestra cassa, corte y chancillerias, y a todos los coregidores, asistentes, governadores, alcaldes mayores y ordinarios, jueces de ressidencia y otros jueces y justicias qualesquier de todas las ciudades, billas y lugares de los nuestros reynos y señorios, anssi a los que hagora son como a los que sseran de haqui adelante, a quien esta nuestra carta executoria o su trasllado signado de escribano publico, ssacado con autoridad de justicia en publica forma y en manera que haga fe, fuere mostrada y de lo en ella contenido fuere pedido execucion y cunplimiento de justicia: salud y gracia. Ssepades que pleito paso y se trato en la nuestra corte y chancilleria que esta y resside en la noble ciudad de Balladolid, ante el pressidente y oydores de la nuestra audiencia, entre Catalina Gonçales, morena, natural de la ciudad de Monicongo en el reyno [de] Etiopie, estante al pressente en la ciudad de Segovia, e Juan Dias Gonçales, su procurador, de la una parte, y Antonio Fernandes Castaño, portuges, y Gregorio de Ganboa, su procurador, de la otra; el qual ante ellos vino en grado de hapelacion de ante el licenciado don Fernando de Velasco,",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "c3",
+   "source": "c",
+   "page": "img. 3",
+   "image_from": 3,
+   "image_to": 3,
+   "position": "body",
+   "text": "temiente de corregidor de la dicha ciudad de Ssegovia, y el licenciado don Antonio de Messa Maldonado, su aconpañado, y se començo en racon que parece que en la dicha ciudad, a dieç y sseis de agosto de mil y sseiscientos y beinte y nuebe años, el dicho don Fernando de Velasco proveyo el auto del tenor ssiguiente: [al margen: Auto] que dasse licencia a Catalina Gonçales, morena, para que como perssona libre y no ssuxeta pueda pareçer en juicio y dar poder a Juan Perez de San Juan y a otro qualquier procurador para que traten y ssegan el pleito que en la peticion sse haçe mencion en racon de ssu libertad, que en ese casso y todo llo a ello anejo y dependiente sse le da permission y licencia en forma. Lo proveyo el señor licenciado don Fernando de Velasco, temiente en Ssegovia, a dieç y sseis dias de agosto de mil y sseiscientos y veynte y nuebe años. Ante mi, Bartolome de Ssegovia. El qual dicho auto sussoyncorporado sse dio y pronuncio dia, mes y año en el contenido. Despues de lo qual Juan Pereç de San Juan, en nombre de la dicha Catalina, morena, pressento ante el dicho temiente una acussacion y querella en que dixo que estando su parte en la dicha ciudad de Moniconpo [Monicongo], donde havia nacido, siendo de edad de cinquenta años [sic], goçando de ssu natural libertad, sin yntervenir guera justa ni otra caussa por donde ssu parte la pudiesse ni deviesse perder, ni aver caussa para ello, un cavallero frances llamado Juan Yanes, natural y becino de la Rochella, la saco por engaño de su patria y llevo al dicho reyno de Francia y ciudad de la Rochella; donde quando su parte ubiesse sido exclava, que negava, con esso solo dexara de ser y bolviera de [sic] ser y bolviera a recobrar su natural libertad, porque en el dicho reyno de Francia, conforme sus leyes y costunbres, no avia ni podia aver exclavos de la nacion de Etiopia ni de otra alguna, y qualesquier que lo ssean, con ssolo llegar a aquel reyno, como sse bolbieran a ssu patria, recuperan, cobran y consiguen su livertad; el qual dicho frances la avia tenido a su parte en su casa y le avia criado, y se avia servido della como de persona libre quince años, en fin asta que murio, lo dexo y declaro como era libre, sin que hubiesse ni pudiesse haver avido caussa para dexarlo de ser; y por sser anssi, su parte se avia puesto a sservir como tal persona libre por ssu ssalario y concierto con un portuges mercader, becino de la mesma ciudad de la Rrochella, que se llamava Mogen Cuaco, el qual la havia tenido en ssu casa y servicio ssolo dos messes, y en este tienpo codiciossamente avia engañado a su parte diciendo que alli las criadas ganarian poco y que en España ganarian mucho mas y la estaria bien benirsse, y con este engaño el dicho Mogen Cuaco la avia encaminado a un Antonio Fernandes, portuges, que tanvien se nonbrava Juan Castellanos, deudo suyo, becino de la villa de Madrid, que estava en la dicha ciudad como estava al presente, el qual en ella avia vendido a su parte al dotor Alcala abria doce messes, digo años, deciendo y fingiendo ser su parte su esclava, sin sserlo ni tener el titulo alguno mas que decirlo con el dicho engaño, como costava de la mesma escriptura de benta que pressentava con el juramento necesario, a que su parte havia hecho mucha contradicion; y porque por su poca edad y no saver la lengua española, ni aver en su vida visto ssemegantes bentas ni engaños, no lo avia entendido vien, asta que despues avia hallado averla vendido, y que se le tratava como exclava sin sserlo, sienpre avia persseberado en que hera libre y avia reclamado contra la dicha venta, y dicho y protestado avia de pedir ssu libertad; y porque la dicha venta avia sido ninguna, y su parte ssiendo libre no avia podido sser bendida por exclaba, y en ella el dicho Antonio Hernandes avia cometido grave delito de plaxiaro [plagiario], que era de los mayores del dere-",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "c4",
+   "source": "c",
+   "page": "img. 4",
+   "image_from": 4,
+   "image_to": 4,
+   "position": "body",
+   "text": "cho. Como mexor lugar ubiesse, querellava del criminalmente, y pidia y suplicava al dicho temiente declarasse por libre a su parte y condenase al dicho Antonio Ernandes pagasse a su parte todos los ssalarios en que en los doce años que avia que estava bendida [avia] podido ganar con sus servicios, a raçon de a doce ducados cada uno, que era lo que ganavan semexantes criadas en la dicha ciudad; y anssimismo mandasse al dicho dotor Alcala no ynpidiesse mi asa [?] su parte en ssu libertad, ni ussar della sino como libre, pues lo hera, y anssi lo declarase; en caso necessario a ello condenasse al dicho dotor Alcala, y en todo justicia y costas, y jurava. Otrossi ofrecia ynformacion como en el dicho reyno de Francia no avia esclavos y todos eran libres, y como en la dicha ciudad de la Rochella su parte avia criado y avia estado y avia servido como tal libre, y lo avia estado quando de alli avia benido, avia doce años, a estos reynos; y de como quando el dicho Antonio Ernandes avia bendido a su parte al dicho dotor Alcala, su parte por no saver la lengua no lo avia intendido, y diciendolo a otro portuges que el dicho Antonio Ernandes avia vendido, y que decia que la avia conprado en Francia, su parte havia enpeçado a llorar y avia dicho que era engaño y falssedad, porque en Francia no avia esclavos y ella era libre, y el dicho Antonio Ernandes la tenia engañada, y era urto el que se acia della; y que con ello se fueron, y ella no ssavia hablar la lengua, sse avia quedado anssi, sienpre persseberando en que era libre y protestando avia de pedir su libertad. Pedia sse recivesse, y pues con ella y con la venta sin titulo se justificava el dicho Antonio Hernandes y la libertad de ssu parte, pedia sse le prendiesse y castigasse, y a ssu parte restituyesse en su libertad y la pusiesse en la possession della luego ante todas cossas. Y pressentada la dicha querella y vista por el dicho temiente, mandasse [sic] admitirsse y enbargasen los bienes del dicho Antonio Fernandes Castaño. Y por parte del dicho Antonio Fernandes se pressento la escritura de venta del tenor siguiente: Sepan quantos esta carta de benta de esclava bieren como yo, Antonio Fernandes, portuges, vecino de la villa de Madrid y estante al presente en esta ciudad de Ssegovia, otorgo por esta carta que vendo y doy en venta real al [do]tor don Geronimo de Alcala, medico y curugano, vecino desta ciudad, para que ssea para el y para sus erederos y suscessores, a ssaver, una esclava color moreno, llamada Catalina, que es mia propia, la qual le bendo en precio de mil quatrocientos rreales, que por ella me a dado y pagado en reales de plata doblada, de los quales me doy por pagado y entregado a mi boluntad, y en racon de su entrego rrenuncio las leyes del engaño, dicho entrego, prueba y paga como en ellas contiene; la qual dicha exclava le vendo con todas sus tachas publicas y secretas, y me obligo yo, el ssussodicho como principal, y Leon Calvo, vecino desta dicha ciudad de Ssegovia, como su fiador, juntos de mancomun y a boz de uno y cada uno por el todo, renunciando las leyes de la mancomunidad como en ellas sse contiene, de que la dicha esclava ssera cierta y segura y no pedida por perssona alguna, so pena de bolber los dichos mil y quatrocientos reales con las costas que se les recrecieren; y para lo cunplir damos poder a las justicias de su magestad conpetentes, y lo llevamos por sentencia passada en cossa juzgada; renunciamos nuestro fuero y las leyes de nuestro fabor y la general del derecho, y lo otorgamos en forma y firmaron de sus nonbres, a los quales otorgantes doy fe que conozco. Y se otorgo en la ciudad de",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "c5",
+   "source": "c",
+   "page": "img. 5",
+   "image_from": 5,
+   "image_to": 5,
+   "position": "body",
+   "text": "Segovia, a quatro dias del mes de jullio de mil y sseiscientos y dieç y ssiete años [entre renglones: siendo testigos] Alonsso Alvares, escribano real, y Diego de Ribero y Pedro de Ribero, vecinos de la dicha ciudad de Ssegovia. Antonio Fernandes. Leon Calbo Cercedo [?]. Passo ante mi, Pedro de Havila. Yo, Bartolome de Ssegovia y Espinar, escrivano real del rey nuestro señor y publico del numero desta ciudad y su tierra, sucesor en el oficio y papeles de Pedro de Havilla, escrivano que fue del numero desta ciudad, de sus rexistros y por mandado del señor temiente don Fernando de Belasco hice sacar esta scritura, la qual concuerda con su original, a que me refiero; y en fe dello lo signe en testimonio de berdad. Bartolome de Ssegovia. Despues de lo qual Juan Pereç de San Juan, en nombre de la dicha Catalina Gonçales, mo[rena], pressento ante el dicho temiente un escripto en que dixo que por su declaracion, que acetava en lo faborable y no en mas, benia a estar y estava convencido, sin ser necessario otra ynformacion, de que ssu parte hera libre y el avia hecho grave y atroz delito en venderla por exclava, porque por la dicha declaracion costava no aver titulo para poder a ssu parte por exclava, y antes con sso[lo] decir y confessar que ssu parte avia benido del reyno de Francia a este de Castilla, pues en Francia no avia exclavos, manifestava no lo sser su parte, quando costara de hotro titulo, que no costava; y porque el ssussodicho decia y confessava no tener ni ssaver que huviesse titulo para que su parte fuesse exclava, y por virtud del gran delito que era vender las personas libres por exclavos, decia en ssu declaracion que el vender a ssu parte avia sido por carta de un Antonio Suareç, portuges, vecino de la Rochella, reyno de Francia, y como exclava suya; y de la misma carta de benta que estava pressentada costava lo contrario, y averla vendido por si mismo y como exclava ssuya propia, y deciendolo era de suerte que estava convencido de la dicha escriptura y por su misma confession aber bendido a ssu parte por exclava, no lo ssiendo suya ni de nayde, ni aber titulo para ello, ni poderlo sser; y pues el delito era era [sic] notorio y tan grande, que en el avia pena capital y perdimiento de vienes, que la camara de su magestad benia a sser ynteressada, demas del ynteres de la libertad de su parte, pidio al dicho temiente le mandasse prendrer y enbargar sus vienes luego, sin dilacion, y questando presso no sse le tomasse su confession antes de acabar la sumaria, que anssi lo pedia y requeria al dicho temente, y de lo contrario protestava la nulidad, los daños y los que mas protestar a su parte conviniesse, y que [lo] pedia por testimonio, en todo justicia y costas. Y pressentado el dicho escripto y visto por el dicho temiente de corregidor, mando que sse cunpliesse el auto de prission y que sse ssecrestassen los vienes como estava mandado, y para ello sse diesse mandamiento en forma, y que el dicho Antonio Fernandes Castaño sse le tomasse su confession, y hecha se llebasse para prober justicia; y el dicho Antonio Fernandes Castaño la hiço en cierta forma; y por el dicho temiente sse mando que dando una fiança el dicho Antonio Fernandes Castaño de pagar lo juzgado y sentenciado, fuesse suelto de la prission en que estava; y el sussodicho hiço la fiança y dio por su fiador a Leon Calbo, fabricador de paños, vecino de la dicha ciudad. Despues de lo qual Antonio Fernandez, en nombre del dotor Geronimo de Alcala, medico y curuxano, pressento ante el dicho temiente un escrito en que",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "c6",
+   "source": "c",
+   "page": "img. 6",
+   "image_from": 6,
+   "image_to": 6,
+   "position": "body",
+   "text": "dixo quera anssi que el dicho acusado, con po[co] temor de Dios y en menosprecio de la justicia quel dicho temiente administrava, y con anmo [animo] de adquerir mucho dinero con trato ynlicito y conrespondientes de la mismamanera, cometiendo delito de urto y de plagario, avia bendido a su parte una negra natural de Monicongo que se llamava Catalina, la qual avia bendido por exclava siendo libre, porque donde navan [nacían ?] lo eran, y anssimismo por la aver traido de Francia, donde no avia esclavos ni cautibos ni otro derecho de ser bidunbre contra ninguna perssona; y avia passada [sic] la dicha Catalina negra del reyno de Francia a este de Espena [sic], donde siendo libre en Francia avia de sser lo tanbien en Espana; y avia cometido en no declararlo a su parte delito de engaño y dolo y estelionato y urto de perssona, que en derecho tenia pena de la vida; y sse le avia bendido por exclava ssuya conprada con su dinero, sin dar titulo a ssu parte mas de la dicha benta, ni declararle las calidades, donde la trayn [traian], del titulo que tenia por donde la avia adquerido; y sse la avia bendido a ssu parte por mil y quatrocientos reales en esta ciudad en quatro de julio de mil y sseiscientos y dieç y ssiete años, como parecia de la escritura que pressentaba con el juramento necessario; y avia dado por su fiador a Leon Calbo, mercader, vecino de la dicha ciudad; y agora avia llegado el caso, no le ssalia cierta a ssu parte la dicha Catalina esclava, por averse querelladoante el dicho temiente y movido question de libertad, que era muy en perjuicio de ssu parte, porque no queria sservir la dicha negra por decir quera libre, y su parte y no la pedia enaxenar por la mala voz que havia puesto a la dicha negra; y era llegado el casso en que estava obligado el dicho Antonio Fernandez portuges, [y] el dicho Leon Calbo su fiador, a bolber a ssu parte los mill y quatrocientos reales de plata doble, y mas los daños que en racon dello se le siguian, porque por ser un en servicio [sic?] la dicha Catalina negra baldria mas de tres mill rreales, y por la falta que avia de quien sirviese. Por lo qual pidio al dicho teniente mandase que la dicha querella y la que tenia dada la dicha Catalina se juntase y acomulase al pleito principal que el dicho Antonio Fernandez fuese preso (?) asta tanto que dexase (?) a su parte seguro de la livertad yntentada por la dicha Catalina negra, y que se librase mandamiento de execucion contra el dicho Antonio Fernandez, portugues, y contra Leon Calvo, su fiador; pedia justicia y costas. Otrosi hacia reproducion de los autos que [estaban] en la dicha causa de pedimiento de la dicha negra, en que tenia justificado su parte (?) su querella; pedia segun de suso, justicia y costas. Y presentado el dicho escrito, visto por el dicho teniente, mando que se notificase al dicho Antonio Fernandez Castaño y a Leon Calvo y se pusiese con los demas autos para proveer justicia, lo qual se notifico al dicho Antonio Fernandez Castaño; y fueron fechos otros autos, y por las dichas partes se dixo y alego de su justicia y presentaron ciertas escrituras y otros papeles (?), y fue concluso (?) el dicho pleito; y visto por el dicho teniente de corregidor, dio y pronuncio en el el auto del tenor siguiente: = Visto el proceso y autos deste pleito por el señor licenciado don Fernando de Velasco, teniente de corregidor en esta ciudad y su tierra por su magestad, y el licenciado don Antonio de Mesa Maldonado, su aconpañado, sobre el articulo que esta mandado traer, = dixeron que declaravan y declararon no aver lugar conceder a la dicha Catalina Gonçalez, morena, el termino y restitucion por su parte (?) pedido, y se le denegaron. Ansi lo pronunciaron y firmaron en la ciudad de Segovia a quince de junio de seiscientos y treinta años. Testigos (?) Fernando de Ayala, el menor (?), y Juan [.....]. El licenciado don Fernando de Velasco. Conpañado: el licenciado don Antonio de Messa",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "c7",
+   "source": "c",
+   "page": "img. 7",
+   "image_from": 7,
+   "image_to": 7,
+   "position": "body",
+   "text": "Maldonado. Ante mi, Bartolome de Segovia. Del qual dicho auto, por parte de la dicha Catalina Gonçalez, morena, se apelo para ante nos y para ante quien con derecho devia; y en prosecucion de la dicha apelacion el proceso y autos del dicho pleito se traxo e presento en la dicha nuestra audiencia ante los dichos nuestro presidente y oydores della, ante los quales Juan Diaz Gonçalez, en nombre de la dicha Catalina Gonçalez, morena, y para por ella se mostrar parte, presento la escritura de poder del tenor siguiente: Sepan quantos esta carta de poder vieren como yo, Catalina Gonçalez, morena, natural de la ciudad de Monicongo, en el reyno de Etiopie, estante al presente en esta ciudad de Segovia, usando de la licencia que me fue dada por la justicia real desta ciudad para seguir el pleito que aqui (?) se ara mencion, de que yo el presente escribano doy fee, = otorgo por esta carta que doy mi poder cumplido, como le tengo y es necesario, a Juan Diaz Gonçalez, procurador de la real chancilleria de Valladolid, para que en mi nombre pueda parecer y parezca ante los señores presidente y oydores della y presentarse en grado de apelacion de cierto auto dado por el licenciado don Fernando de Velasco, teniente de corregidor desta ciudad, y el licenciado don Antonio de Mesa, aconpañado, en el pleito que trato con Antonio Fernandez Castaño, mercader portugues, sobre mi libertad; que para el efecto le doy este poder, y para que pida retencion del dicho pleito ante los dichos señores asta la difinitiva; y generalmente para en todos mis pleitos y causas civiles y criminales que tengo y tuviere, en los quales podais parecer y parezcais ante el rey nuestro señor y señores de su real audiencia, y tribunales (?) y otros jueces, asi (?) eclesiasticos como seglares de qualquier tribunal, y ante cada uno dellos hacer y poner qualesquier demandas, pedimientos, requerimientos, citaciones, protestaciones, suplicas, apelaciones; presentar escritos, escrituras, testigos y provanças, ver presentar, jurar y conocer los de contrario, y tachar y contradecir, recusar jueces, letrados y escrivanos y otros ministros, y se apartar dello; pedir execuciones, ventas, trances y remates de vienes, tomar posesion dellos, y jurar qualesquier juramentos de calunia y decisorio, y que los hagan las otras partes; concluir, pedir autos y sentencias, consentir lo en favor, apelar y suplicar de lo en contrario y los seguir en todas ynstancias; pedir costas, tasarlas, jurarlas y llevarlas, recivir y cobrar, y dar cartas de pago dellas, ver las jurar y tasar las de otras partes; ganar qualesquier provisiones, executorias y cedulas reales y dellas pedir cunplimiento, y los demas autos y diligencias judiciales y estrajudiciales que sean necesarias, aunque en este poder no se declaren; y para que en este pleito civil y criminal podais sostituir en un procurador, dos o mas, los revocar y poner otros de nuevo, que quan cunplido le tengo os le doy [entre renglones: y otorgo] con lo a ello anejo y depen- [vuelve la primera mano:] diente; y os relebo en forma de derecho so la claussula judicio sisti judicatun solvi y los demas claussulas acostunbradas; y obligome de lo aver por firme y no lo contradecir, so obligacion que ago de mi perssona y vienes avidos y por aver; y lo otorgo anssi ante el presente escribano y testigos en Segovia, a sseis de julio de seiscientos y treinta años, siendo testigos [Gabriel ? Miguel ?] de los Llamos [Llanos ?] y Pedro de Fuentes Mendes y Pedro Calvo, vecinos de Segovia; y porque la otorgante, que conosco, dixo no saver firmar, a su ruego lo firmo un testigo. Pedro de Fuentes Mendez. E yo, Bartolome de Segovia Espinar, excribano del rey nuestro señor, publico y del numero desta ciudad de Segovia y su tierra, pressente fui, y en fe dello lo signe en testimonio de berdad. Bartolome de Segovia. = Y pressenta[da]",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "c8",
+   "source": "c",
+   "page": "img. 8",
+   "image_from": 8,
+   "image_to": 8,
+   "position": "body",
+   "text": "la dicha escritura de poder, y vista por los los dichos nuestro pressidente y oydores, lo mandaron poner en el proceso; y Gregorio de Ganboa, en nonbre del dicho Antonio Fernandez Castano, y para por el sse mostrar parte, pressento ante los dichos nuestro pressidente y oydores una escriptura de poder y sostituycion del tenor siguiente: = Sepan quantos esta carta de poder vieren como yo, Antonio Fernandez Castano, rressidente en esta corte, otorgo y conozco por esta carta que doy todo mi poder cunplido, tan bastante como yo le tengo y de derecho sse requiere y es necessario, a Baltassar Gomez, becino desta villa de Madrid, generalmente para en todos ssus pleitos, caussas y negocios, movidos y por mover, ceviles y criminales, quantos el tiene, espera aver y tener con qualesquier perssonas, y las tales personas contra el, en qualquier manera, anssi en demandando como en defendiendo; y para que pueda parecer y paresca en juicio [y] fuera del ante todos y quales[quier] jueces y justicias eclesiasticas y seglares de los rreinos y sseñorios de su magestad; y ante ellos y qualesquier dellos a hacer qualesquier demandas, pedimientos, requerimientos, protestaciones, citaciones, enplacamientos, y negarlos de en contrario puestos; y en prueba pressentar testigos, escripturas y provanças y otro qualquier manera de prueba, y contradecir los de en contrario; tachar testigos, rrecusar jueces, escribanos y letrados, apartarsse de ellas en qualquier estado de pleito; y pedir execucion y jurar las provissiones [sic; ¿prisiones?], bentas y remates de vienes, y tomar la possession de ellos; y en ssu anima hacer qualesquier juramentos de calunia y decissorio y de verdad decir, y verlos hacer a las otras partes; y pedir publicacion de los dichos pleitos y concluirlos; y pedir y oyr ssentencia o sentencias ynterlocutorias y difinitibas; en las que por el sse dieren, [consentir ?], [y] apelar y suplicar de las de en contrario, y sseguir la tal apelacion y suplicacion donde con derecho sse deva sseguir, y dar quien la ssiga; y para pedir costas y jurarlas, y recivir y dar carta de pago de ellas; acer en ellos todos los otros autos y deligencias judiciales y extrajudiciales que convengan y menester ssean dessehacer [sic], y quel missmo aria y acer podria pressente siendo; con poder [de] jurar y sostituir; con relevacion de costas y obligacion de su perssona y vienes en forma; que para haver por firme lo que anssi en ssu nonbre hiciere especial y expressamente obligo. Y otorgo anssi en la villa de Madrid, a quatro dias del mes de diciembre de mil y sseiscientos y treinta y dos años [sic: véase la nota de fechas], siendo testigos Juan Diaz de Ba[y ?]ztera, y Domingo de Penango [?] y Rodrigo Carreño, residentes en esta corte. El dicho otorgante, que yo el escribano doy fe conozco, lo firmo: Antonio Fernandez Castano. E yo, Tomas Ramires, excrivano del rey nuestro señor y notario apostolico, vecino desta villa de Madrid, pressente fue, y en fe de ello lo ssigne en testimonio de verdad. Tomas Ramirez. = En la ciudad de Valladolid, a veinte y tres dias del mes de diciembre de mil y sseiscientos y treinta y dos años, ante mi el escrivano y testigos parecio pressente Baltassar Gomez, estante en esta corte, = y dixo quel poder desta otra parte contenido a el dado le sostituya, y sostituyo, para todo lo en el contenido a el dado le sostituya y sostituyo [repetido] para todo llo en el contenido, sin rete[ner] ni reservar en ssi cosa alguna, en Gregorio Fernandez de Ganboa, procurador del numero de esta Real Audiencia, al qual dava y dio el missmo poder a el dado, y le relebo segun es relebado, y obligava y obligo los vienes",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "c9",
+   "source": "c",
+   "page": "img. 9",
+   "image_from": 9,
+   "image_to": 9,
+   "position": "body",
+   "text": "a el obligados, y otorgo esta sostituicion en forma en la dicha ciudad de Valladolid, dicho dia, siendo testigos Manuel de Barvesta [?] y Juan de Banos y Pedro de Prado, vecinos y estantes en ella; y el otorgante, que yo el presente escribano doy fe conozco, lo firmo. Baltassar Gomez. E yo, Pedro de Locano [Loçano] Ballexo, excribano rreal, becino de Valladolid, pressente fue. En testimonio de verdad, Pedro de Loçano Vallejo. = Y juntamente, y con la dicha escriptura de poder, el dicho Juan Diaz Gonçalez, en el dicho nonbre, pressento una peticion en que dixo que el auto en el dado y pronunciado por el ynferior y su aconpañado, por el qual avia declarado no aver lugar la restitucion por su parte pedida y se le avian denegado, segun y como en el dicho auto se contenia, era nulo, ynjusto y agraviado y de rebocar por lo ssiguiente. Lo uno, por lo general dicho y alegado por ssu parte, y que del processo sultava [resultava] en su fabor, en que sse afirmaba; y porque siendo la dicha caussa sobre la liberdad de su parte, por la calidad de ella le conpetia restitucion contra el termino provatorio que sse le avia passado, especialmente que por sser, como era, provee [pobre], avia avido descuydo de parte de su procurador en hacer la provança de que necessitava; e porque la dicha restitucion sse avia pedido en tienpo lixitimo, y por sser, y por ser, perssona misserable y que tratava la caussa de su libertad, se le devia conceder; y no avia podido ssu procurador renunciar los terminos ni concluir. Atento lo qual, nos pidio y supplico mandassemos rebocar y rebocassemos el dicho auto, y atento el agravio del, y los demas que en prossecucion de la dicha caussa temia avia de haver [hacer] a su parte el ynferior, y que le tenia por odiosso y sospechosso, y le recussaba, y juraba en forma, mandassemos rretener y retubiessemos el conocimiento de la caussa en esta nuestra Audiencia, mandando que en ella las partes alegassen de su justicia en lo principal, que pedia costas; y que para lo prover anssi lo llebasse el relator en provission a la ssala; de que se mand[o] dar traslado a la otra parte, y sse notifico; y sobre ello el dicho pleito fue conclusso y visto por los dichos nuestro pressidente y oydores; [y] por auto de relaciones que dieron y pronunciaron, retribuyeron [retuvieron] en la dicha nuestra Audiencia el conocimiento y determinacion deste dicho pleito y caussa, y mandaron sse diesse provission de ynibicion sobre lo pendiente en esta corte; y en cunplimiento del dicho auto de retencion, el dicho Gregorio de Ganboa, en nonbre del dicho Antonio Fernandez, mercader, pressento ante los dichos nuestro pressidente y oydores una peticion en que dixo que en virtud del auto de retencion proveydo por algunos de nuestros oydores devia que ssu parte avia de sser assuelto de la demanda de la parte contraria: lo uno por lo general, dicho y alegado por ssu parte y que del processo ressultava, en que sse afirma; = y porque la parte contraria [era] esclava, y en possession de tal avia estado de mas de doce años a que lla [aquella] parte ssin contradicion alguna, y reconociendo la parte contraria sser tal esclava, xamas en las ventas que de ella sse avian [hecho] avia reclamado ni dicho que hera libre, y ssu parte y sus autores sse avian sservido de ella por sser tal esclava, avida y adquerida por justos y derechos titulos; y porque estando en tal possession de sservidunbre la parte contraria, que avia reclamado a la libertad, devia provar la concluyentemente, y fundava de derecho en la dicha possession; e porque",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "c10",
+   "source": "c",
+   "page": "img. 10",
+   "image_from": 10,
+   "image_to": 10,
+   "position": "body",
+   "text": "la parte contraria xamas avia estado en el reyno de Francia, y quando hubiesse estado de passo o por pressa de piratas, no podia gocar de los previlexios del dicho rreyno, ademas que en el ninguno avia de libertad; e porque quando le hubiesse, entenderia [sse entenderia] y devia praticar dentro del dicho reyno ssin estendersse a los nuestros; y los exclavos que ydos a Francia conssiguiessen libertad sseria limitada el tienpo que hubiessen [estado] en el dicho reyno, y viniendo a Espana y a poder de sus duenos cessaria el dicho previllegio y bolberian a reincidir en la sserbidunbre de sus duenos; = e porque en este casso cessava la raçon del poslimio [postliminio], la qual procedia ssolo en los exclavos que bolvian a su patria, en la qual conseguian pena [plena] libertad, e [no] por previlegio limitado. Por tanto nos pidio y suplico hiciessemos ssegun tenia pedido, justicia y costas, y ofrecio sse a provar lo necessario. = Otrossi nos pidio y supplico mandassemos dar a su parte nuestra carta y provission real de enplacamiento, ynserta la dicha peticion, para notificar a la parte contraria, y le parasse el perjuicio que hubiesse lugar de derecho; y asta tanto no sse proveyesse; y sobre el dicho articulo pidia devido pronunciamiento. De que sse mando dar traslado a la otra parte, y sse notifico; y sobre ello el dicho pleito fue conclusso; y visto por los dichos nuestro pressidente y oydores, recivieron las dichas partes y caussa a prueba con cierto termino, dentro del qual por ellas fueron hechas ciertas provanças por testigos, de que sse pidio y hiço publicacion; ssobre todo lo qual el dicho pleito fue conclusso; y visto por los dichos nuestro pressidente y oydores, dieron y pronunciaron en el ssentencia difinitiba del tenor siguiente: [al margen: Sentencia] = En el pleito que es entre Catalina Gonçalez, morena, natural de la ciudad de Monicongo en el reyno [de E]tiope, estante al pressente en la ciudad de Ssegovia, y Juan Diaz Goncalez, su procurador, de la una parte, = y Antonio Fernandez Castano, portuges, y Gregorio de Ganboa, su procurador, de la otra: = Fallamos, atento los autos y meritos del processo deste pleito, que devemos de declarar y declaramos por ninguna la escriptura de venta en este pleito pressentada, su fecha en quatro dias del mes de jullio del año passado de mil y sseiscientos y diecissiete, y la damos por ninguna y de ningun balor ni efecto; y aciendo justicia declaramos por libre a la dicha Catalina Goncalez, morena; = y condenamos al dicho Antonio Fernandez Castano a que no la ynquiete mi perturbe en la dicha libertad; y le condenamos anssimismo en los salarios, a raçon de a sseis ducados por año, desde la contestacion de [este] pleito, por el sservicio y tienpo que le ssirvio; y no acemos [condenacion] de costas. Y por esta nuestra ssentencia difinitiba anssi lo pronunciamos y mandamos. = El dotor Andres Santos. = El licenciado don Juan de Ssalas y Valdes. = El licenciado don Exipto (?) Valdemoros y Cordova. El licenciado don Diego Rodriguez Valtodano. = La qual dicha ssentencia que susso ba ynserta e yncorporada, por los dichos nuestro pressidente",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "c11",
+   "source": "c",
+   "page": "img. 11",
+   "image_from": 11,
+   "image_to": 11,
+   "position": "body",
+   "text": "y oydores fue dada y pronunciada, estando en audiencia haciendo audiencia publica, en esta dicha ciudad de Valladolid a diez de [mes dudoso: ¿otubre? ¿febrero?] de mill y seiscientos y treinta y dos años, y se notifico a los procuradores de las dichas partes en sus personas; de la qual por parte de la dicha Catalina Gonçalez, morena, fue suplicado, y el dicho Juan Diez Gonçalez en su nonbre presento ante los dichos nuestro presidente y oydores una peticion de suplicacion en que dixo que en el dicho pleito se avia dado sentencia por algunos de nuestros oydores, en lo que era en favor de su parte no suplicava, antes pedia confirmacion; pero otrosi, en quanto por ella no avian condenado a la parte contraria en todos los salarios desde el dia que le avia vendido hasta agora y en todas las costas, avlando con el acatamiento que devia suplicava de la dicha sentencia, y la devian de enmendar y rebocar: lo primero, por lo general, dicho y alegado por su parte, en que se afirmava, y por lo que del proceso avia y alegaciones del dicho pleito. Atento lo qual nos pidio y suplico mandasemos confirmar la dicha sentencia en lo que hera en favor de su parte, y en lo demas la rebocasemos y enmendasemos, haciendo en todo segun y como por su parte estava pedido, y pidio justicia y costas. De que se mando dar traslado a la otra parte, y se notifico; y el dicho Gregorio de Ganboa, en nonbre del dicho Antonio Fernandez, presento ante los dichos nuestro presidente y oydores una peticion en que dixo que suplicava de la sentencia en el dicho pleito dada y pronunciada por algunos de los nuestros oydores, por la qual avian declarado por libre a la parte contraria y no por esclava, y condenado a su parte en los salarios a raçon de a seis ducados, segun que en la dicha sentencia mas largamente se contenia; y ablando con el acatamiento que devia, la devian de enmendar y rebocar por las causas y raçones por su parte alegadas, y que del proceso resultava en su favor, en que se afirmava; y porque la parte contraria hera esclava, y en tal posesion avia estado de mas de doce años a que lla (?) parte, sin que xamas uviese dicho cosa en contrario (?), y como tal nunca en las ventas que della se avian hecho avia reclamado ni resistido, cosa que [.....], y su parte y sus autores se avian servido della por ser tal esclava; [a que lo] y porque las dichas, reconociendo ser tal esclava, avia pedido a su parte la diese algun dinero con que no trataria del pleito y la causa; porque lo suso dicho hera por no se lle aver querido dar, y a persuasion del dotor Alcala, su amo, dandole causa del mal servicio (?); y porque su parte tenia buenos medios (?) provados y con mucho numero de testigos mayores de toda excepcion como del dicho tienpo a que la parte sienpre se declarado y dicho hera tal esclava y nunca a dicho que era libre; y tenia averiguado que en el rreyno de Francia menos passo ni tienpo de goçar de los privilexios de la libertad que pretendia, [.....] ynfundado (?) en derecho; y porque en el reyno de Francia ninguno avia de libertad, y porque quando le uviese, se entenderia y se devia praticar en el dicho rreyno sin estenderse a los nuestros, y los esclavos que ydos a Francia consiguiesen libertad seria limitada en el tienpo que uviesen [estado] en el dicho rreyno, y bolviendo de España a poder de sus dueños cesava el dicho privilegio y bolverian a la esclavitud y servidunbre de sus dueños; y porque en el dicho caso cesava la raçon del postliminio, la qual solamente procedia en los esclavos que bolvian a su patria, en lo qual conseguian plena libertad y no con previlegio limitado; y porque hera sin fundamento todo lo contrario alegado, pues la parte contraria hablava muy bien la lengua española y hablava y tenia (?) en el tienpo que su parte la avia vendido, y no avia sido con engaño, ni ella xamas avia mostrado sentimiento por conocer ser esclava, ni resistido a la venta que della se avia hecho; y porque hera sin fundamento decir que su parte hera acostunbrado a cometer semexantes delitos, ni le avia cometido en vender a la parte contraria, pues hera suya, adquirida por (?) [.....] que della le avian hecho. Atento lo qual nos pidio y suplico mandasemos",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "c12",
+   "source": "c",
+   "page": "img. 12",
+   "image_from": 12,
+   "image_to": 12,
+   "position": "body",
+   "text": "rrebocar la dicha sentencia y absolver y dar por libre a su parte de lo en contrario pedido, declarando por esclava a la parte contraria (?) [.....] por esclava, y pidio justicia y costas; y se ofrecio a provar lo necesario; de que se mando dar traslado a la otra parte, y sin enbargo (?) [.....]; y fue rescevido el dicho pleito a prueva con termino (?) [...] y conclusas (?) por el dicho Antonio Fernandez [.....], el dicho pleito se dio por concluso, [.....] que lo suso dicho [.....]; el qual por ellos visto, dieron y pronunciaron en el sentencia difinitiva en grado de rrevista del tenor siguiente: [al margen: Sentencia, con rubrica] = En el pleito que es entre Catalina Gonçalez, morena, natural de la ciudad de Monicongo en el rreyno de Etiope, estante al presente en la ciudad de Segovia, y Juan Diez Gonçalez, su procurador, de la una parte, y Antonio Fernandez Castaño, portugues, y Gregorio de Ganboa, su procurador, de la otra: = Fallamos que la sentencia difinitiva en este pleito dada y pronunciada por algunos de los oydores desta real audiencia del rrey nuestro señor, de que por parte del dicho Antonio Fernandez Castaño fue suplicado, fue y es buena, justa y derechamente dada y pronunciada, y sin enbargo de las rraçones a manera de agravios contra ella dichas y alegadas, la devemos de confirmar y confirmamos, y no hacemos condenacion de costas; y por esta nuestra sentencia difinitiva en grado de rrevista asi lo pronunciamos y mandamos. El licenciado don Diego Rrodriguez Valtodano. Dotor don Pedro de Vega de la Peña. Licenciado don Diego Daça. La qual dicha sentencia que de suso va yncorporada, por los dichos nuestro presidente y oydores fue dada y pronunciada estando haciendo audiencia publica en la dicha ciudad de Valladolid a nueve de [mes no leido] de mill y seiscientos y treinta y dos años. [primera mano:] = Y agora ante nos parecio la parte de la dicha Catalina Goncales, morrena, y nos pidio y suplico le mandassemos dar nuestra carta executoria de las dichas ssentencias para que lo en ellas contenido le fuesse guardado, cunplido y executado, o como la nuestra merced fuesse. Lo qual visto por los dichos nuestro pressidente y oydores, fue acordado que deviamos de mandar dar esta nuestra carta executoria para bos, los dichos jueces y justicias, en la dicha rraçon, y nos tuvimoslo por vien; y os mandamos que luego que con ella o con el dicho su traslado signado, segun dicho es, fueredes requeridos, o qualquier de bos, por parte de la dicha Catalina Goncalez, morena, beais las dichas ssentencias difinitivas en el dicho pleito y caussa [y entre] las dichas partes y en raçon de lo susso dicho, por los dichos nuestro presidente y oydores dadas y pronunciadas, que de susso van ynsertas e yncorporadas, y las guardeis, cunplais y executeis, agais y mandeis guardar, cunplir y executar, y llevar y lleveis y que ssean llevadas a pura y devida execucion con efecto, como en ellas se contiene, por manera que lo en ellas contenido aya entero y cunplido efeto; y contra su tenor y forma no bais ni passeis, ni consintais yr mi passar, agora mi en tenpo alguno ni por alguna manera, so pena de la nuestra merced y de cinquenta mil maravedis para la nuestra camara; so la qual dicha pena mandamos a qualquier nuestro excrivano publico os la notifique y de testimonio de su cunplimiento, porque nos sepamos como se cunple nuestro mandado. Dada en Valladolid a [en blanco] dias del mes de nobiembre de mil y seis cientos y treinta y dos años. = El licenciado fray (?) don Antonio de L[...]a =",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "c13",
+   "source": "c",
+   "page": "img. 13",
+   "image_from": 13,
+   "image_to": 13,
+   "position": "body",
+   "text": "El licenciado Don Diego Daça. = Dotor Don Pedro de Vega de la Peña. = Yo, Agustin de las Heras, secretario de camara del rey nuestro señor, la fice escrebir por su mandado con acuerdo de los oidores de su Real Audiencia. = En estas quarenta y siete fogas (?). =",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "i1",
+   "source": "i",
+   "page": "img. 1",
+   "image_from": 1,
+   "image_to": 1,
+   "position": "body",
+   "text": "Doña Juana, por la graçia de Dios reyna de Castilla etc. A los del mi consejo e oydores de las mis abdiençias, alcaldes, alguaziles de la mi casa e corte e chançillerias, e a todos los corregidores, asystentes, alcaldes, alguaziles, merinos e otros juezes e justiçias qualesquier, asy de la çibdad de Segovia e villa de Maderuelo como de todas las otras çibdades e villas e lugares destos mis reynos e señorios que agora son o seran de aqui adelante, e a cada uno de vos en vuestros lugares e juridiçiones, a quien esta mi carta fuere mostrada o su treslado signado de escrivano publico, salud e graçia. Sepades que pleito se trato en la mi corte ante los mis alcaldes della entre partes, de la una abtora demandante Ysabel de Salamanca, negra, por sy e en nonbre de Catalina e Françisca e Jorge e Emyna [?] e A[...] [?] e Ysabel e Blasa, sus fijos e fijas, e de la otra reos defendientes Françisco de Chaves, alcaide de la dicha villa de Maderuelo, e Christoval C[...]po [?], vezino de la dicha çibdad de Segovia, y Fernando Maldonado, vezino de la dicha villa de Maderuelo, como fijos de Pero de Chaves, ya defunto, alcaide que fue de la dicha villa de Maderuelo, e su procurador en su nonbre; e dixo que seyendo como ella es muger libre de toda servidunbre, quel dicho Françisco de Chaves la tenia a ella e dos fijas suyas, la una que se llama Emyna [?] e la otra Ana, e Catalina e Jorge; y el dicho Fernando Maldonado otra fija que se dezia Françisca; y el dicho Christoval C[...]po [?] otra fija que se llamava Blasa; e los [...] tenia por esclavas, syendo libres, no lo podiendo ni deviendo fazer de derecho; por ende que pidia e pidio a los dichos mis alcaldes condenasen a los suso dichos a que luego las pongan e dexen en su libertad e dexen como a tales libres, e de aqui adelante",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "i2",
+   "source": "i",
+   "page": "img. 2",
+   "image_from": 2,
+   "image_to": 2,
+   "position": "body",
+   "text": "se desystiesen de llamar a ella e a las dichas sus fijas e fijo esclavos, e les mandasen conpeler e apremiar para que luego las pusyesen en libertad e fuesen fijas [?] libres de toda servidunbre, e que les pagasen el tienpo que dellas se avian servido; y sobre todo pidio serle fecho cunplimiento de justiçia, e pidio e protesto las costas. Y por los dichos mis alcaldes, visto lo suso dicho, mandaron dar treslado a las otras partes de la dicha demanda e pedimiento para que dixesen e alegasen de su justiçia. Y por Fernando de la [...]zuela [?], en nonbre e como curador ad liten que se mostro del dicho Françisco de Chaves e del dicho Christoval C[...]po [?] y del dicho Fernando Maldonado, como marido e conjunta persona e como procurador de doña Costança [?] su muger, sus partes [?], respondiendo a la dicha demanda dixeron que no podian ni devian ser convenidos con la dicha Ysabel de Salamanca por la dicha rrazon: lo uno [?] porque al dicho Christoval C[...]pon [?], canonigo, que no conpetia a quel juridiçion por ende, seyendo como diz que es clerigo de orden sacra e canonigo e beneficiado, avia de ser convenido ante su juez eclesiastico; pidieron que quanto a esto se pronunçiasen por no juezes e remitiesen al dicho canonigo ante su juez en su fuero e juridiçion; e quanto la dicha Ysabel negra no tenia legitima persona para poder estar en juyzio, porque fue casada e velada en faz de la santa madre yglesia con Juan, negro, e que syn su liçençia no podia litigar; e porque la dicha demanda fue ynebta e no jurada e no contenia en sy cabtela [?] relaçion, e negandola como en ella se contenia; e que en verdad no se provaria en tienpo que la dicha Ysabel oviese parido a los dichos sus fijos fuese [?] libre, ni estaria [?] en posesion e casy de su libertad; e tenia diz que seria de quinze [?] meses a esta parte, poco mas o menos, despues que falleçio Pero de Chaves, padre de los suso dichos sus partes, e en su testamento diz que dio libertad a la dicha Ysabel, que es su esclava, e a Catalina su fija; e antes quel dicho Pero de Chaves falleçiese, de veynte años a esta parte e mas tienpo, continuamente",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "i3",
+   "source": "i",
+   "page": "img. 3",
+   "image_from": 3,
+   "image_to": 3,
+   "position": "body",
+   "text": "diz que tuvo e poseyo por esclava e por cosa suya, como suya, a la dicha Ysabel negra en la dicha villa de Maderuelo; y en la dicha posesion de esclava diz que estuvo todo el dicho tienpo; e questando en su posesion diz que pario al dicho su fijo e fijas que pide, e que eran esclavos naçidos en su poder del dicho Pero de Chaves, e que por tales los tuvo en publico e eran avidos e tenidos; e questando en posesion de siervos y esclavos no provaria [?] la dicha Ysabel libertad al tienpo de la abçion [?], e por tanto que pidia les asolviesen de la ynstançia del juyzio e que no se [...] ofreçiendo a prueva superflua, so protestaçion [?], quel dicho nonbre [?], que avria mas tienpo de los dichos veynte e años, estando el Rey mi señor e padre en la guerra de Granada sobre Guadix, y el marques de Villena por su capitan general y el dicho Pero de Chaves por teniente de capitan, diz que fue avida la dicha Ysabel del dicho cerco [?], la qual se [...] e tomo por fuerça a sacomano, e que todos los presos [?] fueron cabtivos; e que despues de ansy avida la dicha Ysabel negra se hizo merçed della al dicho Pero de Chaves en el dicho real, e que la tuvo por su esclava, e como tal esclava la enbio con otros esclavos que avia avido a la dicha villa de Maderuelo; e que la dicha Ysabel, viendo que se syrvia della e la enbiava como esclava e la llamava esclava, no lo contradezia, por do resultava que [...] lo que pedia, e que no le conpetia derecho para ello, ni lo que pedia; pidieron en lo que tocava al dicho Christoval C[...]po [?] se pronunçiasen por no juezes, e pidieron ser dados los dichos sus partes por libres, dando por ninguna la dicha demanda e ynponiendo silençio a la dicha Ysabel, segund que mas largamente en su pedimiento se contenia. Por [?] los dichos mis alcaldes [?] las dichas partes fueron rreçebidas [...] todos los abtos del dicho pleito, e por amas las dichas partes fue dicho e alegado en guarda de su justiçia todo lo que dezir e alegar quisyeron, fasta tanto que concluyeron, e los dichos mis alcaldes ovieron el dicho pleito por concluso e dieron e pronunçiaron en el sentençia en que fallaron que devian de rreçibir e rreçibieron",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "i4",
+   "source": "i",
+   "page": "img. 4",
+   "image_from": 4,
+   "image_to": 4,
+   "position": "body",
+   "text": "a amas las dichas partes a la prueva de lo por ellos dicho e alegado, con çierto termino, dentro del qual amas las dichas partes fizieron sus provanças e las presentaron e mostraron ante los dichos mis alcaldes; e dellas fue fecha publicaçion, e les mandaron dar treslado e que con el cunplimiento de derecho dixesen e alegasen de su justiçia; e por amas las dichas partes fue dicho e alegado todo lo que dezir e alegar quisyeron en guarda de su justiçia, fasta tanto que concluyeron; e los dichos mis alcaldes ovieron el dicho pleito por concluso e dieron e pronunçiaron en el sentençia difinitiva, su thenor de la qual es este que se sigue: En el pleito que ante nos pende entre partes, de la una abtora demandante Ysabel de Salamanca, negra, por sy y en nonbre de Catalina e de Françisca e de Blasa e de Jorge e de Amyna [?] e Ysabel sus fijos, e de la otra reos defendientes Françisco de Chaves, alcaide de Maderuelo, e Christoval C[...]po [?], vezino de Segovia, y Fernando Maldonado, vezino desa dicha villa de Maderuelo, como fijos de Pero de Chaves defunto, alcaide que fue de la dicha villa de Maderuelo, e su procurador e curador en su nonbre, sobre la libertad de la dicha Ysabel de Salamanca e de los dichos sus fijos e sobre las otras cabsas e rrazones en el proçeso del dicho pleito contenidas: Fallamos, atentos los abtos e meritos del proçeso, que la dicha Ysabel de Salamanca provo bien e cunplidamente la demanda que de sy e de los dichos sus fijos puso, e damos e pronunçiamos su yntençion por bien provada; e que los dichos Françisco de Chaves e Christoval C[...]po [?] e Christoval [sic] Maldonado e su procurador en su nonbre no provaron sus exebçiones e defensiones ni cosa alguna que les aprovechar le pudiese para enbargar [?] ni tener abçion e derecho a la dicha Ysabel e sus fijos e fijas, e damos e pronunçiamos su yntençion por no bien provada; por ende que devemos declarar e declaramos a la dicha Ysabel de Salamanca, negra, e a los dichos sus fijos ser libres y no aver seydo subjetos a ninguna servidunbre, e que de aqui adelante puedan fazer de sy como de personas libres; e mandamos a la persona e personas en cuyo poder estan los pongan luego en libertad e de aqui adelante los tengan por tales personas libres; e por algunas cabsas e rrazones que a ello nos mueven no fazemos condenaçion de costas a ninguna de las",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  },
+  {
+   "key": "i5",
+   "source": "i",
+   "page": "img. 5",
+   "image_from": 5,
+   "image_to": 5,
+   "position": "body",
+   "text": "partes; e por esta nuestra sentençia difinitiva juzgando asy lo pronunçiamos e mandamos en estos escriptos e por ellos. El liçençiado de Fra[...] [?]. El liçençiado Gil Gonçalez de Avila. El liçençiado Vañez [?]. E asy dada e pronunçiada la dicha sentençia por los dichos mis alcaldes, ninguna de las partes della suplico [?]; despues de lo qual ante los dichos mis alcaldes paresçio la dicha Ysabel por sy y en nonbre de los dichos sus fijos e les pidio le mandasen dar mi carta executoria de la dicha sentençia e que sobre ello le proveyese e fiziese merçed e justiçia [?], o como la mi merçed fuese; e por los dichos mis alcaldes visto lo suso dicho, fue por ellos acordado que gela devia mandar dar, e yo tovelo por bien. Por la qual vos mando a vos las dichas justiçias e a cada uno de vos en vuestros lugares e juridiçiones que veades la dicha sentençia que de suso va encorporada e la guardedes e cunplades e esecutedes e fagades guardar e conplir e esecutar en todo e por todo segund que en ella se contiene, e contra el thenor e forma della no vayades ni pasedes ni consintades yr ni pasar agora ni de aqui adelante en tienpo alguno ni por alguna manera; e sy las personas en cuyo poder estan la dicha Ysabel e sus fijos e fijo [?] no las pusyeren en libertad luego que con esta mi carta executoria fueren rrequeridos, vos mando que las saquedes e fagades sacar de su poder e ponerlas en libertad e les fagays cunplir la dicha sentençia segund e como dicho es; e los unos ni los otros no fagades ni fagan ende al por alguna manera, so pena de la mi merçed e de diez mill maravedis para la mi camara e fisco; so la qual dicha pena mando a qualquier escrivano publico que para esto fuere llamado que de ende al que vos la mostrare testimonio signado con su signo, porque yo sepa en como se cunple mi mandado. Dada en la çibdad de Burgos a doze dias de dezienbre de mill e quinientos e honze años. El liçençiado de Fra[...]. Doctor [?] [...]. El liçençiado Gil Gonçalez de Avila. El liçençiado Vañez [?]. Secretario Nicolas Gomez.",
+   "languages": [
+    "es"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "normalised",
+    "gap_unread"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "passage": "T-a51164950a89",
+   "second_passage": "i3",
+   "blind": false,
+   "result": "differs",
+   "differing_words": "«todas las personas» (o «los presos») / «todos los presos [?]»",
+   "reason": "Se añade lo que falta de la hoja. No se prefiere ninguna de las dos lecturas: la palabra sigue en duda.",
+   "reader": "ai_model",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "passage": "T-e0aeb8a6429a",
+   "second_passage": "i4",
+   "blind": false,
+   "result": "differs",
+   "differing_words": "«e de [X]» / «e de Amyna [?]»",
+   "preferred": "i4",
+   "reason": "Ampliada, la palabra se lee; con duda.",
+   "reader": "ai_model",
+   "checked_on": "2026-12-25"
+  },
+  {
+   "passage": "T-2b4a90443af5",
+   "second_passage": "c10",
+   "blind": false,
+   "result": "agrees",
+   "reason": "Se añaden las palabras omitidas.",
+   "reader": "ai_model",
+   "checked_on": "2026-12-25"
+  }
+ ],
+ "readings": [
+  {
+   "source": "i",
+   "images_read": "1 a 6 (la 6 está en blanco)",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "report": "pleitos-libertad-segovia-1511-1632-01/report.md",
+   "not_found": "si la sentencia se cumplió; las pruebas de las partes, que no se copian"
+  },
+  {
+   "source": "c",
+   "images_read": "1 a 14 (la 1 es la cubierta del archivo; la 14 está en blanco)",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "report": "pleitos-libertad-segovia-1511-1632-01/report.md",
+   "not_found": "las pruebas de testigos; el motivo de la sentencia; si se pagaron los salarios"
+  }
+ ]
+}
