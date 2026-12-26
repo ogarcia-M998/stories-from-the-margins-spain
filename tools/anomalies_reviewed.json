@@ -177,5 +177,58 @@
   "why_es": "Dos impresiones de una misma requisitoria, leídas en la imagen: una dice Cándida, hija de Manuel, y la otra Cándido, hijo de Mariano. Lo demás es igual.",
   "by": "Claude (claude-opus-5-6)",
   "on": "2026-12-26"
+ },
+ {
+  "kind": "parent_entered_twice",
+  "cases": [
+   "P-2fd6a68f4c61 H-718b7d2fc5eb",
+   "P-3f137a3783da H-fef3f443a45a",
+   "P-4c4d2d38f3ad H-1d479e4c7ea6",
+   "P-4c4d2d38f3ad H-cdbcabd2e641",
+   "P-58b29e632a56 H-017349feae98",
+   "P-58b29e632a56 H-8cd57010145f",
+   "P-5e6ee4248927 H-58b3787f147c",
+   "P-5e6ee4248927 H-639c8ab9b9b2",
+   "P-62759a3f36f9 H-e25a48064bc8",
+   "P-643061f838ce H-220b92bc4d38",
+   "P-643061f838ce H-2a2de6ef2bde",
+   "P-6ca60e398e48 H-a9e507e4444e",
+   "P-9d65e7f51f42 H-0808f4842891",
+   "P-9d65e7f51f42 H-f9bfc2c96776",
+   "P-c1f5393c14d5 H-1f2023b694b9",
+   "P-c1f5393c14d5 H-4cd5acf013a2",
+   "P-c442163eeac1 H-103f4f797a9b",
+   "P-c442163eeac1 H-f021e969a1e4",
+   "P-c468c80c4ba3 H-c440294eb1e6",
+   "P-c468c80c4ba3 H-d98977a70a4a"
+  ],
+  "result": "probably explained",
+  "why": "One parent in two records. Since release 6.0.50 they are joined as one life, with the probability of our proposal, and both records are kept.",
+  "why_es": "Un mismo progenitor en dos fichas. Desde la versión 6.0.50 van unidas en una vida, con la probabilidad de nuestra propuesta, y se conservan las dos fichas.",
+  "by": "Claude (claude-opus-5-6)",
+  "on": "2026-12-26"
+ },
+ {
+  "kind": "proposed_parent_beside_another",
+  "cases": [
+   "P-fc71a364a474 H-089fe9911186",
+   "P-fc71a364a474 H-164480fc9cc8"
+  ],
+  "result": "open",
+  "why": "The page was read again (Gaceta de Madrid, 1893/021, p. 270). It says that Juana Berrio is a daughter of Bautista and Polonia, and says the same of Felipa Valdés. Juana was married to Bautista Valdés, so they may be her parents-in-law and a slip of the notice. Only her baptism (Ermua, 1867) can settle it.",
+  "why_es": "Se ha vuelto a leer la página (Gaceta de Madrid, 1893/021, p. 270). Dice que Juana Berrio es hija de Bautista y Polonia, y lo mismo de Felipa Valdés. Juana estaba casada con Bautista Valdés: pueden ser sus suegros y un descuido del aviso. Solo lo resuelve su bautizo (Ermua, 1867).",
+  "by": "Claude (claude-opus-5-6)",
+  "on": "2026-12-26"
+ },
+ {
+  "kind": "proposed_parent_beside_another",
+  "cases": [
+   "P-d39192a460f4 H-bc7f093c50c7"
+  ],
+  "result": "probably explained",
+  "why": "Both mothers are without a name: one record calls her the second wife of the father, the other the mother-in-law of Isabel Aguiló. They may be one woman, but the father had been married before, and no document that we read settles it.",
+  "why_es": "Las dos madres están sin nombre: una ficha la llama segunda mujer del padre, y la otra suegra de Isabel Aguiló. Puede ser la misma mujer, pero el padre había estado casado antes, y ningún documento leído lo resuelve.",
+  "by": "Claude (claude-opus-5-6)",
+  "on": "2026-12-26"
  }
 ]
