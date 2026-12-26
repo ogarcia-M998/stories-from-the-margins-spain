@@ -105,8 +105,8 @@
    "P-4efb2dd66366"
   ],
   "result": "open",
-  "why": "The Gaceta prints thirty-three, read on the image. The provincial bulletin was not opened.",
-  "why_es": "La Gaceta dice treinta y tres, leído en la imagen. No se ha abierto el boletín provincial.",
+  "why": "The Gaceta prints thirty-three, read on the image. The provincial bulletin was not opened. On 26 December 2026 its site refused the visit.",
+  "why_es": "La Gaceta dice treinta y tres, leído en la imagen. No se ha abierto el boletín provincial. El 26 de diciembre de 2026 su web rechazó la visita.",
   "by": "Claude (claude-opus-5-6)",
   "on": "2026-12-26"
  },
@@ -115,9 +115,9 @@
   "cases": [
    "P-49db5c572195"
   ],
-  "result": "open",
-  "why": "The notice of 1875 speaks of him as already dead, so the age of 38 is not of that year. The place where it gives the age was not found.",
-  "why_es": "El anuncio de 1875 habla de él como ya muerto, así que los 38 años no son de ese año. No se ha encontrado dónde da la edad.",
+  "result": "explained",
+  "why": "The Gaceta of 18 September 1875 does print 38 years, of a man «hoy difunto»: a judgment that repeats the age he gave years before. Read on the image. Our entry copies it well.",
+  "why_es": "La Gaceta del 18 de septiembre de 1875 dice 38 años, de un hombre «hoy difunto»: es una sentencia que repite la edad que dio años antes. Leído en la imagen. Nuestra ficha la copia bien.",
   "by": "Claude (claude-opus-5-6)",
   "on": "2026-12-26"
  },
@@ -129,8 +129,8 @@
    "P-fbc3963afb71"
   ],
   "result": "open",
-  "why": "Two ages in one file. The images were not opened.",
-  "why_es": "Dos edades en un mismo expediente. No se han abierto las imágenes.",
+  "why": "Two ages in one file, or in two files of one trial. The images were not opened: on 26 December 2026 the archive's site refused the visit.",
+  "why_es": "Dos edades en un mismo expediente, o en dos de la misma causa. No se han abierto las imágenes: el 26 de diciembre de 2026 la web del archivo rechazó la visita.",
   "by": "Claude (claude-opus-5-6)",
   "on": "2026-12-26"
  },
@@ -175,6 +175,17 @@
   "result": "the sources disagree",
   "why": "Two printings of one summons, read on the image: one prints Cándida, daughter of Manuel, and the other Cándido, son of Mariano. Everything else is the same.",
   "why_es": "Dos impresiones de una misma requisitoria, leídas en la imagen: una dice Cándida, hija de Manuel, y la otra Cándido, hijo de Mariano. Lo demás es igual.",
+  "by": "Claude (claude-opus-5-6)",
+  "on": "2026-12-26"
+ },
+ {
+  "kind": "ages_disagree",
+  "cases": [
+   "P-f88ad53e81a9"
+  ],
+  "result": "the sources disagree",
+  "why": "All the notices were read on the image: 39 in 1888, 56 in 1901, 49 in 1902, twice, and 56 in 1907. Our entries copy them well.",
+  "why_es": "Se han leído en la imagen todos los anuncios: 39 en 1888, 56 en 1901, 49 en 1902, dos veces, y 56 en 1907. Nuestras fichas los copian bien.",
   "by": "Claude (claude-opus-5-6)",
   "on": "2026-12-26"
  }

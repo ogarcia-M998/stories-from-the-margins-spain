@@ -115,6 +115,7 @@ A second reading by an AI model finds mistakes. It does not prove that the rest 
 | What was compared | Date | Without seeing the first | Against | Drawn | Read | Same | Less exact | Different |
 |---|---|---|---|---|---|---|---|---|
 | [Ages read by machine in notices of the Gaceta, 1870-1889, read again on the page image](../contributions/lecturas-gaceta-edades-01/report.md) | 2026-12-26 | yes | the image | 72 | 62 | 49 | 8 | 5 |
+| [The other ages read by machine in notices of the Gaceta, 1870-1889, read again on the page image](../contributions/lecturas-gaceta-edades-02/report.md) | 2026-12-26 | yes | the image | 445 | 435 | 382 | 25 | 28 |
 | [Name, date, sex and trade of people in notices of the Gaceta, 1873-1908, in two files that are not in the database](../contributions/lecturas-gaceta-comprobacion-01/report.md) | 2026-12-26 | no | the image | 62 | 62 | 62 | 0 | 0 |
 | [Statements of the first version, compared with our own reading reports and not with the documents](PROVENANCE.md) | 2026-12-23 | no | our own report | 257 | 257 | 232 | 19 | 6 |
 
@@ -122,7 +123,7 @@ Besides, 23 copied passages were read a second time: 15 agree and 8 differ. To d
 
 ## Contradictions, and claims that say more than their evidence allows
 
-A program goes over the whole database looking for them. **A case here is not an error: it is a reason to be careful.** 29 have been looked at one by one. To see the cases: `python3 tools/anomalies.py list <kind>`.
+A program goes over the whole database looking for them. **A case here is not an error: it is a reason to be careful.** 30 have been looked at one by one. To see the cases: `python3 tools/anomalies.py list <kind>`.
 
 ### Both things can hardly be true: 30
 
@@ -131,7 +132,7 @@ A program goes over the whole database looking for them. **A case here is not an
 | Somebody acts, testifies or is tried after their recorded death | `act_after_death` | 16 | 16 |
 | Somebody acts before they were born | `act_before_birth` | 0 | 0 |
 | One person appears over more than 95 years: perhaps two people joined | `life_too_long` | 0 | 0 |
-| The ages given for one person cannot all be right | `ages_disagree` | 11 | 10 |
+| The ages given for one person cannot all be right | `ages_disagree` | 11 | 11 |
 | A mother or father who was too young, too old or already dead when the child was born | `parent_out_of_age` | 0 | 0 |
 | Two people are parent and child, and also siblings, a couple, or parent and child the other way round | `two_ties_at_once` | 1 | 1 |
 | An answer, a cause or a continuation is dated the wrong way round | `effect_before_cause` | 1 | 1 |
@@ -167,9 +168,9 @@ What came of the cases looked at:
 | Result | Cases |
 |---|---|
 | probably explained | 10 |
-| open | 7 |
-| explained | 5 |
-| the sources disagree | 5 |
+| explained | 6 |
+| open | 6 |
+| the sources disagree | 6 |
 | our error, corrected | 2 |
 
 Not looked for, and why:

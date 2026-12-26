@@ -115,6 +115,7 @@ Una segunda lectura por un modelo de IA encuentra errores. No prueba que lo dem�
 | Qué se comparó | Fecha | Sin ver la primera | Con qué | Sorteadas | Leídas | Igual | Menos exacta | Distinta |
 |---|---|---|---|---|---|---|---|---|
 | [Edades leídas por una máquina en anuncios de la Gaceta, 1870-1889, vueltas a leer en la imagen](../contributions/lecturas-gaceta-edades-01/report.md) | 2026-12-26 | sí | la imagen | 72 | 62 | 49 | 8 | 5 |
+| [Las demás edades leídas por una máquina en anuncios de la Gaceta, 1870-1889, vueltas a leer en la imagen](../contributions/lecturas-gaceta-edades-02/report.md) | 2026-12-26 | sí | la imagen | 445 | 435 | 382 | 25 | 28 |
 | [Nombre, fecha, sexo y oficio de personas en anuncios de la Gaceta, 1873-1908, en dos ficheros que no están en la base](../contributions/lecturas-gaceta-comprobacion-01/report.md) | 2026-12-26 | no | la imagen | 62 | 62 | 62 | 0 | 0 |
 | [Afirmaciones de la primera versión, comparadas con nuestros informes de lectura y no con los documentos](PROVENANCE.md) | 2026-12-23 | no | nuestro informe | 257 | 257 | 232 | 19 | 6 |
 
@@ -122,7 +123,7 @@ Además, se leyeron por segunda vez 23 pasajes copiados: 15 coinciden y 8 difier
 
 ## Contradicciones, y afirmaciones que dicen más de lo que permiten sus pruebas
 
-Un programa recorre toda la base buscándolas. **Un caso no es un error: es una razón para ir con cuidado.** Se han mirado uno a uno 29. Para ver los casos: `python3 tools/anomalies.py list <clase>`.
+Un programa recorre toda la base buscándolas. **Un caso no es un error: es una razón para ir con cuidado.** Se han mirado uno a uno 30. Para ver los casos: `python3 tools/anomalies.py list <clase>`.
 
 ### Las dos cosas difícilmente son ciertas: 30
 
@@ -131,7 +132,7 @@ Un programa recorre toda la base buscándolas. **Un caso no es un error: es una 
 | Alguien actúa, declara o es juzgado después de la muerte que consta | `act_after_death` | 16 | 16 |
 | Alguien actúa antes de nacer | `act_before_birth` | 0 | 0 |
 | Una persona aparece a lo largo de más de 95 años: quizá son dos personas unidas | `life_too_long` | 0 | 0 |
-| Las edades que constan de una persona no pueden ser todas ciertas | `ages_disagree` | 11 | 10 |
+| Las edades que constan de una persona no pueden ser todas ciertas | `ages_disagree` | 11 | 11 |
 | Una madre o un padre demasiado joven, demasiado mayor o ya muerto cuando nació el hijo | `parent_out_of_age` | 0 | 0 |
 | Dos personas son progenitor e hijo y, además, hermanos, pareja o progenitor e hijo al revés | `two_ties_at_once` | 1 | 1 |
 | Una respuesta, una causa o una continuación tienen las fechas al revés | `effect_before_cause` | 1 | 1 |
@@ -167,9 +168,9 @@ Qué resultó de los casos mirados:
 | Resultado | Casos |
 |---|---|
 | probablemente explicado | 10 |
-| sin resolver | 7 |
-| explicado | 5 |
-| las fuentes no coinciden | 5 |
+| explicado | 6 |
+| sin resolver | 6 |
+| las fuentes no coinciden | 6 |
 | error nuestro, corregido | 2 |
 
 Lo que no se busca, y por qué:
