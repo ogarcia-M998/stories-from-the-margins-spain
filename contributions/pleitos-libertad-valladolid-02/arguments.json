@@ -1,0 +1,2382 @@
+{
+ "schema": 1,
+ "batch": "pleitos-libertad-valladolid-02",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-26",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "pleitos-libertad-valladolid-02/report.md"
+ ],
+ "notes": "Un solo lector. Las palabras salen de las transcripciones de este mismo lote.",
+ "texts": [
+  {
+   "key": "e0",
+   "source": "F-7e4fa7e85a24",
+   "images": [
+    2
+   ],
+   "speaker": "Pedro del Peso, regidor de Ávila",
+   "speaker_persons": [
+    "P-3fd42e104c0a"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "Pedro del Peso",
+   "to_whom": "el teniente de corregidor de Valladolid",
+   "kind": "petition",
+   "date": "..1516-11-30",
+   "place": "Valladolid",
+   "asks_es": "Que le entreguen a Alonso.",
+   "asks_en": "That Alonso be handed to him."
+  },
+  {
+   "key": "e1",
+   "source": "F-7e4fa7e85a24",
+   "images": [
+    3,
+    4
+   ],
+   "speaker": "Alonso el negro, por su curador",
+   "speaker_persons": [
+    "P-3322bb00c492"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Alonso el negro",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "answer",
+   "date": "..1516-11-30",
+   "place": "Valladolid",
+   "answers": [
+    "e0"
+   ],
+   "asks_es": "Que lo den por libre.",
+   "asks_en": "That he be declared free."
+  },
+  {
+   "key": "e2",
+   "source": "F-7e4fa7e85a24",
+   "images": [
+    4
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de vista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1516-11",
+   "place": "Valladolid",
+   "answers": [
+    "e0",
+    "e1"
+   ],
+   "reasons": "none_given",
+   "note_es": "El día y el año se leen con duda."
+  },
+  {
+   "key": "e3",
+   "source": "F-7e4fa7e85a24",
+   "images": [
+    5
+   ],
+   "speaker": "Pedro del Peso, regidor de Ávila",
+   "speaker_persons": [
+    "P-3fd42e104c0a"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "Pedro del Peso",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1516-11..1519-02-23",
+   "place": "Valladolid",
+   "answers": [
+    "e2"
+   ],
+   "asks_es": "Que le den a Alonso por esclavo.",
+   "asks_en": "That Alonso be given to him as a slave."
+  },
+  {
+   "key": "e4",
+   "source": "F-7e4fa7e85a24",
+   "images": [
+    6
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de revista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1519-02-23",
+   "place": "Valladolid",
+   "answers": [
+    "e3"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "z0",
+   "source": "F-66576fb4d56e",
+   "images": [
+    2
+   ],
+   "speaker": "Cristóbal Maldonado, por su procurador Alonso Gutiérrez",
+   "speaker_persons": [
+    "P-4ecfc5a0dd89"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Cristóbal Maldonado",
+   "to_whom": "el juez de residencia de Toledo",
+   "kind": "petition",
+   "date": "1554-03-24",
+   "place": "Toledo",
+   "asks_es": "Que prendan a Agustín y se lo entreguen.",
+   "asks_en": "That Agustín be arrested and handed to him."
+  },
+  {
+   "key": "z1",
+   "source": "F-66576fb4d56e",
+   "images": [
+    3
+   ],
+   "speaker": "Agustín Zapata",
+   "speaker_persons": [
+    "P-3213554dc7e2"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "Agustín Zapata",
+   "to_whom": "el juez de residencia de Toledo",
+   "kind": "answer",
+   "date": "1554-03-24..1554-06",
+   "place": "Toledo",
+   "answers": [
+    "z0"
+   ],
+   "asks_es": "Que lo den por libre.",
+   "asks_en": "That he be declared free."
+  },
+  {
+   "key": "z2",
+   "source": "F-66576fb4d56e",
+   "images": [
+    3
+   ],
+   "speaker": "Cristóbal Maldonado, por su procurador",
+   "speaker_persons": [
+    "P-4ecfc5a0dd89"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Cristóbal Maldonado",
+   "to_whom": "el juez de residencia de Toledo",
+   "kind": "reply",
+   "date": "1554-03-24..1554-06",
+   "place": "Toledo",
+   "answers": [
+    "z1"
+   ],
+   "asks_es": "Que se haga lo que pidió.",
+   "asks_en": "That his request be granted."
+  },
+  {
+   "key": "z3",
+   "source": "F-66576fb4d56e",
+   "images": [
+    3
+   ],
+   "speaker": "El licenciado Castro, juez de residencia de Toledo",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el juzgado",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1554-06",
+   "place": "Toledo",
+   "answers": [
+    "z0",
+    "z1",
+    "z2"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "z4",
+   "source": "F-66576fb4d56e",
+   "images": [
+    4
+   ],
+   "speaker": "Agustín Zapata",
+   "speaker_persons": [
+    "P-3213554dc7e2"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "Agustín Zapata",
+   "to_whom": "el alcalde de alzadas de Toledo",
+   "kind": "appeal",
+   "date": "1554-06..1555-02",
+   "place": "Toledo",
+   "answers": [
+    "z3"
+   ],
+   "asks_es": "Que lo den por libre.",
+   "asks_en": "That he be declared free."
+  },
+  {
+   "key": "z5",
+   "source": "F-66576fb4d56e",
+   "images": [
+    4
+   ],
+   "speaker": "Los herederos de Luis Zapata",
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "la mujer, los hijos y los herederos de Luis Zapata",
+   "to_whom": "el alcalde de alzadas de Toledo",
+   "kind": "claim",
+   "date": "1554-06..1555-02",
+   "place": "Toledo",
+   "answers": [
+    "z1"
+   ],
+   "asks_es": "Que Agustín les sirva los seis años que debe.",
+   "asks_en": "That Agustín serve them the six years he owes."
+  },
+  {
+   "key": "z6",
+   "source": "F-66576fb4d56e",
+   "images": [
+    4,
+    5
+   ],
+   "speaker": "Agustín Zapata, por su procurador Juan Pérez de Salazar",
+   "speaker_persons": [
+    "P-3213554dc7e2"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Agustín Zapata",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1554-06..1555-02",
+   "place": "Valladolid",
+   "answers": [
+    "z3"
+   ],
+   "asks_es": "Que lo den por libre y le paguen cuatro meses de sueldo.",
+   "asks_en": "That he be declared free and paid four months' wages."
+  },
+  {
+   "key": "z7",
+   "source": "F-66576fb4d56e",
+   "images": [
+    5
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de vista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1555-02",
+   "place": "Valladolid",
+   "answers": [
+    "z4",
+    "z6"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "z8",
+   "source": "F-66576fb4d56e",
+   "images": [
+    5
+   ],
+   "speaker": "Cristóbal Maldonado, por su procurador Juan de Trillanes",
+   "speaker_persons": [
+    "P-4ecfc5a0dd89"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Cristóbal Maldonado",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1555-02..1555-03-19",
+   "place": "Valladolid",
+   "answers": [
+    "z7"
+   ],
+   "asks_es": "Que se revoque; y si no, que Agustín le devuelva los setenta ducados o se los sirva.",
+   "asks_en": "That it be revoked; or else that Agustín repay the seventy ducats or work them off."
+  },
+  {
+   "key": "z9",
+   "source": "F-66576fb4d56e",
+   "images": [
+    5
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de revista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1555-03-19",
+   "place": "Valladolid",
+   "answers": [
+    "z8"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "r0",
+   "source": "F-c771794804f1",
+   "images": [
+    2,
+    3
+   ],
+   "speaker": "Marcelo Moreno, por su curador Alonso Maldonado",
+   "speaker_persons": [
+    "P-e6d43d805176",
+    "P-5841afbf82e6"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Marcelo Moreno",
+   "to_whom": "el doctor Ramírez de Vega, alcalde mayor de Chinchón",
+   "kind": "claim",
+   "date": "1552-09-22",
+   "place": "Chinchón",
+   "asks_es": "Que lo declaren libre, y que le den de comer en la cárcel.",
+   "asks_en": "That he be declared free, and fed in jail.",
+   "note_es": "El año se lee con duda."
+  },
+  {
+   "key": "r1",
+   "source": "F-c771794804f1",
+   "images": [
+    3
+   ],
+   "speaker": "El licenciado Peña, alcalde ordinario de Colmenar de Oreja",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el juzgado",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1559-11-20",
+   "place": "Colmenar de Oreja",
+   "answers": [
+    "r0"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "r2",
+   "source": "F-c771794804f1",
+   "images": [
+    3
+   ],
+   "speaker": "Francisco Maldonado Suárez, alcalde mayor",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el juzgado",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1560-02-19",
+   "place": "Colmenar de Oreja",
+   "answers": [
+    "r1"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "r3",
+   "source": "F-c771794804f1",
+   "images": [
+    3,
+    4
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de vista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1563-04-30",
+   "place": "Valladolid",
+   "answers": [
+    "r1",
+    "r2"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "r4",
+   "source": "F-c771794804f1",
+   "images": [
+    4
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de revista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1565-01-12",
+   "place": "Valladolid",
+   "answers": [
+    "r3"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "g0",
+   "source": "F-9c5066201f07",
+   "images": [
+    2,
+    4,
+    5
+   ],
+   "speaker": "Francisco de Barros y Bracamonte, regidor de Segovia",
+   "speaker_persons": [
+    "P-1bffc25cf7ef"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "Francisco de Barros",
+   "to_whom": "el teniente de corregidor de Segovia",
+   "kind": "petition",
+   "date": "1556-08-25..1556-12-31",
+   "place": "Segovia",
+   "asks_es": "Que le entreguen a Gaspar por esclavo suyo.",
+   "asks_en": "That Gaspar be handed to him as his slave."
+  },
+  {
+   "key": "g1",
+   "source": "F-9c5066201f07",
+   "images": [
+    5
+   ],
+   "speaker": "Juan Sánchez de Ávila, jurado de Granada",
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "Gaspar de Baeza",
+   "to_whom": "el teniente de corregidor de Segovia",
+   "kind": "answer",
+   "date": "1556-08-25..1557-01-05",
+   "place": "Segovia",
+   "answers": [
+    "g0"
+   ],
+   "asks_es": "Que saquen a Gaspar de casa de Barros y lo pongan en libertad.",
+   "asks_en": "That Gaspar be taken from Barros's house and set free."
+  },
+  {
+   "key": "g2",
+   "source": "F-9c5066201f07",
+   "images": [
+    5
+   ],
+   "speaker": "Francisco de Barros, por su procurador",
+   "speaker_persons": [
+    "P-1bffc25cf7ef"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Francisco de Barros",
+   "to_whom": "el teniente de corregidor de Segovia",
+   "kind": "reply",
+   "date": "1556-08-25..1557-01-05",
+   "place": "Segovia",
+   "answers": [
+    "g1"
+   ],
+   "asks_es": "Que se lo devuelvan.",
+   "asks_en": "That Gaspar be returned to him."
+  },
+  {
+   "key": "g3",
+   "source": "F-9c5066201f07",
+   "images": [
+    5,
+    6
+   ],
+   "speaker": "El licenciado Puente, teniente de corregidor de Segovia",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el juzgado",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1557-01-05",
+   "place": "Segovia",
+   "answers": [
+    "g0",
+    "g1",
+    "g2"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "g4",
+   "source": "F-9c5066201f07",
+   "images": [
+    6
+   ],
+   "speaker": "Francisco de Barros, por su procurador",
+   "speaker_persons": [
+    "P-1bffc25cf7ef"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Francisco de Barros",
+   "to_whom": "el alcalde ordinario de Valladolid",
+   "kind": "petition",
+   "date": "1564-03",
+   "place": "Valladolid",
+   "asks_es": "Que prendan a Gaspar y se lo entreguen.",
+   "asks_en": "That Gaspar be arrested and handed to him."
+  },
+  {
+   "key": "g5",
+   "source": "F-9c5066201f07",
+   "images": [
+    8,
+    9
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de vista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1564-04-18",
+   "place": "Valladolid",
+   "answers": [
+    "g3",
+    "g4"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "g6",
+   "source": "F-9c5066201f07",
+   "images": [
+    9
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de revista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1565-10-23",
+   "place": "Valladolid",
+   "answers": [
+    "g5"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "u0",
+   "source": "F-6c490cb33d92",
+   "images": [
+    2,
+    3
+   ],
+   "speaker": "Juan Negro",
+   "speaker_persons": [
+    "P-2dba0f3b4d72"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "Juan Negro",
+   "to_whom": "el alcalde ordinario de Salvatierra",
+   "kind": "petition",
+   "date": "1564-07-28",
+   "place": "Salvatierra",
+   "asks_es": "Que le den su carta de libertad y lo protejan de Lope García.",
+   "asks_en": "That he be given his deed of freedom and protected from Lope García."
+  },
+  {
+   "key": "u1",
+   "source": "F-6c490cb33d92",
+   "images": [
+    3
+   ],
+   "speaker": "Lope García de Zuazo, por Juan García de Zuazo",
+   "speaker_persons": [
+    "P-2d0773d80ad9"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "Lope García de Zuazo",
+   "to_whom": "el alcalde ordinario de Salvatierra",
+   "kind": "answer",
+   "date": "1564-07-28..1564-12-23",
+   "place": "Salvatierra",
+   "answers": [
+    "u0"
+   ],
+   "asks_es": "Que le entreguen a Juan Negro por esclavo.",
+   "asks_en": "That Juan Negro be handed to him as a slave."
+  },
+  {
+   "key": "u2",
+   "source": "F-6c490cb33d92",
+   "images": [
+    4
+   ],
+   "speaker": "Miguel Sáez de Viana, alcalde ordinario de Salvatierra",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el juzgado",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1564-12-23",
+   "place": "Salvatierra",
+   "answers": [
+    "u0",
+    "u1"
+   ],
+   "reasons": "given"
+  },
+  {
+   "key": "u3",
+   "source": "F-6c490cb33d92",
+   "images": [
+    4,
+    5
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de vista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1566-09-07",
+   "place": "Valladolid",
+   "answers": [
+    "u2"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "u4",
+   "source": "F-6c490cb33d92",
+   "images": [
+    5
+   ],
+   "speaker": "Juan Negro, por su procurador Pedro del Val de Madrigal",
+   "speaker_persons": [
+    "P-2dba0f3b4d72"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Juan Negro",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "petition",
+   "date": "1566-09-07..1566-12-20",
+   "place": "Valladolid",
+   "answers": [
+    "u3"
+   ],
+   "asks_es": "Que Lope García le dé el vestido y el dinero que le dejó doña Ana.",
+   "asks_en": "That Lope García give him the clothes and money doña Ana left him."
+  },
+  {
+   "key": "u5",
+   "source": "F-6c490cb33d92",
+   "images": [
+    5,
+    6
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de revista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1566-12-20",
+   "place": "Valladolid",
+   "answers": [
+    "u3",
+    "u4"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "t0",
+   "source": "F-d745c97429a6",
+   "images": [
+    2
+   ],
+   "speaker": "Don Juan de Acuña, por su procurador Gaspar de Valcázar",
+   "speaker_persons": [
+    "P-d444520403dd"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Juan de Acuña",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "petition",
+   "date": "1573-07-31..1573-11-24",
+   "place": "Valladolid",
+   "asks_es": "Que le entreguen a Rodrigo, que es suyo.",
+   "asks_en": "That Rodrigo, who is his, be handed to him."
+  },
+  {
+   "key": "t1",
+   "source": "F-d745c97429a6",
+   "images": [
+    3
+   ],
+   "speaker": "Rodrigo de Taide, por su curador Maximiano de Burgos",
+   "speaker_persons": [
+    "P-5d4f52d14c05"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Rodrigo de Taide",
+   "to_whom": "los alcaldes del crimen de la Chancillería",
+   "kind": "answer",
+   "date": "1573-07-31..1573-11-24",
+   "place": "Valladolid",
+   "answers": [
+    "t0"
+   ],
+   "asks_es": "Que lo den por libre.",
+   "asks_en": "That he be declared free."
+  },
+  {
+   "key": "t2",
+   "source": "F-d745c97429a6",
+   "images": [
+    3
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de vista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1573-11-24",
+   "place": "Valladolid",
+   "answers": [
+    "t0",
+    "t1"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "t3",
+   "source": "F-d745c97429a6",
+   "images": [
+    4
+   ],
+   "speaker": "Rodrigo de Taide, por su curador Maximiano de Burgos",
+   "speaker_persons": [
+    "P-5d4f52d14c05"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Rodrigo de Taide",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1573-11-24..1574-05-18",
+   "place": "Valladolid",
+   "answers": [
+    "t2"
+   ],
+   "asks_es": "Que se revoque la sentencia y lo dejen libre.",
+   "asks_en": "That the ruling be revoked and he be left free."
+  },
+  {
+   "key": "t4",
+   "source": "F-d745c97429a6",
+   "images": [
+    4,
+    5
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de revista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1574-05-18",
+   "place": "Valladolid",
+   "answers": [
+    "t2",
+    "t3"
+   ],
+   "reasons": "given"
+  }
+ ],
+ "arguments": [
+  {
+   "key": "e0a",
+   "text": "e0",
+   "source": "F-7e4fa7e85a24",
+   "image": 2,
+   "words": "teniendo e poseyendo el dicho pedro del peso al dicho alonso el negro por su esclavo se le fuera e avsentara de su poder",
+   "gist_es": "Alonso es su esclavo, y se le fue.",
+   "gist_en": "Alonso is his slave, and left him.",
+   "kind": "status",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "e1a",
+   "text": "e1",
+   "source": "F-7e4fa7e85a24",
+   "image": 3,
+   "words": "el dicho su parte hera cristiano e libre de toda servidunbre e nunca fuera syervo",
+   "gist_es": "Es cristiano, y nunca fue esclavo de nadie.",
+   "gist_en": "He is a Christian, and was never anybody's slave.",
+   "kind": "origin",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "e1b",
+   "text": "e1",
+   "source": "F-7e4fa7e85a24",
+   "image": 3,
+   "words": "ansy se presumya de derecho",
+   "gist_es": "El derecho supone que toda persona es libre.",
+   "gist_en": "The law presumes that a person is free.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "e1c",
+   "text": "e1",
+   "source": "F-7e4fa7e85a24",
+   "image": 3,
+   "words": "fuera de la manera que otros libres servian a sus amos por sus soldadas",
+   "gist_es": "Sirvió en esa casa como sirven los libres, por un sueldo.",
+   "gist_en": "He served in that house as free people do, for wages.",
+   "kind": "status",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "e1d",
+   "text": "e1",
+   "source": "F-7e4fa7e85a24",
+   "image": 3,
+   "words": "por que comunmente negros solian ser esclavos que con aquello e con aver estado en su casa le avia de tener de ay adelante por esclavo",
+   "gist_es": "Pedro del Peso lo quiere por esclavo porque es negro y extranjero, y los negros solían serlo.",
+   "gist_en": "Pedro del Peso wants him as a slave because he is black and a foreigner, and black people usually were slaves.",
+   "group_named": "negros",
+   "kind": "origin",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "e1e",
+   "text": "e1",
+   "source": "F-7e4fa7e85a24",
+   "image": 3,
+   "words": "de su propia voluntad e gana e no apremiado ni conpelido por persona del mundo se llegara a la seña e vandera de cristianos",
+   "gist_es": "Se hizo cristiano por su voluntad, sin que nadie lo cautivara.",
+   "gist_en": "He became a Christian of his own will, and nobody took him captive.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "e1f",
+   "text": "e1",
+   "source": "F-7e4fa7e85a24",
+   "image": 4,
+   "words": "haziendole saber como estaba en ella y en que casa",
+   "gist_es": "No huía: escribió a la mujer de Pedro del Peso para decirle dónde estaba.",
+   "gist_en": "He was not fleeing: he wrote to Pedro del Peso's wife to say where he was.",
+   "kind": "character",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "e2a",
+   "text": "e2",
+   "source": "F-7e4fa7e85a24",
+   "image": 4,
+   "words": "declaramos al dicho alonso el negro por persona libre e no subjeta a servidunbre alguna",
+   "gist_es": "Alonso es libre.",
+   "gist_en": "Alonso is free.",
+   "group_named": "negro",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "e3a",
+   "text": "e3",
+   "source": "F-7e4fa7e85a24",
+   "image": 5,
+   "words": "por tal esclavo fuera tenido e avido de todos aquellos que le conosçieran",
+   "gist_es": "Todos los que lo conocían lo tenían por esclavo, en Bugía y en Castilla.",
+   "gist_en": "Everybody who knew him took him for a slave, in Bugía and in Castile.",
+   "kind": "status",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "e3b",
+   "text": "e3",
+   "source": "F-7e4fa7e85a24",
+   "image": 5,
+   "words": "aquello solo bastava para tener probada el dicho su parte su yntençion",
+   "gist_es": "Basta con probar que lo tenían por esclavo.",
+   "gist_en": "It is enough to prove that he was held as a slave.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "e3c",
+   "text": "e3",
+   "source": "F-7e4fa7e85a24",
+   "image": 5,
+   "words": "conprara al dicho alonso el negro en la dicha çibdad de tripol por esclavo por treynta doblas",
+   "gist_es": "El capitán Diego de Vera lo compró en Trípoli por treinta doblas.",
+   "gist_en": "Captain Diego de Vera bought him in Tripoli for thirty doblas.",
+   "group_named": "negro",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "e4a",
+   "text": "e4",
+   "source": "F-7e4fa7e85a24",
+   "image": 6,
+   "words": "la debemos confirmar e confirmamos en grado de rebista",
+   "gist_es": "Se confirma que es libre.",
+   "gist_en": "It is upheld that he is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "z0a",
+   "text": "z0",
+   "source": "F-66576fb4d56e",
+   "image": 2,
+   "words": "el dicho su parte de un arryero en la dicha villa de velalcaçar y aviendole poseydo mas de quatro meses",
+   "gist_es": "Lo compró a un arriero y lo tuvo más de cuatro meses.",
+   "gist_en": "He bought him from a muleteer and held him for over four months.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "z1a",
+   "text": "z1",
+   "source": "F-66576fb4d56e",
+   "image": 3,
+   "words": "hera horro y libre por que doña maria[?] de herrera cuyo avia sido le avia libertado",
+   "gist_es": "Su dueña lo dejó libre en su testamento, y él cumplió los seis años de servicio.",
+   "gist_en": "His owner freed him in her will, and he served the six years.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "z1b",
+   "text": "z1",
+   "source": "F-66576fb4d56e",
+   "image": 3,
+   "words": "como el hera de moreno de color y el [verlo?] que le servia estando en la soldada pudieran creer quel fuese su esclavo",
+   "gist_es": "Servía por un sueldo, y al verlo moreno creyeron que era esclavo.",
+   "gist_en": "He served for wages, and seeing him dark they took him for a slave.",
+   "group_named": "moreno de color",
+   "kind": "origin",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "z1c",
+   "text": "z1",
+   "source": "F-66576fb4d56e",
+   "image": 3,
+   "words": "avia de mostrar titulo de quien se le pudiera dar",
+   "gist_es": "Quien lo quiera por esclavo debe enseñar el título de compra.",
+   "gist_en": "Whoever wants him as a slave must show the title of purchase.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "z2a",
+   "text": "z2",
+   "source": "F-66576fb4d56e",
+   "image": 3,
+   "words": "qualquier honbre libre que se consentia vender por partiçipar del presçio no podia reclamar libertad",
+   "gist_es": "Aunque fuera libre, se dejó vender para cobrar parte del precio, y así perdió la libertad.",
+   "gist_en": "Even if he was free, he let himself be sold to share the price, and so lost his freedom.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "z3a",
+   "text": "z3",
+   "source": "F-66576fb4d56e",
+   "image": 3,
+   "words": "agustin çapata sea entregado al dicho cristoval maldonado para que le tenga y se sirva del",
+   "gist_es": "Que se lo entreguen, y que pida después su libertad si quiere.",
+   "gist_en": "He is to be handed over, and may claim his freedom afterwards.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "z4a",
+   "text": "z4",
+   "source": "F-66576fb4d56e",
+   "image": 4,
+   "words": "devia ante todas cosas mostrar carta de conpra en publica forma",
+   "gist_es": "Para llevárselo hay que enseñar una carta de compra, y no la tiene.",
+   "gist_en": "To take him one must show a deed of sale, and he has none.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "z4b",
+   "text": "z4",
+   "source": "F-66576fb4d56e",
+   "image": 4,
+   "words": "siendo como hera ynposible de poder pedir mas alcançar justiçia",
+   "gist_es": "Si lo llevan a casa del marqués de Gibraleón, ya no podrá pedir justicia.",
+   "gist_en": "If he is taken to the house of the marquis of Gibraleón, he can no longer seek justice.",
+   "kind": "harm",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "z5a",
+   "text": "z5",
+   "source": "F-66576fb4d56e",
+   "image": 4,
+   "words": "dende a dos o tres meses que enpeçara a servir se avsentara y avia andado fugitivo y huydo",
+   "gist_es": "No sirvió los seis años: se fue a los dos o tres meses.",
+   "gist_en": "He did not serve the six years: he left after two or three months.",
+   "kind": "character",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "z5b",
+   "text": "z5",
+   "source": "F-66576fb4d56e",
+   "image": 4,
+   "words": "en aquella condiçion fuera averlos de servir",
+   "gist_es": "Sin esos seis años no hay libertad.",
+   "gist_en": "Without those six years there is no freedom.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "z6a",
+   "text": "z6",
+   "source": "F-66576fb4d56e",
+   "image": 4,
+   "words": "ny el[?] dicho su parte fuera sabidor della ny partiçipara del presçio",
+   "gist_es": "Ni supo de la venta ni cobró nada.",
+   "gist_en": "He neither knew of the sale nor got any of the money.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "z6b",
+   "text": "z6",
+   "source": "F-66576fb4d56e",
+   "image": 4,
+   "words": "avia sydo como onbre libre",
+   "gist_es": "Los cuatro meses que sirvió, sirvió como hombre libre, y se los deben pagar.",
+   "gist_en": "The four months he served, he served as a free man, and they must be paid.",
+   "kind": "status",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "z7a",
+   "text": "z7",
+   "source": "F-66576fb4d56e",
+   "image": 5,
+   "words": "declaramos el dicho agustin çapata no ser siervo sino persona libre",
+   "gist_es": "Agustín es libre.",
+   "gist_en": "Agustín is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "z8a",
+   "text": "z8",
+   "source": "F-66576fb4d56e",
+   "image": 5,
+   "words": "le perdiera por el consentimiento que diera a la benta",
+   "gist_es": "Si tenía algún derecho, lo perdió al consentir su venta.",
+   "gist_en": "If he had any right, he lost it by consenting to his own sale.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "z8b",
+   "text": "z8",
+   "source": "F-66576fb4d56e",
+   "image": 5,
+   "words": "los setenta ducados que por su engaño y fingimiento le hiziera pagar",
+   "gist_es": "Si es libre, que devuelva los setenta ducados que le sacó con engaño.",
+   "gist_en": "If he is free, let him repay the seventy ducats he got by deceit.",
+   "kind": "character",
+   "side": "against",
+   "act": "states",
+   "even_if": true,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "z9a",
+   "text": "z9",
+   "source": "F-66576fb4d56e",
+   "image": 5,
+   "words": "la devemos confirmar e confirmamosla en grado de revista",
+   "gist_es": "Se confirma que es libre.",
+   "gist_en": "It is upheld that he is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "r0a",
+   "text": "r0",
+   "source": "F-c771794804f1",
+   "image": 2,
+   "words": "despues de los dias del dicho jorge de morales conprador el dicho marcel quedase libre e no fuese mas esclavo",
+   "gist_es": "Lo vendieron con la condición de que fuera libre al morir el comprador, que ya murió.",
+   "gist_en": "He was sold on condition that he be free when the buyer died, and the buyer is dead.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "r0b",
+   "text": "r0",
+   "source": "F-c771794804f1",
+   "image": 2,
+   "words": "avia bendido los dichos dos esclavos en muy bajo preçio que avian sido hasta veinte ducados",
+   "gist_es": "Los vendieron muy baratos, a él y a su madre, por esa condición.",
+   "gist_en": "He and his mother were sold very cheaply because of that condition.",
+   "kind": "worth",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "r0c",
+   "text": "r0",
+   "source": "F-c771794804f1",
+   "image": 3,
+   "words": "siendo libre no quedase por esclavo",
+   "gist_es": "Sin comida en la cárcel no podrá seguir el pleito, y quedará esclavo siendo libre.",
+   "gist_en": "Without food in jail he cannot pursue the case, and will remain a slave though free.",
+   "kind": "harm",
+   "side": "for",
+   "act": "asks",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "r1a",
+   "text": "r1",
+   "source": "F-c771794804f1",
+   "image": 3,
+   "words": "declaro al dicho marcelo por onbre libre e no sujeto a servidunbre despues aca que murio jorge de morales",
+   "gist_es": "Marcelo es libre desde que murió Jorge de Morales.",
+   "gist_en": "Marcelo has been free since Jorge de Morales died.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "r2a",
+   "text": "r2",
+   "source": "F-c771794804f1",
+   "image": 3,
+   "words": "fue y es justa y conforme a derecho",
+   "gist_es": "La sentencia es justa: Marcelo es libre.",
+   "gist_en": "The ruling is just: Marcelo is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "r3a",
+   "text": "r3",
+   "source": "F-c771794804f1",
+   "image": 4,
+   "words": "declaramos el dicho marcelo moreno ser [agujero] esclavo de la dicha juana de morales",
+   "gist_es": "Marcelo es esclavo de Juana de Morales.",
+   "gist_en": "Marcelo is Juana de Morales's slave.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "r4a",
+   "text": "r4",
+   "source": "F-c771794804f1",
+   "image": 4,
+   "words": "la devemos confirmar y confirmamos con que en quanto por ella declaramos el dicho marcelo moreno por esclavo",
+   "gist_es": "Se confirma que es esclavo, con una condición sobre su venta que no se lee bien.",
+   "gist_en": "It is upheld that he is a slave, with a condition on his sale that cannot be read for certain.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "g0a",
+   "text": "g0",
+   "source": "F-9c5066201f07",
+   "image": 4,
+   "words": "le mandava por el dicho su testamento un esclavo que el tenia que se dezia gaspar de baeça",
+   "gist_es": "Antonio de Riofrío le dejó a Gaspar en su testamento, como esclavo.",
+   "gist_en": "Antonio de Riofrío left him Gaspar in his will, as a slave.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "g1a",
+   "text": "g1",
+   "source": "F-9c5066201f07",
+   "image": 5,
+   "words": "otorgado a francisco de barros vezino de la çiudad de segovia para que diese carta de horro al dicho gaspar de baeça que ante esto era suyo",
+   "gist_es": "Él, que era su dueño, dio el poder para que lo hicieran libre, y no para que se lo quedaran.",
+   "gist_en": "He, who was his owner, gave the power so that he would be freed, not kept.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "g1b",
+   "text": "g1",
+   "source": "F-9c5066201f07",
+   "image": 5,
+   "words": "lo tenia puesto en hierros[?] e aprisionado como a esclavo",
+   "gist_es": "Barros lo tiene con hierros, como a un esclavo, cuando debía darle la libertad.",
+   "gist_en": "Barros keeps him in irons like a slave, when he should have freed him.",
+   "kind": "harm",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "g2a",
+   "text": "g2",
+   "source": "F-9c5066201f07",
+   "image": 5,
+   "words": "hera poseedor [...] avia de ser anparado en su posesion",
+   "gist_es": "Lo tenía por orden de un juez, y no se lo pueden quitar sin un juicio.",
+   "gist_en": "He held him by a judge's order, and he cannot be taken away without a trial.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "g3a",
+   "text": "g3",
+   "source": "F-9c5066201f07",
+   "image": 6,
+   "words": "gaspar de baeça se buelva al dicho francisco de barros para que le tenga e posea",
+   "gist_es": "Que Gaspar vuelva con Barros, y que pida desde allí su libertad.",
+   "gist_en": "Gaspar is to go back to Barros, and claim his freedom from there.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "g4a",
+   "text": "g4",
+   "source": "F-9c5066201f07",
+   "image": 6,
+   "words": "se le avia ydo e avsentado de su casa y serviçio sin su liçençia ni saverlo",
+   "gist_es": "Gaspar es su esclavo, y se fue sin permiso.",
+   "gist_en": "Gaspar is his slave, and left without leave.",
+   "kind": "character",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "g5a",
+   "text": "g5",
+   "source": "F-9c5066201f07",
+   "image": 8,
+   "words": "declaramos y pronunçiamos al dicho gaspar de baeça por libre y horro",
+   "gist_es": "Gaspar es libre, y Barros debe darle la carta de libertad.",
+   "gist_en": "Gaspar is free, and Barros must give him the deed of freedom.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "g5b",
+   "text": "g5",
+   "source": "F-9c5066201f07",
+   "image": 8,
+   "words": "ansolbemos y damos por libre al dicho gaspar de baeça del pedimiento contra el fecho",
+   "gist_es": "Gaspar no tiene que pagar su rescate.",
+   "gist_en": "Gaspar need not pay his ransom.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "g6a",
+   "text": "g6",
+   "source": "F-9c5066201f07",
+   "image": 9,
+   "words": "la devemos confirmar e confirmamos",
+   "gist_es": "Se confirma que es libre.",
+   "gist_en": "It is upheld that he is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "g6b",
+   "text": "g6",
+   "source": "F-9c5066201f07",
+   "image": 9,
+   "words": "como çesionario de antonio de rio frio los treynta y dos mill y çiento y veynte y çinco maravedis",
+   "gist_es": "Pero debe devolver lo que se pagó por él.",
+   "gist_en": "But he must repay what was paid for him.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "g6c",
+   "text": "g6",
+   "source": "F-9c5066201f07",
+   "image": 9,
+   "words": "çinco años en lo quel dicho francisco de barros le mandare no como esclavo sino como honbre libre",
+   "gist_es": "Si no paga, que sirva cinco años a Barros, como hombre libre y sin sueldo.",
+   "gist_en": "If he does not pay, he must serve Barros five years, as a free man and without wages.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "u0a",
+   "text": "u0",
+   "source": "F-6c490cb33d92",
+   "image": 3,
+   "words": "su testamento y vltima boluntad le abia ahorrado",
+   "gist_es": "Doña Ana lo dejó libre en su testamento.",
+   "gist_en": "Doña Ana freed him in her will.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "u0b",
+   "text": "u0",
+   "source": "F-6c490cb33d92",
+   "image": 3,
+   "words": "le hubiera mal tratado e pensado y querido matar sin culpa alguna",
+   "gist_es": "Lope García lo maltrató y quiso matarlo, sin que él hiciera nada.",
+   "gist_en": "Lope García ill-treated him and meant to kill him, though he had done nothing.",
+   "kind": "harm",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "u1a",
+   "text": "u1",
+   "source": "F-6c490cb33d92",
+   "image": 3,
+   "words": "no se sufria que un esclabo dixese que hera libre solo con esto quitase a su señor el dominio",
+   "gist_es": "Un esclavo no queda libre solo con decir que lo es.",
+   "gist_en": "A slave does not become free just by saying so.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "u1b",
+   "text": "u1",
+   "source": "F-6c490cb33d92",
+   "image": 3,
+   "words": "claro hera quel esclavo querria ser libre y el labrador y dalgo y el y dalgo caballero",
+   "gist_es": "Todos quieren ser más de lo que son: el esclavo, libre; el labrador, hidalgo; el hidalgo, caballero.",
+   "gist_en": "Everybody wants to be more than they are: the slave free, the farmer a gentleman, the gentleman a knight.",
+   "kind": "comparison",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "u1c",
+   "text": "u1",
+   "source": "F-6c490cb33d92",
+   "image": 3,
+   "words": "sinples e cavtelosas palabras",
+   "gist_es": "Lo que dice Juan Negro son palabras simples y engañosas.",
+   "gist_en": "What Juan Negro says is simple and deceitful talk.",
+   "kind": "character",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "u1d",
+   "text": "u1",
+   "source": "F-6c490cb33d92",
+   "image": 3,
+   "words": "al dicho alcalde le constaba claramente aberle tenido por esclabo muchos años y tienpos",
+   "gist_es": "Todos saben que lo ha tenido por esclavo muchos años.",
+   "gist_en": "Everybody knows that he has held him as a slave for many years.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "u2a",
+   "text": "u2",
+   "source": "F-6c490cb33d92",
+   "image": 4,
+   "words": "juan negro probo bien y cunplidamente su pedimiento",
+   "gist_es": "Juan Negro probó lo que decía, y Lope García no.",
+   "gist_en": "Juan Negro proved what he said, and Lope García did not.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "u2b",
+   "text": "u2",
+   "source": "F-6c490cb33d92",
+   "image": 4,
+   "words": "por que sea notorio a todos como el dicho juan negro es libre e no cativo e no sea perturbado en ninguna parte donde fuere",
+   "gist_es": "Es libre, y esta sentencia le vale como carta de libertad allí donde vaya.",
+   "gist_en": "He is free, and this ruling serves as his deed of freedom wherever he goes.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "u3a",
+   "text": "u3",
+   "source": "F-6c490cb33d92",
+   "image": 4,
+   "words": "juzgo e pronunçio bien",
+   "gist_es": "El alcalde juzgó bien: es libre.",
+   "gist_en": "The judge ruled well: he is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "u4a",
+   "text": "u4",
+   "source": "F-6c490cb33d92",
+   "image": 5,
+   "words": "un bestido como constava por los mismos testigos ynstrumentales",
+   "gist_es": "Doña Ana le dejó además un vestido y dinero, y no se los han dado.",
+   "gist_en": "Doña Ana also left him clothes and money, and he has not been given them.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "u5a",
+   "text": "u5",
+   "source": "F-6c490cb33d92",
+   "image": 5,
+   "words": "la debemos confirmar e confirmamos",
+   "gist_es": "Se confirma que es libre.",
+   "gist_en": "It is upheld that he is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "u5b",
+   "text": "u5",
+   "source": "F-6c490cb33d92",
+   "image": 5,
+   "words": "de al dicho juan negro un bestido que la suso dicha le mando",
+   "gist_es": "Que le den el vestido, o su precio.",
+   "gist_en": "He is to be given the clothes, or their price.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t0a",
+   "text": "t0",
+   "source": "F-d745c97429a6",
+   "image": 2,
+   "words": "çierta ynformaçion que tenia dada como el dicho rrodrigo de taide hera suyo",
+   "gist_es": "Rodrigo es suyo, según sus testigos.",
+   "gist_en": "Rodrigo is his, according to his witnesses.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t1a",
+   "text": "t1",
+   "source": "F-d745c97429a6",
+   "image": 3,
+   "words": "hera honbre libre hijos[sic] de padres libres",
+   "gist_es": "Es libre, hijo de padres libres.",
+   "gist_en": "He is free, the son of free parents.",
+   "kind": "origin",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t1b",
+   "text": "t1",
+   "source": "F-d745c97429a6",
+   "image": 3,
+   "words": "de derecho se presumia cada uno ser libre no se provando lo contrario",
+   "gist_es": "A cada uno se lo presume libre, si no se prueba lo contrario.",
+   "gist_en": "Everybody is presumed free unless the contrary is proved.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t1c",
+   "text": "t1",
+   "source": "F-d745c97429a6",
+   "image": 3,
+   "words": "hijo legitimo de luis rramirez defuncto honbre blanco y de barbora de taide su muger",
+   "gist_es": "Su padre era un hombre blanco, y sus padres eran libres.",
+   "gist_en": "His father was a white man, and his parents were free.",
+   "group_named": "honbre blanco",
+   "kind": "origin",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t1d",
+   "text": "t1",
+   "source": "F-d745c97429a6",
+   "image": 3,
+   "words": "ser el dicho don juan de acuña persona poderossa e su parte muchacho y estrangero que no savia hablar el habla castellana",
+   "gist_es": "Don Juan, que era poderoso, le puso una argolla; y él era un muchacho extranjero que no sabía quejarse en castellano.",
+   "gist_en": "Don Juan, a powerful man, put a collar on him; and he was a foreign boy who could not complain in Castilian.",
+   "kind": "harm",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t1e",
+   "text": "t1",
+   "source": "F-d745c97429a6",
+   "image": 3,
+   "words": "solo dezian que le avian visto estar çierto tienpo a su parte en ofiçio e serviçio del dicho don juan",
+   "gist_es": "Los testigos solo lo vieron servir, y servir no es ser esclavo.",
+   "gist_en": "The witnesses only saw him serve, and serving is not being a slave.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t2a",
+   "text": "t2",
+   "source": "F-d745c97429a6",
+   "image": 3,
+   "words": "anparamos en la posesion que el dicho don juan de acuña a tenido del dicho rrodrigo de taide esclavo",
+   "gist_es": "Rodrigo se queda con don Juan, y puede pedir después su libertad.",
+   "gist_en": "Rodrigo stays with don Juan, and may claim his freedom afterwards.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t3a",
+   "text": "t3",
+   "source": "F-d745c97429a6",
+   "image": 4,
+   "words": "nesçesariamente avia de presentar carta o albala de conpra",
+   "gist_es": "Para tenerlo por esclavo hay que enseñar una carta de compra, y don Juan no la tiene.",
+   "gist_en": "To hold him as a slave a deed of purchase must be shown, and don Juan has none.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t3b",
+   "text": "t3",
+   "source": "F-d745c97429a6",
+   "image": 4,
+   "words": "dezian que le avia tomado la parte contraria por descaminado e le aplico para si",
+   "gist_es": "Lo tomó en Fuenterrabía por descaminado, y eso no es un título.",
+   "gist_en": "He took him at Fuenterrabía as a stray, and that is no title.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t3c",
+   "text": "t3",
+   "source": "F-d745c97429a6",
+   "image": 4,
+   "words": "avia de estar su parte en posesion de libre",
+   "gist_es": "Mientras dure el pleito debe estar en libertad.",
+   "gist_en": "While the case lasts he must be at liberty.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t4a",
+   "text": "t4",
+   "source": "F-d745c97429a6",
+   "image": 4,
+   "words": "declaramos al dicho rrodrigo de taide por hombre libre",
+   "gist_es": "Rodrigo es libre.",
+   "gist_en": "Rodrigo is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  }
+ ],
+ "links": [
+  {
+   "from": "e1a",
+   "to": "e0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "e1b",
+   "to": "e0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "e1c",
+   "to": "e0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "e1d",
+   "to": "e0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "e1e",
+   "to": "e0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "e1f",
+   "to": "e0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "e2a",
+   "to": "e0a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "e2a",
+   "to": "e1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "e3a",
+   "to": "e1c",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "e3b",
+   "to": "e1b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "e3c",
+   "to": "e1e",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "e4a",
+   "to": "e3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "e4a",
+   "to": "e3b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "e4a",
+   "to": "e3c",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z1a",
+   "to": "z0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z1b",
+   "to": "z0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z1c",
+   "to": "z0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z2a",
+   "to": "z1a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z3a",
+   "to": "z0a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z3a",
+   "to": "z1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z4a",
+   "to": "z3a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z4b",
+   "to": "z3a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z5a",
+   "to": "z1a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z5b",
+   "to": "z1a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z6a",
+   "to": "z2a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z6b",
+   "to": "z0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z7a",
+   "to": "z3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z7a",
+   "to": "z6a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z8a",
+   "to": "z6a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z8a",
+   "to": "z7a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z8b",
+   "to": "z7a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z9a",
+   "to": "z8a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "z9a",
+   "to": "z8b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "r1a",
+   "to": "r0a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "r2a",
+   "to": "r1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "r3a",
+   "to": "r0a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "r3a",
+   "to": "r1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "r3a",
+   "to": "r2a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "r4a",
+   "to": "r3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "g1a",
+   "to": "g0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "g1b",
+   "to": "g0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "g2a",
+   "to": "g1a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "g3a",
+   "to": "g1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "g3a",
+   "to": "g2a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "g5a",
+   "to": "g0a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "g5a",
+   "to": "g3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "g5a",
+   "to": "g4a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "g6a",
+   "to": "g5a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "g6b",
+   "to": "g5b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "u1a",
+   "to": "u0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "u1b",
+   "to": "u0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "u1c",
+   "to": "u0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "u1c",
+   "to": "u0b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "u1d",
+   "to": "u0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "u2a",
+   "to": "u1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "u2a",
+   "to": "u1c",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "u2b",
+   "to": "u0a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "u2b",
+   "to": "u1d",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "u3a",
+   "to": "u2b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "u5a",
+   "to": "u3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "u5b",
+   "to": "u4a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t1a",
+   "to": "t0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t1b",
+   "to": "t0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t1c",
+   "to": "t0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t1d",
+   "to": "t0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t1e",
+   "to": "t0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t2a",
+   "to": "t1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t2a",
+   "to": "t1b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t3a",
+   "to": "t2a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t3b",
+   "to": "t2a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t3c",
+   "to": "t2a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t4a",
+   "to": "t2a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t4a",
+   "to": "t3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t4a",
+   "to": "t3b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  }
+ ],
+ "readings": []
+}
