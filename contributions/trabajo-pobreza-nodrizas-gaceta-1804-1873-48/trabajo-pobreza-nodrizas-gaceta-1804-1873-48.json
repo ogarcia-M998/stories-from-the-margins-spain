@@ -1,0 +1,3290 @@
+{
+ "schema": 3,
+ "batch": "trabajo-pobreza-nodrizas-gaceta-1804-1873-48",
+ "study": "work_and_lawsuits",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "trabajo-pobreza-nodrizas-gaceta-1804-1873-48/report.md"
+ ],
+ "sources": {
+  "tor04": {
+   "shelfmark": "Gaceta de Madrid, 1804/003",
+   "type": "gazette",
+   "date": "1804-01-10",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1804/003/A00026-00026.pdf",
+   "method": "image"
+  },
+  "n062": {
+   "shelfmark": "Gaceta de Madrid, 1808/062",
+   "type": "gazette",
+   "date": "1808-06-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1808/062/A00609-00610.pdf",
+   "method": "image"
+  },
+  "n066": {
+   "shelfmark": "Gaceta de Madrid, 1808/066",
+   "type": "gazette",
+   "date": "1808-06-24",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1808/066/A00646-00646.pdf",
+   "method": "image"
+  },
+  "n067": {
+   "shelfmark": "Gaceta de Madrid, 1808/067",
+   "type": "gazette",
+   "date": "1808-06-25",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1808/067/A00654-00654.pdf",
+   "method": "image"
+  },
+  "n074": {
+   "shelfmark": "Gaceta de Madrid, 1808/074",
+   "type": "gazette",
+   "date": "1808-07-02",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1808/074/A00710-00710.pdf",
+   "method": "image"
+  },
+  "n079": {
+   "shelfmark": "Gaceta de Madrid, 1808/079",
+   "type": "gazette",
+   "date": "1808-07-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1808/079/A00749-00750.pdf",
+   "method": "image"
+  },
+  "n083": {
+   "shelfmark": "Gaceta de Madrid, 1808/083",
+   "type": "gazette",
+   "date": "1808-07-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1808/083/A00782-00782.pdf",
+   "method": "image"
+  },
+  "n091": {
+   "shelfmark": "Gaceta de Madrid, 1808/091",
+   "type": "gazette",
+   "date": "1808-07-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1808/091/A00846-00846.pdf",
+   "method": "image"
+  },
+  "n093": {
+   "shelfmark": "Gaceta de Madrid, 1808/093",
+   "type": "gazette",
+   "date": "1808-07-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1808/093/A00861-00862.pdf",
+   "method": "image"
+  },
+  "n094": {
+   "shelfmark": "Gaceta de Madrid, 1808/094",
+   "type": "gazette",
+   "date": "1808-07-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1808/094/A00870-00870.pdf",
+   "method": "image"
+  },
+  "n096": {
+   "shelfmark": "Gaceta de Madrid, 1808/096",
+   "type": "gazette",
+   "date": "1808-07-24",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1808/096/A00885-00886.pdf",
+   "method": "image"
+  },
+  "n098": {
+   "shelfmark": "Gaceta de Madrid, 1808/098",
+   "type": "gazette",
+   "date": "1808-07-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1808/098/A00902-00902.pdf",
+   "method": "image"
+  },
+  "n100": {
+   "shelfmark": "Gaceta de Madrid, 1808/100",
+   "type": "gazette",
+   "date": "1808-07-28",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1808/100/A00917-00918.pdf",
+   "method": "image"
+  },
+  "n108": {
+   "shelfmark": "Gaceta de Madrid, 1808/108",
+   "type": "gazette",
+   "date": "1808-08-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1808/108/A00971-00974.pdf",
+   "method": "image"
+  },
+  "cie34": {
+   "shelfmark": "Gaceta de Madrid, 1834/195",
+   "type": "gazette",
+   "date": "1834-08-29",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1834/195/A00827-00827.pdf",
+   "method": "image"
+  },
+  "ama51": {
+   "shelfmark": "Gaceta de Madrid, 1851/6334",
+   "type": "gazette",
+   "date": "1851-11-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1851/6334/A00004-00004.pdf",
+   "method": "image"
+  },
+  "lav53": {
+   "shelfmark": "Gaceta de Madrid, 1853/050",
+   "type": "gazette",
+   "date": "1853-02-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1853/050/A00004-00004.pdf",
+   "method": "image"
+  },
+  "gal57": {
+   "shelfmark": "Gaceta de Madrid, 1857/1790",
+   "type": "gazette",
+   "date": "1857-11-29",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1857/1790/A00003-00003.pdf",
+   "method": "image"
+  },
+  "viz58": {
+   "shelfmark": "Gaceta de Madrid, 1858/179",
+   "type": "gazette",
+   "date": "1858-06-28",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1858/179/A00002-00002.pdf",
+   "method": "image"
+  },
+  "lav65": {
+   "shelfmark": "Gaceta de Madrid, 1865/003",
+   "type": "gazette",
+   "date": "1865-01-03",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1865/003/A00004-00004.pdf",
+   "method": "image"
+  },
+  "nin73": {
+   "shelfmark": "Gaceta de Madrid, 1873/209",
+   "type": "gazette",
+   "date": "1873-07-28",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/209/A01193-01193.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "bla": {
+   "name": "Francisca Blanco",
+   "level": "main",
+   "summary_es": "Mujer casada de 25 años. En junio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female",
+   "spellings": [
+    "Francisca Blanco"
+   ]
+  },
+  "cab": {
+   "name": "María Caballero",
+   "level": "main",
+   "summary_es": "Viuda de 28 años. En junio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female"
+  },
+  "san": {
+   "name": "María Sánchez",
+   "level": "main",
+   "summary_es": "Viuda de 28 años. En junio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female",
+   "spellings": [
+    "María Sanchez"
+   ]
+  },
+  "gar": {
+   "name": "Vicenta García",
+   "level": "main",
+   "summary_es": "Viuda de 20 años. En junio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female"
+  },
+  "u30": {
+   "descriptor": "Ama de cría de 30 años, Madrid, 1808",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Mujer de 30 años. En junio de 1808 se ofreció en la Gaceta como ama de cría en Madrid."
+  },
+  "gui": {
+   "name": "María de los Ángeles Guillén",
+   "level": "main",
+   "summary_es": "Mujer casada de 19 años. En junio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female",
+   "spellings": [
+    "María de los Angeles Guillen"
+   ]
+  },
+  "alv": {
+   "name": "Antonia Alvendea",
+   "level": "main",
+   "summary_es": "Mujer casada de 29 años. En junio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female"
+  },
+  "u29": {
+   "descriptor": "Ama de cría de 29 años, Madrid, 1808",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Mujer de 29 años. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid."
+  },
+  "rox": {
+   "name": "María Rojo",
+   "level": "main",
+   "summary_es": "Viuda. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female",
+   "spellings": [
+    "María Roxo"
+   ]
+  },
+  "mon": {
+   "name": "Ana Montejo",
+   "level": "main",
+   "summary_es": "Viuda de 30 años. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female"
+  },
+  "cbe": {
+   "name": "Ana Cabello",
+   "level": "main",
+   "summary_es": "Viuda de 24 años. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female"
+  },
+  "mau": {
+   "name": "Rosa Maurel",
+   "level": "main",
+   "summary_es": "Viuda. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female"
+  },
+  "alz": {
+   "name": "Teresa Álvarez",
+   "level": "main",
+   "summary_es": "Mujer casada. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female",
+   "spellings": [
+    "Teresa Alvarez"
+   ]
+  },
+  "vil": {
+   "name": "Isidora Villar",
+   "level": "main",
+   "summary_es": "Mujer casada de 19 años. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female"
+  },
+  "fer": {
+   "name": "Juliana Fernández",
+   "level": "main",
+   "summary_es": "Mujer casada de 22 años. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female",
+   "spellings": [
+    "Juliana Fernandez"
+   ]
+  },
+  "sa2": {
+   "name": "María Sánchez",
+   "level": "main",
+   "summary_es": "Viuda de 26 años. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female",
+   "spellings": [
+    "María Sanchez"
+   ]
+  },
+  "car": {
+   "name": "María del Carmen",
+   "level": "main",
+   "summary_es": "Mujer casada de 23 años. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female",
+   "spellings": [
+    "María del Cármen"
+   ]
+  },
+  "rei": {
+   "name": "María del Rey",
+   "level": "main",
+   "summary_es": "Mujer de 21 años. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female",
+   "spellings": [
+    "María del Rei"
+   ]
+  },
+  "ant": {
+   "name": "Petronila Antoria",
+   "level": "main",
+   "summary_es": "Viuda de 32 años. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female",
+   "aliases": [
+    "Petronila Autoria"
+   ]
+  },
+  "u36": {
+   "descriptor": "Ama de cría de unos 36 años, Madrid, 1808",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Mujer de unos 36 años. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid."
+  },
+  "lal": {
+   "name": "Lucía Alversal",
+   "level": "main",
+   "summary_es": "Viuda de 24 años. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female"
+  },
+  "u26": {
+   "descriptor": "Joven de 26 años que se ofrece como ama de cría, Madrid, 1808",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Mujer de 26 años. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid."
+  },
+  "alo": {
+   "name": "María Alonso",
+   "level": "main",
+   "summary_es": "Viuda de 30 años. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female"
+  },
+  "roc": {
+   "name": "María Roco",
+   "level": "main",
+   "summary_es": "Mujer casada de 19 años. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female"
+  },
+  "val": {
+   "name": "Dominga Valle",
+   "level": "main",
+   "summary_es": "Viuda de 28 años. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female"
+  },
+  "u22": {
+   "descriptor": "Viuda joven que se ofrece como ama de cría, Madrid, 1808",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Viuda de 22 años. En julio de 1808 se ofreció en la Gaceta como ama de cría en Madrid."
+  },
+  "u15": {
+   "descriptor": "Madre primeriza que se ofrece como ama de cría, Madrid, 1808",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Mujer. En agosto de 1808 se ofreció en la Gaceta como ama de cría en Madrid."
+  },
+  "zap": {
+   "name": "Rita Zapatero",
+   "level": "main",
+   "summary_es": "Viuda. En agosto de 1808 se ofreció en la Gaceta como ama de cría en Madrid.",
+   "sex": "female"
+  },
+  "nin": {
+   "descriptor": "Hija de un año de Ana Cabello, Madrid, 1808",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Niña de un año. Su madre era viuda y se ofreció como ama de cría en Madrid en 1808."
+  },
+  "mie": {
+   "name": "Ignacia de Miel",
+   "level": "main",
+   "summary_es": "Mujer de Horzales. A los 24 años la llevaron a Madrid en 1851 para elegir ama de cría del hijo de la reina.",
+   "sex": "female"
+  },
+  "cay": {
+   "name": "Brígida Cayo Miranda",
+   "level": "main",
+   "summary_es": "Mujer de Bárcena de Pie de Concha. A los 24 años la llevaron a Madrid en 1851 para elegir ama de cría del hijo de la reina.",
+   "sex": "female"
+  },
+  "tol": {
+   "name": "Tomasa Antonia López",
+   "level": "main",
+   "summary_es": "Mujer de San Pedro del Romeral. A los 23 años y medio la llevaron a Madrid en 1851 para elegir ama de cría del hijo de la reina.",
+   "sex": "female",
+   "spellings": [
+    "Tomasa Antonia Lopez"
+   ]
+  }
+ },
+ "collectives": {
+  "tor": {
+   "description_es": "Más de 220 pobres de Torrecilla en Cameros que comen cada día de la limosna, 1803",
+   "type": "people_named_together",
+   "place": "Torrecilla en Cameros",
+   "source": "tor04",
+   "page": "p. 26"
+  },
+  "cie": {
+   "description_es": "Ciegos que vendían papeles impresos por las calles de Madrid, 1834",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "source": "cie34",
+   "page": "p. 827"
+  },
+  "men": {
+   "description_es": "Mendigos de Madrid a los que la policía debía apuntar en una lista, 1834",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "source": "cie34",
+   "page": "p. 827"
+  },
+  "ast": {
+   "description_es": "Dos mujeres asturianas elegidas en 1857 como amas de cría en palacio",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "source": "gal57",
+   "page": "p. 3"
+  },
+  "nvi": {
+   "description_es": "Mujeres pagadas por Vizcaya para dar el pecho a niños abandonados, 1858",
+   "type": "people_named_together",
+   "place": "Vizcaya",
+   "source": "viz58",
+   "page": "p. 2"
+  },
+  "la3": {
+   "description_es": "Tres lavanderas de Madrid paralizadas por el frío, 1853",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "source": "lav53",
+   "page": "p. 4",
+   "sex": "female"
+  },
+  "la5": {
+   "description_es": "Lavanderas del río Manzanares, 1864-1865",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "source": "lav65",
+   "page": "p. 4",
+   "sex": "female"
+  },
+  "ni7": {
+   "description_es": "Niños, niñas y jóvenes que trabajan en fábricas, talleres y minas de España, 1873",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "nin73",
+   "page": "p. 1193"
+  }
+ },
+ "events": {
+  "ama": {
+   "title_es": "En 1808, viudas y casadas de Madrid se anuncian en la Gaceta como amas de cría",
+   "type": "EVERYDAY",
+   "date": "1808-06-20..1808-08-05",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Buscaban un niño al que dar el pecho por dinero. Muchas aceptaban irse a vivir con los padres. Unas ofrecían leche de cinco días y otras de nueve meses. De las que dan su edad, la más joven tenía 19 años. Los anuncios no dicen qué pasó con los hijos de casi ninguna, ni cuánto cobraban.",
+   "source": "n062",
+   "page": "p. 610",
+   "speaker": "administration",
+   "groups": [
+    "OCC.SERVANT"
+   ],
+   "date_kind": "within"
+  },
+  "to4": {
+   "title_es": "Torrecilla en Cameros da sopa cada día a más de 220 pobres",
+   "type": "RELIEF",
+   "date": "1803-12-27",
+   "place": "Torrecilla en Cameros",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La repartía una hermandad de vecinos ricos y curas, con dinero también de vecinos que vivían fuera. La noticia celebra que así ya no se ven mendigos por las puertas y las calles.",
+   "source": "tor04",
+   "page": "p. 26",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "ci4": {
+   "title_es": "Los ciegos de Madrid venden una noticia falsa y el Gobierno amenaza con expulsarlos",
+   "type": "RULE",
+   "date": "1834-08-26",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "El papel decía que el pretendiente don Carlos había huido y que entraban franceses en España. Para vender papeles haría falta permiso. A quien lo hiciera sin él lo echarían de Madrid «como vagamundos», a su pueblo de origen. La policía tenía que hacer además una lista de todos los mendigos.",
+   "source": "cie34",
+   "page": "p. 827",
+   "speaker": "administration",
+   "groups": [
+    "HEA.DISABILITY",
+    "MOV.BEGGAR"
+   ],
+   "impacts": [
+    {
+     "group_code": "HEA.DISABILITY",
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "scope_ordered": "locality"
+    },
+    {
+     "group_code": "HEA.DISABILITY",
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "scope_ordered": "locality"
+    },
+    {
+     "group_code": "MOV.BEGGAR",
+     "domain": "liberty",
+     "direction": "undetermined",
+     "mechanism": "register",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Madrid"
+    }
+   ]
+  },
+  "am1": {
+   "title_es": "Tres mujeres de Cantabria van a Madrid para ser amas de cría en palacio",
+   "type": "EVERYDAY",
+   "date": "1851-11-13",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La reina las recibió. Acababan de parir: hacía un mes, 36 días y tres meses y medio. Se esperaba a otras dos. El periódico no dice con quién quedaron sus hijos ni a quién eligieron.",
+   "source": "ama51",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "OCC.SERVANT"
+   ]
+  },
+  "am7": {
+   "title_es": "Dos asturianas van a Madrid como amas de cría de palacio",
+   "type": "EVERYDAY",
+   "date": "1857-11",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El periódico corrige a quienes decían que eran pasiegas. Dice que llaman la atención «por su belleza» y no da sus nombres.",
+   "source": "gal57",
+   "page": "p. 3",
+   "speaker": "administration",
+   "groups": [
+    "OCC.SERVANT"
+   ]
+  },
+  "nv8": {
+   "title_es": "Vizcaya paga cuatro meses a las mujeres que crían a los niños abandonados",
+   "type": "MEASURE",
+   "date": "1858-07-05..1858-07-13",
+   "place": "Vizcaya",
+   "place_role": "happened",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Las convocaban en julio en el sitio de costumbre. La noticia no dice cuántas eran, cuánto cobraban ni si llevaban tiempo sin cobrar.",
+   "source": "viz58",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "LEG.FOUNDLING",
+    "OCC.SERVANT"
+   ],
+   "date_kind": "within"
+  },
+  "lv3": {
+   "title_es": "Sacan en camilla a tres lavanderas del Manzanares, paralizadas por el frío",
+   "type": "EVERYDAY",
+   "date": "1853-02",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Lavaban ropa por la tarde en el río. Las llevaron a Madrid para que no murieran. La noticia no da sus nombres ni dice si se curaron.",
+   "source": "lav53",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "OCC.LAUNDRESS"
+   ]
+  },
+  "lv5": {
+   "title_es": "El río Manzanares se hiela y las lavanderas de Madrid no pueden trabajar",
+   "type": "EVERYDAY",
+   "date": "1864-12",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Tuvieron que irse varios días. La noticia no dice si perdieron el jornal.",
+   "source": "lav65",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "OCC.LAUNDRESS"
+   ]
+  },
+  "nn7": {
+   "title_es": "España prohíbe que los menores de diez años trabajen en fábricas y minas",
+   "type": "RULE",
+   "date": "1873-07-24",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Hasta los 13 años los niños, y hasta los 14 las niñas, podían trabajar cinco horas al día. Después, ocho. Los más jóvenes no podían trabajar de noche donde hubiera máquinas. Las fábricas grandes y alejadas debían tener escuela y botiquín. La ley no habla del campo, de la casa ni del servicio doméstico.",
+   "source": "nin73",
+   "page": "p. 1193",
+   "speaker": "administration",
+   "groups": [
+    "OCC.DAY_LABOURER"
+   ],
+   "impacts": [
+    {
+     "group_code": "OCC.DAY_LABOURER",
+     "domain": "occupation",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "bla",
+   "predicate": "was_in",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "calle de S. Dámaso, núm. 4",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bla",
+   "predicate": "occupation",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "Francisca Blanco, casada, de edad de 25 años",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bla",
+   "predicate": "takes_part_in",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "Francisca Blanco, casada, de edad de 25 años",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bla",
+   "predicate": "age",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "Francisca Blanco, casada, de edad de 25 años",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "value": "25 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bla",
+   "predicate": "marital_status",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "Francisca Blanco, casada, de edad de 25 años",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "value": "casada",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bla",
+   "predicate": "other",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "Francisca Blanco, casada, de edad de 25 años, solicita una cria para su casa ó la de los padres: tiene leche de 2 meses",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "value": "Podía criar al niño en su casa o en la de los padres. Tenía leche de 2 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cab",
+   "predicate": "was_in",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "calle de la Paloma, núm. 1",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cab",
+   "predicate": "occupation",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "María Caballero, viuda, de edad de 28 años",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cab",
+   "predicate": "takes_part_in",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "María Caballero, viuda, de edad de 28 años",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cab",
+   "predicate": "age",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "María Caballero, viuda, de edad de 28 años",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "value": "28 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cab",
+   "predicate": "marital_status",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "María Caballero, viuda, de edad de 28 años",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "value": "viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cab",
+   "predicate": "other",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "María Caballero, viuda, de edad de 28 años, solicita ponerse á criar dentro ó fuera de su casa: tiene personas que la abonen",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "value": "Podía criar al niño en su casa o fuera de ella",
+   "modality": "recorded"
+  },
+  {
+   "subject": "san",
+   "predicate": "was_in",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "calle del Aguila, núm. 15",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "san",
+   "predicate": "occupation",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "María Sanchez, viuda, de edad de 28 años",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "san",
+   "predicate": "takes_part_in",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "María Sanchez, viuda, de edad de 28 años",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "san",
+   "predicate": "age",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "María Sanchez, viuda, de edad de 28 años",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "value": "28 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "san",
+   "predicate": "marital_status",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "María Sanchez, viuda, de edad de 28 años",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "value": "viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "san",
+   "predicate": "other",
+   "source": "n062",
+   "page": "p. 610",
+   "quote": "María Sanchez, viuda, de edad de 28 años, solicita una cria para casa de los padres: tiene leche de 4 meses",
+   "date": "1808-06-20",
+   "speaker": "administration",
+   "value": "Quería criar al niño en casa de los padres. Tenía leche de 4 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gar",
+   "predicate": "was_in",
+   "source": "n066",
+   "page": "p. 646",
+   "quote": "calle del Lobo, casa de S. Ignacio",
+   "date": "1808-06-24",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gar",
+   "predicate": "occupation",
+   "source": "n066",
+   "page": "p. 646",
+   "quote": "Vicenta García, viuda, de 20 años de edad",
+   "date": "1808-06-24",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gar",
+   "predicate": "takes_part_in",
+   "source": "n066",
+   "page": "p. 646",
+   "quote": "Vicenta García, viuda, de 20 años de edad",
+   "date": "1808-06-24",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gar",
+   "predicate": "age",
+   "source": "n066",
+   "page": "p. 646",
+   "quote": "Vicenta García, viuda, de 20 años de edad",
+   "date": "1808-06-24",
+   "speaker": "administration",
+   "value": "20 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gar",
+   "predicate": "marital_status",
+   "source": "n066",
+   "page": "p. 646",
+   "quote": "Vicenta García, viuda, de 20 años de edad",
+   "date": "1808-06-24",
+   "speaker": "administration",
+   "value": "viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gar",
+   "predicate": "other",
+   "source": "n066",
+   "page": "p. 646",
+   "quote": "Vicenta García, viuda, de 20 años de edad, solicita una cria para casa de los padres: tiene leche de 8 meses",
+   "date": "1808-06-24",
+   "speaker": "administration",
+   "value": "Quería criar al niño en casa de los padres. Tenía leche de 8 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u30",
+   "predicate": "was_in",
+   "source": "n066",
+   "page": "p. 646",
+   "quote": "que vive en la calle de Jacometrezo",
+   "date": "1808-06-24",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u30",
+   "predicate": "occupation",
+   "source": "n066",
+   "page": "p. 646",
+   "quote": "Una ama de 30 años de edad",
+   "date": "1808-06-24",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u30",
+   "predicate": "takes_part_in",
+   "source": "n066",
+   "page": "p. 646",
+   "quote": "Una ama de 30 años de edad",
+   "date": "1808-06-24",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u30",
+   "predicate": "age",
+   "source": "n066",
+   "page": "p. 646",
+   "quote": "Una ama de 30 años de edad",
+   "date": "1808-06-24",
+   "speaker": "administration",
+   "value": "30 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u30",
+   "predicate": "other",
+   "source": "n066",
+   "page": "p. 646",
+   "quote": "Una ama de 30 años de edad solicita cria para casa de los padres: tiene leche de 5 meses",
+   "date": "1808-06-24",
+   "speaker": "administration",
+   "value": "Quería criar al niño en casa de los padres. Tenía leche de 5 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gui",
+   "predicate": "was_in",
+   "source": "n067",
+   "page": "p. 654",
+   "quote": "calle de Buena-vista, núm. 12",
+   "date": "1808-06-25",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gui",
+   "predicate": "occupation",
+   "source": "n067",
+   "page": "p. 654",
+   "quote": "María de los Angeles Guillen, casada, de edad de 19 años",
+   "date": "1808-06-25",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gui",
+   "predicate": "takes_part_in",
+   "source": "n067",
+   "page": "p. 654",
+   "quote": "María de los Angeles Guillen, casada, de edad de 19 años",
+   "date": "1808-06-25",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gui",
+   "predicate": "age",
+   "source": "n067",
+   "page": "p. 654",
+   "quote": "María de los Angeles Guillen, casada, de edad de 19 años",
+   "date": "1808-06-25",
+   "speaker": "administration",
+   "value": "19 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gui",
+   "predicate": "marital_status",
+   "source": "n067",
+   "page": "p. 654",
+   "quote": "María de los Angeles Guillen, casada, de edad de 19 años",
+   "date": "1808-06-25",
+   "speaker": "administration",
+   "value": "casada",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gui",
+   "predicate": "other",
+   "source": "n067",
+   "page": "p. 654",
+   "quote": "María de los Angeles Guillen, casada, de edad de 19 años, solicita una cria, bien sea para su casa ó la de los padres: tiene leche de 3 meses",
+   "date": "1808-06-25",
+   "speaker": "administration",
+   "value": "Podía criar al niño en su casa o en la de los padres. Tenía leche de 3 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alv",
+   "predicate": "was_in",
+   "source": "n067",
+   "page": "p. 654",
+   "quote": "calle de las Tres Cruces",
+   "date": "1808-06-25",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alv",
+   "predicate": "occupation",
+   "source": "n067",
+   "page": "p. 654",
+   "quote": "Antonia Alvendea, casada, de 29 años de edad",
+   "date": "1808-06-25",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alv",
+   "predicate": "takes_part_in",
+   "source": "n067",
+   "page": "p. 654",
+   "quote": "Antonia Alvendea, casada, de 29 años de edad",
+   "date": "1808-06-25",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alv",
+   "predicate": "age",
+   "source": "n067",
+   "page": "p. 654",
+   "quote": "Antonia Alvendea, casada, de 29 años de edad",
+   "date": "1808-06-25",
+   "speaker": "administration",
+   "value": "29 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alv",
+   "predicate": "marital_status",
+   "source": "n067",
+   "page": "p. 654",
+   "quote": "Antonia Alvendea, casada, de 29 años de edad",
+   "date": "1808-06-25",
+   "speaker": "administration",
+   "value": "casada",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alv",
+   "predicate": "other",
+   "source": "n067",
+   "page": "p. 654",
+   "quote": "Antonia Alvendea, casada, de 29 años de edad, solicita cria para su casa: tiene leche de 3 meses",
+   "date": "1808-06-25",
+   "speaker": "administration",
+   "value": "Quería criar al niño en su propia casa. Tenía leche de 3 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u29",
+   "predicate": "was_in",
+   "source": "n074",
+   "page": "p. 710",
+   "quote": "que vive en la calle de Jacometrezo",
+   "date": "1808-07-02",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u29",
+   "predicate": "occupation",
+   "source": "n074",
+   "page": "p. 710",
+   "quote": "Una ama de edad de 29 años",
+   "date": "1808-07-02",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u29",
+   "predicate": "takes_part_in",
+   "source": "n074",
+   "page": "p. 710",
+   "quote": "Una ama de edad de 29 años",
+   "date": "1808-07-02",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u29",
+   "predicate": "age",
+   "source": "n074",
+   "page": "p. 710",
+   "quote": "Una ama de edad de 29 años",
+   "date": "1808-07-02",
+   "speaker": "administration",
+   "value": "29 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u29",
+   "predicate": "other",
+   "source": "n074",
+   "page": "p. 710",
+   "quote": "Una ama de edad de 29 años solicita una cria para la casa de los padres: tiene leche fresca",
+   "date": "1808-07-02",
+   "speaker": "administration",
+   "value": "Quería criar al niño en casa de los padres",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rox",
+   "predicate": "was_in",
+   "source": "n074",
+   "page": "p. 710",
+   "quote": "calle de Rodas, núm. 12",
+   "date": "1808-07-02",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rox",
+   "predicate": "occupation",
+   "source": "n074",
+   "page": "p. 710",
+   "quote": "María Roxo, viuda",
+   "date": "1808-07-02",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rox",
+   "predicate": "takes_part_in",
+   "source": "n074",
+   "page": "p. 710",
+   "quote": "María Roxo, viuda",
+   "date": "1808-07-02",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rox",
+   "predicate": "marital_status",
+   "source": "n074",
+   "page": "p. 710",
+   "quote": "María Roxo, viuda",
+   "date": "1808-07-02",
+   "speaker": "administration",
+   "value": "viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rox",
+   "predicate": "other",
+   "source": "n074",
+   "page": "p. 710",
+   "quote": "María Roxo, viuda, solicita una cria para la casa de los padres ó la suya: tiene leche de 5 meses",
+   "date": "1808-07-02",
+   "speaker": "administration",
+   "value": "Podía criar al niño en su casa o en la de los padres. Tenía leche de 5 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mon",
+   "predicate": "was_in",
+   "source": "n079",
+   "page": "p. 750",
+   "quote": "calle del Piamonte, número 17",
+   "date": "1808-07-07",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mon",
+   "predicate": "occupation",
+   "source": "n079",
+   "page": "p. 750",
+   "quote": "Ana Montejo, viuda, de edad de 30 años",
+   "date": "1808-07-07",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mon",
+   "predicate": "takes_part_in",
+   "source": "n079",
+   "page": "p. 750",
+   "quote": "Ana Montejo, viuda, de edad de 30 años",
+   "date": "1808-07-07",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mon",
+   "predicate": "age",
+   "source": "n079",
+   "page": "p. 750",
+   "quote": "Ana Montejo, viuda, de edad de 30 años",
+   "date": "1808-07-07",
+   "speaker": "administration",
+   "value": "30 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mon",
+   "predicate": "marital_status",
+   "source": "n079",
+   "page": "p. 750",
+   "quote": "Ana Montejo, viuda, de edad de 30 años",
+   "date": "1808-07-07",
+   "speaker": "administration",
+   "value": "viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mon",
+   "predicate": "other",
+   "source": "n079",
+   "page": "p. 750",
+   "quote": "Ana Montejo, viuda, de edad de 30 años, solicita una cria para su casa: tiene leche de 2 meses",
+   "date": "1808-07-07",
+   "speaker": "administration",
+   "value": "Quería criar al niño en su propia casa. Tenía leche de 2 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cbe",
+   "predicate": "was_in",
+   "source": "n079",
+   "page": "p. 750",
+   "quote": "calle del Peñon, núm. 2",
+   "date": "1808-07-07",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cbe",
+   "predicate": "occupation",
+   "source": "n079",
+   "page": "p. 750",
+   "quote": "Ana Cabello, viuda, de edad de 24 años",
+   "date": "1808-07-07",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cbe",
+   "predicate": "takes_part_in",
+   "source": "n079",
+   "page": "p. 750",
+   "quote": "Ana Cabello, viuda, de edad de 24 años",
+   "date": "1808-07-07",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cbe",
+   "predicate": "age",
+   "source": "n079",
+   "page": "p. 750",
+   "quote": "Ana Cabello, viuda, de edad de 24 años",
+   "date": "1808-07-07",
+   "speaker": "administration",
+   "value": "24 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cbe",
+   "predicate": "marital_status",
+   "source": "n079",
+   "page": "p. 750",
+   "quote": "Ana Cabello, viuda, de edad de 24 años",
+   "date": "1808-07-07",
+   "speaker": "administration",
+   "value": "viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cbe",
+   "predicate": "other",
+   "source": "n079",
+   "page": "p. 750",
+   "quote": "Ana Cabello, viuda, de edad de 24 años, solicita una cria para la casa de los padres",
+   "date": "1808-07-07",
+   "speaker": "administration",
+   "value": "Quería criar al niño en casa de los padres",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mau",
+   "predicate": "was_in",
+   "source": "n083",
+   "page": "p. 782",
+   "quote": "calle de Calatrava, núm. 20",
+   "date": "1808-07-11",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mau",
+   "predicate": "occupation",
+   "source": "n083",
+   "page": "p. 782",
+   "quote": "Rosa Maurel, viuda",
+   "date": "1808-07-11",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mau",
+   "predicate": "takes_part_in",
+   "source": "n083",
+   "page": "p. 782",
+   "quote": "Rosa Maurel, viuda",
+   "date": "1808-07-11",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mau",
+   "predicate": "marital_status",
+   "source": "n083",
+   "page": "p. 782",
+   "quote": "Rosa Maurel, viuda",
+   "date": "1808-07-11",
+   "speaker": "administration",
+   "value": "viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mau",
+   "predicate": "other",
+   "source": "n083",
+   "page": "p. 782",
+   "quote": "Rosa Maurel, viuda, solicita cria para su casa ó la de los padres: tiene leche de 3 meses",
+   "date": "1808-07-11",
+   "speaker": "administration",
+   "value": "Podía criar al niño en su casa o en la de los padres. Tenía leche de 3 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alz",
+   "predicate": "was_in",
+   "source": "n083",
+   "page": "p. 782",
+   "quote": "calle de S. Bernabé",
+   "date": "1808-07-11",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alz",
+   "predicate": "occupation",
+   "source": "n083",
+   "page": "p. 782",
+   "quote": "Teresa Alvarez, casada",
+   "date": "1808-07-11",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alz",
+   "predicate": "takes_part_in",
+   "source": "n083",
+   "page": "p. 782",
+   "quote": "Teresa Alvarez, casada",
+   "date": "1808-07-11",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alz",
+   "predicate": "marital_status",
+   "source": "n083",
+   "page": "p. 782",
+   "quote": "Teresa Alvarez, casada",
+   "date": "1808-07-11",
+   "speaker": "administration",
+   "value": "casada",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alz",
+   "predicate": "other",
+   "source": "n083",
+   "page": "p. 782",
+   "quote": "Teresa Alvarez, casada, solicita cria para su casa: tiene leche de 4 meses",
+   "date": "1808-07-11",
+   "speaker": "administration",
+   "value": "Quería criar al niño en su propia casa. Tenía leche de 4 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "was_in",
+   "source": "n083",
+   "page": "p. 782",
+   "quote": "calle de S. Anton, núm. 16",
+   "date": "1808-07-11",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "occupation",
+   "source": "n083",
+   "page": "p. 782",
+   "quote": "Isidora Villar, casada, de edad de 19 años",
+   "date": "1808-07-11",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "takes_part_in",
+   "source": "n083",
+   "page": "p. 782",
+   "quote": "Isidora Villar, casada, de edad de 19 años",
+   "date": "1808-07-11",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "age",
+   "source": "n083",
+   "page": "p. 782",
+   "quote": "Isidora Villar, casada, de edad de 19 años",
+   "date": "1808-07-11",
+   "speaker": "administration",
+   "value": "19 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "marital_status",
+   "source": "n083",
+   "page": "p. 782",
+   "quote": "Isidora Villar, casada, de edad de 19 años",
+   "date": "1808-07-11",
+   "speaker": "administration",
+   "value": "casada",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "other",
+   "source": "n083",
+   "page": "p. 782",
+   "quote": "Isidora Villar, casada, de edad de 19 años, solicita una cria para su casa: tiene leche de 3 semanas",
+   "date": "1808-07-11",
+   "speaker": "administration",
+   "value": "Quería criar al niño en su propia casa. Tenía leche de 3 semanas",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fer",
+   "predicate": "was_in",
+   "source": "n091",
+   "page": "p. 846",
+   "quote": "calle de la Concepcion Gerónima, núm. 16",
+   "date": "1808-07-19",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fer",
+   "predicate": "occupation",
+   "source": "n091",
+   "page": "p. 846",
+   "quote": "Juliana Fernandez, casada, de edad de 22 años",
+   "date": "1808-07-19",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fer",
+   "predicate": "takes_part_in",
+   "source": "n091",
+   "page": "p. 846",
+   "quote": "Juliana Fernandez, casada, de edad de 22 años",
+   "date": "1808-07-19",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fer",
+   "predicate": "age",
+   "source": "n091",
+   "page": "p. 846",
+   "quote": "Juliana Fernandez, casada, de edad de 22 años",
+   "date": "1808-07-19",
+   "speaker": "administration",
+   "value": "22 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fer",
+   "predicate": "marital_status",
+   "source": "n091",
+   "page": "p. 846",
+   "quote": "Juliana Fernandez, casada, de edad de 22 años",
+   "date": "1808-07-19",
+   "speaker": "administration",
+   "value": "casada",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fer",
+   "predicate": "other",
+   "source": "n091",
+   "page": "p. 846",
+   "quote": "Juliana Fernandez, casada, de edad de 22 años, solicita una cria para su casa ó la de los padres: tiene leche de 4 meses",
+   "date": "1808-07-19",
+   "speaker": "administration",
+   "value": "Podía criar al niño en su casa o en la de los padres. Tenía leche de 4 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sa2",
+   "predicate": "was_in",
+   "source": "n091",
+   "page": "p. 846",
+   "quote": "calle del Aguila, casa sin número",
+   "date": "1808-07-19",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sa2",
+   "predicate": "occupation",
+   "source": "n091",
+   "page": "p. 846",
+   "quote": "María Sanchez, de edad de 26 años",
+   "date": "1808-07-19",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sa2",
+   "predicate": "takes_part_in",
+   "source": "n091",
+   "page": "p. 846",
+   "quote": "María Sanchez, de edad de 26 años",
+   "date": "1808-07-19",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sa2",
+   "predicate": "age",
+   "source": "n091",
+   "page": "p. 846",
+   "quote": "María Sanchez, de edad de 26 años",
+   "date": "1808-07-19",
+   "speaker": "administration",
+   "value": "26 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sa2",
+   "predicate": "other",
+   "source": "n091",
+   "page": "p. 846",
+   "quote": "María Sanchez, de edad de 26 años, solicita una cria para la casa de los padres: tiene leche de 5 meses",
+   "date": "1808-07-19",
+   "speaker": "administration",
+   "value": "Quería criar al niño en casa de los padres. Tenía leche de 5 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "car",
+   "predicate": "was_in",
+   "source": "n093",
+   "page": "p. 862",
+   "quote": "calle de S. Josef á las Maravillas, núm. 24",
+   "date": "1808-07-21",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "car",
+   "predicate": "occupation",
+   "source": "n093",
+   "page": "p. 862",
+   "quote": "María del Cármen, casada, de edad de 23 años",
+   "date": "1808-07-21",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "car",
+   "predicate": "takes_part_in",
+   "source": "n093",
+   "page": "p. 862",
+   "quote": "María del Cármen, casada, de edad de 23 años",
+   "date": "1808-07-21",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "car",
+   "predicate": "age",
+   "source": "n093",
+   "page": "p. 862",
+   "quote": "María del Cármen, casada, de edad de 23 años",
+   "date": "1808-07-21",
+   "speaker": "administration",
+   "value": "23 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "car",
+   "predicate": "marital_status",
+   "source": "n093",
+   "page": "p. 862",
+   "quote": "María del Cármen, casada, de edad de 23 años",
+   "date": "1808-07-21",
+   "speaker": "administration",
+   "value": "casada",
+   "modality": "recorded"
+  },
+  {
+   "subject": "car",
+   "predicate": "other",
+   "source": "n093",
+   "page": "p. 862",
+   "quote": "María del Cármen, casada, de edad de 23 años, con leche de 5 dias",
+   "date": "1808-07-21",
+   "speaker": "administration",
+   "value": "Quería criar al niño en casa de los padres. Tenía leche de 5 días",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rei",
+   "predicate": "was_in",
+   "source": "n093",
+   "page": "p. 862",
+   "quote": "quartel de Leganitos",
+   "date": "1808-07-21",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rei",
+   "predicate": "occupation",
+   "source": "n093",
+   "page": "p. 862",
+   "quote": "María del Rei, de edad de 21 años",
+   "date": "1808-07-21",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rei",
+   "predicate": "takes_part_in",
+   "source": "n093",
+   "page": "p. 862",
+   "quote": "María del Rei, de edad de 21 años",
+   "date": "1808-07-21",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rei",
+   "predicate": "age",
+   "source": "n093",
+   "page": "p. 862",
+   "quote": "María del Rei, de edad de 21 años",
+   "date": "1808-07-21",
+   "speaker": "administration",
+   "value": "21 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rei",
+   "predicate": "other",
+   "source": "n093",
+   "page": "p. 862",
+   "quote": "María del Rei, de edad de 21 años, solicita una cria para la casa de los padres: tiene leche de 3 semanas",
+   "date": "1808-07-21",
+   "speaker": "administration",
+   "value": "Quería criar al niño en casa de los padres. Tenía leche de 3 semanas",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ant",
+   "predicate": "was_in",
+   "source": "n094",
+   "page": "p. 870",
+   "quote": "calle de S. Francisco Válgame-Dios, núm. 19",
+   "date": "1808-07-22",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ant",
+   "predicate": "occupation",
+   "source": "n094",
+   "page": "p. 870",
+   "quote": "Petronila Antoria",
+   "date": "1808-07-22",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ant",
+   "predicate": "takes_part_in",
+   "source": "n094",
+   "page": "p. 870",
+   "quote": "Petronila Antoria",
+   "date": "1808-07-22",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ant",
+   "predicate": "age",
+   "source": "n094",
+   "page": "p. 870",
+   "quote": "Petronila Antoria",
+   "date": "1808-07-22",
+   "speaker": "administration",
+   "value": "32 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ant",
+   "predicate": "marital_status",
+   "source": "n094",
+   "page": "p. 870",
+   "quote": "Petronila Antoria",
+   "date": "1808-07-22",
+   "speaker": "administration",
+   "value": "viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ant",
+   "predicate": "other",
+   "source": "n094",
+   "page": "p. 870",
+   "quote": "Petronila Antoria [?], viuda, de edad de 32 años, solicita una cria para su casa ó la de los padres: tiene leche de 3 meses",
+   "date": "1808-07-22",
+   "speaker": "administration",
+   "value": "Podía criar al niño en su casa o en la de los padres. Tenía leche de 3 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u36",
+   "predicate": "was_in",
+   "source": "n094",
+   "page": "p. 870",
+   "quote": "calle de S. Márcos, núm. 17",
+   "date": "1808-07-22",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u36",
+   "predicate": "occupation",
+   "source": "n094",
+   "page": "p. 870",
+   "quote": "una ama de cria de edad de 36",
+   "date": "1808-07-22",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u36",
+   "predicate": "takes_part_in",
+   "source": "n094",
+   "page": "p. 870",
+   "quote": "una ama de cria de edad de 36",
+   "date": "1808-07-22",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u36",
+   "predicate": "age",
+   "source": "n094",
+   "page": "p. 870",
+   "quote": "una ama de cria de edad de 36",
+   "date": "1808-07-22",
+   "speaker": "administration",
+   "value": "unos 36 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u36",
+   "predicate": "other",
+   "source": "n094",
+   "page": "p. 870",
+   "quote": "una ama de cria de edad de 36 [?] años: tiene leche de 6 meses",
+   "date": "1808-07-22",
+   "speaker": "administration",
+   "value": "Tenía leche de 6 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lal",
+   "predicate": "was_in",
+   "source": "n096",
+   "page": "p. 886",
+   "quote": "calle de S. Vicente, núm. 2",
+   "date": "1808-07-24",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lal",
+   "predicate": "occupation",
+   "source": "n096",
+   "page": "p. 886",
+   "quote": "Lucía Alversal, viuda, de edad de 24 años",
+   "date": "1808-07-24",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lal",
+   "predicate": "takes_part_in",
+   "source": "n096",
+   "page": "p. 886",
+   "quote": "Lucía Alversal, viuda, de edad de 24 años",
+   "date": "1808-07-24",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lal",
+   "predicate": "age",
+   "source": "n096",
+   "page": "p. 886",
+   "quote": "Lucía Alversal, viuda, de edad de 24 años",
+   "date": "1808-07-24",
+   "speaker": "administration",
+   "value": "24 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lal",
+   "predicate": "marital_status",
+   "source": "n096",
+   "page": "p. 886",
+   "quote": "Lucía Alversal, viuda, de edad de 24 años",
+   "date": "1808-07-24",
+   "speaker": "administration",
+   "value": "viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lal",
+   "predicate": "other",
+   "source": "n096",
+   "page": "p. 886",
+   "quote": "Lucía Alversal, viuda, de edad de 24 años, solicita una cria para su casa ó la de los padres: tiene leche de 15 dias",
+   "date": "1808-07-24",
+   "speaker": "administration",
+   "value": "Podía criar al niño en su casa o en la de los padres. Tenía leche de 15 días",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u26",
+   "predicate": "was_in",
+   "source": "n096",
+   "page": "p. 886",
+   "quote": "calle de Sta. Isabel, casa núm. 3",
+   "date": "1808-07-24",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u26",
+   "predicate": "occupation",
+   "source": "n096",
+   "page": "p. 886",
+   "quote": "Una jóven de 26 años",
+   "date": "1808-07-24",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u26",
+   "predicate": "takes_part_in",
+   "source": "n096",
+   "page": "p. 886",
+   "quote": "Una jóven de 26 años",
+   "date": "1808-07-24",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u26",
+   "predicate": "age",
+   "source": "n096",
+   "page": "p. 886",
+   "quote": "Una jóven de 26 años",
+   "date": "1808-07-24",
+   "speaker": "administration",
+   "value": "26 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u26",
+   "predicate": "other",
+   "source": "n096",
+   "page": "p. 886",
+   "quote": "Una jóven de 26 años, con leche de 8 dias",
+   "date": "1808-07-24",
+   "speaker": "administration",
+   "value": "Quería criar al niño en casa de los padres. Tenía leche de 8 días",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alo",
+   "predicate": "was_in",
+   "source": "n098",
+   "page": "p. 902",
+   "quote": "calle de San Benito, núm. 2",
+   "date": "1808-07-26",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alo",
+   "predicate": "occupation",
+   "source": "n098",
+   "page": "p. 902",
+   "quote": "María Alonso, viuda, de edad de 30 años",
+   "date": "1808-07-26",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alo",
+   "predicate": "takes_part_in",
+   "source": "n098",
+   "page": "p. 902",
+   "quote": "María Alonso, viuda, de edad de 30 años",
+   "date": "1808-07-26",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alo",
+   "predicate": "age",
+   "source": "n098",
+   "page": "p. 902",
+   "quote": "María Alonso, viuda, de edad de 30 años",
+   "date": "1808-07-26",
+   "speaker": "administration",
+   "value": "30 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alo",
+   "predicate": "marital_status",
+   "source": "n098",
+   "page": "p. 902",
+   "quote": "María Alonso, viuda, de edad de 30 años",
+   "date": "1808-07-26",
+   "speaker": "administration",
+   "value": "viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alo",
+   "predicate": "other",
+   "source": "n098",
+   "page": "p. 902",
+   "quote": "María Alonso, viuda, de edad de 30 años, solicita una cria para la casa de los padres: tiene leche de 7 meses",
+   "date": "1808-07-26",
+   "speaker": "administration",
+   "value": "Quería criar al niño en casa de los padres. Tenía leche de 7 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "roc",
+   "predicate": "was_in",
+   "source": "n098",
+   "page": "p. 902",
+   "quote": "Morería vieja, núm. 11",
+   "date": "1808-07-26",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "roc",
+   "predicate": "occupation",
+   "source": "n098",
+   "page": "p. 902",
+   "quote": "María Roco, casada, de edad de 19 años",
+   "date": "1808-07-26",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "roc",
+   "predicate": "takes_part_in",
+   "source": "n098",
+   "page": "p. 902",
+   "quote": "María Roco, casada, de edad de 19 años",
+   "date": "1808-07-26",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "roc",
+   "predicate": "age",
+   "source": "n098",
+   "page": "p. 902",
+   "quote": "María Roco, casada, de edad de 19 años",
+   "date": "1808-07-26",
+   "speaker": "administration",
+   "value": "19 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "roc",
+   "predicate": "marital_status",
+   "source": "n098",
+   "page": "p. 902",
+   "quote": "María Roco, casada, de edad de 19 años",
+   "date": "1808-07-26",
+   "speaker": "administration",
+   "value": "casada",
+   "modality": "recorded"
+  },
+  {
+   "subject": "roc",
+   "predicate": "other",
+   "source": "n098",
+   "page": "p. 902",
+   "quote": "María Roco, casada, de edad de 19 años, solicita una cria para la casa de los padres: tiene leche de 2 meses",
+   "date": "1808-07-26",
+   "speaker": "administration",
+   "value": "Quería criar al niño en casa de los padres. Tenía leche de 2 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "val",
+   "predicate": "was_in",
+   "source": "n100",
+   "page": "p. 918",
+   "quote": "calle de Embaxadores",
+   "date": "1808-07-28",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "val",
+   "predicate": "occupation",
+   "source": "n100",
+   "page": "p. 918",
+   "quote": "Dominga Valle, viuda, de edad de 28 años",
+   "date": "1808-07-28",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "val",
+   "predicate": "takes_part_in",
+   "source": "n100",
+   "page": "p. 918",
+   "quote": "Dominga Valle, viuda, de edad de 28 años",
+   "date": "1808-07-28",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "val",
+   "predicate": "age",
+   "source": "n100",
+   "page": "p. 918",
+   "quote": "Dominga Valle, viuda, de edad de 28 años",
+   "date": "1808-07-28",
+   "speaker": "administration",
+   "value": "28 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "val",
+   "predicate": "marital_status",
+   "source": "n100",
+   "page": "p. 918",
+   "quote": "Dominga Valle, viuda, de edad de 28 años",
+   "date": "1808-07-28",
+   "speaker": "administration",
+   "value": "viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "val",
+   "predicate": "other",
+   "source": "n100",
+   "page": "p. 918",
+   "quote": "Dominga Valle, viuda, de edad de 28 años, solicita una cria para su casa ó la de los padres: tiene leche de 8 meses",
+   "date": "1808-07-28",
+   "speaker": "administration",
+   "value": "Podía criar al niño en su casa o en la de los padres. Tenía leche de 8 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u22",
+   "predicate": "was_in",
+   "source": "n100",
+   "page": "p. 918",
+   "quote": "casa del carretero del Rei",
+   "date": "1808-07-28",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u22",
+   "predicate": "occupation",
+   "source": "n100",
+   "page": "p. 918",
+   "quote": "Una jóven, viuda, de edad de 22 años",
+   "date": "1808-07-28",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u22",
+   "predicate": "takes_part_in",
+   "source": "n100",
+   "page": "p. 918",
+   "quote": "Una jóven, viuda, de edad de 22 años",
+   "date": "1808-07-28",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u22",
+   "predicate": "age",
+   "source": "n100",
+   "page": "p. 918",
+   "quote": "Una jóven, viuda, de edad de 22 años",
+   "date": "1808-07-28",
+   "speaker": "administration",
+   "value": "22 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u22",
+   "predicate": "marital_status",
+   "source": "n100",
+   "page": "p. 918",
+   "quote": "Una jóven, viuda, de edad de 22 años",
+   "date": "1808-07-28",
+   "speaker": "administration",
+   "value": "viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u22",
+   "predicate": "other",
+   "source": "n100",
+   "page": "p. 918",
+   "quote": "Una jóven, viuda, de edad de 22 años, solicita una cria para en casa de los padres: tiene leche de 9 meses",
+   "date": "1808-07-28",
+   "speaker": "administration",
+   "value": "Quería criar al niño en casa de los padres. Tenía leche de 9 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u15",
+   "predicate": "was_in",
+   "source": "n108",
+   "page": "pp. 972-973",
+   "quote": "calle del Cármen",
+   "date": "1808-08-05",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u15",
+   "predicate": "occupation",
+   "source": "n108",
+   "page": "pp. 972-973",
+   "quote": "una ama de cria, de arreglada y probable conducta",
+   "date": "1808-08-05",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u15",
+   "predicate": "takes_part_in",
+   "source": "n108",
+   "page": "pp. 972-973",
+   "quote": "una ama de cria, de arreglada y probable conducta",
+   "date": "1808-08-05",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u15",
+   "predicate": "other",
+   "source": "n108",
+   "page": "pp. 972-973",
+   "quote": "una ama de cria, de arreglada y probable conducta, con leche de 15 dias",
+   "date": "1808-08-05",
+   "speaker": "administration",
+   "value": "Tenía leche de 15 días",
+   "modality": "recorded"
+  },
+  {
+   "subject": "zap",
+   "predicate": "was_in",
+   "source": "n108",
+   "page": "pp. 972-973",
+   "quote": "calle de S. Bernardo, número 11",
+   "date": "1808-08-05",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "zap",
+   "predicate": "occupation",
+   "source": "n108",
+   "page": "pp. 972-973",
+   "quote": "Rita Zapatero, viuda",
+   "date": "1808-08-05",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "zap",
+   "predicate": "takes_part_in",
+   "source": "n108",
+   "page": "pp. 972-973",
+   "quote": "Rita Zapatero, viuda",
+   "date": "1808-08-05",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "zap",
+   "predicate": "marital_status",
+   "source": "n108",
+   "page": "pp. 972-973",
+   "quote": "Rita Zapatero, viuda",
+   "date": "1808-08-05",
+   "speaker": "administration",
+   "value": "viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "zap",
+   "predicate": "other",
+   "source": "n108",
+   "page": "pp. 972-973",
+   "quote": "Rita Zapatero, viuda, solicita cria para la casa de los padres: tiene leche de 6 meses",
+   "date": "1808-08-05",
+   "speaker": "administration",
+   "value": "Quería criar al niño en casa de los padres. Tenía leche de 6 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cbe",
+   "predicate": "mother_of",
+   "source": "n079",
+   "page": "p. 750",
+   "quote": "Ana Cabello, viuda, de edad de 24 años, solicita una cria para la casa de los padres, en Madrid ó fuera de él: tiene una niña de un año, y es primeriza",
+   "date": "1808-07-07",
+   "speaker": "administration",
+   "object": "nin",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nin",
+   "predicate": "age",
+   "source": "n079",
+   "page": "p. 750",
+   "quote": "tiene una niña de un año",
+   "date": "1808-07-07",
+   "speaker": "administration",
+   "value": "1 año",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sa2",
+   "predicate": "takes_part_in",
+   "source": "n100",
+   "page": "p. 918",
+   "quote": "María Sanchez, viuda, de edad de 26 años",
+   "date": "1808-07-28",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sa2",
+   "predicate": "marital_status",
+   "source": "n100",
+   "page": "p. 918",
+   "quote": "María Sanchez, viuda, de edad de 26 años",
+   "date": "1808-07-28",
+   "speaker": "administration",
+   "value": "viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sa2",
+   "predicate": "other",
+   "source": "n100",
+   "page": "p. 918",
+   "quote": "no tendrá reparo en salir de esta corte á qualquier lugar hasta la distancia de 10 ó 12 leguas",
+   "date": "1808-07-28",
+   "speaker": "administration",
+   "value": "Aceptaba irse de Madrid hasta diez o doce leguas",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sa2",
+   "predicate": "was_in",
+   "source": "n100",
+   "page": "p. 918",
+   "quote": "calle del Aguila, casa sin número",
+   "date": "1808-07-28",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "san",
+   "predicate": "possibly_same",
+   "source": "n091",
+   "page": "p. 846",
+   "quote": "María Sanchez, de edad de 26 años",
+   "date": "1808-07-19",
+   "speaker": "researcher",
+   "object": "sa2",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 60,
+   "arguments": [
+    "+ mismo nombre, viuda, misma calle del Águila y leche de cuatro meses en junio y de cinco en julio",
+    "- la edad no coincide: 28 años en un anuncio y 26 en el otro",
+    "- en el primero solo se dice que informa un cirujano de esa calle, en el número 15"
+   ]
+  },
+  {
+   "subject": "tor",
+   "predicate": "group",
+   "source": "tor04",
+   "page": "p. 26",
+   "quote": "á mas de 220 pobres desvalidos",
+   "date": "1803-12-27",
+   "speaker": "administration",
+   "value": "POV.POOR",
+   "term": "pobres desvalidos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tor",
+   "predicate": "takes_part_in",
+   "source": "tor04",
+   "page": "p. 26",
+   "quote": "á mas de 220 pobres desvalidos",
+   "date": "1803-12-27",
+   "speaker": "administration",
+   "object": "to4",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tor",
+   "predicate": "size",
+   "source": "tor04",
+   "page": "p. 26",
+   "quote": "á mas de 220 pobres desvalidos",
+   "date": "1803-12-27",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "helped",
+     "amount": "220~ person",
+     "origin": "stated"
+    }
+   ],
+   "note": "«Mas de 220».",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tor",
+   "predicate": "was_in",
+   "source": "tor04",
+   "page": "p. 26",
+   "quote": "á mas de 220 pobres desvalidos",
+   "date": "1803-12-27",
+   "speaker": "administration",
+   "value": "Torrecilla en Cameros",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cie",
+   "predicate": "group",
+   "source": "cie34",
+   "page": "p. 827",
+   "quote": "el papel que pregonaban los ciegos",
+   "date": "1834-08-24..1834-08-26",
+   "speaker": "administration",
+   "value": "HEA.DISABILITY",
+   "term": "ciegos",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cie",
+   "predicate": "occupation",
+   "source": "cie34",
+   "page": "p. 827",
+   "quote": "todos los que pregonan los ciegos en esta capital",
+   "date": "1834-08-24..1834-08-26",
+   "speaker": "administration",
+   "value": "vendedores de papeles",
+   "term_unconfirmed": "vendedores de papeles",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cie",
+   "predicate": "takes_part_in",
+   "source": "cie34",
+   "page": "p. 827",
+   "quote": "los ciegos ó personas que los pregonen serán arrestados y expulsados",
+   "date": "1834-08-24..1834-08-26",
+   "speaker": "administration",
+   "object": "ci4",
+   "value": "affected",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cie",
+   "predicate": "was_in",
+   "source": "cie34",
+   "page": "p. 827",
+   "quote": "todos los que pregonan los ciegos en esta capital",
+   "date": "1834-08-24..1834-08-26",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "men",
+   "predicate": "group",
+   "source": "cie34",
+   "page": "p. 827",
+   "quote": "empadronamiento de todos los mendigos",
+   "date": "1834-08-26",
+   "speaker": "administration",
+   "value": "MOV.BEGGAR",
+   "term": "mendigos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "men",
+   "predicate": "takes_part_in",
+   "source": "cie34",
+   "page": "p. 827",
+   "quote": "empadronamiento de todos los mendigos",
+   "date": "1834-08-26",
+   "speaker": "administration",
+   "object": "ci4",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cie",
+   "predicate": "other",
+   "source": "cie34",
+   "page": "p. 827",
+   "quote": "perjudiciales los unos á la tranquilidad pública por la alarma y errores que esparcen, y los otros á la moral por su obscenidad y extravagantes ideas que contienen",
+   "date": "1834-08-24..1834-08-26",
+   "speaker": "administration",
+   "value": "El Gobierno decía que alarmaban a la gente y que eran obscenos",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mie",
+   "predicate": "native_of",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "Doña Ignacia de Miel, natural de Horzales",
+   "date": "1851-11",
+   "speaker": "administration",
+   "value": "Horzales",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mie",
+   "predicate": "age",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "Doña Ignacia de Miel, natural de Horzales, edad 24 años",
+   "date": "1851-11",
+   "speaker": "administration",
+   "value": "24 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mie",
+   "predicate": "takes_part_in",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "tres de las amas elegidas en la provincia de Santander",
+   "date": "1851-11",
+   "speaker": "administration",
+   "object": "am1",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mie",
+   "predicate": "occupation",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "tres de las amas elegidas en la provincia de Santander",
+   "date": "1851-11",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mie",
+   "predicate": "was_in",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "Se encuentran ya en esta corte tres de las amas",
+   "date": "1851-11-13",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "arrived",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mie",
+   "predicate": "other",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "Doña Ignacia de Miel, natural de Horzales, edad 24 años. Tiene un mes de parida",
+   "date": "1851-11",
+   "speaker": "administration",
+   "value": "Había parido hacía un mes",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cay",
+   "predicate": "native_of",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "Doña Brígida Cayo Miranda, natural de Bárcena de Pie de Concha",
+   "date": "1851-11",
+   "speaker": "administration",
+   "value": "Bárcena de Pie de Concha",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cay",
+   "predicate": "age",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "Doña Brígida Cayo Miranda, natural de Bárcena de Pie de Concha, edad 24 años",
+   "date": "1851-11",
+   "speaker": "administration",
+   "value": "24 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cay",
+   "predicate": "takes_part_in",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "tres de las amas elegidas en la provincia de Santander",
+   "date": "1851-11",
+   "speaker": "administration",
+   "object": "am1",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cay",
+   "predicate": "occupation",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "tres de las amas elegidas en la provincia de Santander",
+   "date": "1851-11",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cay",
+   "predicate": "was_in",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "Se encuentran ya en esta corte tres de las amas",
+   "date": "1851-11-13",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "arrived",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cay",
+   "predicate": "other",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "Doña Brígida Cayo Miranda, natural de Bárcena de Pie de Concha, edad 24 años. Parió hace 36 dias",
+   "date": "1851-11",
+   "speaker": "administration",
+   "value": "Había parido hacía 36 días",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tol",
+   "predicate": "native_of",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "Doña Tomasa Antonia Lopez, natural de San Pedro del Romeral",
+   "date": "1851-11",
+   "speaker": "administration",
+   "value": "San Pedro del Romeral",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tol",
+   "predicate": "age",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "Doña Tomasa Antonia Lopez, natural de San Pedro del Romeral, edad 23 años y medio",
+   "date": "1851-11",
+   "speaker": "administration",
+   "value": "23 años y medio",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tol",
+   "predicate": "takes_part_in",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "tres de las amas elegidas en la provincia de Santander",
+   "date": "1851-11",
+   "speaker": "administration",
+   "object": "am1",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tol",
+   "predicate": "occupation",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "tres de las amas elegidas en la provincia de Santander",
+   "date": "1851-11",
+   "speaker": "administration",
+   "value": "ama de cría",
+   "term_unconfirmed": "ama de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tol",
+   "predicate": "was_in",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "Se encuentran ya en esta corte tres de las amas",
+   "date": "1851-11-13",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "arrived",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tol",
+   "predicate": "other",
+   "source": "ama51",
+   "page": "p. 4",
+   "quote": "Doña Tomasa Antonia Lopez, natural de San Pedro del Romeral, edad 23 años y medio. Lleva tres meses y medio de parida",
+   "date": "1851-11",
+   "speaker": "administration",
+   "value": "Había parido hacía tres meses y medio",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ast",
+   "predicate": "occupation",
+   "source": "gal57",
+   "page": "p. 3",
+   "quote": "Las nodrizas elegidas para el futuro vástago Real",
+   "date": "1857-11",
+   "speaker": "administration",
+   "value": "amas de cría",
+   "term_unconfirmed": "amas de cría",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ast",
+   "predicate": "takes_part_in",
+   "source": "gal57",
+   "page": "p. 3",
+   "quote": "Las nodrizas elegidas para el futuro vástago Real",
+   "date": "1857-11",
+   "speaker": "administration",
+   "object": "am7",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ast",
+   "predicate": "native_of",
+   "source": "gal57",
+   "page": "p. 3",
+   "quote": "son ambas asturianas y no pasiegas",
+   "date": "1857-11",
+   "speaker": "administration",
+   "value": "Asturias",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ast",
+   "predicate": "was_in",
+   "source": "gal57",
+   "page": "p. 3",
+   "quote": "que se encuentran ya en Madrid",
+   "date": "1857-11",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ast",
+   "predicate": "size",
+   "source": "gal57",
+   "page": "p. 3",
+   "quote": "son ambas asturianas y no pasiegas",
+   "date": "1857-11",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "2 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "nvi",
+   "predicate": "occupation",
+   "source": "viz58",
+   "page": "p. 2",
+   "quote": "las nodrizas encargadas de lactar los expósitos de Vizcaya",
+   "date": "1858-07-05..1858-07-13",
+   "speaker": "administration",
+   "value": "amas de cría",
+   "term_unconfirmed": "amas de cría",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nvi",
+   "predicate": "takes_part_in",
+   "source": "viz58",
+   "page": "p. 2",
+   "quote": "pagar un cuatrimestre á las nodrizas",
+   "date": "1858-07-05..1858-07-13",
+   "speaker": "administration",
+   "object": "nv8",
+   "value": "beneficiary",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nvi",
+   "predicate": "was_in",
+   "source": "viz58",
+   "page": "p. 2",
+   "quote": "las nodrizas encargadas de lactar los expósitos de Vizcaya",
+   "date": "1858-07-05..1858-07-13",
+   "speaker": "administration",
+   "value": "Vizcaya",
+   "presence": "present",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "la3",
+   "predicate": "group",
+   "source": "lav53",
+   "page": "p. 4",
+   "quote": "Tres infelices lavanderas",
+   "date": "1853-02",
+   "speaker": "administration",
+   "value": "OCC.LAUNDRESS",
+   "term": "lavanderas",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "la3",
+   "predicate": "takes_part_in",
+   "source": "lav53",
+   "page": "p. 4",
+   "quote": "Tres infelices lavanderas que estaban anteayer tarde lavando ropa en el rio Manzanares, quedaron paralizadas de todos sus miembros á causa del frio",
+   "date": "1853-02",
+   "speaker": "administration",
+   "object": "lv3",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "la3",
+   "predicate": "size",
+   "source": "lav53",
+   "page": "p. 4",
+   "quote": "Tres infelices lavanderas",
+   "date": "1853-02",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "injured",
+     "amount": "3 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "la3",
+   "predicate": "was_in",
+   "source": "lav53",
+   "page": "p. 4",
+   "quote": "lavando ropa en el rio Manzanares",
+   "date": "1853-02",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "la3",
+   "predicate": "health",
+   "source": "lav53",
+   "page": "p. 4",
+   "quote": "quedaron paralizadas de todos sus miembros á causa del frio",
+   "date": "1853-02",
+   "speaker": "administration",
+   "value": "No podían moverse por el frío",
+   "modality": "recorded"
+  },
+  {
+   "subject": "la5",
+   "predicate": "group",
+   "source": "lav65",
+   "page": "p. 4",
+   "quote": "teniendo varios dias que retirarse las lavanderas",
+   "date": "1864-12",
+   "speaker": "administration",
+   "value": "OCC.LAUNDRESS",
+   "term": "lavanderas",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "la5",
+   "predicate": "takes_part_in",
+   "source": "lav65",
+   "page": "p. 4",
+   "quote": "teniendo varios dias que retirarse las lavanderas",
+   "date": "1864-12",
+   "speaker": "administration",
+   "object": "lv5",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "la5",
+   "predicate": "was_in",
+   "source": "lav65",
+   "page": "p. 4",
+   "quote": "la corriente del Manzanares",
+   "date": "1864-12",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ni7",
+   "predicate": "takes_part_in",
+   "source": "nin73",
+   "page": "p. 1193",
+   "quote": "Los niños y las niñas menores de 10 años",
+   "date": "1873-07-24",
+   "speaker": "administration",
+   "object": "nn7",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ni7",
+   "predicate": "occupation",
+   "source": "nin73",
+   "page": "p. 1193",
+   "quote": "al trabajo en ninguna fábrica, taller, fundicion ó mina",
+   "date": "1873-07-24",
+   "speaker": "administration",
+   "value": "trabajo en fábricas, talleres, fundiciones y minas",
+   "term_unconfirmed": "trabajo en fábricas, talleres, fundiciones y minas",
+   "modality": "recorded"
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Más anuncios de amas de cría y de criados en la Gaceta y el Diario de Madrid de 1808",
+   "groups": [
+    "OCC.SERVANT"
+   ],
+   "place": "Madrid",
+   "seen_in": "Gaceta de Madrid, 1808/062, p. 610"
+  },
+  {
+   "what": "Lista de los mendigos de Madrid que la policía debía hacer desde agosto de 1834",
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "place": "Madrid",
+   "seen_in": "Gaceta de Madrid, 1834/195, p. 827"
+  },
+  {
+   "what": "Cuentas de las amas de los expósitos de Vizcaya, 1858",
+   "groups": [
+    "LEG.FOUNDLING"
+   ],
+   "place": "Vizcaya",
+   "seen_in": "Gaceta de Madrid, 1858/179, p. 2"
+  },
+  {
+   "what": "Expediente de palacio sobre las amas elegidas en Santander, 1851",
+   "groups": [
+    "OCC.SERVANT"
+   ],
+   "place": "Madrid",
+   "seen_in": "Gaceta de Madrid, 1851/6334, p. 4"
+  }
+ ],
+ "readings": [
+  {
+   "source": "tor04",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n062",
+   "images_read": "2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n066",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n067",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n074",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n079",
+   "images_read": "2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n083",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n091",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n093",
+   "images_read": "2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n094",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n096",
+   "images_read": "2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n098",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n100",
+   "images_read": "2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n108",
+   "images_read": "2-3",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cie34",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ama51",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "lav53",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "gal57",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "viz58",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "lav65",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "nin73",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
