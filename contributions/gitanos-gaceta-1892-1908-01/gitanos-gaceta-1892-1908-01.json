@@ -1,0 +1,2503 @@
+{
+ "schema": 3,
+ "batch": "gitanos-gaceta-1892-1908-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-gaceta-1892-1908-01/report.md"
+ ],
+ "sources": {
+  "g18921226": {
+   "shelfmark": "Gaceta de Madrid, 1892/361",
+   "type": "gazette",
+   "date": "1892-12-26",
+   "url": "https://www.boe.es/gazeta/dias/1892/12/26/pdfs/GMD-1892-361.pdf",
+   "method": "image"
+  },
+  "g18930927": {
+   "id": "F-031d87b03781",
+   "shelfmark": "Gaceta de Madrid, 1893/270",
+   "type": "gazette",
+   "date": "1893-09-27",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1893/270/A01155-01158.pdf",
+   "method": "image"
+  },
+  "g18970228": {
+   "shelfmark": "Gaceta de Madrid, 1897/59",
+   "type": "gazette",
+   "date": "1897-02-28",
+   "url": "https://www.boe.es/gazeta/dias/1897/02/28/pdfs/GMD-1897-59.pdf",
+   "method": "image"
+  },
+  "g19050815": {
+   "shelfmark": "Gaceta de Madrid, 1905/227",
+   "type": "gazette",
+   "date": "1905-08-15",
+   "url": "https://www.boe.es/gazeta/dias/1905/08/15/pdfs/GMD-1905-227.pdf",
+   "method": "image"
+  },
+  "g19050827": {
+   "id": "F-e4dcc5585a41",
+   "shelfmark": "Gaceta de Madrid, 1905/239",
+   "type": "gazette",
+   "date": "1905-08-27",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1905/239/A00769-00771.pdf",
+   "method": "image"
+  },
+  "g19081019": {
+   "id": "F-0f1a1813a801",
+   "shelfmark": "Gaceta de Madrid, 1908/293",
+   "type": "gazette",
+   "date": "1908-10-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1908/293/A00291-00298.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "agu": {
+   "name": "Agustín o Joaquín",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano que quizá vivía en Villanueva de la Serena. En 1892 lo buscaban en Badajoz por un hurto de caballerías. El juez no estaba seguro de su nombre."
+  },
+  "esc": {
+   "name": "Escolástico Amores",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Habló en la feria de Zafra con un gitano al que buscaban en 1892 por un hurto de caballerías."
+  },
+  "mim": {
+   "name": "María Isabel Molina Moreno",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana de Los Corrales, en Sevilla, de 34 años y casada. En 1892 la buscaban en Huesca por hurto. No encontraban su partida de nacimiento."
+  },
+  "mimf": {
+   "name": "Isidro",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Padre de María Isabel Molina Moreno, según el aviso del juez. No se dice su apellido."
+  },
+  "mimm": {
+   "name": "Ana",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Madre de María Isabel Molina Moreno, según el aviso del juez. No se dice su apellido."
+  },
+  "mqm": {
+   "name": "Manuel Quirós Montoya",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano soltero, de treinta años. La noche del 14 de diciembre de 1892 se escapó de la cárcel de Illescas con otros tres presos."
+  },
+  "msj": {
+   "name": "Manuel Santiago Juzgado",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Jornalero de Madrid, de 23 años. Se escapó de la cárcel de Illescas en diciembre de 1892."
+  },
+  "mpl": {
+   "name": "Manuel Pérez López",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Preso soltero que se escapó de la cárcel de Illescas en diciembre de 1892."
+  },
+  "sfs": {
+   "name": "Saturnino Fuentes Sánchez",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Preso de 38 años que se escapó de la cárcel de Illescas en diciembre de 1892."
+  },
+  "vac": {
+   "name": "Víctor Acosta Moreno",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecino de Cheles. En agosto de 1893 se escapó de la cárcel de su pueblo, donde estaba de paso. Lo apodaban «el gitano», y el aviso no dice si lo era."
+  },
+  "jro": {
+   "name": "José Romero Rodríguez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Marido de María García, gitana de Málaga. En 1897 el juez de Marchena los llamó a declarar por un hurto de caballerías. A él lo llamaban el Bizco."
+  },
+  "mga": {
+   "name": "María García",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana de Málaga, casada con José Romero, el Bizco. En 1897 la llamaron a declarar en Marchena por un hurto de caballerías."
+  },
+  "brn": {
+   "name": "la Bernarda",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Suegra de José Romero, el Bizco. En 1897 el juez de Marchena usó su nombre para decir quién era él."
+  },
+  "jga": {
+   "name": "Josefa García",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecina de Málaga. En 1897 la llamaron a declarar en Marchena con María García y José Romero."
+  },
+  "amd": {
+   "name": "Antonio Moreno Díaz",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecino de Málaga, conocido también por Juan Sánchez Díaz. En 1897 lo llamaron a declarar en Marchena por un hurto de caballerías."
+  },
+  "ffo": {
+   "name": "Francisco Fernández Ortiz",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano y esquilador de 24 años, soltero, vecino de Belmonte. En 1905 lo llamaron en Moguer por una causa contra otro hombre."
+  },
+  "jli": {
+   "name": "Juan Ligero Casado",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecino de La Palma. En 1905 lo procesaban en Moguer por el hurto de un animal."
+  },
+  "jpv": {
+   "name": "Juan Prieto Vázquez",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecino de un lugar que el aviso llama Pola. Le robaron un animal, y en 1905 procesaban a Juan Ligero por ello."
+  },
+  "mij": {
+   "name": "Miguel Jiménez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "«Gitano ambulante», yerno de Juan Barrul, de Peñafiel. En julio de 1905 el juez de Roa lo buscaba por herir a Amadeo Jiménez."
+  },
+  "bar": {
+   "name": "Juan Barrul",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecino de Peñafiel, seguramente, y suegro de Miguel Jiménez. El juez de Roa lo nombró en 1905 para decir quién era su yerno."
+  },
+  "ama": {
+   "name": "Amadeo Jiménez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. Lo hirieron en 1905, o poco antes, y el juez de Roa procesó por ello a Miguel Jiménez."
+  },
+  "fal": {
+   "name": "Felipe Alunda Urrutia",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Esquilador de Saldías, en Navarra, de 36 años y casado. En 1905 un juez lo llamó «de raza gitana» y lo buscaba por herir a su hermano y a su cuñada.",
+   "life_story_es": "Había nacido en Saldías, en la montaña de Navarra. Era esquilador, estaba casado y no veía bien de noche. Vestía como la gente del país.\n\nEn julio de 1905 el juez de Pamplona lo buscaba. Lo acusaba de herir gravemente a su hermano, Pedro José, y a la mujer de este, Fernanda Urrutia. El juez escribió que era «de raza gitana». El aviso no cuenta la pelea ni qué pasó después.",
+   "spellings": [
+    "Felipe Alunda y Urrutia",
+    "Felipe Alunda Urrutia"
+   ]
+  },
+  "pal": {
+   "name": "Pedro José Alunda",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hermano del esquilador Felipe Alunda y marido de Fernanda Urrutia. En 1905 acusaron a Felipe de herirlos a los dos."
+  },
+  "fur": {
+   "name": "Fernanda Urrutia",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Mujer de Pedro José Alunda, en Navarra. En 1905 la hirieron, y acusaron a su cuñado, Felipe Alunda."
+  },
+  "izq": {
+   "name": "Fernando Izquierdo Jáuregui",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Abogado de veinte años. En 1905 lo buscaban por quedarse con dinero público. El aviso dice que vestía de pana, «como los gitanos»."
+  },
+  "afb": {
+   "name": "Antonio Fernández Bustamante",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. En junio de 1905 estaba detenido en Saelices con Juan Emilio Bustamante. Se fueron los dos una mañana, con los animales que les había quitado la Guardia Civil."
+  },
+  "jeb": {
+   "name": "Juan Emilio Bustamante",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. Se marchó de Saelices en junio de 1905, donde estaba detenido con Antonio Fernández Bustamante. El juez de Tarancón los llamó a declarar."
+  },
+  "mdm": {
+   "name": "Mariano de Motos Ferreruela",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano de Valladolid, tratante, de 17 años. En julio de 1905 lo buscaban con otros por un disparo y unas heridas. Llevaba chaqueta roja y sombrero cordobés."
+  },
+  "mdmf": {
+   "name": "Ramón",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Padre de Mariano de Motos Ferreruela, según el aviso del juez. No se dice su apellido."
+  },
+  "mdmm": {
+   "name": "Victoriana",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Madre de Mariano de Motos Ferreruela, según el aviso del juez. No se dice su apellido."
+  },
+  "gdo": {
+   "descriptor": "Gitano desconocido que estaba en el casino de Dolores el 9 de agosto de 1908",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "De unos treinta años, alto y grueso, con bigote. El juez lo buscaba por un disparo y unas heridas."
+  },
+  "jms": {
+   "name": "Juan Moreno Soto",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano de 21 años, nacido en Urdiain, en Navarra. En 1908 lo buscaban en el sur de Badajoz, con Carmen Pérez, por el hurto de cuatro yeguas.",
+   "spellings": [
+    "Juan Moreno Soto"
+   ]
+  },
+  "cpc": {
+   "name": "Carmen Pérez Cano",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana soltera de 23 años. En 1908 la llamaron a juicio en Badajoz con Juan Moreno Soto, por el hurto de cuatro yeguas. No tenía domicilio conocido."
+  },
+  "jmsf": {
+   "name": "Andrés",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Padre de Juan Moreno Soto, según el aviso del juez. No se dice su apellido."
+  },
+  "jmsm": {
+   "name": "Juana",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Madre de Juan Moreno Soto, según el aviso del juez. No se dice su apellido."
+  },
+  "fmc": {
+   "name": "Francisco Martínez Calvet",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecino de Los Santos de Maimona. En septiembre de 1908 le robaron una burra de un chozo de pastores."
+  },
+  "jct": {
+   "name": "Jenaro Cáceres Tarrasa",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Dueño de una burra joven que robaron en septiembre de 1908 en la dehesa del Moral, en Los Santos."
+  },
+  "ipm": {
+   "name": "Iluminado Paternino Moreno",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Esquilador de 22 años, de Puebla de Don Fadrique. En 1908 un juez militar de Córdoba lo buscaba por desertor. Lo llama «hijo de la gitana Dolores Moreno»."
+  },
+  "dmo": {
+   "name": "Dolores Moreno",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana, madre del esquilador Iluminado Paternino. En 1908 un juez militar la nombró para decir quién era su hijo, buscado por desertor."
+  }
+ },
+ "collectives": {
+  "sdo": {
+   "description_es": "Dos gitanos de unos 17 y 34 años, buscados en San Sebastián en 1897. Vestían como los labradores guipuzcoanos",
+   "type": "people_named_together",
+   "sex": "male",
+   "place": "San Sebastián (Gipuzkoa)",
+   "date": "1897-02-13",
+   "level": "main",
+   "source": "g18970228",
+   "page": "p. 11 del PDF"
+  },
+  "zgi": {
+   "description_es": "Unos gitanos desconocidos que pasaron por la dehesa del Moral, en Los Santos, camino de Llerena",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Los Santos de Maimona (Badajoz)",
+   "date": "1908-09-23",
+   "level": "main",
+   "source": "g19081019",
+   "page": "p. 10 del PDF"
+  }
+ },
+ "events": {
+  "vn16": {
+   "title_es": "El juez de Badajoz busca a un gitano «llamado Agustín o Joaquín» por un hurto de caballerías",
+   "type": "PROSECUTION",
+   "date": "1892-12-15",
+   "description_es": "Lo que se sabía de él era que había hablado del hurto con Escolástico Amores en la feria de Zafra.",
+   "source": "g18921226",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 5 del PDF",
+   "place": "Badajoz",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Badajoz"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "theft"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn17": {
+   "title_es": "El juez de Huesca manda prender a María Isabel Molina, gitana de Sevilla",
+   "type": "PROSECUTION",
+   "date": "1892-12-14",
+   "description_es": "La juzgaban por hurto con otras mujeres. No habían encontrado su partida de nacimiento, y ella no había acudido a las llamadas.",
+   "source": "g18921226",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 6 del PDF",
+   "place": "Huesca",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Huesca"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "theft"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn18": {
+   "title_es": "Cuatro presos se escapan de la cárcel de Illescas, uno de ellos gitano",
+   "type": "PROSECUTION",
+   "date": "1892-12-15",
+   "description_es": "La fuga fue la noche del 14 de diciembre. El aviso no dice por qué estaban presos.",
+   "source": "g18921226",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 6 del PDF",
+   "place": "Illescas (Toledo)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Illescas (Toledo)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "escape"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn19": {
+   "title_es": "El juez de Olivenza busca a Víctor Acosta, «el gitano», que se escapó de la cárcel de Cheles",
+   "type": "PROSECUTION",
+   "date": "1893-08-24",
+   "description_es": "Cumplía una pena y estaba allí de paso. Se escapó la mañana del 16 de agosto. En el aviso, «gitano» es un apodo.",
+   "source": "g18930927",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 7 del PDF",
+   "place": "Olivenza (Badajoz)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Cheles (Badajoz)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "escape"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn20": {
+   "title_es": "El juez de Marchena llama a declarar a José Romero, «el Bizco», y a su mujer, María García",
+   "type": "PROSECUTION",
+   "date": "1897-02-13",
+   "description_es": "También llama a otras dos personas de Málaga. Es por un hurto de caballerías. El aviso no dice de qué los acusa.",
+   "source": "g18970228",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 11 del PDF",
+   "place": "Marchena (Sevilla)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Málaga"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "theft"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn21": {
+   "title_es": "El juez de San Sebastián busca a dos gitanos vestidos como los labradores del país",
+   "type": "PROSECUTION",
+   "date": "1897-02-13",
+   "description_es": "Los acusaba del hurto de dos yeguas. No sabía cómo se llamaban.",
+   "source": "g18970228",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 11 del PDF",
+   "place": "San Sebastián (Gipuzkoa)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "San Sebastián (Gipuzkoa)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "theft"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn22": {
+   "title_es": "El juez de Moguer llama al esquilador Francisco Fernández en una causa contra otro hombre",
+   "type": "PROSECUTION",
+   "date": "1905-07-14",
+   "description_es": "El acusado de robar un animal era Juan Ligero, de La Palma. El aviso no dice para qué llama al esquilador.",
+   "source": "g19050815",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 12 del PDF",
+   "place": "Moguer (Huelva)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Moguer (Huelva)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "theft"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn23": {
+   "title_es": "El juez de Roa busca a Miguel Jiménez, «gitano ambulante», por herir a otro gitano, Amadeo Jiménez",
+   "type": "PROSECUTION",
+   "date": "1905-07-13",
+   "description_es": "Para identificarlo, el aviso dice que era yerno de Juan Barrul, de Peñafiel.",
+   "source": "g19050815",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 12 del PDF",
+   "place": "Roa (Burgos)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Roa (Burgos)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "wounding"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn24": {
+   "title_es": "El juez de Pamplona busca al esquilador Felipe Alunda, «de raza gitana», por herir a su hermano y a su cuñada",
+   "type": "PROSECUTION",
+   "date": "1905-07-28",
+   "description_es": "Los heridos eran Pedro José Alunda y su mujer, Fernanda Urrutia. El aviso dice que Felipe vestía como la gente del país.",
+   "source": "g19050827",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 6 del PDF",
+   "place": "Pamplona (Navarra)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Zubieta (Navarra)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "wounding"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn25": {
+   "title_es": "El juez de Salas de los Infantes busca a un abogado que vestía «como los gitanos»",
+   "type": "PROSECUTION",
+   "date": "1905-07-26",
+   "description_es": "Fernando Izquierdo tenía veinte años y lo acusaban de quedarse con dinero público. El aviso no dice que fuera gitano. Compara su ropa de pana con la de ellos.",
+   "source": "g19050827",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 6 del PDF",
+   "place": "Salas de los Infantes (Burgos)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Salas de los Infantes (Burgos)"
+    }
+   ],
+   "offences": [
+    "fraud_forgery"
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn26": {
+   "title_es": "El juez de Tarancón llama a dos gitanos que se fueron de Saelices estando detenidos",
+   "type": "PROSECUTION",
+   "date": "1905-07-28",
+   "description_es": "Se marcharon con los siete animales que les había quitado la Guardia Civil. El acusado es quien los guardaba, y a ellos los llama a declarar.",
+   "source": "g19050827",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 6 del PDF",
+   "place": "Tarancón (Cuenca)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Saelices (Cuenca)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "negligent_custody"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn27": {
+   "title_es": "Un juez de Valladolid busca a Mariano de Motos, tratante de 17 años, por un disparo y unas heridas",
+   "type": "PROSECUTION",
+   "date": "1905-07-22",
+   "description_es": "Lo procesaban con otros. El aviso no nombra a los heridos.",
+   "source": "g19050827",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 7 del PDF",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Valladolid"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "wounding",
+    "weapons_gambling"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn28": {
+   "title_es": "El juez de Dolores busca a un gitano desconocido que estuvo en el casino el día de un disparo",
+   "type": "PROSECUTION",
+   "date": "1908-10-08",
+   "description_es": "No sabía su nombre. El aviso cuenta cómo era y cómo vestía.",
+   "source": "g19081019",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 5 del PDF",
+   "place": "Dolores (Alicante)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Dolores (Alicante)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "wounding",
+    "weapons_gambling"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn29": {
+   "title_es": "La justicia de Fuente de Cantos llama a juicio a Juan Moreno y Carmen Pérez por el hurto de cuatro yeguas",
+   "type": "PROSECUTION",
+   "date": "1908-09-04",
+   "description_es": "El juez había cerrado la causa en agosto y los mandaba a la Audiencia de Badajoz. No se sabía dónde vivían.",
+   "source": "g19081019",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 6 del PDF",
+   "place": "Fuente de Cantos (Badajoz)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Fuente de Cantos (Badajoz)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "theft"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn30": {
+   "title_es": "El juez de Zafra sospecha de unos gitanos porque pasaron por la dehesa el día de un hurto",
+   "type": "PROSECUTION",
+   "date": "1908-10-02",
+   "description_es": "Faltaron dos burras de un chozo de pastores. El aviso no da otra razón para sospechar de ellos.",
+   "source": "g19081019",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 10 del PDF",
+   "place": "Zafra (Badajoz)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Los Santos de Maimona (Badajoz)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "theft"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn31": {
+   "title_es": "Un juez militar de Córdoba busca por desertor a Iluminado Paternino, «hijo de la gitana Dolores Moreno»",
+   "type": "PROSECUTION",
+   "date": "1908-09-19",
+   "description_es": "Era esquilador y soldado. El aviso no lo llama gitano a él, sino a su madre.",
+   "source": "g19081019",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 11 del PDF",
+   "place": "Córdoba",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Córdoba"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "desertion"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  }
+ },
+ "claims": [
+  {
+   "subject": "agu",
+   "predicate": "takes_part_in",
+   "source": "g18921226",
+   "page": "p. 5 del PDF",
+   "object": "vn16",
+   "value": "accused",
+   "quote": "sumario que instruyo por hurto de caballerías",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto de caballerías"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "agu",
+   "predicate": "group",
+   "source": "g18921226",
+   "page": "p. 5 del PDF",
+   "quote": "á un gitano llamado Agustín ó Joaquín, alto, delgado, pecoso de viruelas, nariz larga",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitano",
+   "stance": "affirms",
+   "date": "1892-12-15"
+  },
+  {
+   "subject": "agu",
+   "predicate": "resides_in",
+   "source": "g18921226",
+   "page": "p. 5 del PDF",
+   "quote": "se dice reside en Villanueva de la Serena",
+   "speaker": "judge",
+   "value": "Villanueva de la Serena (Badajoz)",
+   "date": "1892-12-15",
+   "modality": "alleged",
+   "interpretation_confidence": 85
+  },
+  {
+   "subject": "agu",
+   "predicate": "appearance",
+   "source": "g18921226",
+   "page": "p. 5 del PDF",
+   "quote": "á un gitano llamado Agustín ó Joaquín, alto, delgado, pecoso de viruelas, nariz larga",
+   "speaker": "judge",
+   "value": "Alto y delgado, de nariz larga, con marcas de viruela y un parche en la sien derecha",
+   "date": "1892-12-15"
+  },
+  {
+   "subject": "agu",
+   "predicate": "other",
+   "source": "g18921226",
+   "page": "p. 5 del PDF",
+   "quote": "conversó en la feria de Zafra acerca de dicho hurto con Escolástico Amores",
+   "speaker": "judge",
+   "value": "Habló del hurto en la feria de Zafra con Escolástico Amores",
+   "date": "1892-12-15"
+  },
+  {
+   "subject": "esc",
+   "predicate": "takes_part_in",
+   "source": "g18921226",
+   "page": "p. 5 del PDF",
+   "object": "vn16",
+   "value": "mentioned",
+   "quote": "conversó en la feria de Zafra acerca de dicho hurto con Escolástico Amores"
+  },
+  {
+   "subject": "mim",
+   "predicate": "takes_part_in",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "object": "vn17",
+   "value": "accused",
+   "quote": "la causa que contra la misma y otras se instruye sobre hurto",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "mim",
+   "predicate": "group",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "quote": "á María Isabel Molina Moreno, casada, de treinta y cuatro años de edad, hija de Isidro y de Ana, natural de Los Corrales (Sevilla), gitana",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitana",
+   "stance": "affirms",
+   "date": "1892-12-14"
+  },
+  {
+   "subject": "mim",
+   "predicate": "age",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "quote": "á María Isabel Molina Moreno, casada, de treinta y cuatro años de edad, hija de Isidro y de Ana, natural de Los Corrales (Sevilla), gitana",
+   "speaker": "judge",
+   "value": "34 años",
+   "date": "1892-12-14"
+  },
+  {
+   "subject": "mim",
+   "predicate": "marital_status",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "quote": "á María Isabel Molina Moreno, casada, de treinta y cuatro años de edad, hija de Isidro y de Ana, natural de Los Corrales (Sevilla), gitana",
+   "speaker": "judge",
+   "value": "casada",
+   "date": "1892-12-14"
+  },
+  {
+   "subject": "mim",
+   "predicate": "native_of",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "quote": "á María Isabel Molina Moreno, casada, de treinta y cuatro años de edad, hija de Isidro y de Ana, natural de Los Corrales (Sevilla), gitana",
+   "speaker": "judge",
+   "value": "Los Corrales (Sevilla)"
+  },
+  {
+   "subject": "mim",
+   "predicate": "appearance",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "quote": "de un metro 550 milímetros de estatura, de tez muy tostada, enjuta de rostro, pelo negro, ojos pardos",
+   "speaker": "judge",
+   "value": "1,55 metros de altura, piel muy tostada, cara delgada, pelo negro y ojos pardos",
+   "date": "1892-12-14"
+  },
+  {
+   "subject": "mim",
+   "predicate": "other",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "quote": "por no haberse podido aportar su partida de nacimiento",
+   "speaker": "judge",
+   "value": "No habían podido encontrar su partida de nacimiento",
+   "date": "1892-12-14"
+  },
+  {
+   "subject": "mimf",
+   "predicate": "father_of",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "quote": "á María Isabel Molina Moreno, casada, de treinta y cuatro años de edad, hija de Isidro y de Ana, natural de Los Corrales (Sevilla), gitana",
+   "speaker": "judge",
+   "object": "mim"
+  },
+  {
+   "subject": "mimm",
+   "predicate": "mother_of",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "quote": "á María Isabel Molina Moreno, casada, de treinta y cuatro años de edad, hija de Isidro y de Ana, natural de Los Corrales (Sevilla), gitana",
+   "speaker": "judge",
+   "object": "mim"
+  },
+  {
+   "subject": "mqm",
+   "predicate": "takes_part_in",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "object": "vn18",
+   "value": "accused",
+   "quote": "se han fugado de la cárcel correccional de este partido los presos",
+   "offences": [
+    {
+     "code": "escape",
+     "words": "fugado"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "mqm",
+   "predicate": "group",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "quote": "no usa barba ni bigote, gitano",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitano",
+   "stance": "affirms",
+   "date": "1892-12-15"
+  },
+  {
+   "subject": "mqm",
+   "predicate": "age",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "quote": "Manuel Quirós Montoya, de treinta años de edad, soltero, color cetrino",
+   "speaker": "judge",
+   "value": "30 años",
+   "date": "1892-12-15"
+  },
+  {
+   "subject": "mqm",
+   "predicate": "marital_status",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "quote": "Manuel Quirós Montoya, de treinta años de edad, soltero, color cetrino",
+   "speaker": "judge",
+   "value": "soltero",
+   "date": "1892-12-15"
+  },
+  {
+   "subject": "mqm",
+   "predicate": "appearance",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "quote": "color cetrino, ojos pardos, de regulares carnes",
+   "speaker": "judge",
+   "value": "De color cetrino, ojos pardos y carnes regulares, sin barba ni bigote",
+   "date": "1892-12-15"
+  },
+  {
+   "subject": "mqm",
+   "predicate": "dress",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "quote": "lleva una manta morellana con rayas azules y blancas",
+   "speaker": "judge",
+   "value": "Pantalón de pana, chaleco oscuro, chaqueta negra con forro rojo y manta morellana de rayas",
+   "date": "1892-12-15"
+  },
+  {
+   "subject": "msj",
+   "predicate": "takes_part_in",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "object": "vn18",
+   "value": "accused",
+   "quote": "se han fugado de la cárcel correccional de este partido los presos",
+   "offences": [
+    {
+     "code": "escape",
+     "words": "fugado"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "mpl",
+   "predicate": "takes_part_in",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "object": "vn18",
+   "value": "accused",
+   "quote": "se han fugado de la cárcel correccional de este partido los presos",
+   "offences": [
+    {
+     "code": "escape",
+     "words": "fugado"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "sfs",
+   "predicate": "takes_part_in",
+   "source": "g18921226",
+   "page": "p. 6 del PDF",
+   "object": "vn18",
+   "value": "accused",
+   "quote": "se han fugado de la cárcel correccional de este partido los presos",
+   "offences": [
+    {
+     "code": "escape",
+     "words": "fugado"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "vac",
+   "predicate": "takes_part_in",
+   "source": "g18930927",
+   "page": "p. 7 del PDF",
+   "object": "vn19",
+   "value": "accused",
+   "quote": "por haber evadido en la mañana del 16 del corriente de la cárcel de Cheles",
+   "offences": [
+    {
+     "code": "escape",
+     "words": "evadido"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "vac",
+   "predicate": "called",
+   "source": "g18930927",
+   "page": "p. 7 del PDF",
+   "quote": "Víctor Acosta Moreno, alias el gitano, vecino de Cheles",
+   "speaker": "judge",
+   "value": "el gitano (apodo)",
+   "term": "el gitano",
+   "date": "1893-08-24"
+  },
+  {
+   "subject": "vac",
+   "predicate": "vecino_of",
+   "source": "g18930927",
+   "page": "p. 7 del PDF",
+   "quote": "Víctor Acosta Moreno, alias el gitano, vecino de Cheles",
+   "speaker": "judge",
+   "value": "Cheles (Badajoz)",
+   "date": "1893-08-24"
+  },
+  {
+   "subject": "vac",
+   "predicate": "group",
+   "source": "g18930927",
+   "page": "p. 7 del PDF",
+   "quote": "Víctor Acosta Moreno, alias el gitano, vecino de Cheles",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "el gitano",
+   "stance": "reports",
+   "date": "1893-08-24",
+   "interpretation_confidence": 60,
+   "note": "Es solo un apodo. No prueba que lo tuvieran por gitano"
+  },
+  {
+   "subject": "jro",
+   "predicate": "takes_part_in",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "object": "vn20",
+   "value": "witness",
+   "quote": "á José Romero Rodríguez, conocido por el Bizco, yerno de la Bernarda; á la mujer María García, gitana, esposa del primero"
+  },
+  {
+   "subject": "jro",
+   "predicate": "vecino_of",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "quote": "vecinos de Málaga",
+   "speaker": "judge",
+   "value": "Málaga",
+   "date": "1897-02-13",
+   "interpretation_confidence": 88
+  },
+  {
+   "subject": "mga",
+   "predicate": "takes_part_in",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "object": "vn20",
+   "value": "witness",
+   "quote": "á José Romero Rodríguez, conocido por el Bizco, yerno de la Bernarda; á la mujer María García, gitana, esposa del primero"
+  },
+  {
+   "subject": "mga",
+   "predicate": "vecino_of",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "quote": "vecinos de Málaga",
+   "speaker": "judge",
+   "value": "Málaga",
+   "date": "1897-02-13",
+   "interpretation_confidence": 88
+  },
+  {
+   "subject": "jga",
+   "predicate": "takes_part_in",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "object": "vn20",
+   "value": "witness",
+   "quote": "á Josefa García y Antonio Moreno Díaz, conocido por Juan Sánchez Díaz, vecinos de Málaga"
+  },
+  {
+   "subject": "jga",
+   "predicate": "vecino_of",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "quote": "vecinos de Málaga",
+   "speaker": "judge",
+   "value": "Málaga",
+   "date": "1897-02-13",
+   "interpretation_confidence": 88
+  },
+  {
+   "subject": "amd",
+   "predicate": "takes_part_in",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "object": "vn20",
+   "value": "witness",
+   "quote": "á Josefa García y Antonio Moreno Díaz, conocido por Juan Sánchez Díaz, vecinos de Málaga"
+  },
+  {
+   "subject": "amd",
+   "predicate": "vecino_of",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "quote": "vecinos de Málaga",
+   "speaker": "judge",
+   "value": "Málaga",
+   "date": "1897-02-13",
+   "interpretation_confidence": 88
+  },
+  {
+   "subject": "mga",
+   "predicate": "group",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "quote": "á José Romero Rodríguez, conocido por el Bizco, yerno de la Bernarda; á la mujer María García, gitana, esposa del primero",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitana",
+   "stance": "affirms",
+   "date": "1897-02-13"
+  },
+  {
+   "subject": "mga",
+   "predicate": "spouse_of",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "quote": "á la mujer María García, gitana, esposa del primero",
+   "speaker": "judge",
+   "object": "jro"
+  },
+  {
+   "subject": "brn",
+   "predicate": "relative_of",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "quote": "yerno de la Bernarda",
+   "speaker": "judge",
+   "object": "jro",
+   "value": "suegra"
+  },
+  {
+   "subject": "jro",
+   "predicate": "called",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "quote": "á José Romero Rodríguez, conocido por el Bizco, yerno de la Bernarda; á la mujer María García, gitana, esposa del primero",
+   "speaker": "judge",
+   "value": "el Bizco (apodo)",
+   "term": "el Bizco",
+   "date": "1897-02-13"
+  },
+  {
+   "subject": "amd",
+   "predicate": "called",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "quote": "á Josefa García y Antonio Moreno Díaz, conocido por Juan Sánchez Díaz, vecinos de Málaga",
+   "speaker": "judge",
+   "value": "También lo llamaban Juan Sánchez Díaz",
+   "term": "Juan Sánchez Díaz",
+   "date": "1897-02-13"
+  },
+  {
+   "subject": "brn",
+   "predicate": "mother_of",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "object": "mga",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "note": "José Romero es yerno de la Bernarda y marido de María García. Si no hubo otro matrimonio, la Bernarda es madre de María",
+   "probability": 80,
+   "arguments": [
+    "José Romero es yerno de la Bernarda y marido de María García.",
+    "Pudo tener una mujer anterior, hija de la Bernarda. El aviso no lo aclara."
+   ]
+  },
+  {
+   "subject": "sdo",
+   "predicate": "takes_part_in",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "object": "vn21",
+   "value": "accused",
+   "quote": "causa que se les sigue por hurto de dos yeguas",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto de dos yeguas"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "sdo",
+   "predicate": "group",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "quote": "á dos gitanos, uno de ellos de unos diez y siete años de edad, moreno, bajo, vistiendo al estilo de los labradores de esta provincia",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1897-02-13"
+  },
+  {
+   "subject": "sdo",
+   "predicate": "other",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "quote": "á dos gitanos, uno de ellos de unos diez y siete años de edad, moreno, bajo, vistiendo al estilo de los labradores de esta provincia",
+   "speaker": "judge",
+   "value": "Vestían como los labradores de la provincia",
+   "date": "1897-02-13"
+  },
+  {
+   "subject": "sdo",
+   "predicate": "size",
+   "source": "g18970228",
+   "page": "p. 11 del PDF",
+   "quote": "á dos gitanos",
+   "speaker": "judge",
+   "value": "2 personas",
+   "measures": [
+    {
+     "amount": "2 person",
+     "aspect": "other",
+     "origin": "stated",
+     "words": "dos gitanos"
+    }
+   ]
+  },
+  {
+   "subject": "ffo",
+   "predicate": "takes_part_in",
+   "source": "g19050815",
+   "page": "p. 12 del PDF",
+   "object": "vn22",
+   "value": "witness",
+   "quote": "para la práctica de una diligencia acordada en causa que instruyo contra Juan Ligero Casado",
+   "note": "El aviso no dice en qué calidad lo llaman"
+  },
+  {
+   "subject": "ffo",
+   "predicate": "group",
+   "source": "g19050815",
+   "page": "p. 12 del PDF",
+   "quote": "al gitano Francisco Fernández Ortiz, vecino de Belmonte, en calle Veredilla",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitano",
+   "stance": "affirms",
+   "date": "1905-07-14"
+  },
+  {
+   "subject": "ffo",
+   "predicate": "age",
+   "source": "g19050815",
+   "page": "p. 12 del PDF",
+   "quote": "de veinticuatro años de edad, soltero, esquilador",
+   "speaker": "judge",
+   "value": "24 años",
+   "date": "1905-07-14"
+  },
+  {
+   "subject": "ffo",
+   "predicate": "marital_status",
+   "source": "g19050815",
+   "page": "p. 12 del PDF",
+   "quote": "de veinticuatro años de edad, soltero, esquilador",
+   "speaker": "judge",
+   "value": "soltero",
+   "date": "1905-07-14"
+  },
+  {
+   "subject": "ffo",
+   "predicate": "occupation",
+   "source": "g19050815",
+   "page": "p. 12 del PDF",
+   "quote": "soltero, esquilador",
+   "speaker": "judge",
+   "value": "esquilador",
+   "term": "esquilador",
+   "date": "1905-07-14"
+  },
+  {
+   "subject": "ffo",
+   "predicate": "other",
+   "source": "g19050815",
+   "page": "p. 12 del PDF",
+   "quote": "al gitano Francisco Fernández Ortiz, vecino de Belmonte, en calle Veredilla",
+   "speaker": "judge",
+   "value": "Era vecino de Belmonte, en la calle Veredilla. El aviso no dice cuál de los pueblos de ese nombre",
+   "date": "1905-07-14"
+  },
+  {
+   "subject": "jli",
+   "predicate": "takes_part_in",
+   "source": "g19050815",
+   "page": "p. 12 del PDF",
+   "object": "vn22",
+   "value": "accused",
+   "quote": "causa que instruyo contra Juan Ligero Casado, vecino de La Palma, por hurto de una caballería menor",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto de una caballería menor"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "jpv",
+   "predicate": "takes_part_in",
+   "source": "g19050815",
+   "page": "p. 12 del PDF",
+   "object": "vn22",
+   "value": "victim",
+   "quote": "de la propiedad de Juan Prieto Vázquez, vecino de la villa de Pola",
+   "harms": [
+    {
+     "code": "dispossession",
+     "words": "hurto de una caballería menor"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "mij",
+   "predicate": "takes_part_in",
+   "source": "g19050815",
+   "page": "p. 12 del PDF",
+   "object": "vn23",
+   "value": "accused",
+   "quote": "la causa que se sigue por lesiones al gitano Amadeo Jiménez",
+   "offences": [
+    {
+     "code": "wounding",
+     "words": "lesiones"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "mij",
+   "predicate": "group",
+   "source": "g19050815",
+   "page": "p. 12 del PDF",
+   "quote": "al procesado Miguel Jiménez, gitano ambulante, que se dice yerno de Juan Barrul, vecino de Peñafiel",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitano ambulante",
+   "stance": "affirms",
+   "date": "1905-07-13"
+  },
+  {
+   "subject": "bar",
+   "predicate": "relative_of",
+   "source": "g19050815",
+   "page": "p. 12 del PDF",
+   "quote": "que se dice yerno de Juan Barrul",
+   "speaker": "judge",
+   "object": "mij",
+   "value": "suegro",
+   "modality": "alleged"
+  },
+  {
+   "subject": "bar",
+   "predicate": "vecino_of",
+   "source": "g19050815",
+   "page": "p. 12 del PDF",
+   "quote": "Juan Barrul, vecino de Peñafiel",
+   "speaker": "judge",
+   "value": "Peñafiel (Valladolid)",
+   "date": "1905-07-13",
+   "interpretation_confidence": 85
+  },
+  {
+   "subject": "ama",
+   "predicate": "takes_part_in",
+   "source": "g19050815",
+   "page": "p. 12 del PDF",
+   "object": "vn23",
+   "value": "victim",
+   "quote": "lesiones al gitano Amadeo Jiménez",
+   "harms": [
+    {
+     "code": "blows",
+     "words": "lesiones"
+    }
+   ],
+   "modality": "alleged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "ama",
+   "predicate": "group",
+   "source": "g19050815",
+   "page": "p. 12 del PDF",
+   "quote": "lesiones al gitano Amadeo Jiménez",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitano",
+   "stance": "affirms",
+   "date": "1905-07-13"
+  },
+  {
+   "subject": "fal",
+   "predicate": "takes_part_in",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "object": "vn24",
+   "value": "accused",
+   "quote": "lesiones graves á su hermano Pedro José Alunda y á la esposa de éste Fernanda Urrutia",
+   "offences": [
+    {
+     "code": "wounding",
+     "words": "lesiones graves"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "fal",
+   "predicate": "group",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "al procesado Felipe Alunda y Urrutia, de raza gitana",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "de raza gitana",
+   "stance": "affirms",
+   "date": "1905-07-28"
+  },
+  {
+   "subject": "fal",
+   "predicate": "age",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "de treinta y seis años de edad, casado, esquilador",
+   "speaker": "judge",
+   "value": "36 años",
+   "date": "1905-07-28"
+  },
+  {
+   "subject": "fal",
+   "predicate": "marital_status",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "de treinta y seis años de edad, casado, esquilador",
+   "speaker": "judge",
+   "value": "casado",
+   "date": "1905-07-28"
+  },
+  {
+   "subject": "fal",
+   "predicate": "occupation",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "casado, esquilador",
+   "speaker": "judge",
+   "value": "esquilador",
+   "term": "esquilador",
+   "date": "1905-07-28"
+  },
+  {
+   "subject": "fal",
+   "predicate": "native_of",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "natural de Saldias",
+   "speaker": "judge",
+   "value": "Saldías (Navarra)"
+  },
+  {
+   "subject": "fal",
+   "predicate": "vecino_of",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "vecino de Rubieta",
+   "speaker": "judge",
+   "value": "Zubieta (Navarra)",
+   "date": "1905-07-28",
+   "interpretation_confidence": 88,
+   "note": "El aviso escribe «Rubieta». Zubieta está al lado de Saldías, y no conocemos ningún Rubieta"
+  },
+  {
+   "subject": "fal",
+   "predicate": "appearance",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "color muy moreno, pelo negro, barba poblada, negra, afeitada, algo cargado de hombros",
+   "speaker": "judge",
+   "value": "Muy moreno, de pelo negro y algo cargado de hombros",
+   "date": "1905-07-28"
+  },
+  {
+   "subject": "fal",
+   "predicate": "dress",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "viste al estilo del país",
+   "speaker": "judge",
+   "value": "Vestía como la gente del país",
+   "date": "1905-07-28"
+  },
+  {
+   "subject": "fal",
+   "predicate": "health",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "padece de hemenelopia ó ceguera nocturna",
+   "speaker": "judge",
+   "value": "No veía de noche",
+   "date": "1905-07-28"
+  },
+  {
+   "subject": "pal",
+   "predicate": "takes_part_in",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "object": "vn24",
+   "value": "victim",
+   "quote": "lesiones graves á su hermano Pedro José Alunda y á la esposa de éste Fernanda Urrutia",
+   "harms": [
+    {
+     "code": "blows",
+     "words": "lesiones graves"
+    }
+   ],
+   "modality": "alleged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "fur",
+   "predicate": "takes_part_in",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "object": "vn24",
+   "value": "victim",
+   "quote": "lesiones graves á su hermano Pedro José Alunda y á la esposa de éste Fernanda Urrutia",
+   "harms": [
+    {
+     "code": "blows",
+     "words": "lesiones graves"
+    }
+   ],
+   "modality": "alleged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "fal",
+   "predicate": "sibling_of",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "lesiones graves á su hermano Pedro José Alunda y á la esposa de éste Fernanda Urrutia",
+   "speaker": "judge",
+   "object": "pal"
+  },
+  {
+   "subject": "fur",
+   "predicate": "spouse_of",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "lesiones graves á su hermano Pedro José Alunda y á la esposa de éste Fernanda Urrutia",
+   "speaker": "judge",
+   "object": "pal"
+  },
+  {
+   "subject": "fur",
+   "predicate": "relative_of",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "lesiones graves á su hermano Pedro José Alunda y á la esposa de éste Fernanda Urrutia",
+   "speaker": "judge",
+   "object": "fal",
+   "value": "cuñada"
+  },
+  {
+   "subject": "izq",
+   "predicate": "takes_part_in",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "object": "vn25",
+   "value": "accused",
+   "quote": "el delito de malversación de caudales públicos contra Fernando Izquierdo Jáuregui",
+   "offences": [
+    {
+     "code": "fraud_forgery",
+     "words": "malversación de caudales públicos"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "izq",
+   "predicate": "dress",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "viste pantalón y chaqueta de pana, como los gitanos",
+   "speaker": "judge",
+   "value": "Pantalón y chaqueta de pana, «como los gitanos»",
+   "date": "1905-07-26"
+  },
+  {
+   "subject": "izq",
+   "predicate": "occupation",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "casado, Abogado, hijo de Fernando y Agustina",
+   "speaker": "judge",
+   "value": "abogado",
+   "term": "Abogado",
+   "date": "1905-07-26"
+  },
+  {
+   "subject": "afb",
+   "predicate": "takes_part_in",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "object": "vn26",
+   "value": "witness",
+   "quote": "comparezcan en este Juzgado á prestar declaración en el sumario que pende en el mismo por infidelidad en la custodia de presos"
+  },
+  {
+   "subject": "afb",
+   "predicate": "group",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "á los gitanos Antonio Fernández Bustamante y Juan Emilio Bustamante",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1905-07-28"
+  },
+  {
+   "subject": "afb",
+   "predicate": "other",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "estando detenidos en el pueblo de Saelices, se marcharon del mismo en la mañana del 30 de Junio último con siete caballerías menores, que les ocupó la Guardia civil",
+   "speaker": "judge",
+   "value": "Estaba detenido en Saelices y se fue el 30 de junio con siete animales que le había quitado la Guardia Civil",
+   "date": "1905-06-30"
+  },
+  {
+   "subject": "jeb",
+   "predicate": "takes_part_in",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "object": "vn26",
+   "value": "witness",
+   "quote": "comparezcan en este Juzgado á prestar declaración en el sumario que pende en el mismo por infidelidad en la custodia de presos"
+  },
+  {
+   "subject": "jeb",
+   "predicate": "group",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "á los gitanos Antonio Fernández Bustamante y Juan Emilio Bustamante",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1905-07-28"
+  },
+  {
+   "subject": "jeb",
+   "predicate": "other",
+   "source": "g19050827",
+   "page": "p. 6 del PDF",
+   "quote": "estando detenidos en el pueblo de Saelices, se marcharon del mismo en la mañana del 30 de Junio último con siete caballerías menores, que les ocupó la Guardia civil",
+   "speaker": "judge",
+   "value": "Estaba detenido en Saelices y se fue el 30 de junio con siete animales que le había quitado la Guardia Civil",
+   "date": "1905-06-30"
+  },
+  {
+   "subject": "mdm",
+   "predicate": "takes_part_in",
+   "source": "g19050827",
+   "page": "p. 7 del PDF",
+   "object": "vn27",
+   "value": "accused",
+   "quote": "la causa que con otros se le sigue sobre disparo de arma de fuego y lesiones",
+   "offences": [
+    {
+     "code": "wounding",
+     "words": "lesiones"
+    },
+    {
+     "code": "weapons_gambling",
+     "words": "disparo de arma de fuego"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "mdm",
+   "predicate": "group",
+   "source": "g19050827",
+   "page": "p. 7 del PDF",
+   "quote": "al procesado Mariano de Motos Ferreruela, de diez y siete años, gitano, tratante, natural de esta ciudad, hijo de Ramón y Victoriana",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitano",
+   "stance": "affirms",
+   "date": "1905-07-22"
+  },
+  {
+   "subject": "mdm",
+   "predicate": "age",
+   "source": "g19050827",
+   "page": "p. 7 del PDF",
+   "quote": "al procesado Mariano de Motos Ferreruela, de diez y siete años, gitano, tratante, natural de esta ciudad, hijo de Ramón y Victoriana",
+   "speaker": "judge",
+   "value": "17 años",
+   "date": "1905-07-22"
+  },
+  {
+   "subject": "mdm",
+   "predicate": "occupation",
+   "source": "g19050827",
+   "page": "p. 7 del PDF",
+   "quote": "al procesado Mariano de Motos Ferreruela, de diez y siete años, gitano, tratante, natural de esta ciudad, hijo de Ramón y Victoriana",
+   "speaker": "judge",
+   "value": "tratante",
+   "term": "tratante",
+   "date": "1905-07-22"
+  },
+  {
+   "subject": "mdm",
+   "predicate": "native_of",
+   "source": "g19050827",
+   "page": "p. 7 del PDF",
+   "quote": "al procesado Mariano de Motos Ferreruela, de diez y siete años, gitano, tratante, natural de esta ciudad, hijo de Ramón y Victoriana",
+   "speaker": "judge",
+   "value": "Valladolid"
+  },
+  {
+   "subject": "mdm",
+   "predicate": "appearance",
+   "source": "g19050827",
+   "page": "p. 7 del PDF",
+   "quote": "estatura alta, delgado, moreno",
+   "speaker": "judge",
+   "value": "Alto, delgado y moreno",
+   "date": "1905-07-22"
+  },
+  {
+   "subject": "mdm",
+   "predicate": "dress",
+   "source": "g19050827",
+   "page": "p. 7 del PDF",
+   "quote": "vestía pantalón de paño claro, chaqueta roja y sombrero cordobés blanco",
+   "speaker": "judge",
+   "value": "Pantalón claro, chaqueta roja y sombrero cordobés blanco",
+   "date": "1905-07-22"
+  },
+  {
+   "subject": "mdmf",
+   "predicate": "father_of",
+   "source": "g19050827",
+   "page": "p. 7 del PDF",
+   "quote": "al procesado Mariano de Motos Ferreruela, de diez y siete años, gitano, tratante, natural de esta ciudad, hijo de Ramón y Victoriana",
+   "speaker": "judge",
+   "object": "mdm"
+  },
+  {
+   "subject": "mdmm",
+   "predicate": "mother_of",
+   "source": "g19050827",
+   "page": "p. 7 del PDF",
+   "quote": "al procesado Mariano de Motos Ferreruela, de diez y siete años, gitano, tratante, natural de esta ciudad, hijo de Ramón y Victoriana",
+   "speaker": "judge",
+   "object": "mdm"
+  },
+  {
+   "subject": "gdo",
+   "predicate": "takes_part_in",
+   "source": "g19081019",
+   "page": "p. 5 del PDF",
+   "object": "vn28",
+   "value": "accused",
+   "quote": "la causa sobre lesiones y disparo de arma de fuego",
+   "offences": [
+    {
+     "code": "wounding",
+     "words": "lesiones"
+    },
+    {
+     "code": "weapons_gambling",
+     "words": "disparo de arma de fuego"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "gdo",
+   "predicate": "group",
+   "source": "g19081019",
+   "page": "p. 5 del PDF",
+   "quote": "á un gitano desconocido, que el día 9 de Agosto último se encontraba en el Casino de esta villa",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitano",
+   "stance": "affirms",
+   "date": "1908-10-08"
+  },
+  {
+   "subject": "gdo",
+   "predicate": "age",
+   "source": "g19081019",
+   "page": "p. 5 del PDF",
+   "quote": "de unos treinta años de edad, alto y grueso, color claro",
+   "speaker": "judge",
+   "value": "unos 30 años",
+   "date": "1908-10-08"
+  },
+  {
+   "subject": "gdo",
+   "predicate": "appearance",
+   "source": "g19081019",
+   "page": "p. 5 del PDF",
+   "quote": "de unos treinta años de edad, alto y grueso, color claro",
+   "speaker": "judge",
+   "value": "Alto y grueso, de color claro y pelo castaño, con bigote",
+   "date": "1908-10-08"
+  },
+  {
+   "subject": "gdo",
+   "predicate": "dress",
+   "source": "g19081019",
+   "page": "p. 5 del PDF",
+   "quote": "viste blusa azul, pantalón de pana color canela, sombrero claro de ala ancha y alpargatas blancas",
+   "speaker": "judge",
+   "value": "Blusa azul, pantalón de pana, sombrero claro de ala ancha y alpargatas blancas",
+   "date": "1908-10-08"
+  },
+  {
+   "subject": "jms",
+   "predicate": "takes_part_in",
+   "source": "g19081019",
+   "page": "p. 6 del PDF",
+   "object": "vn29",
+   "value": "accused",
+   "quote": "contra Juan Moreno Soto, hijo de Andrés y de Juana, de veintiún años de edad, natural de Urdiaín, y Carmen Pérez Cano, de veintitrés años de edad, ambos solteros, gitanos",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto de cuatro yeguas"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "jms",
+   "predicate": "group",
+   "source": "g19081019",
+   "page": "p. 6 del PDF",
+   "quote": "contra Juan Moreno Soto, hijo de Andrés y de Juana, de veintiún años de edad, natural de Urdiaín, y Carmen Pérez Cano, de veintitrés años de edad, ambos solteros, gitanos",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1908-09-04"
+  },
+  {
+   "subject": "jms",
+   "predicate": "marital_status",
+   "source": "g19081019",
+   "page": "p. 6 del PDF",
+   "quote": "ambos solteros, gitanos",
+   "speaker": "judge",
+   "value": "soltero",
+   "date": "1908-09-04"
+  },
+  {
+   "subject": "jms",
+   "predicate": "other",
+   "source": "g19081019",
+   "page": "p. 6 del PDF",
+   "quote": "sin domicilio conocido y de ignorado paradero",
+   "speaker": "judge",
+   "value": "No tenía domicilio conocido",
+   "date": "1908-09-04"
+  },
+  {
+   "subject": "cpc",
+   "predicate": "takes_part_in",
+   "source": "g19081019",
+   "page": "p. 6 del PDF",
+   "object": "vn29",
+   "value": "accused",
+   "quote": "contra Juan Moreno Soto, hijo de Andrés y de Juana, de veintiún años de edad, natural de Urdiaín, y Carmen Pérez Cano, de veintitrés años de edad, ambos solteros, gitanos",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto de cuatro yeguas"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "cpc",
+   "predicate": "group",
+   "source": "g19081019",
+   "page": "p. 6 del PDF",
+   "quote": "contra Juan Moreno Soto, hijo de Andrés y de Juana, de veintiún años de edad, natural de Urdiaín, y Carmen Pérez Cano, de veintitrés años de edad, ambos solteros, gitanos",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1908-09-04"
+  },
+  {
+   "subject": "cpc",
+   "predicate": "marital_status",
+   "source": "g19081019",
+   "page": "p. 6 del PDF",
+   "quote": "ambos solteros, gitanos",
+   "speaker": "judge",
+   "value": "soltera",
+   "date": "1908-09-04"
+  },
+  {
+   "subject": "cpc",
+   "predicate": "other",
+   "source": "g19081019",
+   "page": "p. 6 del PDF",
+   "quote": "sin domicilio conocido y de ignorado paradero",
+   "speaker": "judge",
+   "value": "No tenía domicilio conocido",
+   "date": "1908-09-04"
+  },
+  {
+   "subject": "jms",
+   "predicate": "age",
+   "source": "g19081019",
+   "page": "p. 6 del PDF",
+   "quote": "de veintiún años de edad",
+   "speaker": "judge",
+   "value": "21 años",
+   "date": "1908-09-04"
+  },
+  {
+   "subject": "cpc",
+   "predicate": "age",
+   "source": "g19081019",
+   "page": "p. 6 del PDF",
+   "quote": "de veintitrés años de edad",
+   "speaker": "judge",
+   "value": "23 años",
+   "date": "1908-09-04"
+  },
+  {
+   "subject": "jms",
+   "predicate": "native_of",
+   "source": "g19081019",
+   "page": "p. 6 del PDF",
+   "quote": "natural de Urdiaín",
+   "speaker": "judge",
+   "value": "Urdiain (Navarra)"
+  },
+  {
+   "subject": "jmsf",
+   "predicate": "father_of",
+   "source": "g19081019",
+   "page": "p. 6 del PDF",
+   "quote": "Juan Moreno Soto, hijo de Andrés y de Juana",
+   "speaker": "judge",
+   "object": "jms"
+  },
+  {
+   "subject": "jmsm",
+   "predicate": "mother_of",
+   "source": "g19081019",
+   "page": "p. 6 del PDF",
+   "quote": "Juan Moreno Soto, hijo de Andrés y de Juana",
+   "speaker": "judge",
+   "object": "jms"
+  },
+  {
+   "subject": "zgi",
+   "predicate": "takes_part_in",
+   "source": "g19081019",
+   "page": "p. 10 del PDF",
+   "object": "vn30",
+   "value": "accused",
+   "quote": "se supone que los autores de tal sustracción sean unos gitanos desconocidos que en la tarde de dicho día pasaron por la referida dehesa como en dirección á Llerena",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurtadas"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "zgi",
+   "predicate": "group",
+   "source": "g19081019",
+   "page": "p. 10 del PDF",
+   "quote": "se supone que los autores de tal sustracción sean unos gitanos desconocidos que en la tarde de dicho día pasaron por la referida dehesa como en dirección á Llerena",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1908-10-02"
+  },
+  {
+   "subject": "zgi",
+   "predicate": "other",
+   "source": "g19081019",
+   "page": "p. 10 del PDF",
+   "quote": "se supone que los autores de tal sustracción sean unos gitanos desconocidos que en la tarde de dicho día pasaron por la referida dehesa como en dirección á Llerena",
+   "speaker": "judge",
+   "value": "Sospechaban de ellos porque habían pasado por allí esa tarde",
+   "date": "1908-10-02"
+  },
+  {
+   "subject": "fmc",
+   "predicate": "takes_part_in",
+   "source": "g19081019",
+   "page": "p. 10 del PDF",
+   "object": "vn30",
+   "value": "victim",
+   "quote": "siendo el primero de dichos semovientes de la propiedad del Sr. Martínez, y el segundo de Jenaro Cáceres Tarrasa",
+   "harms": [
+    {
+     "code": "dispossession",
+     "words": "hurtadas"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "jct",
+   "predicate": "takes_part_in",
+   "source": "g19081019",
+   "page": "p. 10 del PDF",
+   "object": "vn30",
+   "value": "victim",
+   "quote": "siendo el primero de dichos semovientes de la propiedad del Sr. Martínez, y el segundo de Jenaro Cáceres Tarrasa",
+   "harms": [
+    {
+     "code": "dispossession",
+     "words": "hurtadas"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "ipm",
+   "predicate": "takes_part_in",
+   "source": "g19081019",
+   "page": "p. 11 del PDF",
+   "object": "vn31",
+   "value": "accused",
+   "quote": "el expediente que le instruyo por deserción",
+   "offences": [
+    {
+     "code": "desertion",
+     "words": "deserción"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "dmo",
+   "predicate": "group",
+   "source": "g19081019",
+   "page": "p. 11 del PDF",
+   "quote": "la gitana Dolores Moreno",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitana",
+   "stance": "affirms",
+   "date": "1908-09-19"
+  },
+  {
+   "subject": "dmo",
+   "predicate": "mother_of",
+   "source": "g19081019",
+   "page": "p. 11 del PDF",
+   "quote": "hijo de la gitana Dolores Moreno, soltero, de veintidós años de edad, esquilador",
+   "speaker": "judge",
+   "object": "ipm"
+  },
+  {
+   "subject": "ipm",
+   "predicate": "age",
+   "source": "g19081019",
+   "page": "p. 11 del PDF",
+   "quote": "hijo de la gitana Dolores Moreno, soltero, de veintidós años de edad, esquilador",
+   "speaker": "judge",
+   "value": "22 años",
+   "date": "1908-09-19"
+  },
+  {
+   "subject": "ipm",
+   "predicate": "marital_status",
+   "source": "g19081019",
+   "page": "p. 11 del PDF",
+   "quote": "hijo de la gitana Dolores Moreno, soltero, de veintidós años de edad, esquilador",
+   "speaker": "judge",
+   "value": "soltero",
+   "date": "1908-09-19"
+  },
+  {
+   "subject": "ipm",
+   "predicate": "occupation",
+   "source": "g19081019",
+   "page": "p. 11 del PDF",
+   "quote": "hijo de la gitana Dolores Moreno, soltero, de veintidós años de edad, esquilador",
+   "speaker": "judge",
+   "value": "esquilador",
+   "term": "esquilador",
+   "date": "1908-09-19"
+  },
+  {
+   "subject": "ipm",
+   "predicate": "native_of",
+   "source": "g19081019",
+   "page": "p. 11 del PDF",
+   "quote": "natural de Puebla de Don Fadrique, provincia de Granada",
+   "speaker": "judge",
+   "value": "Puebla de Don Fadrique (Granada)"
+  }
+ ],
+ "readings": [
+  {
+   "source": "g18921226",
+   "images_read": "Buscadas las palabras gitano, gitana, jitano y castellano nuevo en el texto automático de todo el número. Leídos en la imagen los avisos copiados: páginas 5, 6 del PDF",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g18930927",
+   "images_read": "Buscadas las palabras gitano, gitana, jitano y castellano nuevo en el texto automático de todo el número. Leídos en la imagen los avisos copiados: páginas 7 del PDF",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g18970228",
+   "images_read": "Buscadas las palabras gitano, gitana, jitano y castellano nuevo en el texto automático de todo el número. Leídos en la imagen los avisos copiados: páginas 11 del PDF",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g19050815",
+   "images_read": "Buscadas las palabras gitano, gitana, jitano y castellano nuevo en el texto automático de todo el número. Leídos en la imagen los avisos copiados: páginas 12 del PDF",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g19050827",
+   "images_read": "Buscadas las palabras gitano, gitana, jitano y castellano nuevo en el texto automático de todo el número. Leídos en la imagen los avisos copiados: páginas 6, 7 del PDF",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g19081019",
+   "images_read": "Buscadas las palabras gitano, gitana, jitano y castellano nuevo en el texto automático de todo el número. Leídos en la imagen los avisos copiados: páginas 5, 6, 10, 11 del PDF",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Más gitanos en la Gaceta de Madrid",
+   "seen_in": "Texto automático de los 13 números leídos",
+   "note": "Cada número leído tiene de uno a cinco avisos con gitanos. El texto automático de boe.es deja buscarlos. No se han buscado en otros números.",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "La familia Alunda en Navarra: los padres de Felipe y Pedro José",
+   "seen_in": "Gaceta de Madrid, 27-8-1905, p. 6",
+   "note": "Las partidas de Saldías y Zubieta, en el Archivo Diocesano de Pamplona. En el índice de Euskadi hay un Domingo Alunda Urrutia que bautizaba hijos en 1823, con los mismos apellidos y 46 años antes de que naciera Felipe.",
+   "groups": [
+    "COM.GITANO"
+   ]
+  }
+ ]
+}
