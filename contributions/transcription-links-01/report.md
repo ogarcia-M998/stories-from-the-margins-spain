@@ -24,11 +24,11 @@ Claims that stand and that a reader entered, without those that we deduce. Trial
 
 A program looked for the full name of the person (two words or more, in any spelling recorded) in the passages of the same source and, where both give one, of the same page. A name that two people of that source share was left out. Then:
 
-- `supports`: the word of the claim (name of a group, trade, place, relative, age, marital state) stands close to the name, with no other person between. A word inside the name itself never counts: Diego Canario is not from the Canaries because of his name.
+- `supports`: the word of the claim (name of a group, trade, place, relative, age, marital state) stands close to the name. For names of groups, trades and places, no word such as "son of", "wife of" or "widow" may stand between. A word inside the name itself never counts: Diego Canario is not from the Canaries because of his name.
 - `supports`, for lists: the heading or the closing words of a list in register 3684 of the Aragonese chancery carry the word applied ("fuerunt reconciliati sequentes"), and the name stands in that list in our report. The heading supports the claim. The line with the name is joined as `not_judged`.
 - `not_judged`: the passage names the person, and it is not certain that it carries the claim.
 
-**What was checked.** The model read the words around the name for most of the links about groups, kinship and places, and samples of 45 to 60 for trades, ages and marital state. It took out two claims about the wife of Domingo Machado, whose name differs, and tightened the rule after finding a wife's trade given to the husband. Nobody has read every link. No link was compared with the image.
+**What was checked.** The model read the words around the name for most of the 750 or so direct links about groups, kinship and places. For the 344 links to a list it read the headings and a sample of the names. For trades, ages and marital state it read samples of 45 to 60. It took out two claims about the wife of Domingo Machado, whose name differs, and tightened the rule after finding a wife's trade given to the husband. Nobody has read every link. No link was compared with the image.
 
 **Left out.** Five passages that held notes or words of ours, and four that had been withdrawn before for the same reason. Where our report took the words from the catalogue of the archive, the passage says so (`archive_staff`).
 
