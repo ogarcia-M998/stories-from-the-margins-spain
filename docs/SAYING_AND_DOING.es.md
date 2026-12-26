@@ -53,7 +53,7 @@ En 1761 Melchora Fernández Jiménez, presa de la Inquisición, dijo que varias 
 
 Y lo que no muestra todavía, fuera de esos ocho documentos:
 
-- **La pregunta.** Hay una manera de marcar que algo se preguntó, y hasta ahora ninguna afirmación la usa. Ningún campo dice a quién hablaba alguien.
+- **La pregunta.** Hay una manera de marcar que algo se preguntó y de unir a la pregunta cada respuesta. Su primer uso es [la familia Días, Castellón, 1739](../contributions/preguntas-respuestas-castellon-1739-01/report.md). Ningún campo dice a quién hablaba alguien.
 - **La mano.** Se puede nombrar al escribano de un suceso, pero nada lo une a las palabras.
 - **El efecto.** Ningún campo une una palabra con lo que vino después.
 

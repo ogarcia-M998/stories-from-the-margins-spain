@@ -51,7 +51,7 @@ In 1761 Melchora Fernández Jiménez, a prisoner of the Inquisition, said that s
 
 And what it does not show yet, outside those eight documents:
 
-- **The question.** There is a way to mark that something was asked, and no statement uses it so far. No field says to whom somebody was speaking.
+- **The question.** There is a way to mark that something was asked and to join each answer to it. Its first use is the [Días family, Castellón, 1739](../contributions/preguntas-respuestas-castellon-1739-01/report.md). No field says to whom somebody was speaking.
 - **The hand.** The clerk of an event can be named, but nothing ties the clerk to the words.
 - **The effect.** No field ties a word to what followed.
 

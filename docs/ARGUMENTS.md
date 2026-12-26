@@ -31,7 +31,7 @@ A lawsuit usually holds several texts: a claim, an answer, a ruling. A petition 
 | `kind` | `petition` `claim` `answer` `reply` `appeal` `ruling` `order` `letter` `report` `statement` `deed` `testament` `power_of_attorney` |
 | `date`, `place` | When and where |
 | `answers` | The texts that it replies to or decides on |
-| `reasons` | For decisions read whole: `given` or `none_given`. A decision without reasons is recorded as that, and nobody guesses the reason |
+| `reasons` | For decisions read whole: `given` or `none_given`. If what we read is an edition or summary that leaves the reasons out: `left_out_by_edition`, and which edition in the note. A decision without reasons is recorded as that, and nobody guesses the reason |
 | `asks_es`, `asks_en` | What the speaker wants |
 
 ### `arguments`: one reason, claim, denial, request or order
