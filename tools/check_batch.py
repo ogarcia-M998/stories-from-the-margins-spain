@@ -5,7 +5,7 @@ It says whether the batch is well formed and warns of what is unlikely. It canno
 import sys,os,glob,json,re
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE)
 os.environ['PROJECT_ROOT']=os.path.join(BASE,'contributions'); sys.path.insert(0,HERE)
-import validate as VA, find, passages as PS
+import validate as VA, find, passages as PS, vocabulary as V_
 from lib import source_key
 def files(arg):
     if os.path.isfile(arg): return [arg]
@@ -16,6 +16,7 @@ def places(p):
     for x in L:
         lost=[k for k in('id','name','type','country','lat','lon','radius_km','coordinate_origin') if x.get(k) in(None,'')]
         if lost: bad.append(f'{x.get("id") or x.get("name")}: missing {", ".join(lost)}')
+        if x.get('type') and x['type'] not in V_.VOCAB['place_type'] and os.path.basename(os.path.dirname(os.path.abspath(p))) not in loaded(): bad.append(f'{x.get("id")}: type "{x["type"]}" is not in the list ({", ".join(V_.VOCAB["place_type"])})')
         if not re.fullmatch(r'L-[a-z0-9-]+',str(x.get('id'))): bad.append(f'{x.get("id")}: the identifier is L- and lower case letters, figures and hyphens')
         if not(isinstance(x.get('lat'),(int,float)) and isinstance(x.get('lon'),(int,float)) and -90<=x['lat']<=90 and -180<=x['lon']<=180): bad.append(f'{x.get("id")}: impossible coordinates')
     old={r[0] for r in find.db().execute('SELECT id FROM places')}; new={x.get('id') for x in L}
