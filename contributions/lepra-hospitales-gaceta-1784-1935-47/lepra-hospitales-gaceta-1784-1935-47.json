@@ -1,0 +1,1423 @@
+{
+ "schema": 3,
+ "batch": "lepra-hospitales-gaceta-1784-1935-47",
+ "study": "medicine",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "lepra-hospitales-gaceta-1784-1935-47/report.md"
+ ],
+ "sources": {
+  "gra84": {
+   "shelfmark": "Gaceta de Madrid, 1784/038",
+   "type": "gazette",
+   "date": "1784-05-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1784/038/A00410-00411.pdf",
+   "method": "image"
+  },
+  "cas87": {
+   "shelfmark": "Gaceta de Madrid, 1787/024",
+   "type": "gazette",
+   "date": "1787-03-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1787/024/A00197-00198.pdf",
+   "method": "image"
+  },
+  "lep78": {
+   "shelfmark": "Gaceta de Madrid, 1878/008",
+   "type": "gazette",
+   "date": "1878-01-08",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1878/008/A00062-00062.pdf",
+   "method": "image"
+  },
+  "cir87": {
+   "shelfmark": "Gaceta de Madrid, 1887/067",
+   "type": "gazette",
+   "date": "1887-03-08",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1887/067/A00745-00746.pdf",
+   "method": "image"
+  },
+  "mod87": {
+   "shelfmark": "Gaceta de Madrid, 1887/076",
+   "type": "gazette",
+   "date": "1887-03-17",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1887/076/A00869-00869.pdf",
+   "method": "image"
+  },
+  "ali87": {
+   "shelfmark": "Gaceta de Madrid, 1887/296",
+   "type": "gazette",
+   "date": "1887-10-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1887/296/A00251-00251.pdf",
+   "method": "image"
+  },
+  "cir92": {
+   "shelfmark": "Gaceta de Madrid, 1892/048",
+   "type": "gazette",
+   "date": "1892-02-17",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1892/048/A00515-00515.pdf",
+   "method": "image"
+  },
+  "ord14": {
+   "shelfmark": "Gaceta de Madrid, 1914/063",
+   "type": "gazette",
+   "date": "1914-03-04",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1914/063/A00562-00563.pdf",
+   "method": "image"
+  },
+  "rec15": {
+   "shelfmark": "Gaceta de Madrid, 1915/314",
+   "type": "gazette",
+   "date": "1915-11-10",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1915/314/A00357-00357.pdf",
+   "method": "image"
+  },
+  "tra28": {
+   "shelfmark": "Gaceta de Madrid, 1928/319",
+   "type": "gazette",
+   "date": "1928-11-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1928/319/A01018-01018.pdf",
+   "method": "image"
+  },
+  "dec33": {
+   "shelfmark": "Gaceta de Madrid, 1933/249",
+   "type": "gazette",
+   "date": "1933-09-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1933/249/A01547-01548.pdf",
+   "method": "image"
+  },
+  "dec35": {
+   "shelfmark": "Gaceta de Madrid, 1935/254",
+   "type": "gazette",
+   "date": "1935-09-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1935/254/A02016-02018.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "gal": {
+   "name": "Juan López Gálvez",
+   "level": "connected",
+   "summary_es": "Capellán y encargado del hospital de San Lázaro de Granada. En 1784 pidió medidas contra la lepra.",
+   "sex": "male",
+   "spellings": [
+    "Juan Lopez Galvez"
+   ]
+  },
+  "inc": {
+   "descriptor": "Hombre lleno de llagas al que cuidaron en Castrojeriz",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Enfermo al que ningún hospital quiso admitir. El de San Antón de Castrojeriz lo cuidó más de tres meses, hasta que murió."
+  },
+  "viu": {
+   "descriptor": "Viuda pobre enferma en el hospital de Castrojeriz en 1787",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Viuda pobre a la que daban por incurable. La cuidaban en el hospital de San Antón de Castrojeriz."
+  },
+  "cod": {
+   "name": "Oswaldo Codina",
+   "level": "connected",
+   "summary_es": "Médico. En 1887 recorrió por su cuenta los pueblos de la zona de Denia para estudiar la lepra.",
+   "sex": "male"
+  }
+ },
+ "collectives": {
+  "lan": {
+   "description_es": "Personas con lepra del reino de Granada y de los obispados de Almería, Córdoba, Jaén y Málaga, 1784",
+   "type": "people_named_together",
+   "place": "Andalucía",
+   "source": "gra84",
+   "page": "pp. 410-411"
+  },
+  "tin": {
+   "description_es": "Muchachos con tiña de Granada, 1784",
+   "type": "people_named_together",
+   "place": "Granada",
+   "source": "gra84",
+   "page": "pp. 410-411"
+  },
+  "ant": {
+   "description_es": "Enfermos del «fuego de San Antón» atendidos en el hospital de Castrojeriz, 1780-1786",
+   "type": "people_named_together",
+   "place": "Castrojeriz",
+   "source": "cas87",
+   "page": "pp. 197-198"
+  },
+  "vil": {
+   "description_es": "Diez familias de Villaquirán de la Puebla que no podían trabajar por la nieve, 1787",
+   "type": "people_named_together",
+   "place": "Villaquirán de la Puebla",
+   "source": "cas87",
+   "page": "pp. 197-198"
+  },
+  "bar": {
+   "description_es": "Enfermos pobres de Barbastro socorridos en sus casas, 1785-1787",
+   "type": "people_named_together",
+   "place": "Barbastro",
+   "source": "cas87",
+   "page": "pp. 197-198"
+  },
+  "le8": {
+   "description_es": "Personas con lepra en España a las que se aplica la orden de 1878",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "lep78",
+   "page": "p. 62"
+  },
+  "ali": {
+   "description_es": "Personas con lepra en la provincia de Alicante, 1887",
+   "type": "people_named_together",
+   "place": "Provincia de Alicante",
+   "source": "ali87",
+   "page": "p. 251"
+  },
+  "fam": {
+   "description_es": "Familias de personas con lepra de la provincia de Alicante, 1887",
+   "type": "people_named_together",
+   "place": "Provincia de Alicante",
+   "source": "ali87",
+   "page": "p. 251"
+  },
+  "l14": {
+   "description_es": "Personas con lepra en España a las que mandan buscar y registrar, 1914-1928",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "ord14",
+   "page": "pp. 562-563"
+  },
+  "l33": {
+   "description_es": "Personas con lepra en España bajo las normas de la República, 1933-1935",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "dec33",
+   "page": "pp. 1547-1548"
+  }
+ },
+ "events": {
+  "gr4": {
+   "title_es": "Mandan llevar a San Lázaro a todas las personas con lepra de Granada, Jaén, Córdoba, Málaga y Almería",
+   "type": "RULE",
+   "date": "..1784-04-25",
+   "place": "Granada",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Los pueblos pagaban el viaje. Iban al hospital de Granada o al de Málaga aunque pudieran curarse apartados en su casa. A los enfermos de úlceras y cáncer con dinero sí se les permitía quedarse. El rey mandó hacer un hospital nuevo. Lo pidió el capellán Juan López Gálvez.",
+   "source": "gra84",
+   "page": "pp. 410-411",
+   "speaker": "administration",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "impacts": [
+    {
+     "group_code": "HEA.LEPROSY",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "region"
+    },
+    {
+     "group_code": "HEA.LEPROSY",
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "scope_ordered": "region"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Andalucía"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "ti4": {
+   "title_es": "Encierran a los muchachos con tiña de Granada en un hospital hasta que se curen",
+   "type": "RULE",
+   "date": "..1784-04-25",
+   "place": "Granada",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Allí tendrían un maestro y aprenderían un oficio. La orden dice que así no andarían por las calles contagiando a otros. Añade que, si no, solo servirían para «aumentar el número de los delinqüentes». Ellos no hablan en el texto.",
+   "source": "gra84",
+   "page": "pp. 410-411",
+   "speaker": "administration",
+   "groups": [
+    "HEA.HOSPITALISED"
+   ],
+   "impacts": [
+    {
+     "group_code": "HEA.HOSPITALISED",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Granada"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "an7": {
+   "title_es": "El hospital de San Antón de Castrojeriz atiende a 163 enfermos y mueren tres",
+   "type": "RELIEF",
+   "date": "1780..1786",
+   "place": "Castrojeriz",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Tenían males parecidos al «fuego sacro», que el pueblo llamaba de San Antón. Ponían carteles en Burgos, Santander, Osma y Calahorra para que fueran a curarse. A un hombre lleno de llagas, que ningún hospital quiso, lo cuidaron tres meses hasta su muerte.",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "speaker": "administration",
+   "groups": [
+    "HEA.HOSPITALISED"
+   ],
+   "date_kind": "within"
+  },
+  "vi7": {
+   "title_es": "El hospital de San Antón da pan a diez familias que la nieve dejó sin trabajo",
+   "type": "RELIEF",
+   "date": "1787-01-01..1787-02-25",
+   "place": "Villaquirán de la Puebla",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Fueron 300 panes y ocho fanegas de legumbres. El hospital daba además olla y pan a unos treinta pobres al día, y pan a los peregrinos de Santiago.",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "date_kind": "within"
+  },
+  "ba7": {
+   "title_es": "Barbastro da de comer en sus casas a los pobres enfermos de fiebres",
+   "type": "RELIEF",
+   "date": "1785-01-19..1787-01-31",
+   "place": "Barbastro",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Muchos no cabían en el hospital y morían por falta de alimento. Llegaron a ser 128 a la vez. Dos comisarios los visitaban y les miraban la casa y los pucheros, para ver si gastaban bien la limosna.",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "date_kind": "within"
+  },
+  "re8": {
+   "title_es": "España manda encerrar a los pobres con lepra y apartar en chozas o casas a los demás",
+   "type": "RULE",
+   "date": "1878-01-07",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Los pobres no podían salir del hospital hasta que un médico los declarara sanos. Quien pagaba su estancia podía irse cuando quisiera. A los que se quedaran en casa los apartarían de su familia. La orden pide impedir que las madres enfermas críen a sus hijos y avisar del riesgo de casarse con un enfermo.",
+   "source": "lep78",
+   "page": "p. 62",
+   "speaker": "administration",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "impacts": [
+    {
+     "group_code": "HEA.LEPROSY",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "HEA.LEPROSY",
+     "domain": "family",
+     "direction": "worsens",
+     "mechanism": "split_family",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "HEA.LEPROSY",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "es8": {
+   "title_es": "Los alcaldes deben hacer listas con el nombre y la familia de cada enfermo de lepra",
+   "type": "RULE",
+   "date": "1878-01-07..1892-02-16",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Pedían la edad, el oficio y dónde vivía. También qué padres, hermanos, hijos o cónyuge tenían la enfermedad. Se insistió en 1887, con un impreso, y en 1892. No hemos encontrado las listas. Si existen, dan nombres y parentescos de muchos enfermos.",
+   "source": "lep78",
+   "page": "p. 62",
+   "speaker": "administration",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "impacts": [
+    {
+     "group_code": "HEA.LEPROSY",
+     "domain": "liberty",
+     "direction": "undetermined",
+     "mechanism": "register",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "al7": {
+   "title_es": "La lepra se extiende por Denia, Pego y Parcent, y Alicante no construye el hospital",
+   "type": "MEASURE",
+   "date": "1878..1887-10-20",
+   "place": "Provincia de Alicante",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Se conocía en Denia y Pego desde fines del siglo XVIII. De allí pasó a Parcent y luego a los pueblos vecinos. En los partidos de Pego, Denia, Callosa y Villajoyosa pocos pueblos se libraban. Doce de 17 pueblos prometieron dinero para una leprosería. El Gobierno llama «triste espectáculo» a que la Diputación no la hiciera.",
+   "source": "ali87",
+   "page": "p. 251",
+   "speaker": "administration",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "date_kind": "within"
+  },
+  "e14": {
+   "title_es": "Mandan buscar y registrar a todas las personas con lepra pueblo por pueblo",
+   "type": "RULE",
+   "date": "1914-02-25..1928-11-12",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "La orden admite que lo hecho hasta entonces había sido un intento sin efecto. Pone de ejemplo un mapa de la lepra en Valencia. En 1915, diecisiete provincias no habían contestado. En 1928 había que avisar a Madrid cada vez que llevaran a un enfermo a una leprosería.",
+   "source": "ord14",
+   "page": "pp. 562-563",
+   "speaker": "administration",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "impacts": [
+    {
+     "group_code": "HEA.LEPROSY",
+     "domain": "liberty",
+     "direction": "undetermined",
+     "mechanism": "register",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "r33": {
+   "title_es": "La República obliga a vivir en una leprosería a los enfermos que contagian, si no pueden aislarse en casa",
+   "type": "RULE",
+   "date": "1933-09-02",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Si se iban sin permiso, el Gobierno podía pedir a jueces y autoridades sanitarias que los devolvieran. A cambio les reconoce derechos: cartas, libros y periódicos sin límite, salario si trabajaban y habitación para matrimonios. Ningún enfermo extranjero podía entrar en España.",
+   "source": "dec33",
+   "page": "pp. 1547-1548",
+   "speaker": "administration",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "impacts": [
+    {
+     "group_code": "HEA.LEPROSY",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "HEA.LEPROSY",
+     "domain": "occupation",
+     "direction": "mixed",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "r35": {
+   "title_es": "Separan de sus padres a los hijos de personas con lepra que no tengan dinero",
+   "type": "RULE",
+   "date": "1935-09-07",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Si los padres tenían medios, podían seguir juntos con una revisión al mes. Quien se aislaba en casa no podía ir a sitios públicos ni comer fuera. Si no obedecía, lo internaban a la fuerza. Si el enfermo mantenía a la familia, buscarían trabajo a otro familiar o le darían un subsidio. Este decreto sustituyó al de 1933.",
+   "source": "dec35",
+   "page": "pp. 2016-2018",
+   "speaker": "administration",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "impacts": [
+    {
+     "group_code": "HEA.LEPROSY",
+     "domain": "family",
+     "direction": "worsens",
+     "mechanism": "remove_children",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "HEA.LEPROSY",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    },
+    {
+     "place": "Granada"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "lan",
+   "predicate": "group",
+   "source": "gra84",
+   "page": "pp. 410-411",
+   "quote": "que lo mismo se execute con los leprosos, aunque puedan curarse con la insinuada separacion",
+   "date": "1784-04-25",
+   "speaker": "administration",
+   "value": "HEA.LEPROSY",
+   "term": "leprosos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lan",
+   "predicate": "takes_part_in",
+   "source": "gra84",
+   "page": "pp. 410-411",
+   "quote": "que lo mismo se execute con los leprosos, aunque puedan curarse con la insinuada separacion",
+   "date": "1784-04-25",
+   "speaker": "administration",
+   "object": "gr4",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gal",
+   "predicate": "takes_part_in",
+   "source": "gra84",
+   "page": "pp. 410-411",
+   "quote": "á representacion de D. Juan Lopez Galvez",
+   "date": "1784-04-25",
+   "speaker": "administration",
+   "object": "gr4",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gal",
+   "predicate": "occupation",
+   "source": "gra84",
+   "page": "pp. 410-411",
+   "quote": "D. Juan Lopez Galvez Capellan Mampostor",
+   "date": "1784-04-25",
+   "speaker": "administration",
+   "value": "capellán del hospital de San Lázaro",
+   "term_unconfirmed": "capellán del hospital de San Lázaro",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gal",
+   "predicate": "was_in",
+   "source": "gra84",
+   "page": "pp. 410-411",
+   "quote": "Capellan Mampostor del Hospital del S. Lázaro de esta Ciudad",
+   "date": "1784-04-25",
+   "speaker": "administration",
+   "value": "Granada",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tin",
+   "predicate": "group",
+   "source": "gra84",
+   "page": "pp. 410-411",
+   "quote": "que se recojan todos los tiñosos en este hospital sin permitirles salgan de él hasta estar buenos",
+   "date": "1784-04-25",
+   "speaker": "administration",
+   "value": "HEA.HOSPITALISED",
+   "term": "tiñosos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tin",
+   "predicate": "takes_part_in",
+   "source": "gra84",
+   "page": "pp. 410-411",
+   "quote": "que se recojan todos los tiñosos en este hospital sin permitirles salgan de él hasta estar buenos",
+   "date": "1784-04-25",
+   "speaker": "administration",
+   "object": "ti4",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tin",
+   "predicate": "other",
+   "source": "gra84",
+   "page": "pp. 410-411",
+   "quote": "un maestro que les enseñe la doctrina christiana y las primeras letras sin perjuicio de su aplicacion á algun oficio útil, que deberán aprender en la misma casa",
+   "date": "1784-04-25",
+   "speaker": "administration",
+   "value": "Aprenderían a leer y un oficio dentro del hospital",
+   "modality": "ordered"
+  },
+  {
+   "subject": "ant",
+   "predicate": "group",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "163 enfermos de ámbos sexôs",
+   "date": "1780..1786",
+   "speaker": "administration",
+   "value": "HEA.HOSPITALISED",
+   "term": "enfermos",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ant",
+   "predicate": "takes_part_in",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "163 enfermos de ámbos sexôs dolientes de enfermedades análogas al fuego sacro",
+   "date": "1780..1786",
+   "speaker": "administration",
+   "object": "an7",
+   "value": "beneficiary",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ant",
+   "predicate": "size",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "163 enfermos de ámbos sexôs",
+   "date": "1780..1786",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "helped",
+     "amount": "163 person",
+     "origin": "stated"
+    }
+   ],
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ant",
+   "predicate": "size",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "de los quales solo falleciéron 3",
+   "date": "1780..1786",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "died",
+     "amount": "3 person",
+     "origin": "stated"
+    }
+   ],
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ant",
+   "predicate": "was_in",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "situada extramuros de esta villa, se recibiéron desde el año de 1780 hasta el de 86 inclusive 163 enfermos",
+   "date": "1780..1786",
+   "speaker": "administration",
+   "value": "Castrojeriz",
+   "presence": "present",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "inc",
+   "predicate": "group",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "á quien se juzgó desde luego incurable",
+   "date": "1780..1786",
+   "speaker": "administration",
+   "value": "HEA.HOSPITALISED",
+   "term": "incurable",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "inc",
+   "predicate": "takes_part_in",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "se le mantuvo por mas de 3 meses hasta su fallecimiento",
+   "date": "1780..1786",
+   "speaker": "administration",
+   "object": "an7",
+   "value": "beneficiary",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "inc",
+   "predicate": "was_in",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "se le mantuvo por mas de 3 meses hasta su fallecimiento",
+   "date": "1780..1786",
+   "speaker": "administration",
+   "value": "Castrojeriz",
+   "presence": "present",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "inc",
+   "predicate": "death",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "se le mantuvo por mas de 3 meses hasta su fallecimiento",
+   "date": "1780..1786",
+   "speaker": "administration",
+   "value": "Murió en el hospital",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "inc",
+   "predicate": "other",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "no habian querido admitirlo en ningun Hospital",
+   "date": "1780..1786",
+   "speaker": "administration",
+   "value": "Ningún hospital lo había admitido",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "viu",
+   "predicate": "group",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "una pobre viuda tambien reputada incurable",
+   "date": "1787-02-25",
+   "speaker": "administration",
+   "value": "HEA.HOSPITALISED",
+   "term": "reputada incurable",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "viu",
+   "predicate": "group",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "una pobre viuda tambien reputada incurable",
+   "date": "1787-02-25",
+   "speaker": "administration",
+   "value": "POV.POOR",
+   "term": "pobre viuda",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "viu",
+   "predicate": "was_in",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "Hoy existe una pobre viuda tambien reputada incurable",
+   "date": "1787-02-25",
+   "speaker": "administration",
+   "value": "Castrojeriz",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "viu",
+   "predicate": "marital_status",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "una pobre viuda tambien reputada incurable",
+   "date": "1787-02-25",
+   "speaker": "administration",
+   "value": "Viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "group",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "en que no se podia trabajar, ha socorrido esta casa á 10 familias de Villaquiran de la Puebla",
+   "date": "1787",
+   "speaker": "administration",
+   "value": "POV.POOR",
+   "term_unconfirmed": "sin trabajo por la nieve",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "takes_part_in",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "en que no se podia trabajar, ha socorrido esta casa á 10 familias de Villaquiran de la Puebla",
+   "date": "1787",
+   "speaker": "administration",
+   "object": "vi7",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "size",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "ha socorrido esta casa á 10 familias",
+   "date": "1787",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "helped",
+     "amount": "10 family",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "was_in",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "10 familias de Villaquiran de la Puebla",
+   "date": "1787",
+   "speaker": "administration",
+   "value": "Villaquirán de la Puebla",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bar",
+   "predicate": "group",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "los pobres enfermos que perecian por falta de alimento",
+   "date": "1785-01-19..1787-01-31",
+   "speaker": "administration",
+   "value": "POV.POOR",
+   "term": "pobres enfermos",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bar",
+   "predicate": "takes_part_in",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "los pobres enfermos que perecian por falta de alimento",
+   "date": "1785-01-19..1787-01-31",
+   "speaker": "administration",
+   "object": "ba7",
+   "value": "beneficiary",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bar",
+   "predicate": "size",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "hasta 128 los enfermos que en sus casas eran así socorridos",
+   "date": "1785-01-19..1787-01-31",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "helped",
+     "amount": "128 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Es el máximo a la vez.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bar",
+   "predicate": "was_in",
+   "source": "cas87",
+   "page": "pp. 197-198",
+   "quote": "en sus camas ó chozas",
+   "date": "1785-01-19..1787-01-31",
+   "speaker": "administration",
+   "value": "Barbastro",
+   "presence": "present",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le8",
+   "predicate": "group",
+   "source": "lep78",
+   "page": "p. 62",
+   "quote": "de los leprosos que haya en todas las provincias de España",
+   "date": "1878-01-07",
+   "speaker": "administration",
+   "value": "HEA.LEPROSY",
+   "term": "leprosos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le8",
+   "predicate": "takes_part_in",
+   "source": "lep78",
+   "page": "p. 62",
+   "quote": "Todos los pobres de solemnidad que padezcan la lepra ó mal de San Lázaro serán recogidos precisamente en los mencionados establecimientos especiales",
+   "date": "1878-01-07",
+   "speaker": "administration",
+   "object": "re8",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le8",
+   "predicate": "other",
+   "source": "lep78",
+   "page": "p. 62",
+   "quote": "impedir que las mujeres leprosas crien hijos propios ni ajenos",
+   "date": "1878-01-07",
+   "speaker": "administration",
+   "value": "Las madres con lepra no debían criar a sus hijos",
+   "modality": "ordered"
+  },
+  {
+   "subject": "le8",
+   "predicate": "other",
+   "source": "lep78",
+   "page": "p. 62",
+   "quote": "ya en las afueras de las poblaciones, en chozas ó barracas",
+   "date": "1878-01-07",
+   "speaker": "administration",
+   "value": "Podían vivir apartados en chozas o barracas",
+   "modality": "ordered"
+  },
+  {
+   "subject": "le8",
+   "predicate": "takes_part_in",
+   "source": "lep78",
+   "page": "p. 62",
+   "quote": "El nombre de cada enfermo; su edad",
+   "date": "1878-01-07",
+   "speaker": "administration",
+   "object": "es8",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le8",
+   "predicate": "takes_part_in",
+   "source": "mod87",
+   "page": "p. 869",
+   "quote": "Estado demostrativo de los leprosos residentes en la provincia",
+   "date": "1887-03-14",
+   "speaker": "administration",
+   "object": "es8",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le8",
+   "predicate": "takes_part_in",
+   "source": "cir92",
+   "page": "p. 515",
+   "quote": "redacte el estado á que se refiere la circular",
+   "date": "1892-02-16",
+   "speaker": "administration",
+   "object": "es8",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le8",
+   "predicate": "other",
+   "source": "mod87",
+   "page": "p. 869",
+   "quote": "con los nombres de lepra, mal de San Lázaro, mal lazarino, elefancía, malatía y gafedad ó gatfedat",
+   "date": "1887-03-14",
+   "speaker": "administration",
+   "value": "Se llamaba a la enfermedad lepra, mal de San Lázaro, mal lazarino, elefancía, malatía o gafedad",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le8",
+   "predicate": "was_in",
+   "source": "cir87",
+   "page": "pp. 745-746",
+   "quote": "pues unas veces en Asturias, otras en Castellón",
+   "date": "1878-01-07",
+   "speaker": "administration",
+   "value": "Asturias",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le8",
+   "predicate": "was_in",
+   "source": "cir87",
+   "page": "pp. 745-746",
+   "quote": "últimamente en el distrito de Alcira",
+   "date": "1878-01-07",
+   "speaker": "administration",
+   "value": "Alcira",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ali",
+   "predicate": "group",
+   "source": "ali87",
+   "page": "p. 251",
+   "quote": "en mayor ó menor escala existen leprosos en los pueblos de los partidos judiciales de Pego, Denia, Callosa, Villajoyosa y Cocentaina",
+   "date": "1887-10-20",
+   "speaker": "administration",
+   "value": "HEA.LEPROSY",
+   "term": "leprosos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ali",
+   "predicate": "takes_part_in",
+   "source": "ali87",
+   "page": "p. 251",
+   "quote": "en mayor ó menor escala existen leprosos en los pueblos de los partidos judiciales de Pego, Denia, Callosa, Villajoyosa y Cocentaina",
+   "date": "1887-10-20",
+   "speaker": "administration",
+   "object": "al7",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ali",
+   "predicate": "was_in",
+   "source": "ali87",
+   "page": "p. 251",
+   "quote": "conocida desde fines del siglo pasado en Denia y Pego",
+   "date": "1887-10-20",
+   "speaker": "administration",
+   "value": "Denia",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ali",
+   "predicate": "was_in",
+   "source": "ali87",
+   "page": "p. 251",
+   "quote": "conocida desde fines del siglo pasado en Denia y Pego",
+   "date": "1887-10-20",
+   "speaker": "administration",
+   "value": "Pego",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ali",
+   "predicate": "was_in",
+   "source": "ali87",
+   "page": "p. 251",
+   "quote": "se propagó á Parcent",
+   "date": "1887-10-20",
+   "speaker": "administration",
+   "value": "Parcent",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fam",
+   "predicate": "tied_to",
+   "source": "ali87",
+   "page": "p. 251",
+   "quote": "quedan expuestos á los rencores de las familias de estos enfermos",
+   "date": "1887-10-20",
+   "speaker": "administration",
+   "object": "ali",
+   "tie_kind": "kin",
+   "value": "Eran sus familiares",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fam",
+   "predicate": "other",
+   "source": "ali87",
+   "page": "p. 251",
+   "quote": "al declarar la verdad y denunciar á los leprosos, quedan expuestos á los rencores de las familias de estos enfermos",
+   "date": "1887-10-20",
+   "speaker": "administration",
+   "value": "Guardaban rencor a los médicos que denunciaban a sus enfermos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fam",
+   "predicate": "takes_part_in",
+   "source": "ali87",
+   "page": "p. 251",
+   "quote": "quedan expuestos á los rencores de las familias de estos enfermos",
+   "date": "1887-10-20",
+   "speaker": "administration",
+   "object": "al7",
+   "value": "mentioned",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cod",
+   "predicate": "takes_part_in",
+   "source": "ali87",
+   "page": "p. 251",
+   "quote": "Doctor Don Oswaldo Codina, que recientemente solicitó y obtuvo autorización para recorrer con carácter oficial y por su cuenta el Marquesado de Denia",
+   "date": "1887-10-20",
+   "speaker": "administration",
+   "object": "al7",
+   "value": "witness",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cod",
+   "predicate": "occupation",
+   "source": "ali87",
+   "page": "p. 251",
+   "quote": "Doctor Don Oswaldo Codina",
+   "date": "1887-10-20",
+   "speaker": "administration",
+   "value": "médico",
+   "term_unconfirmed": "médico",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cod",
+   "predicate": "was_in",
+   "source": "ali87",
+   "page": "p. 251",
+   "quote": "recorriendo los pueblos del Marquesado de Denia",
+   "date": "1887-10-20",
+   "speaker": "administration",
+   "value": "Denia",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "l14",
+   "predicate": "group",
+   "source": "ord14",
+   "page": "pp. 562-563",
+   "quote": "declaración de los enfermos de lepra existentes",
+   "date": "1914-02-25",
+   "speaker": "administration",
+   "value": "HEA.LEPROSY",
+   "term": "enfermos de lepra",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "l14",
+   "predicate": "takes_part_in",
+   "source": "ord14",
+   "page": "pp. 562-563",
+   "quote": "declaración de los enfermos de lepra existentes",
+   "date": "1914-02-25",
+   "speaker": "administration",
+   "object": "e14",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "l14",
+   "predicate": "takes_part_in",
+   "source": "rec15",
+   "page": "p. 357",
+   "quote": "una estadística completa de los enfermos existentes en España",
+   "date": "1915-11-09",
+   "speaker": "administration",
+   "object": "e14",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "l14",
+   "predicate": "takes_part_in",
+   "source": "tra28",
+   "page": "p. 1018",
+   "quote": "cuando se pretenda trasladar algún enfermo de esta clase",
+   "date": "1928-11-12",
+   "speaker": "administration",
+   "object": "e14",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "l33",
+   "predicate": "group",
+   "source": "dec33",
+   "page": "pp. 1547-1548",
+   "quote": "La vida de los leprosos en las colonias-leproserías",
+   "date": "1933-09-02",
+   "speaker": "administration",
+   "value": "HEA.LEPROSY",
+   "term": "leprosos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "l33",
+   "predicate": "takes_part_in",
+   "source": "dec33",
+   "page": "pp. 1547-1548",
+   "quote": "serán aislados en las leproserías, salvo",
+   "date": "1933-09-02",
+   "speaker": "administration",
+   "object": "r33",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "l33",
+   "predicate": "other",
+   "source": "dec33",
+   "page": "pp. 1547-1548",
+   "quote": "no podrán referirse nunca al recibo de correspondencia, libros, periódicos",
+   "date": "1933-09-02",
+   "speaker": "administration",
+   "value": "No podían quitarles las cartas, los libros ni los periódicos",
+   "modality": "ordered"
+  },
+  {
+   "subject": "l33",
+   "predicate": "other",
+   "source": "dec33",
+   "page": "pp. 1547-1548",
+   "quote": "habitaciones adecuadas para matrimonios de leprosos que deseen vivir juntos",
+   "date": "1933-09-02",
+   "speaker": "administration",
+   "value": "Los matrimonios podían vivir juntos en la leprosería",
+   "modality": "ordered"
+  },
+  {
+   "subject": "l33",
+   "predicate": "other",
+   "source": "dec33",
+   "page": "pp. 1547-1548",
+   "quote": "A todo leproso que trabaje se le abonará un salario",
+   "date": "1933-09-02",
+   "speaker": "administration",
+   "value": "Si trabajaban tenían que pagarles un salario",
+   "modality": "ordered"
+  },
+  {
+   "subject": "l33",
+   "predicate": "takes_part_in",
+   "source": "dec35",
+   "page": "pp. 2016-2018",
+   "quote": "Todo hijo nacido de padres leprosos deberá separarse de los mismos",
+   "date": "1935-09-07",
+   "speaker": "administration",
+   "object": "r35",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "l33",
+   "predicate": "other",
+   "source": "dec35",
+   "page": "pp. 2016-2018",
+   "quote": "no concurrirán a lugares públicos, absteniéndose de comer y bañarse fuera de su domicilio",
+   "date": "1935-09-07",
+   "speaker": "administration",
+   "value": "No podían ir a lugares públicos, comer ni bañarse fuera de casa",
+   "modality": "ordered"
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Relaciones de enfermos de lepra con nombre, familia y pueblo que los alcaldes enviaron desde 1878 (sin localizar)",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "place": "Madrid",
+   "seen_in": "Gaceta de Madrid, 1878/008, p. 62; 1887/076, p. 869"
+  },
+  {
+   "what": "Memoria del doctor Oswaldo Codina sobre la lepra en el Marquesado de Denia, 1887",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "place": "Denia",
+   "seen_in": "Gaceta de Madrid, 1887/296, p. 251"
+  },
+  {
+   "what": "Fichas y mapa de la lepra de la provincia de Valencia, hacia 1914",
+   "groups": [
+    "HEA.LEPROSY"
+   ],
+   "place": "Madrid",
+   "seen_in": "Gaceta de Madrid, 1914/063, p. 562"
+  },
+  {
+   "what": "Libros del hospital de San Antonio Abad de Castrojeriz, 1780-1787",
+   "groups": [
+    "HEA.HOSPITALISED"
+   ],
+   "place": "Castrojeriz",
+   "seen_in": "Gaceta de Madrid, 1787/024, pp. 197-198"
+  }
+ ],
+ "readings": [
+  {
+   "source": "gra84",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cas87",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "lep78",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cir87",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mod87",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ali87",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cir92",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ord14",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "rec15",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "tra28",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "dec33",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "dec35",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
