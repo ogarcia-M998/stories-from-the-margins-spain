@@ -162,3 +162,10 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [gaceta-correcciones-01](gaceta-correcciones-01/report.md) | 6.0.47 | Corrections to eleven notices of the Gaceta de Madrid, 1860 to 1881, read on the image. |
 | [esclavizadas-cadiz-1801-1830-29](esclavizadas-cadiz-1801-1830-29/report.md) | 6.0.47 | Enslaved and freed people in Cádiz, Sanlúcar, Seville and A Coruña, 1801 to 1830. |
 | [corona-aragon-registro-3999-01](corona-aragon-registro-3999-01/report.md) | 6.0.47 | Captives, licences to beg and other orders of register 3999 of the Crown of Aragon, 1554 to 1556. |
+| [agotes-familias-1534-1780-01](agotes-familias-1534-1780-01/report.md) | 6.0.48 | Families and lawsuits of agotes in Roncal, Baztan and Lesaka, 1534 to 1780. |
+| [gitanos-ortega-flamenco-01](gitanos-ortega-flamenco-01/report.md) | 6.0.48 | The Ortega family of Puerto Real, San Fernando and Seville, 1773 to 1987. |
+| [edictos-1492-1502-30](edictos-1492-1502-30/report.md) | 6.0.48 | The laws that expelled the Jews (1492) and the Muslims of Castile (1502), with their reasons and whole texts. |
+| [judios-avila-1479-1496-31](judios-avila-1479-1496-31/report.md) | 6.0.48 | Fifteen papers on the Jews and Muslims of Ávila, 1479 to 1496. |
+| [gitanos-familias-1566-1598-01](gitanos-familias-1566-1598-01/report.md) | 6.0.48 | Gitano families of Vera, Cuevas, Lorca, La Zubia and Almadén, 1566 to 1598. |
+| [gaceta-comparacion-02](gaceta-comparacion-02/report.md) | 6.0.48 | Not loaded, on purpose: 110 more court notices of the Gaceta drawn at random, which with the first file make 150 for 1873 to 1908. Outside all counts |
+| [transcription-links-04](transcription-links-04/report.md) | 6.0.48 | 2,110 links between claims and the words of their documents, on family ties and punishments. |
