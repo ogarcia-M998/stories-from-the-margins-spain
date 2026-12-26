@@ -1,0 +1,6092 @@
+{
+ "schema": 3,
+ "batch": "agotes-isturits-anhaux-1645-1683-01",
+ "study": "agotes",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "agotes-isturits-anhaux-1645-1683-01/report.md"
+ ],
+ "notes": "Agotes de Isturits y Anhaux en partidas de bautismo, boda y entierro, una fuente por partida. Pasa de las 60 personas aconsejadas porque las familias comparten padrinos.",
+ "sources": {
+  "i1": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Marie d’Aguerregaray, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1649-08-09",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "i2": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Marie de Gaztelou, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1651-04-04",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El día de las ceremonias, 18 de junio, y el nombre Beguiolz se leen mal en los tres ejemplares."
+  },
+  "i3": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Catherine de Gaztelou, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1652-03-02",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "i4": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Bernat d’Etcheverry, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1652-05-27",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El año se lee 1652 por el orden de las partidas. Los ejemplares dan 19&2, 16M y 1658. El nombre del padrino se lee Bernat en uno y Benuit o Benut en los otros dos."
+  },
+  "i5": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Marie de Salaberry, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1652-08-26",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "i6": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Marie de Gaztelou, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1652-09-17",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "i7": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Gratiane de Salaberry, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1655-02-16",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El apellido del padre se lee mal: Ilbarreguy, Ilharreguy o parecido."
+  },
+  "i8": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Marie d’Ibarraguerregaray, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1655-09-12",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "i9": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Jean d’Ibarraguerregaray, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1658-03-17",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "i10": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Maria d’Ibaraguerre, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1658-04",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El día se lee 15 en un ejemplar y mal en los otros. Por eso damos solo el mes."
+  },
+  "i11": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Pierre, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1661-03-03",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "i12": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Tristand d’Elhorriburu, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1661-06-07",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "i13": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Tristand de Salaberry, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1663-07",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El día se lee 14 en un ejemplar y mal en los otros. Por eso damos solo el mes."
+  },
+  "i14": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Marie d’Etcheberry, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1665-04",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El día se lee 29 en un ejemplar y 19 en otro. Por eso damos solo el mes."
+  },
+  "i15": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Marie de Salaberry, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1666-12-17",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "i16": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Marie de Etcheberry, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1667-12-22",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "i17": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Jean de Salaberry, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1668-07",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El día no se lee en ningún ejemplar."
+  },
+  "i18": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, bautismo de Marie de Gaztelu, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1668-09",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El día se lee 27 en un ejemplar y 17 en otro. Por eso damos solo el mes."
+  },
+  "i19": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, entierro de Maria de Puttingoteguy, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1658-02-07",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "i20": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, muerte de Marie de Salaberry, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1645-04-27",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "i21": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Isturits, archivo del ayuntamiento de Ayherre, entierro de Joannes de Gaztelou, dit Pugico, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1652..1659",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El año se lee 1652 en un ejemplar y 1659 en otro."
+  },
+  "a1": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Anhaux, libro de bautizados, Marie d’Oguilhandy, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1683-09-26",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El nombre de la casa se lee Oguihandy, Oguibandy y Ogalhandy."
+  },
+  "a2": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Anhaux, libro de bautizados, Marie d’Etchegaray, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1679-10-15",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "a3": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Anhaux, libro de casados, Tristand d’Urruty y Marie d’Etchettippi, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1670-06-25",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "a4": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Anhaux, libro de casados, Joannes de Portaleburu y Marie de Vicencena, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1677-03-02",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El folio se lee 12 en un ejemplar. Vicencena se lee también Ticencena."
+  },
+  "a5": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Anhaux, libro de casados, Joannes de Lohitehuy y Marie Oyhamburu, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1678-01-17",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. Las palabras quitadas dicen que lo certifica el señor de Aroztalde, cura de Alciette, y que las amonestaciones fueron el día de la Epifanía y los domingos 9 y 16 de enero."
+  },
+  "a6": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Anhaux, libro de casados, Anton d’Etcheverribehere y Jeanne-Marie d’Amorena, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1678-07-21",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "mich": {
+   "type": "article",
+   "title": "F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I, pp. 114-120",
+   "date": "1847",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr"
+  }
+ },
+ "persons": {
+  "gag": {
+   "name": "Guillem d'Aguerregaray",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Ibar, en Ostabat. En 1649 vivía en Salaberry, en Isturitz. Casado con Marie de Samacoiz. Fue padre de Marie d'Aguerregaray, a quien bautizaron el 9 de agosto de 1649."
+  },
+  "msa": {
+   "name": "Marie de Samacoiz",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. En 1649 vivía en Salaberry. Casada con Guillem d'Aguerregaray. Fue madre de Marie d'Aguerregaray, a quien bautizaron el 9 de agosto de 1649."
+  },
+  "k1": {
+   "name": "Marie d'Aguerregaray",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Hija de Guillem d'Aguerregaray y de Marie de Samacoiz. La bautizaron el 9 de agosto de 1649."
+  },
+  "gg2": {
+   "name": "Guillem d'Aguerregaray",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Macaye. Fue padrino de Marie d'Aguerregaray el 9 de agosto de 1649."
+  },
+  "ms2": {
+   "name": "Marie de Samacoiz",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Macaye. Fue madrina de Marie d'Aguerregaray el 9 de agosto de 1649."
+  },
+  "aug": {
+   "name": "Augé de Gaztelou",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Casado con Marie de Gaztelou. Fue padre de Marie de Gaztelou, a quien bautizaron el 4 de abril de 1651."
+  },
+  "mg1": {
+   "name": "Marie de Gaztelou",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Casada con Augé de Gaztelou. Fue madre de Marie de Gaztelou, a quien bautizaron el 4 de abril de 1651."
+  },
+  "k2": {
+   "name": "Marie de Gaztelou",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Hija de Augé de Gaztelou y de Marie de Gaztelou. La bautizaron el 4 de abril de 1651."
+  },
+  "dup": {
+   "name": "Charles Dupuy",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Noble, cura de Orègue. Fue padrino de Marie de Gaztelou el 4 de abril de 1651."
+  },
+  "hir": {
+   "name": "Marie d'Hirigoyen",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Béguios. Fue madrina de Marie de Gaztelou el 4 de abril de 1651."
+  },
+  "jg1": {
+   "name": "Joannes de Gaztelou",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Casado con Gratiane de Samacoiz. Fue padre de Catherine de Gaztelou, a quien bautizaron el 2 de marzo de 1652."
+  },
+  "gsa": {
+   "name": "Gratiane de Samacoiz",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Casada con Joannes de Gaztelou. Fue madre de Catherine de Gaztelou, a quien bautizaron el 2 de marzo de 1652."
+  },
+  "k3": {
+   "name": "Catherine de Gaztelou",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Hija de Joannes de Gaztelou y de Gratiane de Samacoiz. La bautizaron el 2 de marzo de 1652."
+  },
+  "urr": {
+   "name": "Arnault d'Urruty, dit Moço",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Fue padrino de Catherine de Gaztelou el 2 de marzo de 1652."
+  },
+  "har": {
+   "name": "Catherine de Harambouru",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Señora de Larralde. Fue madrina de Catherine de Gaztelou el 2 de marzo de 1652."
+  },
+  "ber": {
+   "name": "Bertran d'Etcheverry",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Casado con Joanna de Samacoiz. Fue padre de Bernat d'Etcheverry, a quien bautizaron el 27 de mayo de 1652. Fue padrino de Marie de Salaberry el 26 de agosto de 1652."
+  },
+  "jsa": {
+   "name": "Joanna de Samacoiz",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Casada con Bertran d'Etcheverry. Fue madre de Bernat d'Etcheverry, a quien bautizaron el 27 de mayo de 1652."
+  },
+  "k4": {
+   "name": "Bernat d'Etcheverry",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Hijo de Bertran d'Etcheverry y de Joanna de Samacoiz. Lo bautizaron el 27 de mayo de 1652."
+  },
+  "gam": {
+   "name": "Bernat de Gamongaray",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Bardos. Fue padrino de Bernat d'Etcheverry el 27 de mayo de 1652.",
+   "spellings": [
+    "Benuit de Gamongaray",
+    "Benut de Gamongaray"
+   ]
+  },
+  "mad": {
+   "name": "Marie de Salaberry",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Isturitz. Fue madrina de Bernat d'Etcheverry el 27 de mayo de 1652."
+  },
+  "gui": {
+   "name": "Guillem d'Ibarraguerregaray",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. En 1652 la partida lo llama yerno de la casa de Salaberry. Casado con Marie de Salaberry. Fue padre de Marie de Salaberry, a quien bautizaron el 26 de agosto de 1652 y de Jean d'Ibarraguerregaray, a quien bautizaron el 17 de marzo de 1658.",
+   "spellings": [
+    "Guillem d'Aguerregaray",
+    "Guillem d'Ibarraguerregaraye"
+   ]
+  },
+  "msb": {
+   "name": "Marie de Salaberry",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Casada con Guillem d'Ibarraguerregaray. Fue madre de Marie de Salaberry, a quien bautizaron el 26 de agosto de 1652 y de Jean d'Ibarraguerregaray, a quien bautizaron el 17 de marzo de 1658.",
+   "spellings": [
+    "Marie de Sallaberry"
+   ]
+  },
+  "k5": {
+   "name": "Marie de Salaberry",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Hija de Guillem d'Ibarraguerregaray y de Marie de Salaberry. La bautizaron el 26 de agosto de 1652."
+  },
+  "mae": {
+   "name": "Marie de Salaberry",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Fue madrina de Marie de Salaberry el 26 de agosto de 1652."
+  },
+  "arn": {
+   "name": "Arnault d'Elhorribourou",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Vivía en la casa de Pugicoteguia. Casado con Marie de Gaztelou. Fue padre de Marie de Gaztelou, a quien bautizaron el 17 de septiembre de 1652."
+  },
+  "mg6": {
+   "name": "Marie de Gaztelou",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Vivía en la casa de Pugicoteguia. Casada con Arnault d'Elhorribourou. Fue madre de Marie de Gaztelou, a quien bautizaron el 17 de septiembre de 1652."
+  },
+  "k6": {
+   "name": "Marie de Gaztelou",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Hija de Arnault d'Elhorribourou y de Marie de Gaztelou. La bautizaron el 17 de septiembre de 1652."
+  },
+  "jgp": {
+   "name": "Joannes de Gaztelou",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Saint-Palais. Fue padrino de Marie de Gaztelou el 17 de septiembre de 1652."
+  },
+  "mgp": {
+   "name": "Marie de Gaztelou",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Saint-Palais. Fue madrina de Marie de Gaztelou el 17 de septiembre de 1652."
+  },
+  "jag": {
+   "name": "Joanne d'Aguerre",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Casada con Joannes d'Ilbarreguy. Fue madre de Gratiane de Salaberry, a quien bautizaron el 16 de febrero de 1655."
+  },
+  "jil": {
+   "name": "Joannes d'Ilbarreguy",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Casado con Joanne d'Aguerre. Fue padre de Gratiane de Salaberry, a quien bautizaron el 16 de febrero de 1655."
+  },
+  "k7": {
+   "name": "Gratiane de Salaberry",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Hija de Joannes d'Ilbarreguy y de Joanne d'Aguerre. La bautizaron el 16 de febrero de 1655."
+  },
+  "gil": {
+   "name": "Guillem d'Ilbarraguerregaray",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Fue padrino de Gratiane de Salaberry el 16 de febrero de 1655."
+  },
+  "get": {
+   "name": "Gratiane d'Etcheverry",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Fue madrina de Gratiane de Salaberry el 16 de febrero de 1655."
+  },
+  "tri": {
+   "name": "Tristant d'Ibarraguerregaray",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Casado con Gratiane de Salaberry. Fue padre de Marie d'Ibarraguerregaray, a quien bautizaron el 12 de septiembre de 1655 y de Maria d'Ibaraguerre, a quien bautizaron en abril de 1658.",
+   "spellings": [
+    "Tristant d'Ibaraguerre"
+   ]
+  },
+  "gra": {
+   "name": "Gratiane de Salaberry",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Casada con Tristant d'Ibarraguerregaray. Fue madre de Marie d'Ibarraguerregaray, a quien bautizaron el 12 de septiembre de 1655 y de Maria d'Ibaraguerre, a quien bautizaron en abril de 1658.",
+   "spellings": [
+    "Gratianne Salaberry"
+   ]
+  },
+  "k8": {
+   "name": "Marie d'Ibarraguerregaray",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Hija de Tristant d'Ibarraguerregaray y de Gratiane de Salaberry. La bautizaron el 12 de septiembre de 1655."
+  },
+  "gos": {
+   "name": "Guillem d'Ibarraguerregaray",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Ibar, en Ostabarret. Fue padrino de Marie d'Ibarraguerregaray el 12 de septiembre de 1655."
+  },
+  "ma8": {
+   "name": "Marie de Salaberry",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Fue madrina de Marie d'Ibarraguerregaray el 12 de septiembre de 1655."
+  },
+  "k9": {
+   "name": "Jean d'Ibarraguerregaray",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Hijo de Guillem d'Ibarraguerregaray y de Marie de Salaberry. Lo bautizaron el 17 de marzo de 1658.",
+   "spellings": [
+    "Jean d'Ibarraguerregarate"
+   ]
+  },
+  "sal": {
+   "name": "Jean, señor de la Sale",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Noble, de Gatariz o Satariz. Fue padrino de Jean d'Ibarraguerregaray el 17 de marzo de 1658."
+  },
+  "bel": {
+   "name": "Catharine de Belsunce",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Señora de Arrolandeguy. Fue madrina de Jean d'Ibarraguerregaray el 17 de marzo de 1658."
+  },
+  "k10": {
+   "name": "Maria d'Ibaraguerre",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Hija de Tristant d'Ibarraguerregaray y de Gratiane de Salaberry. La bautizaron en abril de 1658."
+  },
+  "mig": {
+   "name": "Miguel de Salaberry",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Vivía en la casa de Salaberry. Casado con Marie d'Aguerre-garay. Fue padre de Tristand de Salaberry, a quien bautizaron en julio de 1663 y de Marie de Salaberry, a quien bautizaron el 17 de diciembre de 1666. Fue padrino de Maria d'Ibaraguerre en abril de 1658."
+  },
+  "ios": {
+   "name": "Maria d'Ibaraguerre",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Ostibar. Fue madrina de Maria d'Ibaraguerre en abril de 1658."
+  },
+  "axx": {
+   "name": "Arnaud, de apellido desconocido",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "La partida dice que no se sabe su apellido. Fue padre de Pierre, a quien bautizaron el 3 de marzo de 1661."
+  },
+  "jea": {
+   "name": "Jeanne d'Aguerre",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Fue madre de Pierre, a quien bautizaron el 3 de marzo de 1661."
+  },
+  "k11": {
+   "name": "Pierre",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. La partida lo llama hijo ilegítimo. Hijo de Arnaud, de apellido desconocido y de Jeanne d'Aguerre. Lo bautizaron el 3 de marzo de 1661."
+  },
+  "uha": {
+   "name": "Pierre d'Uhart",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Fue padrino de Pierre el 3 de marzo de 1661."
+  },
+  "sat": {
+   "name": "Marie de Satharitz",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "La partida la llama Madame. Fue madrina de Pierre el 3 de marzo de 1661."
+  },
+  "ael": {
+   "name": "Arnaud d'Elhorriburu",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Vivía en la casa de Salaberry. Casado con Jeanne de Salaberry. Fue padre de Tristand d'Elhorriburu, a quien bautizaron el 7 de junio de 1661."
+  },
+  "jsl": {
+   "name": "Jeanne de Salaberry",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Vivía en la casa de Salaberry. Casada con Arnaud d'Elhorriburu. Fue madre de Tristand d'Elhorriburu, a quien bautizaron el 7 de junio de 1661."
+  },
+  "k12": {
+   "name": "Tristand d'Elhorriburu",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Hijo de Arnaud d'Elhorriburu y de Jeanne de Salaberry. Lo bautizaron el 7 de junio de 1661."
+  },
+  "tsr": {
+   "name": "Tristand d'Aguerre, señor de Salaberry",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Señor de la casa de Salaberry. Fue padrino de Tristand d'Elhorriburu el 7 de junio de 1661. Fue padrino de Tristand de Salaberry en julio de 1663.",
+   "spellings": [
+    "Tristant Sr de Salaberry",
+    "Tristand d'Aguerre sieur de Salaberry"
+   ]
+  },
+  "mag": {
+   "name": "Marie d'Aguerregaray",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Isturitz. Vivía en la casa de Salaberry. Fue madrina de Tristand d'Elhorriburu el 7 de junio de 1661."
+  },
+  "mwi": {
+   "name": "Marie d'Aguerre-garay",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Vivía en la casa de Salaberry. En 1666 la partida escribe Ibar-aguerre. Casada con Miguel de Salaberry. Fue madre de Tristand de Salaberry, a quien bautizaron en julio de 1663 y de Marie de Salaberry, a quien bautizaron el 17 de diciembre de 1666.",
+   "spellings": [
+    "Marie d'Ibar-aguerre"
+   ]
+  },
+  "k13": {
+   "name": "Tristand de Salaberry",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Hijo de Miguel de Salaberry y de Marie d'Aguerre-garay. Lo bautizaron en julio de 1663."
+  },
+  "mrg": {
+   "name": "Margarite d'Aguerre-garay",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Iholdy. Fue madrina de Tristand de Salaberry en julio de 1663."
+  },
+  "jet": {
+   "name": "Joannes d'Etcheberry",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Amo de la casa de Larregain. Casado con Jeanne de Buztingorry. Fue padre de Marie d'Etcheberry, a quien bautizaron en abril de 1665 y de Marie de Etcheberry, a quien bautizaron el 22 de diciembre de 1667."
+  },
+  "jbu": {
+   "name": "Jeanne de Buztingorry",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Ama de la casa de Larregain. Casada con Joannes d'Etcheberry. Fue madre de Marie d'Etcheberry, a quien bautizaron en abril de 1665 y de Marie de Etcheberry, a quien bautizaron el 22 de diciembre de 1667.",
+   "spellings": [
+    "Jeanne de Bustingorry"
+   ]
+  },
+  "k14": {
+   "name": "Marie d'Etcheberry",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Hija de Joannes d'Etcheberry y de Jeanne de Buztingorry. La bautizaron en abril de 1665."
+  },
+  "olh": {
+   "name": "Joannes d'Olhondo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Ustaritz. Tocaba el tamboril. Fue padrino de Marie d'Etcheberry en abril de 1665."
+  },
+  "mbu": {
+   "name": "Marie de Buztingorry",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Hasparren. Fue madrina de Marie d'Etcheberry en abril de 1665."
+  },
+  "k15": {
+   "name": "Marie de Salaberry",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Hija de Miguel de Salaberry y de Marie d'Aguerre-garay. La bautizaron el 17 de diciembre de 1666."
+  },
+  "lur": {
+   "name": "Pedro, hijo de Luro",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Fue padrino de Marie de Salaberry el 17 de diciembre de 1666."
+  },
+  "dsa": {
+   "name": "Marie de Sataritz",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "La partida la llama señorita. Fue madrina de Marie de Salaberry el 17 de diciembre de 1666."
+  },
+  "k16": {
+   "name": "Marie de Etcheberry",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Hija de Joannes d'Etcheberry y de Jeanne de Buztingorry. La bautizaron el 22 de diciembre de 1667."
+  },
+  "jg16": {
+   "name": "Joannes de Gaztelu",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Isturitz. Fue padrino de Marie de Etcheberry el 22 de diciembre de 1667."
+  },
+  "oye": {
+   "name": "Marie d'Etcheberry, hija de Oyer",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Isturitz. Fue madrina de Marie de Etcheberry el 22 de diciembre de 1667."
+  },
+  "bes": {
+   "name": "Bernat de Salaberry",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Vivía en la casa de Salaberry. Casado con Jeanne d'Aguerre. Fue padre de Jean de Salaberry, a quien bautizaron en julio de 1668."
+  },
+  "ja17": {
+   "name": "Jeanne d'Aguerre",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Vivía en la casa de Salaberry. Casada con Bernat de Salaberry. Fue madre de Jean de Salaberry, a quien bautizaron en julio de 1668."
+  },
+  "k17": {
+   "name": "Jean de Salaberry",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Hijo de Bernat de Salaberry y de Jeanne d'Aguerre. Lo bautizaron en julio de 1668."
+  },
+  "hsa": {
+   "name": "Jean, heredero de la Sale de Sataritz",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Noble. Fue padrino de Jean de Salaberry en julio de 1668."
+  },
+  "csa": {
+   "name": "Catherine de Satharitz",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De la casa de Satharitz. La partida la llama señorita. Fue madrina de Jean de Salaberry en julio de 1668."
+  },
+  "jg18": {
+   "name": "Joannes de Gaztelu",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Carpintero. Vivía en una casita de Arnaud de Mendibourou. Casado con Gratianne d'Eiztecu. Fue padre de Marie de Gaztelu, a quien bautizaron en septiembre de 1668."
+  },
+  "eiz": {
+   "name": "Gratianne d'Eiztecu",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Casada con Joannes de Gaztelu. Fue madre de Marie de Gaztelu, a quien bautizaron en septiembre de 1668."
+  },
+  "k18": {
+   "name": "Marie de Gaztelu",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Hija de Joannes de Gaztelu y de Gratianne d'Eiztecu. La bautizaron en septiembre de 1668."
+  },
+  "mng": {
+   "name": "Maneiz de Gaztelu",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote. Carpintero. Fue padrino de Marie de Gaztelu en septiembre de 1668."
+  },
+  "ith": {
+   "name": "Marie d'Ithurbouru",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Axeguer. Fue madrina de Marie de Gaztelu en septiembre de 1668."
+  },
+  "men": {
+   "name": "Arnaud de Mendibourou",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Dueño de una casita en Isturitz donde vivían Joannes de Gaztelu y su mujer en 1668."
+  },
+  "put": {
+   "name": "Maria de Puttingoteguy",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. La enterraron el 7 de febrero de 1658."
+  },
+  "mss": {
+   "name": "Marie de Salaberry",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Murió el 27 de abril de 1645."
+  },
+  "pug": {
+   "name": "Joannes de Gaztelou, dit Pugico",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Isturitz. Lo enterraron el último día de abril de 1652 o de 1659. El año se lee de dos maneras.",
+   "spellings": [
+    "Joannes de Gaztelu"
+   ]
+  },
+  "ogu": {
+   "name": "Joannes d'Oguilhandy",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Anhaux. Amo joven de la casa de Oguilhandy, en el barrio de Chubito. Casado con Marie Tristantena. Fue padre de Marie d'Oguilhandy, alias Ordoquy, a quien bautizaron el 26 de septiembre de 1683.",
+   "spellings": [
+    "Joannes me jeune d'Oguihandy"
+   ]
+  },
+  "mtr": {
+   "name": "Marie Tristantena",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Anhaux. Casada con Joannes d'Oguilhandy. Fue madre de Marie d'Oguilhandy, alias Ordoquy, a quien bautizaron el 26 de septiembre de 1683."
+  },
+  "c1": {
+   "name": "Marie d'Oguilhandy, alias Ordoquy",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Anhaux. Hija de Joannes d'Oguilhandy y de Marie Tristantena. La bautizaron el 26 de septiembre de 1683.",
+   "spellings": [
+    "Marie d'Oguihandy"
+   ]
+  },
+  "tam": {
+   "name": "Enaut, amo de Tamborindeguy",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Uhart-Cize. Fue padrino de Marie d'Oguilhandy, alias Ordoquy el 26 de septiembre de 1683."
+  },
+  "mca": {
+   "name": "Marie de Carricaburu",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Harriette, en Cize. Ama de la casa de Tristantena. Fue madrina de Marie d'Oguilhandy, alias Ordoquy el 26 de septiembre de 1683."
+  },
+  "ena": {
+   "name": "Enaut de Carricaburu",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Anhaux. Era natural de Arbouet, en Mixe. Casado con Jeanne de Landaburu. Fue padre de Marie d'Etchegaray, a quien bautizaron el 15 de octubre de 1679."
+  },
+  "lan": {
+   "name": "Jeanne de Landaburu",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Anhaux. De la casa de Etchegaray, en el barrio de Chubito. Casada con Enaut de Carricaburu. Fue madre de Marie d'Etchegaray, a quien bautizaron el 15 de octubre de 1679."
+  },
+  "c2": {
+   "name": "Marie d'Etchegaray",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Anhaux. Hija de Enaut de Carricaburu y de Jeanne de Landaburu. La bautizaron el 15 de octubre de 1679."
+  },
+  "dom": {
+   "name": "Domingo de Carricaburu",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Arbouet. Fue padrino de Marie d'Etchegaray el 15 de octubre de 1679."
+  },
+  "gas": {
+   "name": "Marie de Gastigar",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Saint-Étienne-de-Baïgorry. Fue madrina de Marie d'Etchegaray el 15 de octubre de 1679."
+  },
+  "tru": {
+   "name": "Tristand d'Urruty",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Anhaux. Hijo segundo de la casa de Urruty. Casado con Marie d'Etchettippi. Se casaron en Anhaux el 25 de junio de 1670."
+  },
+  "met": {
+   "name": "Marie d'Etchettippi",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Anhaux. Hija segunda de la casa de Etchettippi. Casada con Tristand d'Urruty. Se casaron en Anhaux el 25 de junio de 1670."
+  },
+  "nar": {
+   "name": "Miguel de Narbais",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Anhaux. Fue testigo de la boda de Tristand d'Urruty con Marie d'Etchettippi el 25 de junio de 1670."
+  },
+  "iri": {
+   "name": "Pedro d'Irigaray",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Anhaux. Fue testigo de la boda de Tristand d'Urruty con Marie d'Etchettippi el 25 de junio de 1670."
+  },
+  "por": {
+   "name": "Joannes de Portaleburu",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Uhart-Cize. Casado con Marie de Vicencena, alias de Bidegain. Se casaron en Anhaux el 2 de marzo de 1677."
+  },
+  "vic": {
+   "name": "Marie de Vicencena, alias de Bidegain",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Anhaux. Casada con Joannes de Portaleburu. Se casaron en Anhaux el 2 de marzo de 1677."
+  },
+  "gur": {
+   "name": "Gratian, amo joven de Urruty",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Anhaux. Amo joven de la casa de Urruty. Fue testigo de la boda de Joannes de Portaleburu con Marie de Vicencena, alias de Bidegain el 2 de marzo de 1677."
+  },
+  "min": {
+   "name": "Gratiane de Minhondo",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Anhaux. Ama vieja de la casa de Araudoquy. Fue testigo de la boda de Joannes de Portaleburu con Marie de Vicencena, alias de Bidegain el 2 de marzo de 1677."
+  },
+  "loh": {
+   "name": "Joannes de Lohitehuy, alias Çubiburu",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Alciette, en Cize. Casado con Marie Oyhamburu, alias Etchettippi. Se casaron en Anhaux el 17 de enero de 1678."
+  },
+  "oyh": {
+   "name": "Marie Oyhamburu, alias Etchettippi",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Anhaux. Casada con Joannes de Lohitehuy, alias Çubiburu. Se casaron en Anhaux el 17 de enero de 1678."
+  },
+  "mie": {
+   "name": "Miguel d'Etchettippi",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Anhaux. Hermano de Marie Oyhamburu. Fue testigo de la boda de Joannes de Lohitehuy, alias Çubiburu con Marie Oyhamburu, alias Etchettippi el 17 de enero de 1678."
+  },
+  "ang": {
+   "name": "Joannes d'Apeztegui, dict Angeli",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Anhaux. Fue testigo de la boda de Joannes de Lohitehuy, alias Çubiburu con Marie Oyhamburu, alias Etchettippi el 17 de enero de 1678. Fue testigo de la boda de Anton d'Etcheverribehere, alias Alhax con Jeanne-Marie d'Amorena el 21 de julio de 1678.",
+   "spellings": [
+    "Joannes d'Aputeguy, dict Angeli"
+   ]
+  },
+  "ant": {
+   "name": "Anton d'Etcheverribehere, alias Alhax",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Anhaux. Del barrio de Chubito. Casado con Jeanne-Marie d'Amorena. Se casaron en Anhaux el 21 de julio de 1678."
+  },
+  "amo": {
+   "name": "Jeanne-Marie d'Amorena",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Agote de Bozate, en Arizkun. Casada con Anton d'Etcheverribehere, alias Alhax. Se casaron en Anhaux el 21 de julio de 1678."
+  },
+  "gtr": {
+   "name": "Gratian de Tristantena",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Anhaux. Amo de la casa de Oguilhandy, en el barrio de Chubito. Fue testigo de la boda de Anton d'Etcheverribehere, alias Alhax con Jeanne-Marie d'Amorena el 21 de julio de 1678."
+  }
+ },
+ "claims": [
+  {
+   "subject": "k1",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "quote": "fille légitime de Guillem d'Aguerregaray en Ibar, au païs d'Ostabat, et de Marie de Samacoiz, habitans en Salaberry",
+   "modality": "recorded",
+   "date": "1649-08-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gag",
+   "predicate": "father_of",
+   "object": "k1",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Guillem d'Aguerregaray en Ibar, au païs d'Ostabat, et de Marie de Samacoiz, habitans en Salaberry",
+   "tie_kind": "birth",
+   "date": "1649-08-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "msa",
+   "predicate": "mother_of",
+   "object": "k1",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Guillem d'Aguerregaray en Ibar, au païs d'Ostabat, et de Marie de Samacoiz, habitans en Salaberry",
+   "tie_kind": "birth",
+   "date": "1649-08-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gg2",
+   "predicate": "godparent_of",
+   "object": "k1",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Guillem d'Aguerregaray, et marrine Marie de Samacoiz, habitans en Macaye, les tous Agots",
+   "date": "1649-08-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ms2",
+   "predicate": "godparent_of",
+   "object": "k1",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Guillem d'Aguerregaray, et marrine Marie de Samacoiz, habitans en Macaye, les tous Agots",
+   "date": "1649-08-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gag",
+   "predicate": "spouse_of",
+   "object": "msa",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Guillem d'Aguerregaray en Ibar, au païs d'Ostabat, et de Marie de Samacoiz, habitans en Salaberry",
+   "date": "1649-08-09",
+   "speaker": "clergy",
+   "note": "La partida llama legítima a la criatura."
+  },
+  {
+   "subject": "k2",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i2",
+   "page": "I, p. 114, n. 1",
+   "quote": "fille légitime d'Augé de Gaztelou et de Marie de Gaztelou, Agotz",
+   "modality": "recorded",
+   "date": "1651-04-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "aug",
+   "predicate": "father_of",
+   "object": "k2",
+   "source": "i2",
+   "page": "I, p. 114, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime d'Augé de Gaztelou et de Marie de Gaztelou, Agotz",
+   "tie_kind": "birth",
+   "date": "1651-04-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mg1",
+   "predicate": "mother_of",
+   "object": "k2",
+   "source": "i2",
+   "page": "I, p. 114, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime d'Augé de Gaztelou et de Marie de Gaztelou, Agotz",
+   "tie_kind": "birth",
+   "date": "1651-04-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dup",
+   "predicate": "godparent_of",
+   "object": "k2",
+   "source": "i2",
+   "page": "I, p. 114, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin noble Charles Dupuy, curé d'Orègue, et marrine Marie d'Hirigoyen, du lieu de Beguiolz",
+   "date": "1651-04-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "hir",
+   "predicate": "godparent_of",
+   "object": "k2",
+   "source": "i2",
+   "page": "I, p. 114, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin noble Charles Dupuy, curé d'Orègue, et marrine Marie d'Hirigoyen, du lieu de Beguiolz",
+   "date": "1651-04-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "aug",
+   "predicate": "spouse_of",
+   "object": "mg1",
+   "source": "i2",
+   "page": "I, p. 114, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime d'Augé de Gaztelou et de Marie de Gaztelou, Agotz",
+   "date": "1651-04-04",
+   "speaker": "clergy",
+   "note": "La partida llama legítima a la criatura."
+  },
+  {
+   "subject": "k3",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i3",
+   "page": "I, p. 114, n. 1",
+   "quote": "fille légitime de Joannes de Gaztelou et de Gratiane de Samacoiz",
+   "modality": "recorded",
+   "date": "1652-03-02",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jg1",
+   "predicate": "father_of",
+   "object": "k3",
+   "source": "i3",
+   "page": "I, p. 114, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Joannes de Gaztelou et de Gratiane de Samacoiz",
+   "tie_kind": "birth",
+   "date": "1652-03-02",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gsa",
+   "predicate": "mother_of",
+   "object": "k3",
+   "source": "i3",
+   "page": "I, p. 114, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Joannes de Gaztelou et de Gratiane de Samacoiz",
+   "tie_kind": "birth",
+   "date": "1652-03-02",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "urr",
+   "predicate": "godparent_of",
+   "object": "k3",
+   "source": "i3",
+   "page": "I, p. 114, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Arnault d'Urruty, dit Moço, et marrine Catherine de Harambouru, dame de Larralde",
+   "date": "1652-03-02",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "har",
+   "predicate": "godparent_of",
+   "object": "k3",
+   "source": "i3",
+   "page": "I, p. 114, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Arnault d'Urruty, dit Moço, et marrine Catherine de Harambouru, dame de Larralde",
+   "date": "1652-03-02",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jg1",
+   "predicate": "spouse_of",
+   "object": "gsa",
+   "source": "i3",
+   "page": "I, p. 114, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Joannes de Gaztelou et de Gratiane de Samacoiz",
+   "date": "1652-03-02",
+   "speaker": "clergy",
+   "note": "La partida llama legítima a la criatura."
+  },
+  {
+   "subject": "k4",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i4",
+   "page": "I, pp. 114-115, n. 1",
+   "quote": "fils légitime de Bertran d'Etcheverry et de Joanna de Samacoiz, Agotz",
+   "modality": "recorded",
+   "date": "1652-05-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ber",
+   "predicate": "father_of",
+   "object": "k4",
+   "source": "i4",
+   "page": "I, pp. 114-115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fils légitime de Bertran d'Etcheverry et de Joanna de Samacoiz, Agotz",
+   "tie_kind": "birth",
+   "date": "1652-05-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jsa",
+   "predicate": "mother_of",
+   "object": "k4",
+   "source": "i4",
+   "page": "I, pp. 114-115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fils légitime de Bertran d'Etcheverry et de Joanna de Samacoiz, Agotz",
+   "tie_kind": "birth",
+   "date": "1652-05-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gam",
+   "predicate": "godparent_of",
+   "object": "k4",
+   "source": "i4",
+   "page": "I, pp. 114-115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Bernat de Gamongaray, du lieu de Bardos, et marrine Marie de Salaberry, du lieu d'Isturitz",
+   "date": "1652-05-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mad",
+   "predicate": "godparent_of",
+   "object": "k4",
+   "source": "i4",
+   "page": "I, pp. 114-115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Bernat de Gamongaray, du lieu de Bardos, et marrine Marie de Salaberry, du lieu d'Isturitz",
+   "date": "1652-05-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ber",
+   "predicate": "spouse_of",
+   "object": "jsa",
+   "source": "i4",
+   "page": "I, pp. 114-115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fils légitime de Bertran d'Etcheverry et de Joanna de Samacoiz, Agotz",
+   "date": "1652-05-27",
+   "speaker": "clergy",
+   "note": "La partida llama legítima a la criatura."
+  },
+  {
+   "subject": "k5",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i5",
+   "page": "I, p. 115, n. 1",
+   "quote": "fille légitime de Guillem d'Aguerregaray, gendre de Salaberry, et de Marie de Sallaberry, habitans en ycelle",
+   "modality": "recorded",
+   "date": "1652-08-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gui",
+   "predicate": "father_of",
+   "object": "k5",
+   "source": "i5",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Guillem d'Aguerregaray, gendre de Salaberry, et de Marie de Sallaberry, habitans en ycelle",
+   "tie_kind": "birth",
+   "date": "1652-08-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "msb",
+   "predicate": "mother_of",
+   "object": "k5",
+   "source": "i5",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Guillem d'Aguerregaray, gendre de Salaberry, et de Marie de Sallaberry, habitans en ycelle",
+   "tie_kind": "birth",
+   "date": "1652-08-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ber",
+   "predicate": "godparent_of",
+   "object": "k5",
+   "source": "i5",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Bertran d'Etcheverry, et marrine Marie de Salaberry, touts Agots",
+   "date": "1652-08-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mae",
+   "predicate": "godparent_of",
+   "object": "k5",
+   "source": "i5",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Bertran d'Etcheverry, et marrine Marie de Salaberry, touts Agots",
+   "date": "1652-08-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gui",
+   "predicate": "spouse_of",
+   "object": "msb",
+   "source": "i5",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Guillem d'Aguerregaray, gendre de Salaberry, et de Marie de Sallaberry, habitans en ycelle",
+   "date": "1652-08-26",
+   "speaker": "clergy",
+   "note": "La partida llama legítima a la criatura."
+  },
+  {
+   "subject": "k6",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i6",
+   "page": "I, p. 115, n. 1",
+   "quote": "fille légitime d'Arnault d'Elhorribourou et de Marie de Gaztelou, habitans en Pugicoteguia",
+   "modality": "recorded",
+   "date": "1652-09-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "arn",
+   "predicate": "father_of",
+   "object": "k6",
+   "source": "i6",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime d'Arnault d'Elhorribourou et de Marie de Gaztelou, habitans en Pugicoteguia",
+   "tie_kind": "birth",
+   "date": "1652-09-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mg6",
+   "predicate": "mother_of",
+   "object": "k6",
+   "source": "i6",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime d'Arnault d'Elhorribourou et de Marie de Gaztelou, habitans en Pugicoteguia",
+   "tie_kind": "birth",
+   "date": "1652-09-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jgp",
+   "predicate": "godparent_of",
+   "object": "k6",
+   "source": "i6",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Joannes de Gaztelou, et marrine Marie de Gaztelou, habitans en Saint-Palais",
+   "date": "1652-09-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mgp",
+   "predicate": "godparent_of",
+   "object": "k6",
+   "source": "i6",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Joannes de Gaztelou, et marrine Marie de Gaztelou, habitans en Saint-Palais",
+   "date": "1652-09-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "arn",
+   "predicate": "spouse_of",
+   "object": "mg6",
+   "source": "i6",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime d'Arnault d'Elhorribourou et de Marie de Gaztelou, habitans en Pugicoteguia",
+   "date": "1652-09-17",
+   "speaker": "clergy",
+   "note": "La partida llama legítima a la criatura."
+  },
+  {
+   "subject": "k7",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i7",
+   "page": "I, p. 115, n. 1",
+   "quote": "fille légitime de Joanne d'Aguerre et de Joannes d'Ilbarreguy",
+   "modality": "recorded",
+   "date": "1655-02-16",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jil",
+   "predicate": "father_of",
+   "object": "k7",
+   "source": "i7",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Joanne d'Aguerre et de Joannes d'Ilbarreguy",
+   "tie_kind": "birth",
+   "date": "1655-02-16",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jag",
+   "predicate": "mother_of",
+   "object": "k7",
+   "source": "i7",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Joanne d'Aguerre et de Joannes d'Ilbarreguy",
+   "tie_kind": "birth",
+   "date": "1655-02-16",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gil",
+   "predicate": "godparent_of",
+   "object": "k7",
+   "source": "i7",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Guillem d'Ilbarraguerregaray, et marrine Gratiane d'Etcheverry",
+   "date": "1655-02-16",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "get",
+   "predicate": "godparent_of",
+   "object": "k7",
+   "source": "i7",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Guillem d'Ilbarraguerregaray, et marrine Gratiane d'Etcheverry",
+   "date": "1655-02-16",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jil",
+   "predicate": "spouse_of",
+   "object": "jag",
+   "source": "i7",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Joanne d'Aguerre et de Joannes d'Ilbarreguy",
+   "date": "1655-02-16",
+   "speaker": "clergy",
+   "note": "La partida llama legítima a la criatura."
+  },
+  {
+   "subject": "k8",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "quote": "fille légitime de Tristant d'Ibarraguerregaray et de Gratiane de Salaberry",
+   "modality": "recorded",
+   "date": "1655-09-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "tri",
+   "predicate": "father_of",
+   "object": "k8",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Tristant d'Ibarraguerregaray et de Gratiane de Salaberry",
+   "tie_kind": "birth",
+   "date": "1655-09-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gra",
+   "predicate": "mother_of",
+   "object": "k8",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Tristant d'Ibarraguerregaray et de Gratiane de Salaberry",
+   "tie_kind": "birth",
+   "date": "1655-09-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gos",
+   "predicate": "godparent_of",
+   "object": "k8",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estants parrain Guillem d'Ibarraguerregaray, du lieu d'Ibar en Ostabarret, et marrine Marie de Salaberry",
+   "date": "1655-09-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ma8",
+   "predicate": "godparent_of",
+   "object": "k8",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estants parrain Guillem d'Ibarraguerregaray, du lieu d'Ibar en Ostabarret, et marrine Marie de Salaberry",
+   "date": "1655-09-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "tri",
+   "predicate": "spouse_of",
+   "object": "gra",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Tristant d'Ibarraguerregaray et de Gratiane de Salaberry",
+   "date": "1655-09-12",
+   "speaker": "clergy",
+   "note": "La partida llama legítima a la criatura."
+  },
+  {
+   "subject": "k9",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i9",
+   "page": "I, p. 115, n. 1",
+   "quote": "filz légitisme de Guillem d'Ibarraguerregaraye et de Marie Salaberry, conjointz",
+   "modality": "recorded",
+   "date": "1658-03-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gui",
+   "predicate": "father_of",
+   "object": "k9",
+   "source": "i9",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "filz légitisme de Guillem d'Ibarraguerregaraye et de Marie Salaberry, conjointz",
+   "tie_kind": "birth",
+   "date": "1658-03-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "msb",
+   "predicate": "mother_of",
+   "object": "k9",
+   "source": "i9",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "filz légitisme de Guillem d'Ibarraguerregaraye et de Marie Salaberry, conjointz",
+   "tie_kind": "birth",
+   "date": "1658-03-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "sal",
+   "predicate": "godparent_of",
+   "object": "k9",
+   "source": "i9",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin noble Jean Sr de la Sale, de Gatariz, et marrine Catharine de Belsunce, dame d'Arrolandeguy",
+   "date": "1658-03-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "bel",
+   "predicate": "godparent_of",
+   "object": "k9",
+   "source": "i9",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin noble Jean Sr de la Sale, de Gatariz, et marrine Catharine de Belsunce, dame d'Arrolandeguy",
+   "date": "1658-03-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k10",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i10",
+   "page": "I, p. 115, n. 1",
+   "quote": "fille légitime de Tristant d'Ibaraguerre et de Gratianne Salaberry",
+   "modality": "recorded",
+   "date": "1658-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "tri",
+   "predicate": "father_of",
+   "object": "k10",
+   "source": "i10",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Tristant d'Ibaraguerre et de Gratianne Salaberry",
+   "tie_kind": "birth",
+   "date": "1658-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gra",
+   "predicate": "mother_of",
+   "object": "k10",
+   "source": "i10",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Tristant d'Ibaraguerre et de Gratianne Salaberry",
+   "tie_kind": "birth",
+   "date": "1658-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mig",
+   "predicate": "godparent_of",
+   "object": "k10",
+   "source": "i10",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Miguel de Salaberry, et marrine Maria d'Ibaraguerre, du lieu d'Ostibar",
+   "date": "1658-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ios",
+   "predicate": "godparent_of",
+   "object": "k10",
+   "source": "i10",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Miguel de Salaberry, et marrine Maria d'Ibaraguerre, du lieu d'Ostibar",
+   "date": "1658-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k11",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i11",
+   "page": "I, p. 115, n. 1",
+   "quote": "filz illégitime d'Arnaud, duquel on ignore le cognom, et de Jeanne d'Aguerre, Agotz",
+   "modality": "recorded",
+   "date": "1661-03-03",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "axx",
+   "predicate": "father_of",
+   "object": "k11",
+   "source": "i11",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "filz illégitime d'Arnaud, duquel on ignore le cognom, et de Jeanne d'Aguerre, Agotz",
+   "tie_kind": "birth",
+   "date": "1661-03-03",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jea",
+   "predicate": "mother_of",
+   "object": "k11",
+   "source": "i11",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "filz illégitime d'Arnaud, duquel on ignore le cognom, et de Jeanne d'Aguerre, Agotz",
+   "tie_kind": "birth",
+   "date": "1661-03-03",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "uha",
+   "predicate": "godparent_of",
+   "object": "k11",
+   "source": "i11",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Pierre d'Uhart, et marrine Madame Marie de Satharitz",
+   "date": "1661-03-03",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "sat",
+   "predicate": "godparent_of",
+   "object": "k11",
+   "source": "i11",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Pierre d'Uhart, et marrine Madame Marie de Satharitz",
+   "date": "1661-03-03",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k12",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i12",
+   "page": "I, p. 115, n. 1",
+   "quote": "filz légitime d'Arnaud d'Elhorriburu et Jeanne de Salaberry, Agotz",
+   "modality": "recorded",
+   "date": "1661-06-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ael",
+   "predicate": "father_of",
+   "object": "k12",
+   "source": "i12",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "filz légitime d'Arnaud d'Elhorriburu et Jeanne de Salaberry, Agotz",
+   "tie_kind": "birth",
+   "date": "1661-06-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jsl",
+   "predicate": "mother_of",
+   "object": "k12",
+   "source": "i12",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "filz légitime d'Arnaud d'Elhorriburu et Jeanne de Salaberry, Agotz",
+   "tie_kind": "birth",
+   "date": "1661-06-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "tsr",
+   "predicate": "godparent_of",
+   "object": "k12",
+   "source": "i12",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Tristand d'Aguerre sieur de Salaberry, et marrine Marie d'Aguerregaray, tous habitans en la maison de Salaberry",
+   "date": "1661-06-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mag",
+   "predicate": "godparent_of",
+   "object": "k12",
+   "source": "i12",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Tristand d'Aguerre sieur de Salaberry, et marrine Marie d'Aguerregaray, tous habitans en la maison de Salaberry",
+   "date": "1661-06-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ael",
+   "predicate": "spouse_of",
+   "object": "jsl",
+   "source": "i12",
+   "page": "I, p. 115, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "filz légitime d'Arnaud d'Elhorriburu et Jeanne de Salaberry, Agotz",
+   "date": "1661-06-07",
+   "speaker": "clergy",
+   "note": "La partida llama legítima a la criatura."
+  },
+  {
+   "subject": "k13",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i13",
+   "page": "I, pp. 115-116, n. 1",
+   "quote": "filz légitime de Miguel de Salaberry et de Marie d'Aguerre-garay, conjointz et demeurant à Salaberry",
+   "modality": "recorded",
+   "date": "1663-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mig",
+   "predicate": "father_of",
+   "object": "k13",
+   "source": "i13",
+   "page": "I, pp. 115-116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "filz légitime de Miguel de Salaberry et de Marie d'Aguerre-garay, conjointz et demeurant à Salaberry",
+   "tie_kind": "birth",
+   "date": "1663-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mwi",
+   "predicate": "mother_of",
+   "object": "k13",
+   "source": "i13",
+   "page": "I, pp. 115-116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "filz légitime de Miguel de Salaberry et de Marie d'Aguerre-garay, conjointz et demeurant à Salaberry",
+   "tie_kind": "birth",
+   "date": "1663-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "tsr",
+   "predicate": "godparent_of",
+   "object": "k13",
+   "source": "i13",
+   "page": "I, pp. 115-116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Tristant Sr de Salaberry, et marrine Margarite d'Aguerre-garay, du lieu d'Iholdy, Gotz",
+   "date": "1663-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mrg",
+   "predicate": "godparent_of",
+   "object": "k13",
+   "source": "i13",
+   "page": "I, pp. 115-116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Tristant Sr de Salaberry, et marrine Margarite d'Aguerre-garay, du lieu d'Iholdy, Gotz",
+   "date": "1663-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mig",
+   "predicate": "spouse_of",
+   "object": "mwi",
+   "source": "i13",
+   "page": "I, pp. 115-116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "filz légitime de Miguel de Salaberry et de Marie d'Aguerre-garay, conjointz et demeurant à Salaberry",
+   "date": "1663-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k14",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "quote": "fille légitime de Joannes d'Etcheberry et de Jeanne de Buztingorry",
+   "modality": "recorded",
+   "date": "1665-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jet",
+   "predicate": "father_of",
+   "object": "k14",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Joannes d'Etcheberry et de Jeanne de Buztingorry",
+   "tie_kind": "birth",
+   "date": "1665-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jbu",
+   "predicate": "mother_of",
+   "object": "k14",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Joannes d'Etcheberry et de Jeanne de Buztingorry",
+   "tie_kind": "birth",
+   "date": "1665-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "olh",
+   "predicate": "godparent_of",
+   "object": "k14",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Joannes d'Olhondo, tanborin du lieu d'Ustariz, et marrine Marie de Buztingorry, du lieu d'Ahasparren, tous estans Cagotz",
+   "date": "1665-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mbu",
+   "predicate": "godparent_of",
+   "object": "k14",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Joannes d'Olhondo, tanborin du lieu d'Ustariz, et marrine Marie de Buztingorry, du lieu d'Ahasparren, tous estans Cagotz",
+   "date": "1665-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jet",
+   "predicate": "spouse_of",
+   "object": "jbu",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Joannes d'Etcheberry et de Jeanne de Buztingorry",
+   "date": "1665-04",
+   "speaker": "clergy",
+   "note": "La partida llama legítima a la criatura."
+  },
+  {
+   "subject": "k15",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i15",
+   "page": "I, p. 116, n. 1",
+   "quote": "fille légitime de Miguel de Salaberry et Marie d'Ibar-aguerre, Agotz et habitans de la maison de Salaberry du présent lieu",
+   "modality": "recorded",
+   "date": "1666-12-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mig",
+   "predicate": "father_of",
+   "object": "k15",
+   "source": "i15",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Miguel de Salaberry et Marie d'Ibar-aguerre, Agotz et habitans de la maison de Salaberry du présent lieu",
+   "tie_kind": "birth",
+   "date": "1666-12-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mwi",
+   "predicate": "mother_of",
+   "object": "k15",
+   "source": "i15",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Miguel de Salaberry et Marie d'Ibar-aguerre, Agotz et habitans de la maison de Salaberry du présent lieu",
+   "tie_kind": "birth",
+   "date": "1666-12-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lur",
+   "predicate": "godparent_of",
+   "object": "k15",
+   "source": "i15",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Pedro, filz de Luro, et marrine damoyselle Marie de Sataritz",
+   "date": "1666-12-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dsa",
+   "predicate": "godparent_of",
+   "object": "k15",
+   "source": "i15",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Pedro, filz de Luro, et marrine damoyselle Marie de Sataritz",
+   "date": "1666-12-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k16",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i16",
+   "page": "I, p. 116, n. 1",
+   "quote": "fille légitime de Joannes d'Etcheberry et de Jeanne de Bustingorry, conjointz et maistres de la maison de Larregain",
+   "modality": "recorded",
+   "date": "1667-12-22",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jet",
+   "predicate": "father_of",
+   "object": "k16",
+   "source": "i16",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Joannes d'Etcheberry et de Jeanne de Bustingorry, conjointz et maistres de la maison de Larregain",
+   "tie_kind": "birth",
+   "date": "1667-12-22",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jbu",
+   "predicate": "mother_of",
+   "object": "k16",
+   "source": "i16",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Joannes d'Etcheberry et de Jeanne de Bustingorry, conjointz et maistres de la maison de Larregain",
+   "tie_kind": "birth",
+   "date": "1667-12-22",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jg16",
+   "predicate": "godparent_of",
+   "object": "k16",
+   "source": "i16",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Joannes de Gaztelu, et marrine Marie d'Etcheberry fille d'Oyer, tous habitans dud. lieu",
+   "date": "1667-12-22",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "oye",
+   "predicate": "godparent_of",
+   "object": "k16",
+   "source": "i16",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Joannes de Gaztelu, et marrine Marie d'Etcheberry fille d'Oyer, tous habitans dud. lieu",
+   "date": "1667-12-22",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k17",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i17",
+   "page": "I, p. 116, n. 1",
+   "quote": "filz légitime de Bernat de Salaberry et de Jeanne d'Aguerre, Cagotz et demeurans à la maison de Salaberry",
+   "modality": "recorded",
+   "date": "1668-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "bes",
+   "predicate": "father_of",
+   "object": "k17",
+   "source": "i17",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "filz légitime de Bernat de Salaberry et de Jeanne d'Aguerre, Cagotz et demeurans à la maison de Salaberry",
+   "tie_kind": "birth",
+   "date": "1668-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ja17",
+   "predicate": "mother_of",
+   "object": "k17",
+   "source": "i17",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "filz légitime de Bernat de Salaberry et de Jeanne d'Aguerre, Cagotz et demeurans à la maison de Salaberry",
+   "tie_kind": "birth",
+   "date": "1668-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "hsa",
+   "predicate": "godparent_of",
+   "object": "k17",
+   "source": "i17",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin noble Jean héritier de la Sale de Sataritz, et marrine damoiselle Catherine de lad. maison de Satharitz",
+   "date": "1668-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "csa",
+   "predicate": "godparent_of",
+   "object": "k17",
+   "source": "i17",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin noble Jean héritier de la Sale de Sataritz, et marrine damoiselle Catherine de lad. maison de Satharitz",
+   "date": "1668-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "bes",
+   "predicate": "spouse_of",
+   "object": "ja17",
+   "source": "i17",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "filz légitime de Bernat de Salaberry et de Jeanne d'Aguerre, Cagotz et demeurans à la maison de Salaberry",
+   "date": "1668-07",
+   "speaker": "clergy",
+   "note": "La partida llama legítima a la criatura."
+  },
+  {
+   "subject": "k18",
+   "predicate": "baptism",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "quote": "fille de Joannes de Gaztelu et de Gratianne d'Eiztecu, conjointz et habitans en une maisonnette d'Arnaud de Mendibourou",
+   "modality": "recorded",
+   "date": "1668-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jg18",
+   "predicate": "father_of",
+   "object": "k18",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille de Joannes de Gaztelu et de Gratianne d'Eiztecu, conjointz et habitans en une maisonnette d'Arnaud de Mendibourou",
+   "tie_kind": "birth",
+   "date": "1668-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "eiz",
+   "predicate": "mother_of",
+   "object": "k18",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille de Joannes de Gaztelu et de Gratianne d'Eiztecu, conjointz et habitans en une maisonnette d'Arnaud de Mendibourou",
+   "tie_kind": "birth",
+   "date": "1668-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mng",
+   "predicate": "godparent_of",
+   "object": "k18",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Maneiz de Gaztelu, et marrine Marie d'Ithurbouru, du lieu d'Axeguer, tous Cagotz et charpentiers",
+   "date": "1668-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ith",
+   "predicate": "godparent_of",
+   "object": "k18",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "estans parrin Maneiz de Gaztelu, et marrine Marie d'Ithurbouru, du lieu d'Axeguer, tous Cagotz et charpentiers",
+   "date": "1668-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jg18",
+   "predicate": "spouse_of",
+   "object": "eiz",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille de Joannes de Gaztelu et de Gratianne d'Eiztecu, conjointz et habitans en une maisonnette d'Arnaud de Mendibourou",
+   "date": "1668-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k2",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i2",
+   "page": "I, p. 114, n. 1",
+   "modality": "recorded",
+   "quote": "Marie de Gaztelou, Agot",
+   "stance": "affirms",
+   "date": "1651-04-04",
+   "term": "Agot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k3",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i3",
+   "page": "I, p. 114, n. 1",
+   "modality": "recorded",
+   "quote": "Catherine de Gaztelou, Agot",
+   "stance": "affirms",
+   "date": "1652-03-02",
+   "term": "Agot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k4",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i4",
+   "page": "I, pp. 114-115, n. 1",
+   "modality": "recorded",
+   "quote": "Bernat d'Etcheverry, Agot",
+   "stance": "affirms",
+   "date": "1652-05-27",
+   "term": "Agot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k6",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i6",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "Marie de Gaztelou, Agot",
+   "stance": "affirms",
+   "date": "1652-09-17",
+   "term": "Agot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k7",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i7",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "Gratiana de Salaberry, Agots",
+   "stance": "affirms",
+   "date": "1655-02-16",
+   "term": "Agots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k8",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "Marie d'Ibarraguerregaray, Agot",
+   "stance": "affirms",
+   "date": "1655-09-12",
+   "term": "Agot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k9",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i9",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "Jean d'Ibarraguerregarate, Agot",
+   "stance": "affirms",
+   "date": "1658-03-17",
+   "term": "Agot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k10",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i10",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "Maria d'Ibaraguerre, Agote",
+   "stance": "affirms",
+   "date": "1658-04",
+   "term": "Agote",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k16",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i16",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "Marie d'Etcheberry, Cagot",
+   "stance": "affirms",
+   "date": "1667-12-22",
+   "term": "Cagot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k1",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Guillem d'Aguerregaray, et marrine Marie de Samacoiz, habitans en Macaye, les tous Agots",
+   "stance": "affirms",
+   "date": "1649-08-09",
+   "term": "Agots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gag",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Guillem d'Aguerregaray, et marrine Marie de Samacoiz, habitans en Macaye, les tous Agots",
+   "stance": "affirms",
+   "date": "1649-08-09",
+   "term": "Agots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "msa",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Guillem d'Aguerregaray, et marrine Marie de Samacoiz, habitans en Macaye, les tous Agots",
+   "stance": "affirms",
+   "date": "1649-08-09",
+   "term": "Agots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gg2",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Guillem d'Aguerregaray, et marrine Marie de Samacoiz, habitans en Macaye, les tous Agots",
+   "stance": "affirms",
+   "date": "1649-08-09",
+   "term": "Agots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ms2",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Guillem d'Aguerregaray, et marrine Marie de Samacoiz, habitans en Macaye, les tous Agots",
+   "stance": "affirms",
+   "date": "1649-08-09",
+   "term": "Agots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "aug",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i2",
+   "page": "I, p. 114, n. 1",
+   "modality": "recorded",
+   "quote": "fille légitime d'Augé de Gaztelou et de Marie de Gaztelou, Agotz",
+   "stance": "affirms",
+   "date": "1651-04-04",
+   "term": "Agotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mg1",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i2",
+   "page": "I, p. 114, n. 1",
+   "modality": "recorded",
+   "quote": "fille légitime d'Augé de Gaztelou et de Marie de Gaztelou, Agotz",
+   "stance": "affirms",
+   "date": "1651-04-04",
+   "term": "Agotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ber",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i4",
+   "page": "I, pp. 114-115, n. 1",
+   "modality": "recorded",
+   "quote": "fils légitime de Bertran d'Etcheverry et de Joanna de Samacoiz, Agotz",
+   "stance": "affirms",
+   "date": "1652-05-27",
+   "term": "Agotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jsa",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i4",
+   "page": "I, pp. 114-115, n. 1",
+   "modality": "recorded",
+   "quote": "fils légitime de Bertran d'Etcheverry et de Joanna de Samacoiz, Agotz",
+   "stance": "affirms",
+   "date": "1652-05-27",
+   "term": "Agotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k5",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i5",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Bertran d'Etcheverry, et marrine Marie de Salaberry, touts Agots",
+   "stance": "affirms",
+   "date": "1652-08-26",
+   "term": "Agots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gui",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i5",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Bertran d'Etcheverry, et marrine Marie de Salaberry, touts Agots",
+   "stance": "affirms",
+   "date": "1652-08-26",
+   "term": "Agots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "msb",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i5",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Bertran d'Etcheverry, et marrine Marie de Salaberry, touts Agots",
+   "stance": "affirms",
+   "date": "1652-08-26",
+   "term": "Agots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mae",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i5",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Bertran d'Etcheverry, et marrine Marie de Salaberry, touts Agots",
+   "stance": "affirms",
+   "date": "1652-08-26",
+   "term": "Agots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jea",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i11",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "filz illégitime d'Arnaud, duquel on ignore le cognom, et de Jeanne d'Aguerre, Agotz",
+   "stance": "affirms",
+   "date": "1661-03-03",
+   "term": "Agotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ael",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i12",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "filz légitime d'Arnaud d'Elhorriburu et Jeanne de Salaberry, Agotz",
+   "stance": "affirms",
+   "date": "1661-06-07",
+   "term": "Agotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jsl",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i12",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "filz légitime d'Arnaud d'Elhorriburu et Jeanne de Salaberry, Agotz",
+   "stance": "affirms",
+   "date": "1661-06-07",
+   "term": "Agotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mig",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i13",
+   "page": "I, pp. 115-116, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Tristant Sr de Salaberry, et marrine Margarite d'Aguerre-garay, du lieu d'Iholdy, Gotz",
+   "stance": "affirms",
+   "date": "1663-07",
+   "term": "Gotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mwi",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i13",
+   "page": "I, pp. 115-116, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Tristant Sr de Salaberry, et marrine Margarite d'Aguerre-garay, du lieu d'Iholdy, Gotz",
+   "stance": "affirms",
+   "date": "1663-07",
+   "term": "Gotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "tsr",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i13",
+   "page": "I, pp. 115-116, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Tristant Sr de Salaberry, et marrine Margarite d'Aguerre-garay, du lieu d'Iholdy, Gotz",
+   "stance": "affirms",
+   "date": "1663-07",
+   "term": "Gotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mrg",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i13",
+   "page": "I, pp. 115-116, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Tristant Sr de Salaberry, et marrine Margarite d'Aguerre-garay, du lieu d'Iholdy, Gotz",
+   "stance": "affirms",
+   "date": "1663-07",
+   "term": "Gotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jet",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Joannes d'Olhondo, tanborin du lieu d'Ustariz, et marrine Marie de Buztingorry, du lieu d'Ahasparren, tous estans Cagotz",
+   "stance": "affirms",
+   "date": "1665-04",
+   "term": "Cagotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jbu",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Joannes d'Olhondo, tanborin du lieu d'Ustariz, et marrine Marie de Buztingorry, du lieu d'Ahasparren, tous estans Cagotz",
+   "stance": "affirms",
+   "date": "1665-04",
+   "term": "Cagotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k14",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Joannes d'Olhondo, tanborin du lieu d'Ustariz, et marrine Marie de Buztingorry, du lieu d'Ahasparren, tous estans Cagotz",
+   "stance": "affirms",
+   "date": "1665-04",
+   "term": "Cagotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "olh",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Joannes d'Olhondo, tanborin du lieu d'Ustariz, et marrine Marie de Buztingorry, du lieu d'Ahasparren, tous estans Cagotz",
+   "stance": "affirms",
+   "date": "1665-04",
+   "term": "Cagotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mbu",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Joannes d'Olhondo, tanborin du lieu d'Ustariz, et marrine Marie de Buztingorry, du lieu d'Ahasparren, tous estans Cagotz",
+   "stance": "affirms",
+   "date": "1665-04",
+   "term": "Cagotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "bes",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i17",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "filz légitime de Bernat de Salaberry et de Jeanne d'Aguerre, Cagotz et demeurans à la maison de Salaberry",
+   "stance": "affirms",
+   "date": "1668-07",
+   "term": "Cagotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ja17",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i17",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "filz légitime de Bernat de Salaberry et de Jeanne d'Aguerre, Cagotz et demeurans à la maison de Salaberry",
+   "stance": "affirms",
+   "date": "1668-07",
+   "term": "Cagotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jg18",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Maneiz de Gaztelu, et marrine Marie d'Ithurbouru, du lieu d'Axeguer, tous Cagotz et charpentiers",
+   "stance": "affirms",
+   "date": "1668-09",
+   "term": "Cagotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "eiz",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Maneiz de Gaztelu, et marrine Marie d'Ithurbouru, du lieu d'Axeguer, tous Cagotz et charpentiers",
+   "stance": "affirms",
+   "date": "1668-09",
+   "term": "Cagotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k18",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Maneiz de Gaztelu, et marrine Marie d'Ithurbouru, du lieu d'Axeguer, tous Cagotz et charpentiers",
+   "stance": "affirms",
+   "date": "1668-09",
+   "term": "Cagotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mng",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Maneiz de Gaztelu, et marrine Marie d'Ithurbouru, du lieu d'Axeguer, tous Cagotz et charpentiers",
+   "stance": "affirms",
+   "date": "1668-09",
+   "term": "Cagotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ith",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "estans parrin Maneiz de Gaztelu, et marrine Marie d'Ithurbouru, du lieu d'Axeguer, tous Cagotz et charpentiers",
+   "stance": "affirms",
+   "date": "1668-09",
+   "term": "Cagotz",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "put",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i19",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "a esté enterrée Maria de Puttingoteguy, Agot",
+   "stance": "affirms",
+   "date": "1658-02-07",
+   "term": "Agot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mss",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i20",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "a esté décédée Marie de Salaberry, Agotte",
+   "stance": "affirms",
+   "date": "1645-04-27",
+   "term": "Agotte",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pug",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "i21",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "Joannes de Gaztelou, dit Pugico, Agot",
+   "stance": "affirms",
+   "date": "1652..1659",
+   "date_kind": "within",
+   "term": "Agot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jg1",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 116, n. 1",
+   "modality": "deduced",
+   "quote": "Nous en avons rapporté tous les articles relativement aux Cagots",
+   "stance": "affirms",
+   "date": "1649..1668",
+   "date_kind": "within",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Lo dice Michel de todas las partidas que copia."
+  },
+  {
+   "subject": "gsa",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 116, n. 1",
+   "modality": "deduced",
+   "quote": "Nous en avons rapporté tous les articles relativement aux Cagots",
+   "stance": "affirms",
+   "date": "1649..1668",
+   "date_kind": "within",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Lo dice Michel de todas las partidas que copia."
+  },
+  {
+   "subject": "arn",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 116, n. 1",
+   "modality": "deduced",
+   "quote": "Nous en avons rapporté tous les articles relativement aux Cagots",
+   "stance": "affirms",
+   "date": "1649..1668",
+   "date_kind": "within",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Lo dice Michel de todas las partidas que copia."
+  },
+  {
+   "subject": "mg6",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 116, n. 1",
+   "modality": "deduced",
+   "quote": "Nous en avons rapporté tous les articles relativement aux Cagots",
+   "stance": "affirms",
+   "date": "1649..1668",
+   "date_kind": "within",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Lo dice Michel de todas las partidas que copia."
+  },
+  {
+   "subject": "jag",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 116, n. 1",
+   "modality": "deduced",
+   "quote": "Nous en avons rapporté tous les articles relativement aux Cagots",
+   "stance": "affirms",
+   "date": "1649..1668",
+   "date_kind": "within",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Lo dice Michel de todas las partidas que copia."
+  },
+  {
+   "subject": "jil",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 116, n. 1",
+   "modality": "deduced",
+   "quote": "Nous en avons rapporté tous les articles relativement aux Cagots",
+   "stance": "affirms",
+   "date": "1649..1668",
+   "date_kind": "within",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Lo dice Michel de todas las partidas que copia."
+  },
+  {
+   "subject": "tri",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 116, n. 1",
+   "modality": "deduced",
+   "quote": "Nous en avons rapporté tous les articles relativement aux Cagots",
+   "stance": "affirms",
+   "date": "1649..1668",
+   "date_kind": "within",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Lo dice Michel de todas las partidas que copia."
+  },
+  {
+   "subject": "gra",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 116, n. 1",
+   "modality": "deduced",
+   "quote": "Nous en avons rapporté tous les articles relativement aux Cagots",
+   "stance": "affirms",
+   "date": "1649..1668",
+   "date_kind": "within",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Lo dice Michel de todas las partidas que copia."
+  },
+  {
+   "subject": "k11",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 116, n. 1",
+   "modality": "deduced",
+   "quote": "Nous en avons rapporté tous les articles relativement aux Cagots",
+   "stance": "affirms",
+   "date": "1649..1668",
+   "date_kind": "within",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Lo dice Michel de todas las partidas que copia."
+  },
+  {
+   "subject": "k12",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 116, n. 1",
+   "modality": "deduced",
+   "quote": "Nous en avons rapporté tous les articles relativement aux Cagots",
+   "stance": "affirms",
+   "date": "1649..1668",
+   "date_kind": "within",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Lo dice Michel de todas las partidas que copia."
+  },
+  {
+   "subject": "k13",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 116, n. 1",
+   "modality": "deduced",
+   "quote": "Nous en avons rapporté tous les articles relativement aux Cagots",
+   "stance": "affirms",
+   "date": "1649..1668",
+   "date_kind": "within",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Lo dice Michel de todas las partidas que copia."
+  },
+  {
+   "subject": "k15",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 116, n. 1",
+   "modality": "deduced",
+   "quote": "Nous en avons rapporté tous les articles relativement aux Cagots",
+   "stance": "affirms",
+   "date": "1649..1668",
+   "date_kind": "within",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Lo dice Michel de todas las partidas que copia."
+  },
+  {
+   "subject": "k17",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 116, n. 1",
+   "modality": "deduced",
+   "quote": "Nous en avons rapporté tous les articles relativement aux Cagots",
+   "stance": "affirms",
+   "date": "1649..1668",
+   "date_kind": "within",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Lo dice Michel de todas las partidas que copia."
+  },
+  {
+   "subject": "put",
+   "predicate": "burial",
+   "date": "1658-02-07",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i19",
+   "page": "I, p. 116, n. 1",
+   "quote": "Le 7me février 1658, a esté enterrée Maria de Puttingoteguy",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mss",
+   "predicate": "death",
+   "date": "1645-04-27",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i20",
+   "page": "I, p. 116, n. 1",
+   "quote": "Le 27me d'avril 1645, a esté décédée Marie de Salaberry",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pug",
+   "predicate": "burial",
+   "date": "1652..1659",
+   "place": "Isturitz (Baja Navarra)",
+   "source": "i21",
+   "page": "I, p. 116, n. 1",
+   "quote": "Le dernier d'avril, an susd. (1652), a esté enterré Joannes de Gaztelu",
+   "modality": "recorded",
+   "speaker": "clergy",
+   "date_kind": "within"
+  },
+  {
+   "subject": "gg2",
+   "predicate": "resides_in",
+   "value": "Macaye (Labort)",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "modality": "recorded",
+   "quote": "habitans en Macaye",
+   "date": "1649-08-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ms2",
+   "predicate": "resides_in",
+   "value": "Macaye (Labort)",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "modality": "recorded",
+   "quote": "habitans en Macaye",
+   "date": "1649-08-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gam",
+   "predicate": "resides_in",
+   "value": "Bardos (Labort)",
+   "source": "i4",
+   "page": "I, pp. 114-115, n. 1",
+   "modality": "recorded",
+   "quote": "Bernat de Gamongaray, du lieu de Bardos",
+   "date": "1652-05-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jgp",
+   "predicate": "resides_in",
+   "value": "Saint-Palais (Baja Navarra)",
+   "source": "i6",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "habitans en Saint-Palais",
+   "date": "1652-09-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mgp",
+   "predicate": "resides_in",
+   "value": "Saint-Palais (Baja Navarra)",
+   "source": "i6",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "habitans en Saint-Palais",
+   "date": "1652-09-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "hir",
+   "predicate": "resides_in",
+   "value": "Béguios (Baja Navarra)",
+   "source": "i2",
+   "page": "I, p. 114, n. 1",
+   "modality": "recorded",
+   "quote": "Marie d'Hirigoyen, du lieu de Beguiolz",
+   "date": "1651-04-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gos",
+   "predicate": "resides_in",
+   "value": "Ibar, en Ostabarret (Baja Navarra)",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "Guillem d'Ibarraguerregaray, du lieu d'Ibar en Ostabarret",
+   "date": "1655-09-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mrg",
+   "predicate": "resides_in",
+   "value": "Iholdy (Baja Navarra)",
+   "source": "i13",
+   "page": "I, pp. 115-116, n. 1",
+   "modality": "recorded",
+   "quote": "Margarite d'Aguerre-garay, du lieu d'Iholdy",
+   "date": "1663-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "olh",
+   "predicate": "resides_in",
+   "value": "Ustaritz (Labort)",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "Joannes d'Olhondo, tanborin du lieu d'Ustariz",
+   "date": "1665-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mbu",
+   "predicate": "resides_in",
+   "value": "Hasparren (Labort)",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "Marie de Buztingorry, du lieu d'Ahasparren",
+   "date": "1665-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ios",
+   "predicate": "resides_in",
+   "value": "Ostibar (Baja Navarra)",
+   "source": "i10",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "Maria d'Ibaraguerre, du lieu d'Ostibar",
+   "date": "1658-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ith",
+   "predicate": "resides_in",
+   "value": "Axeguer (sin identificar)",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "Marie d'Ithurbouru, du lieu d'Axeguer",
+   "date": "1668-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gag",
+   "predicate": "native_of",
+   "value": "Ibar, en Ostabarret (Baja Navarra)",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "modality": "recorded",
+   "quote": "Guillem d'Aguerregaray en Ibar, au païs d'Ostabat",
+   "date": "1649-08-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gag",
+   "predicate": "resides_in",
+   "value": "Isturitz (Baja Navarra)",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "modality": "recorded",
+   "quote": "habitans en Salaberry",
+   "date": "1649-08-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "msa",
+   "predicate": "resides_in",
+   "value": "Isturitz (Baja Navarra)",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "modality": "recorded",
+   "quote": "habitans en Salaberry",
+   "date": "1649-08-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mig",
+   "predicate": "resides_in",
+   "value": "Isturitz (Baja Navarra)",
+   "source": "i13",
+   "page": "I, pp. 115-116, n. 1",
+   "modality": "recorded",
+   "quote": "conjointz et demeurant à Salaberry",
+   "date": "1663-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mwi",
+   "predicate": "resides_in",
+   "value": "Isturitz (Baja Navarra)",
+   "source": "i13",
+   "page": "I, pp. 115-116, n. 1",
+   "modality": "recorded",
+   "quote": "conjointz et demeurant à Salaberry",
+   "date": "1663-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ael",
+   "predicate": "resides_in",
+   "value": "Isturitz (Baja Navarra)",
+   "source": "i12",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "tous habitans en la maison de Salaberry du susd. lieu",
+   "date": "1661-06-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jsl",
+   "predicate": "resides_in",
+   "value": "Isturitz (Baja Navarra)",
+   "source": "i12",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "tous habitans en la maison de Salaberry du susd. lieu",
+   "date": "1661-06-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "tsr",
+   "predicate": "resides_in",
+   "value": "Isturitz (Baja Navarra)",
+   "source": "i12",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "tous habitans en la maison de Salaberry du susd. lieu",
+   "date": "1661-06-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mag",
+   "predicate": "resides_in",
+   "value": "Isturitz (Baja Navarra)",
+   "source": "i12",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "tous habitans en la maison de Salaberry du susd. lieu",
+   "date": "1661-06-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "bes",
+   "predicate": "resides_in",
+   "value": "Isturitz (Baja Navarra)",
+   "source": "i17",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "demeurans à la maison de Salaberry",
+   "date": "1668-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ja17",
+   "predicate": "resides_in",
+   "value": "Isturitz (Baja Navarra)",
+   "source": "i17",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "demeurans à la maison de Salaberry",
+   "date": "1668-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "arn",
+   "predicate": "resides_in",
+   "value": "Isturitz (Baja Navarra)",
+   "source": "i6",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "habitans en Pugicoteguia",
+   "date": "1652-09-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mg6",
+   "predicate": "resides_in",
+   "value": "Isturitz (Baja Navarra)",
+   "source": "i6",
+   "page": "I, p. 115, n. 1",
+   "modality": "recorded",
+   "quote": "habitans en Pugicoteguia",
+   "date": "1652-09-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jg16",
+   "predicate": "resides_in",
+   "value": "Isturitz (Baja Navarra)",
+   "source": "i16",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "tous habitans dud. lieu",
+   "date": "1667-12-22",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "oye",
+   "predicate": "resides_in",
+   "value": "Isturitz (Baja Navarra)",
+   "source": "i16",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "tous habitans dud. lieu",
+   "date": "1667-12-22",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mad",
+   "predicate": "resides_in",
+   "value": "Isturitz (Baja Navarra)",
+   "source": "i4",
+   "page": "I, pp. 114-115, n. 1",
+   "modality": "recorded",
+   "quote": "Marie de Salaberry, du lieu d'Isturitz",
+   "date": "1652-05-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "olh",
+   "predicate": "occupation",
+   "value": "tamborilero",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "Joannes d'Olhondo, tanborin du lieu d'Ustariz",
+   "date": "1665-04",
+   "speaker": "clergy",
+   "term": "tanborin"
+  },
+  {
+   "subject": "jg18",
+   "predicate": "occupation",
+   "value": "carpintero",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "tous Cagotz et charpentiers",
+   "date": "1668-09",
+   "speaker": "clergy",
+   "term": "charpentiers"
+  },
+  {
+   "subject": "mng",
+   "predicate": "occupation",
+   "value": "carpintero",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "modality": "recorded",
+   "quote": "tous Cagotz et charpentiers",
+   "date": "1668-09",
+   "speaker": "clergy",
+   "term": "charpentiers"
+  },
+  {
+   "subject": "dup",
+   "predicate": "occupation",
+   "value": "cura de Orègue",
+   "source": "i2",
+   "page": "I, p. 114, n. 1",
+   "modality": "recorded",
+   "quote": "noble Charles Dupuy, curé d'Orègue",
+   "date": "1651-04-04",
+   "speaker": "clergy",
+   "term": "curé"
+  },
+  {
+   "subject": "jg18",
+   "predicate": "tied_to",
+   "object": "men",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "habitans en une maisonnette d'Arnaud de Mendibourou",
+   "date": "1668-09",
+   "speaker": "clergy",
+   "value": "vive en una casita suya"
+  },
+  {
+   "subject": "c1",
+   "predicate": "baptism",
+   "place": "Anhaux (Baja Navarra)",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "quote": "fille légitime de Joannes me jeune de lad. maison d'Oguilhandy au quartier de Chubito, et de Marie Tristantena, conjoinctx",
+   "modality": "recorded",
+   "date": "1683-09-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ogu",
+   "predicate": "father_of",
+   "object": "c1",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Joannes me jeune de lad. maison d'Oguilhandy au quartier de Chubito, et de Marie Tristantena, conjoinctx",
+   "tie_kind": "birth",
+   "date": "1683-09-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mtr",
+   "predicate": "mother_of",
+   "object": "c1",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Joannes me jeune de lad. maison d'Oguilhandy au quartier de Chubito, et de Marie Tristantena, conjoinctx",
+   "tie_kind": "birth",
+   "date": "1683-09-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "tam",
+   "predicate": "godparent_of",
+   "object": "c1",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Son parrin a esté Enaut me de Tamborindeguy, d'Uhart en Cize, et sa marrine Marie de Carricaburu messe de Tristantena, de Harriette aud. pays de Cize, les uns et les autres Cagots",
+   "date": "1683-09-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mca",
+   "predicate": "godparent_of",
+   "object": "c1",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Son parrin a esté Enaut me de Tamborindeguy, d'Uhart en Cize, et sa marrine Marie de Carricaburu messe de Tristantena, de Harriette aud. pays de Cize, les uns et les autres Cagots",
+   "date": "1683-09-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ogu",
+   "predicate": "spouse_of",
+   "object": "mtr",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime de Joannes me jeune de lad. maison d'Oguilhandy au quartier de Chubito, et de Marie Tristantena, conjoinctx",
+   "date": "1683-09-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "c1",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Son parrin a esté Enaut me de Tamborindeguy, d'Uhart en Cize, et sa marrine Marie de Carricaburu messe de Tristantena, de Harriette aud. pays de Cize, les uns et les autres Cagots",
+   "stance": "affirms",
+   "date": "1683-09-26",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ogu",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Son parrin a esté Enaut me de Tamborindeguy, d'Uhart en Cize, et sa marrine Marie de Carricaburu messe de Tristantena, de Harriette aud. pays de Cize, les uns et les autres Cagots",
+   "stance": "affirms",
+   "date": "1683-09-26",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mtr",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Son parrin a esté Enaut me de Tamborindeguy, d'Uhart en Cize, et sa marrine Marie de Carricaburu messe de Tristantena, de Harriette aud. pays de Cize, les uns et les autres Cagots",
+   "stance": "affirms",
+   "date": "1683-09-26",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "tam",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Son parrin a esté Enaut me de Tamborindeguy, d'Uhart en Cize, et sa marrine Marie de Carricaburu messe de Tristantena, de Harriette aud. pays de Cize, les uns et les autres Cagots",
+   "stance": "affirms",
+   "date": "1683-09-26",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mca",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Son parrin a esté Enaut me de Tamborindeguy, d'Uhart en Cize, et sa marrine Marie de Carricaburu messe de Tristantena, de Harriette aud. pays de Cize, les uns et les autres Cagots",
+   "stance": "affirms",
+   "date": "1683-09-26",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "c2",
+   "predicate": "baptism",
+   "place": "Anhaux (Baja Navarra)",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "quote": "fille légitime d'Enaut de Carricaburu, natif du lieu d'Arbouet en Mixe, et de Jeanne de Landaburu, me de la maison d'Etchegaray, de Chubito",
+   "modality": "recorded",
+   "date": "1679-10-15",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ena",
+   "predicate": "father_of",
+   "object": "c2",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime d'Enaut de Carricaburu, natif du lieu d'Arbouet en Mixe, et de Jeanne de Landaburu, me de la maison d'Etchegaray, de Chubito",
+   "tie_kind": "birth",
+   "date": "1679-10-15",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lan",
+   "predicate": "mother_of",
+   "object": "c2",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime d'Enaut de Carricaburu, natif du lieu d'Arbouet en Mixe, et de Jeanne de Landaburu, me de la maison d'Etchegaray, de Chubito",
+   "tie_kind": "birth",
+   "date": "1679-10-15",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dom",
+   "predicate": "godparent_of",
+   "object": "c2",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Son parrein a esté Domingo de Carricaburu, dud. lieu d'Arbouet, et sa marrine Marie de Gastigar, de Saint-Estienne-de-Baïgorri, tous Cagots",
+   "date": "1679-10-15",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gas",
+   "predicate": "godparent_of",
+   "object": "c2",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Son parrein a esté Domingo de Carricaburu, dud. lieu d'Arbouet, et sa marrine Marie de Gastigar, de Saint-Estienne-de-Baïgorri, tous Cagots",
+   "date": "1679-10-15",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ena",
+   "predicate": "spouse_of",
+   "object": "lan",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille légitime d'Enaut de Carricaburu, natif du lieu d'Arbouet en Mixe, et de Jeanne de Landaburu, me de la maison d'Etchegaray, de Chubito",
+   "date": "1679-10-15",
+   "speaker": "clergy",
+   "note": "La partida llama legítima a la criatura."
+  },
+  {
+   "subject": "c2",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Son parrein a esté Domingo de Carricaburu, dud. lieu d'Arbouet, et sa marrine Marie de Gastigar, de Saint-Estienne-de-Baïgorri, tous Cagots",
+   "stance": "affirms",
+   "date": "1679-10-15",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ena",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Son parrein a esté Domingo de Carricaburu, dud. lieu d'Arbouet, et sa marrine Marie de Gastigar, de Saint-Estienne-de-Baïgorri, tous Cagots",
+   "stance": "affirms",
+   "date": "1679-10-15",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lan",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Son parrein a esté Domingo de Carricaburu, dud. lieu d'Arbouet, et sa marrine Marie de Gastigar, de Saint-Estienne-de-Baïgorri, tous Cagots",
+   "stance": "affirms",
+   "date": "1679-10-15",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dom",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Son parrein a esté Domingo de Carricaburu, dud. lieu d'Arbouet, et sa marrine Marie de Gastigar, de Saint-Estienne-de-Baïgorri, tous Cagots",
+   "stance": "affirms",
+   "date": "1679-10-15",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gas",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Son parrein a esté Domingo de Carricaburu, dud. lieu d'Arbouet, et sa marrine Marie de Gastigar, de Saint-Estienne-de-Baïgorri, tous Cagots",
+   "stance": "affirms",
+   "date": "1679-10-15",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "tru",
+   "predicate": "spouse_of",
+   "object": "met",
+   "source": "a3",
+   "page": "fol. 3, según Michel, I, p. 119, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Tristand, fils caddet de la maison d'Urruty, et Marie, fille caddete de la maison d'Etchettippi (Cagots), ont espousé",
+   "date": "1670-06-25",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "tru",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a3",
+   "page": "fol. 3, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Tristand, fils caddet de la maison d'Urruty, et Marie, fille caddete de la maison d'Etchettippi (Cagots), ont espousé",
+   "stance": "affirms",
+   "date": "1670-06-25",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "met",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a3",
+   "page": "fol. 3, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Tristand, fils caddet de la maison d'Urruty, et Marie, fille caddete de la maison d'Etchettippi (Cagots), ont espousé",
+   "stance": "affirms",
+   "date": "1670-06-25",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "tru",
+   "predicate": "marriage",
+   "date": "1670-06-25",
+   "place": "Anhaux (Baja Navarra)",
+   "source": "a3",
+   "page": "fol. 3, según Michel, I, p. 119, n. 1",
+   "quote": "Tristand, fils caddet de la maison d'Urruty, et Marie, fille caddete de la maison d'Etchettippi (Cagots), ont espousé",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "met",
+   "predicate": "marriage",
+   "date": "1670-06-25",
+   "place": "Anhaux (Baja Navarra)",
+   "source": "a3",
+   "page": "fol. 3, según Michel, I, p. 119, n. 1",
+   "quote": "Tristand, fils caddet de la maison d'Urruty, et Marie, fille caddete de la maison d'Etchettippi (Cagots), ont espousé",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "nar",
+   "predicate": "tied_to",
+   "object": "tru",
+   "source": "a3",
+   "page": "fol. 3, según Michel, I, p. 119, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Miguel de Narbais et Pedro d'Irigaray, les deux d'Anhaux",
+   "date": "1670-06-25",
+   "speaker": "clergy",
+   "value": "testigo de su boda"
+  },
+  {
+   "subject": "iri",
+   "predicate": "tied_to",
+   "object": "tru",
+   "source": "a3",
+   "page": "fol. 3, según Michel, I, p. 119, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Miguel de Narbais et Pedro d'Irigaray, les deux d'Anhaux",
+   "date": "1670-06-25",
+   "speaker": "clergy",
+   "value": "testigo de su boda"
+  },
+  {
+   "subject": "por",
+   "predicate": "spouse_of",
+   "object": "vic",
+   "source": "a4",
+   "page": "fol. 12, según Michel, I, p. 119, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Joannes de Portaleburu, du lieu d'Uhart, et Marie de Vicencena, alias de Bidegain, d'Anhaux, Cagots, ont espousé",
+   "date": "1677-03-02",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "por",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a4",
+   "page": "fol. 12, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Joannes de Portaleburu, du lieu d'Uhart, et Marie de Vicencena, alias de Bidegain, d'Anhaux, Cagots, ont espousé",
+   "stance": "affirms",
+   "date": "1677-03-02",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "vic",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a4",
+   "page": "fol. 12, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Joannes de Portaleburu, du lieu d'Uhart, et Marie de Vicencena, alias de Bidegain, d'Anhaux, Cagots, ont espousé",
+   "stance": "affirms",
+   "date": "1677-03-02",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "por",
+   "predicate": "marriage",
+   "date": "1677-03-02",
+   "place": "Anhaux (Baja Navarra)",
+   "source": "a4",
+   "page": "fol. 12, según Michel, I, p. 119, n. 1",
+   "quote": "Joannes de Portaleburu, du lieu d'Uhart, et Marie de Vicencena, alias de Bidegain, d'Anhaux, Cagots, ont espousé",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "vic",
+   "predicate": "marriage",
+   "date": "1677-03-02",
+   "place": "Anhaux (Baja Navarra)",
+   "source": "a4",
+   "page": "fol. 12, según Michel, I, p. 119, n. 1",
+   "quote": "Joannes de Portaleburu, du lieu d'Uhart, et Marie de Vicencena, alias de Bidegain, d'Anhaux, Cagots, ont espousé",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gur",
+   "predicate": "tied_to",
+   "object": "por",
+   "source": "a4",
+   "page": "fol. 12, según Michel, I, p. 119, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Gratian me jeune de la maison d'Urruty",
+   "date": "1677-03-02",
+   "speaker": "clergy",
+   "value": "testigo de su boda"
+  },
+  {
+   "subject": "min",
+   "predicate": "tied_to",
+   "object": "por",
+   "source": "a4",
+   "page": "fol. 12, según Michel, I, p. 119, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Gratiane de Minhondo messe ancienne d'Araudoquy",
+   "date": "1677-03-02",
+   "speaker": "clergy",
+   "value": "testigo de su boda"
+  },
+  {
+   "subject": "loh",
+   "predicate": "spouse_of",
+   "object": "oyh",
+   "source": "a5",
+   "page": "fol. 13, según Michel, I, pp. 119-120, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Joannes de Lohitehuy, alias Çubiburu, du lieu d'Alciette en Cize, et Marie Oyhamburu, alias Etchettippi, d'Anhaux, Cagots, ont espousé",
+   "date": "1678-01-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "loh",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a5",
+   "page": "fol. 13, según Michel, I, pp. 119-120, n. 1",
+   "modality": "recorded",
+   "quote": "Joannes de Lohitehuy, alias Çubiburu, du lieu d'Alciette en Cize, et Marie Oyhamburu, alias Etchettippi, d'Anhaux, Cagots, ont espousé",
+   "stance": "affirms",
+   "date": "1678-01-17",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "oyh",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a5",
+   "page": "fol. 13, según Michel, I, pp. 119-120, n. 1",
+   "modality": "recorded",
+   "quote": "Joannes de Lohitehuy, alias Çubiburu, du lieu d'Alciette en Cize, et Marie Oyhamburu, alias Etchettippi, d'Anhaux, Cagots, ont espousé",
+   "stance": "affirms",
+   "date": "1678-01-17",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "loh",
+   "predicate": "marriage",
+   "date": "1678-01-17",
+   "place": "Anhaux (Baja Navarra)",
+   "source": "a5",
+   "page": "fol. 13, según Michel, I, pp. 119-120, n. 1",
+   "quote": "Joannes de Lohitehuy, alias Çubiburu, du lieu d'Alciette en Cize, et Marie Oyhamburu, alias Etchettippi, d'Anhaux, Cagots, ont espousé",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "oyh",
+   "predicate": "marriage",
+   "date": "1678-01-17",
+   "place": "Anhaux (Baja Navarra)",
+   "source": "a5",
+   "page": "fol. 13, según Michel, I, pp. 119-120, n. 1",
+   "quote": "Joannes de Lohitehuy, alias Çubiburu, du lieu d'Alciette en Cize, et Marie Oyhamburu, alias Etchettippi, d'Anhaux, Cagots, ont espousé",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mie",
+   "predicate": "tied_to",
+   "object": "loh",
+   "source": "a5",
+   "page": "fol. 13, según Michel, I, pp. 119-120, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Miguel d'Etchettippi, frère de lad. espouse, et Joannes d'Aputeguy, dict Angeli, d'Anhaux",
+   "date": "1678-01-17",
+   "speaker": "clergy",
+   "value": "testigo de su boda"
+  },
+  {
+   "subject": "ang",
+   "predicate": "tied_to",
+   "object": "loh",
+   "source": "a5",
+   "page": "fol. 13, según Michel, I, pp. 119-120, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Miguel d'Etchettippi, frère de lad. espouse, et Joannes d'Aputeguy, dict Angeli, d'Anhaux",
+   "date": "1678-01-17",
+   "speaker": "clergy",
+   "value": "testigo de su boda"
+  },
+  {
+   "subject": "mie",
+   "predicate": "sibling_of",
+   "object": "oyh",
+   "source": "a5",
+   "page": "fol. 13, según Michel, I, pp. 119-120, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Miguel d'Etchettippi, frère de lad. espouse",
+   "date": "1678-01-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ant",
+   "predicate": "spouse_of",
+   "object": "amo",
+   "source": "a6",
+   "page": "según Michel, I, p. 120, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Anton d'Etcheverribehere, alias Alhax, de Chubitua, et Jeanne-Marie d'Amorena, d'Hariscun au quartier de Bozate en Bastan de la Haute-Navarre, Cagots, ont espousé",
+   "date": "1678-07-21",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ant",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a6",
+   "page": "según Michel, I, p. 120, n. 1",
+   "modality": "recorded",
+   "quote": "Anton d'Etcheverribehere, alias Alhax, de Chubitua, et Jeanne-Marie d'Amorena, d'Hariscun au quartier de Bozate en Bastan de la Haute-Navarre, Cagots, ont espousé",
+   "stance": "affirms",
+   "date": "1678-07-21",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "amo",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a6",
+   "page": "según Michel, I, p. 120, n. 1",
+   "modality": "recorded",
+   "quote": "Anton d'Etcheverribehere, alias Alhax, de Chubitua, et Jeanne-Marie d'Amorena, d'Hariscun au quartier de Bozate en Bastan de la Haute-Navarre, Cagots, ont espousé",
+   "stance": "affirms",
+   "date": "1678-07-21",
+   "term": "Cagots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ant",
+   "predicate": "marriage",
+   "date": "1678-07-21",
+   "place": "Anhaux (Baja Navarra)",
+   "source": "a6",
+   "page": "según Michel, I, p. 120, n. 1",
+   "quote": "Anton d'Etcheverribehere, alias Alhax, de Chubitua, et Jeanne-Marie d'Amorena, d'Hariscun au quartier de Bozate en Bastan de la Haute-Navarre, Cagots, ont espousé",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "amo",
+   "predicate": "marriage",
+   "date": "1678-07-21",
+   "place": "Anhaux (Baja Navarra)",
+   "source": "a6",
+   "page": "según Michel, I, p. 120, n. 1",
+   "quote": "Anton d'Etcheverribehere, alias Alhax, de Chubitua, et Jeanne-Marie d'Amorena, d'Hariscun au quartier de Bozate en Bastan de la Haute-Navarre, Cagots, ont espousé",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ang",
+   "predicate": "tied_to",
+   "object": "ant",
+   "source": "a6",
+   "page": "según Michel, I, p. 120, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Joannes d'Apeztegui, dict Angeli, dud. Anhaux",
+   "date": "1678-07-21",
+   "speaker": "clergy",
+   "value": "testigo de su boda"
+  },
+  {
+   "subject": "gtr",
+   "predicate": "tied_to",
+   "object": "ant",
+   "source": "a6",
+   "page": "según Michel, I, p. 120, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Gratian de Tristantena me de la maison d'Oguilhandy, de Chubitua",
+   "date": "1678-07-21",
+   "speaker": "clergy",
+   "value": "testigo de su boda"
+  },
+  {
+   "subject": "tam",
+   "predicate": "resides_in",
+   "value": "Uhart-Cize (Baja Navarra)",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Enaut me de Tamborindeguy, d'Uhart en Cize",
+   "date": "1683-09-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mca",
+   "predicate": "resides_in",
+   "value": "Harriette, en Cize (Baja Navarra)",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "de Harriette aud. pays de Cize",
+   "date": "1683-09-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ena",
+   "predicate": "native_of",
+   "value": "Arbouet (Baja Navarra)",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "natif du lieu d'Arbouet en Mixe",
+   "date": "1679-10-15",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ena",
+   "predicate": "resides_in",
+   "value": "Anhaux (Baja Navarra)",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "fille légitime d'Enaut de Carricaburu, natif du lieu d'Arbouet en Mixe, et de Jeanne de Landaburu, me de la maison d'Etchegaray, de Chubito",
+   "date": "1679-10-15",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dom",
+   "predicate": "resides_in",
+   "value": "Arbouet (Baja Navarra)",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Domingo de Carricaburu, dud. lieu d'Arbouet",
+   "date": "1679-10-15",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gas",
+   "predicate": "resides_in",
+   "value": "Saint-Étienne-de-Baïgorry (Baja Navarra)",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Marie de Gastigar, de Saint-Estienne-de-Baïgorri",
+   "date": "1679-10-15",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "por",
+   "predicate": "resides_in",
+   "value": "Uhart-Cize (Baja Navarra)",
+   "source": "a4",
+   "page": "fol. 12, según Michel, I, p. 119, n. 1",
+   "modality": "recorded",
+   "quote": "Joannes de Portaleburu, du lieu d'Uhart",
+   "date": "1677-03-02",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "loh",
+   "predicate": "resides_in",
+   "value": "Alciette (Baja Navarra)",
+   "source": "a5",
+   "page": "fol. 13, según Michel, I, pp. 119-120, n. 1",
+   "modality": "recorded",
+   "quote": "du lieu d'Alciette en Cize",
+   "date": "1678-01-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "amo",
+   "predicate": "native_of",
+   "value": "Bozate (Navarra)",
+   "source": "a6",
+   "page": "según Michel, I, p. 120, n. 1",
+   "modality": "recorded",
+   "quote": "Jeanne-Marie d'Amorena, d'Hariscun au quartier de Bozate en Bastan de la Haute-Navarre",
+   "date": "1678-07-21",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gui",
+   "predicate": "possibly_same",
+   "object": "gag",
+   "source": "i5",
+   "page": "I, p. 115, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 55,
+   "arguments": [
+    "+ Mismo nombre, y los dos vivían en la casa de Salaberry, con tres años entre las partidas.",
+    "+ Los dos venían de fuera. A uno lo llaman yerno de la casa.",
+    "- Las mujeres son distintas: Marie de Samacoiz en 1649 y Marie de Salaberry en 1652. Tendría que haber enviudado.",
+    "- El cura pudo equivocarse de apellido, o eran dos parientes del mismo nombre."
+   ],
+   "quote": "fille légitime de Guillem d'Aguerregaray, gendre de Salaberry, et de Marie de Sallaberry, habitans en ycelle"
+  },
+  {
+   "subject": "gos",
+   "predicate": "possibly_same",
+   "object": "gg2",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 30,
+   "arguments": [
+    "+ Mismo nombre, y los dos aparecen como padrinos en la casa de Salaberry.",
+    "- Uno vive en Macaye y el otro en Ibar."
+   ],
+   "quote": "estants parrain Guillem d'Ibarraguerregaray, du lieu d'Ibar en Ostabarret, et marrine Marie de Salaberry"
+  },
+  {
+   "subject": "gui",
+   "predicate": "relative_of",
+   "object": "gos",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Mismo nombre y apellido, y los dos tratan con la casa de Salaberry.",
+    "+ El yerno de 1649 venía de Ibar, donde vive el padrino.",
+    "- Ibarraguerregaray es nombre de casa."
+   ],
+   "quote": "estants parrain Guillem d'Ibarraguerregaray, du lieu d'Ibar en Ostabarret, et marrine Marie de Salaberry",
+   "value": "quizás hijo o sobrino"
+  },
+  {
+   "subject": "tri",
+   "predicate": "relative_of",
+   "object": "gui",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Llevan el mismo apellido, poco común, y los dos se casaron con mujeres de Salaberry.",
+    "- Ninguna partida dice que fueran hermanos."
+   ],
+   "quote": "fille légitime de Tristant d'Ibarraguerregaray et de Gratiane de Salaberry",
+   "value": "quizás hermano"
+  },
+  {
+   "subject": "gra",
+   "predicate": "relative_of",
+   "object": "msb",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 55,
+   "arguments": [
+    "+ Las dos se llaman Salaberry, y sus maridos llevan el mismo apellido.",
+    "- En esta tierra la gente tomaba el nombre de la casa donde vivía."
+   ],
+   "quote": "fille légitime de Tristant d'Ibarraguerregaray et de Gratiane de Salaberry",
+   "value": "quizás hermana"
+  },
+  {
+   "subject": "tsr",
+   "predicate": "possibly_same",
+   "object": "tri",
+   "source": "i12",
+   "page": "I, p. 115, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 65,
+   "arguments": [
+    "+ El mismo nombre, poco común. Aguerre, Ibaraguerre e Ibarraguerregaray parecen formas de un mismo nombre en estas partidas.",
+    "+ Tristant se había casado con Gratiane de Salaberry, y pudo ser señor de la casa por ella.",
+    "- La partida de 1661 no nombra a su mujer."
+   ],
+   "quote": "estans parrin Tristand d'Aguerre sieur de Salaberry, et marrine Marie d'Aguerregaray, tous habitans en la maison de Salaberry"
+  },
+  {
+   "subject": "mig",
+   "predicate": "relative_of",
+   "object": "gra",
+   "source": "i10",
+   "page": "I, p. 115, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Los dos se llaman Salaberry, y él fue padrino de una hija de ella.",
+    "- Salaberry es el nombre de la casa."
+   ],
+   "quote": "estans parrin Miguel de Salaberry, et marrine Maria d'Ibaraguerre, du lieu d'Ostibar",
+   "value": "quizás hermano"
+  },
+  {
+   "subject": "bes",
+   "predicate": "relative_of",
+   "object": "mig",
+   "source": "i17",
+   "page": "I, p. 116, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 55,
+   "arguments": [
+    "+ Los dos se llaman Salaberry y viven en la misma casa, en 1666 y 1668.",
+    "- Podían tomar el nombre de la casa."
+   ],
+   "quote": "filz légitime de Bernat de Salaberry et de Jeanne d'Aguerre, Cagotz et demeurans à la maison de Salaberry",
+   "value": "quizás hermano"
+  },
+  {
+   "subject": "jsl",
+   "predicate": "relative_of",
+   "object": "mig",
+   "source": "i12",
+   "page": "I, p. 115, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 50,
+   "arguments": [
+    "+ Los dos se llaman Salaberry y viven en la misma casa, con dos años entre las partidas.",
+    "- Podían tomar el nombre de la casa."
+   ],
+   "quote": "filz légitime d'Arnaud d'Elhorriburu et Jeanne de Salaberry, Agotz",
+   "value": "quizás hermana"
+  },
+  {
+   "subject": "mae",
+   "predicate": "possibly_same",
+   "object": "mad",
+   "source": "i5",
+   "page": "I, p. 115, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 35,
+   "arguments": [
+    "+ Mismo nombre, mismo pueblo y las dos madrinas, con tres meses entre las partidas.",
+    "- Hubo muchas Marie de Salaberry en el pueblo."
+   ],
+   "quote": "estans parrin Bertran d'Etcheverry, et marrine Marie de Salaberry, touts Agots"
+  },
+  {
+   "subject": "ma8",
+   "predicate": "possibly_same",
+   "object": "mae",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 30,
+   "arguments": [
+    "+ Mismo nombre y las dos madrinas de hijas de la casa de Salaberry, con tres años entre las partidas.",
+    "- Hubo muchas Marie de Salaberry en el pueblo."
+   ],
+   "quote": "estants parrain Guillem d'Ibarraguerregaray, du lieu d'Ibar en Ostabarret, et marrine Marie de Salaberry"
+  },
+  {
+   "subject": "ma8",
+   "predicate": "possibly_same",
+   "object": "msb",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 35,
+   "arguments": [
+    "+ Mismo nombre, y la madre de la niña es Gratiane de Salaberry, que pudo ser su hermana.",
+    "- Hubo muchas Marie de Salaberry en el pueblo."
+   ],
+   "quote": "estants parrain Guillem d'Ibarraguerregaray, du lieu d'Ibar en Ostabarret, et marrine Marie de Salaberry"
+  },
+  {
+   "subject": "mwi",
+   "predicate": "relative_of",
+   "object": "mrg",
+   "source": "i13",
+   "page": "I, pp. 115-116, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Las dos se llaman Aguerre-garay, y una es madrina del hijo de la otra.",
+    "- La partida no dice que fueran parientes."
+   ],
+   "quote": "marrine Margarite d'Aguerre-garay, du lieu d'Iholdy",
+   "value": "quizás hermana o prima"
+  },
+  {
+   "subject": "mag",
+   "predicate": "possibly_same",
+   "object": "k1",
+   "source": "i12",
+   "page": "I, p. 115, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 30,
+   "arguments": [
+    "+ Mismo nombre, y las dos en la casa de Salaberry.",
+    "- La niña de 1649 tendría once años en 1661, pocos para ser madrina.",
+    "- La mujer de Miguel de Salaberry se llamaba igual, y puede ser ella."
+   ],
+   "quote": "estans parrin Tristand d'Aguerre sieur de Salaberry, et marrine Marie d'Aguerregaray, tous habitans en la maison de Salaberry"
+  },
+  {
+   "subject": "mwi",
+   "predicate": "possibly_same",
+   "object": "mag",
+   "source": "i13",
+   "page": "I, pp. 115-116, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 55,
+   "arguments": [
+    "+ Mismo nombre y la misma casa, con dos años entre las partidas.",
+    "- Pudo haber varias Marie d’Aguerregaray en la casa."
+   ],
+   "quote": "filz légitime de Miguel de Salaberry et de Marie d'Aguerre-garay, conjointz et demeurant à Salaberry"
+  },
+  {
+   "subject": "ael",
+   "predicate": "possibly_same",
+   "object": "arn",
+   "source": "i12",
+   "page": "I, p. 115, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 55,
+   "arguments": [
+    "+ El mismo nombre y un apellido poco común, en el mismo pueblo.",
+    "- Las mujeres son distintas, con nueve años entre las partidas. Tendría que haber enviudado.",
+    "- Cambia también la casa."
+   ],
+   "quote": "filz légitime d'Arnaud d'Elhorriburu et Jeanne de Salaberry, Agotz"
+  },
+  {
+   "subject": "gsa",
+   "predicate": "relative_of",
+   "object": "jsa",
+   "source": "i4",
+   "page": "I, pp. 114-115, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 50,
+   "arguments": [
+    "+ Mismo apellido y mismo pueblo, y las dos bautizan en 1652.",
+    "- Samacoiz puede ser nombre de casa."
+   ],
+   "quote": "fils légitime de Bertran d'Etcheverry et de Joanna de Samacoiz, Agotz",
+   "value": "quizás hermana"
+  },
+  {
+   "subject": "msa",
+   "predicate": "relative_of",
+   "object": "ms2",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Mismo nombre y apellido, y una es madrina de la hija de la otra.",
+    "- La partida no dice que fueran parientes."
+   ],
+   "quote": "estans parrin Guillem d'Aguerregaray, et marrine Marie de Samacoiz, habitans en Macaye, les tous Agots",
+   "value": "quizás sobrina o prima"
+  },
+  {
+   "subject": "msa",
+   "predicate": "relative_of",
+   "object": "gsa",
+   "source": "i3",
+   "page": "I, p. 114, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ Mismo apellido y mismo pueblo, con tres años entre las partidas.",
+    "- Samacoiz puede ser nombre de casa."
+   ],
+   "quote": "fille légitime de Joannes de Gaztelou et de Gratiane de Samacoiz",
+   "value": "quizás hermana"
+  },
+  {
+   "subject": "mg6",
+   "predicate": "relative_of",
+   "object": "pug",
+   "source": "i6",
+   "page": "I, p. 115, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Ella vivía en Pugicoteguia, que parece querer decir «la casa de Pugico», y a él lo llamaban Pugico.",
+    "+ Los dos se llaman Gaztelou.",
+    "- Ninguna partida dice qué eran."
+   ],
+   "quote": "fille légitime d'Arnault d'Elhorribourou et de Marie de Gaztelou, habitans en Pugicoteguia",
+   "value": "quizás hija"
+  },
+  {
+   "subject": "mg6",
+   "predicate": "relative_of",
+   "object": "jgp",
+   "source": "i6",
+   "page": "I, p. 115, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 50,
+   "arguments": [
+    "+ Mismo apellido, y él es padrino de su hija.",
+    "- La partida no dice que fueran parientes."
+   ],
+   "quote": "estans parrin Joannes de Gaztelou, et marrine Marie de Gaztelou, habitans en Saint-Palais",
+   "value": "quizás hermana o sobrina"
+  },
+  {
+   "subject": "jg18",
+   "predicate": "possibly_same",
+   "object": "jg16",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Mismo nombre y mismo pueblo, con nueve meses entre las partidas.",
+    "- Joannes de Gaztelou se llaman varios en estas partidas."
+   ],
+   "quote": "fille de Joannes de Gaztelu et de Gratianne d'Eiztecu, conjointz et habitans en une maisonnette d'Arnaud de Mendibourou"
+  },
+  {
+   "subject": "jg18",
+   "predicate": "possibly_same",
+   "object": "jg1",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 30,
+   "arguments": [
+    "+ Mismo nombre y mismo pueblo.",
+    "- Las mujeres son distintas, y pasan dieciséis años."
+   ],
+   "quote": "fille de Joannes de Gaztelu et de Gratianne d'Eiztecu, conjointz et habitans en une maisonnette d'Arnaud de Mendibourou"
+  },
+  {
+   "subject": "mng",
+   "predicate": "relative_of",
+   "object": "jg18",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Mismo apellido y mismo oficio, y es padrino de su hija.",
+    "- La partida no dice que fueran parientes."
+   ],
+   "quote": "estans parrin Maneiz de Gaztelu, et marrine Marie d'Ithurbouru, du lieu d'Axeguer, tous Cagotz et charpentiers",
+   "value": "quizás hermano o padre"
+  },
+  {
+   "subject": "mbu",
+   "predicate": "relative_of",
+   "object": "jbu",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 65,
+   "arguments": [
+    "+ Mismo apellido, poco común, y una es madrina de la hija de la otra.",
+    "- La partida no dice que fueran parientes."
+   ],
+   "quote": "estans parrin Joannes d'Olhondo, tanborin du lieu d'Ustariz, et marrine Marie de Buztingorry, du lieu d'Ahasparren, tous estans Cagotz",
+   "value": "quizás hermana"
+  },
+  {
+   "subject": "oye",
+   "predicate": "relative_of",
+   "object": "jet",
+   "source": "i16",
+   "page": "I, p. 116, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 50,
+   "arguments": [
+    "+ Mismo apellido y mismo pueblo, y ella es madrina de su hija.",
+    "- Etcheberry es un apellido muy común."
+   ],
+   "quote": "estans parrin Joannes de Gaztelu, et marrine Marie d'Etcheberry fille d'Oyer, tous habitans dud. lieu",
+   "value": "quizás sobrina o prima"
+  },
+  {
+   "subject": "ber",
+   "predicate": "relative_of",
+   "object": "jet",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 30,
+   "arguments": [
+    "+ Etcheverry y Etcheberry son el mismo apellido, en el mismo pueblo.",
+    "- Es un apellido muy común y pasan trece años."
+   ],
+   "quote": "fille légitime de Joannes d'Etcheberry et de Jeanne de Buztingorry",
+   "value": "quizás de la misma familia"
+  },
+  {
+   "subject": "ja17",
+   "predicate": "possibly_same",
+   "object": "jea",
+   "source": "i17",
+   "page": "I, p. 116, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 35,
+   "arguments": [
+    "+ Mismo nombre y mismo pueblo, con siete años entre las partidas.",
+    "- Jeanne d’Aguerre se llama también la madre de una niña de 1655."
+   ],
+   "quote": "filz légitime de Bernat de Salaberry et de Jeanne d'Aguerre, Cagotz et demeurans à la maison de Salaberry"
+  },
+  {
+   "subject": "mig",
+   "predicate": "relative_of",
+   "object": "P-d9c626137c51",
+   "source": "i13",
+   "page": "I, pp. 115-116, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ La lista de agotes de 1519 pone a Juan de Salaverri y a sus dos hijos en Isturitz. Salaverri y Salaberry son el mismo nombre.",
+    "+ Es el mismo pueblo, y a los dos los llaman agotes.",
+    "- Pasan 144 años y no hay papeles de en medio.",
+    "- Salaberry es el nombre de una casa, y pudo pasar a otra familia. En 1652 entró en ella un yerno de fuera."
+   ],
+   "quote": "filz légitime de Miguel de Salaberry et de Marie d'Aguerre-garay, conjointz et demeurant à Salaberry",
+   "value": "quizás descendiente"
+  },
+  {
+   "subject": "gtr",
+   "predicate": "relative_of",
+   "object": "mtr",
+   "source": "a6",
+   "page": "según Michel, I, p. 120, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 65,
+   "arguments": [
+    "+ Él se llama Tristantena y era amo de Oguilhandy en 1678. Ella se llama Tristantena, y su marido era el amo joven de Oguilhandy en 1683.",
+    "+ «Amo joven» pide que haya un amo viejo en la casa.",
+    "- También podía ser padre del marido, si había tomado el apellido de otra casa."
+   ],
+   "quote": "Gratian de Tristantena me de la maison d'Oguilhandy, de Chubitua",
+   "value": "quizás padre"
+  },
+  {
+   "subject": "mca",
+   "predicate": "relative_of",
+   "object": "mtr",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 50,
+   "arguments": [
+    "+ Es ama de la casa de Tristantena, y Marie se llama Tristantena.",
+    "+ Es madrina de su hija.",
+    "- La partida no dice que fueran parientes."
+   ],
+   "quote": "Son parrin a esté Enaut me de Tamborindeguy, d'Uhart en Cize, et sa marrine Marie de Carricaburu messe de Tristantena, de Harriette aud. pays de Cize, les uns et les autres Cagots",
+   "value": "quizás de la misma familia"
+  },
+  {
+   "subject": "dom",
+   "predicate": "relative_of",
+   "object": "ena",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 65,
+   "arguments": [
+    "+ Mismo apellido, los dos de Arbouet, y Domingo es padrino de la hija de Enaut.",
+    "- La partida no dice que fueran parientes."
+   ],
+   "quote": "Son parrein a esté Domingo de Carricaburu, dud. lieu d'Arbouet, et sa marrine Marie de Gastigar, de Saint-Estienne-de-Baïgorri, tous Cagots",
+   "value": "quizás padre o hermano"
+  },
+  {
+   "subject": "mca",
+   "predicate": "relative_of",
+   "object": "ena",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 35,
+   "arguments": [
+    "+ Mismo apellido y la misma tierra, con cuatro años entre las partidas.",
+    "- Carricaburu es un apellido común."
+   ],
+   "quote": "Son parrin a esté Enaut me de Tamborindeguy, d'Uhart en Cize, et sa marrine Marie de Carricaburu messe de Tristantena, de Harriette aud. pays de Cize, les uns et les autres Cagots",
+   "value": "quizás de la misma familia"
+  },
+  {
+   "subject": "gur",
+   "predicate": "relative_of",
+   "object": "tru",
+   "source": "a4",
+   "page": "fol. 12, según Michel, I, p. 119, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Los dos son de la casa de Urruty, en Anhaux. Uno era el amo joven y el otro el hijo segundo, con siete años entre las partidas.",
+    "- Gratian pudo entrar en la casa por matrimonio."
+   ],
+   "quote": "Gratian me jeune de la maison d'Urruty",
+   "value": "quizás hermano o cuñado"
+  },
+  {
+   "subject": "met",
+   "predicate": "relative_of",
+   "object": "oyh",
+   "source": "a3",
+   "page": "fol. 3, según Michel, I, p. 119, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 55,
+   "arguments": [
+    "+ Las dos son de la casa de Etchettippi, en Anhaux, y se casan con ocho años de diferencia.",
+    "- La primera partida no da más apellido que la casa."
+   ],
+   "quote": "Marie, fille caddete de la maison d'Etchettippi (Cagots)",
+   "value": "quizás hermana"
+  },
+  {
+   "subject": "amo",
+   "predicate": "relative_of",
+   "object": "P-7154df1dece5",
+   "source": "a6",
+   "page": "según Michel, I, p. 120, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ Mismo apellido y el mismo barrio, Bozate, donde vivían pocas familias.",
+    "- Pasan 47 años.",
+    "- Amorena es también el nombre de una casa del barrio."
+   ],
+   "quote": "Jeanne-Marie d'Amorena, d'Hariscun au quartier de Bozate",
+   "value": "quizás tía o prima"
+  },
+  {
+   "subject": "k1",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i1",
+   "page": "I, p. 114, n. 1",
+   "quote": "fille légitime de Guillem d'Aguerregaray en Ibar, au païs d'Ostabat, et de Marie de Samacoiz, habitans en Salaberry",
+   "date": "1649-08-09",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "aug",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i2",
+   "page": "I, p. 114, n. 1",
+   "quote": "fille légitime d'Augé de Gaztelou et de Marie de Gaztelou, Agotz",
+   "date": "1651-04-04",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mg1",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i2",
+   "page": "I, p. 114, n. 1",
+   "quote": "fille légitime d'Augé de Gaztelou et de Marie de Gaztelou, Agotz",
+   "date": "1651-04-04",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k2",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i2",
+   "page": "I, p. 114, n. 1",
+   "quote": "fille légitime d'Augé de Gaztelou et de Marie de Gaztelou, Agotz",
+   "date": "1651-04-04",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dup",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i2",
+   "page": "I, p. 114, n. 1",
+   "quote": "estans parrin noble Charles Dupuy, curé d'Orègue, et marrine Marie d'Hirigoyen, du lieu de Beguiolz",
+   "date": "1651-04-04",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jg1",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i3",
+   "page": "I, p. 114, n. 1",
+   "quote": "fille légitime de Joannes de Gaztelou et de Gratiane de Samacoiz",
+   "date": "1652-03-02",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gsa",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i3",
+   "page": "I, p. 114, n. 1",
+   "quote": "fille légitime de Joannes de Gaztelou et de Gratiane de Samacoiz",
+   "date": "1652-03-02",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k3",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i3",
+   "page": "I, p. 114, n. 1",
+   "quote": "fille légitime de Joannes de Gaztelou et de Gratiane de Samacoiz",
+   "date": "1652-03-02",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "urr",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i3",
+   "page": "I, p. 114, n. 1",
+   "quote": "estans parrin Arnault d'Urruty, dit Moço, et marrine Catherine de Harambouru, dame de Larralde",
+   "date": "1652-03-02",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "har",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i3",
+   "page": "I, p. 114, n. 1",
+   "quote": "estans parrin Arnault d'Urruty, dit Moço, et marrine Catherine de Harambouru, dame de Larralde",
+   "date": "1652-03-02",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ber",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i4",
+   "page": "I, pp. 114-115, n. 1",
+   "quote": "fils légitime de Bertran d'Etcheverry et de Joanna de Samacoiz, Agotz",
+   "date": "1652-05-27",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jsa",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i4",
+   "page": "I, pp. 114-115, n. 1",
+   "quote": "fils légitime de Bertran d'Etcheverry et de Joanna de Samacoiz, Agotz",
+   "date": "1652-05-27",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k4",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i4",
+   "page": "I, pp. 114-115, n. 1",
+   "quote": "fils légitime de Bertran d'Etcheverry et de Joanna de Samacoiz, Agotz",
+   "date": "1652-05-27",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gui",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i5",
+   "page": "I, p. 115, n. 1",
+   "quote": "fille légitime de Guillem d'Aguerregaray, gendre de Salaberry, et de Marie de Sallaberry, habitans en ycelle",
+   "date": "1652-08-26",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "msb",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i5",
+   "page": "I, p. 115, n. 1",
+   "quote": "fille légitime de Guillem d'Aguerregaray, gendre de Salaberry, et de Marie de Sallaberry, habitans en ycelle",
+   "date": "1652-08-26",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k5",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i5",
+   "page": "I, p. 115, n. 1",
+   "quote": "fille légitime de Guillem d'Aguerregaray, gendre de Salaberry, et de Marie de Sallaberry, habitans en ycelle",
+   "date": "1652-08-26",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mae",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i5",
+   "page": "I, p. 115, n. 1",
+   "quote": "estans parrin Bertran d'Etcheverry, et marrine Marie de Salaberry, touts Agots",
+   "date": "1652-08-26",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k6",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i6",
+   "page": "I, p. 115, n. 1",
+   "quote": "fille légitime d'Arnault d'Elhorribourou et de Marie de Gaztelou, habitans en Pugicoteguia",
+   "date": "1652-09-17",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jag",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i7",
+   "page": "I, p. 115, n. 1",
+   "quote": "fille légitime de Joanne d'Aguerre et de Joannes d'Ilbarreguy",
+   "date": "1655-02-16",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jil",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i7",
+   "page": "I, p. 115, n. 1",
+   "quote": "fille légitime de Joanne d'Aguerre et de Joannes d'Ilbarreguy",
+   "date": "1655-02-16",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k7",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i7",
+   "page": "I, p. 115, n. 1",
+   "quote": "fille légitime de Joanne d'Aguerre et de Joannes d'Ilbarreguy",
+   "date": "1655-02-16",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gil",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i7",
+   "page": "I, p. 115, n. 1",
+   "quote": "estans parrin Guillem d'Ilbarraguerregaray, et marrine Gratiane d'Etcheverry",
+   "date": "1655-02-16",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "get",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i7",
+   "page": "I, p. 115, n. 1",
+   "quote": "estans parrin Guillem d'Ilbarraguerregaray, et marrine Gratiane d'Etcheverry",
+   "date": "1655-02-16",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "tri",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "quote": "fille légitime de Tristant d'Ibarraguerregaray et de Gratiane de Salaberry",
+   "date": "1655-09-12",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gra",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "quote": "fille légitime de Tristant d'Ibarraguerregaray et de Gratiane de Salaberry",
+   "date": "1655-09-12",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k8",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "quote": "fille légitime de Tristant d'Ibarraguerregaray et de Gratiane de Salaberry",
+   "date": "1655-09-12",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ma8",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i8",
+   "page": "I, p. 115, n. 1",
+   "quote": "estants parrain Guillem d'Ibarraguerregaray, du lieu d'Ibar en Ostabarret, et marrine Marie de Salaberry",
+   "date": "1655-09-12",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k9",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i9",
+   "page": "I, p. 115, n. 1",
+   "quote": "filz légitisme de Guillem d'Ibarraguerregaraye et de Marie Salaberry, conjointz",
+   "date": "1658-03-17",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "sal",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i9",
+   "page": "I, p. 115, n. 1",
+   "quote": "estans parrin noble Jean Sr de la Sale, de Gatariz, et marrine Catharine de Belsunce, dame d'Arrolandeguy",
+   "date": "1658-03-17",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "bel",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i9",
+   "page": "I, p. 115, n. 1",
+   "quote": "estans parrin noble Jean Sr de la Sale, de Gatariz, et marrine Catharine de Belsunce, dame d'Arrolandeguy",
+   "date": "1658-03-17",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k10",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i10",
+   "page": "I, p. 115, n. 1",
+   "quote": "fille légitime de Tristant d'Ibaraguerre et de Gratianne Salaberry",
+   "date": "1658-04",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "axx",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i11",
+   "page": "I, p. 115, n. 1",
+   "quote": "filz illégitime d'Arnaud, duquel on ignore le cognom, et de Jeanne d'Aguerre, Agotz",
+   "date": "1661-03-03",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jea",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i11",
+   "page": "I, p. 115, n. 1",
+   "quote": "filz illégitime d'Arnaud, duquel on ignore le cognom, et de Jeanne d'Aguerre, Agotz",
+   "date": "1661-03-03",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k11",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i11",
+   "page": "I, p. 115, n. 1",
+   "quote": "filz illégitime d'Arnaud, duquel on ignore le cognom, et de Jeanne d'Aguerre, Agotz",
+   "date": "1661-03-03",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "uha",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i11",
+   "page": "I, p. 115, n. 1",
+   "quote": "estans parrin Pierre d'Uhart, et marrine Madame Marie de Satharitz",
+   "date": "1661-03-03",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "sat",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i11",
+   "page": "I, p. 115, n. 1",
+   "quote": "estans parrin Pierre d'Uhart, et marrine Madame Marie de Satharitz",
+   "date": "1661-03-03",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k12",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i12",
+   "page": "I, p. 115, n. 1",
+   "quote": "filz légitime d'Arnaud d'Elhorriburu et Jeanne de Salaberry, Agotz",
+   "date": "1661-06-07",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k13",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i13",
+   "page": "I, pp. 115-116, n. 1",
+   "quote": "filz légitime de Miguel de Salaberry et de Marie d'Aguerre-garay, conjointz et demeurant à Salaberry",
+   "date": "1663-07",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jet",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "quote": "fille légitime de Joannes d'Etcheberry et de Jeanne de Buztingorry",
+   "date": "1665-04",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jbu",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "quote": "fille légitime de Joannes d'Etcheberry et de Jeanne de Buztingorry",
+   "date": "1665-04",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k14",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i14",
+   "page": "I, p. 116, n. 1",
+   "quote": "fille légitime de Joannes d'Etcheberry et de Jeanne de Buztingorry",
+   "date": "1665-04",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k15",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i15",
+   "page": "I, p. 116, n. 1",
+   "quote": "fille légitime de Miguel de Salaberry et Marie d'Ibar-aguerre, Agotz et habitans de la maison de Salaberry du présent lieu",
+   "date": "1666-12-17",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lur",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i15",
+   "page": "I, p. 116, n. 1",
+   "quote": "estans parrin Pedro, filz de Luro, et marrine damoyselle Marie de Sataritz",
+   "date": "1666-12-17",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dsa",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i15",
+   "page": "I, p. 116, n. 1",
+   "quote": "estans parrin Pedro, filz de Luro, et marrine damoyselle Marie de Sataritz",
+   "date": "1666-12-17",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k16",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i16",
+   "page": "I, p. 116, n. 1",
+   "quote": "fille légitime de Joannes d'Etcheberry et de Jeanne de Bustingorry, conjointz et maistres de la maison de Larregain",
+   "date": "1667-12-22",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k17",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i17",
+   "page": "I, p. 116, n. 1",
+   "quote": "filz légitime de Bernat de Salaberry et de Jeanne d'Aguerre, Cagotz et demeurans à la maison de Salaberry",
+   "date": "1668-07",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "hsa",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i17",
+   "page": "I, p. 116, n. 1",
+   "quote": "estans parrin noble Jean héritier de la Sale de Sataritz, et marrine damoiselle Catherine de lad. maison de Satharitz",
+   "date": "1668-07",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "csa",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i17",
+   "page": "I, p. 116, n. 1",
+   "quote": "estans parrin noble Jean héritier de la Sale de Sataritz, et marrine damoiselle Catherine de lad. maison de Satharitz",
+   "date": "1668-07",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jg18",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "quote": "fille de Joannes de Gaztelu et de Gratianne d'Eiztecu, conjointz et habitans en une maisonnette d'Arnaud de Mendibourou",
+   "date": "1668-09",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "eiz",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "quote": "fille de Joannes de Gaztelu et de Gratianne d'Eiztecu, conjointz et habitans en une maisonnette d'Arnaud de Mendibourou",
+   "date": "1668-09",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "k18",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "quote": "fille de Joannes de Gaztelu et de Gratianne d'Eiztecu, conjointz et habitans en une maisonnette d'Arnaud de Mendibourou",
+   "date": "1668-09",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mng",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "quote": "estans parrin Maneiz de Gaztelu, et marrine Marie d'Ithurbouru, du lieu d'Axeguer, tous Cagotz et charpentiers",
+   "date": "1668-09",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "men",
+   "predicate": "was_in",
+   "value": "Isturitz (Baja Navarra)",
+   "presence": "present",
+   "source": "i18",
+   "page": "I, p. 116, n. 1",
+   "quote": "habitans en une maisonnette d'Arnaud de Mendibourou",
+   "date": "1668-09",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ogu",
+   "predicate": "was_in",
+   "value": "Anhaux (Baja Navarra)",
+   "presence": "present",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "quote": "fille légitime de Joannes me jeune de lad. maison d'Oguilhandy au quartier de Chubito, et de Marie Tristantena, conjoinctx",
+   "date": "1683-09-26",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mtr",
+   "predicate": "was_in",
+   "value": "Anhaux (Baja Navarra)",
+   "presence": "present",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "quote": "fille légitime de Joannes me jeune de lad. maison d'Oguilhandy au quartier de Chubito, et de Marie Tristantena, conjoinctx",
+   "date": "1683-09-26",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "c1",
+   "predicate": "was_in",
+   "value": "Anhaux (Baja Navarra)",
+   "presence": "present",
+   "source": "a1",
+   "page": "p. 35, según Michel, I, p. 119, n. 1",
+   "quote": "fille légitime de Joannes me jeune de lad. maison d'Oguilhandy au quartier de Chubito, et de Marie Tristantena, conjoinctx",
+   "date": "1683-09-26",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lan",
+   "predicate": "was_in",
+   "value": "Anhaux (Baja Navarra)",
+   "presence": "present",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "quote": "fille légitime d'Enaut de Carricaburu, natif du lieu d'Arbouet en Mixe, et de Jeanne de Landaburu, me de la maison d'Etchegaray, de Chubito",
+   "date": "1679-10-15",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "c2",
+   "predicate": "was_in",
+   "value": "Anhaux (Baja Navarra)",
+   "presence": "present",
+   "source": "a2",
+   "page": "p. 39, según Michel, I, p. 119, n. 1",
+   "quote": "fille légitime d'Enaut de Carricaburu, natif du lieu d'Arbouet en Mixe, et de Jeanne de Landaburu, me de la maison d'Etchegaray, de Chubito",
+   "date": "1679-10-15",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "tru",
+   "predicate": "was_in",
+   "value": "Anhaux (Baja Navarra)",
+   "presence": "present",
+   "source": "a3",
+   "page": "fol. 3, según Michel, I, p. 119, n. 1",
+   "quote": "Tristand, fils caddet de la maison d'Urruty, et Marie, fille caddete de la maison d'Etchettippi (Cagots), ont espousé",
+   "date": "1670-06-25",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "met",
+   "predicate": "was_in",
+   "value": "Anhaux (Baja Navarra)",
+   "presence": "present",
+   "source": "a3",
+   "page": "fol. 3, según Michel, I, p. 119, n. 1",
+   "quote": "Tristand, fils caddet de la maison d'Urruty, et Marie, fille caddete de la maison d'Etchettippi (Cagots), ont espousé",
+   "date": "1670-06-25",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "nar",
+   "predicate": "was_in",
+   "value": "Anhaux (Baja Navarra)",
+   "presence": "present",
+   "source": "a3",
+   "page": "fol. 3, según Michel, I, p. 119, n. 1",
+   "quote": "Miguel de Narbais et Pedro d'Irigaray, les deux d'Anhaux",
+   "date": "1670-06-25",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "iri",
+   "predicate": "was_in",
+   "value": "Anhaux (Baja Navarra)",
+   "presence": "present",
+   "source": "a3",
+   "page": "fol. 3, según Michel, I, p. 119, n. 1",
+   "quote": "Miguel de Narbais et Pedro d'Irigaray, les deux d'Anhaux",
+   "date": "1670-06-25",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "vic",
+   "predicate": "was_in",
+   "value": "Anhaux (Baja Navarra)",
+   "presence": "present",
+   "source": "a4",
+   "page": "fol. 12, según Michel, I, p. 119, n. 1",
+   "quote": "Joannes de Portaleburu, du lieu d'Uhart, et Marie de Vicencena, alias de Bidegain, d'Anhaux, Cagots, ont espousé",
+   "date": "1677-03-02",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gur",
+   "predicate": "was_in",
+   "value": "Anhaux (Baja Navarra)",
+   "presence": "present",
+   "source": "a4",
+   "page": "fol. 12, según Michel, I, p. 119, n. 1",
+   "quote": "Gratian me jeune de la maison d'Urruty",
+   "date": "1677-03-02",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "min",
+   "predicate": "was_in",
+   "value": "Anhaux (Baja Navarra)",
+   "presence": "present",
+   "source": "a4",
+   "page": "fol. 12, según Michel, I, p. 119, n. 1",
+   "quote": "Gratiane de Minhondo messe ancienne d'Araudoquy",
+   "date": "1677-03-02",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "oyh",
+   "predicate": "was_in",
+   "value": "Anhaux (Baja Navarra)",
+   "presence": "present",
+   "source": "a5",
+   "page": "fol. 13, según Michel, I, pp. 119-120, n. 1",
+   "quote": "Joannes de Lohitehuy, alias Çubiburu, du lieu d'Alciette en Cize, et Marie Oyhamburu, alias Etchettippi, d'Anhaux, Cagots, ont espousé",
+   "date": "1678-01-17",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mie",
+   "predicate": "was_in",
+   "value": "Anhaux (Baja Navarra)",
+   "presence": "present",
+   "source": "a5",
+   "page": "fol. 13, según Michel, I, pp. 119-120, n. 1",
+   "quote": "Miguel d'Etchettippi, frère de lad. espouse, et Joannes d'Aputeguy, dict Angeli, d'Anhaux",
+   "date": "1678-01-17",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ang",
+   "predicate": "was_in",
+   "value": "Anhaux (Baja Navarra)",
+   "presence": "present",
+   "source": "a5",
+   "page": "fol. 13, según Michel, I, pp. 119-120, n. 1",
+   "quote": "Miguel d'Etchettippi, frère de lad. espouse, et Joannes d'Aputeguy, dict Angeli, d'Anhaux",
+   "date": "1678-01-17",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ant",
+   "predicate": "was_in",
+   "value": "Anhaux (Baja Navarra)",
+   "presence": "present",
+   "source": "a6",
+   "page": "según Michel, I, p. 120, n. 1",
+   "quote": "Anton d'Etcheverribehere, alias Alhax, de Chubitua, et Jeanne-Marie d'Amorena, d'Hariscun au quartier de Bozate en Bastan de la Haute-Navarre, Cagots, ont espousé",
+   "date": "1678-07-21",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gtr",
+   "predicate": "was_in",
+   "value": "Anhaux (Baja Navarra)",
+   "presence": "present",
+   "source": "a6",
+   "page": "según Michel, I, p. 120, n. 1",
+   "quote": "Gratian de Tristantena me de la maison d'Oguilhandy, de Chubitua",
+   "date": "1678-07-21",
+   "modality": "recorded",
+   "speaker": "clergy"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Registros parroquiales de Isturits (en el ayuntamiento de Ayherre en 1847) y de Anhaux, con las partidas de agotes que copia Michel",
+   "seen_in": "F. Michel, Histoire des races maudites, I, pp. 114-120",
+   "date": "1645..1683",
+   "place": "Isturitz (Baja Navarra)",
+   "groups": [
+    "COM.AGOTE"
+   ]
+  },
+  {
+   "what": "Amonestaciones de la boda de Jeanne-Marie d’Amorena, de Bozate, leídas en Arizkun en julio de 1678",
+   "seen_in": "F. Michel, Histoire des races maudites, I, p. 120",
+   "date": "1678-07",
+   "place": "Bozate (Navarra)",
+   "groups": [
+    "COM.AGOTE"
+   ]
+  }
+ ],
+ "not_same": [
+  {
+   "ids": [
+    "gag",
+    "gg2"
+   ],
+   "reason": "La misma partida nombra al padre y al padrino."
+  },
+  {
+   "ids": [
+    "mg1",
+    "mg6"
+   ],
+   "reason": "Tienen maridos distintos, con diecisiete meses entre las partidas."
+  },
+  {
+   "ids": [
+    "mg1",
+    "k6"
+   ],
+   "reason": "Una era madre en 1651, y la otra nació en 1652."
+  },
+  {
+   "ids": [
+    "k2",
+    "mg6"
+   ],
+   "reason": "Una nació en 1651, y la otra era madre en 1652."
+  },
+  {
+   "ids": [
+    "k2",
+    "mgp"
+   ],
+   "reason": "Una nació en 1651, y la otra fue madrina en 1652."
+  },
+  {
+   "ids": [
+    "mg6",
+    "mgp"
+   ],
+   "reason": "La misma partida nombra a la madre y a la madrina."
+  },
+  {
+   "ids": [
+    "msb",
+    "mae"
+   ],
+   "reason": "La misma partida nombra a la madre y a la madrina."
+  },
+  {
+   "ids": [
+    "k5",
+    "ma8"
+   ],
+   "reason": "Una nació en 1652, y la otra fue madrina en 1655."
+  },
+  {
+   "ids": [
+    "mad",
+    "k5"
+   ],
+   "reason": "Una fue madrina en 1652, y la otra nació ese año."
+  },
+  {
+   "ids": [
+    "mad",
+    "k15"
+   ],
+   "reason": "Una aparece ya adulta en 1652 o 1655, y la otra nació en 1666."
+  },
+  {
+   "ids": [
+    "msb",
+    "k15"
+   ],
+   "reason": "Una aparece ya adulta en 1652 o 1655, y la otra nació en 1666."
+  },
+  {
+   "ids": [
+    "mae",
+    "k15"
+   ],
+   "reason": "Una aparece ya adulta en 1652 o 1655, y la otra nació en 1666."
+  },
+  {
+   "ids": [
+    "ma8",
+    "k15"
+   ],
+   "reason": "Una aparece ya adulta en 1652 o 1655, y la otra nació en 1666."
+  },
+  {
+   "ids": [
+    "mss",
+    "k5"
+   ],
+   "reason": "Una murió en 1645, y la otra aparece después."
+  },
+  {
+   "ids": [
+    "mss",
+    "k15"
+   ],
+   "reason": "Una murió en 1645, y la otra aparece después."
+  },
+  {
+   "ids": [
+    "mss",
+    "mae"
+   ],
+   "reason": "Una murió en 1645, y la otra aparece después."
+  },
+  {
+   "ids": [
+    "mss",
+    "ma8"
+   ],
+   "reason": "Una murió en 1645, y la otra aparece después."
+  },
+  {
+   "ids": [
+    "mad",
+    "mss"
+   ],
+   "reason": "Una murió en 1645, y la otra fue madrina en 1652."
+  },
+  {
+   "ids": [
+    "mss",
+    "msb"
+   ],
+   "reason": "Una murió en 1645, y la otra bautizó a una hija en 1652."
+  },
+  {
+   "ids": [
+    "k5",
+    "k15"
+   ],
+   "reason": "Tienen padres distintos."
+  },
+  {
+   "ids": [
+    "k2",
+    "k6"
+   ],
+   "reason": "Tienen padres distintos."
+  },
+  {
+   "ids": [
+    "k2",
+    "k18"
+   ],
+   "reason": "Tienen padres distintos."
+  },
+  {
+   "ids": [
+    "k8",
+    "k10"
+   ],
+   "reason": "Son dos hijas de los mismos padres, bautizadas en 1655 y 1658."
+  },
+  {
+   "ids": [
+    "k14",
+    "k16"
+   ],
+   "reason": "Son dos hijas de los mismos padres, bautizadas en 1665 y 1667."
+  },
+  {
+   "ids": [
+    "gra",
+    "k7"
+   ],
+   "reason": "Una era madre en 1655, y la otra nació ese año."
+  },
+  {
+   "ids": [
+    "tri",
+    "k12"
+   ],
+   "reason": "Uno era padre en 1655, y el otro nació en 1661."
+  }
+ ]
+}

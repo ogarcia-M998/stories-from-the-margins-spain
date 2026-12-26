@@ -343,7 +343,7 @@ Our own comparison. The study does not state them.
 - **Alonso Hernández (new), perhaps the same as, Alonso Hernández (new): 25 %.** Libros sacramentales de Ribera del Fresno, bautismo de 1592, C.C.S.A., película 453, p. 94, n. 118: «Alonso Hernández, morisco, e Inés Vázquez, su mujer, bautizaron en 1592 a Elvira»
   - + Mismo nombre, el mismo pueblo y los dos moriscos.
   - - Las mujeres son distintas. Tendría que haber enviudado.
-  - - Hernández era el apellido de casi todos los moriscos del pueblo.
+  - - Hernández era un apellido muy repetido entre los moriscos del pueblo.
   - - Pasan catorce años desde la última hija de la primera pareja.
 - **María Hernández (new), perhaps the same as, María Hernández (new): 20 %.** Libros sacramentales de Ribera del Fresno, bautismo de 1589, C.C.S.A., película 453, p. 94, n. 118: «Lorenzo y María Hernández, moriscos, bautizaron en 1589 a Catalina»
   - + Mismo nombre, el mismo pueblo y las dos moriscas.
