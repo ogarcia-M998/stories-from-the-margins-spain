@@ -234,3 +234,7 @@ Put it in the file `lives.json` of your folder:
 ## The reasons that a document gives
 
 A lawsuit or a petition may argue: she was born free, they have no trade, their grandparents already grazed there. Those reasons go in a file of their own, `arguments.json`, in the same folder as the batch, with the exact words, who gives them and which other reason they answer. [docs/ARGUMENTS.md](../docs/ARGUMENTS.md) explains it, and `python3 tools/check_arguments.py contributions/<folder>` checks it. An argument is never a fact and gives nobody a group: what happened and what somebody was called still go in the batch as events and claims.
+
+## A novel, a tale, a play or a song
+
+What a literary work says about a group goes in `works.json`, in a folder with its report, and never in the batch: not as a person, an event, a claim or a source. It keeps the work, the edition that was opened, the characters, what happens to them and the exact words with who says them. [docs/WORKS.md](../docs/WORKS.md) explains it, and `python3 tools/check_works.py contributions/<folder>` checks it. If the work names a real person of the database, link the character with `real_person` and leave the record of the person as it is.

@@ -29,7 +29,7 @@ def passages():
     """(source, image) -> texts, from the batches; and source -> texts, from the database"""
     P={}; D={}
     for p in glob.glob(os.path.join(BASE,'contributions','*','*.json')):
-        if os.path.basename(p) in('places.json','lives.json','arguments.json'): continue
+        if os.path.basename(p) in('places.json','lives.json','arguments.json','works.json'): continue
         try: j=json.load(open(p,encoding='utf-8'))
         except ValueError: continue
         S=j.get('sources') if isinstance(j,dict) else None
