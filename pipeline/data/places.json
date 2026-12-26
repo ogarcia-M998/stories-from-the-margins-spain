@@ -26275,6 +26275,20 @@
    "note": ""
   },
   {
+   "id": "L-tardets-francia",
+   "name": "Tardets",
+   "type": "village",
+   "province": "",
+   "region": "",
+   "country": "Francia",
+   "lat": 43.12,
+   "lon": -0.86,
+   "radius_km": 3,
+   "coordinate_origin": "model_knowledge",
+   "checked": 0,
+   "note": "Zuberoa. Punto aproximado, sin comprobar"
+  },
+  {
    "id": "L-targa-marruecos",
    "name": "Targa",
    "type": "town",
@@ -32017,7 +32031,10 @@
    "confidence": 80
   },
   "Castildelgado (Burgos)": "L-castildelgado-burgos",
-  "Castilla": "L-castilla-espana",
+  "Castilla": {
+   "id": "L-castilla-espana",
+   "confidence": 95
+  },
   "Castillo de Garcimuñoz (Cuenca)": "L-castillo-de-garcimunoz-cuenca",
   "Castillo de la Guardia (Sevilla)": {
    "id": "L-el-castillo-de-las-guardas-sevilla",
@@ -32279,6 +32296,10 @@
   },
   "Cuevas de Velasco (Cuenca)": "L-cuevas-de-velasco-cuenca",
   "Cuevas de Vera (Almería)": "L-cuevas-del-almanzora-almeria",
+  "Cuevas del Almanzora (Almería)": {
+   "id": "L-cuevas-del-almanzora-almeria",
+   "confidence": 95
+  },
   "Cumaná (Venezuela)": "L-cumana-venezuela",
   "Curiel de Duero (Valladolid)": {
    "id": "L-curiel-de-duero-valladolid",
@@ -32319,7 +32340,10 @@
    "id": "L-corcoles-guadalajara",
    "confidence": 85
   },
-  "Córdoba": "L-cordoba-cordoba",
+  "Córdoba": {
+   "id": "L-cordoba-cordoba",
+   "confidence": 95
+  },
   "Córdoba (Derecha)": "L-cordoba-cordoba",
   "Córdoba (Izquierda)": "L-cordoba-cordoba",
   "Córdoba, calle Postrera 8": "L-cordoba-cordoba",
@@ -32816,7 +32840,7 @@
   },
   "Granada": {
    "id": "L-granada-granada",
-   "confidence": 99
+   "confidence": 95
   },
   "Granada (Campillo)": "L-granada-granada",
   "Granada (Sagrario)": "L-granada-granada",
@@ -33507,6 +33531,10 @@
   "Logroño, c/ del Coso": "L-logrono-la-rioja",
   "Logroño, calle del Coso": "L-logrono-la-rioja",
   "Loja": "L-loja-granada",
+  "Loja (Granada)": {
+   "id": "L-loja-granada",
+   "confidence": 95
+  },
   "Londres": "L-londres-reino-unido",
   "Lopera (Jaén)": "L-lopera-jaen",
   "Lora del Río (Sevilla)": "L-lora-del-rio-sevilla",
@@ -33569,7 +33597,7 @@
   "Maderuelo (Segovia)": "L-maderuelo-segovia",
   "Madrid": {
    "id": "L-madrid-madrid",
-   "confidence": 99
+   "confidence": 95
   },
   "Madrid (Audiencia)": "L-madrid-madrid",
   "Madrid (Buenavista)": "L-madrid-madrid",
@@ -33722,7 +33750,10 @@
   "Medina de Rioseco": "L-medina-de-rioseco-valladolid",
   "Medina de Rioseco (Valladolid)": "L-medina-de-rioseco-valladolid",
   "Medina de las Torres": "L-medina-de-las-torres-badajoz",
-  "Medina del Campo": "L-medina-del-campo-valladolid",
+  "Medina del Campo": {
+   "id": "L-medina-del-campo-valladolid",
+   "confidence": 95
+  },
   "Medina del Campo (Valladolid)": "L-medina-del-campo-valladolid",
   "Medinaceli": "L-medinaceli-soria",
   "Medinaceli (Soria)": "L-medinaceli-soria",
@@ -33967,7 +33998,10 @@
   "Muelas de los Caballeros (Zamora)": "L-muelas-de-los-caballeros-zamora",
   "Mula": "L-mula-murcia",
   "Mula (Murcia)": "L-mula-murcia",
-  "Murcia": "L-murcia-murcia",
+  "Murcia": {
+   "id": "L-murcia-murcia",
+   "confidence": 95
+  },
   "Murcia (Audiencia)": "L-murcia-murcia",
   "Murcia (Catedral)": "L-murcia-murcia",
   "Murcia (dice ser)": {
@@ -34767,7 +34801,10 @@
   },
   "Rodasviejas": "L-rodasviejas-salamanca",
   "Rodasviejas (Salamanca)": "L-rodasviejas-salamanca",
-  "Roma": "L-roma-italia",
+  "Roma": {
+   "id": "L-roma-italia",
+   "confidence": 95
+  },
   "Roma (Italia)": "L-roma-italia",
   "Roncal (Navarra)": "L-roncal-navarra",
   "Ronda": "L-ronda-malaga",
@@ -35035,7 +35072,10 @@
    "confidence": 95
   },
   "Santa Fe (Colombia)": "L-bogota-colombia",
-  "Santa Fe (Granada)": "L-santa-fe-granada",
+  "Santa Fe (Granada)": {
+   "id": "L-santa-fe-granada",
+   "confidence": 95
+  },
   "Santa Fe de Veragua (Panamá)": "L-santa-fe-de-veragua-panama",
   "Santa Margalida (Mallorca)": "L-santa-margalida-baleares",
   "Santa Maria de Palautordera (Barcelona)": {
@@ -35329,6 +35369,10 @@
   "Tarazona (Zaragoza)": "L-tarazona-zaragoza",
   "Tarazona [de la Mancha]": "L-tarazona-de-la-mancha-albacete",
   "Tarazona de la Mancha (Albacete)": "L-tarazona-de-la-mancha-albacete",
+  "Tardets (Francia)": {
+   "id": "L-tardets-francia",
+   "confidence": 95
+  },
   "Targa (Marruecos)": {
    "id": "L-targa-marruecos",
    "confidence": 75
@@ -35517,6 +35561,10 @@
   "Tortosa (Tarragona)": "L-tortosa-tarragona",
   "Totalán": "L-totalan-malaga",
   "Totana": "L-totana-murcia",
+  "Totana (Murcia)": {
+   "id": "L-totana-murcia",
+   "confidence": 95
+  },
   "Toulouse (Francia)": "L-toulouse-francia",
   "Tours (Francia)": "L-tours-francia",
   "Trabadelo , residió": "L-trabadelo-leon",
@@ -35545,6 +35593,10 @@
   "Treviño": "L-trevino-burgos",
   "Treviño (Burgos)": "L-trevino-burgos",
   "Triana (Sevilla)": "L-triana-sevilla",
+  "Triana, Sevilla": {
+   "id": "L-triana-sevilla",
+   "confidence": 95
+  },
   "Trigais": {
    "id": "L-trigais-lugo",
    "confidence": 70
@@ -35563,7 +35615,10 @@
    "id": "L-troyes-francia",
    "confidence": 95
   },
-  "Trujillo": "L-trujillo-caceres",
+  "Trujillo": {
+   "id": "L-trujillo-caceres",
+   "confidence": 95
+  },
   "Trujillo (Cáceres)": "L-trujillo-caceres",
   "Trujillo (Honduras)": "L-trujillo-honduras",
   "Tudela": "L-tudela-navarra",
@@ -35661,6 +35716,10 @@
   "Valdenoceda (Burgos)": "L-valdenoceda-burgos",
   "Valdepeñas": "L-valdepenas-ciudad-real",
   "Valdepeñas (Ciudad Real)": "L-valdepenas-ciudad-real",
+  "Valderas (León)": {
+   "id": "L-valderas-leon",
+   "confidence": 95
+  },
   "Valderas del Campo": {
    "id": "L-valderas-leon",
    "confidence": 65
@@ -36572,7 +36631,10 @@
   "Álora (Málaga)": "L-alora-malaga",
   "Ámsterdam": "L-amsterdam-paises-bajos",
   "Ámsterdam (Países Bajos)": "L-amsterdam-paises-bajos",
-  "Ávila": "L-avila-avila",
+  "Ávila": {
+   "id": "L-avila-avila",
+   "confidence": 95
+  },
   "Ávila (Audiencia)": "L-avila-avila",
   "Ávila, casa hospicio": "L-avila-avila",
   "Ávila, hospicio": "L-avila-avila",
