@@ -153,3 +153,12 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [gaceta-comparacion-01](gaceta-comparacion-01/report.md) | 6.0.44 | Not loaded, on purpose: 60 court notices of the Gaceta drawn at random, to compare with those on quincalleros. A file of its own, outside all counts |
 | [transcription-links-01](transcription-links-01/report.md) | 6.0.45 | Links between 2,819 statements and words already copied, with 179 passages from reports on file. No document was opened |
 | [transcription-links-02](transcription-links-02/report.md) | 6.0.46 | Links between 1,891 statements and the words of register 3684 of the chancery of Aragon, with 28 passages from reports on file. No document was opened |
+| [agotes-lista-1519-01](agotes-lista-1519-01/report.md) | 6.0.47 | The agotes named in the judgment of 1519, place by place, with their ties. |
+| [gitanos-leyes-1619-1738-01](gitanos-leyes-1619-1738-01/report.md) | 6.0.47 | Eight laws on Gitanos, from the order of 1619 to that of 1738. |
+| [gitanos-tierra-de-barros-1561-1758-01](gitanos-tierra-de-barros-1561-1758-01/report.md) | 6.0.47 | Gitanos of Tierra de Barros (Badajoz) in parish and other records, 1561 to 1758. |
+| [leva-madrid-villa-28](leva-madrid-villa-28/report.md) | 6.0.47 | Men taken in the levies of vagrants of Madrid. |
+| [levas-mendigos-27](levas-mendigos-27/report.md) | 6.0.47 | Beggars and vagrants taken in the levies. |
+| [transcription-links-03](transcription-links-03/report.md) | 6.0.47 | 1,257 links between claims and the words of the lists of Palma (1795) and Puerto Real (1783). |
+| [gaceta-correcciones-01](gaceta-correcciones-01/report.md) | 6.0.47 | Corrections to eleven notices of the Gaceta de Madrid, 1860 to 1881, read on the image. |
+| [esclavizadas-cadiz-1801-1830-29](esclavizadas-cadiz-1801-1830-29/report.md) | 6.0.47 | Enslaved and freed people in Cádiz, Sanlúcar, Seville and A Coruña, 1801 to 1830. |
+| [corona-aragon-registro-3999-01](corona-aragon-registro-3999-01/report.md) | 6.0.47 | Captives, licences to beg and other orders of register 3999 of the Crown of Aragon, 1554 to 1556. |

@@ -729,10 +729,11 @@ def database(ROWS):
             rows.append(r)
         try: cx.executemany(f'INSERT INTO "{t}" VALUES ('+','.join('?'*len(cs))+')',rows)
         except sqlite3.Error as x:
+            cx.execute(f'DELETE FROM "{t}"')   # the rows before the bad one are already in: without this the first of them is blamed
             for r in rows:
                 try: cx.execute(f'INSERT INTO "{t}" VALUES ('+','.join('?'*len(cs))+')',r)
                 except sqlite3.IntegrityError as y:
-                    if 'UNIQUE' not in str(x) or 'UNIQUE' in str(y): raise Stop(f'table {t}: {y}: {str(r)[:300]}')
+                    raise Stop(f'table {t}: {y}: {str(r)[:300]}')
             raise Stop(f'table {t}: {x}')
         OUT[t]=rows
     for n,i in enumerate(D.INDEXES): cx.execute(f'CREATE INDEX ix{n+1} ON {i}')
