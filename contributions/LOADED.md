@@ -147,3 +147,7 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [redes-agotes-01](redes-agotes-01/report.md) | 6.0.43 | Family ties of the agotes |
 | [redes-gitanos-01](redes-gitanos-01/report.md) | 6.0.43 | Ties between Gitanos already here |
 | [redes-alunda-01](redes-alunda-01/report.md) | 6.0.43 | Proposals of kinship in the Alunda families, from double surnames |
+| [gitanos-1638-1827-01](gitanos-1638-1827-01/report.md) | 6.0.44 | Orders, petitions and searches on Gitanos, 1638-1827: Caracena, Jerez, Motril, Vélez-Málaga, Cádiz, Olivenza |
+| [casas-correccion-26](casas-correccion-26/report.md) | 6.0.44 | Houses of correction for women in Valladolid, Valencia and Logroño, 1778-1830 |
+| [argumentos-vaqueiros-01](argumentos-vaqueiros-01/report.md) | 6.0.44 | Fifty-two arguments and forty replies in five lawsuits of the vaqueiros, 1577-1751 |
+| [gaceta-comparacion-01](gaceta-comparacion-01/report.md) | 6.0.44 | Not loaded, on purpose: 60 court notices of the Gaceta drawn at random, to compare with those on quincalleros. A file of its own, outside all counts |
