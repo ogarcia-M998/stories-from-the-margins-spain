@@ -71,7 +71,7 @@ def database(path,F):
     c.execute("CREATE TABLE entities AS SELECT id,'person' kind,label FROM persons UNION ALL SELECT id,'event',title_es FROM events UNION ALL SELECT id,'collective',description_es FROM collectives"); T['entities']=['id','kind','label']
     for t,k in [(t,'id') for t in T if 'id' in T[t]]+[(t,'claim_id') for t in T if 'claim_id' in T[t]]+[('claims','subject'),('claims','object'),('claims','source_id'),('stops','who_id'),('life_stops','who_id'),('life_route_steps','who_id'),('stops','place_id'),('route_steps','who_id'),('names','person_id'),('passage_locations','passage_id'),('passage_links','passage_id'),('event_groups','group_code'),('cases','who_id'),('claim_trades','code')]: c.execute(f'CREATE INDEX "{t}_{k}" ON "{t}"("{k}")')
     saved={v:t for v,(t,_) in D_.SAVED.items()}; left=[]; V={}
-    for v,(d,s) in D_.VIEWS.items():
+    for v,(d,s) in {**D_.VIEWS,**D_.PUBLIC_VIEWS}.items():
         try:
             s=s.replace("(SELECT MIN(rtrim(rtrim(r.batch,'0123456789'),'-')) FROM records r WHERE r.person_id=p.id)","json_extract(p.study,'$[0]')").replace("(SELECT MIN(rtrim(rtrim(r.batch,'0123456789'),'-')) FROM versions r WHERE r.entity_id=k.id)",'NULL')   # here the area is the study through which the person was reached
             s=re.sub(r'\b([a-z])\.(?:batch|report|words_by_basis)\b(?! )',r'NULL',re.sub(r'\b([a-z])\.(batch|report|words_by_basis)\b(?= FROM)',r'NULL \2',re.sub(r'(?<=,)([a-z])\.(batch|report|words_by_basis)(?=,)',r'NULL \2',s)))   # how we work, not what the papers say
