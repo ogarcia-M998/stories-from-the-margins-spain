@@ -1,0 +1,5290 @@
+{
+ "schema": 3,
+ "batch": "gitanos-1638-1827-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-1638-1827-01/report.md"
+ ],
+ "sources": {
+  "rsal": {
+   "shelfmark": "AHNOB, VILLAGONZALO,C.114,D.32",
+   "type": "royal_order",
+   "date": "1638-03-08..1651-03-16",
+   "pares_id": "12736863",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12736863",
+   "method": "image",
+   "note": "Comisión original con sus notificaciones. La ficha del archivo le da la fecha del último acto, y la orden es de 1638. No están leídas las notas de registro junto al sello."
+  },
+  "rp92": {
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 16,50",
+   "type": "royal_order",
+   "date": "1692-11-20",
+   "pares_id": "7339899",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7339899",
+   "method": "image",
+   "note": "Impreso. La carta que lo acompaña, en la imagen 8, no está copiada."
+  },
+  "rc96": {
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 17,30",
+   "type": "letter",
+   "date": "1696-01-25",
+   "pares_id": "7339929",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7339929",
+   "method": "image",
+   "note": "Circular impresa del presidente de la Chancillería de Valladolid. En la imagen no se ve firma."
+  },
+  "rv04": {
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 19,34",
+   "type": "royal_order",
+   "date": "1704-12-06..1710-08-13",
+   "pares_id": "7340033",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340033",
+   "method": "image",
+   "note": "Cédula manuscrita, su obedecimiento y una carta del Consejo de 1710 guardada con ella."
+  },
+  "rp31": {
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 24,1",
+   "type": "royal_order",
+   "date": "1731-09-14..1731-10-01",
+   "pares_id": "7340250",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340250",
+   "method": "image",
+   "note": "Impreso, con la carta que lo acompaña y el acuerdo de la Chancillería."
+  },
+  "rc45": {
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 25,30",
+   "type": "royal_order",
+   "date": "1745-10-30..1745-11-08",
+   "pares_id": "7340329",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340329",
+   "method": "image",
+   "note": "Impreso, con la carta que lo acompaña y el acuerdo de la Chancillería."
+  },
+  "rp46": {
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 25,40",
+   "type": "royal_order",
+   "date": "1746-07-19..1746-08-01",
+   "pares_id": "7340339",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340339",
+   "method": "image",
+   "note": "Impreso de cinco hojas que copia otra provisión y resume las peticiones que llegaron al Consejo. No hemos visto las peticiones mismas ni sus testimonios."
+  },
+  "rval": {
+   "shelfmark": "ARChV, GOBIERNO DE LA SALA DEL CRIMEN,CAJA 1,55",
+   "type": "case_file",
+   "date": "1806-05-09..1806-07-28",
+   "pares_id": "12957921",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12957921",
+   "method": "image",
+   "note": "Orden impresa y quejas por no querer recibirla. La ficha del archivo la fecha en 1808, y el papel dice 1806."
+  },
+  "rmar": {
+   "shelfmark": "ARChV, GOBIERNO DE LA SALA DEL CRIMEN,CAJA 20,8",
+   "type": "royal_order",
+   "date": "1807-10-30..1807-11-26",
+   "pares_id": "12958897",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12958897",
+   "method": "image",
+   "note": "Carta orden del Consejo. La hoja está muy manchada."
+  },
+  "rara": {
+   "shelfmark": "AHN, CONSEJOS,L.1406,Exp.169",
+   "type": "case_file",
+   "date": "1815-07-15..1816-03-02",
+   "pares_id": "5249169",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5249169",
+   "method": "image",
+   "note": "Real orden, copia del parte de Roa y nota de la Sala. Faltan los memoriales de Francisco Arrontes y de María Romero."
+  },
+  "rarb": {
+   "shelfmark": "AHN, CONSEJOS,L.1404,Exp.89",
+   "type": "case_file",
+   "date": "1815-07-15..1815-07-20",
+   "pares_id": "5134035",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5134035",
+   "method": "image",
+   "note": "Oficio del capitán general con copia del parte de Roa, y respuesta de la Sala."
+  },
+  "rarc": {
+   "shelfmark": "AHN, CONSEJOS,L.1405,Exp.210",
+   "type": "case_file",
+   "date": "1815-07-22..1815-07-24",
+   "pares_id": "5184194",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5184194",
+   "method": "image",
+   "note": "Señas y oficio del duque del Infantado. La ficha del archivo le da fecha de agosto, y el papel dice julio."
+  },
+  "roli": {
+   "shelfmark": "ARChV, GOBIERNO DE LA SALA DEL CRIMEN,CAJA 53,1",
+   "type": "case_file",
+   "date": "1827-08-02..1827-10-24",
+   "pares_id": "12963506",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12963506",
+   "method": "image",
+   "note": "Orden impresa. El resto del expediente, de 1206 imágenes, son ejemplares repetidos y respuestas de pueblos de León que no están leídos."
+  }
+ },
+ "persons": {
+  "lop": {
+   "name": "Gabriel López de Salas",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Abogado de los Consejos. En 1638 recibió el encargo de perseguir a los gitanos de la tierra de Caracena y de Logroño. En 1651, siendo alcalde mayor de Caracena, pidió treinta días más y fue de pueblo en pueblo con la orden.",
+   "spellings": [
+    "Gabriel lopez de salas",
+    "Gravuel Lopez de salas"
+   ]
+  },
+  "bay": {
+   "name": "Pedro Enríquez del Bayo",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Alcalde mayor de Calahorra. En junio de 1638 obedeció la orden contra los gitanos y ofreció ayuda. La lectura del apellido es dudosa.",
+   "spellings": [
+    "Don pedro enrriquez del bayo(?)"
+   ]
+  },
+  "gue": {
+   "name": "Juan de la Guerra de la Vega",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Capitán, gobernador y justicia mayor de Caracena. En agosto de 1638 obedeció la orden contra los gitanos y ofreció ayuda."
+  },
+  "vel": {
+   "name": "Juan de Vela de Trujillo",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Alcalde mayor de Miedes. En agosto de 1638 obedeció la orden contra los gitanos y ofreció ayuda.",
+   "spellings": [
+    "don ju.o de Vela de Truxillo"
+   ]
+  },
+  "cav": {
+   "name": "Joseph Cavalo",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Teniente de alcalde ordinario de Caracena. En febrero de 1651 aceptó la comisión contra los gitanos.",
+   "spellings": [
+    "Joseph Cabalo"
+   ]
+  },
+  "nuñ": {
+   "name": "Martín Núñez",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Alcalde de Retortillo en 1651. Mandó cumplir la comisión contra los gitanos y firmó con una cruz porque no sabía escribir. La lectura del apellido es dudosa.",
+   "spellings": [
+    "martin nunez(?)"
+   ]
+  },
+  "rec": {
+   "name": "Sebastián Recaxo",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Teniente de corregidor de Miedes en 1651. Aceptó la comisión contra los gitanos con tal de que el juez no se excediera. La lectura del apellido es dudosa.",
+   "spellings": [
+    "sebastian rrecaxo(?)",
+    "Bastian Recaxo(?)"
+   ]
+  },
+  "olm": {
+   "name": "Martín de Olmedillas",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Alcalde ordinario de Paredes en 1651. Pidió consejo a un asesor antes de aceptar la comisión contra los gitanos. No sabía firmar.",
+   "spellings": [
+    "martin de las olmedillas"
+   ]
+  },
+  "fab": {
+   "name": "Jerónimo Fabián",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Alcalde ordinario de Paredes en 1651. Aceptó y firmó la comisión contra los gitanos.",
+   "spellings": [
+    "Ger.mo fabian"
+   ]
+  },
+  "car": {
+   "name": "Jerónimo de Cárdeno y Saucedo",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Alcalde mayor de Gormaz en 1651. Aceptó la comisión contra los gitanos. La lectura de los apellidos es dudosa.",
+   "spellings": [
+    "Don Geronimo de Cardeno(?) y saucedo(?)"
+   ]
+  },
+  "cam": {
+   "name": "Francisco del Campo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Corregidor de Berlanga de Duero. En marzo de 1651 se negó a cumplir la comisión contra los gitanos, porque la prórroga era solo para Caracena.",
+   "spellings": [
+    "Don fran.co del campo"
+   ]
+  },
+  "cur": {
+   "name": "Luis Curiel",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "En agosto de 1710 escribió, por orden del Consejo de Castilla, que la Chancillería de Valladolid no podía dar vecindad a los gitanos."
+  },
+  "ric": {
+   "name": "Alonso Rico de Villarroel",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Fiscal del rey y comendador de Torres, en la orden de Calatrava. En 1731 pidió que se registraran cada mes las casas de los gitanos."
+  },
+  "var": {
+   "name": "Francisco de Vargas",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Herrero de una Villafranca que el papel no concreta. En 1746 lo echaron por gitano con sus hijas, después de más de treinta años en el pueblo. Los vecinos pidieron que volviera, porque hacía falta para la labranza.",
+   "life_story_es": "Francisco de Vargas llevaba más de treinta años en una villa llamada Villafranca. Era herrero y pagaba sus tributos. A comienzos de 1746 la justicia lo tuvo por gitano y le mandó dejar el pueblo, y él se fue con sus hijas, que eran solteras. Solo quedó un herrero, y algunos labradores dejaron de arar sus barbechos. El 10 de marzo el síndico del pueblo, Gerónimo Carrasco Godoy y Ávalos, escribió al Consejo en nombre de los vecinos. Mandó una información de que era un hombre tranquilo y pidió que volviera. El 28 de junio el Consejo permitió que se quedaran las familias que Villafranca y otros pueblos pedían, con sus justicias como responsables. No sabemos si volvió. Villafranca es el nombre de muchos pueblos, y el papel no dice en qué provincia estaba."
+  },
+  "gca": {
+   "name": "Gerónimo Carrasco Godoy y Ávalos",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Síndico de una Villafranca que el papel no concreta. En marzo de 1746 pidió al Consejo que volviera el herrero Francisco de Vargas, echado por gitano.",
+   "spellings": [
+    "Geronymo Carrasco Godoy y Avalos"
+   ]
+  },
+  "mva": {
+   "name": "Juan Moreno Vallejo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Corregidor de Vélez-Málaga. En marzo de 1746 escribió al Consejo que las familias gitanas de la ciudad eran útiles y preguntó si debía echarlas."
+  },
+  "jma": {
+   "name": "Joseph Martin",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecino de Vélez-Málaga, casado con María Antonia de Rueda. En 1746 el corregidor le mandó salir de la ciudad con otras familias gitanas. El Consejo les dejó quedarse.",
+   "spellings": [
+    "José Martín"
+   ]
+  },
+  "mar": {
+   "name": "Maria Antonia de Rueda",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecina de Vélez-Málaga, casada con José Martín. En 1746 el corregidor les mandó salir de la ciudad con otras familias gitanas. El Consejo les dejó quedarse."
+  },
+  "afe": {
+   "name": "Alvaro Fernandez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecino de Vélez-Málaga, casado con Francisca Montoya. En 1746 el corregidor le mandó salir de la ciudad con otras familias gitanas. El Consejo les dejó quedarse.",
+   "spellings": [
+    "Álvaro Fernández"
+   ]
+  },
+  "fmo": {
+   "name": "Francisca Montoya",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecina de Vélez-Málaga, casada con Álvaro Fernández. En 1746 el corregidor les mandó salir de la ciudad con otras familias gitanas. El Consejo les dejó quedarse."
+  },
+  "mch": {
+   "name": "Carlos Macharti",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Corregidor de Motril. En marzo de 1746 mandó al Consejo la petición de que no echaran a las familias gitanas que trabajaban en los ingenios de azúcar."
+  },
+  "smo": {
+   "descriptor": "Síndico de Motril, 1746",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Síndico de Motril. En 1746 pidió que no molestaran ni echaran a las familias gitanas de la ciudad."
+  },
+  "aco": {
+   "name": "Antonio Cortes",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cabeza de una familia gitana de Motril. En 1746 la ciudad pidió que no los echaran, porque trabajaban en los ingenios de azúcar, y el Consejo les dejó quedarse.",
+   "spellings": [
+    "Antonio Cortés"
+   ]
+  },
+  "jar": {
+   "name": "Juan de Arroyo",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cabeza de una familia gitana de Motril. En 1746 la ciudad pidió que no los echaran, porque trabajaban en los ingenios de azúcar, y el Consejo les dejó quedarse."
+  },
+  "fan": {
+   "name": "Felix Antonio",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cabeza de una familia gitana de Motril. En 1746 la ciudad pidió que no los echaran, porque trabajaban en los ingenios de azúcar, y el Consejo les dejó quedarse.",
+   "spellings": [
+    "Félix Antonio"
+   ]
+  },
+  "fca": {
+   "name": "Francisco de Carcamo",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cabeza de una familia gitana de Motril. En 1746 la ciudad pidió que no los echaran, porque trabajaban en los ingenios de azúcar, y el Consejo les dejó quedarse. El papel lo nombra junto a Juan de Cárcamo y no dice si eran parientes.",
+   "spellings": [
+    "Francisco de Cárcamo"
+   ]
+  },
+  "jca": {
+   "name": "Juan de Carcamo",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cabeza de una familia gitana de Motril. En 1746 la ciudad pidió que no los echaran, porque trabajaban en los ingenios de azúcar, y el Consejo les dejó quedarse. El papel lo nombra junto a Francisco de Cárcamo y no dice si eran parientes.",
+   "spellings": [
+    "Juan de Cárcamo"
+   ]
+  },
+  "jcm": {
+   "name": "Juan de Carmona",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cabeza de una familia gitana de Motril. En 1746 la ciudad pidió que no los echaran, porque trabajaban en los ingenios de azúcar, y el Consejo les dejó quedarse. El papel lo nombra junto a Diego de Carmona y no dice si eran parientes."
+  },
+  "dcm": {
+   "name": "Diego de Carmona",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cabeza de una familia gitana de Motril. En 1746 la ciudad pidió que no los echaran, porque trabajaban en los ingenios de azúcar, y el Consejo les dejó quedarse. El papel lo nombra junto a Juan de Carmona y no dice si eran parientes."
+  },
+  "nco": {
+   "name": "Nicolas Cortes",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cabeza de una familia gitana de Motril. En 1746 la ciudad pidió que no los echaran, porque trabajaban en los ingenios de azúcar, y el Consejo les dejó quedarse.",
+   "spellings": [
+    "Nicolás Cortés"
+   ]
+  },
+  "jbe": {
+   "name": "Joseph Belmudez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cabeza de una familia gitana de Motril. En 1746 la ciudad pidió que no los echaran, porque trabajaban en los ingenios de azúcar, y el Consejo les dejó quedarse.",
+   "spellings": [
+    "José Belmúdez"
+   ]
+  },
+  "mto": {
+   "name": "Mathias Torquato",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cabeza de una familia gitana de Motril. En 1746 la ciudad pidió que no los echaran, porque trabajaban en los ingenios de azúcar, y el Consejo les dejó quedarse. El papel lo nombra junto a Felipe Torcuato y no dice si eran parientes.",
+   "spellings": [
+    "Matías Torcuato"
+   ]
+  },
+  "pto": {
+   "name": "Phelipe Torquato",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cabeza de una familia gitana de Motril. En 1746 la ciudad pidió que no los echaran, porque trabajaban en los ingenios de azúcar, y el Consejo les dejó quedarse. El papel lo nombra junto a Matías Torcuato y no dice si eran parientes.",
+   "spellings": [
+    "Felipe Torcuato"
+   ]
+  },
+  "anc": {
+   "name": "Andrès Cortes",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cabeza de una familia gitana de Motril. En 1746 la ciudad pidió que no los echaran, porque trabajaban en los ingenios de azúcar, y el Consejo les dejó quedarse.",
+   "spellings": [
+    "Andrés Cortés"
+   ]
+  },
+  "lad": {
+   "name": "Bartolomé Ladrón de Guevara",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gobernador de Cádiz. En mayo de 1746 prendió a trece gitanos que iban sin licencia y preguntó al Consejo qué hacer con ellos.",
+   "spellings": [
+    "Bartholomè Ladròn de Guevara"
+   ]
+  },
+  "cay": {
+   "name": "Duque de Caylús",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Capitán general de Valencia en 1746. Propuso al Consejo repartir por pueblos grandes a las ciento treinta familias gitanas del reino.",
+   "spellings": [
+    "Duque de Caylùs"
+   ]
+  },
+  "jfc": {
+   "name": "Joseph Francisco Camacho",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano preso en Madrid en 1746, en la misma causa que otras dos personas. No se sabe de qué lo acusaban. Pidieron vivir en Ávila y en Jaén, y el Consejo les dio un pase para ir a un pueblo de los señalados.",
+   "spellings": [
+    "José Francisco Camacho"
+   ]
+  },
+  "mve": {
+   "name": "Maria de la Vega",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana presa en Madrid en 1746, en la misma causa que otras dos personas. No se sabe de qué la acusaban. Pidieron vivir en Ávila y en Jaén, y el Consejo les dio un pase para ir a un pueblo de los señalados.",
+   "spellings": [
+    "María de la Vega"
+   ]
+  },
+  "acr": {
+   "name": "Ana de la Cruz",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana presa en Madrid en 1746, en la misma causa que otras dos personas. No se sabe de qué la acusaban. Pidieron vivir en Ávila y en Jaén, y el Consejo les dio un pase para ir a un pueblo de los señalados."
+  },
+  "lmt": {
+   "name": "Lorenzo Mateo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Alcalde de La Aldehuela de Añover de Tormes, en Salamanca. En 1806 no quiso recibir la orden de perseguir a ladrones, vagos y gitanos, y le pusieron una multa de treinta ducados.",
+   "spellings": [
+    "Lorenzo Matheo"
+   ]
+  },
+  "arr1": {
+   "name": "Francisco Arrontes",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Natural de Roa, de 32 años, de apodo el Gitano. En junio de 1815 se fugó del presidio de Ferrol, donde cumplía seis años. Pidió el indulto al rey, y también lo pidió María Romero, que decía ser su mujer. En marzo de 1816 aún lo buscaban.",
+   "life_story_es": "Francisco Arrontes era de Roa, hijo de Manuel. Tenía 32 años en 1815 y lo llamaban el Gitano. El papel no dice que fuera gitano. Un consejo de guerra de la Marina lo condenó a seis años en el presidio del arsenal de Ferrol, por delitos que no nombra. Se fugó el 26 de junio de 1815, hacia las dos de la tarde. Otra carta pone el 28, que es la fecha del parte. A principios de julio se dijo que había pasado por Roa, y allí un vecino, Manuel de Olabarría, temió por su vida. Después lo vieron en Segovia, donde contó que iba con un pasaporte falso a pedir perdón al rey. María Romero, que decía ser su mujer, ya había pedido el indulto. Él se presentó también en palacio, y el 11 de octubre le dijeron que acudiera adonde correspondía. En marzo de 1816 la Sala de Alcaldes repartió sus señas para prenderlo en Madrid. No sabemos si lo encontraron.",
+   "spellings": [
+    "Fran.co Arrontes",
+    "Francisco Arrantes"
+   ]
+  },
+  "mro": {
+   "name": "Maria Romero",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Decía ser la mujer de Francisco Arrontes. En 1815 pidió al rey el indulto para él, antes de que fuera él mismo a pedirlo.",
+   "spellings": [
+    "María Romero"
+   ]
+  },
+  "man": {
+   "name": "Manuel",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Padre de Francisco Arrontes, el Gitano. El papel solo da su nombre de pila."
+  },
+  "ola": {
+   "name": "Manuel de Olabarría",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vivía en Roa de Duero. En julio de 1815 avisó a Madrid de que Francisco Arrontes se había fugado y de que temía por su vida.",
+   "spellings": [
+    "Man.l de Olabarria",
+    "Manuel de Olavarria"
+   ]
+  },
+  "nog": {
+   "name": "Juan Nogales",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Conocido por el Fino. Tenía 46 años. En noviembre de 1826 huyó con otros cuatro presos de la cárcel de Olivenza. Los acusaban de haber matado al alcaide."
+  },
+  "boc": {
+   "name": "Antonio Ramon Bocatorta",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Tenía 25 años y la boca torcida. En noviembre de 1826 huyó con otros cuatro presos de la cárcel de Olivenza. Los acusaban de haber matado al alcaide.",
+   "spellings": [
+    "Antonio Ramon"
+   ]
+  },
+  "amo": {
+   "name": "Antonio Joaquin Moreno",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "De apodo Cribado, portugués, de 34 años. En noviembre de 1826 huyó con otros cuatro presos de la cárcel de Olivenza. Los acusaban de haber matado al alcaide."
+  },
+  "ajo": {
+   "name": "Antonio José",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Portugués de Évora, de 26 años. En noviembre de 1826 huyó con otros cuatro presos de la cárcel de Olivenza. Los acusaban de haber matado al alcaide."
+  },
+  "jgi": {
+   "name": "José María Gitano",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Tenía 36 años y le faltaba el uso de la mano derecha. «Gitano» figura como apellido, y el papel no dice que lo fuera. En noviembre de 1826 huyó con otros cuatro presos de la cárcel de Olivenza. Los acusaban de haber matado al alcaide."
+  },
+  "vpe": {
+   "name": "Vicente Pérez",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Alcaide de la cárcel de Olivenza. Lo mataron la noche del 7 de noviembre de 1826, cuando huyeron cinco presos.",
+   "spellings": [
+    "Vicente Perez"
+   ]
+  },
+  "lob": {
+   "name": "Antonio Lobo Infante",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Regidor decano de Olivenza, que hacía de juez en 1827. Pidió ayuda para buscar a los cinco presos huidos de la cárcel."
+  }
+ },
+ "collectives": {
+  "trs": {
+   "description_es": "Tropa de gitanos de Cañicera, Peralejo y el partido de Logroño en 1638",
+   "type": "other",
+   "sex": "mixed",
+   "place": "Caracena (Soria)",
+   "date": "1638",
+   "level": "main",
+   "source": "rsal",
+   "page": "img 3"
+  },
+  "dbu": {
+   "description_es": "Dos gitanos que recibieron papeles para vivir en Burgos hacia 1710",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Burgos",
+   "date": "1710",
+   "level": "main",
+   "source": "rv04",
+   "page": "img 8"
+  },
+  "mon": {
+   "description_es": "Familias de los Monges, herreros y labradores de Jerez de la Frontera",
+   "type": "family",
+   "sex": "mixed",
+   "place": "Jerez de la Frontera (Cádiz)",
+   "date": "1745..1746",
+   "level": "main",
+   "source": "rp46",
+   "page": "img 11"
+  },
+  "jer": {
+   "description_es": "Ayuntamiento y corregidor de Jerez de la Frontera en 1746",
+   "type": "town_council",
+   "sex": "mixed",
+   "place": "Jerez de la Frontera (Cádiz)",
+   "date": "1746",
+   "level": "main",
+   "source": "rp46",
+   "page": "img 11"
+  },
+  "hva": {
+   "description_es": "Hijas solteras del herrero Francisco de Vargas, echadas con él de Villafranca en 1746",
+   "type": "family",
+   "sex": "female",
+   "place": "España",
+   "date": "1746",
+   "level": "main",
+   "source": "rp46",
+   "page": "img 12"
+  },
+  "fve": {
+   "description_es": "Hasta dieciséis familias gitanas de Vélez-Málaga en 1746",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Vélez-Málaga (Málaga)",
+   "date": "1746",
+   "level": "main",
+   "source": "rp46",
+   "page": "img 13"
+  },
+  "fmt": {
+   "description_es": "Familias gitanas de Motril que trabajaban en los ingenios de azúcar en 1746",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Motril (Granada)",
+   "date": "1746",
+   "level": "main",
+   "source": "rp46",
+   "page": "img 14"
+  },
+  "tre": {
+   "description_es": "Trece gitanos presos en Cádiz en 1746 por viajar sin licencia",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Cádiz",
+   "date": "1746",
+   "level": "main",
+   "source": "rp46",
+   "page": "img 14"
+  },
+  "fvl": {
+   "description_es": "Ciento treinta familias gitanas del reino de Valencia en 1746",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Reino de Valencia",
+   "date": "1746",
+   "level": "main",
+   "source": "rp46",
+   "page": "img 14"
+  }
+ },
+ "events": {
+  "s38": {
+   "title_es": "El rey manda perseguir a una tropa de gitanos en las tierras de Caracena y Logroño",
+   "type": "MEASURE",
+   "date": "1638-03-08",
+   "description_es": "El Consejo decía que robaban ganados en pueblos pequeños y que iban armados. Encargó la causa a Gabriel López de Salas, que ya visitaba a los escribanos de Logroño, y le dio veinte días más. También debía averiguar qué justicias los habían dejado pasar.",
+   "source": "rsal",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "decided",
+   "page": "img 3",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Los gitanos que andaban por Caracena y Logroño",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "places_affected": [
+    {
+     "place": "Cañicera (Soria)",
+     "confidence": 90,
+     "reason": "Allí mandaba buscarlos la orden"
+    },
+    {
+     "place": "Peralejo de los Escuderos (Soria)",
+     "confidence": 90,
+     "reason": "Allí mandaba buscarlos la orden"
+    },
+    {
+     "place": "Logroño",
+     "confidence": 90,
+     "reason": "Allí mandaba buscarlos la orden"
+    }
+   ]
+  },
+  "s51": {
+   "title_es": "El Consejo da treinta días más para perseguir gitanos en la tierra de Caracena",
+   "type": "MEASURE",
+   "date": "1651-02-17",
+   "description_es": "Prorroga la comisión de 1638, trece años después, a petición de Gabriel López de Salas, que ya era alcalde mayor de Caracena. Seis lugares la obedecieron o la recibieron entre febrero y marzo. No consta que prendieran a nadie.",
+   "source": "rsal",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "decided",
+   "page": "img 9",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Los gitanos de la tierra de Caracena",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "place_affected": "Caracena (Soria)"
+  },
+  "sbe": {
+   "title_es": "El corregidor de Berlanga se niega a cumplir la comisión contra los gitanos",
+   "type": "JURISDICTION",
+   "date": "1651-03-16",
+   "description_es": "Besó la orden y dijo que no había lugar a cumplirla, porque la prórroga era solo para Caracena y su tierra. Lo decidió con el parecer de un asesor.",
+   "source": "rsal",
+   "reality": "established",
+   "level": "main",
+   "place": "Berlanga de Duero (Soria)",
+   "place_role": "happened",
+   "page": "img 13",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "undetermined",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Los gitanos que pudieran estar en Berlanga",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92
+  },
+  "l92": {
+   "title_es": "El rey manda que los gitanos vivan en pueblos de más de mil vecinos y solo labren la tierra",
+   "type": "RULE",
+   "date": "1692-11-20",
+   "description_es": "No podían tener otro oficio, vestir ni hablar como gitanos, vivir en barrio aparte ni ir a las ferias. Las justicias debían registrar sus casas a menudo. La orden repasa las leyes anteriores, desde 1499, y dice que en España no hay verdaderos gitanos.",
+   "source": "rp92",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "decided",
+   "page": "img 6",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "settle",
+     "basis": "text",
+     "target": "Los gitanos de Castilla",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Los gitanos de Castilla",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los gitanos que no cumplieran",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "place_affected": "Corona de Castilla"
+  },
+  "l96": {
+   "title_es": "La Chancillería de Valladolid recuerda a las justicias la ley contra los gitanos",
+   "type": "MEASURE",
+   "date": "1696-01-25",
+   "description_es": "Es una circular impresa sobre las quejas por la leva de soldados. Al final encarga también perseguir ladrones y cumplir la pragmática de gitanos, por orden del gobernador del Consejo.",
+   "source": "rc96",
+   "reality": "established",
+   "level": "main",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "page": "img 4",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Los gitanos del distrito de la Chancillería",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 85,
+   "places_affected": [
+    {
+     "place": "Valladolid",
+     "confidence": 90,
+     "reason": "La circular iba a las justicias de su distrito"
+    }
+   ]
+  },
+  "l04": {
+   "title_es": "El rey prohíbe a la Chancillería de Valladolid dar papeles a los gitanos para mudarse de pueblo",
+   "type": "RULE",
+   "date": "1704-12-06",
+   "description_es": "La Chancillería había dado esas licencias cuando los gitanos las pedían. El rey dice que causaban perjuicios y no explica cuáles. La Chancillería obedeció el 15 de diciembre.",
+   "source": "rv04",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "decided",
+   "page": "img 4",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "target": "Los gitanos que quisieran mudarse de pueblo",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "place_affected": "Corona de Castilla"
+  },
+  "b10": {
+   "title_es": "La Chancillería de Valladolid manda a Burgos que dé vecindad a dos gitanos",
+   "type": "GRACE",
+   "date": "..1710-08-13",
+   "description_es": "Lo sabemos por la carta en que el Consejo se lo reprochó. No dice sus nombres ni si llegaron a vivir en Burgos.",
+   "source": "rv04",
+   "reality": "established",
+   "level": "main",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "page": "img 8",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "target": "Dos gitanos que querían vivir en Burgos",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "place_affected": "Burgos",
+   "date_kind": "unknown",
+   "response": "granted"
+  },
+  "c10": {
+   "title_es": "El Consejo prohíbe a la Chancillería de Valladolid dar vecindad a los gitanos",
+   "type": "RULE",
+   "date": "1710-08-13",
+   "description_es": "Dice que se había sorprendido al saber que había mandado a Burgos admitir a dos gitanos, y que dar esos papeles solo tocaba al Consejo.",
+   "source": "rv04",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "decided",
+   "page": "img 8",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "target": "Los gitanos que pedían vecindad en Valladolid",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "place_affected": "Valladolid"
+  },
+  "l31": {
+   "title_es": "El rey manda registrar cada mes las casas de los gitanos, sin avisar",
+   "type": "RULE",
+   "date": "1731-09-14",
+   "description_es": "Las justicias debían ir en días y horas inciertos, castigar lo que hallaran y mandar cada mes un informe al fiscal. También pedía una lista de los gitanos de cada pueblo, con sus nombres y señas. Lo pidió el fiscal Alonso Rico de Villarroel.",
+   "source": "rp31",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "decided",
+   "page": "img 9",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "register",
+     "basis": "text",
+     "target": "Los gitanos con vecindad",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los gitanos que no cumplieran la ley",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "place_affected": "Corona de Castilla"
+  },
+  "l45": {
+   "title_es": "El rey manda matar a los gitanos que se hallen fuera de su pueblo",
+   "type": "RULE",
+   "date": "1745-10-30",
+   "description_es": "Les dio quince días para volver al lugar que tenían señalado. Pasado el plazo, cualquiera podía matarlos aunque fueran sin armas. Mandó que salieran tropas a buscarlos y que los sacaran de las iglesias.",
+   "source": "rc45",
+   "reality": "established",
+   "level": "main",
+   "place": "San Lorenzo de El Escorial (Madrid)",
+   "place_role": "decided",
+   "page": "img 5",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los gitanos hallados fuera de su pueblo",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "settle",
+     "basis": "text",
+     "target": "Los gitanos con pueblo señalado",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "place_affected": "España"
+  },
+  "f46": {
+   "title_es": "El Consejo reparte a las familias gitanas, una por cada cien vecinos",
+   "type": "RULE",
+   "date": "1746-02-07",
+   "description_es": "Añadió más de treinta pueblos a los que ya estaban señalados, porque en estos no cabían ni tenían trabajo. No podía haber dos familias en la misma calle. A los huérfanos se les daría oficio, y a las huérfanas las pondrían a servir.",
+   "source": "rp46",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "decided",
+   "page": "img 8",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "settle",
+     "basis": "text",
+     "target": "Las familias gitanas",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "family",
+     "direction": "worsens",
+     "mechanism": "separate",
+     "basis": "text",
+     "target": "Las familias gitanas",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Las familias gitanas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "place_affected": "España"
+  },
+  "j46": {
+   "title_es": "El Consejo deja quedarse a familias gitanas que sus pueblos piden como útiles",
+   "type": "RULE",
+   "date": "1746-06-28",
+   "description_es": "Respondía a Jerez, Villafranca, Vélez y Motril. Las justicias respondían de ellas con su dinero y su cargo. Valía también para quienes llevaran diez años en un pueblo, si su justicia lo pedía. El Consejo dijo que quería acabar para siempre con el nombre de gitano. Se publicó en una provisión del 19 de julio.",
+   "source": "rp46",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "decided",
+   "page": "img 16",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "target": "Las familias que sus pueblos pedían",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "insult",
+     "basis": "text",
+     "target": "Los que se llaman gitanos",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "place_affected": "España"
+  },
+  "xer": {
+   "title_es": "Las familias de los Monges piden que Jerez no las eche como gitanas, y la ciudad las apoya",
+   "type": "GRACE",
+   "date": "1745-12-16..1746-06-28",
+   "description_es": "Decían que ellos, sus padres y sus abuelos eran de Jerez, y que varios papeles los declaraban españoles. La ciudad escribió al rey que eran útiles como herreros y labradores. El Consejo les dejó quedarse.",
+   "source": "rp46",
+   "reality": "established",
+   "level": "main",
+   "place": "Jerez de la Frontera (Cádiz)",
+   "place_role": "happened",
+   "page": "img 11",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "target": "Las familias de los Monges",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "response": "granted",
+   "date_kind": "within"
+  },
+  "vfr": {
+   "title_es": "Los vecinos de Villafranca piden que vuelva el herrero Francisco de Vargas, echado por gitano",
+   "type": "GRACE",
+   "date": "1746-03-10..1746-06-28",
+   "description_es": "Le habían mandado dejar el pueblo con sus hijas solteras, después de más de treinta años allí. Sin él quedaba un solo herrero, y algunos labradores no pudieron arar. El Consejo dejó que se quedara. El papel no dice cuál de las Villafrancas es.",
+   "source": "rp46",
+   "reality": "established",
+   "level": "main",
+   "place": "España",
+   "place_role": "took_effect",
+   "page": "img 13",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "target": "Francisco de Vargas y sus hijas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "response": "granted",
+   "date_kind": "within"
+  },
+  "exv": {
+   "title_es": "Echan de Villafranca al herrero Francisco de Vargas por tenerlo por gitano",
+   "type": "MEASURE",
+   "date": "1746",
+   "description_es": "Se fue con sus hijas solteras. Fue antes del 10 de marzo.",
+   "source": "rp46",
+   "reality": "established",
+   "level": "main",
+   "place": "España",
+   "place_role": "took_effect",
+   "page": "img 12",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "target": "Francisco de Vargas y sus hijas",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Francisco de Vargas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92
+  },
+  "vlz": {
+   "title_es": "El corregidor de Vélez pregunta si debe echar a dieciséis familias gitanas nacidas en la ciudad",
+   "type": "GRACE",
+   "date": "1746-03-15..1746-06-28",
+   "description_es": "Ya les había mandado salir. Eran herreros y esquiladores, y casi todos sus padres y abuelos habían nacido allí. Decían que morirían de hambre si los mudaban. El Consejo les dejó quedarse.",
+   "source": "rp46",
+   "reality": "established",
+   "level": "main",
+   "place": "Vélez-Málaga (Málaga)",
+   "place_role": "happened",
+   "page": "img 13",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "target": "Hasta dieciséis familias de Vélez",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "response": "granted",
+   "date_kind": "within"
+  },
+  "mot": {
+   "title_es": "Motril pide que no echen a doce familias gitanas que trabajan en el azúcar",
+   "type": "GRACE",
+   "date": "1746-03-27..1746-06-28",
+   "description_es": "Lo pidió el síndico de la ciudad, y el corregidor lo mandó al Consejo. Los ingenios estaban en lo más fuerte de la faena. El Consejo les dejó quedarse.",
+   "source": "rp46",
+   "reality": "established",
+   "level": "main",
+   "place": "Motril (Granada)",
+   "place_role": "happened",
+   "page": "img 14",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "target": "Doce familias de Motril",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "response": "granted",
+   "date_kind": "within"
+  },
+  "cad": {
+   "title_es": "Trece gitanos presos en Cádiz por no llevar licencia, condenados a seis años de galeras",
+   "type": "PROSECUTION",
+   "date": "1746-05-31..1746-06-28",
+   "description_es": "El gobernador preguntó al Consejo qué hacer con ellos. El Consejo mandó enviarlos a la caja de Málaga, a remar sin sueldo, si no tenían una excusa legítima. El papel no dice sus nombres.",
+   "source": "rp46",
+   "reality": "established",
+   "level": "main",
+   "place": "Cádiz",
+   "place_role": "happened",
+   "page": "img 14",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "target": "Trece gitanos presos en Cádiz",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "target": "Trece gitanos presos en Cádiz",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "date_kind": "within"
+  },
+  "vln": {
+   "title_es": "El capitán general de Valencia propone repartir a ciento treinta familias gitanas del reino",
+   "type": "MEASURE",
+   "date": "1746-06-18..1746-06-28",
+   "description_es": "Quería ponerlas en pueblos grandes y obligarlas a trabajar sin salir de ellos. El Consejo lo aceptó, y le dejó sacar de Alcoy a las que sobraran.",
+   "source": "rp46",
+   "reality": "established",
+   "level": "main",
+   "place": "Valencia",
+   "place_role": "decided",
+   "page": "img 14",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "target": "Ciento treinta familias gitanas de Valencia",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "settle",
+     "basis": "text",
+     "target": "Ciento treinta familias gitanas de Valencia",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "place_affected": "Reino de Valencia",
+   "date_kind": "within"
+  },
+  "mdr": {
+   "title_es": "Condenan en Madrid a tres gitanos, que piden vivir en Ávila y en Jaén",
+   "type": "PROSECUTION",
+   "date": "..1746-06-28",
+   "description_es": "La sentencia fue de los alcaldes de Casa y Corte. El papel no dice qué hicieron ni qué pena les dieron. El Consejo mandó darles un pase para ir a un pueblo de los señalados, el que eligieran.",
+   "source": "rp46",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "decided",
+   "page": "img 15",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "target": "Tres gitanos presos en Madrid",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "target": "Tres gitanos presos en Madrid",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "date_kind": "unknown"
+  },
+  "l06": {
+   "title_es": "La Sala del Crimen de Valladolid manda perseguir a ladrones, vagos y gitanos",
+   "type": "RULE",
+   "date": "1806-05-09",
+   "description_es": "Las justicias debían registrar ventas, mesones y tabernas, y recorrer montes y caminos con patrullas armadas. Los posaderos tenían que dar parte cada día de sus huéspedes. Nombra a los gitanos en la misma lista que a los ladrones y los ociosos.",
+   "source": "rval",
+   "reality": "established",
+   "level": "main",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "page": "img 7",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Los gitanos y los vagos del distrito",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "places_affected": [
+    {
+     "place": "Valladolid",
+     "confidence": 90,
+     "reason": "La orden iba a las justicias de su distrito"
+    }
+   ]
+  },
+  "lma": {
+   "title_es": "El alcalde de La Aldehuela no quiere recibir la orden contra vagos y gitanos y paga una multa",
+   "type": "PROSECUTION",
+   "date": "1806-07-19..1806-07-28",
+   "description_es": "Lorenzo Mateo se negó a tomar el ejemplar que llevaba el veredero. El alcalde mayor de Salamanca lo denunció. No hemos visto las razones que dio, porque estaban en un certificado que no está copiado en el expediente.",
+   "source": "rval",
+   "reality": "established",
+   "level": "main",
+   "place": "La Aldehuela de Añover de Tormes (Salamanca)",
+   "place_role": "happened",
+   "page": "img 16",
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "El alcalde Lorenzo Mateo"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "date_kind": "within"
+  },
+  "l07": {
+   "title_es": "El rey suprime la marca en la espalda de los condenados, menos para los gitanos",
+   "type": "RULE",
+   "date": "1807-10-30",
+   "description_es": "La Audiencia de Cataluña tenía seis condenados a azotes, marca y trabajos, y preguntó si debía marcarlos. La marca se había usado como castigo de varios delitos. El rey la quitó en toda España, con tal de que los reos no fueran gitanos.",
+   "source": "rmar",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "decided",
+   "page": "img 5",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "mark",
+     "basis": "text",
+     "target": "Los condenados gitanos",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "place_affected": "España"
+  },
+  "arr": {
+   "title_es": "Buscan a Francisco Arrontes, llamado el Gitano, huido del presidio de Ferrol",
+   "type": "PROSECUTION",
+   "date": "1815-06-26..1816-03-02",
+   "description_es": "Cumplía seis años por delitos que el papel no nombra. En octubre de 1815 se presentó en palacio a pedir el indulto y no se lo dieron. En marzo de 1816 aún lo buscaban en Madrid. El Gitano era su apodo, y ningún papel dice que lo fuera.",
+   "source": "rara",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "happened",
+   "page": "img 2",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Francisco Arrontes"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "places_affected": [
+    {
+     "place": "Ferrol (A Coruña)",
+     "confidence": 90,
+     "reason": "De allí se fugó"
+    },
+    {
+     "place": "Roa (Burgos)",
+     "confidence": 90,
+     "reason": "Allí decían que había pasado"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "oli": {
+   "title_es": "Cinco presos huyen de la cárcel de Olivenza y matan al alcaide",
+   "type": "PROSECUTION",
+   "date": "1826-11-07..1827-08-05",
+   "description_es": "Los llamaron por edictos y no aparecieron. La Chancillería de Valladolid imprimió sus señas en agosto de 1827 para buscarlos. Uno se llamaba José María Gitano, y el papel no dice que lo fuera. No hemos leído las respuestas de los pueblos.",
+   "source": "roli",
+   "reality": "established",
+   "level": "main",
+   "place": "Olivenza (Badajoz)",
+   "place_role": "happened",
+   "page": "img 5",
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "attack",
+     "basis": "text",
+     "target": "El alcaide Vicente Pérez"
+    },
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Los cinco presos huidos"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "date_kind": "within"
+  }
+ },
+ "claims": [
+  {
+   "subject": "lop",
+   "predicate": "takes_part_in",
+   "source": "rsal",
+   "object": "s38",
+   "value": "enforcer",
+   "page": "img 3",
+   "quote": "Gabriel lopez de salas nuestro juez de comission"
+  },
+  {
+   "subject": "lop",
+   "predicate": "takes_part_in",
+   "source": "rsal",
+   "object": "s51",
+   "value": "petitioner",
+   "page": "img 9",
+   "quote": "de Pedim.to del dho Licen.do Gravuel Lopez de salas"
+  },
+  {
+   "subject": "lop",
+   "predicate": "takes_part_in",
+   "source": "rsal",
+   "object": "s51",
+   "value": "enforcer",
+   "page": "img 9",
+   "quote": "liz.do Gravuel lopez de salas"
+  },
+  {
+   "subject": "lop",
+   "predicate": "takes_part_in",
+   "source": "rsal",
+   "object": "sbe",
+   "value": "petitioner",
+   "page": "img 13",
+   "quote": "por parte del l.do salas Juez en ella nombrado"
+  },
+  {
+   "subject": "lop",
+   "predicate": "occupation",
+   "source": "rsal",
+   "value": "abogado de los Consejos",
+   "term": "abogado de los R.s Consejos",
+   "page": "img 1",
+   "date": "1651",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lop",
+   "predicate": "occupation",
+   "source": "rsal",
+   "value": "alcalde mayor de Caracena",
+   "term": "alld.e mayor de la villa de caracena",
+   "page": "img 9",
+   "date": "1651-02-17",
+   "speaker": "administration"
+  },
+  {
+   "subject": "trs",
+   "predicate": "group",
+   "source": "rsal",
+   "value": "COM.GITANO",
+   "term": "gran tropa de gita nos",
+   "page": "img 3",
+   "stance": "affirms",
+   "date": "1638-03-08",
+   "speaker": "administration"
+  },
+  {
+   "subject": "trs",
+   "predicate": "takes_part_in",
+   "source": "rsal",
+   "object": "s38",
+   "value": "accused",
+   "page": "img 3",
+   "quote": "hurtandoles sus ganados y molestandoles en sus cassas",
+   "offences": [
+    {
+     "code": "theft",
+     "our_words": "hurto de ganado"
+    },
+    {
+     "code": "weapons_gambling",
+     "our_words": "andar armados"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "administration"
+  },
+  {
+   "subject": "trs",
+   "predicate": "takes_part_in",
+   "source": "rsal",
+   "object": "s51",
+   "value": "affected",
+   "page": "img 9",
+   "quote": "proceder contra Jitanos",
+   "speaker": "administration"
+  },
+  {
+   "subject": "trs",
+   "predicate": "was_in",
+   "source": "rsal",
+   "quote": "lugares de caniçera y peralexa de la Juris.on",
+   "page": "img 3",
+   "value": "Cañicera (Soria)",
+   "date": "1638-03-08",
+   "modality": "alleged",
+   "speaker": "administration"
+  },
+  {
+   "subject": "trs",
+   "predicate": "was_in",
+   "source": "rsal",
+   "quote": "peralexa de la Juris.on de caraçena",
+   "page": "img 3",
+   "value": "Peralejo de los Escuderos (Soria)",
+   "date": "1638-03-08",
+   "modality": "alleged",
+   "speaker": "administration"
+  },
+  {
+   "subject": "s38",
+   "predicate": "other",
+   "source": "rsal",
+   "quote": "sin aver quien se lo ynpida por andar armados",
+   "page": "img 3",
+   "value": "El Consejo decía que nadie les hacía frente porque iban armados y los pueblos eran pequeños",
+   "date": "1638-03-08",
+   "speaker": "administration"
+  },
+  {
+   "subject": "s38",
+   "predicate": "other",
+   "source": "rsal",
+   "quote": "cobreis de los culpados en el dho negocio rrepartiendo a cada uno prorata",
+   "page": "img 5",
+   "value": "El juez, su alguacil y su escribano cobrarían su salario de los que hallaran culpados",
+   "date": "1638-03-08",
+   "speaker": "administration"
+  },
+  {
+   "subject": "s38",
+   "predicate": "other",
+   "source": "rsal",
+   "quote": "no los hubieren Castigado y ovieren tenido omission en ello",
+   "page": "img 4",
+   "value": "Debía mandar al Consejo información contra las justicias que no hubieran castigado a los gitanos, sin proceder contra ellas",
+   "date": "1638-03-08",
+   "speaker": "administration"
+  },
+  {
+   "subject": "s38",
+   "predicate": "other",
+   "source": "rsal",
+   "quote": "que casa y perssonas los an rrecetado y encubierto",
+   "page": "img 4",
+   "value": "Debía averiguar quién los había acogido y prender a los que hallara culpados",
+   "date": "1638-03-08",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bay",
+   "predicate": "takes_part_in",
+   "source": "rsal",
+   "object": "s38",
+   "value": "enforcer",
+   "page": "img 7",
+   "quote": "s.r Licen.do Don pedro enrriquez del bayo",
+   "date": "1638-06-05",
+   "reading_confidence": 70
+  },
+  {
+   "subject": "gue",
+   "predicate": "takes_part_in",
+   "source": "rsal",
+   "object": "s38",
+   "value": "enforcer",
+   "page": "img 7",
+   "quote": "don ju.o de la guerra de la vega",
+   "date": "1638-08-08"
+  },
+  {
+   "subject": "vel",
+   "predicate": "takes_part_in",
+   "source": "rsal",
+   "object": "s38",
+   "value": "enforcer",
+   "page": "img 8",
+   "quote": "don ju.o de Vela de Truxillo alcalde mayor de esta villa",
+   "date": "1638-08-09"
+  },
+  {
+   "subject": "cav",
+   "predicate": "takes_part_in",
+   "source": "rsal",
+   "object": "s51",
+   "value": "enforcer",
+   "page": "img 10",
+   "quote": "Joseph Cabalo theniente de alcalde hordinario",
+   "date": "1651-02-25"
+  },
+  {
+   "subject": "nuñ",
+   "predicate": "takes_part_in",
+   "source": "rsal",
+   "object": "s51",
+   "value": "enforcer",
+   "page": "img 10",
+   "quote": "martin nunez(?) alcalde hordinario",
+   "date": "1651-02-27",
+   "reading_confidence": 70
+  },
+  {
+   "subject": "rec",
+   "predicate": "takes_part_in",
+   "source": "rsal",
+   "object": "s51",
+   "value": "enforcer",
+   "page": "img 11",
+   "quote": "sebastian rrecaxo(?) teniente de Corregidor",
+   "date": "1651-02-27",
+   "reading_confidence": 70
+  },
+  {
+   "subject": "olm",
+   "predicate": "takes_part_in",
+   "source": "rsal",
+   "object": "s51",
+   "value": "enforcer",
+   "page": "img 11",
+   "quote": "s.r martin de olmedillas alcalde ordin.o",
+   "date": "1651-03-08"
+  },
+  {
+   "subject": "fab",
+   "predicate": "takes_part_in",
+   "source": "rsal",
+   "object": "s51",
+   "value": "enforcer",
+   "page": "img 12",
+   "quote": "ger.mo fabian alcaldes hordinarios",
+   "date": "1651-03-09"
+  },
+  {
+   "subject": "car",
+   "predicate": "takes_part_in",
+   "source": "rsal",
+   "object": "s51",
+   "value": "enforcer",
+   "page": "img 13",
+   "quote": "ronimo de Cardeno(?) y saucedo(?) alcalde m.or",
+   "date": "1651-03-15",
+   "reading_confidence": 65
+  },
+  {
+   "subject": "cam",
+   "predicate": "takes_part_in",
+   "source": "rsal",
+   "object": "sbe",
+   "value": "judge",
+   "page": "img 13",
+   "quote": "s.or Don fran.co del campo corrig.or"
+  },
+  {
+   "subject": "cam",
+   "predicate": "occupation",
+   "source": "rsal",
+   "value": "corregidor de Berlanga",
+   "term": "Don fran.co del campo corrig.or",
+   "page": "img 13",
+   "date": "1651-03-16",
+   "speaker": "administration"
+  },
+  {
+   "subject": "s51",
+   "predicate": "follows",
+   "source": "rsal",
+   "object": "s38",
+   "page": "img 9",
+   "quote": "ocho de março del año passado de seis.s y treynta y ocho",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sbe",
+   "predicate": "responds_to",
+   "source": "rsal",
+   "object": "s51",
+   "page": "img 13",
+   "quote": "por la certificacion de la prorrogacion",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l92",
+   "predicate": "other",
+   "source": "rp92",
+   "quote": "jamàs se ha entendido que en estos nuestros Reynos huviesse verdaderos Gitanos",
+   "page": "img 4",
+   "value": "El rey dice que nunca hubo verdaderos gitanos en sus reinos, y que es un nombre que toma gente de mala vida",
+   "date": "1692-11-20",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l92",
+   "predicate": "other",
+   "source": "rp92",
+   "quote": "extinguir totalmente el nombre de Gitanos",
+   "page": "img 4",
+   "value": "El rey dice que él y los reyes anteriores quisieron acabar del todo con el nombre de gitano",
+   "date": "1692-11-20",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l92",
+   "predicate": "other",
+   "source": "rp92",
+   "quote": "en barrios separados, sino mezclados con los vezinos",
+   "page": "img 6",
+   "value": "No podían vivir en barrios aparte, sino mezclados con los vecinos",
+   "date": "1692-11-20",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l92",
+   "predicate": "other",
+   "source": "rp92",
+   "quote": "hablar la lengua, y jerigonça de que vsan",
+   "page": "img 6",
+   "value": "Prohíbe el traje y la lengua de los gitanos",
+   "date": "1692-11-20",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l92",
+   "predicate": "other",
+   "source": "rp92",
+   "quote": "por donde conste averlas criado en sus casas",
+   "page": "img 6",
+   "value": "Solo podían vender caballerías que hubieran criado en su casa, y con papel de escribano",
+   "date": "1692-11-20",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l92",
+   "predicate": "other",
+   "source": "rp92",
+   "quote": "deviendo atribuirse à la floxedad de las Iusticias",
+   "page": "img 5",
+   "value": "El rey echa a las justicias la culpa de que las leyes no se cumplan",
+   "date": "1692-11-20",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l92",
+   "predicate": "other",
+   "source": "rp92",
+   "quote": "quedasse por esclavo del que le cogiesse",
+   "page": "img 5",
+   "value": "Recuerda que una ley de 1633 hacía esclavo de quien lo cogiera al gitano hallado por los caminos",
+   "date": "1692-11-20",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l92",
+   "predicate": "threatens",
+   "source": "rp92",
+   "value": "A quien no cumpla, ocho años de galeras",
+   "quote": "sea condenado en ocho años de Galeras",
+   "page": "img 6",
+   "penalties": [
+    {
+     "kind": "galleys",
+     "state": "threatened",
+     "our_words": "ocho años de galeras",
+     "amount": "8 year"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l92",
+   "predicate": "threatens",
+   "source": "rp92",
+   "value": "A quien tenga armas de fuego, ocho años de galeras",
+   "quote": "hallandoles en ellas bocas de fuego",
+   "page": "img 6",
+   "penalties": [
+    {
+     "kind": "galleys",
+     "state": "threatened",
+     "our_words": "ocho años de galeras",
+     "amount": "8 year"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l92",
+   "predicate": "cites",
+   "source": "rp92",
+   "object": "E-3d048cb07faf",
+   "page": "img 4",
+   "quote": "el año passado de mil quatrocientos y noventa y nueve",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l92",
+   "predicate": "cites",
+   "source": "rp92",
+   "object": "E-49fc466d6b70",
+   "page": "img 4",
+   "quote": "por el año de mil quinientos y treinta y nueve",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l96",
+   "predicate": "other",
+   "source": "rc96",
+   "quote": "la obligacion de arreglarse à lo que su Magestad",
+   "page": "img 4",
+   "value": "Manda que la leva de soldados se haga sin agravio, y que paguen de su casa las justicias que no cumplan",
+   "date": "1696-01-25",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dbu",
+   "predicate": "group",
+   "source": "rv04",
+   "value": "COM.GITANO",
+   "term": "dos Jitanos",
+   "page": "img 8",
+   "stance": "affirms",
+   "date": "1710-08-13",
+   "speaker": "administration",
+   "speaker_id": "Luis Curiel, por el Consejo de Castilla"
+  },
+  {
+   "subject": "dbu",
+   "predicate": "takes_part_in",
+   "source": "rv04",
+   "object": "b10",
+   "value": "beneficiary",
+   "page": "img 8",
+   "quote": "diere Vezindad a dos Jitanos"
+  },
+  {
+   "subject": "cur",
+   "predicate": "takes_part_in",
+   "source": "rv04",
+   "object": "c10",
+   "value": "author",
+   "page": "img 8",
+   "quote": "D Luis Curiel"
+  },
+  {
+   "subject": "c10",
+   "predicate": "responds_to",
+   "source": "rv04",
+   "object": "b10",
+   "page": "img 8",
+   "quote": "echo gran novedad al Consejo esta Provision",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ric",
+   "predicate": "takes_part_in",
+   "source": "rp31",
+   "object": "l31",
+   "value": "petitioner",
+   "page": "img 8",
+   "quote": "Don Alonso Rico de Villarroel"
+  },
+  {
+   "subject": "ric",
+   "predicate": "occupation",
+   "source": "rp31",
+   "value": "fiscal del Consejo",
+   "term": "nuestro Fiscal",
+   "page": "img 8",
+   "date": "1731-09-14",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l31",
+   "predicate": "other",
+   "source": "rp31",
+   "quote": "por la omission, ò auxilio de los nuestros Corregidores",
+   "page": "img 8",
+   "value": "Según el fiscal, las leyes no se cumplían porque los corregidores las descuidaban o ayudaban a los gitanos",
+   "date": "1731-09-14",
+   "speaker": "prosecutor",
+   "speaker_id": "Alonso Rico de Villarroel"
+  },
+  {
+   "subject": "l31",
+   "predicate": "other",
+   "source": "rp31",
+   "quote": "aunque en ellas se les nombre Castellanos Viejos",
+   "page": "img 10",
+   "value": "La lista debía incluir también a quienes tuvieran papeles que los llamaban castellanos viejos",
+   "date": "1731-09-14",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l31",
+   "predicate": "other",
+   "source": "rp31",
+   "quote": "se corresponden, ò comunican con otros Gitanos de distinta Jurisdiccion",
+   "page": "img 10",
+   "value": "Las justicias debían decir si trataban con gitanos de otros lugares",
+   "date": "1731-09-14",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l31",
+   "predicate": "other",
+   "source": "rp31",
+   "quote": "sin mas justificacion que el Testimonio de haver contra",
+   "page": "img 9",
+   "value": "Bastaba un testimonio de escribano para castigarlos",
+   "date": "1731-09-14",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l45",
+   "predicate": "threatens",
+   "source": "rc45",
+   "value": "A los gitanos y gitanas hallados por los caminos, la muerte",
+   "quote": "por el hecho de la contravencion se les imponga la pena de muerte",
+   "page": "img 5",
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "threatened",
+     "our_words": "pena de muerte"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l45",
+   "predicate": "threatens",
+   "source": "rc45",
+   "value": "A los corregidores descuidados, perder el cargo",
+   "quote": "los mande suspender desde luego de su exercicio",
+   "page": "img 5",
+   "penalties": [
+    {
+     "kind": "loss_of_office",
+     "state": "threatened",
+     "our_words": "suspensión del cargo"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l45",
+   "predicate": "other",
+   "source": "rc45",
+   "quote": "declarados, passado este termino, por Vandìdos publicos",
+   "page": "img 5",
+   "value": "A los quince días serían declarados bandidos públicos",
+   "date": "1745-10-30",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l45",
+   "predicate": "other",
+   "source": "rc45",
+   "quote": "en el caso de refugiarse à lugares Sagrados, los puedan extraher",
+   "page": "img 5",
+   "value": "Si se refugiaban en una iglesia, podían sacarlos y llevarlos a la cárcel",
+   "date": "1745-10-30",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l45",
+   "predicate": "other",
+   "source": "rc45",
+   "quote": "se tengan por rebeldes, incorregibles, y enemigos de la paz publica",
+   "page": "img 5",
+   "value": "El rey declara rebeldes y enemigos de la paz a los que salgan de su pueblo",
+   "date": "1745-10-30",
+   "speaker": "administration"
+  },
+  {
+   "subject": "f46",
+   "predicate": "other",
+   "source": "rp46",
+   "quote": "comprehenda marido, y muger con sus hijos, y nietos huerfanos",
+   "page": "img 8",
+   "value": "Una familia era el marido, la mujer, los hijos solteros y los nietos huérfanos",
+   "date": "1746-02-07",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "f46",
+   "predicate": "other",
+   "source": "rp46",
+   "quote": "sin consentir en manera alguna, que aya dos en una sola calle",
+   "page": "img 9",
+   "value": "No podían vivir dos familias en la misma calle",
+   "date": "1746-02-07",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "f46",
+   "predicate": "other",
+   "source": "rp46",
+   "quote": "sin el nombre de Gitanos (porque ni lo son, ni deben parecerlo",
+   "page": "img 9",
+   "value": "Los apuntarían como a los demás vecinos, sin llamarlos gitanos, porque según el Consejo no lo eran",
+   "date": "1746-02-07",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "f46",
+   "predicate": "other",
+   "source": "rp46",
+   "quote": "se prefieran aquellas familias naturales de cada uno de ellos",
+   "page": "img 8",
+   "value": "En cada pueblo tenían preferencia las familias nacidas allí",
+   "date": "1746-02-07",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "f46",
+   "predicate": "other",
+   "source": "rp46",
+   "quote": "se les dè oficio por su propia autoridad",
+   "page": "img 10",
+   "value": "Al morir el padre, la justicia daría oficio a los hijos y nietos",
+   "date": "1746-02-07",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "f46",
+   "predicate": "other",
+   "source": "rp46",
+   "quote": "se pongan à servir en casas honestas",
+   "page": "img 10",
+   "value": "Las hijas y nietas huérfanas irían a servir a casas ajenas",
+   "date": "1746-02-07",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "j46",
+   "predicate": "other",
+   "source": "rp46",
+   "quote": "extinguir, y confundir para siempre el nombre de tan perniciosa gente",
+   "page": "img 17",
+   "value": "El Consejo dice que el fin de la orden es acabar para siempre con el nombre de los gitanos",
+   "date": "1746-06-28",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "j46",
+   "predicate": "other",
+   "source": "rp46",
+   "quote": "sus nombres, y apellidos, y naturalezas",
+   "page": "img 15",
+   "value": "Los pueblos debían mandar en quince días una lista de cada familia, con nombres, apellidos y origen",
+   "date": "1746-06-28",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "j46",
+   "predicate": "other",
+   "source": "rp46",
+   "quote": "no estimando el Consejo conveniente darles vecindad en los del Señorìo",
+   "page": "img 17",
+   "value": "En los pueblos de señorío no podían vivir, salvo que su justicia los pidiera y respondiera por ellos",
+   "date": "1746-06-28",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "j46",
+   "predicate": "threatens",
+   "source": "rp46",
+   "value": "A las justicias que toleren el traje de gitano, doscientos ducados",
+   "quote": "por la primera vez, doscientos ducados",
+   "page": "img 16",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "doscientos ducados de multa"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "j46",
+   "predicate": "threatens",
+   "source": "rp46",
+   "value": "A las justicias que repitan, perder el cargo",
+   "quote": "se procederà à la suspension de sus Oficios",
+   "page": "img 16",
+   "penalties": [
+    {
+     "kind": "loss_of_office",
+     "state": "threatened",
+     "our_words": "suspensión del cargo"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "f46",
+   "predicate": "responds_to",
+   "source": "rp46",
+   "object": "l45",
+   "page": "img 7",
+   "quote": "las dificultades que encuentran en la practica de esta ultima Orden",
+   "speaker": "administration"
+  },
+  {
+   "subject": "j46",
+   "predicate": "follows",
+   "source": "rp46",
+   "object": "f46",
+   "page": "img 15",
+   "quote": "en resolucion de siete de Febrero de este año",
+   "speaker": "administration"
+  },
+  {
+   "subject": "j46",
+   "predicate": "cites",
+   "source": "rp46",
+   "object": "l31",
+   "page": "img 5",
+   "quote": "catorce de Septiembre de setecientos treinta y uno",
+   "speaker": "administration"
+  },
+  {
+   "subject": "j46",
+   "predicate": "cites",
+   "source": "rp46",
+   "object": "l45",
+   "page": "img 5",
+   "quote": "por Real Cedula de nuestra Real Persona de treinta de Octubre",
+   "speaker": "administration"
+  },
+  {
+   "subject": "j46",
+   "predicate": "responds_to",
+   "source": "rp46",
+   "object": "xer",
+   "page": "img 16",
+   "quote": "En quanto à lo representado por el Corregidor, y Ayuntamiento de la Ciudad de Xerèz, por el Procurador Syndico de Villafranca, por el Corregidor de Velez, y Alcade Mayor de Motril",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mon",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "siendo naturales, y vecinos de ella, y sus Padres, y Abuelos",
+   "page": "img 11",
+   "value": "Jerez de la Frontera (Cádiz)",
+   "date": "1745-12-16",
+   "speaker": "litigant"
+  },
+  {
+   "subject": "mon",
+   "predicate": "native_of",
+   "source": "rp46",
+   "quote": "siendo naturales, y vecinos de ella, y sus Padres, y Abuelos",
+   "page": "img 11",
+   "value": "Jerez de la Frontera (Cádiz)",
+   "date": "1745-12-16",
+   "speaker": "litigant"
+  },
+  {
+   "subject": "mon",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "xer",
+   "value": "petitioner",
+   "page": "img 11",
+   "quote": "por las Familias de los Monges se havia dado un Memorial à la Ciudad"
+  },
+  {
+   "subject": "mon",
+   "predicate": "called",
+   "source": "rp46",
+   "value": "Españoles",
+   "term": "declarados por Españoles",
+   "page": "img 11",
+   "date": "1745-12-16",
+   "speaker": "litigant"
+  },
+  {
+   "subject": "mon",
+   "predicate": "called",
+   "source": "rp46",
+   "value": "Castellanos viejos",
+   "term": "declarados por Castellanos viejos",
+   "page": "img 12",
+   "date": "1746",
+   "speaker": "administration",
+   "speaker_id": "Corregidor y Ayuntamiento de Jerez de la Frontera"
+  },
+  {
+   "subject": "mon",
+   "predicate": "group",
+   "source": "rp46",
+   "quote": "no debian ser comprehendidos en las Pragmaticas, ni registro",
+   "page": "img 11",
+   "value": "COM.GITANO",
+   "term": "Pragmaticas, ni registro",
+   "stance": "denies",
+   "date": "1745-12-16",
+   "speaker": "litigant"
+  },
+  {
+   "subject": "mon",
+   "predicate": "occupation",
+   "source": "rp46",
+   "value": "herreros",
+   "term": "oficio de Herreros",
+   "page": "img 12",
+   "date": "1746",
+   "speaker": "administration",
+   "speaker_id": "Corregidor y Ayuntamiento de Jerez de la Frontera"
+  },
+  {
+   "subject": "mon",
+   "predicate": "occupation",
+   "source": "rp46",
+   "value": "labradores",
+   "term": "labor, y cultura de los Campos",
+   "page": "img 12",
+   "date": "1746",
+   "speaker": "administration",
+   "speaker_id": "Corregidor y Ayuntamiento de Jerez de la Frontera"
+  },
+  {
+   "subject": "mon",
+   "predicate": "custom",
+   "source": "rp46",
+   "quote": "sin vestir trages de Gitanos, hablar en su lengua, ni acompañarse con ellos",
+   "page": "img 12",
+   "value": "La ciudad dice que no vestían ni hablaban como gitanos, ni andaban con ellos",
+   "date": "1746",
+   "speaker": "administration",
+   "speaker_id": "Corregidor y Ayuntamiento de Jerez de la Frontera"
+  },
+  {
+   "subject": "jer",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "xer",
+   "value": "protector",
+   "page": "img 12",
+   "quote": "havia acordado de conformidad"
+  },
+  {
+   "subject": "jer",
+   "predicate": "tied_to",
+   "source": "rp46",
+   "object": "mon",
+   "page": "img 12",
+   "quote": "muy utiles para el Gremio de Labradores",
+   "value": "Los defendió ante el Consejo porque eran útiles a los labradores",
+   "tie_kind": "defence",
+   "date": "1746",
+   "speaker": "administration",
+   "speaker_id": "Corregidor y Ayuntamiento de Jerez de la Frontera"
+  },
+  {
+   "subject": "j46",
+   "predicate": "responds_to",
+   "source": "rp46",
+   "object": "vfr",
+   "page": "img 16",
+   "quote": "En quanto à lo representado por el Corregidor, y Ayuntamiento de la Ciudad de Xerèz, por el Procurador Syndico de Villafranca, por el Corregidor de Velez, y Alcade Mayor de Motril",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gca",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "vfr",
+   "value": "petitioner",
+   "page": "img 12",
+   "quote": "Don Geronymo Carrasco Godoy y Avalos"
+  },
+  {
+   "subject": "var",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "vfr",
+   "value": "beneficiary",
+   "page": "img 13",
+   "quote": "licencia à dicho Francisco de Vargas"
+  },
+  {
+   "subject": "gca",
+   "predicate": "occupation",
+   "source": "rp46",
+   "value": "síndico de Villafranca",
+   "term": "Procurador Syndico General de la Villa de Villafranca",
+   "page": "img 12",
+   "date": "1746-03-10",
+   "speaker": "administration"
+  },
+  {
+   "subject": "var",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "exv",
+   "value": "victim",
+   "page": "img 12",
+   "quote": "se le havia notificado desocupasse el Pueblo",
+   "harms": [
+    {
+     "code": "expulsion",
+     "our_words": "le mandaron dejar el pueblo"
+    }
+   ],
+   "speaker": "administration",
+   "speaker_id": "Gerónimo Carrasco Godoy y Ávalos, síndico de Villafranca"
+  },
+  {
+   "subject": "hva",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "exv",
+   "value": "victim",
+   "page": "img 12",
+   "quote": "junto con sus hijas, mozas solteras",
+   "harms": [
+    {
+     "code": "expulsion",
+     "our_words": "salieron del pueblo con su padre"
+    }
+   ],
+   "speaker": "administration",
+   "speaker_id": "Gerónimo Carrasco Godoy y Ávalos, síndico de Villafranca"
+  },
+  {
+   "subject": "vfr",
+   "predicate": "responds_to",
+   "source": "rp46",
+   "object": "exv",
+   "page": "img 12",
+   "quote": "por haverle echado se havia seguido muy notable perjuicio",
+   "speaker": "administration",
+   "speaker_id": "Gerónimo Carrasco Godoy y Ávalos, síndico de Villafranca"
+  },
+  {
+   "subject": "var",
+   "predicate": "tied_to",
+   "source": "rp46",
+   "object": "hva",
+   "page": "img 12",
+   "quote": "junto con sus hijas, mozas solteras",
+   "value": "Padre de ellas",
+   "tie_kind": "kin",
+   "date": "1746-03-10",
+   "speaker": "administration",
+   "speaker_id": "Gerónimo Carrasco Godoy y Ávalos, síndico de Villafranca"
+  },
+  {
+   "subject": "gca",
+   "predicate": "tied_to",
+   "source": "rp46",
+   "object": "var",
+   "page": "img 12",
+   "quote": "en nombre del comun de Vecinos de dicha Villa",
+   "value": "Lo defendió ante el Consejo en nombre de los vecinos",
+   "tie_kind": "defence",
+   "date": "1746-03-10",
+   "speaker": "administration",
+   "speaker_id": "Gerónimo Carrasco Godoy y Ávalos, síndico de Villafranca"
+  },
+  {
+   "subject": "var",
+   "predicate": "group",
+   "source": "rp46",
+   "quote": "la expulsion de Gitanos, concibiendo tal à Francisco de Vargas",
+   "page": "img 12",
+   "value": "COM.GITANO",
+   "term": "Gitanos",
+   "stance": "reports",
+   "date": "1746-03-10",
+   "speaker": "administration",
+   "speaker_id": "Gerónimo Carrasco Godoy y Ávalos, síndico de Villafranca"
+  },
+  {
+   "subject": "var",
+   "predicate": "occupation",
+   "source": "rp46",
+   "value": "herrero",
+   "term": "oficio de Herrero",
+   "page": "img 12",
+   "date": "1746-03-10",
+   "speaker": "administration",
+   "speaker_id": "Gerónimo Carrasco Godoy y Ávalos, síndico de Villafranca"
+  },
+  {
+   "subject": "var",
+   "predicate": "other",
+   "source": "rp46",
+   "quote": "havia vivido en aquella Villa mas de treinta años",
+   "page": "img 12",
+   "value": "Llevaba más de treinta años en Villafranca",
+   "date": "1746-03-10",
+   "speaker": "administration",
+   "speaker_id": "Gerónimo Carrasco Godoy y Ávalos, síndico de Villafranca"
+  },
+  {
+   "subject": "var",
+   "predicate": "other",
+   "source": "rp46",
+   "quote": "era un hombre quieto, y pacifico",
+   "page": "img 12",
+   "value": "El síndico lo describe como un hombre tranquilo que pagaba sus tributos",
+   "date": "1746-03-10",
+   "speaker": "administration",
+   "speaker_id": "Gerónimo Carrasco Godoy y Ávalos, síndico de Villafranca"
+  },
+  {
+   "subject": "hva",
+   "predicate": "marital_status",
+   "source": "rp46",
+   "quote": "hijas, mozas solteras",
+   "page": "img 12",
+   "value": "solteras",
+   "date": "1746-03-10",
+   "speaker": "administration",
+   "speaker_id": "Gerónimo Carrasco Godoy y Ávalos, síndico de Villafranca"
+  },
+  {
+   "subject": "exv",
+   "predicate": "other",
+   "source": "rp46",
+   "quote": "otros quedado sin cultivar sus barbechos",
+   "page": "img 13",
+   "value": "Sin él quedó un solo herrero, y los labradores perdieron horas de trabajo o dejaron campos sin arar",
+   "date": "1746-03-10",
+   "speaker": "administration",
+   "speaker_id": "Gerónimo Carrasco Godoy y Ávalos, síndico de Villafranca"
+  },
+  {
+   "subject": "j46",
+   "predicate": "responds_to",
+   "source": "rp46",
+   "object": "vlz",
+   "page": "img 16",
+   "quote": "En quanto à lo representado por el Corregidor, y Ayuntamiento de la Ciudad de Xerèz, por el Procurador Syndico de Villafranca, por el Corregidor de Velez, y Alcade Mayor de Motril",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mva",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "vlz",
+   "value": "petitioner",
+   "page": "img 13",
+   "quote": "Don Juan Moreno Vallejo, nuestro Corregidor"
+  },
+  {
+   "subject": "mva",
+   "predicate": "occupation",
+   "source": "rp46",
+   "value": "corregidor de Vélez",
+   "term": "nuestro Corregidor de la Ciudad de Velez",
+   "page": "img 13",
+   "date": "1746-03-15",
+   "speaker": "administration"
+  },
+  {
+   "subject": "jma",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "vlz",
+   "value": "beneficiary",
+   "page": "img 13",
+   "quote": "Joseph Martin, y Maria Antonia de Rueda su muger"
+  },
+  {
+   "subject": "jma",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "Joseph Martin, y Maria Antonia de Rueda su muger",
+   "page": "img 13",
+   "value": "Vélez-Málaga (Málaga)",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "jma",
+   "predicate": "native_of",
+   "source": "rp46",
+   "quote": "criados, y nacidos en ella",
+   "page": "img 13",
+   "value": "Vélez-Málaga (Málaga)",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "jma",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "jma",
+   "predicate": "member_of",
+   "source": "rp46",
+   "object": "fve",
+   "page": "img 13",
+   "quote": "Joseph Martin, y Maria Antonia de Rueda su muger",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "mar",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "vlz",
+   "value": "beneficiary",
+   "page": "img 13",
+   "quote": "Maria Antonia de Rueda su muger"
+  },
+  {
+   "subject": "mar",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "Maria Antonia de Rueda su muger",
+   "page": "img 13",
+   "value": "Vélez-Málaga (Málaga)",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "mar",
+   "predicate": "native_of",
+   "source": "rp46",
+   "quote": "criados, y nacidos en ella",
+   "page": "img 13",
+   "value": "Vélez-Málaga (Málaga)",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "mar",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "mar",
+   "predicate": "member_of",
+   "source": "rp46",
+   "object": "fve",
+   "page": "img 13",
+   "quote": "Maria Antonia de Rueda su muger",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "afe",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "vlz",
+   "value": "beneficiary",
+   "page": "img 13",
+   "quote": "Alvaro Fernandez, y Francisca Montoya la suya"
+  },
+  {
+   "subject": "afe",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "Alvaro Fernandez, y Francisca Montoya la suya",
+   "page": "img 13",
+   "value": "Vélez-Málaga (Málaga)",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "afe",
+   "predicate": "native_of",
+   "source": "rp46",
+   "quote": "criados, y nacidos en ella",
+   "page": "img 13",
+   "value": "Vélez-Málaga (Málaga)",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "afe",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "afe",
+   "predicate": "member_of",
+   "source": "rp46",
+   "object": "fve",
+   "page": "img 13",
+   "quote": "Alvaro Fernandez, y Francisca Montoya la suya",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "fmo",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "vlz",
+   "value": "beneficiary",
+   "page": "img 13",
+   "quote": "Francisca Montoya la suya"
+  },
+  {
+   "subject": "fmo",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "Francisca Montoya la suya",
+   "page": "img 13",
+   "value": "Vélez-Málaga (Málaga)",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "fmo",
+   "predicate": "native_of",
+   "source": "rp46",
+   "quote": "criados, y nacidos en ella",
+   "page": "img 13",
+   "value": "Vélez-Málaga (Málaga)",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "fmo",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "fmo",
+   "predicate": "member_of",
+   "source": "rp46",
+   "object": "fve",
+   "page": "img 13",
+   "quote": "Francisca Montoya la suya",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "fve",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "vlz",
+   "value": "beneficiary",
+   "page": "img 13",
+   "quote": "otras distintas familias, hasta diez y seis"
+  },
+  {
+   "subject": "fve",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "otras distintas familias, hasta diez y seis",
+   "page": "img 13",
+   "value": "Vélez-Málaga (Málaga)",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "fve",
+   "predicate": "native_of",
+   "source": "rp46",
+   "quote": "criados, y nacidos en ella",
+   "page": "img 13",
+   "value": "Vélez-Málaga (Málaga)",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "fve",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "jma",
+   "predicate": "spouse_of",
+   "source": "rp46",
+   "object": "mar",
+   "page": "img 13",
+   "quote": "Joseph Martin, y Maria Antonia de Rueda su muger",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "afe",
+   "predicate": "spouse_of",
+   "source": "rp46",
+   "object": "fmo",
+   "page": "img 13",
+   "quote": "Alvaro Fernandez, y Francisca Montoya la suya",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "fve",
+   "predicate": "occupation",
+   "source": "rp46",
+   "value": "herreros y esquiladores",
+   "term": "exercicios de Herreros, y Esquiladores",
+   "page": "img 13",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "fve",
+   "predicate": "other",
+   "source": "rp46",
+   "quote": "los mas de sus Padres, y Abuelos",
+   "page": "img 13",
+   "value": "Casi todos sus padres y abuelos habían nacido también en Vélez",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "fve",
+   "predicate": "custom",
+   "source": "rp46",
+   "quote": "que se huviesse mezclado Castellano viejo en alguno de ellos",
+   "page": "img 13",
+   "value": "Según el corregidor, hacía muchos años que nadie de aquellas familias se casaba con castellanos viejos",
+   "interpretation_confidence": 85,
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "fve",
+   "predicate": "testimony",
+   "source": "rp46",
+   "quote": "perecerìan si se les obligasse à removerlos",
+   "page": "img 13",
+   "value": "Decían que morirían si los mudaban, porque no tenían otros oficios",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "mva",
+   "predicate": "tied_to",
+   "source": "rp46",
+   "object": "fve",
+   "page": "img 13",
+   "quote": "sirviendo de beneficio à el trafico de los Vecinos, Harrieros, y Labradores",
+   "value": "Escribió al Consejo que eran útiles a los vecinos",
+   "tie_kind": "defence",
+   "date": "1746-03-15",
+   "speaker": "administration",
+   "speaker_id": "Juan Moreno Vallejo, corregidor de Vélez"
+  },
+  {
+   "subject": "j46",
+   "predicate": "responds_to",
+   "source": "rp46",
+   "object": "mot",
+   "page": "img 16",
+   "quote": "En quanto à lo representado por el Corregidor, y Ayuntamiento de la Ciudad de Xerèz, por el Procurador Syndico de Villafranca, por el Corregidor de Velez, y Alcade Mayor de Motril",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mch",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mot",
+   "value": "petitioner",
+   "page": "img 13",
+   "quote": "por Don Carlos Macharti"
+  },
+  {
+   "subject": "mch",
+   "predicate": "occupation",
+   "source": "rp46",
+   "value": "corregidor de Motril",
+   "term": "nuestro Corregidor de la Ciudad de Motril",
+   "page": "img 13",
+   "date": "1746-03-27",
+   "speaker": "administration"
+  },
+  {
+   "subject": "smo",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mot",
+   "value": "petitioner",
+   "page": "img 14",
+   "quote": "pretendiendo no se molestassen, ni removiessen de ella las familias"
+  },
+  {
+   "subject": "smo",
+   "predicate": "tied_to",
+   "source": "rp46",
+   "object": "fmt",
+   "page": "img 14",
+   "quote": "por ser utiles à la Republica en sus ministerios",
+   "value": "Pidió que no las molestaran ni las echaran, porque eran útiles",
+   "tie_kind": "defence",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "mch",
+   "predicate": "tied_to",
+   "source": "rp46",
+   "object": "fmt",
+   "page": "img 14",
+   "quote": "havia tenido por conveniente remitir dichas justificaciones",
+   "value": "Mandó al Consejo la petición en su favor",
+   "tie_kind": "defence",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "aco",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mot",
+   "value": "beneficiary",
+   "page": "img 14",
+   "quote": "Antonio Cortes"
+  },
+  {
+   "subject": "aco",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "Antonio Cortes",
+   "page": "img 14",
+   "value": "Motril (Granada)",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "aco",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "aco",
+   "predicate": "member_of",
+   "source": "rp46",
+   "object": "fmt",
+   "page": "img 14",
+   "quote": "Antonio Cortes",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "aco",
+   "predicate": "condition",
+   "source": "rp46",
+   "quote": "Antonio Cortes",
+   "page": "img 14",
+   "value": "Cabeza de familia",
+   "codes": [
+    "household.head"
+   ],
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "jar",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mot",
+   "value": "beneficiary",
+   "page": "img 14",
+   "quote": "Juan de Arroyo"
+  },
+  {
+   "subject": "jar",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "Juan de Arroyo",
+   "page": "img 14",
+   "value": "Motril (Granada)",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "jar",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "jar",
+   "predicate": "member_of",
+   "source": "rp46",
+   "object": "fmt",
+   "page": "img 14",
+   "quote": "Juan de Arroyo",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "jar",
+   "predicate": "condition",
+   "source": "rp46",
+   "quote": "Juan de Arroyo",
+   "page": "img 14",
+   "value": "Cabeza de familia",
+   "codes": [
+    "household.head"
+   ],
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "fan",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mot",
+   "value": "beneficiary",
+   "page": "img 14",
+   "quote": "Felix Antonio"
+  },
+  {
+   "subject": "fan",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "Felix Antonio",
+   "page": "img 14",
+   "value": "Motril (Granada)",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "fan",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "fan",
+   "predicate": "member_of",
+   "source": "rp46",
+   "object": "fmt",
+   "page": "img 14",
+   "quote": "Felix Antonio",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "fan",
+   "predicate": "condition",
+   "source": "rp46",
+   "quote": "Felix Antonio",
+   "page": "img 14",
+   "value": "Cabeza de familia",
+   "codes": [
+    "household.head"
+   ],
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "fca",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mot",
+   "value": "beneficiary",
+   "page": "img 14",
+   "quote": "Francisco, y Juan de Carcamo"
+  },
+  {
+   "subject": "fca",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "Francisco, y Juan de Carcamo",
+   "page": "img 14",
+   "value": "Motril (Granada)",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "fca",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "fca",
+   "predicate": "member_of",
+   "source": "rp46",
+   "object": "fmt",
+   "page": "img 14",
+   "quote": "Francisco, y Juan de Carcamo",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "fca",
+   "predicate": "condition",
+   "source": "rp46",
+   "quote": "Francisco, y Juan de Carcamo",
+   "page": "img 14",
+   "value": "Cabeza de familia",
+   "codes": [
+    "household.head"
+   ],
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "jca",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mot",
+   "value": "beneficiary",
+   "page": "img 14",
+   "quote": "Francisco, y Juan de Carcamo"
+  },
+  {
+   "subject": "jca",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "Francisco, y Juan de Carcamo",
+   "page": "img 14",
+   "value": "Motril (Granada)",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "jca",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "jca",
+   "predicate": "member_of",
+   "source": "rp46",
+   "object": "fmt",
+   "page": "img 14",
+   "quote": "Francisco, y Juan de Carcamo",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "jca",
+   "predicate": "condition",
+   "source": "rp46",
+   "quote": "Francisco, y Juan de Carcamo",
+   "page": "img 14",
+   "value": "Cabeza de familia",
+   "codes": [
+    "household.head"
+   ],
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "jcm",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mot",
+   "value": "beneficiary",
+   "page": "img 14",
+   "quote": "Juan, y Diego de Carmona"
+  },
+  {
+   "subject": "jcm",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "Juan, y Diego de Carmona",
+   "page": "img 14",
+   "value": "Motril (Granada)",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "jcm",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "jcm",
+   "predicate": "member_of",
+   "source": "rp46",
+   "object": "fmt",
+   "page": "img 14",
+   "quote": "Juan, y Diego de Carmona",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "jcm",
+   "predicate": "condition",
+   "source": "rp46",
+   "quote": "Juan, y Diego de Carmona",
+   "page": "img 14",
+   "value": "Cabeza de familia",
+   "codes": [
+    "household.head"
+   ],
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "dcm",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mot",
+   "value": "beneficiary",
+   "page": "img 14",
+   "quote": "Juan, y Diego de Carmona"
+  },
+  {
+   "subject": "dcm",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "Juan, y Diego de Carmona",
+   "page": "img 14",
+   "value": "Motril (Granada)",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "dcm",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "dcm",
+   "predicate": "member_of",
+   "source": "rp46",
+   "object": "fmt",
+   "page": "img 14",
+   "quote": "Juan, y Diego de Carmona",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "dcm",
+   "predicate": "condition",
+   "source": "rp46",
+   "quote": "Juan, y Diego de Carmona",
+   "page": "img 14",
+   "value": "Cabeza de familia",
+   "codes": [
+    "household.head"
+   ],
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "nco",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mot",
+   "value": "beneficiary",
+   "page": "img 14",
+   "quote": "Nicolas Cortes"
+  },
+  {
+   "subject": "nco",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "Nicolas Cortes",
+   "page": "img 14",
+   "value": "Motril (Granada)",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "nco",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "nco",
+   "predicate": "member_of",
+   "source": "rp46",
+   "object": "fmt",
+   "page": "img 14",
+   "quote": "Nicolas Cortes",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "nco",
+   "predicate": "condition",
+   "source": "rp46",
+   "quote": "Nicolas Cortes",
+   "page": "img 14",
+   "value": "Cabeza de familia",
+   "codes": [
+    "household.head"
+   ],
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "jbe",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mot",
+   "value": "beneficiary",
+   "page": "img 14",
+   "quote": "Joseph Belmudez"
+  },
+  {
+   "subject": "jbe",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "Joseph Belmudez",
+   "page": "img 14",
+   "value": "Motril (Granada)",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "jbe",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "jbe",
+   "predicate": "member_of",
+   "source": "rp46",
+   "object": "fmt",
+   "page": "img 14",
+   "quote": "Joseph Belmudez",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "jbe",
+   "predicate": "condition",
+   "source": "rp46",
+   "quote": "Joseph Belmudez",
+   "page": "img 14",
+   "value": "Cabeza de familia",
+   "codes": [
+    "household.head"
+   ],
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "mto",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mot",
+   "value": "beneficiary",
+   "page": "img 14",
+   "quote": "Mathias, y Phelipe Torquato"
+  },
+  {
+   "subject": "mto",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "Mathias, y Phelipe Torquato",
+   "page": "img 14",
+   "value": "Motril (Granada)",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "mto",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "mto",
+   "predicate": "member_of",
+   "source": "rp46",
+   "object": "fmt",
+   "page": "img 14",
+   "quote": "Mathias, y Phelipe Torquato",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "mto",
+   "predicate": "condition",
+   "source": "rp46",
+   "quote": "Mathias, y Phelipe Torquato",
+   "page": "img 14",
+   "value": "Cabeza de familia",
+   "codes": [
+    "household.head"
+   ],
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "pto",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mot",
+   "value": "beneficiary",
+   "page": "img 14",
+   "quote": "Mathias, y Phelipe Torquato"
+  },
+  {
+   "subject": "pto",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "Mathias, y Phelipe Torquato",
+   "page": "img 14",
+   "value": "Motril (Granada)",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "pto",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "pto",
+   "predicate": "member_of",
+   "source": "rp46",
+   "object": "fmt",
+   "page": "img 14",
+   "quote": "Mathias, y Phelipe Torquato",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "pto",
+   "predicate": "condition",
+   "source": "rp46",
+   "quote": "Mathias, y Phelipe Torquato",
+   "page": "img 14",
+   "value": "Cabeza de familia",
+   "codes": [
+    "household.head"
+   ],
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "anc",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mot",
+   "value": "beneficiary",
+   "page": "img 14",
+   "quote": "Andrès Cortes"
+  },
+  {
+   "subject": "anc",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "Andrès Cortes",
+   "page": "img 14",
+   "value": "Motril (Granada)",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "anc",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "anc",
+   "predicate": "member_of",
+   "source": "rp46",
+   "object": "fmt",
+   "page": "img 14",
+   "quote": "Andrès Cortes",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "anc",
+   "predicate": "condition",
+   "source": "rp46",
+   "quote": "Andrès Cortes",
+   "page": "img 14",
+   "value": "Cabeza de familia",
+   "codes": [
+    "household.head"
+   ],
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "fmt",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mot",
+   "value": "beneficiary",
+   "page": "img 14",
+   "quote": "dichas familias preocupadas"
+  },
+  {
+   "subject": "fmt",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "varias familias de Gitanos",
+   "page": "img 15",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "interpretation_confidence": 85,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "fmt",
+   "predicate": "occupation",
+   "source": "rp46",
+   "value": "trabajadores de los ingenios de azúcar",
+   "term": "Ingenios de Azucares",
+   "page": "img 14",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "fmt",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "las familias de Antonio Cortes, Juan de Arroyo",
+   "page": "img 14",
+   "value": "Motril (Granada)",
+   "date": "1746-03-27",
+   "speaker": "administration",
+   "speaker_id": "Carlos Macharti, corregidor de Motril"
+  },
+  {
+   "subject": "tre",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "trece Gitanos",
+   "page": "img 14",
+   "stance": "affirms",
+   "date": "1746-05-31",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tre",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "cad",
+   "value": "convicted",
+   "page": "img 18",
+   "quote": "aplique à servir à su Magestad por seis años en Galeras",
+   "offences": [
+    {
+     "code": "vagrancy",
+     "our_words": "estar fuera de su pueblo sin licencia"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1746-06-28"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "galleys",
+     "state": "conditional",
+     "our_words": "seis años de galeras, al remo y sin sueldo, si no tenían excusa legítima",
+     "condition": "si no tienen excepción o impedimento legítimo",
+     "amount": "6 year"
+    }
+   ],
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "tre",
+   "predicate": "was_in",
+   "source": "rp46",
+   "quote": "trece Gitanos, que havia aprehendido, y puesto presos",
+   "page": "img 14",
+   "value": "Cádiz",
+   "date": "1746-05-31",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lad",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "cad",
+   "value": "enforcer",
+   "page": "img 14",
+   "quote": "Don Bartholomè Ladròn de Guevara"
+  },
+  {
+   "subject": "lad",
+   "predicate": "occupation",
+   "source": "rp46",
+   "value": "gobernador de Cádiz",
+   "term": "nuestro Governador de la Ciudad de Cadiz",
+   "page": "img 14",
+   "date": "1746-05-31",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fvl",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "ciento y treinta familias de Gitanos",
+   "page": "img 14",
+   "stance": "affirms",
+   "date": "1746-06-18",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fvl",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "vln",
+   "value": "affected",
+   "page": "img 14",
+   "quote": "ciento y treinta familias de Gitanos"
+  },
+  {
+   "subject": "fvl",
+   "predicate": "resides_in",
+   "source": "rp46",
+   "quote": "que existìan en aquel Reyno",
+   "page": "img 14",
+   "value": "Reino de Valencia",
+   "date": "1746-06-18",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cay",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "vln",
+   "value": "author",
+   "page": "img 14",
+   "quote": "el Duque de Caylùs, Capitan General"
+  },
+  {
+   "subject": "cay",
+   "predicate": "occupation",
+   "source": "rp46",
+   "value": "capitán general de Valencia",
+   "term": "Capitan General del nuestro Reyno de Valencia",
+   "page": "img 14",
+   "date": "1746-06-18",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vln",
+   "predicate": "other",
+   "source": "rp46",
+   "quote": "à que olvidassen sus malas costumbres",
+   "page": "img 14",
+   "value": "El capitán general quería que trabajaran y olvidaran sus costumbres",
+   "date": "1746-06-18",
+   "speaker": "administration",
+   "speaker_id": "Duque de Caylús, capitán general de Valencia"
+  },
+  {
+   "subject": "jfc",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mdr",
+   "value": "convicted",
+   "page": "img 15",
+   "quote": "Joseph Francisco Camacho",
+   "offences": [
+    {
+     "code": "not_stated",
+     "our_words": "varios excesos"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "jfc",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "Gitanos",
+   "page": "img 4",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "jfc",
+   "predicate": "was_in",
+   "source": "rp46",
+   "quote": "à los presos en la Carcel de esta Corte",
+   "page": "img 17",
+   "value": "Madrid",
+   "date": "1746-06-28",
+   "interpretation_confidence": 90,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "jfc",
+   "predicate": "other",
+   "source": "rp46",
+   "quote": "vecindad en las Ciudades de Avila, y Jaèn",
+   "page": "img 15",
+   "value": "Pidieron vivir en Ávila y en Jaén. El papel no dice quién quería ir a cada una",
+   "date": "..1746-06-28",
+   "date_kind": "unknown",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "mve",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mdr",
+   "value": "convicted",
+   "page": "img 15",
+   "quote": "Maria de la Vega",
+   "offences": [
+    {
+     "code": "not_stated",
+     "our_words": "varios excesos"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "mve",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "Gitanos",
+   "page": "img 4",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "mve",
+   "predicate": "was_in",
+   "source": "rp46",
+   "quote": "à los presos en la Carcel de esta Corte",
+   "page": "img 17",
+   "value": "Madrid",
+   "date": "1746-06-28",
+   "interpretation_confidence": 90,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "mve",
+   "predicate": "other",
+   "source": "rp46",
+   "quote": "vecindad en las Ciudades de Avila, y Jaèn",
+   "page": "img 15",
+   "value": "Pidieron vivir en Ávila y en Jaén. El papel no dice quién quería ir a cada una",
+   "date": "..1746-06-28",
+   "date_kind": "unknown",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "acr",
+   "predicate": "takes_part_in",
+   "source": "rp46",
+   "object": "mdr",
+   "value": "convicted",
+   "page": "img 15",
+   "quote": "Ana de la Cruz",
+   "offences": [
+    {
+     "code": "not_stated",
+     "our_words": "varios excesos"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ],
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "acr",
+   "predicate": "group",
+   "source": "rp46",
+   "value": "COM.GITANO",
+   "term": "Gitanos",
+   "page": "img 4",
+   "stance": "affirms",
+   "date": "1746-06-28",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "acr",
+   "predicate": "was_in",
+   "source": "rp46",
+   "quote": "à los presos en la Carcel de esta Corte",
+   "page": "img 17",
+   "value": "Madrid",
+   "date": "1746-06-28",
+   "interpretation_confidence": 90,
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "acr",
+   "predicate": "other",
+   "source": "rp46",
+   "quote": "vecindad en las Ciudades de Avila, y Jaèn",
+   "page": "img 15",
+   "value": "Pidieron vivir en Ávila y en Jaén. El papel no dice quién quería ir a cada una",
+   "date": "..1746-06-28",
+   "date_kind": "unknown",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "jfc",
+   "predicate": "tied_to",
+   "source": "rp46",
+   "object": "mve",
+   "page": "img 15",
+   "quote": "contra Joseph Francisco Camacho, Maria de la Vega, y Ana de la Cruz",
+   "value": "Procesados en la misma causa",
+   "tie_kind": "complicity",
+   "date": "..1746-06-28",
+   "date_kind": "unknown",
+   "modality": "alleged",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "jfc",
+   "predicate": "tied_to",
+   "source": "rp46",
+   "object": "acr",
+   "page": "img 15",
+   "quote": "contra Joseph Francisco Camacho, Maria de la Vega, y Ana de la Cruz",
+   "value": "Procesados en la misma causa",
+   "tie_kind": "complicity",
+   "date": "..1746-06-28",
+   "date_kind": "unknown",
+   "modality": "alleged",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "mve",
+   "predicate": "tied_to",
+   "source": "rp46",
+   "object": "acr",
+   "page": "img 15",
+   "quote": "contra Joseph Francisco Camacho, Maria de la Vega, y Ana de la Cruz",
+   "value": "Procesados en la misma causa",
+   "tie_kind": "complicity",
+   "date": "..1746-06-28",
+   "date_kind": "unknown",
+   "modality": "alleged",
+   "speaker": "administration",
+   "speaker_id": "Consejo de Castilla"
+  },
+  {
+   "subject": "l06",
+   "predicate": "threatens",
+   "source": "rval",
+   "value": "A las justicias descuidadas, doscientos ducados",
+   "quote": "se las exîgirá la multa de doscientos ducados",
+   "page": "img 9",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "doscientos ducados de multa"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l06",
+   "predicate": "other",
+   "source": "rval",
+   "quote": "diariamente les dén razon de los huéspedes",
+   "page": "img 8",
+   "value": "Los posaderos debían dar cuenta cada día de sus huéspedes",
+   "date": "1806-05-09",
+   "speaker": "administration",
+   "speaker_id": "Sala del Crimen de la Chancillería de Valladolid"
+  },
+  {
+   "subject": "l06",
+   "predicate": "other",
+   "source": "rval",
+   "quote": "no las franqueen á personas desconocidas y de trage sospechoso",
+   "page": "img 8",
+   "value": "No se podía vender pólvora a desconocidos ni a gente de traje sospechoso",
+   "date": "1806-05-09",
+   "speaker": "administration",
+   "speaker_id": "Sala del Crimen de la Chancillería de Valladolid"
+  },
+  {
+   "subject": "l06",
+   "predicate": "other",
+   "source": "rval",
+   "quote": "sin causar indebidas vejaciones á sugetos que no se presenten con señales poco equívocas",
+   "page": "img 9",
+   "value": "Pide no molestar a quien no dé señales claras de sospecha",
+   "date": "1806-05-09",
+   "speaker": "administration",
+   "speaker_id": "Sala del Crimen de la Chancillería de Valladolid"
+  },
+  {
+   "subject": "lmt",
+   "predicate": "takes_part_in",
+   "source": "rval",
+   "object": "lma",
+   "value": "convicted",
+   "page": "img 19",
+   "quote": "se le multa en treinta duc.s",
+   "offences": [
+    {
+     "code": "disobedience",
+     "our_words": "no quiso recibir la orden"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted",
+     "date": "1806-07-28"
+    },
+    {
+     "code": "warned",
+     "date": "1806-07-28"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "ordered",
+     "our_words": "treinta ducados de multa",
+     "amount": "30 ducado"
+    }
+   ],
+   "speaker": "administration",
+   "speaker_id": "Sala del Crimen de la Chancillería de Valladolid"
+  },
+  {
+   "subject": "lmt",
+   "predicate": "occupation",
+   "source": "rval",
+   "value": "alcalde de La Aldehuela",
+   "term": "Alcalde ordinario de la Villa de la Aldeguela de Añober de tormes",
+   "page": "img 16",
+   "date": "1806-07-19",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lma",
+   "predicate": "follows",
+   "source": "rval",
+   "object": "l06",
+   "page": "img 16",
+   "quote": "para que lo Rezibiese, no lo quiso azer",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l07",
+   "predicate": "other",
+   "source": "rmar",
+   "quote": "abolido este castigo por razon y buenas costumbres",
+   "page": "img 4",
+   "value": "Ya en 1803 una resolución daba por abolida la marca, por razón y buenas costumbres",
+   "date": "1803-05-23",
+   "speaker": "administration",
+   "speaker_id": "Audiencia de Cataluña"
+  },
+  {
+   "subject": "l07",
+   "predicate": "other",
+   "source": "rmar",
+   "quote": "condenados à seis reos",
+   "page": "img 3",
+   "value": "La Audiencia de Cataluña había condenado a seis reos a azotes, marca y trabajos públicos. No dice que fueran gitanos",
+   "date": "1807-05-27",
+   "speaker": "administration",
+   "speaker_id": "Audiencia de Cataluña"
+  },
+  {
+   "subject": "l07",
+   "predicate": "other",
+   "source": "rmar",
+   "quote": "Guardese y cumplase la carta orden anterior",
+   "page": "img 7",
+   "value": "La Sala del Crimen de Valladolid la obedeció en noviembre de 1807",
+   "date": "1807-11",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "arr1",
+   "predicate": "takes_part_in",
+   "source": "rara",
+   "object": "arr",
+   "value": "accused",
+   "page": "img 2",
+   "quote": "cometio la fuga del Presidio de aquellos Arsenales",
+   "offences": [
+    {
+     "code": "escape",
+     "our_words": "fuga del presidio"
+    }
+   ],
+   "modality": "charged",
+   "outcomes": [
+    {
+     "code": "escaped",
+     "date": "1815-06-26"
+    }
+   ],
+   "speaker": "complainant",
+   "speaker_id": "Manuel de Olabarría"
+  },
+  {
+   "subject": "mro",
+   "predicate": "takes_part_in",
+   "source": "rara",
+   "object": "arr",
+   "value": "petitioner",
+   "page": "img 4",
+   "quote": "Maria Romero que dice ser su muger"
+  },
+  {
+   "subject": "ola",
+   "predicate": "takes_part_in",
+   "source": "rara",
+   "object": "arr",
+   "value": "complainant",
+   "page": "img 3",
+   "quote": "Man.l de Olabarria"
+  },
+  {
+   "subject": "man",
+   "predicate": "father_of",
+   "source": "rara",
+   "object": "arr1",
+   "page": "img 3",
+   "quote": "Fran.co Arrontes hijo de Man.l",
+   "date": "1815-07-15",
+   "speaker": "complainant",
+   "speaker_id": "Manuel de Olabarría"
+  },
+  {
+   "subject": "arr1",
+   "predicate": "spouse_of",
+   "source": "rara",
+   "object": "mro",
+   "page": "img 4",
+   "quote": "Maria Romero que dice ser su muger",
+   "date": "1816-02-29",
+   "speaker": "family",
+   "modality": "alleged"
+  },
+  {
+   "subject": "mro",
+   "predicate": "tied_to",
+   "source": "rara",
+   "object": "arr1",
+   "page": "img 4",
+   "quote": "habia llegado á los R.s Pies con igual solicitud",
+   "value": "Pidió al rey el indulto para él",
+   "tie_kind": "defence",
+   "date": "..1815-10-11",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ola",
+   "predicate": "tied_to",
+   "source": "rara",
+   "object": "arr1",
+   "page": "img 2",
+   "quote": "combenia a la seguridad de mi vida",
+   "value": "Temía que lo matara",
+   "tie_kind": "enmity",
+   "date": "1815-07-15",
+   "speaker": "complainant",
+   "speaker_id": "Manuel de Olabarría"
+  },
+  {
+   "subject": "arr1",
+   "predicate": "called",
+   "source": "rara",
+   "value": "El Gitano",
+   "term": "conocido por el Gitano",
+   "page": "img 4",
+   "date": "1816-02-29",
+   "speaker": "administration"
+  },
+  {
+   "subject": "arr1",
+   "predicate": "native_of",
+   "source": "rara",
+   "quote": "nral de esta Villa",
+   "page": "img 2",
+   "value": "Roa (Burgos)",
+   "date": "1815-07-15",
+   "speaker": "complainant",
+   "speaker_id": "Manuel de Olabarría"
+  },
+  {
+   "subject": "arr1",
+   "predicate": "age",
+   "source": "rara",
+   "quote": "edad 32 años",
+   "page": "img 3",
+   "value": "32",
+   "date": "1815-07-15",
+   "speaker": "complainant",
+   "speaker_id": "Manuel de Olabarría"
+  },
+  {
+   "subject": "arr1",
+   "predicate": "appearance",
+   "source": "rara",
+   "quote": "cabello negro; barba poco poblada; color cetrino; el dedo corazon de la mano izquierda corbado",
+   "page": "img 3",
+   "value": "Unas dos varas de alto, pelo negro, poca barba, color cetrino y un dedo torcido en la mano izquierda",
+   "date": "1815-07-15",
+   "speaker": "complainant",
+   "speaker_id": "Manuel de Olabarría"
+  },
+  {
+   "subject": "arr1",
+   "predicate": "was_in",
+   "source": "rara",
+   "quote": "estaba sufriendo la condena de seis años",
+   "page": "img 2",
+   "value": "Ferrol (A Coruña)",
+   "date": "..1815-06-26",
+   "date_kind": "unknown",
+   "speaker": "complainant",
+   "speaker_id": "Manuel de Olabarría"
+  },
+  {
+   "subject": "arr1",
+   "predicate": "sentence",
+   "source": "rara",
+   "quote": "condena de seis años q.e le Impuso dho Consejo",
+   "page": "img 2",
+   "value": "Seis años de presidio en el arsenal de Ferrol",
+   "date": "..1815-06-26",
+   "date_kind": "unknown",
+   "penalties": [
+    {
+     "kind": "forced_labour",
+     "state": "carried_out",
+     "our_words": "seis años en el presidio del arsenal",
+     "amount": "6 year"
+    }
+   ],
+   "speaker": "complainant",
+   "speaker_id": "Manuel de Olabarría"
+  },
+  {
+   "subject": "arr1",
+   "predicate": "was_in",
+   "source": "rara",
+   "quote": "se corrio la noticia paso por esta villa",
+   "page": "img 2",
+   "value": "Roa (Burgos)",
+   "date": "1815-07-06",
+   "modality": "alleged",
+   "speaker": "complainant",
+   "speaker_id": "Manuel de Olabarría"
+  },
+  {
+   "subject": "arr1",
+   "predicate": "was_in",
+   "source": "rara",
+   "quote": "contrado a dho Arrontes en la Ciudad de Segovia",
+   "page": "img 3",
+   "value": "Segovia",
+   "date": "1815-07",
+   "modality": "alleged",
+   "speaker": "complainant",
+   "speaker_id": "Manuel de Olabarría"
+  },
+  {
+   "subject": "arr1",
+   "predicate": "testimony",
+   "source": "rara",
+   "quote": "iba con un Pasaporte falso a presentarse a nro Catholico Soberano",
+   "page": "img 3",
+   "value": "En Segovia dijo que iba con un pasaporte falso a pedir perdón al rey",
+   "date": "1815-07",
+   "modality": "alleged",
+   "speaker": "complainant",
+   "speaker_id": "Manuel de Olabarría"
+  },
+  {
+   "subject": "arr1",
+   "predicate": "was_in",
+   "source": "rara",
+   "quote": "se presentó efectivamente á S.M. solicitando indulto",
+   "page": "img 4",
+   "value": "Madrid",
+   "date": "1815-10-11",
+   "interpretation_confidence": 85,
+   "speaker": "administration"
+  },
+  {
+   "subject": "arr1",
+   "predicate": "other",
+   "source": "rara",
+   "quote": "se le dixo acuda por donde corresponde",
+   "page": "img 4",
+   "value": "Pidió el indulto al rey y le contestaron que acudiera adonde correspondía",
+   "date": "1815-10-11",
+   "speaker": "administration"
+  },
+  {
+   "subject": "arr",
+   "predicate": "other",
+   "source": "rara",
+   "quote": "han robado al Arzobispo de Burgos en estas Inmediaciones",
+   "page": "img 2",
+   "value": "Olabarría sospechaba que Arrontes había robado cerca de Roa al arzobispo de Burgos y a otros viajeros",
+   "date": "1815-07-15",
+   "modality": "alleged",
+   "speaker": "complainant",
+   "speaker_id": "Manuel de Olabarría"
+  },
+  {
+   "subject": "arr",
+   "predicate": "occurred_on",
+   "source": "rarb",
+   "quote": "se fugó en 28 de Junio ultimo",
+   "page": "img 7",
+   "value": "La nota de la Sala pone la fuga el 28 de junio, que es la fecha del parte",
+   "date": "1815-06-28",
+   "speaker": "administration",
+   "speaker_id": "Sala de Alcaldes de Casa y Corte"
+  },
+  {
+   "subject": "arr",
+   "predicate": "occurred_on",
+   "source": "rarc",
+   "quote": "el dia 26 de Junio ultimo à cosa de las dos de la tarde",
+   "page": "img 2",
+   "value": "La fuga fue el 26 de junio, hacia las dos de la tarde",
+   "date": "1815-06-26",
+   "speaker": "administration",
+   "speaker_id": "Duque del Infantado"
+  },
+  {
+   "subject": "ola",
+   "predicate": "resides_in",
+   "source": "rara",
+   "quote": "residente en Roa de Duero",
+   "page": "img 4",
+   "value": "Roa (Burgos)",
+   "date": "1816-02-29",
+   "speaker": "administration"
+  },
+  {
+   "subject": "nog",
+   "predicate": "takes_part_in",
+   "source": "roli",
+   "object": "oli",
+   "value": "accused",
+   "page": "img 5",
+   "quote": "Juan Nogales, conocido por el Fino",
+   "offences": [
+    {
+     "code": "homicide",
+     "our_words": "muerte del alcaide"
+    },
+    {
+     "code": "escape",
+     "our_words": "fuga de la cárcel"
+    }
+   ],
+   "modality": "charged",
+   "outcomes": [
+    {
+     "code": "judged_absent"
+    }
+   ],
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "nog",
+   "predicate": "appearance",
+   "source": "roli",
+   "quote": "flaco, descolorido, un ojo como vizco, boca grande, chaqueta color de castaña",
+   "page": "img 7",
+   "value": "Flaco, pálido, algo bizco y de boca grande. Llevaba chaqueta castaña y pantalón corto negro",
+   "date": "1827-08-05",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "nog",
+   "predicate": "age",
+   "source": "roli",
+   "quote": "edad 46 años",
+   "page": "img 7",
+   "value": "46",
+   "date": "1827-08-05",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "nog",
+   "predicate": "was_in",
+   "source": "roli",
+   "quote": "Juan Nogales, conocido por el Fino",
+   "page": "img 5",
+   "value": "Olivenza (Badajoz)",
+   "date": "1826-11-07",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "boc",
+   "predicate": "takes_part_in",
+   "source": "roli",
+   "object": "oli",
+   "value": "accused",
+   "page": "img 5",
+   "quote": "Antonio Ramon Bocatorta",
+   "offences": [
+    {
+     "code": "homicide",
+     "our_words": "muerte del alcaide"
+    },
+    {
+     "code": "escape",
+     "our_words": "fuga de la cárcel"
+    }
+   ],
+   "modality": "charged",
+   "outcomes": [
+    {
+     "code": "judged_absent"
+    }
+   ],
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "boc",
+   "predicate": "appearance",
+   "source": "roli",
+   "quote": "la boca torcida, de 25 años, quemado el pescuezo",
+   "page": "img 7",
+   "value": "Tenía la boca torcida y el cuello quemado. Vestía de azul",
+   "date": "1827-08-05",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "boc",
+   "predicate": "age",
+   "source": "roli",
+   "quote": "de 25 años",
+   "page": "img 7",
+   "value": "25",
+   "date": "1827-08-05",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "boc",
+   "predicate": "was_in",
+   "source": "roli",
+   "quote": "Antonio Ramon Bocatorta",
+   "page": "img 5",
+   "value": "Olivenza (Badajoz)",
+   "date": "1826-11-07",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "amo",
+   "predicate": "takes_part_in",
+   "source": "roli",
+   "object": "oli",
+   "value": "accused",
+   "page": "img 5",
+   "quote": "Antonio Joaquin Moreno",
+   "offences": [
+    {
+     "code": "homicide",
+     "our_words": "muerte del alcaide"
+    },
+    {
+     "code": "escape",
+     "our_words": "fuga de la cárcel"
+    }
+   ],
+   "modality": "charged",
+   "outcomes": [
+    {
+     "code": "judged_absent"
+    }
+   ],
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "amo",
+   "predicate": "appearance",
+   "source": "roli",
+   "quote": "dos lunares en el carrillo izquierdo",
+   "page": "img 7",
+   "value": "Más de dos varas de alto, moreno, de barba espesa y patillas negras, con dos lunares en la mejilla izquierda. Vestía de azul",
+   "date": "1827-08-05",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "amo",
+   "predicate": "age",
+   "source": "roli",
+   "quote": "edad 34 años",
+   "page": "img 7",
+   "value": "34",
+   "date": "1827-08-05",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "amo",
+   "predicate": "was_in",
+   "source": "roli",
+   "quote": "Antonio Joaquin Moreno",
+   "page": "img 5",
+   "value": "Olivenza (Badajoz)",
+   "date": "1826-11-07",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "ajo",
+   "predicate": "takes_part_in",
+   "source": "roli",
+   "object": "oli",
+   "value": "accused",
+   "page": "img 5",
+   "quote": "Antonio José, y José María Gitano",
+   "offences": [
+    {
+     "code": "homicide",
+     "our_words": "muerte del alcaide"
+    },
+    {
+     "code": "escape",
+     "our_words": "fuga de la cárcel"
+    }
+   ],
+   "modality": "charged",
+   "outcomes": [
+    {
+     "code": "judged_absent"
+    }
+   ],
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "ajo",
+   "predicate": "appearance",
+   "source": "roli",
+   "quote": "mas de dos varas, delgado, alto, ojos pardos, cerrado de barba, nariz grande",
+   "page": "img 7",
+   "value": "Alto y delgado, de barba cerrada y nariz grande, con un lunar en la mejilla izquierda. Vestía de azul",
+   "date": "1827-08-05",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "ajo",
+   "predicate": "age",
+   "source": "roli",
+   "quote": "edad 26 años",
+   "page": "img 7",
+   "value": "26",
+   "date": "1827-08-05",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "ajo",
+   "predicate": "was_in",
+   "source": "roli",
+   "quote": "Antonio José, y José María Gitano",
+   "page": "img 5",
+   "value": "Olivenza (Badajoz)",
+   "date": "1826-11-07",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "jgi",
+   "predicate": "takes_part_in",
+   "source": "roli",
+   "object": "oli",
+   "value": "accused",
+   "page": "img 5",
+   "quote": "José María Gitano",
+   "offences": [
+    {
+     "code": "homicide",
+     "our_words": "muerte del alcaide"
+    },
+    {
+     "code": "escape",
+     "our_words": "fuga de la cárcel"
+    }
+   ],
+   "modality": "charged",
+   "outcomes": [
+    {
+     "code": "judged_absent"
+    }
+   ],
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "jgi",
+   "predicate": "appearance",
+   "source": "roli",
+   "quote": "color moreno, manco de la mano derecha, cicatrices en la misma, y bastante alto",
+   "page": "img 7",
+   "value": "Moreno y bastante alto, manco de la mano derecha, con cicatrices en ella",
+   "date": "1827-08-05",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "jgi",
+   "predicate": "age",
+   "source": "roli",
+   "quote": "edad 36 años",
+   "page": "img 7",
+   "value": "36",
+   "date": "1827-08-05",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "jgi",
+   "predicate": "was_in",
+   "source": "roli",
+   "quote": "José María Gitano",
+   "page": "img 5",
+   "value": "Olivenza (Badajoz)",
+   "date": "1826-11-07",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "nog",
+   "predicate": "called",
+   "source": "roli",
+   "value": "El Fino",
+   "term": "conocido por el Fino",
+   "page": "img 5",
+   "date": "1827",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "amo",
+   "predicate": "called",
+   "source": "roli",
+   "value": "Cribado",
+   "term": "aliàs Cribado",
+   "page": "img 7",
+   "date": "1827",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "jgi",
+   "predicate": "called",
+   "source": "roli",
+   "value": "Gitano, como apellido",
+   "term": "José María Gitano",
+   "page": "img 5",
+   "date": "1827",
+   "interpretation_confidence": 70,
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "ajo",
+   "predicate": "native_of",
+   "source": "roli",
+   "quote": "natural de Ebora, en Portugal",
+   "page": "img 7",
+   "value": "Évora (Portugal)",
+   "date": "1827-08-05",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "amo",
+   "predicate": "native_of",
+   "source": "roli",
+   "quote": "natural de la Aldea de S. Ramon, en Portugal",
+   "page": "img 7",
+   "value": "Portugal",
+   "date": "1827-08-05",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "ajo",
+   "predicate": "health",
+   "source": "roli",
+   "quote": "enfermo de cuartanas",
+   "page": "img 7",
+   "value": "Tenía fiebres cuartanas",
+   "date": "1827-08-05",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "vpe",
+   "predicate": "takes_part_in",
+   "source": "roli",
+   "object": "oli",
+   "value": "victim",
+   "page": "img 5",
+   "quote": "asesinar al Alcaide Vicente Perez",
+   "harms": [
+    {
+     "code": "killing",
+     "our_words": "lo mataron en la fuga"
+    }
+   ],
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "vpe",
+   "predicate": "occupation",
+   "source": "roli",
+   "value": "alcaide de la cárcel de Olivenza",
+   "term": "Alcaide",
+   "page": "img 5",
+   "date": "1826-11-07",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "vpe",
+   "predicate": "death",
+   "source": "roli",
+   "quote": "asesinar al Alcaide Vicente Perez",
+   "page": "img 5",
+   "value": "Lo mataron los presos que huyeron, según la justicia de Olivenza",
+   "date": "1826-11-07",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "nog",
+   "predicate": "tied_to",
+   "source": "roli",
+   "object": "boc",
+   "page": "img 5",
+   "quote": "Juan Nogales, conocido por el Fino, Antonio Ramon Bocatorta, Antonio Joaquin Moreno, Antonio José, y José María Gitano",
+   "value": "Huyeron juntos de la cárcel, según la justicia",
+   "tie_kind": "complicity",
+   "date": "1826-11-07",
+   "modality": "alleged",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "nog",
+   "predicate": "tied_to",
+   "source": "roli",
+   "object": "amo",
+   "page": "img 5",
+   "quote": "Juan Nogales, conocido por el Fino, Antonio Ramon Bocatorta, Antonio Joaquin Moreno, Antonio José, y José María Gitano",
+   "value": "Huyeron juntos de la cárcel, según la justicia",
+   "tie_kind": "complicity",
+   "date": "1826-11-07",
+   "modality": "alleged",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "nog",
+   "predicate": "tied_to",
+   "source": "roli",
+   "object": "ajo",
+   "page": "img 5",
+   "quote": "Juan Nogales, conocido por el Fino, Antonio Ramon Bocatorta, Antonio Joaquin Moreno, Antonio José, y José María Gitano",
+   "value": "Huyeron juntos de la cárcel, según la justicia",
+   "tie_kind": "complicity",
+   "date": "1826-11-07",
+   "modality": "alleged",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "nog",
+   "predicate": "tied_to",
+   "source": "roli",
+   "object": "jgi",
+   "page": "img 5",
+   "quote": "Juan Nogales, conocido por el Fino, Antonio Ramon Bocatorta, Antonio Joaquin Moreno, Antonio José, y José María Gitano",
+   "value": "Huyeron juntos de la cárcel, según la justicia",
+   "tie_kind": "complicity",
+   "date": "1826-11-07",
+   "modality": "alleged",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "boc",
+   "predicate": "tied_to",
+   "source": "roli",
+   "object": "amo",
+   "page": "img 5",
+   "quote": "Juan Nogales, conocido por el Fino, Antonio Ramon Bocatorta, Antonio Joaquin Moreno, Antonio José, y José María Gitano",
+   "value": "Huyeron juntos de la cárcel, según la justicia",
+   "tie_kind": "complicity",
+   "date": "1826-11-07",
+   "modality": "alleged",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "boc",
+   "predicate": "tied_to",
+   "source": "roli",
+   "object": "ajo",
+   "page": "img 5",
+   "quote": "Juan Nogales, conocido por el Fino, Antonio Ramon Bocatorta, Antonio Joaquin Moreno, Antonio José, y José María Gitano",
+   "value": "Huyeron juntos de la cárcel, según la justicia",
+   "tie_kind": "complicity",
+   "date": "1826-11-07",
+   "modality": "alleged",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "boc",
+   "predicate": "tied_to",
+   "source": "roli",
+   "object": "jgi",
+   "page": "img 5",
+   "quote": "Juan Nogales, conocido por el Fino, Antonio Ramon Bocatorta, Antonio Joaquin Moreno, Antonio José, y José María Gitano",
+   "value": "Huyeron juntos de la cárcel, según la justicia",
+   "tie_kind": "complicity",
+   "date": "1826-11-07",
+   "modality": "alleged",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "amo",
+   "predicate": "tied_to",
+   "source": "roli",
+   "object": "ajo",
+   "page": "img 5",
+   "quote": "Juan Nogales, conocido por el Fino, Antonio Ramon Bocatorta, Antonio Joaquin Moreno, Antonio José, y José María Gitano",
+   "value": "Huyeron juntos de la cárcel, según la justicia",
+   "tie_kind": "complicity",
+   "date": "1826-11-07",
+   "modality": "alleged",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "amo",
+   "predicate": "tied_to",
+   "source": "roli",
+   "object": "jgi",
+   "page": "img 5",
+   "quote": "Juan Nogales, conocido por el Fino, Antonio Ramon Bocatorta, Antonio Joaquin Moreno, Antonio José, y José María Gitano",
+   "value": "Huyeron juntos de la cárcel, según la justicia",
+   "tie_kind": "complicity",
+   "date": "1826-11-07",
+   "modality": "alleged",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "ajo",
+   "predicate": "tied_to",
+   "source": "roli",
+   "object": "jgi",
+   "page": "img 5",
+   "quote": "Juan Nogales, conocido por el Fino, Antonio Ramon Bocatorta, Antonio Joaquin Moreno, Antonio José, y José María Gitano",
+   "value": "Huyeron juntos de la cárcel, según la justicia",
+   "tie_kind": "complicity",
+   "date": "1826-11-07",
+   "modality": "alleged",
+   "speaker": "administration",
+   "speaker_id": "Antonio Lobo Infante, regidor decano de Olivenza"
+  },
+  {
+   "subject": "lob",
+   "predicate": "takes_part_in",
+   "source": "roli",
+   "object": "oli",
+   "value": "judge",
+   "page": "img 5",
+   "quote": "Don Antonio Lobo Infante, Regidor decano"
+  },
+  {
+   "subject": "gue",
+   "predicate": "resides_in",
+   "source": "rsal",
+   "quote": "gobernador y jus.a mayor desta dha villa",
+   "page": "img 7",
+   "value": "Caracena (Soria)",
+   "date": "1638-08-08",
+   "interpretation_confidence": 85,
+   "speaker": "administration"
+  }
+ ],
+ "primary_sources": [
+  {
+   "event": "j46",
+   "source": "rp46",
+   "reference": "Memorial de las familias de los Monges a la ciudad de Jerez, 16 de diciembre de 1745, con los despachos que los declaraban españoles",
+   "page": "img 11",
+   "stated_by": "administration"
+  },
+  {
+   "event": "j46",
+   "source": "rp46",
+   "reference": "Representaciones de Jerez, Villafranca, Vélez y Motril al Consejo, con sus informaciones y testimonios",
+   "page": "img 12-14",
+   "stated_by": "administration"
+  },
+  {
+   "event": "mdr",
+   "source": "rp46",
+   "reference": "Causa de los alcaldes de Casa y Corte contra José Francisco Camacho, María de la Vega y Ana de la Cruz",
+   "page": "img 15",
+   "stated_by": "administration"
+  },
+  {
+   "event": "arr",
+   "source": "rara",
+   "reference": "Memoriales de Francisco Arrontes y de María Romero, que la real orden dice que envía",
+   "page": "img 4",
+   "stated_by": "administration"
+  },
+  {
+   "event": "oli",
+   "source": "roli",
+   "reference": "Causa criminal del juzgado de Olivenza sobre la fuga de 1826",
+   "page": "img 5",
+   "stated_by": "administration"
+  }
+ ],
+ "readings": [
+  {
+   "source": "rsal",
+   "images_read": "Las 13 imágenes",
+   "images_not_read": "Las notas de registro junto al sello, en la imagen 6, y parte de la mitad alta de la 13",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rp92",
+   "images_read": "Todas las imágenes, enteras",
+   "images_not_read": "La carta impresa de la imagen 8, vista en pequeño",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rc96",
+   "images_read": "Todas las imágenes, enteras",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rv04",
+   "images_read": "Todas las imágenes, enteras",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rp31",
+   "images_read": "Todas las imágenes, enteras",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rc45",
+   "images_read": "Todas las imágenes, enteras",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rp46",
+   "images_read": "Todas las imágenes, enteras",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rval",
+   "images_read": "Imágenes 1, 7 a 9, 15 a 17, 19 y 20, enteras",
+   "images_not_read": "Imágenes 3 a 6, el original a mano, comparado solo al principio con el impreso. Imágenes 11 a 13, otro ejemplar",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rmar",
+   "images_read": "Todas las imágenes, enteras",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rara",
+   "images_read": "Todas las imágenes, enteras",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rarb",
+   "images_read": "Todas las imágenes, enteras",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "rarc",
+   "images_read": "Todas las imágenes, enteras",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "roli",
+   "images_read": "Imágenes 5 a 7, enteras. Vistas en pequeño de la 1 a la 8",
+   "images_not_read": "Imágenes 9 a 1206",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Expediente del Consejo de Castilla sobre el reparto de familias gitanas, con el plan de las ciento treinta familias de Valencia y las listas de cada pueblo, con nombres. Buscarlo en el AHN, Consejos",
+   "seen_in": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 25,40, img. 14 a 16",
+   "date": "1746",
+   "place": "España",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "Pragmática de 14 de mayo de 1717, que señala los pueblos donde podían vivir los gitanos",
+   "seen_in": "PARES, 7340169, ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 22,20",
+   "date": "1717-05-14",
+   "place": "España",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "Provisión de 8 de octubre de 1738, que repite la pragmática de 1717 con añadidos",
+   "seen_in": "PARES, 7340281, ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 24,32",
+   "date": "1738-10-08",
+   "place": "España",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "Actas del cabildo de Jerez de la Frontera de diciembre de 1745, con el memorial de los Monges",
+   "seen_in": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 25,40, img. 11",
+   "date": "1745-12-16",
+   "place": "Jerez de la Frontera (Cádiz)",
+   "groups": [
+    "COM.GITANO"
+   ]
+  }
+ ]
+}
