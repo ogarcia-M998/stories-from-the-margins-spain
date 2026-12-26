@@ -1,0 +1,2298 @@
+{
+ "schema": 3,
+ "batch": "esclavizadas-cadiz-1801-1830-29",
+ "study": "enslaved",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "esclavizadas-cadiz-1801-1830-29/report.md"
+ ],
+ "sources": {
+  "ter": {
+   "shelfmark": "AGI, Arribadas, 519, N.137",
+   "type": "case_file",
+   "date": "1801-09-23..1801-12-14",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3342477",
+   "method": "image"
+  },
+  "gui": {
+   "shelfmark": "AGI, Ultramar, 326, N.74",
+   "type": "case_file",
+   "date": "1803-04-20..1803-05-23",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3541236",
+   "method": "image"
+  },
+  "mar": {
+   "shelfmark": "AGI, Arribadas, 440, N.91",
+   "type": "case_file",
+   "date": "1808-08-15..1808-08-18",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4104023",
+   "method": "image"
+  },
+  "dol": {
+   "shelfmark": "AGI, Arribadas, 440, N.360",
+   "type": "case_file",
+   "date": "1809-03-14..1809-03-28",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4150989",
+   "method": "image"
+  },
+  "gar": {
+   "shelfmark": "AHN, Estado, 3082, Exp.10",
+   "type": "case_file",
+   "date": "1809-09-01..1809-10-13",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5062583",
+   "method": "image"
+  },
+  "mat": {
+   "shelfmark": "AGI, Arribadas, 441, N.51",
+   "type": "case_file",
+   "date": "1810-04-28..1810-05-07",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4104244",
+   "method": "image"
+  },
+  "lin": {
+   "shelfmark": "AGI, Ultramar, 328, N.76",
+   "type": "case_file",
+   "date": "1814-02-18..1814-02-25",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3595374",
+   "method": "image"
+  },
+  "men": {
+   "shelfmark": "AGI, Ultramar, 339, N.108",
+   "type": "case_file",
+   "date": "1820-09-15..1820-10-06",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3900970",
+   "method": "image"
+  },
+  "rui": {
+   "shelfmark": "AGI, Ultramar, 340, N.52",
+   "type": "case_file",
+   "date": "1822-02-06..1822-02-15",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3907071",
+   "method": "image"
+  },
+  "jos": {
+   "shelfmark": "AGI, Ultramar, 351, N.16",
+   "type": "case_file",
+   "date": "1828-09-10..1828-11-10",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4232229",
+   "method": "image"
+  },
+  "nin": {
+   "shelfmark": "AGI, Ultramar, 497, N.33",
+   "type": "case_file",
+   "date": "1830-10-16..1830-10-23",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4280593",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "ter": {
+   "name": "Teresa",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Esclava de Luisa Zarza en Cádiz en 1801. Tenía 23 años, era soltera y había nacido en La Habana."
+  },
+  "zar": {
+   "name": "Luisa Zarza",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Ama de Teresa. En 1801 se la llevó de Cádiz a La Habana, donde estaba su marido.",
+   "spellings": [
+    "Josepha Zarza"
+   ]
+  },
+  "mrt": {
+   "name": "Juan José Martelo",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Comerciante de La Habana en 1801. Marido de Luisa Zarza."
+  },
+  "con": {
+   "name": "María de la Concepción",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Esclava del brigadier Juan Guillelmi, que la trajo de América en 1796. Vivía en Sevilla en 1803, con unos 28 años, y su amo quiso mandarla a La Habana."
+  },
+  "gui": {
+   "name": "Juan Guillelmi",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Brigadier que vivía en Sevilla en 1803. Trajo de América a una esclava y siete años después la mandó a La Habana."
+  },
+  "fel": {
+   "name": "Félix",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Esclavo de Gaspar Marco. En agosto de 1808 se escapó en Cádiz, cuando iban a embarcarlo a Puerto Rico."
+  },
+  "ana": {
+   "name": "Ana Marco",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Esclava de Gaspar Marco. En agosto de 1808 iban a llevarla de Cádiz a Puerto Rico.",
+   "spellings": [
+    "Ana"
+   ]
+  },
+  "gas": {
+   "name": "Gaspar Marco",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Nacido en Puerto Rico. En agosto de 1808 volvía allí desde Cádiz sin dinero, con una esclava. Su esclavo Félix acababa de huir."
+  },
+  "dol": {
+   "name": "Dolores",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Esclava de María Concepción López. Nació en la Guayana y tenía 40 años en 1809, cuando la embarcaron en Cádiz con su hijo Leandro."
+  },
+  "lea": {
+   "name": "Leandro",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hijo de Dolores, esclava. Nació en Cádiz y tenía 3 años en 1809, cuando los embarcaron a la Guayana."
+  },
+  "lop": {
+   "name": "María Concepción López",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Nacida en Puerto Rico. Ama de Dolores. En 1809 volvió de Cádiz a la Guayana con siete hijos y dos nietos."
+  },
+  "ver": {
+   "name": "Juan Luis de Vergara",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Comerciante de la Guayana en 1809. Marido de María Concepción López."
+  },
+  "ant": {
+   "name": "Antonio José Garcín",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Esclavo de Luis Garcín en Sanlúcar de Barrameda. En 1809 pidió la libertad ante el juez y ante el rey, y firmó la carta.",
+   "life_story_es": "Luis Garcín el menor lo trajo de América en uno de sus viajes. En 1809 llevaba más de veinte años de esclavo y decía que nunca le habían comprado ropa. Cuando prendieron a su amo, lo llevaron con él a Sevilla. Se negó a servir a Clara, hermana del amo, y lo echaron de la casa. El 14 de julio pidió al juez de Sanlúcar que le dejaran comprar su libertad por 4.000 reales, que le daba otra persona. El 1 de septiembre escribió al rey desde Cádiz. El asesor de Sanlúcar pensaba que no podría probar nada contra el amo. Los papeles acaban el 13 de octubre sin decir si quedó libre.",
+   "spellings": [
+    "Antonio Josef Garcin",
+    "Antonio Josef Garsin",
+    "Antonio Gasin",
+    "Antonio Jph Gasin"
+   ]
+  },
+  "lme": {
+   "name": "Luis Garcín, el menor",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Comerciante matriculado en Cádiz y amo de Antonio José Garcín. En 1809 estaba preso en Sevilla.",
+   "spellings": [
+    "Luis Gasin el Menor"
+   ]
+  },
+  "lma": {
+   "name": "Luis Garcín, el mayor",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Padre de Luis Garcín el menor. En 1809 dijo que el esclavo Antonio era de su hijo.",
+   "spellings": [
+    "Luis Gasin el mayor"
+   ]
+  },
+  "cla": {
+   "name": "Clara",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Hermana del amo de Antonio José Garcín. En 1809 él se negó a servirla en Sevilla."
+  },
+  "mun": {
+   "name": "Cristóbal Muñoz",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Apoderado de Luis Garcín el mayor en Sanlúcar. En 1809 echó de la casa al esclavo Antonio."
+  },
+  "jon": {
+   "name": "Félix Jones",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Gobernador de Cádiz en 1809. Mandó a Sanlúcar la carta de Antonio José Garcín."
+  },
+  "sal": {
+   "name": "Secundino Salamanca",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Gobernador de Sanlúcar de Barrameda en 1809. Pidió un informe sobre Antonio José Garcín."
+  },
+  "mat": {
+   "name": "Matilde Pallarés",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Esclava del capitán José María Callejas y de Rosa Pallarés. En mayo de 1810 se escapó en Cádiz, cuando iban a embarcarla a La Habana."
+  },
+  "cal": {
+   "name": "José María Callejas",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Capitán de artillería que volvía a La Habana en 1810. Mandó buscar en Cádiz a su esclava Matilde."
+  },
+  "ros": {
+   "name": "Rosa Pallarés",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Mujer de José María Callejas. La esclava Matilde llevaba su apellido."
+  },
+  "rsi": {
+   "name": "José Manuel Rosie",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Apoderado de José María Callejas en Cádiz en 1810. Debía embarcar a Matilde si aparecía."
+  },
+  "lin": {
+   "name": "María Lina",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Llegó a Cádiz como esclava de Clara de Bustamante. En 1814 ya era libre e iba a volver a La Habana, donde estaba su marido."
+  },
+  "cbu": {
+   "name": "Clara de Bustamante",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Trajo a Cádiz a María Lina como esclava y le dio la libertad antes de febrero de 1814."
+  },
+  "fbu": {
+   "name": "Francisco de Bustamante y Guerra",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Comerciante de Cádiz. En 1814 pidió el pasaporte para que María Lina volviera a La Habana."
+  },
+  "men": {
+   "name": "Juana Mení",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Esclava de Juan García y Palencia en Cádiz. En 1820 él la mandó a La Habana."
+  },
+  "pal": {
+   "name": "Juan García y Palencia",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Comerciante de Cádiz. En 1820 mandó a La Habana a su esclava Juana Mení."
+  },
+  "rui": {
+   "name": "María Teresa Ruiz",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Viuda, nacida en La Habana. Llegó a Cádiz como esclava y nodriza hacia 1821. Consiguió la libertad y en 1822 pidió volver a su tierra.",
+   "life_story_es": "María Teresa Ruiz nació en La Habana y era viuda. Hacia 1821 llegó a Cádiz para criar a un hijo de José Malagamba, que era su amo. Cuando el niño dejó de mamar, le dieron la carta de libertad. El 6 de febrero de 1822 pidió permiso para volver a su tierra en un barco español o extranjero. El día 8 le dijeron que sí. No sabemos si llegó."
+  },
+  "mal": {
+   "name": "José Malagamba",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Amo de María Teresa Ruiz, que crió a un hijo suyo en Cádiz. Le dio la libertad antes de febrero de 1822."
+  },
+  "jos": {
+   "name": "Josefa Catalina",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Esclava de Isidro Conceyro en Cádiz. Era africana, soltera y de unos 20 años en 1828, cuando el rey permitió mandarla a La Habana."
+  },
+  "coy": {
+   "name": "Isidro Conceyro",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Comerciante y regidor de Cádiz. En 1828 mandó a La Habana a su esclava Josefa Catalina."
+  },
+  "nin": {
+   "descriptor": "[niña esclava de diez años de Rafaela Prieto, La Coruña, 1830]",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Niña esclava de diez años que Rafaela Prieto tenía en La Coruña en 1830. Iba a llevársela a Puerto Rico. El papel no da su nombre."
+  },
+  "raf": {
+   "name": "Rafaela Prieto",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Viuda nacida en Puerto Rico. En 1830 pidió volver allí desde La Coruña con su hijo y una niña esclava.",
+   "spellings": [
+    "Rafaela Prieto de Aguirre"
+   ]
+  },
+  "agu": {
+   "name": "Juan Ramón Aguirre",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Marido de Rafaela Prieto. Murió en La Coruña el 21 de septiembre de 1830."
+  }
+ },
+ "collectives": {},
+ "events": {
+  "e01": {
+   "title_es": "Dan licencia para llevarse a La Habana a Teresa, esclava de 23 años nacida allí",
+   "type": "GRACE",
+   "date": "1801-09-23..1801-12-14",
+   "place": "Cádiz",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "ter",
+   "page": "imágenes 1-2 (f. 384)",
+   "description_es": "Luisa Zarza va a reunirse con su marido, comerciante en La Habana. Lleva a su hija Catalina y a Teresa. El rey les da licencia en septiembre y el juez de Cádiz en octubre. No suben al primer barco y en diciembre les cambian la licencia para otro. Teresa vuelve a la ciudad donde nació, pero nadie escribe que ella lo pidiera.",
+   "date_kind": "duration",
+   "places_affected": [
+    {
+     "place": "Cádiz"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "e03": {
+   "title_es": "Mandan a La Habana a María de la Concepción porque el clima de España le hace daño",
+   "type": "GRACE",
+   "date": "1803-04-20..1803-05-23",
+   "place": "Sevilla",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "gui",
+   "page": "imágenes 1-14 (ff. 758-764)",
+   "description_es": "El brigadier Juan Guillelmi la trajo de América en 1796 para servir a su mujer y a sus hijos. Siete años después pide devolverla porque el clima no le sienta bien. El ministro pregunta su nombre, su edad y si está casada. Guillelmi contesta que nadie sabe su edad exacta, porque es “bozal”, es decir, traída de África. Le dan el pasaporte. No se cuenta si seguirá siendo esclava ni con quién vivirá.",
+   "date_kind": "duration",
+   "places_affected": [
+    {
+     "place": "Sevilla"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "e08": {
+   "title_es": "Félix, esclavo de Gaspar Marco, se escapa en Cádiz antes de que lo embarquen a Puerto Rico",
+   "type": "OWN_ACTION",
+   "date": "1808-08-15..1808-08-18",
+   "place": "Cádiz",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "mar",
+   "page": "imágenes 1-4 (ff. 274-275)",
+   "description_es": "El 15 de agosto Gaspar Marco saca pasaporte para volver a Puerto Rico con dos esclavos, Félix y Ana. Tres días después pide embarcar solo con ella, porque Félix ha huido. Dice que no tiene dinero ni para el papel sellado y que pagará el pasaje al llegar. No se cuenta si buscaron a Félix ni si lo encontraron.",
+   "date_kind": "within",
+   "places_affected": [
+    {
+     "place": "Cádiz"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "e8a": {
+   "title_es": "Dan licencia para embarcar a Ana a Puerto Rico, sola con su amo",
+   "type": "GRACE",
+   "date": "1808-08-18",
+   "place": "Cádiz",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "mar",
+   "page": "imagen 3 (f. 275)",
+   "description_es": "El juez de Cádiz da la licencia a Gaspar Marco “con la Esclava Ana Marco”. Ella lleva el apellido de su amo. El otro esclavo de la casa ha huido. No se sabe si Ana y Félix eran parientes o pareja.",
+   "places_affected": [
+    {
+     "place": "Cádiz"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "e09": {
+   "title_es": "Embarcan a la Guayana a Dolores, esclava, con su hijo Leandro, de tres años",
+   "type": "GRACE",
+   "date": "1809-03-14..1809-03-28",
+   "place": "Cádiz",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "dol",
+   "page": "imágenes 1-7 (ff. 991-994)",
+   "description_es": "María Concepción López vuelve con su marido, comerciante en la Guayana. Lleva siete hijos, dos nietos, a Dolores y al niño. Dolores nació en la Guayana y tiene 40 años. Leandro nació en Cádiz. La lista lo llama “mulato” y no dice quién es el padre. Los hijos de la familia llevan “don” y “doña” y Dolores y Leandro van al final.",
+   "date_kind": "duration",
+   "places_affected": [
+    {
+     "place": "Cádiz"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "e9g": {
+   "title_es": "Antonio José Garcín, esclavo en Sanlúcar, reclama su libertad porque lo han dejado sin comida ni casa",
+   "type": "LAWSUIT",
+   "date": "1809-07-14..1809-10-13",
+   "place": "Sanlúcar de Barrameda",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "gar",
+   "page": "imágenes 1-9 (ff. 1-9)",
+   "description_es": "Lleva más de veinte años de esclavo. A su amo lo han llevado preso a Sevilla y el apoderado lo ha echado a la calle. En julio pide al juez de Sanlúcar que el apoderado coja 4.000 reales, lo que costó, que le presta otra persona. El apoderado dice que él solo sirve al padre y que Antonio miente. En septiembre Antonio escribe al rey y firma. Cita las Partidas: el amo que no da de comer pierde al esclavo. El asesor contesta en octubre que siga su pleito contra el amo verdadero. No sabemos cómo acabó.",
+   "date_kind": "duration",
+   "places_affected": [
+    {
+     "place": "Sanlúcar de Barrameda"
+    },
+    {
+     "place": "Cádiz"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "e10": {
+   "title_es": "Matilde Pallarés, esclava, se escapa en Cádiz cuando iban a embarcarla a La Habana",
+   "type": "OWN_ACTION",
+   "date": "1810-05-04..1810-05-06",
+   "place": "Cádiz",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "mat",
+   "page": "imágenes 1-4 (ff. 137-138)",
+   "description_es": "El 4 de mayo hay licencia para que el capitán Callejas se vaya a La Habana con su mujer, dos niños pequeños y Matilde. El 6 escribe que ella se ha escapado. Da sus señas y la ropa que puede llevar, para que la conozcan. Deja a un apoderado con el encargo de embarcarla cuando aparezca, con registro y pagando él los gastos. No se sabe si la encontraron.",
+   "date_kind": "within",
+   "places_affected": [
+    {
+     "place": "Cádiz"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "e14": {
+   "title_es": "Clara de Bustamante libera a María Lina, que vuelve a La Habana con su marido",
+   "type": "TRAFFICKING",
+   "date": "1814-02-18..1814-02-25",
+   "place": "Cádiz",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "lin",
+   "page": "imagen 1 (f. 766)",
+   "description_es": "María Lina llegó a Cádiz en el navío Miño, desde Veracruz y La Habana, como “criada-esclava” de Clara. Cuando acabó ese servicio, Clara le dio la libertad. El padre de Clara pide el pasaporte y dice que quiere que vuelva con su marido, que está en La Habana. Se lo dan en una semana. No dice cuánto tiempo pasaron separados.",
+   "date_kind": "duration",
+   "places_affected": [
+    {
+     "place": "Cádiz"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "e20": {
+   "title_es": "Mandan a La Habana a Juana Mení, esclava de un comerciante de Cádiz",
+   "type": "GRACE",
+   "date": "1820-09-15..1820-10-06",
+   "place": "Cádiz",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "men",
+   "page": "imágenes 1-7 (ff. 547-550)",
+   "description_es": "Juan García y Palencia dice que lo hace por su interés y por la salud de ella. El Gobierno manda al juez de Cádiz que le dé el pasaporte. En el borrador de la orden la salud desaparece: queda solo que le conviene a él. El papel sellado lleva un aviso de que el rey ha jurado la Constitución. La esclavitud seguía siendo legal.",
+   "date_kind": "duration",
+   "places_affected": [
+    {
+     "place": "Cádiz"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "e22": {
+   "title_es": "María Teresa Ruiz consigue su libertad en Cádiz tras criar al hijo de su amo y vuelve a La Habana",
+   "type": "TRAFFICKING",
+   "date": "1822-02-06..1822-02-15",
+   "place": "Cádiz",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "rui",
+   "page": "imágenes 1-11 (ff. 463-468)",
+   "description_es": "Llegó de La Habana hacia 1821 para dar el pecho a un hijo de José Malagamba, que era su amo. Cuando el niño dejó de mamar, él le dio la carta de libertad. Ella, viuda, pide el pasaporte para volver a su tierra. Lo firma otra persona en su nombre. Se lo conceden en dos días, si demuestra lo que dice.",
+   "date_kind": "duration",
+   "places_affected": [
+    {
+     "place": "Cádiz"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "e28": {
+   "title_es": "El rey permite embarcar a Josefa Catalina, esclava africana, aunque el juez de Cádiz lo había prohibido",
+   "type": "GRACE",
+   "date": "1828-09-10..1828-11-10",
+   "place": "Cádiz",
+   "place_role": "took_effect",
+   "reality": "ordered",
+   "level": "main",
+   "source": "jos",
+   "page": "imágenes 1-18 (ff. 170-178)",
+   "description_es": "Isidro Conceyro, comerciante y regidor de Cádiz, quiere mandarla a La Habana. El juez dice que no: las leyes de Indias no dejan pasar esclavas sin orden del rey, y menos solteras. El fiscal del Consejo contesta que esas leyes ya son solo historia, porque después se permitió llevar negros a América. El rey da el permiso. Nadie pregunta a Josefa Catalina, que tiene unos 20 años.",
+   "date_kind": "duration",
+   "places_affected": [
+    {
+     "place": "Cádiz"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "e30": {
+   "title_es": "Una viuda se lleva de La Coruña a Puerto Rico a una niña esclava de diez años",
+   "type": "GRACE",
+   "date": "1830-10-16..1830-10-23",
+   "place": "A Coruña",
+   "place_role": "took_effect",
+   "reality": "ordered",
+   "level": "main",
+   "source": "nin",
+   "page": "imágenes 1-2 (f. 304)",
+   "description_es": "Rafaela Prieto llegó en junio de 1830 con su marido, que murió en septiembre. Queda sin dinero y con un niño de pecho, y pide volver con su familia. También se lleva a “una negrita esclava de 10 años”. El Consejo de Indias da la licencia en una semana. Nadie escribe el nombre de la niña ni si tenía padres.",
+   "date_kind": "duration",
+   "places_affected": [
+    {
+     "place": "A Coruña"
+    }
+   ],
+   "speaker": "administration"
+  }
+ },
+ "claims": [
+  {
+   "subject": "ter",
+   "predicate": "group",
+   "source": "ter",
+   "page": "imagen 1 (f. 384)",
+   "value": "LEG.ENSLAVED",
+   "term": "Esclava",
+   "stance": "affirms",
+   "date": "1801-10-07",
+   "quote": "la Negra Esclava llamada Teresa natural de la Havana de estado honesto y de edad de 23 años",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ter",
+   "predicate": "group",
+   "source": "ter",
+   "page": "imagen 1 (f. 384)",
+   "value": "ORI.NEGRO",
+   "term": "Negra",
+   "stance": "affirms",
+   "date": "1801-10-07",
+   "quote": "la Negra Esclava llamada Teresa natural de la Havana de estado honesto y de edad de 23 años",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ter",
+   "predicate": "age",
+   "source": "ter",
+   "page": "imagen 1 (f. 384)",
+   "value": "23",
+   "date": "1801-10-07",
+   "quote": "la Negra Esclava llamada Teresa natural de la Havana de estado honesto y de edad de 23 años",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ter",
+   "predicate": "marital_status",
+   "source": "ter",
+   "page": "imagen 1 (f. 384)",
+   "value": "soltero",
+   "date": "1801-10-07",
+   "quote": "la Negra Esclava llamada Teresa natural de la Havana de estado honesto y de edad de 23 años",
+   "note": "El papel dice “de estado honesto”, es decir, soltera.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ter",
+   "predicate": "native_of",
+   "source": "ter",
+   "page": "imagen 1 (f. 384)",
+   "value": "La Habana",
+   "date": "1801-10-07",
+   "quote": "la Negra Esclava llamada Teresa natural de la Havana de estado honesto y de edad de 23 años",
+   "date_kind": "scope_only",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ter",
+   "predicate": "takes_part_in",
+   "source": "ter",
+   "page": "imagen 1 (f. 384)",
+   "object": "e01",
+   "value": "affected",
+   "date": "1801-10-07",
+   "quote": "la Negra Esclava llamada Teresa natural de la Havana de estado honesto y de edad de 23 años",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ter",
+   "predicate": "was_in",
+   "source": "ter",
+   "page": "imagen 1 (f. 384)",
+   "value": "Cádiz",
+   "date": "1801-09-23",
+   "quote": "para que con una hija y una Negra Esclava pueda embarcarse desde ese a aquel Puerto",
+   "presence": "present",
+   "speaker": "administration"
+  },
+  {
+   "subject": "zar",
+   "predicate": "master_of",
+   "source": "ter",
+   "page": "imagen 1 (f. 384)",
+   "object": "ter",
+   "value": "Ama",
+   "date": "1801-09-23",
+   "quote": "para que con una hija y una Negra Esclava pueda embarcarse",
+   "speaker": "administration"
+  },
+  {
+   "subject": "zar",
+   "predicate": "spouse_of",
+   "source": "ter",
+   "page": "imagen 1 (f. 384)",
+   "object": "mrt",
+   "date": "1801-09-23",
+   "quote": "muger de D.n Juan Joseph Martelo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "zar",
+   "predicate": "takes_part_in",
+   "source": "ter",
+   "page": "imagen 1 (f. 384)",
+   "object": "e01",
+   "value": "beneficiary",
+   "date": "1801-09-23",
+   "quote": "El Rey se ha servido conceder licencia",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ter",
+   "predicate": "travels_with",
+   "source": "ter",
+   "page": "imagen 1 (f. 384)",
+   "object": "zar",
+   "value": "Iban a embarcar juntas",
+   "date": "1801-10-07",
+   "quote": "la Negra Esclava llamada Teresa natural de la Havana de estado honesto y de edad de 23 años",
+   "modality": "ordered",
+   "speaker": "administration"
+  },
+  {
+   "subject": "con",
+   "predicate": "group",
+   "source": "gui",
+   "page": "imagen 3 (f. 759)",
+   "value": "LEG.ENSLAVED",
+   "term": "Negra Esclava",
+   "stance": "affirms",
+   "date": "1803-04-20",
+   "quote": "trajo p.a el servicio de su expresada Familia, una Negra Esclava nombrada María de la Consepcion, á la q.e no provandole estos Climas, ha determinado volverla à aquellos dominios",
+   "speaker": "administration"
+  },
+  {
+   "subject": "con",
+   "predicate": "group",
+   "source": "gui",
+   "page": "imagen 3 (f. 759)",
+   "value": "ORI.NEGRO",
+   "term": "Negra",
+   "stance": "affirms",
+   "date": "1803-04-20",
+   "quote": "trajo p.a el servicio de su expresada Familia, una Negra Esclava nombrada María de la Consepcion, á la q.e no provandole estos Climas, ha determinado volverla à aquellos dominios",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gui",
+   "predicate": "master_of",
+   "source": "gui",
+   "page": "imagen 3 (f. 759)",
+   "object": "con",
+   "value": "Amo",
+   "date": "1803-04-20",
+   "quote": "trajo p.a el servicio de su expresada Familia, una Negra Esclava nombrada María de la Consepcion, á la q.e no provandole estos Climas, ha determinado volverla à aquellos dominios",
+   "speaker": "self"
+  },
+  {
+   "subject": "con",
+   "predicate": "called",
+   "source": "gui",
+   "page": "imagen 9 (f. 762)",
+   "value": "bozal",
+   "term": "vosala",
+   "stance": "affirms",
+   "date": "1803-05-18",
+   "quote": "La mencionada Esclava se llama Maria de la Concepsion, de edad poco mas ó menos de veinte y ocho años, pues siendo vosala no se puede saber con puntualidad la q.e tiene, su Estado Soltera, y deve remitirse à la Havana",
+   "note": "Llamaban bozal a quien habían traído de África hacía poco.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "con",
+   "predicate": "age",
+   "source": "gui",
+   "page": "imagen 9 (f. 762)",
+   "value": "unos 28",
+   "date": "1803-05-18",
+   "quote": "La mencionada Esclava se llama Maria de la Concepsion, de edad poco mas ó menos de veinte y ocho años, pues siendo vosala no se puede saber con puntualidad la q.e tiene, su Estado Soltera, y deve remitirse à la Havana",
+   "speaker": "administration"
+  },
+  {
+   "subject": "con",
+   "predicate": "marital_status",
+   "source": "gui",
+   "page": "imagen 9 (f. 762)",
+   "value": "soltero",
+   "date": "1803-05-18",
+   "quote": "La mencionada Esclava se llama Maria de la Concepsion, de edad poco mas ó menos de veinte y ocho años, pues siendo vosala no se puede saber con puntualidad la q.e tiene, su Estado Soltera, y deve remitirse à la Havana",
+   "speaker": "administration"
+  },
+  {
+   "subject": "con",
+   "predicate": "takes_part_in",
+   "source": "gui",
+   "page": "imagen 9 (f. 762)",
+   "object": "e03",
+   "value": "affected",
+   "date": "1803-04-20..1803-05-23",
+   "quote": "La mencionada Esclava se llama Maria de la Concepsion, de edad poco mas ó menos de veinte y ocho años, pues siendo vosala no se puede saber con puntualidad la q.e tiene, su Estado Soltera, y deve remitirse à la Havana",
+   "date_kind": "scope_only",
+   "speaker": "administration"
+  },
+  {
+   "subject": "con",
+   "predicate": "health",
+   "source": "gui",
+   "page": "imagen 1 (f. 758)",
+   "value": "El clima de España no le sentaba bien, según su amo",
+   "date": "1803-04-20",
+   "quote": "p.r causa de no provarle este Clima",
+   "speaker": "administration"
+  },
+  {
+   "subject": "con",
+   "predicate": "occupation",
+   "source": "gui",
+   "page": "imagen 3 (f. 759)",
+   "value": "Criada de la familia",
+   "date": "1796..1803",
+   "quote": "trajo p.a el servicio de su expresada Familia, una Negra Esclava nombrada María de la Consepcion, á la q.e no provandole estos Climas, ha determinado volverla à aquellos dominios",
+   "term": "servicio de su expresada Familia",
+   "date_kind": "scope_only",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gui",
+   "predicate": "takes_part_in",
+   "source": "gui",
+   "page": "imagen 3 (f. 759)",
+   "object": "e03",
+   "value": "petitioner",
+   "date": "1803-04-20",
+   "quote": "Supplica tenga la bondad de conceder al Exponente la Licencia",
+   "speaker": "self"
+  },
+  {
+   "subject": "fel",
+   "predicate": "group",
+   "source": "mar",
+   "page": "imagen 1 (f. 274)",
+   "value": "LEG.ENSLAVED",
+   "term": "Esclavo",
+   "stance": "affirms",
+   "date": "1808-08-15",
+   "quote": "para que pueda regresarse à dha. su Patria con un Esclavo y Esclava llamados Felix, y Ana",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "source": "mar",
+   "page": "imagen 1 (f. 274)",
+   "object": "fel",
+   "value": "Amo",
+   "date": "1808-08-15",
+   "quote": "para que pueda regresarse à dha. su Patria con un Esclavo y Esclava llamados Felix, y Ana",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ana",
+   "predicate": "group",
+   "source": "mar",
+   "page": "imagen 1 (f. 274)",
+   "value": "LEG.ENSLAVED",
+   "term": "Esclava",
+   "stance": "affirms",
+   "date": "1808-08-15",
+   "quote": "para que pueda regresarse à dha. su Patria con un Esclavo y Esclava llamados Felix, y Ana",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "source": "mar",
+   "page": "imagen 1 (f. 274)",
+   "object": "ana",
+   "value": "Amo",
+   "date": "1808-08-15",
+   "quote": "para que pueda regresarse à dha. su Patria con un Esclavo y Esclava llamados Felix, y Ana",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fel",
+   "predicate": "takes_part_in",
+   "source": "mar",
+   "page": "imagen 3 (f. 275)",
+   "object": "e08",
+   "value": "author",
+   "date": "1808-08-15..1808-08-18",
+   "quote": "con solo la Esclava q.e expresa el pasaporte respecto haverseme fugado el Esclavo",
+   "date_kind": "within",
+   "speaker": "master",
+   "note": "Gaspar Marco dice solo “el Esclavo”. Es Félix, el único hombre que nombra el pasaporte."
+  },
+  {
+   "subject": "ana",
+   "predicate": "takes_part_in",
+   "source": "mar",
+   "page": "imagen 3 (f. 275)",
+   "object": "e8a",
+   "value": "affected",
+   "date": "1808-08-18",
+   "quote": "se expidio la Correspond.te liz.a à D. Gaspar Marco con la Esclava Ana Marco",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fel",
+   "predicate": "was_in",
+   "source": "mar",
+   "page": "imagen 3 (f. 275)",
+   "value": "Cádiz",
+   "date": "1808-08-15..1808-08-18",
+   "quote": "con solo la Esclava q.e expresa el pasaporte respecto haverseme fugado el Esclavo",
+   "presence": "present",
+   "date_kind": "within",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ana",
+   "predicate": "was_in",
+   "source": "mar",
+   "page": "imagen 3 (f. 275)",
+   "value": "Cádiz",
+   "date": "1808-08-18",
+   "quote": "se expidio la Correspond.te liz.a à D. Gaspar Marco con la Esclava Ana Marco",
+   "presence": "present",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fel",
+   "predicate": "tied_to",
+   "source": "mar",
+   "page": "imagen 1 (f. 274)",
+   "object": "ana",
+   "date": "1808-08-15",
+   "quote": "para que pueda regresarse à dha. su Patria con un Esclavo y Esclava llamados Felix, y Ana",
+   "value": "Eran esclavos de la misma casa",
+   "tie_kind": "other",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gas",
+   "predicate": "native_of",
+   "source": "mar",
+   "page": "imagen 1 (f. 274)",
+   "value": "Puerto Rico",
+   "date": "1808-08-15",
+   "quote": "D.n Gaspar Marco Natural de la Ciudad de Puerto-Rico",
+   "date_kind": "scope_only",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gas",
+   "predicate": "takes_part_in",
+   "source": "mar",
+   "page": "imagen 3 (f. 275)",
+   "object": "e8a",
+   "value": "petitioner",
+   "date": "1808-08-18",
+   "quote": "he de merecer à V.S. se sirva mandar se me expida la correspondiente licencia",
+   "speaker": "self",
+   "note": "La fecha de su carta parece 19 de agosto, pero le contestan el 18."
+  },
+  {
+   "subject": "gas",
+   "predicate": "other",
+   "source": "mar",
+   "page": "imágenes 3-4 (f. 275)",
+   "value": "Decía que no podía pagar el pasaje ni el papel de la licencia",
+   "date": "1808-08-18",
+   "quote": "atendiendo à mi total indigencia en la actualidad",
+   "speaker": "self"
+  },
+  {
+   "subject": "dol",
+   "predicate": "group",
+   "source": "dol",
+   "page": "imagen 7 (f. 994)",
+   "value": "LEG.ENSLAVED",
+   "term": "Esclava",
+   "stance": "affirms",
+   "date": "1809-03-27",
+   "quote": "Una Esclava morena nombrada Dolores de edad de 40 años natural de la Guayana, con un hijo Mulato llamado Leandro natural de Cadiz",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dol",
+   "predicate": "called",
+   "source": "dol",
+   "page": "imagen 7 (f. 994)",
+   "value": "morena",
+   "term": "morena",
+   "stance": "affirms",
+   "grounds": [
+    "colour"
+   ],
+   "date": "1809-03-27",
+   "quote": "Una Esclava morena nombrada Dolores de edad de 40 años natural de la Guayana, con un hijo Mulato llamado Leandro natural de Cadiz",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dol",
+   "predicate": "age",
+   "source": "dol",
+   "page": "imagen 7 (f. 994)",
+   "value": "40",
+   "date": "1809-03-27",
+   "quote": "Una Esclava morena nombrada Dolores de edad de 40 años natural de la Guayana, con un hijo Mulato llamado Leandro natural de Cadiz",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dol",
+   "predicate": "native_of",
+   "source": "dol",
+   "page": "imagen 7 (f. 994)",
+   "value": "Guayana",
+   "date": "1809-03-27",
+   "quote": "Una Esclava morena nombrada Dolores de edad de 40 años natural de la Guayana, con un hijo Mulato llamado Leandro natural de Cadiz",
+   "date_kind": "scope_only",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lop",
+   "predicate": "master_of",
+   "source": "dol",
+   "page": "imagen 7 (f. 994)",
+   "object": "dol",
+   "value": "Ama",
+   "date": "1809-03-27",
+   "quote": "Una Esclava morena nombrada Dolores de edad de 40 años natural de la Guayana, con un hijo Mulato llamado Leandro natural de Cadiz",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dol",
+   "predicate": "mother_of",
+   "source": "dol",
+   "page": "imagen 7 (f. 994)",
+   "object": "lea",
+   "date": "1809-03-27",
+   "quote": "Una Esclava morena nombrada Dolores de edad de 40 años natural de la Guayana, con un hijo Mulato llamado Leandro natural de Cadiz",
+   "tie_kind": "birth",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lea",
+   "predicate": "group",
+   "source": "dol",
+   "page": "imagen 7 (f. 994)",
+   "value": "ORI.MULATO",
+   "term": "Mulato",
+   "stance": "affirms",
+   "date": "1809-03-27",
+   "quote": "Una Esclava morena nombrada Dolores de edad de 40 años natural de la Guayana, con un hijo Mulato llamado Leandro natural de Cadiz",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lea",
+   "predicate": "native_of",
+   "source": "dol",
+   "page": "imagen 7 (f. 994)",
+   "value": "Cádiz",
+   "date": "1809-03-27",
+   "quote": "Una Esclava morena nombrada Dolores de edad de 40 años natural de la Guayana, con un hijo Mulato llamado Leandro natural de Cadiz",
+   "date_kind": "scope_only",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lea",
+   "predicate": "age",
+   "source": "dol",
+   "page": "imagen 3 (f. 992)",
+   "value": "3",
+   "date": "1809-03-14",
+   "quote": "una Esclava y un hijo de esta de tres años",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lea",
+   "predicate": "other",
+   "source": "dol",
+   "page": "imágenes 3 y 7",
+   "value": "Viajaba con su madre esclava. La lista no dice si él también era esclavo",
+   "date": "1809-03-27",
+   "quote": "una Esclava y un hijo de esta de tres años",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dol",
+   "predicate": "takes_part_in",
+   "source": "dol",
+   "page": "imagen 3 (f. 992)",
+   "object": "e09",
+   "value": "affected",
+   "date": "1809-03-14..1809-03-28",
+   "quote": "una Esclava y un hijo de esta de tres años",
+   "date_kind": "scope_only",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dol",
+   "predicate": "was_in",
+   "source": "dol",
+   "page": "imagen 7 (f. 994)",
+   "value": "Cádiz",
+   "date": "1809-03-27",
+   "quote": "Una Esclava morena nombrada Dolores de edad de 40 años natural de la Guayana, con un hijo Mulato llamado Leandro natural de Cadiz",
+   "presence": "present",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lea",
+   "predicate": "takes_part_in",
+   "source": "dol",
+   "page": "imagen 3 (f. 992)",
+   "object": "e09",
+   "value": "affected",
+   "date": "1809-03-14..1809-03-28",
+   "quote": "una Esclava y un hijo de esta de tres años",
+   "date_kind": "scope_only",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lea",
+   "predicate": "was_in",
+   "source": "dol",
+   "page": "imagen 7 (f. 994)",
+   "value": "Cádiz",
+   "date": "1809-03-27",
+   "quote": "Una Esclava morena nombrada Dolores de edad de 40 años natural de la Guayana, con un hijo Mulato llamado Leandro natural de Cadiz",
+   "presence": "present",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lop",
+   "predicate": "spouse_of",
+   "source": "dol",
+   "page": "imagen 3 (f. 992)",
+   "object": "ver",
+   "date": "1809-03-14",
+   "quote": "para restituirse á la compañia de su Marido D.n Juan Luis de Vergara",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lop",
+   "predicate": "native_of",
+   "source": "dol",
+   "page": "imagen 7 (f. 994)",
+   "value": "Puerto Rico",
+   "date": "1809-03-27",
+   "quote": "Maria Concepcion Lopez de Vergara natural de Puerto Rico de edad de 39 años",
+   "date_kind": "scope_only",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lop",
+   "predicate": "age",
+   "source": "dol",
+   "page": "imagen 7 (f. 994)",
+   "value": "39",
+   "date": "1809-03-27",
+   "quote": "Maria Concepcion Lopez de Vergara natural de Puerto Rico de edad de 39 años",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lop",
+   "predicate": "takes_part_in",
+   "source": "dol",
+   "page": "imagen 3 (f. 992)",
+   "object": "e09",
+   "value": "beneficiary",
+   "date": "1809-03-14",
+   "quote": "conceder licencia á D.a Maria Concepcion Lopez",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ant",
+   "predicate": "group",
+   "source": "gar",
+   "page": "imagen 2 (f. 2)",
+   "value": "LEG.ENSLAVED",
+   "term": "Negro Esclavo",
+   "stance": "affirms",
+   "date": "1809-09-01",
+   "quote": "Antonio Josef Garcin, Negro Esclavo de d.n Luis Garcin, vecino dela Ciudad de S.n Lucar de Barrameda",
+   "speaker": "self"
+  },
+  {
+   "subject": "ant",
+   "predicate": "group",
+   "source": "gar",
+   "page": "imagen 2 (f. 2)",
+   "value": "ORI.NEGRO",
+   "term": "Negro",
+   "stance": "affirms",
+   "date": "1809-09-01",
+   "quote": "Antonio Josef Garcin, Negro Esclavo de d.n Luis Garcin, vecino dela Ciudad de S.n Lucar de Barrameda",
+   "speaker": "self"
+  },
+  {
+   "subject": "lme",
+   "predicate": "master_of",
+   "source": "gar",
+   "page": "imagen 9 (f. 9)",
+   "object": "ant",
+   "value": "Amo",
+   "date": "1809-10-07",
+   "quote": "trayendo en uno de ellos al Negro Antonio, y de consiguiente deve éste reputarse por Esclavo del propio su hijo",
+   "note": "Lo dice el padre. El papel de Antonio pone solo “Luis Garcín”.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ant",
+   "predicate": "other",
+   "source": "gar",
+   "page": "imagen 2 (f. 2)",
+   "value": "Llevaba más de veinte años de esclavo",
+   "date": "1809-09-01",
+   "quote": "Hace mas tiempo de 20 años está sugeto à la Esclavitud del Suso dho.",
+   "speaker": "self"
+  },
+  {
+   "subject": "ant",
+   "predicate": "dress",
+   "source": "gar",
+   "page": "imagen 2 (f. 2)",
+   "value": "Nunca le compraron ropa, según él",
+   "date": "1809-09-01",
+   "quote": "en cuia dilatada epoca no le ha comprado Vestuario alguno",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "ant",
+   "predicate": "condition",
+   "source": "gar",
+   "page": "imagen 3 (f. 3)",
+   "value": "Lo echaron a la calle y no le daban de comer",
+   "date": "1809-09-01",
+   "quote": "hecho à la calle al exponente, careciendo p.r esta razon delos alim.tos q.e deve subministrarle",
+   "speaker": "self",
+   "modality": "alleged",
+   "codes": [
+    "living.hunger",
+    "housing.none"
+   ]
+  },
+  {
+   "subject": "ant",
+   "predicate": "takes_part_in",
+   "source": "gar",
+   "page": "imagen 4 (f. 4)",
+   "object": "e9g",
+   "value": "claimant",
+   "date": "1809-09-01",
+   "quote": "A V. M. humildem.te suplica se digne declararle por libre, atendidos los justos motivos q.e para ello le impulsan",
+   "speaker": "self"
+  },
+  {
+   "subject": "ant",
+   "predicate": "signature",
+   "source": "gar",
+   "page": "imagen 4 (f. 4)",
+   "value": "Firma la carta con su nombre",
+   "date": "1809-09-01",
+   "quote": "Ant.o Josef Garcin",
+   "speaker": "self"
+  },
+  {
+   "subject": "e9g",
+   "predicate": "law_applied",
+   "source": "gar",
+   "page": "imagen 3 (f. 3)",
+   "value": "disputed",
+   "date": "1809-09-01",
+   "speaker": "litigant",
+   "quote": "el Esclavo deve ser alimentado, y mantenido p.r su S.or segun sus facultades, y no haciendolo, consigue su livertad",
+   "note": "Cita la ley 6, título 21, de la Cuarta Partida."
+  },
+  {
+   "subject": "ant",
+   "predicate": "property",
+   "source": "gar",
+   "page": "imagen 8 (f. 8)",
+   "value": "Ofrecía 4.000 reales por su libertad, que le daba otra persona. Era lo que había costado",
+   "date": "1809-07-14",
+   "quote": "tomase quatro mil r.s que en calidad le proporcionava un Tersero para rescatarse, y era el precio en que le havia comprado",
+   "modality": "alleged",
+   "money": [
+    {
+     "kind": "freedom_price",
+     "amount": "4000 real",
+     "system": "CAS.VELLON",
+     "direction": "out",
+     "payment": "promised",
+     "paid_by": "other"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "ant",
+   "predicate": "other",
+   "source": "gar",
+   "page": "imagen 8 (f. 8)",
+   "value": "Lo llevaron a Sevilla con el amo preso y allí se negó a servir a la hermana",
+   "date": "..1809-07-27",
+   "quote": "porque se havia negado à hin sirviendo à D.a Clara su hija y herm.a respetive, que los seguia en aquel destino",
+   "modality": "alleged",
+   "speaker": "litigant",
+   "note": "Lo dice Cristóbal Muñoz para explicar por qué lo echaron.",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "ant",
+   "predicate": "was_in",
+   "source": "gar",
+   "page": "imagen 8 (f. 8)",
+   "value": "Sevilla",
+   "presence": "sent_to",
+   "date": "..1809-07-27",
+   "modality": "alleged",
+   "quote": "despues de trasladado à Sevilla con el hijo por prov.a del Tribunal de Seguridad Pu.ca",
+   "note": "Fue con su amo preso.",
+   "speaker": "administration",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "ant",
+   "predicate": "was_in",
+   "source": "gar",
+   "page": "imagen 4 (f. 4)",
+   "value": "Cádiz",
+   "date": "1809-09-01",
+   "quote": "Cadiz y Sep.re 1.o de 1809",
+   "presence": "present",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lme",
+   "predicate": "takes_part_in",
+   "source": "gar",
+   "page": "imágenes 7-8 (ff. 7-8)",
+   "object": "e9g",
+   "value": "defendant",
+   "date": "1809-07-14",
+   "quote": "Desde 14 de Julio hizo instancia en mi Jusgado el Negro Antonio Gasin Siervo de D.n Luis Gasin el Menor",
+   "speaker": "judge"
+  },
+  {
+   "subject": "lma",
+   "predicate": "father_of",
+   "source": "gar",
+   "page": "imagen 8 (f. 8)",
+   "object": "lme",
+   "date": "1809-07-27",
+   "quote": "solo representava à D.n Luis Gasin el mayor, P.e del otro D.n Luis",
+   "tie_kind": "birth",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cla",
+   "predicate": "sibling_of",
+   "source": "gar",
+   "page": "imagen 8 (f. 8)",
+   "object": "lme",
+   "date": "1809-07-27",
+   "quote": "D.a Clara su hija y herm.a respetive",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lma",
+   "predicate": "father_of",
+   "source": "gar",
+   "page": "imagen 8 (f. 8)",
+   "object": "cla",
+   "date": "1809-07-27",
+   "quote": "D.a Clara su hija y herm.a respetive",
+   "tie_kind": "birth",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lme",
+   "predicate": "other",
+   "source": "gar",
+   "page": "imágenes 7-8 (ff. 7-8)",
+   "date": "1809-09-15",
+   "quote": "el Apoderado de su amo d.n Luis Garsin y este preso en Sevilla",
+   "speaker": "administration",
+   "value": "Estaba preso en Sevilla"
+  },
+  {
+   "subject": "lme",
+   "predicate": "occupation",
+   "source": "gar",
+   "page": "imagen 9 (f. 9)",
+   "value": "Comerciante matriculado en Cádiz",
+   "term": "Matriculado su hijo en el Comer.o de Cadiz",
+   "date": "1809-10-07",
+   "quote": "estando Matriculado su hijo en el Comer.o de Cadiz",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mun",
+   "predicate": "takes_part_in",
+   "source": "gar",
+   "page": "imagen 8 (f. 8)",
+   "object": "e9g",
+   "value": "defendant",
+   "date": "1809-07-27",
+   "quote": "expuso q.e solo representava à D.n Luis Gasin el mayor",
+   "speaker": "judge"
+  },
+  {
+   "subject": "mun",
+   "predicate": "testimony",
+   "source": "gar",
+   "page": "imagen 8 (f. 8)",
+   "value": "Dijo que Antonio mentía",
+   "date": "1809-07-27",
+   "quote": "relacionando de paso los embustes del Esclavo",
+   "speaker": "judge"
+  },
+  {
+   "subject": "jon",
+   "predicate": "takes_part_in",
+   "source": "gar",
+   "page": "imágenes 1 y 8",
+   "object": "e9g",
+   "value": "mentioned",
+   "date": "1809-09-15..1809-10-13",
+   "date_kind": "several_dates",
+   "note": "Gobernador de Cádiz. Pidió y mandó informes.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sal",
+   "predicate": "takes_part_in",
+   "source": "gar",
+   "page": "imágenes 6-8",
+   "object": "e9g",
+   "value": "mentioned",
+   "date": "1809-09-17..1809-10-10",
+   "date_kind": "several_dates",
+   "note": "Gobernador de Sanlúcar de Barrameda. Pidió y mandó informes.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mat",
+   "predicate": "group",
+   "source": "mat",
+   "page": "imagen 3 (f. 138)",
+   "value": "LEG.ENSLAVED",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1810-05-06",
+   "quote": "escapado mi esclava Matilde Pallares, q.e es de Color bastante Negro, baja, regordeta, un poco cargada de espaldas, pasa corta, buena dentadura, pie ancho, la naris ancha",
+   "speaker": "master"
+  },
+  {
+   "subject": "mat",
+   "predicate": "group",
+   "source": "mat",
+   "page": "imagen 3 (f. 138)",
+   "value": "ORI.NEGRO",
+   "term": "de color bastante Negro",
+   "stance": "affirms",
+   "date": "1810-05-06",
+   "quote": "escapado mi esclava Matilde Pallares, q.e es de Color bastante Negro, baja, regordeta, un poco cargada de espaldas, pasa corta, buena dentadura, pie ancho, la naris ancha",
+   "speaker": "master",
+   "grounds": [
+    "colour"
+   ]
+  },
+  {
+   "subject": "cal",
+   "predicate": "master_of",
+   "source": "mat",
+   "page": "imagen 3 (f. 138)",
+   "object": "mat",
+   "value": "Amo",
+   "date": "1810-05-06",
+   "quote": "escapado mi esclava Matilde Pallares, q.e es de Color bastante Negro, baja, regordeta, un poco cargada de espaldas, pasa corta, buena dentadura, pie ancho, la naris ancha",
+   "speaker": "master"
+  },
+  {
+   "subject": "mat",
+   "predicate": "takes_part_in",
+   "source": "mat",
+   "page": "imagen 3 (f. 138)",
+   "object": "e10",
+   "value": "author",
+   "date": "1810-05-04..1810-05-06",
+   "quote": "escapado mi esclava Matilde Pallares, q.e es de Color bastante Negro, baja, regordeta, un poco cargada de espaldas, pasa corta, buena dentadura, pie ancho, la naris ancha",
+   "date_kind": "within",
+   "speaker": "master"
+  },
+  {
+   "subject": "mat",
+   "predicate": "appearance",
+   "source": "mat",
+   "page": "imagen 3 (f. 138)",
+   "value": "Baja y rellena, algo cargada de espaldas, de pelo corto y rizado, buenos dientes, nariz y pies anchos",
+   "date": "1810-05-06",
+   "quote": "escapado mi esclava Matilde Pallares, q.e es de Color bastante Negro, baja, regordeta, un poco cargada de espaldas, pasa corta, buena dentadura, pie ancho, la naris ancha",
+   "speaker": "master",
+   "note": "“Pasa” es el pelo muy rizado. La palabra “cargada” se lee con duda."
+  },
+  {
+   "subject": "mat",
+   "predicate": "dress",
+   "source": "mat",
+   "page": "imagen 3 (f. 138)",
+   "value": "Saya y mantilla parda, o saya de raso con terciopelo negro y mantilla con encaje",
+   "date": "1810-05-06",
+   "quote": "salla de raso con un terciopelo negro",
+   "speaker": "master",
+   "note": "Es la ropa que su amo cree que lleva. El nombre de la tela de la mantilla se lee con duda."
+  },
+  {
+   "subject": "mat",
+   "predicate": "was_in",
+   "source": "mat",
+   "page": "imagen 3 (f. 138)",
+   "value": "Cádiz",
+   "date": "1810-05-06",
+   "quote": "escapado mi esclava Matilde Pallares, q.e es de Color bastante Negro, baja, regordeta, un poco cargada de espaldas, pasa corta, buena dentadura, pie ancho, la naris ancha",
+   "presence": "present",
+   "speaker": "master"
+  },
+  {
+   "subject": "cal",
+   "predicate": "spouse_of",
+   "source": "mat",
+   "page": "imagen 1 (f. 137)",
+   "object": "ros",
+   "date": "1810-05-03",
+   "quote": "con su Esposa d.a Rosa Pallares, sus hijos d.n Juan Ant.o de edad de 2 años y 9. meses y Fran.co Ant.o de 8. meses y su Esclava Matilde Pallares",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mat",
+   "predicate": "other",
+   "source": "mat",
+   "page": "imagen 1 (f. 137)",
+   "value": "Lleva el apellido de la mujer de su amo",
+   "date": "1810-05-03",
+   "quote": "con su Esposa d.a Rosa Pallares, sus hijos d.n Juan Ant.o de edad de 2 años y 9. meses y Fran.co Ant.o de 8. meses y su Esclava Matilde Pallares",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cal",
+   "predicate": "occupation",
+   "source": "mat",
+   "page": "imagen 1 (f. 137)",
+   "value": "Capitán y ayudante mayor de artillería en La Habana",
+   "term": "Ayudante mayor de la Artilleria de aquella Plaza",
+   "date": "1810-04-28",
+   "quote": "al Capitan d.n Josef Maria Callejas Ayudante mayor de la Artilleria de aquella Plaza",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cal",
+   "predicate": "takes_part_in",
+   "source": "mat",
+   "page": "imagen 3 (f. 138)",
+   "object": "e10",
+   "value": "complainant",
+   "date": "1810-05-06",
+   "quote": "escapado mi esclava Matilde Pallares, q.e es de Color bastante Negro, baja, regordeta, un poco cargada de espaldas, pasa corta, buena dentadura, pie ancho, la naris ancha",
+   "speaker": "self"
+  },
+  {
+   "subject": "rsi",
+   "predicate": "tied_to",
+   "source": "mat",
+   "page": "imagen 3 (f. 138)",
+   "object": "cal",
+   "value": "Era su apoderado y debía embarcar a Matilde cuando apareciera",
+   "tie_kind": "work",
+   "date": "1810-05-06",
+   "speaker": "master",
+   "quote": "D.n Jose Man.l Rosie mi apoderado"
+  },
+  {
+   "subject": "lin",
+   "predicate": "group",
+   "source": "lin",
+   "page": "imagen 1 (f. 766)",
+   "value": "LEG.ENSLAVED",
+   "term": "Criada-Esclava",
+   "stance": "affirms",
+   "date": "..1814-02-18",
+   "quote": "haber trahido su hija D.a Clara, en el Navio de Guerra Miño, procedente de Veracruz y la Havana en calidad de Criada-Esclava, à Maria Lina, Morena",
+   "speaker": "litigant",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "lin",
+   "predicate": "group",
+   "source": "lin",
+   "page": "imagen 1 (f. 766)",
+   "value": "LEG.FREED",
+   "term": "la ha dado libertad",
+   "stance": "affirms",
+   "date": "1814-02-18",
+   "quote": "por haber cumplido este Servicio, no solo la ha dado libertad: si tambien desea vuelva à reunirse con su Marido en dho. Puerto dela Havana",
+   "speaker": "litigant"
+  },
+  {
+   "subject": "lin",
+   "predicate": "called",
+   "source": "lin",
+   "page": "imagen 1 (f. 766)",
+   "value": "morena",
+   "term": "Morena",
+   "stance": "affirms",
+   "grounds": [
+    "colour"
+   ],
+   "date": "1814-02-18",
+   "quote": "haber trahido su hija D.a Clara, en el Navio de Guerra Miño, procedente de Veracruz y la Havana en calidad de Criada-Esclava, à Maria Lina, Morena",
+   "speaker": "litigant"
+  },
+  {
+   "subject": "cbu",
+   "predicate": "master_of",
+   "source": "lin",
+   "page": "imagen 1 (f. 766)",
+   "object": "lin",
+   "value": "Ama",
+   "date": "..1814-02-18",
+   "quote": "haber trahido su hija D.a Clara, en el Navio de Guerra Miño, procedente de Veracruz y la Havana en calidad de Criada-Esclava, à Maria Lina, Morena",
+   "speaker": "litigant",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "lin",
+   "predicate": "takes_part_in",
+   "source": "lin",
+   "page": "imagen 1 (f. 766)",
+   "object": "e14",
+   "value": "beneficiary",
+   "date": "1814-02-18",
+   "quote": "por haber cumplido este Servicio, no solo la ha dado libertad: si tambien desea vuelva à reunirse con su Marido en dho. Puerto dela Havana",
+   "speaker": "litigant"
+  },
+  {
+   "subject": "cbu",
+   "predicate": "takes_part_in",
+   "source": "lin",
+   "page": "imagen 1 (f. 766)",
+   "object": "e14",
+   "value": "author",
+   "date": "1814-02-18",
+   "quote": "por haber cumplido este Servicio, no solo la ha dado libertad: si tambien desea vuelva à reunirse con su Marido en dho. Puerto dela Havana",
+   "speaker": "litigant",
+   "note": "Le dio la libertad antes de esta fecha. No dice qué día."
+  },
+  {
+   "subject": "fbu",
+   "predicate": "takes_part_in",
+   "source": "lin",
+   "page": "imagen 1 (f. 766)",
+   "object": "e14",
+   "value": "petitioner",
+   "date": "1814-02-18",
+   "quote": "facilite el respectivo Pasaporte",
+   "speaker": "self"
+  },
+  {
+   "subject": "lin",
+   "predicate": "marital_status",
+   "source": "lin",
+   "page": "imagen 1 (f. 766)",
+   "value": "casado",
+   "date": "1814-02-18",
+   "quote": "por haber cumplido este Servicio, no solo la ha dado libertad: si tambien desea vuelva à reunirse con su Marido en dho. Puerto dela Havana",
+   "speaker": "litigant",
+   "note": "No da el nombre del marido."
+  },
+  {
+   "subject": "fbu",
+   "predicate": "father_of",
+   "source": "lin",
+   "page": "imagen 1 (f. 766)",
+   "object": "cbu",
+   "date": "1814-02-18",
+   "quote": "haber trahido su hija D.a Clara, en el Navio de Guerra Miño, procedente de Veracruz y la Havana en calidad de Criada-Esclava, à Maria Lina, Morena",
+   "speaker": "self",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "lin",
+   "predicate": "was_in",
+   "source": "lin",
+   "page": "imagen 1 (f. 766)",
+   "value": "Cádiz",
+   "date": "..1814-02-18",
+   "quote": "haber trahido su hija D.a Clara, en el Navio de Guerra Miño, procedente de Veracruz y la Havana en calidad de Criada-Esclava, à Maria Lina, Morena",
+   "presence": "present",
+   "speaker": "litigant",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "men",
+   "predicate": "group",
+   "source": "men",
+   "page": "imagen 3 (f. 548)",
+   "value": "LEG.ENSLAVED",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1820-09-15",
+   "quote": "tengo una Negra esclava nombrada Juana Mení, y deseando remitirla à la Havana por convenir asi à mi interes; el de su salud",
+   "speaker": "master"
+  },
+  {
+   "subject": "men",
+   "predicate": "group",
+   "source": "men",
+   "page": "imagen 3 (f. 548)",
+   "value": "ORI.NEGRO",
+   "term": "Negra",
+   "stance": "affirms",
+   "date": "1820-09-15",
+   "quote": "tengo una Negra esclava nombrada Juana Mení, y deseando remitirla à la Havana por convenir asi à mi interes; el de su salud",
+   "speaker": "master"
+  },
+  {
+   "subject": "pal",
+   "predicate": "master_of",
+   "source": "men",
+   "page": "imagen 3 (f. 548)",
+   "object": "men",
+   "value": "Amo",
+   "date": "1820-09-15",
+   "quote": "tengo una Negra esclava nombrada Juana Mení, y deseando remitirla à la Havana por convenir asi à mi interes; el de su salud",
+   "speaker": "self"
+  },
+  {
+   "subject": "men",
+   "predicate": "takes_part_in",
+   "source": "men",
+   "page": "imagen 3 (f. 548)",
+   "object": "e20",
+   "value": "affected",
+   "date": "1820-09-15",
+   "quote": "tengo una Negra esclava nombrada Juana Mení, y deseando remitirla à la Havana por convenir asi à mi interes; el de su salud",
+   "speaker": "master"
+  },
+  {
+   "subject": "pal",
+   "predicate": "takes_part_in",
+   "source": "men",
+   "page": "imagen 3 (f. 548)",
+   "object": "e20",
+   "value": "petitioner",
+   "date": "1820-09-15",
+   "quote": "Suplico à V.M. se digne tenér à bien concedér su Real Licencia",
+   "speaker": "self"
+  },
+  {
+   "subject": "men",
+   "predicate": "health",
+   "source": "men",
+   "page": "imagen 3 (f. 548)",
+   "value": "Su amo dice que el viaje le conviene para la salud",
+   "date": "1820-09-15",
+   "quote": "tengo una Negra esclava nombrada Juana Mení, y deseando remitirla à la Havana por convenir asi à mi interes; el de su salud",
+   "speaker": "master",
+   "modality": "alleged"
+  },
+  {
+   "subject": "pal",
+   "predicate": "vecino_of",
+   "source": "men",
+   "page": "imagen 3 (f. 548)",
+   "value": "Cádiz",
+   "date": "1820-09-15",
+   "quote": "Juan García y Palencia, vecino y del Comercio dela Ciudad de Cadiz",
+   "speaker": "self"
+  },
+  {
+   "subject": "rui",
+   "predicate": "group",
+   "source": "rui",
+   "page": "imagen 7 (f. 466)",
+   "value": "ORI.NEGRO",
+   "term": "de color negro",
+   "stance": "affirms",
+   "date": "1822-02-06",
+   "quote": "M.a Teresa Ruiz de color negro viuda nat.l de la Habana y resid.te en Cadiz",
+   "grounds": [
+    "colour"
+   ],
+   "speaker": "self"
+  },
+  {
+   "subject": "rui",
+   "predicate": "group",
+   "source": "rui",
+   "page": "imagen 7 (f. 466)",
+   "value": "LEG.ENSLAVED",
+   "term": "Esclava",
+   "stance": "affirms",
+   "date": "..1822-02-06",
+   "quote": "hace como un año vino à dha Ciudad criando un niño de D.n Josef malagamba de q.n era Esclava: concluida la lactancia ha merecido de aq.l le dé carta de libertad como lo ha verificado",
+   "speaker": "self",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "rui",
+   "predicate": "group",
+   "source": "rui",
+   "page": "imagen 7 (f. 466)",
+   "value": "LEG.FREED",
+   "term": "carta de libertad",
+   "stance": "affirms",
+   "date": "1822-02-06",
+   "quote": "hace como un año vino à dha Ciudad criando un niño de D.n Josef malagamba de q.n era Esclava: concluida la lactancia ha merecido de aq.l le dé carta de libertad como lo ha verificado",
+   "speaker": "self"
+  },
+  {
+   "subject": "rui",
+   "predicate": "marital_status",
+   "source": "rui",
+   "page": "imagen 7 (f. 466)",
+   "value": "viudo",
+   "date": "1822-02-06",
+   "quote": "M.a Teresa Ruiz de color negro viuda nat.l de la Habana y resid.te en Cadiz",
+   "speaker": "self"
+  },
+  {
+   "subject": "rui",
+   "predicate": "native_of",
+   "source": "rui",
+   "page": "imagen 7 (f. 466)",
+   "value": "La Habana",
+   "date": "1822-02-06",
+   "quote": "M.a Teresa Ruiz de color negro viuda nat.l de la Habana y resid.te en Cadiz",
+   "speaker": "self",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "rui",
+   "predicate": "resides_in",
+   "source": "rui",
+   "page": "imagen 7 (f. 466)",
+   "value": "Cádiz",
+   "date": "1822-02-06",
+   "quote": "M.a Teresa Ruiz de color negro viuda nat.l de la Habana y resid.te en Cadiz",
+   "speaker": "self"
+  },
+  {
+   "subject": "mal",
+   "predicate": "master_of",
+   "source": "rui",
+   "page": "imagen 7 (f. 466)",
+   "object": "rui",
+   "value": "Amo",
+   "date": "..1822-02-06",
+   "quote": "hace como un año vino à dha Ciudad criando un niño de D.n Josef malagamba de q.n era Esclava: concluida la lactancia ha merecido de aq.l le dé carta de libertad como lo ha verificado",
+   "speaker": "litigant",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "rui",
+   "predicate": "occupation",
+   "source": "rui",
+   "page": "imagen 7 (f. 466)",
+   "value": "Nodriza",
+   "date": "1821..1822",
+   "quote": "hace como un año vino à dha Ciudad criando un niño de D.n Josef malagamba de q.n era Esclava: concluida la lactancia ha merecido de aq.l le dé carta de libertad como lo ha verificado",
+   "date_kind": "within",
+   "term": "criando un niño",
+   "speaker": "self",
+   "note": "Era esclava cuando daba el pecho al niño."
+  },
+  {
+   "subject": "rui",
+   "predicate": "takes_part_in",
+   "source": "rui",
+   "page": "imagen 7 (f. 466)",
+   "object": "e22",
+   "value": "petitioner",
+   "date": "1822-02-06",
+   "quote": "se digne expedir la correspond.te orn p.a q.e p.r la autoridad a q.n competa se le de la licencia",
+   "speaker": "self"
+  },
+  {
+   "subject": "mal",
+   "predicate": "takes_part_in",
+   "source": "rui",
+   "page": "imagen 7 (f. 466)",
+   "object": "e22",
+   "value": "author",
+   "date": "..1822-02-06",
+   "quote": "hace como un año vino à dha Ciudad criando un niño de D.n Josef malagamba de q.n era Esclava: concluida la lactancia ha merecido de aq.l le dé carta de libertad como lo ha verificado",
+   "speaker": "litigant",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "jos",
+   "predicate": "group",
+   "source": "jos",
+   "page": "imagen 5 (f. 172)",
+   "value": "LEG.ENSLAVED",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1828-09-10",
+   "quote": "Josefa Catalina de edad como de 20 años negra vosal esclava, cuya escritura acompaño",
+   "speaker": "master"
+  },
+  {
+   "subject": "jos",
+   "predicate": "group",
+   "source": "jos",
+   "page": "imagen 5 (f. 172)",
+   "value": "ORI.NEGRO",
+   "term": "negra",
+   "stance": "affirms",
+   "date": "1828-09-10",
+   "quote": "Josefa Catalina de edad como de 20 años negra vosal esclava, cuya escritura acompaño",
+   "speaker": "master"
+  },
+  {
+   "subject": "jos",
+   "predicate": "called",
+   "source": "jos",
+   "page": "imagen 5 (f. 172)",
+   "value": "bozal",
+   "term": "negra vosal",
+   "stance": "affirms",
+   "date": "1828-09-10",
+   "quote": "Josefa Catalina de edad como de 20 años negra vosal esclava, cuya escritura acompaño",
+   "speaker": "master",
+   "note": "Llamaban bozal a quien habían traído de África. El fiscal cree que ella llegó desde América: “probablemente vino de alla”."
+  },
+  {
+   "subject": "jos",
+   "predicate": "age",
+   "source": "jos",
+   "page": "imagen 5 (f. 172)",
+   "value": "unos 20",
+   "date": "1828-09-10",
+   "quote": "Josefa Catalina de edad como de 20 años negra vosal esclava, cuya escritura acompaño",
+   "speaker": "master"
+  },
+  {
+   "subject": "coy",
+   "predicate": "master_of",
+   "source": "jos",
+   "page": "imagen 5 (f. 172)",
+   "object": "jos",
+   "value": "Amo",
+   "date": "1828-09-10",
+   "quote": "De la Copia de Escritura q.e acompaña esta Instancia se acredita la propiedad dela Esclava Josefa Catalina en el interesad.o",
+   "speaker": "administration"
+  },
+  {
+   "subject": "jos",
+   "predicate": "marital_status",
+   "source": "jos",
+   "page": "imagen 6 (f. 172v)",
+   "value": "soltero",
+   "date": "1828-09-10",
+   "quote": "ser en estado soltera Josefa Catalina á cuya clase se prohibe igualm.te pasar á Yndias sin orn. del Soberano",
+   "speaker": "administration"
+  },
+  {
+   "subject": "jos",
+   "predicate": "takes_part_in",
+   "source": "jos",
+   "page": "imagen 15 (f. 177)",
+   "object": "e28",
+   "value": "affected",
+   "date": "1828-11-10",
+   "quote": "para embarcar á una Negra bozal esclava de su pertenencia, llamada Josefa Catalina, con direccion á la Havana",
+   "speaker": "administration"
+  },
+  {
+   "subject": "coy",
+   "predicate": "takes_part_in",
+   "source": "jos",
+   "page": "imagen 5 (f. 172)",
+   "object": "e28",
+   "value": "petitioner",
+   "date": "1828-09-10",
+   "quote": "A V.S. suplico se sirva mandar se me libre el correspond.te pasaporte",
+   "speaker": "self"
+  },
+  {
+   "subject": "coy",
+   "predicate": "occupation",
+   "source": "jos",
+   "page": "imagen 5 (f. 172)",
+   "value": "Comerciante y regidor de Cádiz",
+   "term": "del Comercio de esta Plaza; Regidor electivo",
+   "date": "1828-09-10",
+   "quote": "D.n Isidro Conceyro vecino y del Comercio de esta Plaza; Regidor electivo de su Ex.mo Ayuntam.to",
+   "speaker": "self"
+  },
+  {
+   "subject": "coy",
+   "predicate": "vecino_of",
+   "source": "jos",
+   "page": "imagen 5 (f. 172)",
+   "value": "Cádiz",
+   "date": "1828-09-10",
+   "quote": "D.n Isidro Conceyro vecino y del Comercio de esta Plaza; Regidor electivo de su Ex.mo Ayuntam.to",
+   "speaker": "self"
+  },
+  {
+   "subject": "e28",
+   "predicate": "law_applied",
+   "source": "jos",
+   "page": "imágenes 5-6 (f. 172)",
+   "value": "applied",
+   "date": "1828-09-10",
+   "quote": "La Ley 17 del Lib.o 9.no tit.o 26 dela Recopilación de Indias, prohibe espresam.te el pase à aquellos dominios delas Esclavas blancas ó negras sin expresa Licencia de S.M.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "e28",
+   "predicate": "law_applied",
+   "source": "jos",
+   "page": "imagen 7 (f. 173)",
+   "value": "set_aside",
+   "date": "1828-10-11",
+   "quote": "existen en el codigo solo como un documento historico de la legislacion del tiempo en que se establecieron",
+   "note": "Lo dice el fiscal del Consejo de Indias.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "nin",
+   "predicate": "group",
+   "source": "nin",
+   "page": "imagen 1 (f. 304)",
+   "value": "LEG.ENSLAVED",
+   "term": "esclaba",
+   "stance": "affirms",
+   "date": "1830-10-16",
+   "quote": "con el referido su hijo, y una negritta esclaba de 10. años de hedad, que tiene en su compañia",
+   "speaker": "master"
+  },
+  {
+   "subject": "nin",
+   "predicate": "group",
+   "source": "nin",
+   "page": "imagen 1 (f. 304)",
+   "value": "ORI.NEGRO",
+   "term": "negritta",
+   "stance": "affirms",
+   "date": "1830-10-16",
+   "quote": "con el referido su hijo, y una negritta esclaba de 10. años de hedad, que tiene en su compañia",
+   "speaker": "master"
+  },
+  {
+   "subject": "nin",
+   "predicate": "age",
+   "source": "nin",
+   "page": "imagen 1 (f. 304)",
+   "value": "10",
+   "date": "1830-10-16",
+   "quote": "con el referido su hijo, y una negritta esclaba de 10. años de hedad, que tiene en su compañia",
+   "speaker": "master"
+  },
+  {
+   "subject": "raf",
+   "predicate": "master_of",
+   "source": "nin",
+   "page": "imagen 1 (f. 304)",
+   "object": "nin",
+   "value": "Ama",
+   "date": "1830-10-16",
+   "quote": "con el referido su hijo, y una negritta esclaba de 10. años de hedad, que tiene en su compañia",
+   "speaker": "self"
+  },
+  {
+   "subject": "nin",
+   "predicate": "takes_part_in",
+   "source": "nin",
+   "page": "imagen 1 (f. 304)",
+   "object": "e30",
+   "value": "affected",
+   "date": "1830-10-16",
+   "quote": "con el referido su hijo, y una negritta esclaba de 10. años de hedad, que tiene en su compañia",
+   "speaker": "master"
+  },
+  {
+   "subject": "nin",
+   "predicate": "was_in",
+   "source": "nin",
+   "page": "imagen 1 (f. 304)",
+   "value": "A Coruña",
+   "date": "1830-10-16",
+   "quote": "con el referido su hijo, y una negritta esclaba de 10. años de hedad, que tiene en su compañia",
+   "presence": "lived",
+   "speaker": "master"
+  },
+  {
+   "subject": "raf",
+   "predicate": "native_of",
+   "source": "nin",
+   "page": "imagen 1 (f. 304)",
+   "value": "Puerto Rico",
+   "date": "1830-10-16",
+   "quote": "D.a Rafaela Prieto Viuda, natural dela ciudad de Puerto Rico, y actualmente residente en esta Plaza",
+   "speaker": "self",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "raf",
+   "predicate": "marital_status",
+   "source": "nin",
+   "page": "imagen 1 (f. 304)",
+   "value": "viudo",
+   "date": "1830-10-16",
+   "quote": "D.a Rafaela Prieto Viuda",
+   "speaker": "self"
+  },
+  {
+   "subject": "raf",
+   "predicate": "spouse_of",
+   "source": "nin",
+   "page": "imagen 1 (f. 304)",
+   "object": "agu",
+   "date": "1830-06..1830-09-21",
+   "quote": "en compañia de su marido D.n Juan Ramon Aguirre",
+   "speaker": "self",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "raf",
+   "predicate": "takes_part_in",
+   "source": "nin",
+   "page": "imagen 1 (f. 304)",
+   "object": "e30",
+   "value": "petitioner",
+   "date": "1830-10-16",
+   "quote": "se digne conceder ala esponente su R.l licencia y permiso",
+   "speaker": "self"
+  },
+  {
+   "subject": "ter",
+   "predicate": "was_in",
+   "source": "ter",
+   "page": "imagen 1 (f. 384)",
+   "value": "La Habana",
+   "presence": "bound_for",
+   "date": "1801-09-23",
+   "quote": "para que con una hija y una Negra Esclava pueda embarcarse desde ese a aquel Puerto",
+   "note": "Iban a llevarla allí. No sabemos si llegó.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "con",
+   "predicate": "was_in",
+   "source": "gui",
+   "page": "imagen 9 (f. 762)",
+   "value": "La Habana",
+   "presence": "bound_for",
+   "date": "1803-05-18",
+   "quote": "La mencionada Esclava se llama Maria de la Concepsion, de edad poco mas ó menos de veinte y ocho años, pues siendo vosala no se puede saber con puntualidad la q.e tiene, su Estado Soltera, y deve remitirse à la Havana",
+   "note": "Iban a llevarla allí. No sabemos si llegó.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ana",
+   "predicate": "was_in",
+   "source": "mar",
+   "page": "imagen 1 (f. 274)",
+   "value": "Puerto Rico",
+   "presence": "bound_for",
+   "date": "1808-08-15",
+   "quote": "para que pueda regresarse à dha. su Patria con un Esclavo y Esclava llamados Felix, y Ana",
+   "note": "Iban a llevarla allí. No sabemos si llegó.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "dol",
+   "predicate": "was_in",
+   "source": "dol",
+   "page": "imagen 3 (f. 992)",
+   "value": "Guayana",
+   "presence": "bound_for",
+   "date": "1809-03-14",
+   "quote": "una Esclava y un hijo de esta de tres años",
+   "note": "Iban a llevarla allí. No sabemos si llegó.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lea",
+   "predicate": "was_in",
+   "source": "dol",
+   "page": "imagen 3 (f. 992)",
+   "value": "Guayana",
+   "presence": "bound_for",
+   "date": "1809-03-14",
+   "quote": "una Esclava y un hijo de esta de tres años",
+   "note": "Iban a llevarlo allí. No sabemos si llegó.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lin",
+   "predicate": "was_in",
+   "source": "lin",
+   "page": "imagen 1 (f. 766)",
+   "value": "La Habana",
+   "presence": "bound_for",
+   "date": "1814-02-18",
+   "quote": "por haber cumplido este Servicio, no solo la ha dado libertad: si tambien desea vuelva à reunirse con su Marido en dho. Puerto dela Havana",
+   "note": "Iban a llevarla allí. No sabemos si llegó.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "men",
+   "predicate": "was_in",
+   "source": "men",
+   "page": "imagen 3 (f. 548)",
+   "value": "La Habana",
+   "presence": "bound_for",
+   "date": "1820-09-15",
+   "quote": "tengo una Negra esclava nombrada Juana Mení, y deseando remitirla à la Havana por convenir asi à mi interes; el de su salud",
+   "note": "Iban a llevarla allí. No sabemos si llegó.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "jos",
+   "predicate": "was_in",
+   "source": "jos",
+   "page": "imagen 15 (f. 177)",
+   "value": "La Habana",
+   "presence": "bound_for",
+   "date": "1828-11-10",
+   "quote": "para embarcar á una Negra bozal esclava de su pertenencia, llamada Josefa Catalina, con direccion á la Havana",
+   "note": "Iban a llevarla allí. No sabemos si llegó.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "nin",
+   "predicate": "was_in",
+   "source": "nin",
+   "page": "imagen 1 (f. 304)",
+   "value": "Puerto Rico",
+   "presence": "bound_for",
+   "date": "1830-10-16",
+   "quote": "para poder trasladarse à dha Plaza de Puerto Rico con el referido su hijo, y una negritta esclaba de 10. años de hedad",
+   "note": "Iban a llevarla allí. No sabemos si llegó.",
+   "speaker": "administration"
+  }
+ ],
+ "corrections": [],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Pleito de Antonio José Garcín contra Luis Garcín ante el juez de Sanlúcar de Barrameda, desde el 14 de julio de 1809",
+   "groups": [
+    "LEG.ENSLAVED"
+   ],
+   "place": "Sanlúcar de Barrameda",
+   "seen_in": "AHN, Estado, 3082, Exp.10, imágenes 7-9"
+  },
+  {
+   "what": "Escritura de compra de Josefa Catalina, esclava de Isidro Conceyro",
+   "groups": [
+    "LEG.ENSLAVED"
+   ],
+   "place": "Cádiz",
+   "seen_in": "AGI, Ultramar, 351, N.16, imagen 5"
+  }
+ ],
+ "readings": [
+  {
+   "source": "ter",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "gui",
+   "images_read": "1-14",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mar",
+   "images_read": "1-4",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "dol",
+   "images_read": "1-10",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "gar",
+   "images_read": "1-9",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mat",
+   "images_read": "1-4",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "lin",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "men",
+   "images_read": "1-8",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "rui",
+   "images_read": "1-12",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "jos",
+   "images_read": "1-18",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "nin",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
