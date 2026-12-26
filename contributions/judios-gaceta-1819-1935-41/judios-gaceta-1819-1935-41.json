@@ -1,0 +1,4381 @@
+{
+ "schema": 3,
+ "batch": "judios-gaceta-1819-1935-41",
+ "study": "several",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "judios-gaceta-1819-1935-41/report.md"
+ ],
+ "sources": {
+  "mah83": {
+   "shelfmark": "Gaceta de Madrid, 1819/083",
+   "type": "gazette",
+   "date": "1819-07-10",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1819/083/A00686-00689.pdf",
+   "method": "image"
+  },
+  "mah93": {
+   "shelfmark": "Gaceta de Madrid, 1819/093",
+   "type": "gazette",
+   "date": "1819-08-03",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1819/093/A00773-00773.pdf",
+   "method": "image"
+  },
+  "mah99": {
+   "shelfmark": "Gaceta de Madrid, 1819/099",
+   "type": "gazette",
+   "date": "1819-08-17",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1819/099/A00821-00821.pdf",
+   "method": "image"
+  },
+  "cad28": {
+   "shelfmark": "Gaceta de Madrid, 1828/051",
+   "type": "gazette",
+   "date": "1828-04-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1828/051/A00203-00203.pdf",
+   "method": "image"
+  },
+  "sev51": {
+   "shelfmark": "Gaceta de Madrid, 1851/6144",
+   "type": "gazette",
+   "date": "1851-05-10",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1851/6144/A00003-00003.pdf",
+   "method": "image"
+  },
+  "mal56": {
+   "shelfmark": "Gaceta de Madrid, 1856/1172",
+   "type": "gazette",
+   "date": "1856-03-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1856/1172/A00004-00004.pdf",
+   "method": "image"
+  },
+  "mel58": {
+   "shelfmark": "Gaceta de Madrid, 1858/125",
+   "type": "gazette",
+   "date": "1858-05-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1858/125/A00004-00004.pdf",
+   "method": "image"
+  },
+  "tol60": {
+   "shelfmark": "Gaceta de Madrid, 1860/067",
+   "type": "gazette",
+   "date": "1860-03-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1860/067/A00004-00004.pdf",
+   "method": "image"
+  },
+  "jov61": {
+   "shelfmark": "Gaceta de Madrid, 1861/344",
+   "type": "gazette",
+   "date": "1861-12-10",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1861/344/A00004-00004.pdf",
+   "method": "image"
+  },
+  "ben61": {
+   "shelfmark": "Gaceta de Madrid, 1861/356",
+   "type": "gazette",
+   "date": "1861-12-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1861/356/A00004-00004.pdf",
+   "method": "image"
+  },
+  "her62": {
+   "shelfmark": "Gaceta de Madrid, 1862/196",
+   "type": "gazette",
+   "date": "1862-07-15",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1862/196/A00004-00004.pdf",
+   "method": "image"
+  },
+  "jov63": {
+   "shelfmark": "Gaceta de Madrid, 1863/127",
+   "type": "gazette",
+   "date": "1863-05-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1863/127/A00004-00004.pdf",
+   "method": "image"
+  },
+  "ser64": {
+   "shelfmark": "Gaceta de Madrid, 1864/345",
+   "type": "gazette",
+   "date": "1864-12-10",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1864/345/A00004-00004.pdf",
+   "method": "image"
+  },
+  "rub65": {
+   "shelfmark": "Gaceta de Madrid, 1865/204",
+   "type": "gazette",
+   "date": "1865-07-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1865/204/A00004-00004.pdf",
+   "method": "image"
+  },
+  "ori66": {
+   "shelfmark": "Gaceta de Madrid, 1866/085",
+   "type": "gazette",
+   "date": "1866-03-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1866/085/A00004-00004.pdf",
+   "method": "image"
+  },
+  "hol69": {
+   "shelfmark": "Gaceta de Madrid, 1869/036",
+   "type": "gazette",
+   "date": "1869-02-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1869/036/A00004-00004.pdf",
+   "method": "image"
+  },
+  "com69": {
+   "shelfmark": "Gaceta de Madrid, 1869/200",
+   "type": "gazette",
+   "date": "1869-07-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1869/200/A00004-00004.pdf",
+   "method": "image"
+  },
+  "n71a": {
+   "shelfmark": "Gaceta de Madrid, 1871/149",
+   "type": "gazette",
+   "date": "1871-05-29",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1871/149/A01225-01225.pdf",
+   "method": "image"
+  },
+  "n71b": {
+   "shelfmark": "Gaceta de Madrid, 1871/231",
+   "type": "gazette",
+   "date": "1871-08-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1871/231/A00575-00575.pdf",
+   "method": "image"
+  },
+  "n71c": {
+   "shelfmark": "Gaceta de Madrid, 1871/255",
+   "type": "gazette",
+   "date": "1871-09-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1871/255/A00863-00863.pdf",
+   "method": "image"
+  },
+  "n71d": {
+   "shelfmark": "Gaceta de Madrid, 1871/286",
+   "type": "gazette",
+   "date": "1871-10-13",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1871/286/A00145-00145.pdf",
+   "method": "image"
+  },
+  "n72": {
+   "shelfmark": "Gaceta de Madrid, 1872/263",
+   "type": "gazette",
+   "date": "1872-09-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/263/A00833-00833.pdf",
+   "method": "image"
+  },
+  "n73a": {
+   "shelfmark": "Gaceta de Madrid, 1873/119",
+   "type": "gazette",
+   "date": "1873-04-29",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/119/A00255-00255.pdf",
+   "method": "image"
+  },
+  "n73b": {
+   "shelfmark": "Gaceta de Madrid, 1873/283",
+   "type": "gazette",
+   "date": "1873-10-10",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/283/A00083-00083.pdf",
+   "method": "image"
+  },
+  "n75": {
+   "shelfmark": "Gaceta de Madrid, 1875/273",
+   "type": "gazette",
+   "date": "1875-09-30",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/273/A00907-00907.pdf",
+   "method": "image"
+  },
+  "n76": {
+   "shelfmark": "Gaceta de Madrid, 1876/137",
+   "type": "gazette",
+   "date": "1876-05-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1876/137/A00451-00451.pdf",
+   "method": "image"
+  },
+  "n82": {
+   "shelfmark": "Gaceta de Madrid, 1882/224",
+   "type": "gazette",
+   "date": "1882-08-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1882/224/A00491-00491.pdf",
+   "method": "image"
+  },
+  "ro21": {
+   "shelfmark": "Gaceta de Madrid, 1921/253",
+   "type": "gazette",
+   "date": "1921-09-10",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1921/253/A01003-01003.pdf",
+   "method": "image"
+  },
+  "n24": {
+   "shelfmark": "Gaceta de Madrid, 1924/033",
+   "type": "gazette",
+   "date": "1924-02-02",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1924/033/A00597-00597.pdf",
+   "method": "image"
+  },
+  "prof35": {
+   "shelfmark": "Gaceta de Madrid, 1935/079",
+   "type": "gazette",
+   "date": "1935-03-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1935/079/A02260-02260.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "mer": {
+   "name": "Abraham Mergent",
+   "level": "main",
+   "summary_es": "Judío que llegó a Mahón desde Argel en 1819, en un barco con otros 28 judíos. Murió en el lazareto a los dos días de llegar.",
+   "sex": "male",
+   "spellings": [
+    "Abrahan Mergent"
+   ]
+  },
+  "ham": {
+   "name": "Hamet Benali Marroquin",
+   "level": "connected",
+   "summary_es": "Capitán de la bombarda Masauda. En 1819 llevó a 29 judíos de Argel a Mahón.",
+   "sex": "male"
+  },
+  "sar": {
+   "name": "Miguel de Sarachaga",
+   "level": "connected",
+   "summary_es": "Firmó en 1819 la carta de la junta de Sanidad de Mahón sobre los judíos llegados de Argel.",
+   "sex": "male"
+  },
+  "car": {
+   "name": "Joaquín Carreras",
+   "level": "background",
+   "summary_es": "Médico consultor en Mahón. En 1819 examinó el cuerpo de Abraham Mergent.",
+   "sex": "male",
+   "spellings": [
+    "Joaquin Carreras"
+   ]
+  },
+  "alz": {
+   "name": "Jorge Alzina",
+   "level": "background",
+   "summary_es": "Médico del lazareto de Mahón. En 1819 examinó el cuerpo de Abraham Mergent.",
+   "sex": "male"
+  },
+  "cam": {
+   "name": "Juan Camps y Mercadal",
+   "level": "background",
+   "summary_es": "Cirujano interino del lazareto de Mahón. En 1819 examinó el cuerpo de Abraham Mergent.",
+   "sex": "male"
+  },
+  "ca1": {
+   "descriptor": "Judío de Argel bautizado en Cádiz en 1828",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Judío nacido en Argel. El obispo de Cádiz lo bautizó en abril de 1828 ante mucha gente. La noticia no da su nombre."
+  },
+  "ay1": {
+   "name": "Josef Aymerich",
+   "level": "connected",
+   "summary_es": "Gobernador político y militar de Cádiz. En 1828 fue padrino de un judío de Argel que se bautizó.",
+   "sex": "male"
+  },
+  "ay2": {
+   "name": "Carlos Aymerich",
+   "level": "background",
+   "summary_es": "Hijo del gobernador de Cádiz. En 1828 fue padrino de confirmación de un judío de Argel.",
+   "sex": "male",
+   "spellings": [
+    "Cárlos Aymerich"
+   ]
+  },
+  "sv1": {
+   "name": "Manuel Judas Fernando Rafael",
+   "level": "main",
+   "summary_es": "Judío bautizado en la catedral de Sevilla en 1851 con estos cuatro nombres. La noticia no dice cómo se llamaba antes.",
+   "sex": "male"
+  },
+  "goy": {
+   "name": "Manuel Goyoneta",
+   "level": "connected",
+   "summary_es": "En 1851 fue padrino de un judío que se bautizó en la catedral de Sevilla.",
+   "sex": "male"
+  },
+  "mor": {
+   "name": "Morcillo",
+   "level": "connected",
+   "summary_es": "Brigadier y gobernador de Melilla. En 1858 mandó salir un lanchón a salvar a ocho moros y seis judíos."
+  },
+  "tol": {
+   "name": "Samuel Toledano",
+   "level": "main",
+   "summary_es": "Judío que iba a bautizarse en Madrid en 1860, el día en que cumplía 36 años, con los nombres de Vicente Tomás.",
+   "sex": "male",
+   "aliases": [
+    "Vicente Tomás"
+   ]
+  },
+  "jac": {
+   "name": "Jacob Benamor",
+   "level": "main",
+   "summary_es": "Judío de Gibraltar, de 19 años. Se bautizó en Madrid en 1861, once años después que su hermano Juan.",
+   "sex": "male"
+  },
+  "jub": {
+   "name": "Juan Benamor",
+   "level": "main",
+   "summary_es": "Judío que se bautizó hacia 1850. Los reyes fueron sus padrinos. Era hermano mayor de Jacob.",
+   "sex": "male"
+  },
+  "le1": {
+   "name": "Emilio de Leda",
+   "level": "main",
+   "summary_es": "Hermano de Victorine y de Desire. En 1862, con 20 años, iba a bautizarse con ellos en Madrid. El periódico los llama israelitas.",
+   "sex": "male"
+  },
+  "le2": {
+   "name": "Victorine de Leda",
+   "level": "main",
+   "summary_es": "Hermano o hermana de Emilio y de Desire. En 1862, con 22 años, iba a bautizarse con ellos en Madrid. El periódico los llama israelitas."
+  },
+  "le3": {
+   "name": "Desire de Leda",
+   "level": "main",
+   "summary_es": "Hermano o hermana de Emilio y de Victorine. En 1862, con 24 años, iba a bautizarse con ellos en Madrid. El periódico los llama israelitas."
+  },
+  "alf": {
+   "name": "Alfonso",
+   "level": "main",
+   "summary_es": "Judío joven que se bautizó en Madrid en 1863. Los reyes fueron los padrinos y eligieron su nombre. No consta cómo se llamaba antes.",
+   "sex": "male"
+  },
+  "ser": {
+   "name": "Salomón Serfati",
+   "level": "main",
+   "summary_es": "Judío que se bautizó en Valencia en 1864, en una iglesia llena de gente. Le pusieron Salvador.",
+   "sex": "male",
+   "aliases": [
+    "Salvador"
+   ],
+   "spellings": [
+    "Salomon Serfati"
+   ]
+  },
+  "brt": {
+   "name": "Vicente Bartual",
+   "level": "connected",
+   "summary_es": "Cura de los Santos Juanes de Valencia. En 1864 enseñó la doctrina y bautizó a Salomón Serfati.",
+   "sex": "male"
+  },
+  "gin": {
+   "name": "Basilio Giner",
+   "level": "connected",
+   "summary_es": "En 1864 fue padrino, con su mujer, del judío Salomón Serfati en Valencia.",
+   "sex": "male"
+  },
+  "rub": {
+   "name": "Rubén Toledano",
+   "level": "main",
+   "summary_es": "Judío de 21 años, de familia de Orán. Era rabino, lo apartaron del cargo y vino a España a bautizarse. Lo hizo en Madrid en 1865.",
+   "sex": "male",
+   "aliases": [
+    "Francisco de Paula"
+   ],
+   "spellings": [
+    "Ruben Toledano"
+   ]
+  },
+  "dia": {
+   "name": "Nathan Dias Brandao",
+   "level": "main",
+   "summary_es": "Presidente del Consejo de Ancianos de una comunidad judía de Ámsterdam. En 1868 pidió a España que anulara la expulsión de 1492.",
+   "sex": "male"
+  },
+  "pin": {
+   "name": "B. A. de Pinto",
+   "level": "main",
+   "summary_es": "Miembro de una comunidad judía de Ámsterdam. En 1868 firmó la petición a España para anular la expulsión de 1492."
+  },
+  "n1": {
+   "name": "Abraham Bendrao",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1871.",
+   "sex": "male"
+  },
+  "o0": {
+   "name": "Josef Ovadia Edery",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1871.",
+   "sex": "male"
+  },
+  "o1": {
+   "name": "Semtob Benchinol Levi",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1871.",
+   "sex": "male"
+  },
+  "o2": {
+   "name": "Mordojay Ovadia Edery",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1871.",
+   "sex": "male"
+  },
+  "o3": {
+   "name": "Jacob Salama Rofé",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1871.",
+   "sex": "male"
+  },
+  "o4": {
+   "name": "Menchen Ovadia Edery",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1871.",
+   "sex": "male",
+   "spellings": [
+    "Menohen Ovadia Edery"
+   ]
+  },
+  "o5": {
+   "name": "Josef Salama Rofé",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1871.",
+   "sex": "male"
+  },
+  "o6": {
+   "name": "Aharon Ovadia Edery",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1871.",
+   "sex": "male"
+  },
+  "o7": {
+   "name": "Abraham Aserad Mengualid",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1871.",
+   "sex": "male"
+  },
+  "o8": {
+   "name": "Juda Ovadia Benzuyan",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1871.",
+   "sex": "male"
+  },
+  "n2": {
+   "name": "Rubén Bentolina",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1871.",
+   "sex": "male",
+   "spellings": [
+    "Ruben Bentolina"
+   ]
+  },
+  "n3": {
+   "name": "Abraham Benmiara",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1871.",
+   "sex": "male"
+  },
+  "q0": {
+   "name": "Abraham Achuel",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1872.",
+   "sex": "male",
+   "spellings": [
+    "Abrahan Achuel"
+   ]
+  },
+  "q1": {
+   "name": "Abraham Jadiva",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1872.",
+   "sex": "male",
+   "spellings": [
+    "Abrahan Jadiva"
+   ]
+  },
+  "q2": {
+   "name": "Aron Garzón",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1872.",
+   "sex": "male",
+   "spellings": [
+    "Aron Garzon"
+   ]
+  },
+  "q3": {
+   "name": "Moses Benjamin",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1872.",
+   "sex": "male"
+  },
+  "q4": {
+   "name": "Sason Bentolila",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1872.",
+   "sex": "male"
+  },
+  "n4": {
+   "name": "Abraham Benasaya",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1873.",
+   "sex": "male"
+  },
+  "n5": {
+   "name": "Santo Bito",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1873.",
+   "sex": "male"
+  },
+  "n6": {
+   "name": "José Nacar Monghui Secror",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1875.",
+   "sex": "male"
+  },
+  "n7": {
+   "name": "Abraham Belonier",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1875.",
+   "sex": "male"
+  },
+  "n8": {
+   "name": "Mordejai Bensimon",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1876.",
+   "sex": "male"
+  },
+  "n9": {
+   "name": "José Berracaza",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1876.",
+   "sex": "male"
+  },
+  "n10": {
+   "name": "Solimán Benisley",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1876.",
+   "sex": "male",
+   "spellings": [
+    "Soliman Benisley"
+   ]
+  },
+  "n11": {
+   "name": "Moisés Acrich Benasayag",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1882.",
+   "sex": "male"
+  },
+  "n12": {
+   "name": "Isaac Bendelac y Larsy",
+   "level": "main",
+   "summary_es": "Judío que consiguió la nacionalidad española por decreto en 1924.",
+   "sex": "male"
+  },
+  "raf": {
+   "name": "Rafaela García de la Cruz",
+   "level": "connected",
+   "summary_es": "Profesora. En 1921 protestó, en nombre de una congregación de maestros de Madrid, porque judíos y musulmanes no tenían que examinarse de Religión.",
+   "sex": "female",
+   "spellings": [
+    "Rafaela Garcia de la Cruz"
+   ]
+  },
+  "cor": {
+   "name": "Menahen Coriat Bendahan",
+   "level": "main",
+   "summary_es": "Profesor de estudios talmúdicos en el instituto de Ceuta, nombrado en 1935 para los alumnos judíos.",
+   "sex": "male"
+  }
+ },
+ "collectives": {
+  "cmah": {
+   "description_es": "Los 29 judíos que llegaron de Argel al lazareto de Mahón en 1819",
+   "type": "people_named_together",
+   "place": "Mahón",
+   "source": "mah83",
+   "page": "pp. 686-689"
+  },
+  "cmal": {
+   "description_es": "Judíos y árabes recogidos en el ayuntamiento de Málaga tras un naufragio en 1856",
+   "type": "people_named_together",
+   "place": "Málaga",
+   "source": "mal56",
+   "page": "p. 4"
+  },
+  "cmej": {
+   "description_es": "Seis judíos que iban en un cárabo que casi se hunde ante Melilla en 1858",
+   "type": "people_named_together",
+   "place": "Melilla",
+   "source": "mel58",
+   "page": "p. 4"
+  },
+  "cmem": {
+   "description_es": "Ocho moros de Beni Sicar que iban en un cárabo que casi se hunde ante Melilla en 1858",
+   "type": "people_named_together",
+   "place": "Melilla",
+   "source": "mel58",
+   "page": "p. 4"
+  },
+  "cori": {
+   "description_es": "Judíos de Turquía que seguían hablando castellano en 1866",
+   "type": "community",
+   "place": "Estambul",
+   "source": "ori66",
+   "page": "p. 4"
+  },
+  "chol": {
+   "description_es": "Congregación de judíos de Ámsterdam descendientes de expulsados de España",
+   "type": "community",
+   "place": "Ámsterdam",
+   "source": "hol69",
+   "page": "p. 4"
+  },
+  "ccom": {
+   "description_es": "Judíos que, según un periódico, fueron a Madrid en 1869 a comprar terrenos",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "source": "com69",
+   "page": "p. 4"
+  },
+  "cro": {
+   "description_es": "Alumnos y alumnas musulmanes y judíos de las plazas españolas de África y del protectorado que querían ser maestros en 1921",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "ro21",
+   "page": "p. 1003"
+  }
+ },
+ "events": {
+  "mah": {
+   "title_es": "Encierran en el lazareto de Mahón a 29 judíos llegados de Argel, donde había peste",
+   "type": "MEASURE",
+   "date": "1819-06-07..1819-07-28",
+   "place": "Mahón",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Llegaron el 6 de junio en la bombarda Masauda, tras nueve días de viaje. En Argel morían de peste de 25 a 30 personas al día. Los pusieron entre dos murallas de 27 pies, con guardas. Uno, Abraham Mergent, murió el día 8. Quemaron su ropa. A los otros 28 los dejaron incomunicados 50 días desde esa muerte. La noticia no dice por qué viajaban ni adónde fueron después.",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "impacts": [
+    {
+     "group_code": "REL.JEW",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Mahón"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "cad": {
+   "title_es": "El obispo de Cádiz bautiza a un judío de Argel ante mucha gente",
+   "type": "OWN_ACTION",
+   "date": "1828-04-11",
+   "place": "Cádiz",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El gobernador fue su padrino y el hijo del gobernador lo fue en la confirmación. Los capuchinos lo habían preparado, pagados por el obispo. La noticia celebra la conversión, pero no da el nombre del bautizado ni dice qué pensaba. El día 11 se lee mal en la imagen.",
+   "source": "cad28",
+   "page": "p. 203",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  "sev": {
+   "title_es": "El arzobispo de Sevilla bautiza a un judío en la catedral",
+   "type": "OWN_ACTION",
+   "date": "1851-05-05",
+   "place": "Sevilla",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Salió del colegio de San Miguel con su catequista, el cura de Santa Catalina, y con su padrino. Llamó tres veces a la puerta mayor. Lo recibieron el arzobispo y el cabildo. Le pusieron una túnica blanca y lo confirmaron. Después hubo un refresco en el palacio. La noticia no dice de dónde era.",
+   "source": "sev51",
+   "page": "p. 3",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  "mal": {
+   "title_es": "Málaga acoge en el ayuntamiento a judíos y árabes que habían naufragado",
+   "type": "RELIEF",
+   "date": "1856-03-01..1856-03-15",
+   "place": "Málaga",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El gobernador los ayudó primero y después el ayuntamiento, hasta que pudieran embarcar otra vez. La noticia no dice cuántos eran, de dónde venían ni qué barco se hundió.",
+   "source": "mal56",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "impacts": [
+    {
+     "group_code": "REL.JEW",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "mel": {
+   "title_es": "Un lanchón de Melilla salva a seis judíos y ocho moros a punto de ahogarse",
+   "type": "RELIEF",
+   "date": "1858-04-14..1858-04-15",
+   "place": "Melilla",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Iban en un cárabo muy cargado de cueros, pasas y cera. Tiraron la carga al mar para salvarse y, según se decía, también 200 duros. El lanchón perdió el timón y todos acabaron en las islas Chafarinas. Los judíos se quedaron allí. Los moros volvieron por Melilla a su tierra.",
+   "source": "mel58",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "impacts": [
+    {
+     "group_code": "REL.JEW",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Melilla"
+    },
+    {
+     "place": "Islas Chafarinas"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "toe": {
+   "title_es": "El vicario de Madrid anuncia el bautismo de Samuel Toledano",
+   "type": "OWN_ACTION",
+   "date": "1860-03-07",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Iba a ser en la parroquia de San Martín, a las nueve y media de la mañana, el día en que cumplía 36 años. La noticia es de ese mismo día y no dice de dónde era.",
+   "source": "tol60",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  "ben": {
+   "title_es": "Jacob Benamor, judío de Gibraltar, se bautiza en Madrid con los reyes de padrinos",
+   "type": "OWN_ACTION",
+   "date": "1861-12-21",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Fue en la parroquia de San Sebastián. Tenía 19 años y su familia vivía bien en Gibraltar. Según el periódico, le influyeron sus amigos católicos y el ejemplo de su hermano Juan. Los reyes no fueron: mandaron a un empleado de palacio.",
+   "source": "ben61",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  "her": {
+   "title_es": "Anuncian en Madrid el bautismo de tres hermanos judíos en Atocha",
+   "type": "OWN_ACTION",
+   "date": "1862-07-15",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Eran Emilio, Victorine y Desire de Leda, de 20, 22 y 24 años. Los reyes serían los padrinos, con la duquesa de Humanes en su lugar. Los bautizaría el patriarca de las Indias. La noticia no dice de dónde eran.",
+   "source": "her62",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  "jov": {
+   "title_es": "Bautizan en Madrid a un joven judío y los reyes le ponen el nombre de Alfonso",
+   "type": "OWN_ACTION",
+   "date": "1863-05-05",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Fue en la parroquia de San Martín. Los reyes eran los padrinos y mandaron en su lugar al secretario de la intendencia de Palacio, Cos-Gayón. La noticia no da su nombre anterior ni su origen.",
+   "source": "jov63",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  "srf": {
+   "title_es": "Salomón Serfati, judío, se bautiza en Valencia en una iglesia llena",
+   "type": "OWN_ACTION",
+   "date": "1864-12-07",
+   "place": "Valencia",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Duró de las diez a las doce y media, en los Santos Juanes. Le pusieron Salvador. El cura Vicente Bartual le había enseñado la doctrina. Fueron padrinos Basilio Giner y su mujer, parientes del conde de Parcent. La noticia no dice de dónde era ni su edad.",
+   "source": "ser64",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  "rue": {
+   "title_es": "Rubén Toledano, rabino apartado de su cargo, se bautiza en Madrid",
+   "type": "OWN_ACTION",
+   "date": "1865-07-01..1865-07-21",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Según el periódico, era de una familia rica de Orán. Sus sermones hicieron sospechar a otros rabinos y el gran rabino le quitó el cargo. Dejó familia y dinero y vino a vivir de la caridad. Hablaba algo de español y sabía francés, hebreo y árabe. Fue padrino el infante Francisco de Paula. El periódico pide que alguien le dé un medio de vida.",
+   "source": "rub65",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "places_affected": [
+    {
+     "place": "Madrid"
+    },
+    {
+     "place": "Orán"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "ori": {
+   "title_es": "La Gaceta descubre a los lectores que los judíos de Turquía aún hablan castellano",
+   "type": "EVERYDAY",
+   "date": "1866-03-26",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Copia un párrafo del Jornal israelita de Constantinopla. Cuenta que dos enviados de España a una conferencia de sanidad, A. M. Segovia y P. F. Monlau, preguntaron por la comunidad judía española de Turquía. La Gaceta se fija en la lengua. No propone que vuelvan.",
+   "source": "ori66",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "places_affected": [
+    {
+     "place": "Estambul"
+    },
+    {
+     "place": "Esmirna"
+    },
+    {
+     "place": "Salónica"
+    }
+   ]
+  },
+  "hol": {
+   "title_es": "Judíos de Ámsterdam piden a España que anule la expulsión de 1492",
+   "type": "OWN_ACTION",
+   "date": "1868-12",
+   "place": "Madrid",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Felicitan al Gobierno por la libertad religiosa y le piden que revoque el edicto. Dicen que no quieren volver: Holanda los ha tratado como hijos tres siglos y allí están enterrados sus padres. Lo hacen por respeto a sus antepasados. Firman Nathan Dias Brandao, B. A. de Pinto y 135 más. La Gaceta lo publicó en febrero de 1869.",
+   "source": "hol69",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    },
+    {
+     "place": "Ámsterdam"
+    }
+   ]
+  },
+  "com": {
+   "title_es": "Un periódico dice que unos judíos quieren hacer un barrio con sinagoga en Madrid",
+   "type": "EVERYDAY",
+   "date": "1869-07-19",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "description_es": "Habrían llegado para comprar terrenos al norte de la ciudad, con casas, sinagoga, bazares y mercado. La Gaceta lo copia de otro periódico y dice «parece». No da nombres ni origen, ni sabemos si compraron algo.",
+   "source": "com69",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  "e1": {
+   "title_es": "Abraham Bendrao, judío, consigue la nacionalidad española",
+   "type": "GRACE",
+   "date": "1871-05-25",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La había pedido él. La nacionalidad no valía hasta que jurara fidelidad a la Constitución y renunciara a cualquier otra bandera. El decreto no dice de dónde era ni dónde vivía. Era «de cuarta clase», según el decreto. Lo firma Práxedes Mateo Sagasta.",
+   "source": "n71a",
+   "page": "p. 1225",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "impacts": [
+    {
+     "group_code": "REL.JEW",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "scope_ordered": "person"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "e2": {
+   "title_es": "Nueve judíos consiguen la nacionalidad española el mismo día",
+   "type": "GRACE",
+   "date": "1871-08-14",
+   "place": "La Granja de San Ildefonso",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Hay un decreto para cada uno, con las mismas palabras. Cinco llevan el apellido Ovadia y dos son Salama Rofé, pero ningún decreto dice que fueran parientes. La nacionalidad no valía hasta que juraran fidelidad a la Constitución y renunciaran a cualquier otra bandera. El decreto no dice de dónde eran ni dónde vivían. Era «de cuarta clase», según el decreto. Lo firma Manuel Ruiz Zorrilla.",
+   "source": "n71b",
+   "page": "p. 575",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "impacts": [
+    {
+     "group_code": "REL.JEW",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "scope_ordered": "person"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "e3": {
+   "title_es": "Rubén Bentolina, judío, consigue la nacionalidad española",
+   "type": "GRACE",
+   "date": "1871-09-07",
+   "place": "Valencia",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El rey firmó el decreto en Valencia. La nacionalidad no valía hasta que jurara fidelidad a la Constitución y renunciara a cualquier otra bandera. El decreto no dice de dónde era ni dónde vivía. Lo firma Manuel Ruiz Zorrilla.",
+   "source": "n71c",
+   "page": "p. 863",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "impacts": [
+    {
+     "group_code": "REL.JEW",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "scope_ordered": "person"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "e4": {
+   "title_es": "Abraham Benmiara, judío, consigue la nacionalidad española",
+   "type": "GRACE",
+   "date": "1871-10-11",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La había pedido él. La nacionalidad no valía hasta que jurara fidelidad a la Constitución y renunciara a cualquier otra bandera. El decreto no dice de dónde era ni dónde vivía. Era «de cuarta clase», según el decreto. Lo firma Francisco de P. Candau.",
+   "source": "n71d",
+   "page": "p. 145",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "impacts": [
+    {
+     "group_code": "REL.JEW",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "scope_ordered": "person"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "e5": {
+   "title_es": "Cinco judíos consiguen la nacionalidad española con un solo decreto",
+   "type": "GRACE",
+   "date": "1872-08-25",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Son Abraham Achuel, Abraham Jadiva, Aron Garzón, Moses Benjamin y Sason Bentolila. La nacionalidad no valía hasta que juraran fidelidad a la Constitución y renunciaran a cualquier otra bandera. El decreto no dice de dónde eran ni dónde vivían. Lo firma Manuel Ruiz Zorrilla.",
+   "source": "n72",
+   "page": "p. 833",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "impacts": [
+    {
+     "group_code": "REL.JEW",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "scope_ordered": "person"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "e6": {
+   "title_es": "La República da la nacionalidad española a Abraham Benasaya, judío",
+   "type": "GRACE",
+   "date": "1873-04-26",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La había pedido él. La nacionalidad no valía hasta que jurara fidelidad a la Constitución y renunciara a cualquier otra bandera. El decreto no dice de dónde era ni dónde vivía. Lo firma Francisco Pi y Margall.",
+   "source": "n73a",
+   "page": "p. 255",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "impacts": [
+    {
+     "group_code": "REL.JEW",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "scope_ordered": "person"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "e7": {
+   "title_es": "La República da la nacionalidad española a Santo Bito, judío",
+   "type": "GRACE",
+   "date": "1873-10-05",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El decreto lo llama «israelita»; los demás dicen «hebreo». La nacionalidad no valía hasta que jurara fidelidad a la Constitución y renunciara a cualquier otra bandera. El decreto no dice de dónde era ni dónde vivía. Lo firma Eleuterio Maisonnave.",
+   "source": "n73b",
+   "page": "p. 83",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "impacts": [
+    {
+     "group_code": "REL.JEW",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "scope_ordered": "person"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "e8": {
+   "title_es": "José Nacar y Abraham Belonier, judíos, consiguen la nacionalidad española",
+   "type": "GRACE",
+   "date": "1875-09-27",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La habían pedido ellos. La nacionalidad no valía hasta que juraran fidelidad a la Constitución y renunciaran a cualquier otra bandera. El decreto no dice de dónde eran ni dónde vivían. Era «de cuarta clase», según el decreto. Lo firma Francisco Romero y Robledo.",
+   "source": "n75",
+   "page": "p. 907",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "impacts": [
+    {
+     "group_code": "REL.JEW",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "scope_ordered": "person"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "e9": {
+   "title_es": "Tres judíos consiguen la nacionalidad española el mismo día",
+   "type": "GRACE",
+   "date": "1876-04-25",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Un decreto es para Mordejai Bensimon y José Berracaza, y otro para Solimán Benisley. La nacionalidad no valía hasta que juraran fidelidad a la Constitución y renunciaran a cualquier otra bandera. El decreto no dice de dónde eran ni dónde vivían. Era «de cuarta clase», según el decreto. Lo firma Francisco Romero y Robledo.",
+   "source": "n76",
+   "page": "p. 451",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "impacts": [
+    {
+     "group_code": "REL.JEW",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "scope_ordered": "person"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "e10": {
+   "title_es": "Moisés Acrich Benasayag, judío, consigue la nacionalidad española",
+   "type": "GRACE",
+   "date": "1882-08-10",
+   "place": "Comillas",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El rey firmó el decreto en Comillas. La nacionalidad no valía hasta que jurara fidelidad a la Constitución y renunciara a cualquier otra bandera. El decreto no dice de dónde era ni dónde vivía. Era «de cuarta clase», según el decreto. Lo firma Venancio González.",
+   "source": "n82",
+   "page": "p. 491",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "impacts": [
+    {
+     "group_code": "REL.JEW",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "scope_ordered": "person"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "e11": {
+   "title_es": "Isaac Bendelac, judío de Tetuán, consigue la nacionalidad española",
+   "type": "GRACE",
+   "date": "1924-02-01",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Había nacido en Tetuán. La nacionalidad no valía hasta que jurara fidelidad a la Constitución y renunciara a cualquier otra bandera. El decreto no dice dónde vivía. Lo firma Miguel Primo de Rivera.",
+   "source": "n24",
+   "page": "p. 597",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "impacts": [
+    {
+     "group_code": "REL.JEW",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "scope_ordered": "person"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "ro": {
+   "title_es": "Los judíos y musulmanes pueden ser maestros sin examen de Religión, pero solo para los suyos",
+   "type": "RULE",
+   "date": "1921-09-01",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "En julio de 1921 se les había librado de estudiar Religión. La Congregación Mariana del Magisterio protestó. El ministro Silió mantuvo la dispensa, pero les prohibió ser maestros nacionales en la Península. En las plazas de África y en el protectorado solo podrían enseñar a niños de su religión.",
+   "source": "ro21",
+   "page": "p. 1003",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW",
+    "REL.MUSLIM"
+   ],
+   "impacts": [
+    {
+     "group_code": "REL.JEW",
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "REL.MUSLIM",
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "REL.JEW",
+     "domain": "worship",
+     "direction": "eases",
+     "mechanism": "exempt",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "REL.MUSLIM",
+     "domain": "worship",
+     "direction": "eases",
+     "mechanism": "exempt",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    },
+    {
+     "place": "Marruecos"
+    }
+   ]
+  },
+  "pro": {
+   "title_es": "El instituto de Ceuta tiene un profesor de Talmud para sus alumnos judíos",
+   "type": "MEASURE",
+   "date": "1935-03-13",
+   "place": "Ceuta",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La República nombró a Menahen Coriat Bendahan a propuesta de los profesores del instituto. Era un puesto interino, en la sección de «Bachillerato indígena», hasta el 30 de septiembre. Cobraba 4.000 pesetas al año.",
+   "source": "prof35",
+   "page": "p. 2260",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW"
+   ],
+   "impacts": [
+    {
+     "group_code": "REL.JEW",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "cmah",
+   "predicate": "group",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "con 29 pasageros hebreos procedentes de Argel",
+   "date": "1819-06-06",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mer",
+   "predicate": "group",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "inspeccionado el cadaver del pasagero hebreo Abrahan Mergent",
+   "date": "1819-06-09",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmah",
+   "predicate": "size",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "con 29 pasageros hebreos procedentes de Argel",
+   "date": "1819-06-06",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "29 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmah",
+   "predicate": "size",
+   "source": "mah93",
+   "page": "p. 773",
+   "quote": "los 28 pasageros hebreos procedentes de Argel",
+   "date": "1819-06-25",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "28 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmah",
+   "predicate": "was_in",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "con 29 pasageros hebreos procedentes de Argel en nueve dias de navegacion",
+   "date": "1819-05-28..1819-05-31",
+   "speaker": "administration",
+   "value": "Argel",
+   "presence": "left",
+   "note": "Fecha calculada: los médicos dicen que Mergent salió diez días antes y la junta que el viaje duró nueve.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmah",
+   "predicate": "was_in",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "El 7 se desembarcaron los pasageros en Cala-Taulera",
+   "date": "1819-06-07",
+   "speaker": "administration",
+   "value": "Cala Taulera (Mahón)",
+   "presence": "arrived",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmah",
+   "predicate": "tied_to",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "El dia 6 del corriente fondeó en Cala-Taulera la bombarda Masauda, su capitan Hamet Benali Marroquin, en lastre, y con 29 pasageros hebreos",
+   "date": "1819-06-06",
+   "speaker": "administration",
+   "object": "ham",
+   "value": "Viajaron en su barco",
+   "tie_kind": "other",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmah",
+   "predicate": "takes_part_in",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "fueron colocados en una de las divisiones del departamento de patente apestada",
+   "date": "1819-06-07",
+   "speaker": "administration",
+   "object": "mah",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mer",
+   "predicate": "takes_part_in",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "uno de ellos llamado Abraham Mergent se declaró con alguna indisposicion, que atribuia al fuerte mareo que habia sufrido en el viage",
+   "date": "1819-06-07",
+   "speaker": "administration",
+   "object": "mah",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mer",
+   "predicate": "member_of",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "uno de ellos llamado Abraham Mergent",
+   "date": "1819-06-08",
+   "speaker": "administration",
+   "object": "cmah",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mer",
+   "predicate": "death",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "falleció el paciente á las cuatro y media de la tarde del mismo dia",
+   "date": "1819-06-08",
+   "speaker": "administration",
+   "place": "Mahón",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mer",
+   "predicate": "was_in",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "uno de ellos llamado Abraham Mergent se declaró con alguna indisposicion, que atribuia al fuerte mareo que habia sufrido en el viage",
+   "date": "1819-06-08",
+   "speaker": "administration",
+   "value": "Mahón",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mer",
+   "predicate": "health",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "caracterizar la enfermedad del difunto de una calentura pútrida maligna con sospechas de peste",
+   "date": "1819-06-08",
+   "speaker": "administration",
+   "value": "Los médicos escribieron «calentura pútrida maligna con sospechas de peste»",
+   "note": "Las noticias de agosto ya dicen que murió de peste.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mer",
+   "predicate": "burial",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "En su vista se procedió al entierro del cadaver en la forma prevenida por reglamento",
+   "date": "1819-06-09",
+   "speaker": "administration",
+   "place": "Mahón",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mer",
+   "predicate": "other",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "que atribuia al fuerte mareo que habia sufrido en el viage",
+   "date": "1819-06-08",
+   "speaker": "administration",
+   "value": "Creía que se había puesto malo por el mareo del viaje",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mer",
+   "predicate": "other",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "se quemaron todas las ropas pertenecientes al difunto",
+   "date": "1819-06-09",
+   "speaker": "administration",
+   "value": "Quemaron toda su ropa",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmah",
+   "predicate": "other",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "El departamento de patente apestada queda resguardado por una doble muralla de 27 pies de elevacion á la distancia de 20 varas una de otra, separado con igual distancia de los demas",
+   "date": "1819-06-13",
+   "speaker": "administration",
+   "value": "Estaban encerrados entre dos murallas de 27 pies, con guardas",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmah",
+   "predicate": "other",
+   "source": "mah99",
+   "page": "p. 821",
+   "quote": "el término de 50 dias, contados desde el en que falleció el apestado, para su incomunicacion",
+   "date": "1819-07-19",
+   "speaker": "administration",
+   "value": "Los dejaron incomunicados 50 días desde la muerte de Mergent",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmah",
+   "predicate": "other",
+   "source": "mah93",
+   "page": "p. 773",
+   "quote": "el perfecto estado de salud en que siguen los 28 pasageros hebreos procedentes de Argel",
+   "date": "1819-06-25",
+   "speaker": "administration",
+   "value": "Los 28 seguían sanos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ham",
+   "predicate": "was_in",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "El dia 6 del corriente fondeó en Cala-Taulera la bombarda Masauda, su capitan Hamet Benali Marroquin, en lastre",
+   "date": "1819-06-06..1819-06-08",
+   "speaker": "administration",
+   "value": "Mahón",
+   "presence": "present",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ham",
+   "predicate": "occupation",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "su capitan Hamet Benali Marroquin",
+   "date": "1819-06",
+   "speaker": "administration",
+   "value": "capitán de barco",
+   "term_unconfirmed": "capitán de barco",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sar",
+   "predicate": "takes_part_in",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "Mahon 14 de Junio de 1819.=Miguel de Sarachaga",
+   "date": "1819-06-14",
+   "speaker": "administration",
+   "object": "mah",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sar",
+   "predicate": "was_in",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "Mahon 14 de Junio de 1819.=Miguel de Sarachaga",
+   "date": "1819-06-14",
+   "speaker": "administration",
+   "value": "Mahón",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "car",
+   "predicate": "occupation",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "el médico consultor D. Joaquin Carreras",
+   "date": "1819-06-09",
+   "speaker": "administration",
+   "value": "médico",
+   "term_unconfirmed": "médico",
+   "modality": "recorded"
+  },
+  {
+   "subject": "car",
+   "predicate": "takes_part_in",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "Real Lazareto y Junio 9 de 1819.=Dr. Joaquin Carreras.=Dr. Jorge Alzina.=Juan Camps",
+   "date": "1819-06-09",
+   "speaker": "administration",
+   "object": "mah",
+   "value": "signatory",
+   "note": "Firmaron el examen del cuerpo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "car",
+   "predicate": "was_in",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "Real Lazareto y Junio 9 de 1819.=Dr. Joaquin Carreras.=Dr. Jorge Alzina.=Juan Camps",
+   "date": "1819-06-09",
+   "speaker": "administration",
+   "value": "Mahón",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alz",
+   "predicate": "occupation",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "el del lazareto D. Jorge Alzina",
+   "date": "1819-06-09",
+   "speaker": "administration",
+   "value": "médico",
+   "term_unconfirmed": "médico",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alz",
+   "predicate": "takes_part_in",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "Real Lazareto y Junio 9 de 1819.=Dr. Joaquin Carreras.=Dr. Jorge Alzina.=Juan Camps",
+   "date": "1819-06-09",
+   "speaker": "administration",
+   "object": "mah",
+   "value": "signatory",
+   "note": "Firmaron el examen del cuerpo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alz",
+   "predicate": "was_in",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "Real Lazareto y Junio 9 de 1819.=Dr. Joaquin Carreras.=Dr. Jorge Alzina.=Juan Camps",
+   "date": "1819-06-09",
+   "speaker": "administration",
+   "value": "Mahón",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cam",
+   "predicate": "occupation",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "el cirujano interino del mismo D. Juan Camps y Mercadal",
+   "date": "1819-06-09",
+   "speaker": "administration",
+   "value": "cirujano",
+   "term_unconfirmed": "cirujano",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cam",
+   "predicate": "takes_part_in",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "Real Lazareto y Junio 9 de 1819.=Dr. Joaquin Carreras.=Dr. Jorge Alzina.=Juan Camps",
+   "date": "1819-06-09",
+   "speaker": "administration",
+   "object": "mah",
+   "value": "signatory",
+   "note": "Firmaron el examen del cuerpo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cam",
+   "predicate": "was_in",
+   "source": "mah83",
+   "page": "pp. 686-689",
+   "quote": "Real Lazareto y Junio 9 de 1819.=Dr. Joaquin Carreras.=Dr. Jorge Alzina.=Juan Camps",
+   "date": "1819-06-09",
+   "speaker": "administration",
+   "value": "Mahón",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ca1",
+   "predicate": "group",
+   "source": "cad28",
+   "page": "p. 203",
+   "quote": "á un hebreo, natural de Argel",
+   "date": "1828-04-11",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ca1",
+   "predicate": "native_of",
+   "source": "cad28",
+   "page": "p. 203",
+   "quote": "á un hebreo, natural de Argel",
+   "date": "1828",
+   "speaker": "administration",
+   "value": "Argel",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ca1",
+   "predicate": "age",
+   "source": "cad28",
+   "page": "p. 203",
+   "quote": "natural de Argel, de edad de 30",
+   "date": "1828-04-11",
+   "speaker": "administration",
+   "value": "30",
+   "note": "Cifra dudosa en la imagen.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ca1",
+   "predicate": "baptism",
+   "source": "cad28",
+   "page": "p. 203",
+   "quote": "administró el santo Sacramento del Bautismo á un hebreo",
+   "date": "1828-04-11",
+   "speaker": "administration",
+   "place": "Cádiz",
+   "note": "El día se lee mal: 11, quizá 12.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ca1",
+   "predicate": "was_in",
+   "source": "cad28",
+   "page": "p. 203",
+   "quote": "administró el santo Sacramento del Bautismo á un hebreo",
+   "date": "1828-04-11",
+   "speaker": "administration",
+   "value": "Cádiz",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ca1",
+   "predicate": "takes_part_in",
+   "source": "cad28",
+   "page": "p. 203",
+   "quote": "administró el santo Sacramento del Bautismo á un hebreo",
+   "date": "1828-04-11",
+   "speaker": "administration",
+   "object": "cad",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ay1",
+   "predicate": "godparent_of",
+   "source": "cad28",
+   "page": "p. 203",
+   "quote": "siendo su padrino el Excmo. Señor D. Josef Aymerich",
+   "date": "1828-04-11",
+   "speaker": "administration",
+   "object": "ca1",
+   "value": "Padrino de bautismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ay2",
+   "predicate": "godparent_of",
+   "source": "cad28",
+   "page": "p. 203",
+   "quote": "siendo su padrino el Sr. D. Cárlos Aymerich",
+   "date": "1828-04-11",
+   "speaker": "administration",
+   "object": "ca1",
+   "value": "Padrino de confirmación",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ay1",
+   "predicate": "father_of",
+   "source": "cad28",
+   "page": "p. 203",
+   "quote": "siendo su padrino el Sr. D. Cárlos Aymerich, hijo del dicho Sr. Excmo.",
+   "date": "1828-04-11",
+   "speaker": "administration",
+   "object": "ay2",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ay1",
+   "predicate": "occupation",
+   "source": "cad28",
+   "page": "p. 203",
+   "quote": "gobernador político y militar de esta plaza",
+   "date": "1828-04-11",
+   "speaker": "administration",
+   "value": "gobernador",
+   "term_unconfirmed": "gobernador",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ay1",
+   "predicate": "was_in",
+   "source": "cad28",
+   "page": "p. 203",
+   "quote": "gobernador político y militar de esta plaza",
+   "date": "1828-04-11",
+   "speaker": "administration",
+   "value": "Cádiz",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ay2",
+   "predicate": "was_in",
+   "source": "cad28",
+   "page": "p. 203",
+   "quote": "siendo su padrino el Sr. D. Cárlos Aymerich, hijo del dicho Sr. Excmo.",
+   "date": "1828-04-11",
+   "speaker": "administration",
+   "value": "Cádiz",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ca1",
+   "predicate": "other",
+   "source": "cad28",
+   "page": "p. 203",
+   "quote": "habiendo sido preparado de antemano con la instruccion competente por los RR. PP. capuchinos de esta ciudad, por encargo y á expensas del Ilmo. Sr. Obispo",
+   "date": "..1828-04-11",
+   "speaker": "administration",
+   "value": "Los capuchinos lo prepararon, a costa del obispo",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sv1",
+   "predicate": "group",
+   "source": "sev51",
+   "page": "p. 3",
+   "quote": "ayer recibió el bautismo el israelita",
+   "date": "1851-05-05",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "israelita",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sv1",
+   "predicate": "baptism",
+   "source": "sev51",
+   "page": "p. 3",
+   "quote": "recibió el agua sagrada de manos del Emo. Cardenal, bajo los nombres de Manuel, Judas, Fernando, Rafael",
+   "date": "1851-05-05",
+   "speaker": "administration",
+   "place": "Sevilla",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sv1",
+   "predicate": "was_in",
+   "source": "sev51",
+   "page": "p. 3",
+   "quote": "recibió el agua sagrada de manos del Emo. Cardenal, bajo los nombres de Manuel, Judas, Fernando, Rafael",
+   "date": "1851-05-05",
+   "speaker": "administration",
+   "value": "Sevilla",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sv1",
+   "predicate": "takes_part_in",
+   "source": "sev51",
+   "page": "p. 3",
+   "quote": "el neófito llamó por tres veces",
+   "date": "1851-05-05",
+   "speaker": "administration",
+   "object": "sev",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "goy",
+   "predicate": "godparent_of",
+   "source": "sev51",
+   "page": "p. 3",
+   "quote": "su padrino el Sr. D. Manuel Goyoneta",
+   "date": "1851-05-05",
+   "speaker": "administration",
+   "object": "sv1",
+   "value": "Padrino de bautismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "goy",
+   "predicate": "was_in",
+   "source": "sev51",
+   "page": "p. 3",
+   "quote": "su padrino el Sr. D. Manuel Goyoneta",
+   "date": "1851-05-05",
+   "speaker": "administration",
+   "value": "Sevilla",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmal",
+   "predicate": "group",
+   "source": "mal56",
+   "page": "p. 4",
+   "quote": "unos cuantos hebreos y árabes",
+   "date": "1856-03-15",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreos",
+   "stance": "affirms",
+   "note": "Solo una parte del grupo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmal",
+   "predicate": "takes_part_in",
+   "source": "mal56",
+   "page": "p. 4",
+   "quote": "Siguen todavía albergados en las casas de Ayuntamiento unos cuantos hebreos y árabes que de resultas de un naufragio llegaron hace algunos dias á esta ciudad",
+   "date": "1856-03-15",
+   "speaker": "administration",
+   "object": "mal",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmal",
+   "predicate": "was_in",
+   "source": "mal56",
+   "page": "p. 4",
+   "quote": "Siguen todavía albergados en las casas de Ayuntamiento unos cuantos hebreos y árabes que de resultas de un naufragio llegaron hace algunos dias á esta ciudad",
+   "date": "1856-03-15",
+   "speaker": "administration",
+   "value": "Málaga",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmal",
+   "predicate": "other",
+   "source": "mal56",
+   "page": "p. 4",
+   "quote": "la municipalidad tambien los está socorriendo, hasta que puedan volverse á embarcar, que deberá ser pronto",
+   "date": "1856-03-15",
+   "speaker": "administration",
+   "value": "Esperaban a poder embarcar otra vez",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmej",
+   "predicate": "group",
+   "source": "mel58",
+   "page": "p. 4",
+   "quote": "seis judíos",
+   "date": "1858-04-14",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "judíos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmej",
+   "predicate": "size",
+   "source": "mel58",
+   "page": "p. 4",
+   "quote": "seis judíos",
+   "date": "1858-04-14",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "6 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmem",
+   "predicate": "size",
+   "source": "mel58",
+   "page": "p. 4",
+   "quote": "ocho moros",
+   "date": "1858-04-14",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "8 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmem",
+   "predicate": "group",
+   "source": "mel58",
+   "page": "p. 4",
+   "quote": "ocho moros",
+   "date": "1858-04-14",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "moros",
+   "stance": "affirms",
+   "modality": "recorded",
+   "note": "El periódico usa «moros» y opone su fe a la de «los cristianos»."
+  },
+  {
+   "subject": "cmej",
+   "predicate": "takes_part_in",
+   "source": "mel58",
+   "page": "p. 4",
+   "quote": "estuvieron á pique de perecer á la vista de esta plaza ocho moros y seis judíos que tripulaban un karabo",
+   "date": "1858-04-14",
+   "speaker": "administration",
+   "object": "mel",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmem",
+   "predicate": "takes_part_in",
+   "source": "mel58",
+   "page": "p. 4",
+   "quote": "estuvieron á pique de perecer á la vista de esta plaza ocho moros y seis judíos que tripulaban un karabo",
+   "date": "1858-04-14",
+   "speaker": "administration",
+   "object": "mel",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmem",
+   "predicate": "tied_to",
+   "source": "mel58",
+   "page": "p. 4",
+   "quote": "ocho moros y seis judíos que tripulaban un karabo",
+   "date": "1858-04-14",
+   "speaker": "administration",
+   "object": "cmej",
+   "value": "Iban en el mismo barco",
+   "tie_kind": "other",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmej",
+   "predicate": "was_in",
+   "source": "mel58",
+   "page": "p. 4",
+   "quote": "Los judíos quedaron en Chafarinas",
+   "date": "1858-04-15",
+   "speaker": "administration",
+   "value": "Islas Chafarinas",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmem",
+   "predicate": "was_in",
+   "source": "mel58",
+   "page": "p. 4",
+   "quote": "los moros llegaron el 15",
+   "date": "1858-04-15",
+   "speaker": "administration",
+   "value": "Melilla",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmem",
+   "predicate": "other",
+   "source": "mel58",
+   "page": "p. 4",
+   "quote": "Los moros pertenecen á la kabila de Benisicar",
+   "date": "1858-04-14",
+   "speaker": "administration",
+   "value": "Eran de la cábila de Beni Sicar",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmej",
+   "predicate": "other",
+   "source": "mel58",
+   "page": "p. 4",
+   "quote": "un karabo excesivamente cargado de cueros, pasas y cera",
+   "date": "1858-04-14",
+   "speaker": "administration",
+   "value": "Llevaban cueros, pasas y cera",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmem",
+   "predicate": "other",
+   "source": "mel58",
+   "page": "p. 4",
+   "quote": "lanzaron tambien 200 duros que encerraba uno de los lios, y que era todo su caudal",
+   "date": "1858-04-14",
+   "speaker": "administration",
+   "value": "Se decía que tiraron al mar 200 duros, todo su dinero",
+   "modality": "alleged"
+  },
+  {
+   "subject": "mor",
+   "predicate": "takes_part_in",
+   "source": "mel58",
+   "page": "p. 4",
+   "quote": "el filántropo Brigadier Gobernador señor Morcillo tuvo noticia del riesgo, mandó salir el lanchon",
+   "date": "1858-04-14",
+   "speaker": "administration",
+   "object": "mel",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mor",
+   "predicate": "occupation",
+   "source": "mel58",
+   "page": "p. 4",
+   "quote": "Brigadier Gobernador señor Morcillo",
+   "date": "1858-04-14",
+   "speaker": "administration",
+   "value": "gobernador de Melilla",
+   "term_unconfirmed": "gobernador de Melilla",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mor",
+   "predicate": "was_in",
+   "source": "mel58",
+   "page": "p. 4",
+   "quote": "el filántropo Brigadier Gobernador señor Morcillo tuvo noticia del riesgo, mandó salir el lanchon",
+   "date": "1858-04-14",
+   "speaker": "administration",
+   "value": "Melilla",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tol",
+   "predicate": "group",
+   "source": "tol60",
+   "page": "p. 4",
+   "quote": "al hebreo Samuel Toledano",
+   "date": "1860-03-07",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tol",
+   "predicate": "age",
+   "source": "tol60",
+   "page": "p. 4",
+   "quote": "cumple en el mismo dia la edad de 36 años",
+   "date": "1860-03-07",
+   "speaker": "administration",
+   "value": "36",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tol",
+   "predicate": "birth",
+   "source": "tol60",
+   "page": "p. 4",
+   "quote": "cumple en el mismo dia la edad de 36 años",
+   "date": "1824-03-07",
+   "speaker": "administration",
+   "note": "Fecha calculada por nosotros a partir de la edad.",
+   "modality": "deduced"
+  },
+  {
+   "subject": "tol",
+   "predicate": "baptism",
+   "source": "tol60",
+   "page": "p. 4",
+   "quote": "conferirá los santos sacramentos del bautismo y comunion en la parroquia de San Martin al hebreo Samuel Toledano",
+   "date": "1860-03-07",
+   "speaker": "administration",
+   "place": "Madrid",
+   "note": "El periódico lo anuncia para ese mismo día; no hay noticia posterior.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tol",
+   "predicate": "was_in",
+   "source": "tol60",
+   "page": "p. 4",
+   "quote": "conferirá los santos sacramentos del bautismo y comunion en la parroquia de San Martin al hebreo Samuel Toledano",
+   "date": "1860-03-07",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tol",
+   "predicate": "called",
+   "source": "tol60",
+   "page": "p. 4",
+   "quote": "recibirá los nombres de Vicente Tomás",
+   "date": "1860-03-07",
+   "speaker": "administration",
+   "value": "Vicente Tomás",
+   "term": "Vicente Tomás",
+   "stance": "affirms",
+   "note": "Nombres de bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tol",
+   "predicate": "takes_part_in",
+   "source": "tol60",
+   "page": "p. 4",
+   "quote": "conferirá los santos sacramentos del bautismo y comunion en la parroquia de San Martin al hebreo Samuel Toledano",
+   "date": "1860-03-07",
+   "speaker": "administration",
+   "object": "toe",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jac",
+   "predicate": "group",
+   "source": "ben61",
+   "page": "p. 4",
+   "quote": "el Bautismo del hebreo Jacob Benamor",
+   "date": "1861-12-21",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jub",
+   "predicate": "group",
+   "source": "ben61",
+   "page": "p. 4",
+   "quote": "Juan Benamor, otro hebreo",
+   "date": "1861-12-21",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jac",
+   "predicate": "native_of",
+   "source": "ben61",
+   "page": "p. 4",
+   "quote": "Jacob Benamor, natural de Gibraltar",
+   "date": "1861",
+   "speaker": "administration",
+   "value": "Gibraltar",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jac",
+   "predicate": "sibling_of",
+   "source": "ben61",
+   "page": "p. 4",
+   "quote": "hermano de Juan Benamor",
+   "date": "1861-12-21",
+   "speaker": "administration",
+   "object": "jub",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jac",
+   "predicate": "baptism",
+   "source": "ben61",
+   "page": "p. 4",
+   "quote": "Ayer por la mañana se verificó en la iglesia parroquial de San Sebastian de esta corte el Bautismo del hebreo Jacob Benamor",
+   "date": "1861-12-21",
+   "speaker": "administration",
+   "place": "Madrid",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jac",
+   "predicate": "was_in",
+   "source": "ben61",
+   "page": "p. 4",
+   "quote": "Ayer por la mañana se verificó en la iglesia parroquial de San Sebastian de esta corte el Bautismo del hebreo Jacob Benamor",
+   "date": "1861-12-21",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jub",
+   "predicate": "baptism",
+   "source": "ben61",
+   "page": "p. 4",
+   "quote": "otro hebreo que recibió el mismo Santo Sacramento hace 11 años",
+   "date": "1850~",
+   "speaker": "administration",
+   "note": "Fecha calculada: «hace 11 años». La Gaceta del 10 de diciembre dice que su hermano se bautizó «no há mucho».",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jac",
+   "predicate": "takes_part_in",
+   "source": "ben61",
+   "page": "p. 4",
+   "quote": "Ayer por la mañana se verificó en la iglesia parroquial de San Sebastian de esta corte el Bautismo del hebreo Jacob Benamor",
+   "date": "1861-12-21",
+   "speaker": "administration",
+   "object": "ben",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jac",
+   "predicate": "other",
+   "source": "ben61",
+   "page": "p. 4",
+   "quote": "SS. MM. la REINA y el REY, que fueron padrinos del hermano mayor, han querido serlo ahora del más pequeño, y han comisionado á un alto empleado de Palacio para que los representase",
+   "date": "1861-12-21",
+   "speaker": "administration",
+   "value": "Los reyes fueron sus padrinos y mandaron a un empleado",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jub",
+   "predicate": "other",
+   "source": "ben61",
+   "page": "p. 4",
+   "quote": "SS. MM. la REINA y el REY, que fueron padrinos del hermano mayor",
+   "date": "1850~",
+   "speaker": "administration",
+   "value": "Los reyes habían sido sus padrinos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jac",
+   "predicate": "age",
+   "source": "jov61",
+   "page": "p. 4",
+   "quote": "natural de Gibraltar, de edad de 19 años",
+   "date": "1861-12-10",
+   "speaker": "administration",
+   "value": "19",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jac",
+   "predicate": "other",
+   "source": "jov61",
+   "page": "p. 4",
+   "quote": "La conversion de este jóven es debida, despues de la gracia de Dios, á sus relaciones con católicos, y al ejemplo de otro hermano que no há mucho entró en el seno de la Iglesia",
+   "date": "1861-12-10",
+   "speaker": "administration",
+   "value": "El periódico explica su bautismo por sus amigos católicos y por su hermano",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jac",
+   "predicate": "other",
+   "source": "jov61",
+   "page": "p. 4",
+   "quote": "perteneciente á una familia bien acomodada de aquella plaza",
+   "date": "1861-12-10",
+   "speaker": "administration",
+   "value": "Su familia vivía bien en Gibraltar",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jac",
+   "predicate": "other",
+   "source": "jov61",
+   "page": "p. 4",
+   "quote": "Ya tiene hecha la abjuracion de sus errores en manos del celoso Párroco de San Sebastian, comisionado ad hoc por nuestro Emmo. Prelado",
+   "date": "..1861-12-10",
+   "speaker": "administration",
+   "value": "Abjuró ante el párroco de San Sebastián",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jac",
+   "predicate": "testimony",
+   "source": "jov61",
+   "page": "p. 4",
+   "quote": "se encuentra satisfecho, y así se goza en manifestarlo á las muchas personas piadosas",
+   "date": "1861-12-10",
+   "speaker": "administration",
+   "value": "El periódico dice que está contento y que lo cuenta a quienes lo visitan",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le1",
+   "predicate": "group",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "los hermanos israelitas Emilio, Victorine y Desire de Leda",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "israelitas",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le1",
+   "predicate": "age",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "Emilio, Victorine y Desire de Leda, de edad de 20, 22 y 24 años",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "value": "20",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le1",
+   "predicate": "baptism",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "tendrá lugar, en el santuario de Atocha la solemne ceremonia de bautizo de los hermanos israelitas Emilio, Victorine y Desire de Leda",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "place": "Madrid",
+   "note": "El periódico lo anuncia para esa misma tarde.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le1",
+   "predicate": "was_in",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "tendrá lugar, en el santuario de Atocha la solemne ceremonia de bautizo de los hermanos israelitas Emilio, Victorine y Desire de Leda",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le2",
+   "predicate": "group",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "los hermanos israelitas Emilio, Victorine y Desire de Leda",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "israelitas",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le2",
+   "predicate": "age",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "Emilio, Victorine y Desire de Leda, de edad de 20, 22 y 24 años",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "value": "22",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le2",
+   "predicate": "baptism",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "tendrá lugar, en el santuario de Atocha la solemne ceremonia de bautizo de los hermanos israelitas Emilio, Victorine y Desire de Leda",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "place": "Madrid",
+   "note": "El periódico lo anuncia para esa misma tarde.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le2",
+   "predicate": "was_in",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "tendrá lugar, en el santuario de Atocha la solemne ceremonia de bautizo de los hermanos israelitas Emilio, Victorine y Desire de Leda",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le3",
+   "predicate": "group",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "los hermanos israelitas Emilio, Victorine y Desire de Leda",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "israelitas",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le3",
+   "predicate": "age",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "Emilio, Victorine y Desire de Leda, de edad de 20, 22 y 24 años",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "value": "24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le3",
+   "predicate": "baptism",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "tendrá lugar, en el santuario de Atocha la solemne ceremonia de bautizo de los hermanos israelitas Emilio, Victorine y Desire de Leda",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "place": "Madrid",
+   "note": "El periódico lo anuncia para esa misma tarde.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le3",
+   "predicate": "was_in",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "tendrá lugar, en el santuario de Atocha la solemne ceremonia de bautizo de los hermanos israelitas Emilio, Victorine y Desire de Leda",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le1",
+   "predicate": "sibling_of",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "los hermanos israelitas Emilio, Victorine y Desire de Leda",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "object": "le2",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le1",
+   "predicate": "sibling_of",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "los hermanos israelitas Emilio, Victorine y Desire de Leda",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "object": "le3",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le2",
+   "predicate": "sibling_of",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "los hermanos israelitas Emilio, Victorine y Desire de Leda",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "object": "le3",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le1",
+   "predicate": "takes_part_in",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "los hermanos israelitas Emilio, Victorine y Desire de Leda",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "object": "her",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le2",
+   "predicate": "takes_part_in",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "los hermanos israelitas Emilio, Victorine y Desire de Leda",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "object": "her",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "le3",
+   "predicate": "takes_part_in",
+   "source": "her62",
+   "page": "p. 4",
+   "quote": "los hermanos israelitas Emilio, Victorine y Desire de Leda",
+   "date": "1862-07-15",
+   "speaker": "administration",
+   "object": "her",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alf",
+   "predicate": "group",
+   "source": "jov63",
+   "page": "p. 4",
+   "quote": "un jóven hebreo á quien",
+   "date": "1863-05-05",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alf",
+   "predicate": "baptism",
+   "source": "jov63",
+   "page": "p. 4",
+   "quote": "Anteayer por la mañana tuvo lugar con notable solemnidad en la parroquia de San Martin el bautizo de un jóven hebreo á quien se puso el nombre de Alfonso",
+   "date": "1863-05-05",
+   "speaker": "administration",
+   "place": "Madrid",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alf",
+   "predicate": "was_in",
+   "source": "jov63",
+   "page": "p. 4",
+   "quote": "Anteayer por la mañana tuvo lugar con notable solemnidad en la parroquia de San Martin el bautizo de un jóven hebreo á quien se puso el nombre de Alfonso",
+   "date": "1863-05-05",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alf",
+   "predicate": "takes_part_in",
+   "source": "jov63",
+   "page": "p. 4",
+   "quote": "el bautizo de un jóven hebreo á quien se puso el nombre de Alfonso",
+   "date": "1863-05-05",
+   "speaker": "administration",
+   "object": "jov",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alf",
+   "predicate": "called",
+   "source": "jov63",
+   "page": "p. 4",
+   "quote": "se puso el nombre de Alfonso por voluntad de SS. MM.",
+   "date": "1863-05-05",
+   "speaker": "administration",
+   "value": "Alfonso",
+   "term": "Alfonso",
+   "stance": "affirms",
+   "note": "Nombre de bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ser",
+   "predicate": "group",
+   "source": "ser64",
+   "page": "p. 4",
+   "quote": "al hebreo Salomon Serfati",
+   "date": "1864-12-07",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ser",
+   "predicate": "baptism",
+   "source": "ser64",
+   "page": "p. 4",
+   "quote": "Ayer se celebró en la parroquial iglesia de los Santos Juanes la solemne ceremonia de conferir el sacramento del Bautismo al hebreo Salomon Serfati",
+   "date": "1864-12-07",
+   "speaker": "administration",
+   "place": "Valencia",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ser",
+   "predicate": "was_in",
+   "source": "ser64",
+   "page": "p. 4",
+   "quote": "Ayer se celebró en la parroquial iglesia de los Santos Juanes la solemne ceremonia de conferir el sacramento del Bautismo al hebreo Salomon Serfati",
+   "date": "1864-12-07",
+   "speaker": "administration",
+   "value": "Valencia",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ser",
+   "predicate": "takes_part_in",
+   "source": "ser64",
+   "page": "p. 4",
+   "quote": "Ayer se celebró en la parroquial iglesia de los Santos Juanes la solemne ceremonia de conferir el sacramento del Bautismo al hebreo Salomon Serfati",
+   "date": "1864-12-07",
+   "speaker": "administration",
+   "object": "srf",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ser",
+   "predicate": "called",
+   "source": "ser64",
+   "page": "p. 4",
+   "quote": "á quien se puso el nombre de Salvador",
+   "date": "1864-12-07",
+   "speaker": "administration",
+   "value": "Salvador",
+   "term": "Salvador",
+   "stance": "affirms",
+   "note": "Nombre de bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gin",
+   "predicate": "godparent_of",
+   "source": "ser64",
+   "page": "p. 4",
+   "quote": "fueron padrinos D. Basilio Giner y su señora",
+   "date": "1864-12-07",
+   "speaker": "administration",
+   "object": "ser",
+   "value": "Padrino de bautismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "brt",
+   "predicate": "teacher_of",
+   "source": "ser64",
+   "page": "p. 4",
+   "quote": "Administró el Bautismo al neófito el ilustrado y celoso Rector de la parroquia de los Santos Juanes D. Vicente Bartual, que ha sido el que le ha instruido en las verdades de la Religion católica",
+   "date": "..1864-12-07",
+   "speaker": "administration",
+   "object": "ser",
+   "value": "Le enseñó la doctrina católica",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "brt",
+   "predicate": "occupation",
+   "source": "ser64",
+   "page": "p. 4",
+   "quote": "Rector de la parroquia de los Santos Juanes D. Vicente Bartual",
+   "date": "1864-12-07",
+   "speaker": "administration",
+   "value": "cura párroco",
+   "term_unconfirmed": "cura párroco",
+   "modality": "recorded"
+  },
+  {
+   "subject": "brt",
+   "predicate": "was_in",
+   "source": "ser64",
+   "page": "p. 4",
+   "quote": "Rector de la parroquia de los Santos Juanes D. Vicente Bartual",
+   "date": "1864-12-07",
+   "speaker": "administration",
+   "value": "Valencia",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gin",
+   "predicate": "was_in",
+   "source": "ser64",
+   "page": "p. 4",
+   "quote": "fueron padrinos D. Basilio Giner y su señora",
+   "date": "1864-12-07",
+   "speaker": "administration",
+   "value": "Valencia",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rub",
+   "predicate": "group",
+   "source": "rub65",
+   "page": "p. 4",
+   "quote": "el bautizo del hebreo Ruben Toledano",
+   "date": "1865-07-01..1865-07-21",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rub",
+   "predicate": "baptism",
+   "source": "rub65",
+   "page": "p. 4",
+   "quote": "Anteayer tuvo lugar en la parroquia de San Martin el bautizo del hebreo Ruben Toledano",
+   "date": "1865-07-01..1865-07-21",
+   "speaker": "administration",
+   "place": "Madrid",
+   "note": "El día no consta: el «anteayer» es del periódico que copia la Gaceta del 23 de julio.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rub",
+   "predicate": "was_in",
+   "source": "rub65",
+   "page": "p. 4",
+   "quote": "Anteayer tuvo lugar en la parroquia de San Martin el bautizo del hebreo Ruben Toledano",
+   "date": "1865-07-01..1865-07-21",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rub",
+   "predicate": "takes_part_in",
+   "source": "rub65",
+   "page": "p. 4",
+   "quote": "Anteayer tuvo lugar en la parroquia de San Martin el bautizo del hebreo Ruben Toledano",
+   "date": "1865-07-01..1865-07-21",
+   "speaker": "administration",
+   "object": "rue",
+   "value": "affected",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rub",
+   "predicate": "age",
+   "source": "rub65",
+   "page": "p. 4",
+   "quote": "tiene 21 años de edad",
+   "date": "1865-07-01..1865-07-21",
+   "speaker": "administration",
+   "value": "21",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rub",
+   "predicate": "occupation",
+   "source": "rub65",
+   "page": "p. 4",
+   "quote": "siendo rabino, sus predicaciones",
+   "date": "1865",
+   "speaker": "administration",
+   "value": "rabino",
+   "term_unconfirmed": "rabino",
+   "note": "Lo fue antes de venir a España; la noticia no dice hasta cuándo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rub",
+   "predicate": "called",
+   "source": "rub65",
+   "page": "p. 4",
+   "quote": "El nuevo católico ha recibido por primer nombre el de Francisco de Paula",
+   "date": "1865-07-01..1865-07-21",
+   "speaker": "administration",
+   "value": "Francisco de Paula",
+   "term": "Francisco de Paula",
+   "stance": "affirms",
+   "note": "Primer nombre de bautismo.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rub",
+   "predicate": "language",
+   "source": "rub65",
+   "page": "p. 4",
+   "quote": "Sabe hablar algo el español; posee el francés, el hebreo perfectamente y el árabe tambien",
+   "date": "1865-07-01..1865-07-21",
+   "speaker": "administration",
+   "value": "Habla algo de español; sabe francés, hebreo muy bien y árabe",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rub",
+   "predicate": "was_in",
+   "source": "rub65",
+   "page": "p. 4",
+   "quote": "pertenece á una familia acomodada que reside en Orán",
+   "date": "..1865-07",
+   "speaker": "administration",
+   "value": "Orán",
+   "presence": "lived",
+   "note": "El periódico dice que allí vive su familia y que él la dejó para venir.",
+   "modality": "deduced",
+   "date_kind": "within"
+  },
+  {
+   "subject": "rub",
+   "predicate": "other",
+   "source": "rub65",
+   "page": "p. 4",
+   "quote": "sus predicaciones llegaron á hacerse sospechosas á los otros, concluyendo el gran rabino por inhabilitarle en su cargo",
+   "date": "..1865-07",
+   "speaker": "administration",
+   "value": "El gran rabino le quitó el cargo por sus sermones",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rub",
+   "predicate": "other",
+   "source": "rub65",
+   "page": "p. 4",
+   "quote": "abandonando su familia y su fortuna, se vino á España á vivir de la caridad católica",
+   "date": "..1865-07",
+   "speaker": "administration",
+   "value": "Dejó familia y dinero y vino a España a vivir de la caridad",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cori",
+   "predicate": "group",
+   "source": "ori66",
+   "page": "p. 4",
+   "quote": "la mayor parte de los judíos de Oriente",
+   "date": "1866-03-26",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "judíos de Oriente",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cori",
+   "predicate": "language",
+   "source": "ori66",
+   "page": "p. 4",
+   "quote": "su idioma vulgar y corriente sigue siendo todavía el mismo castellano que hablaban en la época de su expulsion de nuestro suelo",
+   "date": "1866-03-26",
+   "speaker": "administration",
+   "value": "Castellano, escrito con letras hebreas en sus periódicos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cori",
+   "predicate": "other",
+   "source": "ori66",
+   "page": "p. 4",
+   "quote": "en Constantinopla, Salónica, Smirna &c., se publiquen varios periódicos en castellano, bien que con caractéres hebreos",
+   "date": "1866-03-26",
+   "speaker": "administration",
+   "value": "Publicaban periódicos en castellano en Constantinopla, Salónica y Esmirna",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cori",
+   "predicate": "other",
+   "source": "ori66",
+   "page": "p. 4",
+   "quote": "Ambos ellos tuvieron gran plaser de ver en el Bósforo un Jornal escrito en su lengua, despues de cuatro sécolos que pasaron con grande infortuna",
+   "date": "1866-02-28",
+   "speaker": "administration",
+   "value": "El Jornal israelita recordaba «cuatro sécolos» de gran desgracia",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cori",
+   "predicate": "other",
+   "source": "ori66",
+   "page": "p. 4",
+   "quote": "la mayor parte de los judíos de Oriente proceden originariamente de España",
+   "date": "1866",
+   "speaker": "administration",
+   "value": "La mayoría venía de España, según la Gaceta",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cori",
+   "predicate": "takes_part_in",
+   "source": "ori66",
+   "page": "p. 4",
+   "quote": "la mayor parte de los judíos de Oriente",
+   "date": "1866-03-26",
+   "speaker": "administration",
+   "object": "ori",
+   "value": "mentioned",
+   "modality": "recorded"
+  },
+  {
+   "subject": "chol",
+   "predicate": "group",
+   "source": "hol69",
+   "page": "p. 4",
+   "quote": "los israelitas residentes en Holanda",
+   "date": "1869-02-05",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "israelitas",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "chol",
+   "predicate": "size",
+   "source": "hol69",
+   "page": "p. 4",
+   "quote": "Nathan Dias Brandao, Presidente, y 114 otros miembros, de los cuales 32 ancianos.=B. A. de Pinto y 21 otros miembros de la Congregacion",
+   "date": "1868-12",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "137 person",
+     "origin": "calculated",
+     "formula": "1 + 114 + 1 + 21"
+    }
+   ],
+   "note": "Firmantes: Dias Brandao y 114 más, y B. A. de Pinto y 21 más.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "chol",
+   "predicate": "takes_part_in",
+   "source": "hol69",
+   "page": "p. 4",
+   "quote": "para suplicarle que revoquen determinadamente el edicto de 1492 que pronunció el destierro de sus abuelos",
+   "date": "1868-12",
+   "speaker": "complainant",
+   "object": "hol",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "chol",
+   "predicate": "other",
+   "source": "hol69",
+   "page": "p. 4",
+   "quote": "No quieren abandonar la casa de sus Príncipes de Orange, que durante tres siglos los ha tratado y los trata todavía como sus propios hijos",
+   "date": "1868-12",
+   "speaker": "self",
+   "value": "Dicen que no quieren dejar Holanda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "chol",
+   "predicate": "other",
+   "source": "hol69",
+   "page": "p. 4",
+   "quote": "Los abajo firmados, descendientes de familias nacidas en España y Portugal",
+   "date": "1868-12",
+   "speaker": "self",
+   "value": "Dicen que descienden de familias de España y Portugal",
+   "modality": "recorded"
+  },
+  {
+   "subject": "chol",
+   "predicate": "other",
+   "source": "hol69",
+   "page": "p. 4",
+   "quote": "Es solamente el respeto por la memoria de sus antepasados el que les hace constar su simpatía por la resolucion que Vuestras Ilustrisimas han tomado",
+   "date": "1868-12",
+   "speaker": "self",
+   "value": "Piden la anulación por respeto a sus antepasados",
+   "modality": "recorded"
+  },
+  {
+   "subject": "dia",
+   "predicate": "takes_part_in",
+   "source": "hol69",
+   "page": "p. 4",
+   "quote": "Nathan Dias Brandao, Presidente",
+   "date": "1868-12",
+   "speaker": "administration",
+   "object": "hol",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "dia",
+   "predicate": "member_of",
+   "source": "hol69",
+   "page": "p. 4",
+   "quote": "Nathan Dias Brandao, Presidente",
+   "date": "1868-12",
+   "speaker": "administration",
+   "object": "chol",
+   "modality": "recorded"
+  },
+  {
+   "subject": "dia",
+   "predicate": "was_in",
+   "source": "hol69",
+   "page": "p. 4",
+   "quote": "Consejo de los Ancianos en Amsterdam, Diciembre de 1868.=Nathan Dias Brandao",
+   "date": "1868-12",
+   "speaker": "administration",
+   "value": "Ámsterdam",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "dia",
+   "predicate": "group",
+   "source": "hol69",
+   "page": "p. 4",
+   "quote": "Mensaje de felicitacion que los israelitas residentes en Holanda",
+   "date": "1868-12",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "israelitas",
+   "stance": "affirms",
+   "note": "El título llama así a todos los firmantes.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pin",
+   "predicate": "takes_part_in",
+   "source": "hol69",
+   "page": "p. 4",
+   "quote": "B. A. de Pinto y 21 otros miembros de la Congregacion",
+   "date": "1868-12",
+   "speaker": "administration",
+   "object": "hol",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pin",
+   "predicate": "member_of",
+   "source": "hol69",
+   "page": "p. 4",
+   "quote": "B. A. de Pinto y 21 otros miembros de la Congregacion",
+   "date": "1868-12",
+   "speaker": "administration",
+   "object": "chol",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pin",
+   "predicate": "was_in",
+   "source": "hol69",
+   "page": "p. 4",
+   "quote": "Consejo de los Ancianos en Amsterdam, Diciembre de 1868.=Nathan Dias Brandao",
+   "date": "1868-12",
+   "speaker": "administration",
+   "value": "Ámsterdam",
+   "presence": "present",
+   "note": "La carta está fechada en Ámsterdam; firma después.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pin",
+   "predicate": "group",
+   "source": "hol69",
+   "page": "p. 4",
+   "quote": "Mensaje de felicitacion que los israelitas residentes en Holanda",
+   "date": "1868-12",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "israelitas",
+   "stance": "affirms",
+   "note": "El título llama así a todos los firmantes.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "dia",
+   "predicate": "occupation",
+   "source": "hol69",
+   "page": "p. 4",
+   "quote": "Nathan Dias Brandao, Presidente",
+   "date": "1868-12",
+   "speaker": "administration",
+   "value": "presidente de una comunidad judía",
+   "term_unconfirmed": "presidente de una comunidad judía",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccom",
+   "predicate": "group",
+   "source": "com69",
+   "page": "p. 4",
+   "quote": "una comision de judíos",
+   "date": "1869-07-19",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "judíos",
+   "stance": "affirms",
+   "modality": "alleged"
+  },
+  {
+   "subject": "ccom",
+   "predicate": "takes_part_in",
+   "source": "com69",
+   "page": "p. 4",
+   "quote": "una comision de judíos que tratan de adquirir terrenos en la zona del Norte de esta capital",
+   "date": "1869-07-19",
+   "speaker": "administration",
+   "object": "com",
+   "value": "mentioned",
+   "modality": "alleged"
+  },
+  {
+   "subject": "ccom",
+   "predicate": "was_in",
+   "source": "com69",
+   "page": "p. 4",
+   "quote": "Ha llegado á esta capital, segun anuncia un colega, una comision de judíos",
+   "date": "1869-07-19",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "arrived",
+   "modality": "alleged"
+  },
+  {
+   "subject": "ccom",
+   "predicate": "other",
+   "source": "com69",
+   "page": "p. 4",
+   "quote": "Parece que tienen el proyecto de construir una gran barriada con su correspondiente sinagoga, bazares y mercado",
+   "date": "1869-07-19",
+   "speaker": "administration",
+   "value": "Querían construir un barrio con sinagoga, bazares y mercado",
+   "modality": "alleged"
+  },
+  {
+   "subject": "n1",
+   "predicate": "group",
+   "source": "n71a",
+   "page": "p. 1225",
+   "quote": "Se concede al súbdito hebreo Abraham Bendrao",
+   "date": "1871-05-25",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n1",
+   "predicate": "takes_part_in",
+   "source": "n71a",
+   "page": "p. 1225",
+   "quote": "Se concede al súbdito hebreo Abraham Bendrao",
+   "date": "1871-05-25",
+   "speaker": "administration",
+   "object": "e1",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o0",
+   "predicate": "group",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Josef Ovadia Edery",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o0",
+   "predicate": "takes_part_in",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Josef Ovadia Edery",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "object": "e2",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o1",
+   "predicate": "group",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Semtob Benchinol Levi",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o1",
+   "predicate": "takes_part_in",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Semtob Benchinol Levi",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "object": "e2",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o2",
+   "predicate": "group",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Mordojay Ovadia Edery",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o2",
+   "predicate": "takes_part_in",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Mordojay Ovadia Edery",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "object": "e2",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o3",
+   "predicate": "group",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Jacob Salama Rofé",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o3",
+   "predicate": "takes_part_in",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Jacob Salama Rofé",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "object": "e2",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o4",
+   "predicate": "group",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Menchen [?] Ovadia Edery",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o4",
+   "predicate": "takes_part_in",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Menchen [?] Ovadia Edery",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "object": "e2",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o5",
+   "predicate": "group",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Josef Salama Rofé",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o5",
+   "predicate": "takes_part_in",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Josef Salama Rofé",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "object": "e2",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o6",
+   "predicate": "group",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Aharon Ovadia Edery",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o6",
+   "predicate": "takes_part_in",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Aharon Ovadia Edery",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "object": "e2",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o7",
+   "predicate": "group",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Abraham Aserad Mengualid",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o7",
+   "predicate": "takes_part_in",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Abraham Aserad Mengualid",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "object": "e2",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o8",
+   "predicate": "group",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Juda Ovadia Benzuyan",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "o8",
+   "predicate": "takes_part_in",
+   "source": "n71b",
+   "page": "p. 575",
+   "quote": "Se concede al hebreo Juda Ovadia Benzuyan",
+   "date": "1871-08-14",
+   "speaker": "administration",
+   "object": "e2",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n2",
+   "predicate": "group",
+   "source": "n71c",
+   "page": "p. 863",
+   "quote": "Se concede al hebreo Ruben Bentolina",
+   "date": "1871-09-07",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n2",
+   "predicate": "takes_part_in",
+   "source": "n71c",
+   "page": "p. 863",
+   "quote": "Se concede al hebreo Ruben Bentolina",
+   "date": "1871-09-07",
+   "speaker": "administration",
+   "object": "e3",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n3",
+   "predicate": "group",
+   "source": "n71d",
+   "page": "p. 145",
+   "quote": "Se concede al hebreo Abraham Benmiara",
+   "date": "1871-10-11",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n3",
+   "predicate": "takes_part_in",
+   "source": "n71d",
+   "page": "p. 145",
+   "quote": "Se concede al hebreo Abraham Benmiara",
+   "date": "1871-10-11",
+   "speaker": "administration",
+   "object": "e4",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q0",
+   "predicate": "group",
+   "source": "n72",
+   "page": "p. 833",
+   "quote": "Se concede á los súbditos hebreos Abrahan Achuel, Abrahan Jadiva, Aron Garzon, Moses Benjamin y Sason Bentolila",
+   "date": "1872-08-25",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q0",
+   "predicate": "takes_part_in",
+   "source": "n72",
+   "page": "p. 833",
+   "quote": "Se concede á los súbditos hebreos Abrahan Achuel, Abrahan Jadiva, Aron Garzon, Moses Benjamin y Sason Bentolila",
+   "date": "1872-08-25",
+   "speaker": "administration",
+   "object": "e5",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q1",
+   "predicate": "group",
+   "source": "n72",
+   "page": "p. 833",
+   "quote": "Se concede á los súbditos hebreos Abrahan Achuel, Abrahan Jadiva, Aron Garzon, Moses Benjamin y Sason Bentolila",
+   "date": "1872-08-25",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q1",
+   "predicate": "takes_part_in",
+   "source": "n72",
+   "page": "p. 833",
+   "quote": "Se concede á los súbditos hebreos Abrahan Achuel, Abrahan Jadiva, Aron Garzon, Moses Benjamin y Sason Bentolila",
+   "date": "1872-08-25",
+   "speaker": "administration",
+   "object": "e5",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q2",
+   "predicate": "group",
+   "source": "n72",
+   "page": "p. 833",
+   "quote": "Se concede á los súbditos hebreos Abrahan Achuel, Abrahan Jadiva, Aron Garzon, Moses Benjamin y Sason Bentolila",
+   "date": "1872-08-25",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q2",
+   "predicate": "takes_part_in",
+   "source": "n72",
+   "page": "p. 833",
+   "quote": "Se concede á los súbditos hebreos Abrahan Achuel, Abrahan Jadiva, Aron Garzon, Moses Benjamin y Sason Bentolila",
+   "date": "1872-08-25",
+   "speaker": "administration",
+   "object": "e5",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q3",
+   "predicate": "group",
+   "source": "n72",
+   "page": "p. 833",
+   "quote": "Se concede á los súbditos hebreos Abrahan Achuel, Abrahan Jadiva, Aron Garzon, Moses Benjamin y Sason Bentolila",
+   "date": "1872-08-25",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q3",
+   "predicate": "takes_part_in",
+   "source": "n72",
+   "page": "p. 833",
+   "quote": "Se concede á los súbditos hebreos Abrahan Achuel, Abrahan Jadiva, Aron Garzon, Moses Benjamin y Sason Bentolila",
+   "date": "1872-08-25",
+   "speaker": "administration",
+   "object": "e5",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q4",
+   "predicate": "group",
+   "source": "n72",
+   "page": "p. 833",
+   "quote": "Se concede á los súbditos hebreos Abrahan Achuel, Abrahan Jadiva, Aron Garzon, Moses Benjamin y Sason Bentolila",
+   "date": "1872-08-25",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q4",
+   "predicate": "takes_part_in",
+   "source": "n72",
+   "page": "p. 833",
+   "quote": "Se concede á los súbditos hebreos Abrahan Achuel, Abrahan Jadiva, Aron Garzon, Moses Benjamin y Sason Bentolila",
+   "date": "1872-08-25",
+   "speaker": "administration",
+   "object": "e5",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n4",
+   "predicate": "group",
+   "source": "n73a",
+   "page": "p. 255",
+   "quote": "Se concede al súbdito hebreo Abraham Benasaya",
+   "date": "1873-04-26",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n4",
+   "predicate": "takes_part_in",
+   "source": "n73a",
+   "page": "p. 255",
+   "quote": "Se concede al súbdito hebreo Abraham Benasaya",
+   "date": "1873-04-26",
+   "speaker": "administration",
+   "object": "e6",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n5",
+   "predicate": "group",
+   "source": "n73b",
+   "page": "p. 83",
+   "quote": "Se concede al israelita Santo Bito",
+   "date": "1873-10-05",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "israelita",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n5",
+   "predicate": "takes_part_in",
+   "source": "n73b",
+   "page": "p. 83",
+   "quote": "Se concede al israelita Santo Bito",
+   "date": "1873-10-05",
+   "speaker": "administration",
+   "object": "e7",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n6",
+   "predicate": "group",
+   "source": "n75",
+   "page": "p. 907",
+   "quote": "Se concede á los hebreos José Nacar Monghui Secror y Abraham Belonier",
+   "date": "1875-09-27",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n6",
+   "predicate": "takes_part_in",
+   "source": "n75",
+   "page": "p. 907",
+   "quote": "Se concede á los hebreos José Nacar Monghui Secror y Abraham Belonier",
+   "date": "1875-09-27",
+   "speaker": "administration",
+   "object": "e8",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n7",
+   "predicate": "group",
+   "source": "n75",
+   "page": "p. 907",
+   "quote": "Se concede á los hebreos José Nacar Monghui Secror y Abraham Belonier",
+   "date": "1875-09-27",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n7",
+   "predicate": "takes_part_in",
+   "source": "n75",
+   "page": "p. 907",
+   "quote": "Se concede á los hebreos José Nacar Monghui Secror y Abraham Belonier",
+   "date": "1875-09-27",
+   "speaker": "administration",
+   "object": "e8",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n8",
+   "predicate": "group",
+   "source": "n76",
+   "page": "p. 451",
+   "quote": "Se concede á los hebreos Mordejai Bensimon y José Berracaza",
+   "date": "1876-04-25",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n8",
+   "predicate": "takes_part_in",
+   "source": "n76",
+   "page": "p. 451",
+   "quote": "Se concede á los hebreos Mordejai Bensimon y José Berracaza",
+   "date": "1876-04-25",
+   "speaker": "administration",
+   "object": "e9",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n9",
+   "predicate": "group",
+   "source": "n76",
+   "page": "p. 451",
+   "quote": "Se concede á los hebreos Mordejai Bensimon y José Berracaza",
+   "date": "1876-04-25",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n9",
+   "predicate": "takes_part_in",
+   "source": "n76",
+   "page": "p. 451",
+   "quote": "Se concede á los hebreos Mordejai Bensimon y José Berracaza",
+   "date": "1876-04-25",
+   "speaker": "administration",
+   "object": "e9",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n10",
+   "predicate": "group",
+   "source": "n76",
+   "page": "p. 451",
+   "quote": "Se concede al hebreo Soliman Benisley",
+   "date": "1876-04-25",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n10",
+   "predicate": "takes_part_in",
+   "source": "n76",
+   "page": "p. 451",
+   "quote": "Se concede al hebreo Soliman Benisley",
+   "date": "1876-04-25",
+   "speaker": "administration",
+   "object": "e9",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n11",
+   "predicate": "group",
+   "source": "n82",
+   "page": "p. 491",
+   "quote": "Se concede al hebreo Moisés Acrich Benasayag",
+   "date": "1882-08-10",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n11",
+   "predicate": "takes_part_in",
+   "source": "n82",
+   "page": "p. 491",
+   "quote": "Se concede al hebreo Moisés Acrich Benasayag",
+   "date": "1882-08-10",
+   "speaker": "administration",
+   "object": "e10",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n12",
+   "predicate": "group",
+   "source": "n24",
+   "page": "p. 597",
+   "quote": "Se concede la nacionalidad española a D. Isaac Bendelac y Larsy, israelita",
+   "date": "1924-02-01",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "israelita",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n12",
+   "predicate": "takes_part_in",
+   "source": "n24",
+   "page": "p. 597",
+   "quote": "Se concede la nacionalidad española a D. Isaac Bendelac y Larsy, israelita",
+   "date": "1924-02-01",
+   "speaker": "administration",
+   "object": "e11",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "n12",
+   "predicate": "native_of",
+   "source": "n24",
+   "page": "p. 597",
+   "quote": "D. Isaac Bendelac y Larsy, israelita, natural de Tetuán",
+   "date": "1924",
+   "speaker": "administration",
+   "value": "Tetuán",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cro",
+   "predicate": "group",
+   "source": "ro21",
+   "page": "p. 1003",
+   "quote": "los alumnos y alumnas musulmanes o israelitas",
+   "date": "1921-09-01",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "israelitas",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cro",
+   "predicate": "group",
+   "source": "ro21",
+   "page": "p. 1003",
+   "quote": "los alumnos y alumnas musulmanes o israelitas",
+   "date": "1921-09-01",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "musulmanes",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cro",
+   "predicate": "takes_part_in",
+   "source": "ro21",
+   "page": "p. 1003",
+   "quote": "la dispensa del examen de Religión a los alumnos y alumnas musulmanes o israelitas que cursen sus estudios en las Escuelas Normales les impide ejercer las funciones del Magisterio nacional",
+   "date": "1921-09-01",
+   "speaker": "administration",
+   "object": "ro",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cro",
+   "predicate": "other",
+   "source": "ro21",
+   "page": "p. 1003",
+   "quote": "sólo podrán ejercer su misión docente respecto a sus mismos correligionarios",
+   "date": "1921-09-01",
+   "speaker": "administration",
+   "value": "Solo podían enseñar a gente de su misma religión",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cro",
+   "predicate": "other",
+   "source": "ro21",
+   "page": "p. 1003",
+   "quote": "se dispensa del estudio y examen de la asignatura de Religión a los alumnos mahometanos e israleitas",
+   "date": "1921-07-01",
+   "speaker": "administration",
+   "value": "Una orden de julio los libró de estudiar y examinarse de Religión",
+   "modality": "recorded"
+  },
+  {
+   "subject": "raf",
+   "predicate": "takes_part_in",
+   "source": "ro21",
+   "page": "p. 1003",
+   "quote": "la Profesora doña Rafaela García de la Cruz en nombre y en representación de la Congregación Mariana del Magisterio de esta Corte, impugnando la Real orden",
+   "date": "1921-07-01..1921-09-01",
+   "speaker": "administration",
+   "object": "ro",
+   "value": "complainant",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "raf",
+   "predicate": "occupation",
+   "source": "ro21",
+   "page": "p. 1003",
+   "quote": "la Profesora doña Rafaela García de la Cruz",
+   "date": "1921",
+   "speaker": "administration",
+   "value": "profesora",
+   "term_unconfirmed": "profesora",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cor",
+   "predicate": "takes_part_in",
+   "source": "prof35",
+   "page": "p. 2260",
+   "quote": "nombrar Profesor especial interino de estudios talmúdicos (para hebreos) de la Sección de Bachillerato indígena establecida en aquel Centro, a D. Menahen Coriat Bendahan",
+   "date": "1935-03-13",
+   "speaker": "administration",
+   "object": "pro",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cor",
+   "predicate": "occupation",
+   "source": "prof35",
+   "page": "p. 2260",
+   "quote": "nombrar Profesor especial interino de estudios talmúdicos (para hebreos)",
+   "date": "1935-03-13",
+   "speaker": "administration",
+   "value": "profesor de estudios talmúdicos",
+   "term_unconfirmed": "profesor de estudios talmúdicos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cor",
+   "predicate": "was_in",
+   "source": "prof35",
+   "page": "p. 2260",
+   "quote": "establecida en aquel Centro, a D. Menahen Coriat Bendahan",
+   "date": "1935-03-13",
+   "speaker": "administration",
+   "value": "Ceuta",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cor",
+   "predicate": "property",
+   "source": "prof35",
+   "page": "p. 2260",
+   "quote": "quien percibirá como gratificación anual por el desempeño de dicha enseñanza la cantidad de 4.000 pesetas",
+   "date": "1935-03-13",
+   "speaker": "administration",
+   "value": "Cobraba 4.000 pesetas al año",
+   "money": [
+    {
+     "kind": "wage",
+     "amount": "4000 peseta",
+     "direction": "in",
+     "words": "4.000 pesetas"
+    }
+   ],
+   "modality": "recorded"
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Real decreto de 20 de diciembre de 1924 que ofrece la nacionalidad a «antiguos protegidos españoles» de familias «de origen español» en Oriente, hasta el 31 de diciembre de 1930. No nombra a los judíos",
+   "groups": [
+    "LEG.FOREIGNER"
+   ],
+   "place": "Madrid",
+   "seen_in": "https://www.boe.es/datos/pdfs/BOE//1924/356/A01322-01323.pdf"
+  },
+  {
+   "what": "Expedientes de naturalización de los judíos de 1871-1882 en el Ministerio de la Gobernación y el Consejo de Estado",
+   "groups": [
+    "REL.JEW"
+   ],
+   "place": "Madrid",
+   "seen_in": "Gaceta de Madrid, 1871/231, p. 575"
+  },
+  {
+   "what": "Real orden de 1 de julio de 1921 que libra de Religión a alumnos mahometanos e israelitas",
+   "groups": [
+    "REL.JEW",
+    "REL.MUSLIM"
+   ],
+   "place": "Madrid",
+   "seen_in": "Gaceta de Madrid, 1921/253, p. 1003"
+  },
+  {
+   "what": "Libros de bautismo de San Martín y San Sebastián de Madrid, 1860-1865, con los padres de los bautizados",
+   "groups": [
+    "REL.JEW"
+   ],
+   "place": "Madrid",
+   "seen_in": "Gaceta de Madrid, 1860/067, 1861/356, 1863/127 y 1865/204"
+  },
+  {
+   "what": "Registros del lazareto de Mahón, junio y julio de 1819, con los nombres de los 29 judíos de Argel",
+   "groups": [
+    "REL.JEW"
+   ],
+   "place": "Mahón",
+   "seen_in": "Gaceta de Madrid, 1819/083, pp. 686-689"
+  },
+  {
+   "what": "Mimí Abecasis Ferere, alumna judía, Gaceta 1952/058 (sin leer en la imagen)",
+   "groups": [
+    "REL.JEW"
+   ],
+   "place": "Madrid",
+   "seen_in": "Buscador de la Gazeta en boe.es"
+  },
+  {
+   "what": "Diario de Sevilla, primeros días de mayo de 1851: noticias anteriores sobre el judío que se iba a bautizar",
+   "groups": [
+    "REL.JEW"
+   ],
+   "place": "Sevilla",
+   "seen_in": "Gaceta de Madrid, 1851/6144, p. 3"
+  }
+ ],
+ "readings": [
+  {
+   "source": "mah83",
+   "images_read": "1-4",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mah93",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mah99",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cad28",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "sev51",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mal56",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mel58",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "tol60",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "jov61",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ben61",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "her62",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "jov63",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ser64",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "rub65",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ori66",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "hol69",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "com69",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n71a",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n71b",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n71c",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n71d",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n72",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n73a",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n73b",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n75",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n76",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n82",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ro21",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "n24",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "prof35",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
