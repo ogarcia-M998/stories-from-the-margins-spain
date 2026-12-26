@@ -270,6 +270,17 @@ def a_study_names_the_document_behind_it():
     assert q('select event_id,reference from primary_sources order by reference is null')==[(None,'PRUEBA, leg. 9'),(I('one','trial','E'),None)]; assert q('select s.shelfmark from primary_sources p join sources s on s.id=p.primary_source_id')==[('PRUEBA, Inquisición, leg. 1',)]
     import validate as VA; d=json.load(open(B+'/data/batches/one.json')); d['primary_sources']=[dict(source='s1',primary_source='s1',stated_by='scholar'),dict(source='s1',stated_by='scholar')]; assert sum('primary_sources' in x for x in VA.validate(d)[0])>=2
 @test
+def how_much_was_copied_searched_and_which_rule_is_invoked():
+    from bad_batches import R_,Q_,V_
+    for f in(R_(),Q_(),Q_(units_total=None,units_read=None,count_note='Nadie lo apuntó'),V_(copied='whole'),V_(copied='extract',not_copied='los testigos')): E,_=VA.validate(make(f)); assert not E,E
+    reset(); build(); again(lambda d:d.update(readings=[dict(source='s1',images_read='1-3',copied='extract',not_copied='la sentencia')],
+        searches=[dict(id='prueba',question='x',where_searched='y',period='1600..1650',chosen_by='random',unit='image',units_total=10,units_read=5,units_with_findings=1,status='partial')],
+        rules_invoked=[dict(source='s1',event='trial',rule='Pragmática',rule_event='trial',given_as='summarised',our_words='que salgan',rule_read='not_read',invoked_by='judge',only_known_from_this_side=True),dict(source='s1',claim='trade',rule='Costumbre',given_as='named_only',rule_read='not_found',invoked_by='self')]))
+    build(); build()
+    assert q('select copied,not_copied from readings')==[('extract','la sentencia')]; assert q('select chosen_by,unit,units_total,units_read,date_from,date_to from searches')==[('random','image',10,5,'1600-01-01','1650-12-31')]
+    e=I('one','trial','E'); assert q('select event_id,rule_event_id,our_words,only_known_from_this_side from rules_invoked where event_id is not null')==[(e,e,'que salgan',1)]; assert q("select count(*) from rules_invoked r join claims c on c.id=r.claim_id where c.predicate='occupation' and r.only_known_from_this_side=0")==[(1,)]
+    put('data/searches/s.json',[dict(id='prueba',question='x')]); r=build(ok=False); assert r.returncode and 'used 2 times' in r.stdout+r.stderr
+@test
 def an_old_claim_stays_beside_the_corrected_event():
     reset(); build(); e=I('one','trial','E'); i,v=q("select id,date_text from claims where subject=? and predicate='occurred_on'",e)[0]
     again(lambda d:(d['events']['trial'].update(date='1699-05-04',source='s2'),d['claims'].append(dict(c('trial','occurred_on',None,date=v,status='corrected',reason='A nearer source gives the day',superseded_by=['day'])|{'id':i})),d['claims'].append(c('trial','occurred_on',None,src='s2',date='1699-05-04',key='day')))); build()

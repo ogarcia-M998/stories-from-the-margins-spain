@@ -275,6 +275,7 @@ beneficiary|beneficiario|
 author|autor|
 signatory|firmante|Party to a contract
 clerk|escribano|Writes the statement down. The words are those of whoever speaks
+countersigner|refrendador|Signs an order of the king, or of another authority, after them and because of their office (refrendar), so that it holds. Not the clerk who writes it down, and not a party to a contract
 mentioned|mencionado|"""),
 event_type=_v("""RULE|norma|Pragmatic, general order, ordinance, statute
 MEASURE|medida|Expulsion, levy, distribution, confiscation, registration
@@ -781,6 +782,21 @@ passage_not_judged|hay texto, sin comprobar|Words of the document stand beside t
 quote_unverified|cita sin confirmar|A quotation was offered but could not be confirmed
 no_transcription_yet|sin transcripción aún|Read, but the report only paraphrases it
 inferred|inferido|No document says it: we deduce it"""),
+chosen_by=_v("""word|por palabras|What the searched words brought up. It finds only what we name
+sequence|por orden|One after another, whatever they hold: the images of a box, the issues of a year
+random|al azar|Drawn by lot. The only kind that can say how common something was
+reference|por una cita|Because another document, a study or a catalogue pointed there
+not_known|no se sabe|Nobody noted how they were chosen"""),
+extent_copied=_v("""whole|entero|The whole document was copied
+extract|extracto|Some passages were copied, word for word. not_copied says what is missing
+summary|resumen|Nothing was copied word for word: what we keep is in our own words. not_copied says what was left out
+nothing|nada|It was read, and nothing of it was kept"""),
+rule_given=_v("""copied|copiada|The document that invokes it copies it, whole or in part
+summarised|resumida|It says in its own words what the rule orders
+named_only|solo nombrada|It names the rule and does not say what it orders"""),
+rule_read=_v("""read|leída|We have read the rule itself, in another document or in an edition
+not_read|no leída|We know it only through whoever invokes it
+not_found|buscada y no hallada|We looked for the rule itself and did not find it"""),
 search_status=_v("""searched_found|buscado y hallado|
 searched_not_found|buscado y no hallado|
 partial|parcial|Only part of what exists was searched
