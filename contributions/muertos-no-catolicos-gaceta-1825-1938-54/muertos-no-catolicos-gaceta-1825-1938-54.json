@@ -1,0 +1,1117 @@
+{
+ "schema": 3,
+ "batch": "muertos-no-catolicos-gaceta-1825-1938-54",
+ "study": "several",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "muertos-no-catolicos-gaceta-1825-1938-54/report.md"
+ ],
+ "sources": {
+  "mas25": {
+   "shelfmark": "Gaceta de Madrid, 1825/101",
+   "type": "gazette",
+   "date": "1825-08-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1825/101/A00403-00403.pdf",
+   "method": "image"
+  },
+  "cem72": {
+   "shelfmark": "Gaceta de Madrid, 1872/061",
+   "type": "gazette",
+   "date": "1872-03-01",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/061/A00643-00644.pdf",
+   "method": "image"
+  },
+  "rib90": {
+   "shelfmark": "Gaceta de Madrid, 1890/341",
+   "type": "gazette",
+   "date": "1890-12-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1890/341/A00778-00780.pdf",
+   "method": "image"
+  },
+  "leo06": {
+   "shelfmark": "Gaceta de Madrid, 1906/145",
+   "type": "gazette",
+   "date": "1906-05-25",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1906/145/A00765-00766.pdf",
+   "method": "image"
+  },
+  "bil08": {
+   "shelfmark": "Gaceta de Madrid, 1908/092",
+   "type": "gazette",
+   "date": "1908-04-01",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1908/092/A00002-00002.pdf",
+   "method": "image"
+  },
+  "pro31": {
+   "shelfmark": "Gaceta de Madrid, 1931/339",
+   "type": "gazette",
+   "date": "1931-12-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1931/339/A01444-01445.pdf",
+   "method": "image"
+  },
+  "ley32": {
+   "shelfmark": "Gaceta de Madrid, 1932/037",
+   "type": "gazette",
+   "date": "1932-02-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1932/037/A00946-00946.pdf",
+   "method": "image"
+  },
+  "reg33": {
+   "shelfmark": "Gaceta de Madrid, 1933/102",
+   "type": "gazette",
+   "date": "1933-04-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1933/102/A00278-00281.pdf",
+   "method": "image"
+  },
+  "fra38": {
+   "shelfmark": "Boletín Oficial del Estado, 1938/173",
+   "type": "gazette",
+   "date": "1938-12-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1938/173/A03039-03040.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "abr": {
+   "name": "Abraham Gómez Pérez",
+   "level": "main",
+   "summary_es": "Niño de seis años que murió en Ribadavia en 1887. Su padre lo enterró en el cementerio civil y el Gobierno mandó sacarlo de allí.",
+   "sex": "male"
+  },
+  "pad": {
+   "descriptor": "Padre de Abraham Gómez Pérez",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "En 1887 pidió enterrar a su hijo de seis años en el cementerio civil de Ribadavia."
+  },
+  "car": {
+   "name": "Juan Jesús Carretero y Araque",
+   "level": "main",
+   "summary_es": "Niño enterrado fuera del cementerio católico en la diócesis de Cuenca. En 1887 mandaron aislar su tumba para trasladarlo después.",
+   "sex": "male"
+  },
+  "ben": {
+   "name": "Benito Nuevo Suárez",
+   "level": "main",
+   "summary_es": "Murió cerca de León en enero de 1906. Once testigos dijeron que no tenía religión y que quería que lo enterraran en el cementerio civil.",
+   "sex": "male"
+  },
+  "jua": {
+   "name": "Juan Antonio Nuevo Suárez",
+   "level": "main",
+   "summary_es": "Médico. En 1906 enterró a su hermano Benito en el cementerio civil de Armunia y lo defendió ante el Gobierno.",
+   "sex": "male"
+  },
+  "inz": {
+   "name": "Fernando Inza",
+   "level": "main",
+   "summary_es": "En 1906 ayudó a enterrar a Benito Nuevo en el cementerio civil de Armunia. Era su albacea.",
+   "sex": "male"
+  },
+  "rio": {
+   "name": "Fernando de los Ríos Urruti",
+   "level": "connected",
+   "summary_es": "Ministro de Justicia. En 1931 propuso que los cementerios fueran para todos.",
+   "sex": "male"
+  }
+ },
+ "collectives": {
+  "ma": {
+   "description_es": "Masones detenidos durante una reunión en Granada, 1825",
+   "type": "people_named_together",
+   "place": "Granada",
+   "source": "mas25",
+   "page": "p. 403"
+  },
+  "nc": {
+   "description_es": "Personas enterradas aparte en España por no ser católicas, 1872-1938",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "cem72",
+   "page": "pp. 643-644"
+  },
+  "br": {
+   "description_es": "Británicos enterrados en su cementerio de Bilbao, 1860-1908",
+   "type": "people_named_together",
+   "place": "Bilbao",
+   "source": "bil08",
+   "page": "p. 2"
+  },
+  "jm": {
+   "description_es": "Judíos y musulmanes que tenían sus propios cementerios en Ceuta y Melilla, 1933",
+   "type": "people_named_together",
+   "place": "Ceuta",
+   "source": "reg33",
+   "page": "p. 278"
+  }
+ },
+ "events": {
+  "g25": {
+   "title_es": "El rey manda castigar en tres días a los masones detenidos en Granada",
+   "type": "PROSECUTION",
+   "date": "1825-08-21",
+   "place": "La Granja de San Ildefonso",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "La policía los encontró reunidos y vestidos para una ceremonia. El rey los llama criminales y enemigos de la religión y de su trono. Quería que se castigara igual a todos los que detuvieran después en España. No dice cuántos eran ni cómo se llamaban.",
+   "source": "mas25",
+   "page": "p. 403",
+   "speaker": "administration",
+   "groups": [],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "scope_ordered": "kingdom",
+     "target": "Los masones de Granada"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Granada"
+    },
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "c72": {
+   "title_es": "Los pueblos deben tener un sitio aparte para enterrar a quienes no eran católicos",
+   "type": "RULE",
+   "date": "1872-02-28",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Tenía que estar rodeado por un muro y llevar su propia puerta. La Constitución permitía entonces otras religiones, y la orden dice que los curas ponían dificultades. También podían abrir cementerios los grupos de otras religiones.",
+   "source": "cem72",
+   "page": "pp. 643-644",
+   "speaker": "administration",
+   "groups": [],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "worship",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "kingdom",
+     "target": "Personas que no eran católicas"
+    },
+    {
+     "group_code": "COM.OTHER",
+     "domain": "honour",
+     "direction": "mixed",
+     "mechanism": "separate",
+     "basis": "text",
+     "scope_ordered": "kingdom",
+     "target": "Personas que no eran católicas"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "e87": {
+   "title_es": "El padre de Abraham Gómez entierra a su hijo de seis años en el cementerio civil de Ribadavia",
+   "type": "OWN_ACTION",
+   "date": "1887-02-07",
+   "place": "Ribadavia",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El alcalde le dio permiso. El obispo de Tui lo denunció ese año porque el niño estaba bautizado. El documento no explica las razones del padre.",
+   "source": "rib90",
+   "page": "pp. 778-780",
+   "speaker": "administration",
+   "groups": []
+  },
+  "o90": {
+   "title_es": "El Gobierno manda desenterrar a Abraham Gómez y llevarlo al cementerio católico",
+   "type": "MEASURE",
+   "date": "1890-11-08",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Habían pasado casi cuatro años. Lo pagarían quienes lo habían enterrado. El Consejo de Estado dice que un niño bautizado es de la Iglesia, aunque su padre quiera otra cosa. La misma regla valdría desde entonces para todos los niños.",
+   "source": "rib90",
+   "page": "pp. 778-780",
+   "speaker": "administration",
+   "groups": [],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "family",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "scope_ordered": "person",
+     "target": "Abraham Gómez Pérez y su padre"
+    },
+    {
+     "group_code": "COM.OTHER",
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "scope_ordered": "person",
+     "target": "Abraham Gómez Pérez y su padre"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Ribadavia"
+    }
+   ]
+  },
+  "c87": {
+   "title_es": "Mandan aislar la tumba de Juan Jesús Carretero, un niño de la diócesis de Cuenca",
+   "type": "MEASURE",
+   "date": "1887-10-13",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Pasado el tiempo que pedía la sanidad, lo desenterrarían para llevarlo al cementerio católico. El documento solo lo cuenta de paso, como un caso igual al de Ribadavia.",
+   "source": "rib90",
+   "page": "pp. 778-780",
+   "speaker": "administration",
+   "groups": [],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "scope_ordered": "person",
+     "target": "Juan Jesús Carretero y Araque"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Cuenca"
+    }
+   ]
+  },
+  "e06": {
+   "title_es": "Entierran a Benito Nuevo en el cementerio civil de Armunia contra el cura y el alcalde",
+   "type": "OWN_ACTION",
+   "date": "1906-01",
+   "place": "Armunia (León)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Los esperaban en la puerta del cementerio. Uno de los albaceas contestó que allí solo mandaba el juez, gritó «¡adelante!» y entraron con el cuerpo. El alcalde dijo después que no tenía guardias y que temía un tumulto.",
+   "source": "leo06",
+   "page": "pp. 765-766",
+   "speaker": "administration",
+   "groups": [],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "scope_ordered": "person",
+     "target": "Benito Nuevo Suárez y quienes lo enterraban"
+    }
+   ]
+  },
+  "o06": {
+   "title_es": "El Gobierno manda que Benito Nuevo pase al cementerio católico a los cinco años",
+   "type": "MEASURE",
+   "date": "1906-05-23",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "En 1904 había declarado en su testamento que era católico, y eso pesó más que los once testigos. Su hermano pedía respeto a la voluntad de un moribundo. No sabemos si al final lo trasladaron.",
+   "source": "leo06",
+   "page": "pp. 765-766",
+   "speaker": "administration",
+   "groups": [],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "scope_ordered": "person",
+     "target": "Benito Nuevo Suárez y su hermano"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Armunia (León)"
+    }
+   ]
+  },
+  "b08": {
+   "title_es": "Bilbao cierra el cementerio de los británicos para que crezca la ciudad",
+   "type": "MEASURE",
+   "date": "1908-03-31",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Tenían permiso para enterrarse allí desde 1860. El Ayuntamiento debía darles un terreno igual de grande en otro sitio y podían llevarse a sus muertos.",
+   "source": "bil08",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "LEG.FOREIGNER"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.FOREIGNER",
+     "domain": "worship",
+     "direction": "mixed",
+     "mechanism": "relocate",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Bilbao"
+    }
+   ]
+  },
+  "p31": {
+   "title_es": "El ministro de Justicia quiere quitar los muros que separan a los muertos por su religión",
+   "type": "RULE",
+   "date": "1931-12-04",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "attempted",
+   "level": "main",
+   "description_es": "Es un proyecto de Fernando de los Ríos para las Cortes. Escribe que en España se castigaba a los disidentes incluso después de muertos. Los padres decidirían dónde enterrar a sus hijos.",
+   "source": "pro31",
+   "page": "pp. 1444-1445",
+   "speaker": "administration",
+   "groups": [],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "worship",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "kingdom",
+     "target": "Personas que no eran católicas"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "l32": {
+   "title_es": "La República abre los cementerios a todos y manda tirar los muros que los dividían",
+   "type": "RULE",
+   "date": "1932-01-30",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Desde entonces eran de los ayuntamientos. A los mayores de veinte años solo les harían un entierro religioso si lo habían dejado dicho. Por los menores y los enfermos mentales decidían sus familias.",
+   "source": "ley32",
+   "page": "p. 946",
+   "speaker": "administration",
+   "groups": [],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "worship",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "scope_ordered": "kingdom",
+     "target": "Personas que no eran católicas"
+    },
+    {
+     "group_code": "COM.OTHER",
+     "domain": "honour",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "kingdom",
+     "target": "Personas que no eran católicas"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "r33": {
+   "title_es": "Dejan abiertos los cementerios de judíos y musulmanes de Ceuta y Melilla y los de extranjeros",
+   "type": "RULE",
+   "date": "1933-04-08",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "No podrían hacerse otros nuevos. En los de extranjeros solo enterrarían a gente del mismo país y de la misma religión que sus fundadores. Para los de Ceuta y Melilla el Gobierno pide una solución parecida.",
+   "source": "reg33",
+   "page": "p. 278",
+   "speaker": "administration",
+   "groups": [
+    "REL.JEW",
+    "REL.MUSLIM",
+    "LEG.FOREIGNER"
+   ],
+   "impacts": [
+    {
+     "group_code": "REL.JEW",
+     "domain": "worship",
+     "direction": "mixed",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "REL.MUSLIM",
+     "domain": "worship",
+     "direction": "mixed",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "LEG.FOREIGNER",
+     "domain": "worship",
+     "direction": "mixed",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Ceuta"
+    },
+    {
+     "place": "Melilla"
+    },
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "f38": {
+   "title_es": "Franco manda levantar otra vez los muros entre los muertos católicos y los demás",
+   "type": "RULE",
+   "date": "1938-12-10",
+   "place": "Burgos",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Daba dos meses. También obligaba a borrar de las tumbas los símbolos masones y todo lo que ofendiera a la religión católica. Devolvió a la Iglesia los cementerios de las parroquias.",
+   "source": "fra38",
+   "page": "pp. 3039-3040",
+   "speaker": "administration",
+   "groups": [],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "separate",
+     "basis": "text",
+     "scope_ordered": "kingdom",
+     "target": "Personas que no eran católicas y masones"
+    },
+    {
+     "group_code": "COM.OTHER",
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "separate",
+     "basis": "text",
+     "scope_ordered": "kingdom",
+     "target": "Personas que no eran católicas y masones"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "ma",
+   "predicate": "takes_part_in",
+   "source": "mas25",
+   "page": "p. 403",
+   "quote": "una logia de masones en el acto de estar en tenebrosa sesion",
+   "date": "1825-08-21",
+   "speaker": "administration",
+   "object": "g25",
+   "value": "accused",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ma",
+   "predicate": "called",
+   "source": "mas25",
+   "page": "p. 403",
+   "quote": "esta reprobada secta, enemiga del Altar y del Trono",
+   "date": "1825-08-21",
+   "speaker": "administration",
+   "term": "reprobada secta",
+   "value": "Los llamaban secta enemiga del altar y del trono",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ma",
+   "predicate": "group",
+   "source": "mas25",
+   "page": "p. 403",
+   "quote": "una logia de masones en el acto de estar en tenebrosa sesion",
+   "date": "1825-08-21",
+   "speaker": "administration",
+   "value": "COM.OTHER",
+   "term": "masones",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ma",
+   "predicate": "other",
+   "source": "mas25",
+   "page": "p. 403",
+   "quote": "sufrirán en el preciso término de tres dias, despues de publicado en dicha ciudad este mi Real decreto, las penas",
+   "date": "1825-08-21",
+   "speaker": "administration",
+   "value": "Tenían que castigarlos en tres días",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nc",
+   "predicate": "takes_part_in",
+   "source": "cem72",
+   "page": "pp. 643-644",
+   "quote": "los que mueren perteneciendo á religion distinta de la católica",
+   "date": "1872-02-28",
+   "speaker": "administration",
+   "object": "c72",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nc",
+   "predicate": "group",
+   "source": "cem72",
+   "page": "pp. 643-644",
+   "quote": "los que mueren perteneciendo á religion distinta de la católica",
+   "date": "1872-02-28",
+   "speaker": "administration",
+   "value": "COM.OTHER",
+   "term": "religion distinta de la católica",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nc",
+   "predicate": "other",
+   "source": "cem72",
+   "page": "pp. 643-644",
+   "quote": "La parte ampliada se rodeará de un muro ó cerca como lo demás del cementerio y el acceso á la misma se verificará por una puerta especial independiente",
+   "date": "1872-02-28",
+   "speaker": "administration",
+   "value": "Los enterraban detrás de un muro y con otra puerta",
+   "modality": "recorded"
+  },
+  {
+   "subject": "abr",
+   "predicate": "death",
+   "source": "rib90",
+   "page": "pp. 778-780",
+   "quote": "el 7 de Febrero anterior ocurrió en Ribadavia, pueblo de su jurisdicción diocesana, el fallecimiento del niño católico, de seis años, Abraham Gómez Pérez",
+   "date": "1887-02-07",
+   "speaker": "administration",
+   "value": "Murió en Ribadavia",
+   "modality": "recorded"
+  },
+  {
+   "subject": "abr",
+   "predicate": "age",
+   "source": "rib90",
+   "page": "pp. 778-780",
+   "quote": "el fallecimiento del niño católico, de seis años, Abraham Gómez Pérez",
+   "date": "1887-02-07",
+   "speaker": "administration",
+   "value": "6 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "abr",
+   "predicate": "burial",
+   "source": "rib90",
+   "page": "pp. 778-780",
+   "quote": "cuyo cadáver, á petición del padre, y previa autorización de la Alcaldía, fué inhumado en el cementerio civil",
+   "date": "1887-02-07",
+   "speaker": "administration",
+   "value": "Lo enterraron en el cementerio civil de Ribadavia",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pad",
+   "predicate": "father_of",
+   "source": "rib90",
+   "page": "pp. 778-780",
+   "quote": "cuyo cadáver, á petición del padre, y previa autorización de la Alcaldía, fué inhumado en el cementerio civil",
+   "date": "1887-02-07",
+   "speaker": "administration",
+   "object": "abr",
+   "tie_kind": "birth",
+   "modality": "recorded"
+  },
+  {
+   "subject": "abr",
+   "predicate": "takes_part_in",
+   "source": "rib90",
+   "page": "pp. 778-780",
+   "quote": "el fallecimiento del niño católico, de seis años, Abraham Gómez Pérez",
+   "date": "1887-02-07",
+   "speaker": "administration",
+   "object": "e87",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pad",
+   "predicate": "takes_part_in",
+   "source": "rib90",
+   "page": "pp. 778-780",
+   "quote": "cuyo cadáver, á petición del padre, y previa autorización de la Alcaldía, fué inhumado en el cementerio civil",
+   "date": "1887-02-07",
+   "speaker": "administration",
+   "object": "e87",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "abr",
+   "predicate": "takes_part_in",
+   "source": "rib90",
+   "page": "pp. 778-780",
+   "quote": "exhumación y traslación de los restos de dicho párvulo, del cementerio civil en que yacen al cementerio católico de Ribadavia",
+   "date": "1890-11-08",
+   "speaker": "administration",
+   "object": "o90",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pad",
+   "predicate": "takes_part_in",
+   "source": "rib90",
+   "page": "pp. 778-780",
+   "quote": "á costa de los reconocidos como autores del primer sepelio",
+   "date": "1890-11-08",
+   "speaker": "administration",
+   "object": "o90",
+   "value": "affected",
+   "modality": "recorded",
+   "note": "El texto no nombra al padre aquí: el padre pidió el entierro y el alcalde lo permitió"
+  },
+  {
+   "subject": "car",
+   "predicate": "takes_part_in",
+   "source": "rib90",
+   "page": "pp. 778-780",
+   "quote": "mandando aislar el sitio del enterramiento del párvulo Juan Jesús Carretero y Araque",
+   "date": "1887-10-13",
+   "speaker": "administration",
+   "object": "c87",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ben",
+   "predicate": "death",
+   "source": "leo06",
+   "page": "pp. 765-766",
+   "quote": "que habiendo fallecido D. Benito Nuevo, el Alcalde, á instancia del Párroco, ofició en 14 de Enero último",
+   "date": "..1906-01-14",
+   "speaker": "administration",
+   "value": "Murió en enero de 1906 o poco antes",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ben",
+   "predicate": "burial",
+   "source": "leo06",
+   "page": "pp. 765-766",
+   "quote": "inhumado en el cementerio civil de Armunia",
+   "date": "1906-01",
+   "speaker": "administration",
+   "value": "Lo enterraron en el cementerio civil de Armunia",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jua",
+   "predicate": "sibling_of",
+   "source": "leo06",
+   "page": "pp. 765-766",
+   "quote": "el cadáver del hermano del recurrente, D. Benito Nuevo Suárez",
+   "date": "1906-05-23",
+   "speaker": "administration",
+   "object": "ben",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jua",
+   "predicate": "occupation",
+   "source": "leo06",
+   "page": "pp. 765-766",
+   "quote": "el Médico D. Juan Antonio Nuevo, como hermano y testamentario del difunto",
+   "date": "1906-05-23",
+   "speaker": "administration",
+   "value": "Médico",
+   "term_unconfirmed": "Médico",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ben",
+   "predicate": "testimony",
+   "source": "leo06",
+   "page": "pp. 765-766",
+   "quote": "diciéndole al Cura que él no necesitaba de sus auxilios espirituales, y como aquél replicara que vendría otro Sacerdote, contestó que no necesitaba los auxilios de ninguno",
+   "date": "..1906-01",
+   "speaker": "witness",
+   "value": "Al cura le dijo que no necesitaba a ningún sacerdote",
+   "speaker_id": "not named in the report",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ben",
+   "predicate": "other",
+   "source": "leo06",
+   "page": "pp. 765-766",
+   "quote": "del testamento otorgado por D. Benito Nuevo en 18 de Octubre de 1904, en el que, después de la previa invocación y profesión de la Religión Católica Apostólica Romana",
+   "date": "1904-10-18",
+   "speaker": "administration",
+   "value": "En su testamento decía que era católico",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ben",
+   "predicate": "group",
+   "source": "leo06",
+   "page": "pp. 765-766",
+   "quote": "no profesaba ninguna religión positiva",
+   "date": "..1906-01",
+   "speaker": "witness",
+   "value": "COM.OTHER",
+   "term": "no profesaba ninguna religión positiva",
+   "stance": "affirms",
+   "speaker_id": "not named in the report",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "inz",
+   "predicate": "tied_to",
+   "source": "leo06",
+   "page": "pp. 765-766",
+   "quote": "al albacea de aquél, Don Fernando Inza",
+   "date": "1906-01",
+   "speaker": "administration",
+   "object": "ben",
+   "tie_kind": "other",
+   "value": "Albacea de su testamento",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ben",
+   "predicate": "takes_part_in",
+   "source": "leo06",
+   "page": "pp. 765-766",
+   "quote": "entraron y dieron tierra al cadáver en dicho cementerio civil",
+   "date": "1906-01",
+   "speaker": "administration",
+   "object": "e06",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jua",
+   "predicate": "takes_part_in",
+   "source": "leo06",
+   "page": "pp. 765-766",
+   "quote": "nombró á su hermano D. Juan Antonio y á D. Fernando Inza",
+   "date": "1906-01",
+   "speaker": "administration",
+   "object": "e06",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "inz",
+   "predicate": "takes_part_in",
+   "source": "leo06",
+   "page": "pp. 765-766",
+   "quote": "al albacea de aquél, Don Fernando Inza",
+   "date": "1906-01",
+   "speaker": "administration",
+   "object": "e06",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ben",
+   "predicate": "takes_part_in",
+   "source": "leo06",
+   "page": "pp. 765-766",
+   "quote": "el cadáver del hermano del recurrente, D. Benito Nuevo Suárez",
+   "date": "1906-05-23",
+   "speaker": "administration",
+   "object": "o06",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jua",
+   "predicate": "takes_part_in",
+   "source": "leo06",
+   "page": "pp. 765-766",
+   "quote": "recurso de alzada de D. Juan Antonio Nuevo Suárez",
+   "date": "1906-05-23",
+   "speaker": "administration",
+   "object": "o06",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "br",
+   "predicate": "takes_part_in",
+   "source": "bil08",
+   "page": "p. 2",
+   "quote": "las inhumaciones de los súbditos ingleses que sean necesarias",
+   "date": "1908-03-31",
+   "speaker": "administration",
+   "object": "b08",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "br",
+   "predicate": "group",
+   "source": "bil08",
+   "page": "p. 2",
+   "quote": "las inhumaciones de los súbditos ingleses que sean necesarias",
+   "date": "1908-03-31",
+   "speaker": "administration",
+   "value": "LEG.FOREIGNER",
+   "term": "súbditos ingleses",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nc",
+   "predicate": "takes_part_in",
+   "source": "pro31",
+   "page": "pp. 1444-1445",
+   "quote": "Ser disidente era motivo de sanción aun en la hora de la muerte",
+   "date": "1931-12-04",
+   "speaker": "administration",
+   "object": "p31",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nc",
+   "predicate": "called",
+   "source": "pro31",
+   "page": "pp. 1444-1445",
+   "quote": "Ser disidente era motivo de sanción aun en la hora de la muerte",
+   "date": "1931-12-04",
+   "speaker": "administration",
+   "term": "disidente",
+   "value": "Los llamaban disidentes",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rio",
+   "predicate": "takes_part_in",
+   "source": "pro31",
+   "page": "pp. 1444-1445",
+   "quote": "El Ministro de Justicia, FERNANDO DE LOS RÍOS URRUTI",
+   "date": "1931-12-04",
+   "speaker": "administration",
+   "object": "p31",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nc",
+   "predicate": "takes_part_in",
+   "source": "ley32",
+   "page": "p. 946",
+   "quote": "Las Autoridades harán desaparecer las tapias que separan los cementerios civiles de los confesionales",
+   "date": "1932-01-30",
+   "speaker": "administration",
+   "object": "l32",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jm",
+   "predicate": "takes_part_in",
+   "source": "reg33",
+   "page": "p. 278",
+   "quote": "la existencia de cementerios moros y hebreos en nuestras plazas africanas de Ceuta y Melilla",
+   "date": "1933-04-08",
+   "speaker": "administration",
+   "object": "r33",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jm",
+   "predicate": "group",
+   "source": "reg33",
+   "page": "p. 278",
+   "quote": "la existencia de cementerios moros y hebreos en nuestras plazas africanas de Ceuta y Melilla",
+   "date": "1933-04-08",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "hebreos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jm",
+   "predicate": "group",
+   "source": "reg33",
+   "page": "p. 278",
+   "quote": "la existencia de cementerios moros y hebreos en nuestras plazas africanas de Ceuta y Melilla",
+   "date": "1933-04-08",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "moros",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nc",
+   "predicate": "takes_part_in",
+   "source": "fra38",
+   "page": "pp. 3039-3040",
+   "quote": "restablecerán en el plazo de dos meses, a contar desde la vigencia de esta Ley, las antiguas tapias, que siempre separaron los Cementerios civiles de los católicos",
+   "date": "1938-12-10",
+   "speaker": "administration",
+   "object": "f38",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nc",
+   "predicate": "other",
+   "source": "fra38",
+   "page": "pp. 3039-3040",
+   "quote": "a hacer desaparecer de los mismos todas las inscripciones y símbolos de sectas masónicas",
+   "date": "1938-12-10",
+   "speaker": "administration",
+   "value": "La ley mandaba borrar de las tumbas los símbolos masones",
+   "modality": "recorded"
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Expediente del entierro civil de Abraham Gómez Pérez en Ribadavia, 1887-1890",
+   "groups": [],
+   "place": "Ribadavia",
+   "seen_in": "Gaceta de Madrid, 1890/341, pp. 778-780"
+  },
+  {
+   "what": "Real orden de 13 de octubre de 1887 sobre el entierro de Juan Jesús Carretero y Araque",
+   "groups": [],
+   "place": "Cuenca",
+   "seen_in": "Gaceta de Madrid, 1890/341, pp. 778-780"
+  },
+  {
+   "what": "Causa contra los masones detenidos en Granada en agosto de 1825",
+   "groups": [],
+   "place": "Granada",
+   "seen_in": "Gaceta de Madrid, 1825/101, p. 403"
+  }
+ ],
+ "readings": [
+  {
+   "source": "mas25",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cem72",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "rib90",
+   "images_read": "1-3",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "leo06",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "bil08",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "pro31",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ley32",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "reg33",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "fra38",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
