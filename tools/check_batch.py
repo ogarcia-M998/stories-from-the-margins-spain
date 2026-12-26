@@ -103,7 +103,7 @@ def main(args):
     known=find.identifiers(); wrong=0
     for arg in args:
         F=files(arg)
-        if not F and os.path.exists(os.path.join(arg,'arguments.json')): print(f'{arg}: only arguments here. Check them with: python3 tools/check_arguments.py {arg}')
+        if os.path.exists(os.path.join(arg,'arguments.json')): print(f'{arg}: '+('only arguments here' if not F else 'there are arguments too')+f'. Check them with: python3 tools/check_arguments.py {arg}')
         elif not F: print(arg+': no batch here (a .json file)'); wrong=1
         for p in F:
             try: d=json.load(open(p,encoding='utf-8'))
