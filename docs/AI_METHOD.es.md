@@ -49,6 +49,8 @@ Nada se cambia en silencio.
 
 Después `tools/no_worse.py` compara el estado nuevo con el anterior. Una pérdida que ninguna corrección explica detiene la versión.
 
+`python3 tools/anomalies.py` recorre después toda la base y enumera lo que no puede ser cierto a la vez, dónde no coinciden las fuentes y dónde una afirmación dice más de lo que permiten sus pruebas. Cuando se ha mirado un caso, el resultado va en `tools/anomalies_reviewed.json`, y el caso sigue en la lista con él.
+
 ## Repetir una lectura
 
 1. Elige una fuente que tenga imagen: `python3 tools/find.py source "…"`.
@@ -58,6 +60,8 @@ Después `tools/no_worse.py` compara el estado nuevo con el anterior. Una pérdi
 5. Envía las diferencias en una pull request, con `corrections` o con una segunda lectura en `checks` (`"blind": true` si no viste la nuestra). Un resultado en que nos equivocamos es tan útil como uno en que acertamos.
 
 Anota el modelo con su nombre completo, la fecha, las instrucciones con su commit, el tamaño de las imágenes y si quien leía había visto nuestro texto. Con eso, otra persona puede juzgar también tu comparación.
+
+**Para volver a leer muchas al azar:** `python3 tools/blind_sample.py draw` escribe una lista que no enseña lo que tenemos, y `compare` compara cuando está rellena. El resultado va en `tools/comparisons.json`. Es una comparación de dos lecturas, y nunca hay que llamarla verificación.
 
 ## Hasta qué punto es bueno
 
