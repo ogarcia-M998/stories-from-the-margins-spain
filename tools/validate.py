@@ -410,7 +410,7 @@ def validate(d,path='',known=None,new=False):
             if t in('correction','novelty') and not kind(o['about']) and not(t=='correction' and ANY_ID.fullmatch(o['about'])): e(w,f'"about" does not exist: {o["about"]}')
             if t=='not_same' and (len(o['ids'])<2 or any(not kind(x) or kind(x)=='events' for x in o['ids'])): e(w,'ids: two or more persons, or two or more collectives, that exist')
             if t=='passage':
-                quote(o['text'],w)
+                if has and not PS.in_order(o['text'],has): e(w,'PASSAGE not in the report: all its words must stand there, in the same order. It would not enter the database: '+o['text'][:70])
                 if not o.get('page'): a(w,'passage without page')
                 if re.search(r'\[(?:\.\.\.|…)\]',o['text']) and not any(x.startswith('gap_') for x in o.get('transcription_rules') or []): e(w,'[...] needs a rule: gap_unread, gap_damaged, gap_skipped or gap_not_explained')
                 if PS.OURS.search(o['text']): e(w,'the text holds words of ours')

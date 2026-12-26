@@ -116,6 +116,7 @@ For each claim ask five questions: *who says it, in which act, how surely, when,
 
 - `quote`: the words, letter by letter, as they stand between «…» in the report. One quotation may serve several claims. In a list, quote the line with the name, and link the heading that carries the word.
 - `links`: join the claim to a passage that is already in the database, or to one of your own in `passages`. Give the claim a `key`.
+- `passages`: a longer text of the document, copied whole, one for each page or image. All its words must stand in the report, in the same order. They need no marks around them there, and points or line breaks may differ. What is yours and not the document's ("Imagen 2", "al margen", "sin leer") goes in square brackets. `check_batch.py` gives an error if a passage is not in the report, because it would not enter the database.
 - `basis: inferred`, if no document says it and you deduce it.
 - `note`: "No transcription: …" with the true reason, if the words cannot be copied (the page is damaged, the study does not give them). **Never write a quotation to satisfy the program.** A gap that is declared is better than words nobody wrote.
 
