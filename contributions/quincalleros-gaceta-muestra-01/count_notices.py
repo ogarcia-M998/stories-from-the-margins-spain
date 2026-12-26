@@ -25,7 +25,16 @@ OPENS = re.compile(
 CRIMINAL = re.compile(
     r"causa|sumario|criminal|procesad|delito|\brobo|hurto|lesiones|homicidio|estafa|reo\b"
     r"|c[áa]rcel|captura|penado", re.I)
-QUINCALLERO = re.compile(r"qu?[iíl1]\s?n\s?[cq]\s?u?\s?[aiíeé]\s?[l1i]\s?[l1i]\s?er\s?[oa]s?", re.I)
+# The word, looked for in the text without spaces, hyphens or punctuation (see squeeze). Until
+# 26 December 2026 it was looked for in the text as it comes, and 13 of the sampled issues that
+# have it were missed, because the automatic text spaces the letters out ("q u in quillero").
+QUINCALLERO = re.compile(r"q[uü]?[iíl1j]n[cq]u?[aiíeé][l1i]{1,2}e[i]?r[oa]", re.I)
+SKIP = set(" \n\t\r\f\x0b\u00ad\u00a0¬-‐–.,;:'’\"!¡|*«»^~_•■\\/()[]<>")
+# The word cut at the end of a line, when the text mixes two columns and the other column comes in
+# between: "de oficio quin-" / "caso de ser habido." / "quillero, como de unos 30 años".
+CUTS = [(re.compile(start + r"[\u00ad\-¬]\s*$", re.I), re.compile(r"^\s*" + rest, re.I)) for start, rest in [
+    (r"q\s?u\s?i\s?n\s?", r"(?:q\s?u\s?i|c\s?a)\s?l\s?l\s?e\s?r\s?[oa]"),
+    (r"q\s?u\s?i\s?n\s?(?:q\s?u\s?i|c\s?a)\s?", r"l\s?l\s?e\s?r\s?[oa]")]]
 
 
 def clean(text):
@@ -33,8 +42,32 @@ def clean(text):
     return re.sub(r"\s+", " ", re.sub(r"[\u00ad\-¬]\s*\n\s*", "", text))
 
 
-def count(text):
+def squeeze(text):
+    """The text without spaces, hyphens or punctuation, and where each letter was."""
+    where = [i for i, letter in enumerate(text) if letter not in SKIP]
+    return "".join(text[i] for i in where), where
+
+
+def mentions(raw):
+    """Places in the text that name a quincallero, one per 1,500 letters."""
+    letters, where = squeeze(raw)
+    found = [where[m.start()] for m in QUINCALLERO.finditer(letters)]
+    lines, start = raw.split("\n"), 0
+    for i, line in enumerate(lines):
+        if any(cut.search(line) and any(rest.match(x) for x in lines[i + 2:i + 7]) for cut, rest in CUTS):
+            found.append(start + len(line))
+        start += len(line) + 1
+    kept, last = [], -10**9
+    for place in sorted(found):
+        if place - last > 1500:
+            kept.append(place)
+        last = place
+    return kept
+
+
+def count(raw):
     """All court notices, the criminal ones, and mentions of quincalleros (one per 1,500 letters)."""
+    text = clean(raw)
     starts, last = [], -10**9
     for m in OPENS.finditer(text):
         if m.start() - last > 450:
@@ -44,11 +77,7 @@ def count(text):
     for i, p in enumerate(starts):
         end = min(p + 1100, starts[i + 1] if i + 1 < len(starts) else len(text))
         criminal += bool(CRIMINAL.search(text[max(0, p - 250):end]))
-    named, last = 0, -10**9
-    for m in QUINCALLERO.finditer(text):
-        named += m.start() - last > 1500
-        last = m.start()
-    return len(starts), criminal, named
+    return len(starts), criminal, len(mentions(raw))
 
 
 def main():
@@ -61,7 +90,7 @@ def main():
             pdf = os.path.join(folder, "issue.pdf")
             subprocess.run(["curl", "-sf", "-m", "180", "-o", pdf, row["link"]], check=True)
             text = subprocess.run(["pdftotext", pdf, "-"], capture_output=True, check=True).stdout
-        print(row["date"], *count(clean(text.decode("utf-8", "replace"))), sep=",", flush=True)
+        print(row["date"], *count(text.decode("utf-8", "replace")), sep=",", flush=True)
         time.sleep(0.5)
 
 
