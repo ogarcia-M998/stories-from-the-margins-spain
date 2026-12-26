@@ -1,0 +1,974 @@
+{
+ "schema": 3,
+ "batch": "gaceta-correcciones-01",
+ "study": "quinquis",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gaceta-correcciones-01/report.md"
+ ],
+ "sources": {
+  "v": {
+   "id": "F-15a5392cb8e5",
+   "shelfmark": "Gaceta de Madrid, 1860/054",
+   "type": "gazette",
+   "date": "1860-02-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1860/054/A00003-00003.pdf",
+   "method": "image"
+  },
+  "s1": {
+   "id": "F-eacd86075373",
+   "shelfmark": "Gaceta de Madrid, 1872/324",
+   "type": "gazette",
+   "date": "1872-11-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/324/A00537-00540.pdf",
+   "method": "image"
+  },
+  "s2": {
+   "id": "F-1d9995f25e59",
+   "shelfmark": "Gaceta de Madrid, 1872/351",
+   "type": "gazette",
+   "date": "1872-12-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/351/A00849-00854.pdf",
+   "method": "image"
+  },
+  "s3": {
+   "id": "F-82539c38f079",
+   "shelfmark": "Gaceta de Madrid, 1873/015",
+   "type": "gazette",
+   "date": "1873-01-15",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/015/A00168-00170.pdf",
+   "method": "image"
+  },
+  "p1": {
+   "id": "F-89c2e2cb2626",
+   "shelfmark": "Gaceta de Madrid, 1880/256",
+   "type": "gazette",
+   "date": "1880-09-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1880/256/A00849-00853.pdf",
+   "method": "image"
+  },
+  "p2": {
+   "id": "F-12837dc25ee6",
+   "shelfmark": "Gaceta de Madrid, 1880/267",
+   "type": "gazette",
+   "date": "1880-09-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1880/267/A00990-01000.pdf",
+   "method": "image"
+  },
+  "p3": {
+   "id": "F-0ef17c7b642d",
+   "shelfmark": "Gaceta de Madrid, 1881/115",
+   "type": "gazette",
+   "date": "1881-04-25",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1881/115/A00259-00262.pdf",
+   "method": "image"
+  },
+  "p4": {
+   "id": "F-9cb175eda4ad",
+   "shelfmark": "Gaceta de Madrid, 1881/206",
+   "type": "gazette",
+   "date": "1881-07-25",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1881/206/A00249-00256.pdf",
+   "method": "image"
+  },
+  "p5": {
+   "id": "F-85a33a445a9f",
+   "shelfmark": "Gaceta de Madrid, 1881/220",
+   "type": "gazette",
+   "date": "1881-08-08",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1881/220/A00399-00404.pdf",
+   "method": "image"
+  },
+  "r": {
+   "id": "F-63a927b062b9",
+   "shelfmark": "Gaceta de Madrid, 1881/218",
+   "type": "gazette",
+   "date": "1881-08-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1881/218/A00378-00382.pdf",
+   "method": "image"
+  },
+  "b": {
+   "id": "F-0213e727929f",
+   "shelfmark": "Gaceta de Madrid, 1875/031",
+   "type": "gazette",
+   "date": "1875-01-31",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/031/A00259-00262.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "aspesilla": {
+   "name": "Pedro Aspesilla",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Vecino de Menasalbas (Toledo). El 24 de noviembre de 1872 tres desconocidos le robaron un par de mulas.",
+   "study": [
+    "quinquis"
+   ]
+  },
+  "lad1": {
+   "descriptor": "[primer hombre acusado de robar las mulas de Menasalbas]",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Desconocido, de estatura regular y poca barba. Uno de los tres que robaron un par de mulas en Menasalbas en 1872.",
+   "study": [
+    "quinquis"
+   ]
+  },
+  "lad2": {
+   "descriptor": "[segundo hombre acusado de robar las mulas de Menasalbas]",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Desconocido, alto y con pantalón blanco. Uno de los tres que robaron un par de mulas en Menasalbas en 1872.",
+   "study": [
+    "quinquis"
+   ]
+  },
+  "villaseca": {
+   "name": "Valentín Pérez y Villaseca",
+   "sex": "male",
+   "level": "background",
+   "spellings": [
+    "Valentin Perez y Villaseca"
+   ],
+   "summary_es": "Vivía en Villamuelas (Toledo). El 1 de julio de 1881 le robaron dos burros, dos gallinas y tres pollos.",
+   "study": [
+    "quinquis"
+   ]
+  },
+  "tadeo": {
+   "descriptor": "[Tadeo, padre de Ruperto Osual García]",
+   "name": "Tadeo",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Padre de Ruperto Osual García, quinquillero ambulante, según los edictos de Priego de 1881.",
+   "study": [
+    "quinquis"
+   ]
+  },
+  "agustina": {
+   "descriptor": "[Agustina, madre de Ruperto Osual García]",
+   "name": "Agustina",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Madre de Ruperto Osual García, quinquillero ambulante, según los edictos de Priego de 1881.",
+   "study": [
+    "quinquis"
+   ]
+  }
+ },
+ "events": {
+  "robo-men": {
+   "title_es": "Tres desconocidos roban un par de mulas en Menasalbas",
+   "type": "VIOLENCE",
+   "date": "1872-11-24",
+   "place": "Menasalbas (Toledo)",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "background",
+   "description_es": "Fue al anochecer, en el sitio de las Rañas y Valle Repieso. Las mulas eran de Pedro Aspesilla. Uno de los tres hombres era «al parecer quinquillero».",
+   "source": "s2",
+   "page": "p. 852",
+   "offences": [
+    "robbery"
+   ],
+   "speaker": "judge"
+  },
+  "e-nav": {
+   "title_es": "El juzgado de Navahermosa averigua quiénes robaron un par de mulas en Menasalbas",
+   "type": "PROSECUTION",
+   "subtype": "requisitoria",
+   "date": "1872-11-30",
+   "place": "Navahermosa (Toledo)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "background",
+   "description_es": "El edicto da las señas de tres desconocidos y de las dos caballerías. Del tercero dice que era «al parecer quinquillero». Salió en la Gaceta del 16 de diciembre.",
+   "source": "s2",
+   "page": "p. 852",
+   "offences": [
+    "robbery"
+   ],
+   "groups": [
+    "OCC.QUINCALLERO"
+   ]
+  },
+  "robo-vil": {
+   "title_es": "Roban dos burros y unas aves en Villamuelas",
+   "type": "VIOLENCE",
+   "date": "1881-07-01",
+   "place": "Villamuelas (Toledo)",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "background",
+   "description_es": "Se llevaron dos burros, dos gallinas y tres pollos de la casa de Valentín Pérez y Villaseca. El juez se lo atribuye a un quinquillero, a su mujer y a cuatro hijas.",
+   "source": "r",
+   "page": "p. 381",
+   "offences": [
+    "robbery"
+   ],
+   "speaker": "judge"
+  },
+  "e-oca": {
+   "title_es": "El juez de Ocaña llama a un quinquillero, a su mujer y a sus cuatro hijas por un robo en Villamuelas",
+   "type": "PROSECUTION",
+   "subtype": "requisitoria",
+   "date": "1881-07-07",
+   "place": "Ocaña (Toledo)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "background",
+   "description_es": "No sabía sus nombres y da sus señas. Manda detener a toda la familia. La mayor de las niñas tenía de 12 a 14 años, y una de ocho estaba enferma. Salió en la Gaceta del 6 de agosto.",
+   "source": "r",
+   "page": "p. 381",
+   "offences": [
+    "robbery"
+   ],
+   "groups": [
+    "OCC.QUINCALLERO"
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "e-nav",
+   "predicate": "follows",
+   "source": "s2",
+   "page": "p. 852",
+   "object": "robo-men"
+  },
+  {
+   "subject": "e-oca",
+   "predicate": "follows",
+   "source": "r",
+   "page": "p. 381",
+   "object": "robo-vil"
+  },
+  {
+   "subject": "P-c357d925409d",
+   "predicate": "takes_part_in",
+   "source": "s2",
+   "page": "p. 852",
+   "value": "accused",
+   "object": "e-nav",
+   "date": "1872-11-30",
+   "offences": [
+    {
+     "code": "robbery",
+     "words": "robaron"
+    }
+   ],
+   "modality": "charged",
+   "key": "nav-acusado",
+   "quote": "tres hombres desconocidos que al anochecer del dia 24 del actual robaron un par de mulas á Pedro Aspesilla"
+  },
+  {
+   "subject": "lad1",
+   "predicate": "takes_part_in",
+   "source": "s2",
+   "page": "p. 852",
+   "value": "accused",
+   "object": "e-nav",
+   "date": "1872-11-30",
+   "offences": [
+    {
+     "code": "robbery",
+     "words": "robaron"
+    }
+   ],
+   "modality": "charged",
+   "quote": "tres hombres desconocidos que al anochecer del dia 24 del actual robaron un par de mulas á Pedro Aspesilla"
+  },
+  {
+   "subject": "lad2",
+   "predicate": "takes_part_in",
+   "source": "s2",
+   "page": "p. 852",
+   "value": "accused",
+   "object": "e-nav",
+   "date": "1872-11-30",
+   "offences": [
+    {
+     "code": "robbery",
+     "words": "robaron"
+    }
+   ],
+   "modality": "charged",
+   "quote": "tres hombres desconocidos que al anochecer del dia 24 del actual robaron un par de mulas á Pedro Aspesilla"
+  },
+  {
+   "subject": "P-c357d925409d",
+   "predicate": "group",
+   "source": "s2",
+   "page": "p. 852",
+   "value": "OCC.QUINCALLERO",
+   "term": "quinquillero",
+   "date": "1872-11-30",
+   "speaker": "administration",
+   "modality": "alleged",
+   "stance": "doubts",
+   "quote": "al parecer quinquillero"
+  },
+  {
+   "subject": "P-c357d925409d",
+   "predicate": "appearance",
+   "source": "s2",
+   "page": "p. 852",
+   "value": "estatura alta",
+   "quote": "el otro de igual estatura"
+  },
+  {
+   "subject": "P-c357d925409d",
+   "predicate": "was_in",
+   "source": "s2",
+   "page": "p. 852",
+   "value": "Menasalbas (Toledo)",
+   "date": "1872-11-24",
+   "presence": "present",
+   "speaker": "administration",
+   "modality": "alleged",
+   "quote": "robaron un par de mulas á Pedro Aspesilla, vecino de Menasalbas, al sitio de las Rañas y Valle Repieso, término de dicho pueblo"
+  },
+  {
+   "subject": "lad1",
+   "predicate": "was_in",
+   "source": "s2",
+   "page": "p. 852",
+   "value": "Menasalbas (Toledo)",
+   "date": "1872-11-24",
+   "presence": "present",
+   "speaker": "administration",
+   "modality": "alleged",
+   "quote": "robaron un par de mulas á Pedro Aspesilla, vecino de Menasalbas, al sitio de las Rañas y Valle Repieso, término de dicho pueblo"
+  },
+  {
+   "subject": "lad2",
+   "predicate": "was_in",
+   "source": "s2",
+   "page": "p. 852",
+   "value": "Menasalbas (Toledo)",
+   "date": "1872-11-24",
+   "presence": "present",
+   "speaker": "administration",
+   "modality": "alleged",
+   "quote": "robaron un par de mulas á Pedro Aspesilla, vecino de Menasalbas, al sitio de las Rañas y Valle Repieso, término de dicho pueblo"
+  },
+  {
+   "subject": "lad1",
+   "predicate": "appearance",
+   "source": "s2",
+   "page": "p. 852",
+   "value": "estatura regular, poca barba",
+   "quote": "uno de estatura regular, poca barba"
+  },
+  {
+   "subject": "lad1",
+   "predicate": "dress",
+   "source": "s2",
+   "page": "p. 852",
+   "value": "pantalón blanco, chaqueta negra y sombrero garibaldino",
+   "quote": "viste al parecer pantalon blanco, chaqueta negra y sombrero garibaldino"
+  },
+  {
+   "subject": "lad2",
+   "predicate": "appearance",
+   "source": "s2",
+   "page": "p. 852",
+   "value": "estatura alta",
+   "quote": "Otro de estatura alta"
+  },
+  {
+   "subject": "lad2",
+   "predicate": "dress",
+   "source": "s2",
+   "page": "p. 852",
+   "value": "pantalón blanco",
+   "quote": "tambien con pantalon blanco"
+  },
+  {
+   "subject": "aspesilla",
+   "predicate": "takes_part_in",
+   "source": "s2",
+   "page": "p. 852",
+   "value": "victim",
+   "object": "robo-men",
+   "date": "1872-11-24",
+   "harms": [
+    {
+     "code": "dispossession",
+     "words": "robaron"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "alleged",
+   "quote": "tres hombres desconocidos que al anochecer del dia 24 del actual robaron un par de mulas á Pedro Aspesilla"
+  },
+  {
+   "subject": "aspesilla",
+   "predicate": "vecino_of",
+   "source": "s2",
+   "page": "p. 852",
+   "value": "Menasalbas (Toledo)",
+   "quote": "Pedro Aspesilla, vecino de Menasalbas"
+  },
+  {
+   "subject": "P-59a0c48cb366",
+   "predicate": "takes_part_in",
+   "source": "r",
+   "page": "p. 381",
+   "value": "accused",
+   "object": "e-oca",
+   "date": "1881-07-07",
+   "offences": [
+    {
+     "code": "robbery",
+     "words": "robaron"
+    }
+   ],
+   "modality": "charged",
+   "decided_by": "Fernando del Río y Abásolo, juez de primera instancia de Ocaña",
+   "key": "oca-hombre",
+   "quote": "robaron dos caballerías menores, dos gallinas y tres pollos de la casa de Valentin Perez y Villaseca"
+  },
+  {
+   "subject": "P-29539bdedc2d",
+   "predicate": "takes_part_in",
+   "source": "r",
+   "page": "p. 381",
+   "value": "accused",
+   "object": "e-oca",
+   "date": "1881-07-07",
+   "offences": [
+    {
+     "code": "robbery",
+     "words": "robaron"
+    }
+   ],
+   "modality": "charged",
+   "decided_by": "Fernando del Río y Abásolo, juez de primera instancia de Ocaña",
+   "key": "oca-mujer",
+   "quote": "á responder á los cargos que les resultan en la causa criminal"
+  },
+  {
+   "subject": "P-59a0c48cb366",
+   "predicate": "age",
+   "source": "r",
+   "page": "p. 381",
+   "value": "40-45",
+   "date": "1881-07-07",
+   "quote": "de unos 40 á 45 años de edad"
+  },
+  {
+   "subject": "P-59a0c48cb366",
+   "predicate": "was_in",
+   "source": "r",
+   "page": "p. 381",
+   "value": "Villamuelas (Toledo)",
+   "date": "1881-07-01",
+   "presence": "present",
+   "speaker": "judge",
+   "modality": "alleged",
+   "quote": "estuvieron en el dia 1.° de los corrientes en la poblacion de Villamuelas"
+  },
+  {
+   "subject": "P-29539bdedc2d",
+   "predicate": "was_in",
+   "source": "r",
+   "page": "p. 381",
+   "value": "Villamuelas (Toledo)",
+   "date": "1881-07-01",
+   "presence": "present",
+   "speaker": "judge",
+   "modality": "alleged",
+   "quote": "estuvieron en el dia 1.° de los corrientes en la poblacion de Villamuelas"
+  },
+  {
+   "subject": "P-59a0c48cb366",
+   "predicate": "travels_with",
+   "source": "r",
+   "page": "p. 381",
+   "object": "P-29539bdedc2d",
+   "date": "1881-07-01",
+   "quote": "Acompañan á dicho hombre una mujer que se titula su esposa, y cuatro niñas"
+  },
+  {
+   "subject": "P-59a0c48cb366",
+   "predicate": "other",
+   "source": "r",
+   "page": "p. 381",
+   "value": "iba con cuatro hijas: la mayor de 12 a 14 años y otra de ocho, enferma",
+   "date": "1881-07-01",
+   "quote": "cuatro niñas, la mayor de 12 á 14 años, y una de ellas de ocho años, enferma"
+  },
+  {
+   "subject": "villaseca",
+   "predicate": "takes_part_in",
+   "source": "r",
+   "page": "p. 381",
+   "value": "victim",
+   "object": "robo-vil",
+   "date": "1881-07-01",
+   "harms": [
+    {
+     "code": "dispossession",
+     "words": "robaron"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "alleged",
+   "quote": "robaron dos caballerías menores, dos gallinas y tres pollos de la casa de Valentin Perez y Villaseca"
+  },
+  {
+   "subject": "P-9f25042bcf28",
+   "predicate": "takes_part_in",
+   "source": "r",
+   "page": "p. 381 ó 382",
+   "value": "accused",
+   "object": "E-1ee3e66c9b52",
+   "date": "1881-07-11",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto"
+    }
+   ],
+   "modality": "charged",
+   "decided_by": "Víctor Feijóo y Santalla, juez de primera instancia de La Rambla",
+   "key": "maria-acusada",
+   "quote": "se presenten en este Juzgado al objeto de ser inquiridos en causa que en este dicho Juzgado se sigue por hurto de una yegua"
+  },
+  {
+   "subject": "P-9f25042bcf28",
+   "predicate": "age",
+   "source": "r",
+   "page": "p. 381 ó 382",
+   "value": "30~",
+   "date": "1881-07-11",
+   "quote": "de edad como de unos 30 años"
+  },
+  {
+   "subject": "P-9f25042bcf28",
+   "predicate": "other",
+   "source": "r",
+   "page": "p. 381 ó 382",
+   "value": "tiene en Marchena otra hermana y familia",
+   "quote": "natural de Marchena, donde tiene otra hermana y familia"
+  },
+  {
+   "subject": "P-9eb5af921f20",
+   "predicate": "other",
+   "source": "r",
+   "page": "p. 381 ó 382",
+   "value": "quinquillero en buena escala: vendía mantelería, pañolería de seda y encajes",
+   "quote": "quinquillero en buena escala, con mantelería, pañolería de seda y encajes"
+  },
+  {
+   "subject": "P-9eb5af921f20",
+   "predicate": "appearance",
+   "source": "r",
+   "page": "p. 381 ó 382",
+   "value": "alto, cenceño, nariz afilada; habla muy deprisa",
+   "quote": "estatura alta, cenceño, color moreno claro, y ojos azules, nariz afilada, barba regular y habla muy precipitado"
+  },
+  {
+   "subject": "P-ba02273f3558",
+   "predicate": "other",
+   "source": "v",
+   "page": "p. 3",
+   "value": "sus hermanos debían recoger efectos de quincallería y 1.949 reales y 90 céntimos, que les tocaron como herederos por indemnización de perjuicios",
+   "key": "efectos",
+   "quote": "diferentes efectos de quincallería y 1.949 rs. 90 cénts. que como herederos del mismo y por iguales partes les ha correspondido por indemnizacion de perjuicios"
+  },
+  {
+   "subject": "P-268261a3d331",
+   "predicate": "age",
+   "source": "s1",
+   "page": "p. 540",
+   "value": "25",
+   "date": "1872-11-07",
+   "quote": "de 25 años de edad"
+  },
+  {
+   "subject": "P-268261a3d331",
+   "predicate": "age",
+   "source": "s2",
+   "page": "p. 853",
+   "value": "25",
+   "date": "1872-11-29",
+   "key": "edad-25",
+   "quote": "de 25 años de edad"
+  },
+  {
+   "subject": "tadeo",
+   "predicate": "father_of",
+   "source": "p3",
+   "page": "p. 261",
+   "object": "P-603f99bdd8b3",
+   "basis": "written",
+   "quote": "hijo de Tadeo y Agustina"
+  },
+  {
+   "subject": "agustina",
+   "predicate": "mother_of",
+   "source": "p3",
+   "page": "p. 261",
+   "object": "P-603f99bdd8b3",
+   "basis": "written",
+   "quote": "hijo de Tadeo y Agustina"
+  },
+  {
+   "subject": "P-736cfe0c1c21",
+   "predicate": "was_in",
+   "source": "b",
+   "page": "p. 259",
+   "value": "Santiz (Salamanca)",
+   "date": "1874-05",
+   "presence": "present",
+   "speaker": "judge",
+   "modality": "alleged",
+   "quote": "en Mayo último estuvo en el pueblo de Santíz"
+  },
+  {
+   "subject": "P-736cfe0c1c21",
+   "predicate": "was_in",
+   "source": "b",
+   "page": "p. 259",
+   "value": "Ledesma (Salamanca)",
+   "date": "1874-05",
+   "presence": "present",
+   "speaker": "judge",
+   "modality": "alleged",
+   "quote": "en el mismo Ledesma en la feria que allí se celebra vendiendo quincalla"
+  },
+  {
+   "subject": "P-736cfe0c1c21",
+   "predicate": "was_in",
+   "source": "b",
+   "page": "p. 259",
+   "value": "Zamora",
+   "date": "1874-05~",
+   "presence": "arrived",
+   "speaker": "judge",
+   "modality": "alleged",
+   "quote": "desde cuyo punto pasó á Zamora á comprar géneros"
+  }
+ ],
+ "passages": [
+  {
+   "key": "t-v",
+   "source": "v",
+   "page": "p. 3",
+   "text": "Licenciado D. Tomás Ramiro y Requejo, Juez de primera instancia de esta villa de Villarcayo y su partido. Por el presente cito, llamo y emplazo á Cándido, Remigio y Abundancia Perez, tenderos ambulantes, hermanos de José Perez, álias el Gallego gordo, natural de Entrambomós, pueblo del partido judicial de Celanova, en la provincia de Orense, por cuya muerte violenta se siguió causa en este Juzgado, para que por sí ó por apoderado en forma y dentro de 40 dias comparezcan en el mismo á recoger de la Escribanía del que refrenda diferentes efectos de quincallería y 1.949 rs. 90 cénts. que como herederos del mismo y por iguales partes les ha correspondido por indemnizacion de perjuicios; previniéndoles que de no hacerlo dentro del término señalado les parará el perjuicio que haya lugar. Dado en Villarcayo á 11 de Febrero de 1860.=Tomás Ramiro Requejo.=Por mandado de S. S., Pablo Gomez.",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-s1",
+   "source": "s1",
+   "page": "p. 540",
+   "text": "D. Pedro Moreno, Juez de primera instancia de esta ciudad y partido de Sigüenza. Por el presente primer edicto y término de nueve dias se cita, llama y emplaza á Alberto Lara Cárdenas, álias el Chato, de estado casado, oficio quinquillero, de 25 años de edad, sin residencia fija por andar ambulante, para que se presente en este Juzgado con el fin de ampliar su indagatoria en la causa criminal que contra él instruyo por lesiones á Anselmo Alcira; apercibido que de no presentarse le parará el perjuicio que haya lugar. Dado en Sigüenza á 7 de Noviembre de 1872.=Pedro Moreno.=Por mandado de S. S., Francisco Pastor.",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-s2",
+   "source": "s2",
+   "page": "p. 853",
+   "text": "D. Pedro Moreno, Juez de primera instancia de esta ciudad y partido de Sigüenza. Por el presente segundo edicto y término de nueve dias cito, llamo y emplazo á Alberto Lara Cáromes, álias el Chato, de estado casado, oficio quinquillero, de 25 años de edad, sin residencia fija por andar ambulante, para que se presente en este Juzgado con el fin de ampliar su indagatoria en la causa criminal que contra él instruyo por lesiones á Anselmo Alvira; apercibido que de no presentarse le parará el perjuicio que haya lugar. Dado en Sigüenza á 29 de Noviembre de 1872.=Pedro Moreno.=Por mandado de S. S., Franco Pastor.",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-s3",
+   "source": "s3",
+   "page": "p. 169",
+   "text": "D. Pedro Moreno, Juez de primera instancia de esta ciudad y partido de Sigüenza. Por el presente tercero y último edicto y término de nueve dias cito, llamo y emplazo á Alberto Lara Cárdenas, álias Chato, casado, quinquillero, sin residencia fija por andar ambulante, para que se presente en este Juzgado con el fin de ampliar su indagatoria en la causa criminal que contra él instruyo por lesiones á Anselmo Alvira; apercibido que de no presentarse le parará el perjuicio que haya lugar. Dado en Sigüenza á 30 de Diciembre de 1872.=Pedro Moreno.=Por mandado de S. S., Francisco Pastor.",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-n",
+   "source": "s2",
+   "page": "p. 852",
+   "text": "En virtud de providencia dictada por este Juzgado se hace saber, para los efectos de la ley, que existe en el mismo causa criminal pendiente en averiguacion de quiénes fueron tres hombres desconocidos que al anochecer del dia 24 del actual robaron un par de mulas á Pedro Aspesilla, vecino de Menasalbas, al sitio de las Rañas y Valle Repieso, término de dicho pueblo. Navahermosa 30 de Noviembre de 1872.=Manuel Cabrero. Señas de los ladrones. Tres hombres desconocidos: uno de estatura regular, poca barba; viste al parecer pantalon blanco, chaqueta negra y sombrero garibaldino. Otro de estatura alta, tambien con pantalon blanco; y el otro de igual estatura y pantalon blancuzco, al parecer quinquillero. Señas de las caballerías robadas. Una mula, de edad cerrada, pelo castaño claro, de seis cuartas y media de alzada, con su cabezada de correa y manta de cordellate. Un macho mular, alzada la marca, pelo castaño oscuro con una señal en la cadera izquierda en figura de quemadura, edad cerrada, con manta de cordellate.",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-p1",
+   "source": "p1",
+   "page": "p. 852",
+   "text": "Por el presente único edicto y término de 10 dias, á contar desde el en que aparezca inserto en la GACETA DE MADRID, cito, llamo y emplazo á Ruperto Ossías García, natural de Bertosa, provincia de Soria, de 28 años de edad, quinquillero ambulante, para que comparezca en este Juzgado á fin de notificarle la sentencia recaida en la causa seguida contra el mismo y otros en este Juzgado sobre robo de caballerías; apercibido que de no verificarlo dentro de dicho término le parará el perjuicio que haya lugar. Dado en Priego á 23 de Julio de 1880.=Gabriel Perez.=Por su mandado, Joaquin Cornago.",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-p2",
+   "source": "p2",
+   "page": "p. 995 ó 996",
+   "text": "Por el presente único edicto y término de 10 dias, á contar desde el en que aparezca inserto en la GACETA DE MADRID, cito, llamo y emplazo á Ruperto Osnal García, natural de Berfasa, provincia de Soria, de 28 años de edad, quinquillero ambulante, para que comparezca en este Juzgado á fin de notificarle la sentencia recaida en la causa seguida contra el mismo y otro en este Juzgado sobre robo de caballerías; apercibido que de no verificarlo dentro de dicho término le parará el perjuicio que haya lugar. Dado en Priego á 31 de Agosto de 1880.=Gabriel Perez.=Por su mandado, Joaquin Cornago.",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-p3",
+   "source": "p3",
+   "page": "p. 261",
+   "text": "Por el presente único edicto y término de 10 dias, á contar desde el en que aparezca inserto en la GACETA DE MADRID, cito, llamo y emplazo á Ruperto Osual García, hijo de Tadeo y Agustina, natural de Berzosa, partido de Burgo de Osma, de 30 años de edad, casado; tiene un hijo, quinquillero ambulante, para que comparezca en este Juzgado, á fin de notificarle la sentencia recaida en la causa seguida contra el mismo y otros sobre robo de caballerías y otros efectos; apercibido que no verificarlo dentro de dicho término le parará el perjuicio que haya lugar. Al propio tiempo ruego á todas las Autoridades y agentes de policía judicial procedan á la busca, captura y conduccion á la cárcel de este partido del referido sujeto, con las seguridades convenientes. Dado en Priego á 8 de Abril de 1881.=Juan Ignacio Acacio.=Por su mandado, Joaquin Cornago.",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-p4",
+   "source": "p4",
+   "page": "p. 254",
+   "text": "Por el presente único edicto y término de 10 dias, á contar desde el en que aparezca inserto en la GACETA DE MADRID, cito, llamo y emplazo á Ruperto Osnal García, hijo de Tadeo y de Agustina, natural de Berzosa, partido de Burgo de Osma, de 30 años de edad, casado, tiene un hijo, quinquillero, ambulante, para que comparezca en este Juzgado á fin de notificarle la sentencia recaida en la causa seguida contra el mismo y otros sobre robo de caballerías y otros efectos; apercibido que de no verificarlo dentro de dicho término le parará el perjuicio que haya lugar. Al propio tiempo ruego á todas las Autoridades y agentes de policía judicial procedan á la busca, captura y conduccion á la cárcel de este partido del referido sujeto con las seguridades convenientes. Dado en Priego á 11 de Junio de 1881.=Gabriel Perez.=",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-p5",
+   "source": "p5",
+   "page": "p. 403",
+   "text": "Por el presente único edicto y término de 10 dias, á contar desde el en que aparezca inserto en la GACETA DE MADRID, cito, llamo y emplazo á Ruperto Osnal García, hijo de Tadeo y Agustina, natural de Berzosa, partido de Burgo de Osma, de 30 años de edad, casado, tiene un hijo quinquillero ambulante, para que comparezca en este Juzgado á fin de notificarle la sentencia recaida en la causa contra el mismo y otros sobre robo de caballerías y otros efectos; apercibido que de no verificarlo dentro de dicho término le parará el perjuicio que haya lugar. Al propio tiempo encargo á todas las Autoridades y agentes de policía judicial procedan á la busca, captura y conduccion á la cárcel de este partido del referido sujeto con las seguridades convenientes. Dado en Priego á 12 de Julio de 1881.=Gabriel Perez.=Por su mandado, Joaquin Cornago.",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-r",
+   "source": "r",
+   "page": "p. 381 ó 382",
+   "text": "D. Víctor Feijóo y Santalla, Juez de primera instancia del partido de esta villa de la Rambla etc. Por la presente requisitoria se cita, llama y emplaza á Juan José Gomez Rubira y á su mujer llamada María, cuyo paradero se ignora, y sus señas se mencionan á continuacion, para que dentro del término de 10 dias, contados desde la insercion de esta requisitoria en la GACETA DE MADRID, se presenten en este Juzgado al objeto de ser inquiridos en causa que en este dicho Juzgado se sigue por hurto de una yegua; bajo apercibimiento de que en otro caso serán declarados rebeldes y les parará el perjuicio que haya lugar con arreglo á la ley. Asimismo se encarga á todas las Autoridades judiciales y administrativas, fuerza de Guardia civil y demás funcionarios que constituyen la policía judicial procedan á la busca de los referidos; y caso de ser habidos los remitan con las seguridades convenientes como detenidos á disposicion de este Juzgado. Dada en la Rambla á 11 de Julio de 1881.=Víctor Feijóo y Santalla.=Por mandado de S. S., Juan B. Jimenez. Señas de los dos sujetos. Son las del Juan José Gomez Rubira: natural de Osuna y vecino de Sevilla en la calle Conde Negro, núm. 13, de edad de 44 años, casado, quinquillero en buena escala, con mantelería, pañolería de seda y encajes, estatura alta, cenceño, color moreno claro, y ojos azules, nariz afilada, barba regular y habla muy precipitado. Son las de su mujer: se llama María, y cuyos apellidos se ignoran, natural de Marchena, donde tiene otra hermana y familia, de edad como de unos 30 años, estatura regular, morena clara y gruesa, la nariz no muy afilada, ojos negros, con una niña que tendrá cinco años.",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-o",
+   "source": "r",
+   "page": "p. 381",
+   "text": "D. Fernando del Rio y Abásolo, Juez de primera instancia de esta villa de Ocaña y su partido. Por el presente se cita, llama y emplaza á un hombre de oficio quinquillero, cuyas señas se expresarán, el cual en union de su mujer y cuatro hijas estuvieron en el dia 1.° de los corrientes en la poblacion de Villamuelas, de este partido judicial, y robaron dos caballerías menores, dos gallinas y tres pollos de la casa de Valentin Perez y Villaseca, cuyas señas tambien se anotarán, para que se presente en union de su familia en el término de ocho dias á responder á los cargos que les resultan en la causa criminal que con tal motivo estoy instruyendo; pues de no hacerlo les parará el perjuicio que hubiere lugar. Al propio tiempo encargo á las Autoridades y agentes de la policía judicial practiquen las oportunas diligencias en busca y remision á este Juzgado en clase de detenidos, caso de ser habidos, de citados hombre y demás familia, remitiendo tambien, si se hallaren, las caballerías sustraidas, pues así lo tengo mandado en providencia de ayer en la causa citada. Dado en la villa de Ocaña á 7 de Julio de 1881.=Fernando del Rio.=Por mandado de S. S., Juan de Mata Sanchez Espinosa. Señas del hombre y familia. Un hombre desconocido, que parece ser quinquillero, de estatura regular, moreno, de unos 40 á 45 años de edad, vestido con pantalon de paten con pintas blancas y una rodillera negra, y en la otra unos pasos, con chaqueton negro con pintas, chaleco negro, alpargatas moradas con tiras de badana, y elástico, sombrero de media copa negro. Acompañan á dicho hombre una mujer que se titula su esposa, y cuatro niñas, la mayor de 12 á 14 años, y una de ellas de ocho años, enferma, y visten todas ellas de indiana de cuadros azules y blancos. Señas de las caballerías robadas y demás. Un burro castaño, churro, de cinco años, pequeño, con las narices abiertas recientemente, con un bulto en la garganta, con algo de fatiga, herrado de una mano, y tiene las caderas largas. Otro id. rucio, oscuro, gacho, de seis años, algo churro, recien herrado de las manos, narices abiertas, con una cicatriz en un costillar. Dos gallinas blancas, jaspeadas. Tres pollos dorados.",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-b",
+   "source": "b",
+   "page": "p. 259",
+   "text": "En nombre del Gobierno-Regencia de S. M. el Rey D. Alfonso XII, el Licenciado D. Nicolás Antonio Suarez, Juez de primera instancia de esta villa de Benavente y su partido. Por el presente cito, llamo y emplazo á un quinquillero ambulante llamado Manuel, cuyo apellido se ignora, que en Mayo último estuvo en el pueblo de Santíz, distante de Ledesma dos leguas y media, provincia de Salamanca, y en el mismo Ledesma en la feria que allí se celebra vendiendo quincalla, desde cuyo punto pasó á Zamora á comprar géneros, para que en el término de 15 dias comparezca en este Juzgado á evacuar una cita que con él se hace en la causa criminal que se sustancia en averiguacion del autor ó autores del hurto de una bolsa de lienzo blanca con cuatro monedas de 5 duros en oro, un duro y una peseta en plata ejecutado á Francisco Fernandez, vecino de Alcubilla de Nogales, hallándose en esta villa el 16 de Mayo del año último, en cuya causa se ha declarado procesado al quinquillero Francisco Plana Marqués, natural de la ciudad de Astorga. Y el presente se insertará en la GACETA DE MADRID á los efectos oportunos. Benavente 9 de Enero de 1875.=Nicolás Antonio Suarez.=José Tejedor Llana.",
+   "words_by": "document",
+   "read_from": "image"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "H-2f2ec38fda42",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio no llama quinquillero a José Pérez. Dice que sus hermanos, «tenderos ambulantes», debían recoger «diferentes efectos de quincallería» como herederos. Lo que dice queda en este lote, en efectos.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-f29f0d3be1ca",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "«Efectos de quincallería» son géneros, no un oficio, y el anuncio no dice en qué trabajaba José. Ocupa su lugar en este lote efectos.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-ba02273f3558",
+   "what": "summary_es",
+   "before": "José Pérez, [efectos de quincallería], natural de Entrambosríos [OCR Entrambomós], Celanova. Víctima de muerte violenta. Villarcayo, 1860-02-23.",
+   "after": "José Pérez, alias el Gallego gordo, natural de Entrambosríos (el papel imprime «Entrambomós»), partido de Celanova. Víctima de muerte violenta. En febrero de 1860 el juez de Villarcayo llamó a sus hermanos, tenderos ambulantes, a recoger efectos de quincallería y dinero que les tocaban como herederos. El anuncio no dice el oficio de José. Villarcayo, 1860-02-23.",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen. «Entrambomós» está impreso así: no es un fallo del OCR. Los efectos de quincallería son los géneros que heredan sus hermanos.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-81894b86acc2",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "Es otro anuncio, del juzgado de Navahermosa, en la página anterior (852). Ocupa su lugar en este lote nav-acusado.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "E-22c037e6a6cf",
+   "what": "title_es",
+   "before": "Requisitoria o edicto de Sigüenza: robo de un par de mulas",
+   "after": "Requisitoria o edicto de Sigüenza: lesiones a Anselmo Alvira",
+   "cause": "misreading",
+   "reason": "El robo de un par de mulas es de otro anuncio, del juzgado de Navahermosa, que ahora tiene su propio suceso.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "E-22c037e6a6cf",
+   "what": "description_es",
+   "before": "Gaceta de Madrid, 1872/351. Asuntos recogidos: lesiones a Anselmo Alvira; robo de un par de mulas",
+   "after": "Gaceta de Madrid, 1872/351. Asuntos recogidos: lesiones a Anselmo Alvira. Es el segundo de tres edictos de la misma causa (7 y 29 de noviembre y 30 de diciembre de 1872). Este imprime el apellido como «Cáromes»; los otros dos, «Cárdenas».",
+   "cause": "misreading",
+   "reason": "Se quita «robo de un par de mulas»: es de otro anuncio, del juzgado de Navahermosa, que ahora tiene su propio suceso.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-5dfa309bd0d2",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "En la imagen se lee 25, no 23, como en el primer edicto. Ocupa su lugar en este lote edad-25.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-268261a3d331",
+   "what": "summary_es",
+   "before": "Alberto Lara Cárdenas, quinquillero. Buscado o procesado por: lesiones a Anselmo Alvira. Sigüenza, 1873-01-15.",
+   "after": "Alberto Lara Cárdenas, alias el Chato, quinquillero, casado, de 25 años, sin residencia fija por andar ambulante. Buscado o procesado por: lesiones a Anselmo Alvira. El juez de Sigüenza lo llamó en tres edictos; el segundo imprime «Cáromes» en vez de Cárdenas. Sigüenza, 1873-01-15.",
+   "cause": "omitted_context",
+   "reason": "Leídos los tres edictos en la imagen. El primero llama al herido Anselmo Alcira.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-603f99bdd8b3",
+   "what": "summary_es",
+   "before": "Ruperto Osual García, quinquillero ambulante, de 28 años, natural de Berzosa. Buscado o procesado por: robo de caballerías. Priego de Cuenca, 1880-09-23.",
+   "after": "Ruperto Osual García, quinquillero ambulante, de 28 años, natural de Berzosa. Buscado o procesado por: robo de caballerías. Cinco edictos lo llaman para oír la sentencia, y no imprimen igual su apellido: Ossías en el primero, Osnal en tres y Osual en uno. Los tres de 1881 le dan 30 años y nombran a sus padres, Tadeo y Agustina. Priego de Cuenca, 1880-09-23.",
+   "cause": "omitted_context",
+   "reason": "Leídos los cinco edictos en la imagen. No se cambia el nombre: ninguno de los tres apellidos se puede dar por seguro.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-9c6c96e7c00d",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "Es otro anuncio, del juez de Ocaña, en la página 381. Ocupa su lugar en este lote oca-mujer.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-2f0a1cc25c71",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "Es otro anuncio, del juez de Ocaña, en la página 381. Ocupa su lugar en este lote oca-hombre.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-aaa5a13e2672",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "El juez no solo la menciona: la llama a declarar en la causa junto a su marido y manda detener a los dos. Ocupa su lugar en este lote maria-acusada.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-9f25042bcf28",
+   "what": "summary_es",
+   "before": "María, natural de Marchena. Mujer del procesado. La Rambla, 1881-08-06.",
+   "after": "María, natural de Marchena, de unos 30 años. Mujer del procesado, Juan José Gómez Rubira, y buscada con él por el hurto de una yegua. Llevaba una niña de unos cinco años. La Rambla, 1881-08-06.",
+   "cause": "misreading",
+   "reason": "El anuncio llama a los dos, bajo la misma amenaza de declararlos rebeldes.",
+   "corrected_on": "2026-12-26"
+  }
+ ],
+ "readings": [
+  {
+   "source": "v",
+   "images_read": "solo los anuncios transcritos",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "gaceta-correcciones-01/report.md"
+  },
+  {
+   "source": "s1",
+   "images_read": "solo los anuncios transcritos",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "gaceta-correcciones-01/report.md"
+  },
+  {
+   "source": "s2",
+   "images_read": "solo los anuncios transcritos",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "gaceta-correcciones-01/report.md"
+  },
+  {
+   "source": "s3",
+   "images_read": "solo los anuncios transcritos",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "gaceta-correcciones-01/report.md"
+  },
+  {
+   "source": "p1",
+   "images_read": "solo los anuncios transcritos",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "gaceta-correcciones-01/report.md"
+  },
+  {
+   "source": "p2",
+   "images_read": "solo los anuncios transcritos",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "gaceta-correcciones-01/report.md"
+  },
+  {
+   "source": "p3",
+   "images_read": "solo los anuncios transcritos",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "gaceta-correcciones-01/report.md"
+  },
+  {
+   "source": "p4",
+   "images_read": "solo los anuncios transcritos",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "gaceta-correcciones-01/report.md"
+  },
+  {
+   "source": "p5",
+   "images_read": "solo los anuncios transcritos",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "gaceta-correcciones-01/report.md"
+  },
+  {
+   "source": "r",
+   "images_read": "solo los anuncios transcritos",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "gaceta-correcciones-01/report.md"
+  },
+  {
+   "source": "b",
+   "images_read": "solo los anuncios transcritos",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "gaceta-correcciones-01/report.md"
+  }
+ ],
+ "notes": "Correcciones a anuncios de la Gaceta de Madrid, 1860-1881, leídos de nuevo sobre la imagen."
+}
