@@ -1,0 +1,3357 @@
+{
+ "schema": 3,
+ "batch": "pobres-encerrados-vagos-gaceta-1779-1856-40",
+ "study": "several",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "pobres-encerrados-vagos-gaceta-1779-1856-40/report.md"
+ ],
+ "sources": {
+  "pam79": {
+   "shelfmark": "Gaceta de Madrid, 1779/075",
+   "type": "gazette",
+   "date": "1779-09-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1779/075/A00658-00659.pdf",
+   "method": "image"
+  },
+  "ger81": {
+   "shelfmark": "Gaceta de Madrid, 1781/103",
+   "type": "gazette",
+   "date": "1781-12-25",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1781/103/A01019-01020.pdf",
+   "method": "image"
+  },
+  "cr83": {
+   "shelfmark": "Gaceta de Madrid, 1783/071",
+   "type": "gazette",
+   "date": "1783-09-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1783/071/A00736-00737.pdf",
+   "method": "image"
+  },
+  "ger83": {
+   "shelfmark": "Gaceta de Madrid, 1783/103",
+   "type": "gazette",
+   "date": "1783-12-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1783/103/A01090-01091.pdf",
+   "method": "image"
+  },
+  "cad84": {
+   "shelfmark": "Gaceta de Madrid, 1784/076",
+   "type": "gazette",
+   "date": "1784-09-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1784/076/A00788-00788.pdf",
+   "method": "image"
+  },
+  "ger86": {
+   "shelfmark": "Gaceta de Madrid, 1786/015",
+   "type": "gazette",
+   "date": "1786-02-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1786/015/A00130-00130.pdf",
+   "method": "image"
+  },
+  "jer86": {
+   "shelfmark": "Gaceta de Madrid, 1786/034",
+   "type": "gazette",
+   "date": "1786-04-28",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1786/034/A00282-00282.pdf",
+   "method": "image"
+  },
+  "ins86": {
+   "shelfmark": "Gaceta de Madrid, 1786/089",
+   "type": "gazette",
+   "date": "1786-11-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1786/089/A00724-00728.pdf",
+   "method": "image"
+  },
+  "cad87": {
+   "shelfmark": "Gaceta de Madrid, 1787/030",
+   "type": "gazette",
+   "date": "1787-04-13",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1787/030/A00245-00247.pdf",
+   "method": "image"
+  },
+  "ali88": {
+   "shelfmark": "Gaceta de Madrid, 1788/008",
+   "type": "gazette",
+   "date": "1788-01-25",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1788/008/A00061-00062.pdf",
+   "method": "image"
+  },
+  "pla99": {
+   "shelfmark": "Gaceta de Madrid, 1799/009",
+   "type": "gazette",
+   "date": "1799-01-29",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1799/009/A00088-00088.pdf",
+   "method": "image"
+  },
+  "pla99b": {
+   "shelfmark": "Gaceta de Madrid, 1799/082",
+   "type": "gazette",
+   "date": "1799-10-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1799/082/A00885-00885.pdf",
+   "method": "image"
+  },
+  "cal00": {
+   "shelfmark": "Gaceta de Madrid, 1800/050",
+   "type": "gazette",
+   "date": "1800-06-24",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1800/050/A00545-00545.pdf",
+   "method": "image"
+  },
+  "vig": {
+   "shelfmark": "Gaceta de Madrid, 1804/019",
+   "type": "gazette",
+   "date": "1804-03-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1804/019/A00208-00209.pdf",
+   "method": "image"
+  },
+  "leo17": {
+   "shelfmark": "Gaceta de Madrid, 1817/080",
+   "type": "gazette",
+   "date": "1817-07-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1817/080/A00708-00709.pdf",
+   "method": "image"
+  },
+  "mar17": {
+   "shelfmark": "Gaceta de Madrid, 1817/087",
+   "type": "gazette",
+   "date": "1817-07-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1817/087/A00770-00771.pdf",
+   "method": "image"
+  },
+  "mad37": {
+   "shelfmark": "Gaceta de Madrid, 1837/1128",
+   "type": "gazette",
+   "date": "1837-12-31",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1837/1128/A00003-00003.pdf",
+   "method": "image"
+  },
+  "tol38": {
+   "shelfmark": "Gaceta de Madrid, 1838/1177",
+   "type": "gazette",
+   "date": "1838-02-17",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1838/1177/A00002-00002.pdf",
+   "method": "image"
+  },
+  "ley45": {
+   "shelfmark": "Gaceta de Madrid, 1845/3933",
+   "type": "gazette",
+   "date": "1845-06-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/3933/A00002-00002.pdf",
+   "method": "image"
+  },
+  "sev47": {
+   "shelfmark": "Gaceta de Madrid, 1847/4497",
+   "type": "gazette",
+   "date": "1847-01-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1847/4497/A00001-00002.pdf",
+   "method": "image"
+  },
+  "lav": {
+   "shelfmark": "Gaceta de Madrid, 1848/5096",
+   "type": "gazette",
+   "date": "1848-08-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1848/5096/A00003-00004.pdf",
+   "method": "image"
+  },
+  "cord": {
+   "shelfmark": "Gaceta de Madrid, 1849/5497",
+   "type": "gazette",
+   "date": "1849-10-01",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1849/5497/A00001-00001.pdf",
+   "method": "image"
+  },
+  "sev52": {
+   "shelfmark": "Gaceta de Madrid, 1852/6567",
+   "type": "gazette",
+   "date": "1852-06-15",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1852/6567/A00004-00004.pdf",
+   "method": "image"
+  },
+  "val52": {
+   "shelfmark": "Gaceta de Madrid, 1852/6721",
+   "type": "gazette",
+   "date": "1852-11-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1852/6721/A00002-00002.pdf",
+   "method": "image"
+  },
+  "gra": {
+   "shelfmark": "Gaceta de Madrid, 1855/1079",
+   "type": "gazette",
+   "date": "1855-12-18",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1855/1079/A00004-00004.pdf",
+   "method": "image"
+  },
+  "bcn56": {
+   "shelfmark": "Gaceta de Madrid, 1856/1388",
+   "type": "gazette",
+   "date": "1856-10-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1856/1388/A00003-00003.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "lor": {
+   "name": "Tomás de Lorenzana",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Obispo de Girona. En 1781 abrió el hospicio de la ciudad, donde encerraron a mendigos y mujeres pobres.",
+   "spellings": [
+    "Tomas de Lorenzana"
+   ]
+  },
+  "one": {
+   "name": "Félix O’Neille",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Gobernador en Girona. En 1781 mandó a los pueblos informar de que ya nadie pedía limosna.",
+   "spellings": [
+    "Felix Oneille"
+   ]
+  },
+  "mun": {
+   "name": "Francisco Antonio Muñiz",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Propuso en 1783 llevar ya a los niños abandonados a la nueva casa de expósitos de Ciudad Rodrigo."
+  },
+  "alv": {
+   "name": "Josefa de Alvarado Lezo Pacheco y Solís",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Marquesa de Espeja. En 1783 fue madrina de los niños que entraron en la casa de expósitos de Ciudad Rodrigo.",
+   "spellings": [
+    "Josepha de Alvarado Lezo Pacheco y Solis"
+   ]
+  },
+  "nun": {
+   "name": "Águeda Núñez de Ledesma",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "En 1783 fue madrina de los niños que entraron en la casa de expósitos de Ciudad Rodrigo.",
+   "spellings": [
+    "Agueda Nuñez de Ledesma"
+   ]
+  },
+  "mor": {
+   "name": "Antonio Moreno",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Prior de la Cartuja de Jerez. En 1786 abrió un hospicio para niños pobres con el dinero de las limosnas."
+  },
+  "ler": {
+   "name": "Pedro de Lerena",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Firmó en 1786 la instrucción que pagaba a los pueblos por cada vago que mandaran al ejército."
+  },
+  "mon": {
+   "name": "Felipe Montoya",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Canónigo de Plasencia. Dirigió desde 1797 la casa donde recogieron a los niños abandonados de la zona."
+  },
+  "las": {
+   "name": "José González Laso",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Obispo de Plasencia. En 1799 prometió 100 ducados a la primera niña del hospicio que «tomase estado».",
+   "spellings": [
+    "Joseph Gonzalez Laso"
+   ]
+  },
+  "lla": {
+   "name": "Juan Bautista de Llano",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Presidente del Ayuntamiento de Madrid. En 1837 firmó el bando que mandaba al asilo a quien pidiera limosna."
+  },
+  "for": {
+   "name": "Martín de Foronda y Viedma",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Gobernador («gefe político») de Toledo. En 1838 pidió dinero a los vecinos para los mendigos de la ciudad."
+  },
+  "may": {
+   "name": "Luis Mayans",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Ministro de Gracia y Justicia. Firmó con la reina la ley de vagos de 1845."
+  },
+  "mle": {
+   "name": "Martín Lérida",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Mayor del «presidio peninsular». En 1846 organizaba la vida de los pobres en el asilo de San Fernando de Sevilla."
+  },
+  "san_": {
+   "name": "Melchor Álvarez Santillano",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Comisario de policía. En 1848 detuvo a 75 personas en su distrito como «vagos y ladrones».",
+   "spellings": [
+    "Melchor Alvarez Santillano"
+   ]
+  },
+  "hen": {
+   "name": "José Miguel Henares",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Juez de Córdoba. El Gobierno lo felicitó en 1849 por juzgar 37 causas de vagos en poco tiempo."
+  }
+ },
+ "collectives": {
+  "cpam": {
+   "description_es": "Pobres encerrados en el hospicio de Pamplona",
+   "type": "people_named_together",
+   "place": "Pamplona",
+   "source": "pam79",
+   "page": "pp. 658-659"
+  },
+  "cger": {
+   "description_es": "Pobres, mendigos y niños abandonados encerrados en el hospicio de Girona",
+   "type": "people_named_together",
+   "place": "Girona",
+   "source": "ger81",
+   "page": "pp. 1019-1020"
+  },
+  "ccr": {
+   "description_es": "Niños abandonados de la Casa de Expósitos de Ciudad Rodrigo",
+   "type": "people_named_together",
+   "place": "Ciudad Rodrigo",
+   "source": "cr83",
+   "page": "pp. 736-737"
+  },
+  "ccad": {
+   "description_es": "Pobres, niños, dementes y mujeres encerrados en el hospicio de Cádiz",
+   "type": "people_named_together",
+   "place": "Cádiz",
+   "source": "cad84",
+   "page": "p. 788"
+  },
+  "cjer": {
+   "description_es": "Niños pobres recogidos por los monjes de la Cartuja de Jerez",
+   "type": "people_named_together",
+   "place": "Jerez de la Frontera",
+   "source": "jer86",
+   "page": "p. 282"
+  },
+  "cvag": {
+   "description_es": "Hombres a quienes las justicias prenden por vagos para el ejército",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "ins86",
+   "page": "pp. 725-727"
+  },
+  "cali": {
+   "description_es": "Gente encerrada en el hospicio y la casa de corrección de mujeres de Alicante",
+   "type": "people_named_together",
+   "place": "Alicante",
+   "source": "ali88",
+   "page": "pp. 61-62"
+  },
+  "csan": {
+   "description_es": "Niños abandonados de la casa de expósitos de Sanlúcar de Barrameda",
+   "type": "people_named_together",
+   "place": "Sanlúcar de Barrameda",
+   "source": "ali88",
+   "page": "pp. 61-62"
+  },
+  "cpla": {
+   "description_es": "Niños abandonados recogidos en el hospicio de Plasencia",
+   "type": "people_named_together",
+   "place": "Plasencia",
+   "source": "pla99",
+   "page": "p. 88"
+  },
+  "ccal": {
+   "description_es": "Niños abandonados del obispado de Calahorra recogidos entre 1794 y 1799",
+   "type": "people_named_together",
+   "place": "Calahorra",
+   "source": "cal00",
+   "page": "p. 545"
+  },
+  "cvil": {
+   "description_es": "Personas que recibían sopa cada día en Villoslada de Cameros",
+   "type": "people_named_together",
+   "place": "Villoslada de Cameros",
+   "source": "vig",
+   "page": "pp. 208-209"
+  },
+  "cleo": {
+   "description_es": "Mendigos de León a los que ayudó la Sociedad Económica",
+   "type": "people_named_together",
+   "place": "León",
+   "source": "leo17",
+   "page": "pp. 708-709"
+  },
+  "cmar": {
+   "description_es": "Niños abandonados que llevaban de pueblo en pueblo a la inclusa de Madrid",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "source": "mar17",
+   "page": "pp. 770-771"
+  },
+  "cley": {
+   "description_es": "Personas a las que la ley de 1845 llama «vagos»",
+   "type": "other",
+   "place": "España",
+   "source": "ley45",
+   "page": "p. 2"
+  },
+  "csev": {
+   "description_es": "Mendigos y pobres encerrados en el asilo de San Fernando de Sevilla",
+   "type": "people_named_together",
+   "place": "Sevilla",
+   "source": "sev47",
+   "page": "pp. 1-2"
+  },
+  "clav": {
+   "description_es": "Personas detenidas como vagos y ladrones en Lavapiés",
+   "type": "people_named_together",
+   "place": "Lavapiés (Madrid)",
+   "source": "lav",
+   "page": "p. 3"
+  },
+  "ccor": {
+   "description_es": "Personas juzgadas por vagos en Córdoba en 1849",
+   "type": "people_named_together",
+   "place": "Córdoba",
+   "source": "cord",
+   "page": "p. 1"
+  },
+  "cpre": {
+   "description_es": "Presos del presidio de Sevilla que trabajaban en obras públicas",
+   "type": "prison",
+   "place": "Sevilla",
+   "source": "sev52",
+   "page": "p. 4"
+  },
+  "cfug": {
+   "description_es": "Presos que se escaparon en Murcia cuando los llevaban a Cartagena",
+   "type": "people_named_together",
+   "place": "Región de Murcia",
+   "source": "val52",
+   "page": "p. 2"
+  }
+ },
+ "events": {
+  "pam": {
+   "title_es": "Pamplona encierra a todos los que piden limosna y los pone a trabajar",
+   "type": "MEASURE",
+   "date": "1775..1779-08-13",
+   "place": "Pamplona",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El hospicio existía desde principios de siglo. En 1775 la junta que lo gobierna decidió no dejar fuera a ningún pobre, con permiso de la ciudad. Los encerrados tejen paños y lienzos. Entre 1776 y 1778 se dieron 163.580 raciones. Otras 2.112 fueron para jornaleros que no podían trabajar en dos temporadas. La noticia no dice cuánta gente había dentro ni si alguien quiso salir.",
+   "source": "pam79",
+   "page": "pp. 658-659",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR",
+    "MOV.BEGGAR"
+   ],
+   "impacts": [
+    {
+     "group_code": "MOV.BEGGAR",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "ger": {
+   "title_es": "Girona abre un hospicio y da por acabada la mendicidad",
+   "type": "MEASURE",
+   "date": "1781-06..1781-12-10",
+   "place": "Girona",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El obispo lo abrió en junio. Dentro trabajan niños de 9 a 12 años en paños de lana y se tejen 720 pares de medias al mes. En la casa no cabía ni la décima parte de quienes pedían limosna. Según la noticia, el hospicio fue un «freno»: los demás se pusieron a trabajar y las mujeres «de mala vida» se contuvieron. Los pueblos informaron al gobernador de que ya no había mendigos.",
+   "source": "ger81",
+   "page": "pp. 1019-1020",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR",
+    "MOV.BEGGAR"
+   ],
+   "impacts": [
+    {
+     "group_code": "MOV.BEGGAR",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "cro": {
+   "title_es": "Llevan en procesión a 45 niños abandonados a su nueva casa en Ciudad Rodrigo",
+   "type": "RELIEF",
+   "date": "1783-08-15",
+   "place": "Ciudad Rodrigo",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Las amas de cría los llevaron en brazos desde el ayuntamiento, delante de las autoridades y de mucha gente. Dos canónigos cogieron a los niños y dos regidores a las niñas. Dos señoras los entraron en la casa como madrinas. Hasta entonces, según la noticia, quedaban abandonados al dejar de mamar. No da el nombre de ningún niño.",
+   "source": "cr83",
+   "page": "pp. 736-737",
+   "speaker": "administration",
+   "groups": [
+    "LEG.FOUNDLING"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.FOUNDLING",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "cad": {
+   "title_es": "Cádiz junta en su hospicio a ancianos, niños, locos y mujeres públicas",
+   "type": "MEASURE",
+   "date": "1784..1784-09-03",
+   "place": "Cádiz",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El conde de O’Reilly, capitán general, lo impulsó con ayuda del obispo. Hay 641 personas, separadas por clases. A las mujeres públicas se las quiere corregir y hacer trabajar. En 1787 eran 834: 240 ancianos, 406 niños, 34 dementes, 9 matrimonios pobres, 95 personas que el Gobierno mandaba allí para corregirlas y 39 empleados. Pedir limosna en la calle estaba prohibido.",
+   "source": "cad84",
+   "page": "p. 788",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR",
+    "HEA.MADNESS",
+    "LEG.FOUNDLING"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "cad7": {
+   "title_es": "En Cádiz está prohibido pedir limosna en la calle",
+   "type": "RULE",
+   "date": "1787-03-18",
+   "place": "Cádiz",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La prohíbe el Gobierno y se vigila con rigor. La noticia dice que a Cádiz llegaban muchos mendigos de todas partes. No da la fecha de la prohibición.",
+   "source": "cad87",
+   "page": "pp. 245-247",
+   "speaker": "administration",
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "impacts": [
+    {
+     "group_code": "MOV.BEGGAR",
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "jer": {
+   "title_es": "La Cartuja de Jerez cambia las limosnas de la puerta por un hospicio de niños",
+   "type": "RELIEF",
+   "date": "1786-03-14..1786-04-01",
+   "place": "Jerez de la Frontera",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El rey escribió a los monjes que prefería que gastaran en criar niños pobres lo que daban a la puerta. Recogieron de 20 a 30, con comida y vestido, para enseñarles a leer, escribir, contar y cultivar. La noticia no dice qué fue de los pobres que comían de esas limosnas.",
+   "source": "jer86",
+   "page": "p. 282",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "ins": {
+   "title_es": "El rey paga a los pueblos 120 reales por cada vago que manden al ejército",
+   "type": "RULE",
+   "date": "1786-10-22",
+   "place": "San Lorenzo de El Escorial",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Hacían falta hombres para un tercer batallón en cada regimiento. Por un voluntario se pagaban 240 reales. Los vagos servían ocho años. Tenían que tener de 16 a 40 años y medir cinco pies, y no podían reclamar después. Los soldados sueltos que pidieran limosna contaban como vagos y servían seis años. A los viejos y enfermos los mandaban a hospicios.",
+   "source": "ins86",
+   "page": "pp. 725-727",
+   "speaker": "administration",
+   "impacts": [
+    {
+     "group_code": "MOV.VAGRANT",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ],
+   "offences": [
+    "vagrancy"
+   ],
+   "groups": [
+    "MOV.BEGGAR"
+   ]
+  },
+  "ali": {
+   "title_es": "Una hermandad de Alicante encierra a 150 personas y dice que ya nadie pide",
+   "type": "MEASURE",
+   "date": "1786-09..1787-09-29",
+   "place": "Alicante",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La hermandad de caridad empezó en septiembre de 1786. Tenía dos casas separadas: el hospicio y la casa de corrección para mujeres «de vida licenciosa». Allí hacían trabajar a los encerrados. También ayudaba a pobres en sus casas, con medicinas y con cáñamo o esparto para hilar. Gastó 234.606 reales. La noticia no separa cuántos había en cada casa.",
+   "source": "ali88",
+   "page": "pp. 61-62",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "san": {
+   "title_es": "En un año mueren 10 de los 32 niños abandonados en Sanlúcar",
+   "type": "RELIEF",
+   "date": "1787",
+   "place": "Sanlúcar de Barrameda",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La casa de expósitos recogió a 32 niños pequeños entre enero y diciembre de 1787. Murieron 10. Ese año bautizaron en la parroquia a 524 niños. La noticia no da la causa de las muertes.",
+   "source": "ali88",
+   "page": "pp. 61-62",
+   "speaker": "administration",
+   "groups": [
+    "LEG.FOUNDLING"
+   ]
+  },
+  "pla": {
+   "title_es": "Llevan a Plasencia a niños abandonados de los pueblos y de Las Hurdes",
+   "type": "RELIEF",
+   "date": "1797-09-08..1799-07-07",
+   "place": "Plasencia",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La casa abrió en el colegio que había sido de los jesuitas. Los niños estaban casi abandonados en los pueblos, sobre todo en Las Hurdes. En diciembre de 1798 eran 50 niños y 24 niñas, de 5 a 12 años. En julio de 1799 eran 83. Los examinaron en público: a los niños de leer, escribir y oficios, y a las niñas de coser, hilar y leer. La noticia no da nombres ni dice si murió alguno.",
+   "source": "pla99",
+   "page": "p. 88",
+   "speaker": "administration",
+   "groups": [
+    "LEG.FOUNDLING"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.FOUNDLING",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Plasencia"
+    },
+    {
+     "place": "Las Hurdes"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "cal": {
+   "title_es": "El obispo de Calahorra abre cinco casas para que no mueran los niños abandonados",
+   "type": "RELIEF",
+   "date": "1794-01-01..1800-05-09",
+   "place": "Calahorra",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Antes los llevaban a Zaragoza. Según el obispo, casi todos morían por el viaje y por el descuido de quienes los llevaban. Abrió casas en Calahorra, Logroño, Vitoria, Bilbao y Mondragón. La noticia dice que en seis años se salvaron 117 niños y 207 niñas. No dice cuántos entraron ni cuántos murieron.",
+   "source": "cal00",
+   "page": "p. 545",
+   "speaker": "administration",
+   "groups": [
+    "LEG.FOUNDLING"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.FOUNDLING",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Calahorra"
+    },
+    {
+     "place": "Logroño"
+    },
+    {
+     "place": "Vitoria"
+    },
+    {
+     "place": "Bilbao"
+    },
+    {
+     "place": "Mondragón"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "zar": {
+   "title_es": "Casi todos los niños abandonados de Calahorra morían camino de Zaragoza",
+   "type": "EVERYDAY",
+   "date": "..1793-12-31",
+   "place": "Zaragoza",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "description_es": "Lo dice el obispo de Calahorra, por informes que tenía. Culpa al viaje largo y a la falta de cuidado de quienes los llevaban. No da cifras ni años.",
+   "source": "cal00",
+   "page": "p. 545",
+   "speaker": "administration",
+   "groups": [
+    "LEG.FOUNDLING"
+   ],
+   "places_affected": [
+    {
+     "place": "Calahorra"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "vil": {
+   "title_es": "En Villoslada dan sopa a más de 140 personas para que nadie pida limosna",
+   "type": "RELIEF",
+   "date": "1804-02-15",
+   "place": "Villoslada de Cameros",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Lo paga una junta de caridad con curas y vecinos ricos. Otra colecta ayuda a los pobres enfermos. Antes el pueblo ya pagaba obras públicas para dar trabajo a quien, si no, tenía que pedir limosna. La noticia da la mendicidad por acabada.",
+   "source": "vig",
+   "page": "pp. 208-209",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "vgu": {
+   "title_es": "Viguera crea una junta que da comida a los pobres y quiere acabar con los mendigos",
+   "type": "RELIEF",
+   "date": "1804-02-09",
+   "place": "Viguera",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Sigue el ejemplo de Torrecilla en Cameros. Los vecinos ponen dinero cada mes. Se gasta en los enfermos y en comidas baratas repartidas gratis cada día. La junta quiere también que nadie pida limosna si puede trabajar.",
+   "source": "vig",
+   "page": "pp. 208-209",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR",
+    "MOV.BEGGAR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "leo": {
+   "title_es": "León prohíbe pedir limosna y paga a los mendigos con una colecta",
+   "type": "MEASURE",
+   "date": "1816-08-04..1817-06-12",
+   "place": "León",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La Sociedad Económica prometió ayuda o trabajo a todos los mendigos y no les dejó pedir. Repartió 37.557 reales entre agosto de 1816 y marzo de 1817. El trabajo de algunos dio 2.337 reales. La Sociedad cree que dar dinero sin trabajo favorece la vagancia. Reconoce que muchos jornaleros piden porque en algunas épocas no hay trabajo. No dice cuántos mendigos había.",
+   "source": "leo17",
+   "page": "pp. 708-709",
+   "speaker": "administration",
+   "groups": [
+    "MOV.BEGGAR",
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "MOV.BEGGAR",
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "scope_ordered": "locality"
+    },
+    {
+     "group_code": "MOV.BEGGAR",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "mar": {
+   "title_es": "Marchamalo no acepta niños abandonados sin cobrar cuatro ducados por cada uno",
+   "type": "JURISDICTION",
+   "date": "1817-03-26..1817-07-03",
+   "place": "Marchamalo",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "description_es": "Los pueblos se pasaban a los niños uno a otro hasta la inclusa de Madrid. El alcalde de Razbona se quejó de que Marchamalo no los cogía sin el dinero. La investigación dijo que Marchamalo no tenía culpa, y que tenía sus razones.",
+   "source": "mar17",
+   "page": "pp. 770-771",
+   "speaker": "administration",
+   "groups": [
+    "LEG.FOUNDLING"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.FOUNDLING",
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "mar2": {
+   "title_es": "Cada niño enviado a la inclusa de Madrid tiene que llevar cuatro ducados",
+   "type": "RULE",
+   "date": "1817-07-02",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Lo decide el Consejo de Castilla después de la disputa de Marchamalo. El dinero tiene que ir con el niño hasta Madrid. Los alcaldes deben cuidar de que los niños no mueran en el camino ni se retrasen. Si se descuidan, el Consejo los castigará.",
+   "source": "mar17",
+   "page": "pp. 770-771",
+   "speaker": "administration",
+   "groups": [
+    "LEG.FOUNDLING"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.FOUNDLING",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Marchamalo"
+    },
+    {
+     "place": "Razbona"
+    },
+    {
+     "place": "Madrid"
+    }
+   ]
+  },
+  "mad": {
+   "title_es": "Madrid manda llevar al asilo de San Bernardino a todo el que pida limosna",
+   "type": "RULE",
+   "date": "1837-12-26",
+   "place": "Madrid",
+   "place_role": "took_effect",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Tienen que llevarlos los guardias, alguaciles, serenos y guardas del arbolado. Vale para calles, paseos, iglesias, casas, cafés y tabernas. Quien deje pedir en su puerta, también el cura, paga de 10 a 500 reales. El Ayuntamiento pide a los vecinos que no den limosna, porque cree que anima a la vagancia.",
+   "source": "mad37",
+   "page": "p. 3",
+   "speaker": "administration",
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "impacts": [
+    {
+     "group_code": "MOV.BEGGAR",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "tol": {
+   "title_es": "La guerra y las malas cosechas llenan Toledo de mendigos",
+   "type": "MEASURE",
+   "date": "..1838-02-17",
+   "place": "Toledo",
+   "place_role": "took_effect",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Lo cuenta el gobernador, que habla de gente desnuda por las calles. Abre una colecta para ayudar siempre a los pobres de la ciudad. A los de fuera solo les deja quedarse un día, en el asilo de San Sebastián. El bando se publica sin fecha.",
+   "source": "tol38",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "MOV.BEGGAR",
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    },
+    {
+     "group_code": "MOV.BEGGAR",
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "ley": {
+   "title_es": "Una ley manda encerrar de uno a tres años a quien no tenga trabajo",
+   "type": "RULE",
+   "date": "1845-05-09",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Llama vagos a cuatro clases de personas: quien no tiene oficio ni dinero, quien tiene oficio y no trabaja, quien gana poco y va a tabernas o casas de juego, y quien pide limosna pudiendo trabajar. Van a talleres del Gobierno. Si llevaban armas o ganzúas o habían entrado en una casa, van a presidio de dos a cuatro años. Después quedan vigilados el mismo tiempo. Salen antes si alguien responde por ellos con una fianza.",
+   "source": "ley45",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "impacts": [
+    {
+     "group_code": "MOV.VAGRANT",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "MOV.VAGRANT",
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ],
+   "offences": [
+    "vagrancy"
+   ]
+  },
+  "sev": {
+   "title_es": "El asilo de Sevilla corta el pelo a los pobres y los ordena en brigadas",
+   "type": "EVERYDAY",
+   "date": "1846-12-22..1847-01-01",
+   "place": "Sevilla",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Llevaba abierto poco más de dos meses. Lo organizó un jefe del presidio. Al entrar los pelaban, los afeitaban y les daban ropa. Se levantaban a las seis y media en invierno y a las cuatro y media en verano. Trabajaban en talleres, rezaban el rosario y dormían en silencio, con vigilancia. Cobraban algo por su trabajo. A los jóvenes se lo guardaban en una caja de ahorros. El periódico lo elogia. No dice si podían irse.",
+   "source": "sev47",
+   "page": "pp. 1-2",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR",
+    "MOV.BEGGAR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "locality"
+    },
+    {
+     "group_code": "POV.POOR",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "lav": {
+   "title_es": "Detienen a 75 personas como «vagos y ladrones» en Lavapiés en un mes",
+   "type": "PROSECUTION",
+   "date": "1848-07..1848-08-26",
+   "place": "Lavapiés (Madrid)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Los detuvo el comisario Melchor Álvarez Santillano. La noticia no da nombres, no separa a vagos de ladrones ni dice qué pasó después.",
+   "source": "lav",
+   "page": "p. 3",
+   "speaker": "administration",
+   "date_kind": "within",
+   "offences": [
+    "vagrancy"
+   ]
+  },
+  "cor": {
+   "title_es": "Un juez de Córdoba resuelve 37 causas de vagos en veinte días o menos cada una",
+   "type": "PROSECUTION",
+   "date": "1849..1849-10-01",
+   "place": "Córdoba",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El gobernador lo cuenta al ministro como un mérito del juez José Miguel Henares. La noticia no dice a cuántas personas juzgaron ni con qué castigo. La ley de 1845 daba plazos cortos para estas causas.",
+   "source": "cord",
+   "page": "p. 1",
+   "speaker": "administration",
+   "date_kind": "within",
+   "offences": [
+    "vagrancy"
+   ]
+  },
+  "azn": {
+   "title_es": "Mandan una cuerda de 50 presos de Sevilla a arreglar un puente en Aznalcázar",
+   "type": "MEASURE",
+   "date": "1852-06-10",
+   "place": "Aznalcázar",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El presidio de Sevilla tenía ya unos 700 presos en obras de la provincia, según el periódico. Otros habían salido hacia Gandul y la carretera de Extremadura.",
+   "source": "sev52",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.PRISONER",
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "fug": {
+   "title_es": "Se escapan 28 presos en Murcia cuando los llevaban a Cartagena",
+   "type": "OWN_ACTION",
+   "date": "1852-11..1852-11-13",
+   "place": "Región de Murcia",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La noticia llega de Valencia. Soldados y guardias civiles cogieron a 19. Faltaban nueve. No da nombres ni dice cómo se escaparon.",
+   "source": "val52",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "date_kind": "within"
+  },
+  "gra": {
+   "title_es": "El gobernador de Granada quiere echar de la ciudad a los mendigos de fuera",
+   "type": "MEASURE",
+   "date": "1855-12-11",
+   "place": "Granada",
+   "place_role": "took_effect",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "A los de Granada quiere encerrarlos en el asilo. Busca un local más grande y piensa en el antiguo convento de la Victoria. Lo cuenta un periódico, que habla de «limpiar» la ciudad.",
+   "source": "gra",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "impacts": [
+    {
+     "group_code": "MOV.BEGGAR",
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "scope_ordered": "locality"
+    },
+    {
+     "group_code": "MOV.BEGGAR",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "offences": [
+    "vagrancy"
+   ]
+  },
+  "bcn": {
+   "title_es": "Detienen a «vagos» y a gente «de mal vivir» en la Barceloneta",
+   "type": "PROSECUTION",
+   "date": "1856-10..1856-10-22",
+   "place": "Barcelona",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Esas noches la policía buscaba también a jóvenes que huían del servicio militar. Cogieron a algunos. La noticia no da nombres ni cifras.",
+   "source": "bcn56",
+   "page": "p. 3",
+   "speaker": "administration",
+   "date_kind": "within",
+   "offences": [
+    "vagrancy"
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "cpam",
+   "predicate": "group",
+   "source": "pam79",
+   "page": "pp. 658-659",
+   "quote": "resolvió la Junta que lo gobierna con aprobacion de la Ciudad su única Patrona, no dexar pobre alguno fuera de él",
+   "date": "1775..1779-08-13",
+   "speaker": "administration",
+   "value": "POV.POOR",
+   "term": "pobres",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cpam",
+   "predicate": "group",
+   "source": "pam79",
+   "page": "pp. 658-659",
+   "quote": "sin librarnos por eso de una multitud de mendígos y holgazanes que diariamente nos molestaban con sus artificiosos clamores",
+   "date": "..1775",
+   "speaker": "administration",
+   "value": "MOV.BEGGAR",
+   "term": "mendígos y holgazanes",
+   "stance": "affirms",
+   "note": "Así llama la junta a quienes pedían en la calle antes de 1775.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cpam",
+   "predicate": "takes_part_in",
+   "source": "pam79",
+   "page": "pp. 658-659",
+   "quote": "no dexar pobre alguno fuera de él",
+   "date": "1775",
+   "speaker": "administration",
+   "object": "pam",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cpam",
+   "predicate": "other",
+   "source": "pam79",
+   "page": "pp. 658-659",
+   "quote": "se han distribuido y consumido entre ellos desde el año de 76 hasta fines del próximo pasado 163,580 raciones",
+   "date": "1776..1778",
+   "speaker": "administration",
+   "value": "Recibieron 163.580 raciones en tres años",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cpam",
+   "predicate": "other",
+   "source": "pam79",
+   "page": "pp. 658-659",
+   "quote": "se fabricaron en el año de 1777, 220 piezas de paños de 6982 varas",
+   "date": "1777",
+   "speaker": "administration",
+   "value": "Fabricaron 220 piezas de paño y 67 de lienzo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cpam",
+   "predicate": "other",
+   "source": "pam79",
+   "page": "pp. 658-659",
+   "quote": "El año de 1778 se fabricaron con la misma clase de operarios 238 piezas de todo género de paños con 7745 varas",
+   "date": "1778",
+   "speaker": "administration",
+   "value": "Fabricaron 238 piezas de paño y otras 131 piezas",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cpam",
+   "predicate": "other",
+   "source": "pam79",
+   "page": "pp. 658-659",
+   "quote": "quando viven fuera, suelen ser mero objeto de horror ó compasion, y tal vez vivir llenos de vicios, hijos del ócio y de una excesiva libertad",
+   "date": "1779-08-13",
+   "speaker": "administration",
+   "value": "La junta dice que fuera del hospicio dan horror o compasión",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cger",
+   "predicate": "group",
+   "source": "ger86",
+   "page": "p. 130",
+   "quote": "las Justicias tienen de enviar al Hospicio de esta Ciudad los mendigos y criaturas abandonadas",
+   "date": "1786-01-10",
+   "speaker": "administration",
+   "value": "MOV.BEGGAR",
+   "term": "mendigos y criaturas abandonadas",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cger",
+   "predicate": "group",
+   "source": "ger83",
+   "page": "p. 1090",
+   "quote": "al recogimiento á ella de todos los mendigos",
+   "date": "1783-12-01",
+   "speaker": "administration",
+   "value": "MOV.BEGGAR",
+   "term": "mendigos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lor",
+   "predicate": "takes_part_in",
+   "source": "ger81",
+   "page": "pp. 1019-1020",
+   "quote": "Mediante la caridad y zelo pastoral del Illmo. Sr. D. Tomas de Lorenzana Obispo de esta Diócesi se halla establecido en todas sus partes el Hospicio de esta Ciudad desde el mes de Junio último",
+   "date": "1781-06",
+   "speaker": "administration",
+   "object": "ger",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "one",
+   "predicate": "takes_part_in",
+   "source": "ger81",
+   "page": "pp. 1019-1020",
+   "quote": "en cumplimiento de la orden que las comunicó el Excmo. Sr. Gobernador D. Felix Oneille",
+   "date": "1781",
+   "speaker": "administration",
+   "object": "ger",
+   "value": "enforcer",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cger",
+   "predicate": "takes_part_in",
+   "source": "ger81",
+   "page": "pp. 1019-1020",
+   "quote": "Aunque el Hospicio no podia contener la décima parte de los que antes pedian limosnas",
+   "date": "1781",
+   "speaker": "administration",
+   "object": "ger",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cger",
+   "predicate": "other",
+   "source": "ger81",
+   "page": "pp. 1019-1020",
+   "quote": "siendo los que trabajan en ella muchachos de 9 á 12 años",
+   "date": "1781-12-10",
+   "speaker": "administration",
+   "value": "Trabajan en los paños niños de 9 a 12 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cger",
+   "predicate": "other",
+   "source": "ger81",
+   "page": "pp. 1019-1020",
+   "quote": "en la de medias de algodon se texen mensualmente 720 pares de todas clases",
+   "date": "1781-12-10",
+   "speaker": "administration",
+   "value": "Tejen 720 pares de medias de algodón al mes",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cger",
+   "predicate": "other",
+   "source": "ger81",
+   "page": "pp. 1019-1020",
+   "quote": "sería mucha más á no haber en el Hospicio tantas personas del todo inútiles para el trabajo",
+   "date": "1781-12-10",
+   "speaker": "administration",
+   "value": "La noticia dice que muchos no pueden trabajar",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cger",
+   "predicate": "size",
+   "source": "ger83",
+   "page": "p. 1090",
+   "quote": "sobre el de 672 indivíduos que habia exîstentes un año hace",
+   "date": "1782-12-01",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "672 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cger",
+   "predicate": "size",
+   "source": "ger83",
+   "page": "p. 1090",
+   "quote": "los restantes hoy (que ascienden á 611)",
+   "date": "1783-12-01",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "611 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cger",
+   "predicate": "other",
+   "source": "ger83",
+   "page": "p. 1090",
+   "quote": "han entrado en la Real Casa de Hospicio y Misericordia de esta Ciudad 101 personas entre adultos y párvulos de ambos sexôs",
+   "date": "1782-12-01..1783-12-01",
+   "speaker": "administration",
+   "value": "Entraron 101 personas en un año, entre adultos y niños",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cger",
+   "predicate": "other",
+   "source": "ger83",
+   "page": "p. 1090",
+   "quote": "han muerto ó salido á casarse y establecerse 162 hombres",
+   "date": "1782-12-01..1783-12-01",
+   "speaker": "administration",
+   "value": "En un año, 162 murieron o salieron para casarse",
+   "note": "La noticia junta a muertos y salidos. Dice «hombres», aunque la suma (672 + 101 - 162 = 611) solo cuadra si son todas las personas.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cger",
+   "predicate": "size",
+   "source": "ger86",
+   "page": "p. 130",
+   "quote": "Hoy dia se mantienen en él 140 hombres, de los quales 10 están empleados en las oficinas de la casa",
+   "date": "1786-01-10",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "403 person",
+     "origin": "calculated",
+     "formula": "140 hombres + 263 mujeres"
+    }
+   ],
+   "note": "Suma nuestra: 140 hombres y 263 mujeres. Las partes de los hombres suman 156, no 140.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cger",
+   "predicate": "other",
+   "source": "ger86",
+   "page": "p. 130",
+   "quote": "y 263 mugeres, de que hay 38 destinadas á las labores y ocupaciones interiores de la casa; 114 en el hilado, 111 entre niñas, viejas inútiles y enfermas",
+   "date": "1786-01-10",
+   "speaker": "administration",
+   "value": "Eran 263 mujeres; 111 eran niñas, viejas o enfermas",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cger",
+   "predicate": "other",
+   "source": "ger86",
+   "page": "p. 130",
+   "quote": "mas de 300 personas se ocupan fuera del Hospicio en hilar para sus fábricas",
+   "date": "1786-01-10",
+   "speaker": "administration",
+   "value": "Más de 300 personas hilaban fuera para el hospicio",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccr",
+   "predicate": "group",
+   "source": "cr83",
+   "page": "pp. 736-737",
+   "quote": "la Casa de Niños Expósitos",
+   "date": "1783-08-15",
+   "speaker": "administration",
+   "value": "LEG.FOUNDLING",
+   "term": "Niños Expósitos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccr",
+   "predicate": "size",
+   "source": "cr83",
+   "page": "pp. 736-737",
+   "quote": "las nutrices con los niños hasta el número de quarenta y cinco",
+   "date": "1783-08-15",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "45 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccr",
+   "predicate": "takes_part_in",
+   "source": "cr83",
+   "page": "pp. 736-737",
+   "quote": "las nutrices con los niños hasta el número de quarenta y cinco cuidadosamente aseados",
+   "date": "1783-08-15",
+   "speaker": "administration",
+   "object": "cro",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccr",
+   "predicate": "other",
+   "source": "cr83",
+   "page": "pp. 736-737",
+   "quote": "el abandono en que se miraban estos infelices despues de su lactacion",
+   "date": "..1783-08-15",
+   "speaker": "administration",
+   "value": "Antes quedaban abandonados después de la lactancia",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mun",
+   "predicate": "takes_part_in",
+   "source": "cr83",
+   "page": "pp. 736-737",
+   "quote": "propuso D. Francisco Antonio Muñiz á su Junta",
+   "date": "1783",
+   "speaker": "administration",
+   "object": "cro",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alv",
+   "predicate": "takes_part_in",
+   "source": "cr83",
+   "page": "pp. 736-737",
+   "quote": "Doña Josepha de Alvarado Lezo Pacheco y Solis Marquesa de Espeja",
+   "date": "1783-08-15",
+   "speaker": "administration",
+   "object": "cro",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nun",
+   "predicate": "takes_part_in",
+   "source": "cr83",
+   "page": "pp. 736-737",
+   "quote": "Doña Agueda Nuñez de Ledesma",
+   "date": "1783-08-15",
+   "speaker": "administration",
+   "object": "cro",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccad",
+   "predicate": "size",
+   "source": "cad84",
+   "page": "p. 788",
+   "quote": "se hallan recogidas 641 personas de ámbos sexôs entre ancianos, niños, dementes y mugeres públicas con sus debidas separaciones",
+   "date": "1784-09-03",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "641 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccad",
+   "predicate": "group",
+   "source": "cad84",
+   "page": "p. 788",
+   "quote": "la enseñanza de los pobres",
+   "date": "1784-09-03",
+   "speaker": "administration",
+   "value": "POV.POOR",
+   "term": "pobres",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccad",
+   "predicate": "takes_part_in",
+   "source": "cad84",
+   "page": "p. 788",
+   "quote": "se hallan recogidas 641 personas de ámbos sexôs entre ancianos, niños, dementes y mugeres públicas con sus debidas separaciones",
+   "date": "1784-09-03",
+   "speaker": "administration",
+   "object": "cad",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-34f38f153d2a",
+   "predicate": "takes_part_in",
+   "source": "cad84",
+   "page": "p. 788",
+   "quote": "Este piadoso y utilísimo establecimiento se debe al zelo y actividad de nuestro Capitan General Conde de O-Reilli",
+   "date": "1784-09-03",
+   "speaker": "administration",
+   "object": "cad",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccad",
+   "predicate": "other",
+   "source": "cad84",
+   "page": "p. 788",
+   "quote": "las mugeres públicas la debida prudente correccion y sujecion al trabajo",
+   "date": "1784-09-03",
+   "speaker": "administration",
+   "value": "A las mujeres públicas se las sujeta al trabajo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccad",
+   "predicate": "other",
+   "source": "cad84",
+   "page": "p. 788",
+   "quote": "que los locos, que se hallaban dispersos y sin amparo, logren el debido cuidado",
+   "date": "..1784-09-03",
+   "speaker": "administration",
+   "value": "Antes los locos estaban dispersos y sin amparo",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccad",
+   "predicate": "size",
+   "source": "cad87",
+   "page": "pp. 245-247",
+   "quote": "Alberga en el dia 834 personas",
+   "date": "1787-03-18",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "834 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Incluye 39 empleados. Las partes, con los matrimonios contados como dos, suman 832.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccad",
+   "predicate": "group",
+   "source": "cad87",
+   "page": "pp. 245-247",
+   "quote": "34 hombres y mugeres dementes",
+   "date": "1787-03-18",
+   "speaker": "administration",
+   "value": "HEA.MADNESS",
+   "term": "dementes",
+   "stance": "affirms",
+   "note": "Solo 34 de los encerrados.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccad",
+   "predicate": "group",
+   "source": "cad87",
+   "page": "pp. 245-247",
+   "quote": "406 niños y niñas huérfanas, ó hijos de padres pobres, y expósitos desde la edad de 5 años",
+   "date": "1787-03-18",
+   "speaker": "administration",
+   "value": "LEG.FOUNDLING",
+   "term": "expósitos",
+   "stance": "affirms",
+   "note": "Parte de los 406 niños; no se dice cuántos.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccad",
+   "predicate": "other",
+   "source": "cad87",
+   "page": "pp. 245-247",
+   "quote": "95 personas de las que destina el Gobierno por tiempo limitado para enmienda ó correccion de sus costumbres",
+   "date": "1787-03-18",
+   "speaker": "administration",
+   "value": "Había 95 personas enviadas por el Gobierno para corregir sus costumbres",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccad",
+   "predicate": "other",
+   "source": "cad87",
+   "page": "pp. 245-247",
+   "quote": "en todo el año pasado de 86 se repartiéron 312,409 raciones, que corresponden á 855 diarias",
+   "date": "1786",
+   "speaker": "administration",
+   "value": "En 1786 se dieron 312.409 raciones, 855 al día",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccad",
+   "predicate": "other",
+   "source": "cad87",
+   "page": "pp. 245-247",
+   "quote": "348 familias pobres, que componen más de 500 personas, á quienes se tiene distribuido trabajo de hilazas en la propia conformidad",
+   "date": "1787-03-18",
+   "speaker": "administration",
+   "value": "Más de 500 pobres de fuera hilaban para la casa",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cjer",
+   "predicate": "group",
+   "source": "jer86",
+   "page": "p. 282",
+   "quote": "la crianza de niños pobres",
+   "date": "1786-04-01",
+   "speaker": "administration",
+   "value": "POV.POOR",
+   "term": "niños pobres",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cjer",
+   "predicate": "size",
+   "source": "jer86",
+   "page": "p. 282",
+   "quote": "por ahora recoge de 20 á 30 niños pobres enseñándoles la doctrina christiana, á leer, escribir y contar",
+   "date": "1786-04-01",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "helped",
+     "amount": "20..30 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cjer",
+   "predicate": "takes_part_in",
+   "source": "jer86",
+   "page": "p. 282",
+   "quote": "por ahora recoge de 20 á 30 niños pobres enseñándoles la doctrina christiana",
+   "date": "1786-04-01",
+   "speaker": "administration",
+   "object": "jer",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mor",
+   "predicate": "takes_part_in",
+   "source": "jer86",
+   "page": "p. 282",
+   "quote": "mandado dar gracias al P. D. Antonio Moreno, Prior del Monasterio",
+   "date": "1786",
+   "speaker": "administration",
+   "object": "jer",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cvag",
+   "predicate": "group",
+   "source": "ins86",
+   "page": "pp. 725-727",
+   "quote": "la recoleccion de vagos, conforme",
+   "date": "1786-10-22",
+   "speaker": "administration",
+   "value": "MOV.VAGRANT",
+   "term": "vagos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cvag",
+   "predicate": "takes_part_in",
+   "source": "ins86",
+   "page": "pp. 725-727",
+   "quote": "Los reclutas y vagos se admitirán ó destinarán por 8 años contados desde el dia en que se les tome la filiacion en el pueblo donde se reciban ó apliquen",
+   "date": "1786-10-22",
+   "speaker": "administration",
+   "object": "ins",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ler",
+   "predicate": "takes_part_in",
+   "source": "ins86",
+   "page": "pp. 725-727",
+   "quote": "Dada en S. Lorenzo el Real á 22 de Octubre de 1786.=D. Pedro de Lerena",
+   "date": "1786-10-22",
+   "speaker": "administration",
+   "object": "ins",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ins",
+   "predicate": "threatens",
+   "source": "ins86",
+   "page": "pp. 725-727",
+   "quote": "Los reclutas y vagos se admitirán ó destinarán por 8 años contados desde el dia en que se les tome la filiacion en el pueblo donde se reciban ó apliquen",
+   "date": "1786-10-22",
+   "speaker": "administration",
+   "penalties": [
+    {
+     "kind": "military_service",
+     "state": "threatened",
+     "amount": "8 year"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "ins",
+   "predicate": "property",
+   "source": "ins86",
+   "page": "pp. 725-727",
+   "quote": "por cada vago aprehendido 120",
+   "date": "1786-10-22",
+   "speaker": "administration",
+   "value": "El pueblo cobraba 120 reales por cada vago que prendía",
+   "money": [
+    {
+     "kind": "other",
+     "amount": "120 real",
+     "words": "por cada vago aprehendido 120",
+     "system": "CAS.VELLON"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cvag",
+   "predicate": "other",
+   "source": "ins86",
+   "page": "pp. 725-727",
+   "quote": "igualmente se admitirá al que se hallase fugitivo, sin otro delito que el de vago, extendiéndole su filiacion en los mismos términos que á los voluntarios, sin nota ni expresion que pueda perjudicarle",
+   "date": "1786-10-22",
+   "speaker": "administration",
+   "value": "El que se presentaba huido por vago entraba como voluntario, sin nota en su ficha",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cvag",
+   "predicate": "other",
+   "source": "ins86",
+   "page": "pp. 725-727",
+   "quote": "sin que se admita recurso alguno despues de filiados, pues han de quedar obligados á cumplir su tiempo ó condena",
+   "date": "1786-10-22",
+   "speaker": "administration",
+   "value": "No podían reclamar una vez apuntados",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cvag",
+   "predicate": "other",
+   "source": "ins86",
+   "page": "pp. 725-727",
+   "quote": "A los Sargentos y soldados dispersos que anduviesen mendigando ó vagando por los pueblos sin oficio, ocupacion, bienes ni parientes que los socorran, se considerarán como vagos",
+   "date": "1786-10-22",
+   "speaker": "administration",
+   "value": "Los soldados sueltos que pedían limosna contaban como vagos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cali",
+   "predicate": "size",
+   "source": "ali88",
+   "page": "pp. 61-62",
+   "quote": "á 150 personas de todas edades y sexôs, totalmente desamparadas",
+   "date": "1787-09-29",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "150 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cali",
+   "predicate": "group",
+   "source": "ali88",
+   "page": "pp. 61-62",
+   "quote": "á 150 personas de todas edades y sexôs, totalmente desamparadas",
+   "date": "1787-09-29",
+   "speaker": "administration",
+   "value": "POV.POOR",
+   "term": "totalmente desamparadas",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cali",
+   "predicate": "takes_part_in",
+   "source": "ali88",
+   "page": "pp. 61-62",
+   "quote": "á 150 personas de todas edades y sexôs, totalmente desamparadas, las que se emplean en los trabajos proporcionados á sus fuerzas y edades, procurando",
+   "date": "1787-09-29",
+   "speaker": "administration",
+   "object": "ali",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cali",
+   "predicate": "other",
+   "source": "ali88",
+   "page": "pp. 61-62",
+   "quote": "en las casas de hospicio y de correccion para mugeres de vida licenciosa",
+   "date": "1787-09-29",
+   "speaker": "administration",
+   "value": "Una de las casas era para corregir a mujeres",
+   "modality": "recorded"
+  },
+  {
+   "subject": "csan",
+   "predicate": "group",
+   "source": "ali88",
+   "page": "pp. 61-62",
+   "quote": "En la casa de niños expósitos",
+   "date": "1787",
+   "speaker": "administration",
+   "value": "LEG.FOUNDLING",
+   "term": "niños expósitos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "csan",
+   "predicate": "size",
+   "source": "ali88",
+   "page": "pp. 61-62",
+   "quote": "se recogiéron 32 párbulos",
+   "date": "1787",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "helped",
+     "amount": "32 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "csan",
+   "predicate": "size",
+   "source": "ali88",
+   "page": "pp. 61-62",
+   "quote": "de los quales muriéron 10",
+   "date": "1787",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "died",
+     "amount": "10 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "csan",
+   "predicate": "takes_part_in",
+   "source": "ali88",
+   "page": "pp. 61-62",
+   "quote": "se recogiéron 32 párbulos",
+   "date": "1787",
+   "speaker": "administration",
+   "object": "san",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cpla",
+   "predicate": "group",
+   "source": "pla99",
+   "page": "p. 88",
+   "quote": "el establecimiento de un hospicio y casa de expósitos",
+   "date": "1797-09-08",
+   "speaker": "administration",
+   "value": "LEG.FOUNDLING",
+   "term": "expósitos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cpla",
+   "predicate": "size",
+   "source": "pla99",
+   "page": "p. 88",
+   "quote": "exîstian en el hospicio 50 niños de 5 á 12 años, siendo muy raros los que excedian de esta edad, y 24 niñas de la misma",
+   "date": "1798-12-28",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "74 person",
+     "origin": "calculated",
+     "formula": "50 niños + 24 niñas"
+    }
+   ],
+   "note": "Suma nuestra: 50 niños y 24 niñas.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cpla",
+   "predicate": "size",
+   "source": "pla99b",
+   "page": "p. 885",
+   "quote": "los 83 niños expósitos de ambos sexôs que se han recogido de todo el obispado desde el año de 1797",
+   "date": "1799-07-05",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "83 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded",
+   "note": "El examen es de julio de 1799; se recogían desde 1797."
+  },
+  {
+   "subject": "cpla",
+   "predicate": "was_in",
+   "source": "pla99",
+   "page": "p. 88",
+   "quote": "los varios pueblos donde se hallaban casi abandonados, especialmente de las Urdes",
+   "date": "..1797-09-08",
+   "speaker": "administration",
+   "value": "Las Hurdes",
+   "note": "Solo algunos; la noticia dice «especialmente».",
+   "date_kind": "within",
+   "modality": "recorded",
+   "presence": "lived"
+  },
+  {
+   "subject": "cpla",
+   "predicate": "takes_part_in",
+   "source": "pla99",
+   "page": "p. 88",
+   "quote": "se continuó la diligencia de recogerlos de los varios pueblos donde se hallaban casi abandonados",
+   "date": "1797-09-08",
+   "speaker": "administration",
+   "object": "pla",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mon",
+   "predicate": "takes_part_in",
+   "source": "pla99",
+   "page": "p. 88",
+   "quote": "Todo es fruto del caritativo zelo y actividad del Director D. Felipe Montoya, que por sí mismo excitando á los respectivos maestros que elige",
+   "date": "1799-01-10",
+   "speaker": "administration",
+   "object": "pla",
+   "value": "enforcer",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cpla",
+   "predicate": "property",
+   "source": "pla99b",
+   "page": "p. 885",
+   "quote": "ofreció 100 ducados á la primera que tomase estado",
+   "date": "1799-07",
+   "speaker": "administration",
+   "value": "El obispo prometió 100 ducados a la primera niña que tomara estado",
+   "modality": "recorded",
+   "money": [
+    {
+     "kind": "other",
+     "amount": "100 ducado",
+     "words": "100 ducados"
+    }
+   ]
+  },
+  {
+   "subject": "las",
+   "predicate": "takes_part_in",
+   "source": "pla99",
+   "page": "p. 88",
+   "quote": "El Ilmo. Sr. Obispo de Plasencia, D. Joseph Gonzalez Laso, promueve y favorece con sus caudales y dictámenes quanto se puede desear á este piadoso establecimiento",
+   "date": "1799-01-10",
+   "speaker": "administration",
+   "object": "pla",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccal",
+   "predicate": "group",
+   "source": "cal00",
+   "page": "p. 545",
+   "quote": "la manutencion y educacion de los expósitos",
+   "date": "1794..1800-06-03",
+   "speaker": "administration",
+   "value": "LEG.FOUNDLING",
+   "term": "expósitos",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccal",
+   "predicate": "size",
+   "source": "cal00",
+   "page": "p. 545",
+   "quote": "se han salvado las vidas de 117 niños y 207 niñas, que entre todos son 324 en 31 de Diciembre de 1799",
+   "date": "1794..1799-12-31",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "helped",
+     "amount": "324 person",
+     "origin": "stated"
+    }
+   ],
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccal",
+   "predicate": "takes_part_in",
+   "source": "cal00",
+   "page": "p. 545",
+   "quote": "se han salvado las vidas de 117 niños y 207 niñas",
+   "date": "1794..1799-12-31",
+   "speaker": "administration",
+   "object": "cal",
+   "value": "beneficiary",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "zar",
+   "predicate": "other",
+   "source": "cal00",
+   "page": "p. 545",
+   "quote": "casi todos los que se conducian á Zaragoza eran tristes víctimas de las molestias de un viage tan dilatado, y del poco cuidado de los conductores",
+   "date": "..1793-12-31",
+   "speaker": "administration",
+   "value": "Casi todos morían por el viaje y el descuido",
+   "modality": "alleged",
+   "date_kind": "within"
+  },
+  {
+   "subject": "cvil",
+   "predicate": "group",
+   "source": "vig",
+   "page": "pp. 208-209",
+   "quote": "aliviar la miseria de los desvalidos",
+   "date": "1804-02-15",
+   "speaker": "administration",
+   "value": "POV.POOR",
+   "term": "desvalidos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cvil",
+   "predicate": "size",
+   "source": "vig",
+   "page": "pp. 208-209",
+   "quote": "se suministra diariamente á mas de 140 personas",
+   "date": "1804-02-15",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "helped",
+     "amount": "140~ person",
+     "origin": "stated"
+    }
+   ],
+   "note": "La noticia dice «mas de 140».",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cvil",
+   "predicate": "takes_part_in",
+   "source": "vig",
+   "page": "pp. 208-209",
+   "quote": "se suministra diariamente á mas de 140 personas",
+   "date": "1804-02-15",
+   "speaker": "administration",
+   "object": "vil",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vgu",
+   "predicate": "other",
+   "source": "vig",
+   "page": "pp. 208-209",
+   "quote": "extendiéndose tambien el zelo de esta Junta á la extincion de la mendicidad voluntaria",
+   "date": "1804-02-09",
+   "speaker": "administration",
+   "value": "La junta quiere acabar con «la mendicidad voluntaria»",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cleo",
+   "predicate": "group",
+   "source": "leo17",
+   "page": "pp. 708-709",
+   "quote": "prometió socorrer ó dar ocupacion á todos los mendigos, sin permitirles pedir limosna",
+   "date": "1816..1817",
+   "speaker": "administration",
+   "value": "MOV.BEGGAR",
+   "term": "mendigos",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cleo",
+   "predicate": "takes_part_in",
+   "source": "leo17",
+   "page": "pp. 708-709",
+   "quote": "prometió socorrer ó dar ocupacion á todos los mendigos, sin permitirles pedir limosna",
+   "date": "1816..1817",
+   "speaker": "administration",
+   "object": "leo",
+   "value": "affected",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cleo",
+   "predicate": "property",
+   "source": "leo17",
+   "page": "pp. 708-709",
+   "quote": "todo asciende á la cantidad de 37557 rs. y 12 mrs. vn.",
+   "date": "1816-08-04..1817-03-16",
+   "speaker": "administration",
+   "value": "Recibieron 37.557 reales y 12 maravedíes",
+   "money": [
+    {
+     "kind": "alms",
+     "amount": "37557 real",
+     "direction": "in",
+     "words": "37557 rs. y 12 mrs. vn.",
+     "system": "CAS.VELLON"
+    }
+   ],
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cleo",
+   "predicate": "other",
+   "source": "leo17",
+   "page": "pp. 708-709",
+   "quote": "conseguir dar trabajo y ocupacion á los jornaleros y artesanos, que por falta de él en algunas estaciones del año se ven en la vergonzosa necesidad de mendigar",
+   "date": "1817-06-12",
+   "speaker": "administration",
+   "value": "Había jornaleros y artesanos que pedían porque no tenían trabajo en algunas estaciones",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmar",
+   "predicate": "group",
+   "source": "mar17",
+   "page": "pp. 770-771",
+   "quote": "recibiesen los niños expósitos con direccion á la Real inclusa, sin detenerlos mas tiempo que el necesario",
+   "date": "1817",
+   "speaker": "administration",
+   "value": "LEG.FOUNDLING",
+   "term": "expósitos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmar",
+   "predicate": "takes_part_in",
+   "source": "mar17",
+   "page": "pp. 770-771",
+   "quote": "la resistencia de la villa de Marchamalo en hacerse cargo de los expósitos que llegaban á ella, y de trasladarlos, segun costumbre, á la inmediata, sin que se la facilitasen cuatro ducados por cada uno",
+   "date": "1817-03-26",
+   "speaker": "administration",
+   "object": "mar",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cmar",
+   "predicate": "takes_part_in",
+   "source": "mar17",
+   "page": "pp. 770-771",
+   "quote": "para que tales criaturas no perezcan en el camino, ni se les dilate, con menoscabo de su salud, el pronto socorro y alivio á que son acreedores y exige la humanidad y piedad cristiana",
+   "date": "1817-07-02",
+   "speaker": "administration",
+   "object": "mar2",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mar",
+   "predicate": "other",
+   "source": "mar17",
+   "page": "pp. 770-771",
+   "quote": "lo inculpable que resultaba haber sido la justicia de Marchamalo en este asunto, y las razones en que se apoyó para su procedimiento",
+   "date": "1817-06-13",
+   "speaker": "administration",
+   "value": "La investigación no ve culpa en Marchamalo",
+   "modality": "ruled"
+  },
+  {
+   "subject": "mar2",
+   "predicate": "property",
+   "source": "mar17",
+   "page": "pp. 770-771",
+   "quote": "aquel de donde salga primeramente el expósito ó expósitos para el establecimiento de la Real inclusa de esta corte, ademas de cuidarlos, entreguen con ellos al primer tránsito los cuatro ducados que está prevenido",
+   "date": "1817-07-02",
+   "speaker": "administration",
+   "value": "Cuatro ducados por niño, que paga el pueblo de donde sale",
+   "money": [
+    {
+     "kind": "other",
+     "amount": "4 ducado",
+     "words": "cuatro ducados"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "mad",
+   "predicate": "threatens",
+   "source": "mad37",
+   "page": "p. 3",
+   "quote": "demas establecimientos públicos y particulares que permitan que dentro ó á las puertas de ellos se pida limosna, pagarán una multa de 10 á 500 rs. vn. segun el caso lo requiera",
+   "date": "1837-12-26",
+   "speaker": "administration",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "words": "una multa de 10 á 500 rs. vn."
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "lla",
+   "predicate": "takes_part_in",
+   "source": "mad37",
+   "page": "p. 3",
+   "quote": "Madrid 26 de Diciembre de 1837.=Juan Bautista de Llano, presidente",
+   "date": "1837-12-26",
+   "speaker": "administration",
+   "object": "mad",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mad",
+   "predicate": "other",
+   "source": "mad37",
+   "page": "p. 3",
+   "quote": "estan obligados á conducir al asilo de mendicidad de S. Bernardino todas las personas que encuentren pidiendo limosna en las calles, paseos, iglesias, casas, cafés, botillerías, fondas y tabernas de esta corte",
+   "date": "1837-12-26",
+   "speaker": "administration",
+   "value": "Los guardias están obligados a llevar al asilo a quien pida",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tol",
+   "predicate": "other",
+   "source": "tol38",
+   "page": "p. 2",
+   "quote": "La falta de cosechas y los desastres que en pos de sí lleva la guerra fratricida que nos devora, han aumentado hasta un punto indecible la mendicidad en esta capital",
+   "date": "..1838-02-17",
+   "speaker": "administration",
+   "value": "El hambre y la guerra habían aumentado mucho los mendigos",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tol",
+   "predicate": "other",
+   "source": "tol38",
+   "page": "p. 2",
+   "quote": "los transeuntes, á quienes solo un dia se concederá estancia en ella, y esta en el asilo de beneficencia de S. Sebastian",
+   "date": "..1838-02-17",
+   "speaker": "administration",
+   "value": "Los pobres de fuera solo podían quedarse un día",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "for",
+   "predicate": "takes_part_in",
+   "source": "tol38",
+   "page": "p. 2",
+   "quote": "En beneficio de la humanidad os lo suplica vuestro gefe político.=Martin de Foronda y Viedma",
+   "date": "..1838-02-17",
+   "speaker": "administration",
+   "object": "tol",
+   "value": "signatory",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tol",
+   "predicate": "other",
+   "source": "tol38",
+   "page": "p. 2",
+   "quote": "Espectros ambulantes se presentan á vuestros ojos do quiera tendeis la vista, y los corazones sensibles y generosos se contristan al ver la desnudez y todos los atributos de la mas horrible miseria",
+   "date": "..1838-02-17",
+   "speaker": "administration",
+   "value": "Compara a los mendigos con espectros que andan",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cley",
+   "predicate": "group",
+   "source": "ley45",
+   "page": "p. 2",
+   "quote": "los que no tienen oficio, profesion, renta, sueldo, ocupacion ó medio lícito con que vivir",
+   "date": "1845-05-09",
+   "speaker": "administration",
+   "value": "MOV.VAGRANT",
+   "term": "vagos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cley",
+   "predicate": "group",
+   "source": "ley45",
+   "page": "p. 2",
+   "quote": "los que pudiendo no se dedican á ningun oficio ni industria, y se ocupan habitualmente en mendigar",
+   "date": "1845-05-09",
+   "speaker": "administration",
+   "value": "MOV.BEGGAR",
+   "term": "se ocupan habitualmente en mendigar",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cley",
+   "predicate": "takes_part_in",
+   "source": "ley45",
+   "page": "p. 2",
+   "quote": "Serán considerados simplemente vagos para el objeto de esta ley",
+   "date": "1845-05-09",
+   "speaker": "administration",
+   "object": "ley",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "may",
+   "predicate": "takes_part_in",
+   "source": "ley45",
+   "page": "p. 2",
+   "quote": "El Ministro de Gracia y Justicia, Luis Mayans",
+   "date": "1845-05-09",
+   "speaker": "administration",
+   "object": "ley",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ley",
+   "predicate": "threatens",
+   "source": "ley45",
+   "page": "p. 2",
+   "quote": "Los simplemente vagos, segun el artículo 1.º, serán destinados por tiempo de uno á tres años á los talleres de los establecimientos que el Gobierno tuviere designados al efecto",
+   "date": "1845-05-09",
+   "speaker": "administration",
+   "penalties": [
+    {
+     "kind": "reclusion",
+     "state": "threatened",
+     "words": "uno á tres años"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "ley",
+   "predicate": "threatens",
+   "source": "ley45",
+   "page": "p. 2",
+   "quote": "Los vagos con circunstancias agravantes serán destinados á los establecimientos ó presidios correccionales designados por el Gobierno por el tiempo de dos á cuatro años",
+   "date": "1845-05-09",
+   "speaker": "administration",
+   "penalties": [
+    {
+     "kind": "forced_labour",
+     "state": "threatened",
+     "words": "dos á cuatro años"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "ley",
+   "predicate": "other",
+   "source": "ley45",
+   "page": "p. 2",
+   "quote": "Si el vago fuere destinado á correccion, extinguido el tiempo de su destino quedará sometido á la vigilancia de la autoridad por un plazo igual al tiempo que hubiere durado la correccion",
+   "date": "1845-05-09",
+   "speaker": "administration",
+   "value": "Al salir quedan vigilados el mismo tiempo que duró el castigo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ley",
+   "predicate": "other",
+   "source": "ley45",
+   "page": "p. 2",
+   "quote": "bajo la multa de 500 á 5000 rs. se obligue á responder de que el simplemente vago se dedicará dentro de un breve plazo á ejercer un oficio ó profesion",
+   "date": "1845-05-09",
+   "speaker": "administration",
+   "value": "Un fiador puede sacarlos si promete que trabajarán, con riesgo de una multa",
+   "modality": "recorded"
+  },
+  {
+   "subject": "csev",
+   "predicate": "group",
+   "source": "sev47",
+   "page": "pp. 1-2",
+   "quote": "abrió sus puertas á los desvalidos",
+   "date": "1846-12-22",
+   "speaker": "administration",
+   "value": "POV.POOR",
+   "term": "desvalidos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "csev",
+   "predicate": "takes_part_in",
+   "source": "sev47",
+   "page": "pp. 1-2",
+   "quote": "ha hecho la fortuna de 312 infelices",
+   "date": "1846-12-22",
+   "speaker": "administration",
+   "object": "sev",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "csev",
+   "predicate": "size",
+   "source": "sev47",
+   "page": "pp. 1-2",
+   "quote": "ha hecho la fortuna de 312 infelices",
+   "date": "1846-12-22",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "helped",
+     "amount": "312 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Los hombres (140) y las mujeres (86) que cuenta el artículo suman 226. No explica la diferencia.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mle",
+   "predicate": "takes_part_in",
+   "source": "sev47",
+   "page": "pp. 1-2",
+   "quote": "á cuyo celo é inteligencia ha sido confiado el arreglo del personal, y á él es debido el buen órden que se observa en los talleres",
+   "date": "1846-12-22",
+   "speaker": "administration",
+   "object": "sev",
+   "value": "enforcer",
+   "modality": "recorded"
+  },
+  {
+   "subject": "csev",
+   "predicate": "other",
+   "source": "sev47",
+   "page": "pp. 1-2",
+   "quote": "140 hombres que antes estaban entregados á la mas deplorable miseria, hoy se encuentran tranquilos en su hogar doméstico sin carecer de nada. 1.ª seccion de útiles, 55. 2.ª idem de inútiles, 33. 3.ª idem de niños, 52",
+   "date": "1846-12-22",
+   "speaker": "administration",
+   "value": "Eran 140 hombres: 55 útiles, 33 inútiles y 52 niños",
+   "modality": "recorded"
+  },
+  {
+   "subject": "csev",
+   "predicate": "other",
+   "source": "sev47",
+   "page": "pp. 1-2",
+   "quote": "el estado de las mugeres, cuyo número alcanza á 86",
+   "date": "1846-12-22",
+   "speaker": "administration",
+   "value": "Eran 86 mujeres: 61 ancianas y 25 jóvenes",
+   "modality": "recorded"
+  },
+  {
+   "subject": "csev",
+   "predicate": "other",
+   "source": "sev47",
+   "page": "pp. 1-2",
+   "quote": "hay 83 hombres empleados en distintos ejercicios: en los tejidos 15; en zapaterías 12; en esparterías 45",
+   "date": "1846-12-22",
+   "speaker": "administration",
+   "value": "Trabajaban 83: 45 en esparto, 15 en tejidos y 12 en zapatos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "csev",
+   "predicate": "other",
+   "source": "sev47",
+   "page": "pp. 1-2",
+   "quote": "inmediatamente lo mandará pelar, afeitar y asear, entregándole la ropa",
+   "date": "1847-01-01",
+   "speaker": "administration",
+   "value": "Al entrar los pelaban, afeitaban y vestían",
+   "modality": "recorded"
+  },
+  {
+   "subject": "csev",
+   "predicate": "other",
+   "source": "sev47",
+   "page": "pp. 1-2",
+   "quote": "no permitiendo el encargado de él que los operarios inviertan tiempo en ninguna clase de distraccion, ni menos salgan fuera de él, á no ser cosa urgente; exigiéndole, en caso de permitirle su salida, su pronto regreso",
+   "date": "1847-01-01",
+   "speaker": "administration",
+   "value": "No podían salir del taller sin permiso",
+   "modality": "recorded"
+  },
+  {
+   "subject": "csev",
+   "predicate": "testimony",
+   "source": "sev47",
+   "page": "pp. 1-2",
+   "quote": "bajo el hábito del mendigo, envuelven un alma mezquina y desleal, han propalado ciertas voces",
+   "date": "1847-01-01",
+   "speaker": "administration",
+   "value": "Algunas personas hablaban mal del asilo; el periódico dice que sin motivo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "clav",
+   "predicate": "group",
+   "source": "lav",
+   "page": "p. 3",
+   "quote": "la captura de 75 vagos y ladrones",
+   "date": "1848-08-26",
+   "speaker": "administration",
+   "value": "MOV.VAGRANT",
+   "term": "vagos y ladrones",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "clav",
+   "predicate": "size",
+   "source": "lav",
+   "page": "p. 3",
+   "quote": "la captura de 75 vagos y ladrones en poco mas de un mes",
+   "date": "1848-07..1848-08-26",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "imprisoned",
+     "amount": "75 person",
+     "origin": "stated"
+    }
+   ],
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "clav",
+   "predicate": "takes_part_in",
+   "source": "lav",
+   "page": "p. 3",
+   "quote": "la captura de 75 vagos y ladrones en poco mas de un mes",
+   "date": "1848-08-26",
+   "speaker": "administration",
+   "object": "lav",
+   "value": "accused",
+   "modality": "recorded"
+  },
+  {
+   "subject": "san_",
+   "predicate": "takes_part_in",
+   "source": "lav",
+   "page": "p. 3",
+   "quote": "á cargo del Sr. comisario de policía y seguridad pública D. Melchor Alvarez Santillano",
+   "date": "1848-08-26",
+   "speaker": "administration",
+   "object": "lav",
+   "value": "enforcer",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccor",
+   "predicate": "group",
+   "source": "cord",
+   "page": "p. 1",
+   "quote": "treinta y siete causas de vagos",
+   "date": "1849-10-01",
+   "speaker": "administration",
+   "value": "MOV.VAGRANT",
+   "term": "vagos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cor",
+   "predicate": "size",
+   "source": "cord",
+   "page": "p. 1",
+   "quote": "treinta y siete causas de vagos",
+   "date": "1849-10-01",
+   "speaker": "administration",
+   "modality": "recorded",
+   "measures": [
+    {
+     "aspect": "tried",
+     "amount": "37 case",
+     "origin": "stated"
+    }
+   ]
+  },
+  {
+   "subject": "hen",
+   "predicate": "takes_part_in",
+   "source": "cord",
+   "page": "p. 1",
+   "quote": "D. José Miguel Henares por el celo y actividad con que ha sustanciado treinta y siete causas de vagos, invirtiendo veinte dias en las de mas larga duracion",
+   "date": "1849-10-01",
+   "speaker": "administration",
+   "object": "cor",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccor",
+   "predicate": "takes_part_in",
+   "source": "cord",
+   "page": "p. 1",
+   "quote": "treinta y siete causas de vagos",
+   "date": "1849-10-01",
+   "speaker": "administration",
+   "object": "cor",
+   "value": "accused",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cpre",
+   "predicate": "group",
+   "source": "sev52",
+   "page": "p. 4",
+   "quote": "una cuerda de 50 presidiarios",
+   "date": "1852-06-10",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "presidiarios",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "azn",
+   "predicate": "size",
+   "source": "sev52",
+   "page": "p. 4",
+   "quote": "una cuerda de 50 presidiarios",
+   "date": "1852-06-10",
+   "speaker": "administration",
+   "modality": "recorded",
+   "measures": [
+    {
+     "aspect": "affected",
+     "amount": "50 person",
+     "origin": "stated"
+    }
+   ]
+  },
+  {
+   "subject": "cpre",
+   "predicate": "size",
+   "source": "sev52",
+   "page": "p. 4",
+   "quote": "Con estos son ya 700, segun dicen, los penados que, procedentes del presidio de esta capital, se hallan distribuidos por la provincia en trabajos públicos",
+   "date": "1852-06-12",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "affected",
+     "amount": "700~ person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "alleged"
+  },
+  {
+   "subject": "cpre",
+   "predicate": "takes_part_in",
+   "source": "sev52",
+   "page": "p. 4",
+   "quote": "una cuerda de 50 presidiarios para Aznalcazar á ocuparse en la reparacion de un puente",
+   "date": "1852-06-10",
+   "speaker": "administration",
+   "object": "azn",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cfug",
+   "predicate": "group",
+   "source": "val52",
+   "page": "p. 2",
+   "quote": "de los 28 presidiarios que dias pasados se fugaron en la provincia de Murcia al ser conducidos á Cartagena",
+   "date": "1852-11",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "presidiarios",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cfug",
+   "predicate": "size",
+   "source": "val52",
+   "page": "p. 2",
+   "quote": "de los 28 presidiarios que dias pasados se fugaron en la provincia de Murcia al ser conducidos á Cartagena",
+   "date": "1852-11",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "fled",
+     "amount": "28 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cfug",
+   "predicate": "size",
+   "source": "val52",
+   "page": "p. 2",
+   "quote": "19 han sido ya aprehendidos",
+   "date": "1852-11",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "imprisoned",
+     "amount": "19 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cfug",
+   "predicate": "takes_part_in",
+   "source": "val52",
+   "page": "p. 2",
+   "quote": "de los 28 presidiarios que dias pasados se fugaron en la provincia de Murcia al ser conducidos á Cartagena",
+   "date": "1852-11",
+   "speaker": "administration",
+   "object": "fug",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gra",
+   "predicate": "other",
+   "source": "gra",
+   "page": "p. 4",
+   "quote": "limpiar la poblacion de la inmensidad de vagos y mendigos que la asedian, alejando á los forasteros y recogiendo en el asilo á los demas",
+   "date": "1855-12-11",
+   "speaker": "administration",
+   "value": "El periódico habla de limpiar la ciudad de vagos y mendigos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gra",
+   "predicate": "other",
+   "source": "gra",
+   "page": "p. 4",
+   "quote": "La vista se ha fijado en el ex-convento de la Victoria",
+   "date": "1855-12-11",
+   "speaker": "administration",
+   "value": "Pensaban llevar el asilo al antiguo convento de la Victoria",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bcn",
+   "predicate": "other",
+   "source": "bcn56",
+   "page": "p. 3",
+   "quote": "Anteanoche fueron arrestados en la Barceloneta varios vagos y tambien muchas personas de mal vivir",
+   "date": "1856-10",
+   "speaker": "administration",
+   "value": "Detuvieron a varios vagos y a muchas personas de mal vivir",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bcn",
+   "predicate": "other",
+   "source": "bcn56",
+   "page": "p. 3",
+   "quote": "se han practicado varias pesquisas en diferentes barrios de la capital en busca de prófugos de la última quinta de Milicias provinciales",
+   "date": "1856-10",
+   "speaker": "administration",
+   "value": "Buscaban a prófugos del servicio militar",
+   "modality": "recorded"
+  },
+  {
+   "subject": "san_",
+   "predicate": "was_in",
+   "source": "lav",
+   "page": "p. 3",
+   "quote": "á cargo del Sr. comisario de policía y seguridad pública D. Melchor Alvarez Santillano",
+   "date": "1848-08-26",
+   "speaker": "administration",
+   "value": "Lavapiés (Madrid)",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hen",
+   "predicate": "was_in",
+   "source": "cord",
+   "page": "p. 1",
+   "quote": "D. José Miguel Henares",
+   "date": "1849-10-01",
+   "speaker": "administration",
+   "value": "Córdoba",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mon",
+   "predicate": "was_in",
+   "source": "pla99",
+   "page": "p. 88",
+   "quote": "el Canónigo Lectoral de la catedral D. Felipe Montoya",
+   "date": "1799-01-10",
+   "speaker": "administration",
+   "value": "Plasencia",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "for",
+   "predicate": "was_in",
+   "source": "tol38",
+   "page": "p. 2",
+   "quote": "En beneficio de la humanidad os lo suplica vuestro gefe político.=Martin de Foronda y Viedma",
+   "date": "..1838-02-17",
+   "speaker": "administration",
+   "value": "Toledo",
+   "presence": "present",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mle",
+   "predicate": "was_in",
+   "source": "sev47",
+   "page": "pp. 1-2",
+   "quote": "á cuyo celo é inteligencia ha sido confiado el arreglo del personal, y á él es debido el buen órden que se observa en los talleres",
+   "date": "1846-12-22",
+   "speaker": "administration",
+   "value": "Sevilla",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lor",
+   "predicate": "was_in",
+   "source": "ger81",
+   "page": "pp. 1019-1020",
+   "quote": "Mediante la caridad y zelo pastoral del Illmo. Sr. D. Tomas de Lorenzana Obispo de esta Diócesi se halla establecido en todas sus partes el Hospicio de esta Ciudad",
+   "date": "1781-06",
+   "speaker": "administration",
+   "value": "Girona",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mun",
+   "predicate": "was_in",
+   "source": "cr83",
+   "page": "pp. 736-737",
+   "quote": "propuso D. Francisco Antonio Muñiz á su Junta",
+   "date": "1783-08-15",
+   "speaker": "administration",
+   "value": "Ciudad Rodrigo",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lor",
+   "predicate": "occupation",
+   "source": "ger81",
+   "page": "pp. 1019-1020",
+   "quote": "D. Tomas de Lorenzana Obispo",
+   "date": "1781",
+   "speaker": "administration",
+   "value": "obispo",
+   "term_unconfirmed": "obispo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mon",
+   "predicate": "occupation",
+   "source": "pla99",
+   "page": "p. 88",
+   "quote": "el Canónigo Lectoral de la catedral D. Felipe Montoya",
+   "date": "1799-01-10",
+   "speaker": "administration",
+   "value": "canónigo lectoral",
+   "term_unconfirmed": "canónigo lectoral",
+   "modality": "recorded"
+  },
+  {
+   "subject": "las",
+   "predicate": "occupation",
+   "source": "pla99",
+   "page": "p. 88",
+   "quote": "Sr. Obispo de Plasencia, D. Joseph Gonzalez Laso",
+   "date": "1799-01-10",
+   "speaker": "administration",
+   "value": "obispo",
+   "term_unconfirmed": "obispo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mor",
+   "predicate": "occupation",
+   "source": "jer86",
+   "page": "p. 282",
+   "quote": "D. Antonio Moreno, Prior",
+   "date": "1786-04-01",
+   "speaker": "administration",
+   "value": "prior de la Cartuja",
+   "term_unconfirmed": "prior de la Cartuja",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hen",
+   "predicate": "occupation",
+   "source": "cord",
+   "page": "p. 1",
+   "quote": "Juez de primera instancia de aquella ciudad D. José Miguel Henares",
+   "date": "1849-10-01",
+   "speaker": "administration",
+   "value": "juez",
+   "term_unconfirmed": "juez",
+   "modality": "recorded"
+  },
+  {
+   "subject": "san_",
+   "predicate": "occupation",
+   "source": "lav",
+   "page": "p. 3",
+   "quote": "comisario de policía y seguridad pública D. Melchor Alvarez Santillano",
+   "date": "1848-08-26",
+   "speaker": "administration",
+   "value": "comisario de policía",
+   "term_unconfirmed": "comisario de policía",
+   "modality": "recorded"
+  },
+  {
+   "subject": "for",
+   "predicate": "occupation",
+   "source": "tol38",
+   "page": "p. 2",
+   "quote": "vuestro gefe político",
+   "date": "..1838-02-17",
+   "speaker": "administration",
+   "value": "jefe político",
+   "term_unconfirmed": "jefe político",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mle",
+   "predicate": "occupation",
+   "source": "sev47",
+   "page": "pp. 1-2",
+   "quote": "D. Martin Lérida, mayor",
+   "date": "1846-12-22",
+   "speaker": "administration",
+   "value": "mayor del presidio",
+   "term_unconfirmed": "mayor del presidio",
+   "modality": "recorded"
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Cuenta general de la hermandad de caridad de Alicante presentada al Consejo, 1786-1787",
+   "groups": [
+    "POV.POOR"
+   ],
+   "place": "Alicante",
+   "seen_in": "Gaceta de Madrid, 1788/008, p. 62"
+  },
+  {
+   "what": "Estado de cuentas de la comisión de mendigos de León, publicado el 12 de mayo de 1817",
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "place": "León",
+   "seen_in": "Gaceta de Madrid, 1817/080, p. 709"
+  },
+  {
+   "what": "Expediente del Consejo de Castilla sobre los expósitos de Marchamalo y Razbona, 1817",
+   "groups": [
+    "LEG.FOUNDLING"
+   ],
+   "place": "Madrid",
+   "seen_in": "Gaceta de Madrid, 1817/087, p. 770"
+  },
+  {
+   "what": "Libros de entrada de la casa de expósitos de Plasencia desde 1797, con los niños de Las Hurdes",
+   "groups": [
+    "LEG.FOUNDLING"
+   ],
+   "place": "Plasencia",
+   "seen_in": "Gaceta de Madrid, 1799/009, p. 88"
+  },
+  {
+   "what": "Listas de cada brigada del asilo de San Fernando de Sevilla, con nombre, patria y edad, desde 1846",
+   "groups": [
+    "POV.POOR"
+   ],
+   "place": "Sevilla",
+   "seen_in": "Gaceta de Madrid, 1847/4497, p. 2"
+  },
+  {
+   "what": "37 causas de vagos del juez José Miguel Henares, Córdoba, 1849",
+   "groups": [
+    "MOV.VAGRANT"
+   ],
+   "place": "Córdoba",
+   "seen_in": "Gaceta de Madrid, 1849/5497, p. 1"
+  },
+  {
+   "what": "Apertura del asilo de San Fernando de Sevilla, Gaceta de Madrid, 1846/4430, pp. 1-2 (sin leer en la imagen)",
+   "groups": [
+    "POV.POOR"
+   ],
+   "place": "Sevilla",
+   "seen_in": "https://www.boe.es/datos/pdfs/BOE//1846/4430/A00001-00002.pdf"
+  },
+  {
+   "what": "Instrucción de 1787 para los terceros batallones, con reglas sobre vagos, Gaceta de Madrid, 1787/009, pp. 71-76 (sin leer en la imagen)",
+   "groups": [
+    "MOV.VAGRANT"
+   ],
+   "place": "Madrid",
+   "seen_in": "https://www.boe.es/datos/pdfs/BOE//1787/009/A00071-00076.pdf"
+  }
+ ],
+ "readings": [
+  {
+   "source": "pam79",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ger81",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cr83",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ger83",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cad84",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ger86",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "jer86",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ins86",
+   "images_read": "1-5",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cad87",
+   "images_read": "1-3",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ali88",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "pla99",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "pla99b",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cal00",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "vig",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "leo17",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mar17",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mad37",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "tol38",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ley45",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "sev47",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "lav",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cord",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "sev52",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "val52",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "gra",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "bcn56",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
