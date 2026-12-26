@@ -169,3 +169,16 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [gitanos-familias-1566-1598-01](gitanos-familias-1566-1598-01/report.md) | 6.0.48 | Gitano families of Vera, Cuevas, Lorca, La Zubia and Almadén, 1566 to 1598. |
 | [gaceta-comparacion-02](gaceta-comparacion-02/report.md) | 6.0.48 | Not loaded, on purpose: 110 more court notices of the Gaceta drawn at random, which with the first file make 150 for 1873 to 1908. Outside all counts |
 | [transcription-links-04](transcription-links-04/report.md) | 6.0.48 | 2,110 links between claims and the words of their documents, on family ties and punishments. |
+| [vaqueiros-somiedo-33](vaqueiros-somiedo-33/report.md) | 6.0.49 | Vaqueiros of Saliencia and Valle de Lago, in Somiedo, in the lawsuit of 1561. |
+| [gitanos-catalogo-1650-1833-01](gitanos-catalogo-1650-1833-01/report.md) | 6.0.49 | 38 cases about Gitanos, 1650 to 1833, from the pages of archive catalogues. |
+| [moriscos-hornachos-familias-1564-1610-01](moriscos-hornachos-familias-1564-1610-01/report.md) | 6.0.49 | Families of Moriscos of Hornachos, 1564 to 1610. |
+| [gitanos-el-puerto-1745-1749-01](gitanos-el-puerto-1745-1749-01/report.md) | 6.0.49 | Gitanos of El Puerto de Santa María, arrested in 1745 and 1749. |
+| [corona-aragon-registros-3662-3974-01](corona-aragon-registros-3662-3974-01/report.md) | 6.0.49 | Captives, exiles and confiscated rents in registers 3662 and 3974 of the Crown of Aragon. |
+| [pleitos-libertad-valladolid-01](pleitos-libertad-valladolid-01/report.md) | 6.0.49 | Five lawsuits for freedom in Valladolid, read whole in images, with their reasons. |
+| [pleitos-libertad-valladolid-02](pleitos-libertad-valladolid-02/report.md) | 6.0.49 | Six more lawsuits for freedom in Valladolid, read whole in images, with their reasons. |
+| [gitanos-castellon-1739-01](gitanos-castellon-1739-01/report.md) | 6.0.49 | The Días family of Castellón and four Gitano families sent there in 1739. |
+| [conversos-mallorca-familias-1460-1700-01](conversos-mallorca-familias-1460-1700-01/report.md) | 6.0.49 | Converso families of Mallorca, 1460 to 1748. |
+| [vaqueiros-solago-luna-32](vaqueiros-solago-luna-32/report.md) | 6.0.49 | Vaqueiros of Solago, and the two copies of the last sentence. |
+| [transcription-links-05](transcription-links-05/report.md) | 6.0.49 | 1,021 links between claims and the words of their documents, on property and places. |
+| [gaceta-comparacion-03](gaceta-comparacion-03/report.md) | 6.0.49 | Not loaded, on purpose: 29 notices of the Gaceta that call a man and a woman together, to compare. Outside all counts |
+| [lecturas-gaceta-comprobacion-01](lecturas-gaceta-comprobacion-01/report.md) | 6.0.49 | Not loaded, on purpose: second readings of notices of the Gaceta, to check how well they were read. Outside all counts |
