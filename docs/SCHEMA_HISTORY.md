@@ -50,6 +50,7 @@ Made from the public files themselves: each release is compared with the one bef
 | 6.0.50 | 2026-12-26 | 46 | 626 | new views: `v_evidence_profile` |
 | 6.0.51 to 6.0.52 | 2026-12-26 | 46 | 626 | Nothing |
 | 6.0.53 | 2026-12-26 | 48 | 639 | new tables: `readings`, `source_remarks`; new views: `v_sources`; new codes: `claim_relation:answers`, `reasons_given:left_out_by_edition` |
+| 6.0.54 | 2026-12-26 | 48 | 639 | Nothing |
 <!-- end -->
 
 The file of release 6.0.6 says inside that it is 6.0.5. That was a mistake. Since then the export refuses to write when the two numbers differ.
