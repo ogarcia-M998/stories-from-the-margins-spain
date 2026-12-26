@@ -1,0 +1,1119 @@
+{
+ "schema": 3,
+ "batch": "prostitucion-trata-gaceta-1845-1935-52",
+ "study": "several",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "prostitucion-trata-gaceta-1845-1935-52/report.md"
+ ],
+ "sources": {
+  "cad45": {
+   "shelfmark": "Gaceta de Madrid, 1845/3964",
+   "type": "gazette",
+   "date": "1845-07-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/3964/A00002-00002.pdf",
+   "method": "image"
+  },
+  "pat02": {
+   "shelfmark": "Gaceta de Madrid, 1902/194",
+   "type": "gazette",
+   "date": "1902-07-13",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1902/194/A00199-00199.pdf",
+   "method": "image"
+  },
+  "men03": {
+   "shelfmark": "Gaceta de Madrid, 1903/034",
+   "type": "gazette",
+   "date": "1903-02-03",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1903/034/A00461-00461.pdf",
+   "method": "image"
+  },
+  "res03": {
+   "shelfmark": "Gaceta de Madrid, 1903/053",
+   "type": "gazette",
+   "date": "1903-02-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1903/053/A00742-00742.pdf",
+   "method": "image"
+  },
+  "fis03": {
+   "shelfmark": "Gaceta de Madrid, 1903/202",
+   "type": "gazette",
+   "date": "1903-07-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1903/202/A01589-01590.pdf",
+   "method": "image"
+  },
+  "pue03": {
+   "shelfmark": "Gaceta de Madrid, 1903/266",
+   "type": "gazette",
+   "date": "1903-09-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1903/266/A02514-02515.pdf",
+   "method": "image"
+  },
+  "hos05": {
+   "shelfmark": "Gaceta de Madrid, 1905/051",
+   "type": "gazette",
+   "date": "1905-02-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1905/051/A00653-00654.pdf",
+   "method": "image"
+  },
+  "hig10": {
+   "shelfmark": "Gaceta de Madrid, 1910/273",
+   "type": "gazette",
+   "date": "1910-09-30",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1910/273/A00872-00873.pdf",
+   "method": "image"
+  },
+  "imp32": {
+   "shelfmark": "Gaceta de Madrid, 1932/100",
+   "type": "gazette",
+   "date": "1932-04-09",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1932/100/A00250-00250.pdf",
+   "method": "image"
+  },
+  "abo35": {
+   "shelfmark": "Gaceta de Madrid, 1935/181",
+   "type": "gazette",
+   "date": "1935-06-30",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1935/181/A02556-02558.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "lor": {
+   "name": "Amalia Loring",
+   "level": "connected",
+   "summary_es": "Miembro desde 1902 de la junta contra la compra y venta de mujeres. El decreto la llama Loring de Silvela.",
+   "sex": "female",
+   "spellings": [
+    "Amalia Loring de Silvela"
+   ]
+  },
+  "sag": {
+   "name": "Esperanza Sagasta",
+   "level": "connected",
+   "summary_es": "Miembro desde 1902 de la junta contra la compra y venta de mujeres. El decreto la llama Sagasta de Merino.",
+   "sex": "female",
+   "spellings": [
+    "Esperanza Sagasta de Merino"
+   ]
+  },
+  "sab": {
+   "name": "María Sabater",
+   "level": "connected",
+   "summary_es": "Miembro desde 1902 de la junta contra la compra y venta de mujeres. El decreto la llama Sabater de Montilla.",
+   "sex": "female",
+   "spellings": [
+    "María Sabater de Montilla"
+   ]
+  },
+  "sal": {
+   "name": "Rafael Salillas y Panzano",
+   "level": "connected",
+   "summary_es": "Miembro desde 1902 de la junta contra la compra y venta de mujeres.",
+   "sex": "male"
+  },
+  "bug": {
+   "name": "Gabino Bugallal",
+   "level": "connected",
+   "summary_es": "Fiscal del Tribunal Supremo. En 1903 mandó perseguir a quienes explotaban a las prostitutas.",
+   "sex": "male"
+  }
+ },
+ "collectives": {
+  "cz": {
+   "description_es": "Mujeres de las casas de la calle de San Juan de Dios de Cádiz, 1845",
+   "type": "people_named_together",
+   "place": "Cádiz",
+   "source": "cad45",
+   "page": "p. 2"
+  },
+  "tr": {
+   "description_es": "Mujeres jóvenes a las que compraban y vendían para la prostitución en España, 1902-1903",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "pat02",
+   "page": "p. 199"
+  },
+  "pr": {
+   "description_es": "Patronato Real para la represión de la trata de blancas",
+   "type": "board",
+   "place": "Madrid",
+   "source": "pat02",
+   "page": "p. 199"
+  },
+  "me": {
+   "description_es": "Menores de veintitrés años que vivían en casas de prostitución en España, 1903",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "men03",
+   "page": "p. 461"
+  },
+  "t54": {
+   "description_es": "Personas acusadas de comerciar con mujeres y entregadas a los jueces, 1902-1903",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "res03",
+   "page": "p. 742"
+  },
+  "ad": {
+   "description_es": "Mujeres mayores de edad que se prostituían en España, 1903-1935",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "fis03",
+   "page": "pp. 1589-1590"
+  },
+  "hs": {
+   "description_es": "Enfermos y enfermas del hospital de San Juan de Dios de Madrid, 1905",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "source": "hos05",
+   "page": "pp. 653-654"
+  },
+  "du": {
+   "description_es": "Dueñas de casas de prostitución en España, 1932",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "imp32",
+   "page": "p. 250"
+  }
+ },
+ "events": {
+  "z45": {
+   "title_es": "Un sargento saca a los soldados de las casas de prostitución de una calle de Cádiz",
+   "type": "MEASURE",
+   "date": "1845-07-13",
+   "place": "Cádiz",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Era domingo, el día en que iban los soldados. También los echó de las tabernas. El periódico lo aplaude porque así no hubo peleas, y llama a las mujeres «de mala vida». De ellas no dice nada más.",
+   "source": "cad45",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "impacts": [
+    {
+     "group_code": "OCC.SEX_SELLER",
+     "domain": "occupation",
+     "direction": "undetermined",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "c02": {
+   "title_es": "España crea un patronato contra la compra y venta de mujeres jóvenes para la prostitución",
+   "type": "RULE",
+   "date": "1902-07-11",
+   "place": "San Sebastián",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Lo llamaban «trata de blancas». Iba a celebrarse una conferencia en París sobre lo mismo. Al frente pusieron a duquesas, condesas y esposas de políticos. El decreto habla de obra «redentora y cristiana». No cuenta ningún caso concreto.",
+   "source": "pat02",
+   "page": "p. 199",
+   "speaker": "administration",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "impacts": [
+    {
+     "group_code": "OCC.SEX_SELLER",
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "m03": {
+   "title_es": "Los gobernadores deben sacar de las casas de prostitución a las menores de veintitrés años",
+   "type": "RULE",
+   "date": "1903-01-31",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Hasta entonces, en algunas provincias las aceptaban desde los quince. Las llevarían a casas de caridad y un juez decidiría sobre ellas. A las extranjeras las podían echar de España. La orden sospecha de los padres. Dice que no hay que fiarse de la edad que digan ellas.",
+   "source": "men03",
+   "page": "p. 461",
+   "speaker": "administration",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "impacts": [
+    {
+     "group_code": "OCC.SEX_SELLER",
+     "domain": "liberty",
+     "direction": "mixed",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "OCC.SEX_SELLER",
+     "domain": "family",
+     "direction": "worsens",
+     "mechanism": "separate",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "r03": {
+   "title_es": "El patronato dice que ha rescatado a 97 jóvenes y denunciado a 54 traficantes de mujeres",
+   "type": "TRAFFICKING",
+   "date": "1902-07-11..1903-02-10",
+   "place": "España",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "description_es": "De las 97, 58 estaban en poder de los traficantes y a 39 las sacaron sin ir al juez. Son cuentas del propio patronato. No da el nombre de ninguna ni dice qué fue de ellas después. A las menores había que protegerlas incluso contra su voluntad.",
+   "source": "res03",
+   "page": "p. 742",
+   "speaker": "administration",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "impacts": [
+    {
+     "group_code": "OCC.SEX_SELLER",
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "f03": {
+   "title_es": "El fiscal del Supremo dice que castiguen a quien explota a las mujeres, no a ellas",
+   "type": "RULE",
+   "date": "1903-07-18",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "La ley no castigaba a una mujer adulta por prostituirse. El fiscal, Gabino Bugallal, cuenta que a muchas las retenían con amenazas y con deudas, o con contratos por un tiempo. En esos casos había que liberarlas primero.",
+   "source": "fis03",
+   "page": "pp. 1589-1590",
+   "speaker": "administration",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "impacts": [
+    {
+     "group_code": "OCC.SEX_SELLER",
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "p03": {
+   "title_es": "Mandan vigilar las casas de prostitución para que no encierren a las mujeres con rejas y puertas",
+   "type": "MEASURE",
+   "date": "1903-09-22",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Había que visitarlas para comprobarlo. El ministro se queja de que los gobernadores no cumplían bien las órdenes anteriores.",
+   "source": "pue03",
+   "page": "pp. 2514-2515",
+   "speaker": "administration",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "impacts": [
+    {
+     "group_code": "OCC.SEX_SELLER",
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "h05": {
+   "title_es": "El patronato contra la trata de mujeres ayudará a dirigir el hospital de San Juan de Dios de Madrid",
+   "type": "MEASURE",
+   "date": "..1905-02-20",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Allí había enfermos de los dos sexos. El ministro quería que, además de curarlos, les enseñaran otras costumbres.",
+   "source": "hos05",
+   "page": "pp. 653-654",
+   "speaker": "administration",
+   "groups": [
+    "HEA.HOSPITALISED"
+   ],
+   "impacts": [
+    {
+     "group_code": "HEA.HOSPITALISED",
+     "domain": "life_body",
+     "direction": "undetermined",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "within",
+   "places_affected": [
+    {
+     "place": "Madrid"
+    }
+   ]
+  },
+  "g10": {
+   "title_es": "Las prostitutas deberán pasar un examen médico y no podrán vivir juntas",
+   "type": "RULE",
+   "date": "1910-09-28",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Necesitaban un certificado de los tres últimos días con su nombre, edad y vecindad. Si usaban su propia casa, no podían vivir con nadie menor de cuarenta años, salvo sus hijos de hasta cinco. La multa llegaba a 500 pesetas. La orden prohíbe apuntarlas en un registro, para no hacer de ellas una «clase aparte».",
+   "source": "hig10",
+   "page": "pp. 872-873",
+   "speaker": "administration",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "impacts": [
+    {
+     "group_code": "OCC.SEX_SELLER",
+     "domain": "life_body",
+     "direction": "mixed",
+     "mechanism": "register",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "OCC.SEX_SELLER",
+     "domain": "family",
+     "direction": "worsens",
+     "mechanism": "separate",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "OCC.SEX_SELLER",
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "OCC.SEX_SELLER",
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "register",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "i32": {
+   "title_es": "La República deja de cobrar un impuesto a las casas de prostitución",
+   "type": "RULE",
+   "date": "..1932-04-09",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Las dueñas pagaban una cuota al mes, y con ese dinero se mantenían los médicos de las enfermedades venéreas. El Gobierno dice que era una deshonra para el Estado.",
+   "source": "imp32",
+   "page": "p. 250",
+   "speaker": "administration",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "impacts": [
+    {
+     "group_code": "OCC.SEX_SELLER",
+     "domain": "property",
+     "direction": "eases",
+     "mechanism": "exempt",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "a35": {
+   "title_es": "La prostitución deja de ser en España una forma legal de ganarse la vida",
+   "type": "RULE",
+   "date": "1935-06-28",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Se acababan los reglamentos. A cambio, los médicos podían obligar a curarse a cualquier enfermo y hasta encerrarlo en un hospital. En los pueblos pequeños podían vigilar a quien pareciera sospechoso por su conducta, aunque estuviera sano.",
+   "source": "abo35",
+   "page": "pp. 2556-2558",
+   "speaker": "administration",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "impacts": [
+    {
+     "group_code": "OCC.SEX_SELLER",
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "OCC.SEX_SELLER",
+     "domain": "liberty",
+     "direction": "mixed",
+     "mechanism": "register",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "OCC.SEX_SELLER",
+     "domain": "life_body",
+     "direction": "mixed",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "cz",
+   "predicate": "group",
+   "source": "cad45",
+   "page": "p. 2",
+   "quote": "casas de las mugeres de mala vida",
+   "date": "1845-07-13",
+   "speaker": "administration",
+   "value": "OCC.SEX_SELLER",
+   "term": "mugeres de mala vida",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cz",
+   "predicate": "called",
+   "source": "cad45",
+   "page": "p. 2",
+   "quote": "casas de las mugeres de mala vida",
+   "date": "1845-07-13",
+   "speaker": "administration",
+   "term": "mugeres de mala vida",
+   "value": "Las llamaban mujeres de mala vida",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cz",
+   "predicate": "takes_part_in",
+   "source": "cad45",
+   "page": "p. 2",
+   "quote": "hacia salir de las tabernas y casas de las mugeres de mala vida",
+   "date": "1845-07-13",
+   "speaker": "administration",
+   "object": "z45",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cz",
+   "predicate": "was_in",
+   "source": "cad45",
+   "page": "p. 2",
+   "quote": "en la calle de San Juan de Dios, frecuentada siempre",
+   "date": "1845-07-13",
+   "speaker": "administration",
+   "value": "Cádiz",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tr",
+   "predicate": "takes_part_in",
+   "source": "pat02",
+   "page": "p. 199",
+   "quote": "la compra-venta de mujeres jóvenes destinadas á tratos inmorales",
+   "date": "1902-07-11",
+   "speaker": "administration",
+   "object": "c02",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pr",
+   "predicate": "takes_part_in",
+   "source": "pat02",
+   "page": "p. 199",
+   "quote": "la constitución en España de un Patronato encargado de secundar la acción del Estado",
+   "date": "1902-07-11",
+   "speaker": "administration",
+   "object": "c02",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lor",
+   "predicate": "takes_part_in",
+   "source": "pat02",
+   "page": "p. 199",
+   "quote": "Doña Amalia Loring de Silvela",
+   "date": "1902-07-11",
+   "speaker": "administration",
+   "object": "c02",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lor",
+   "predicate": "member_of",
+   "source": "pat02",
+   "page": "p. 199",
+   "quote": "Doña Amalia Loring de Silvela",
+   "date": "1902-07-11",
+   "speaker": "administration",
+   "object": "pr",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sag",
+   "predicate": "takes_part_in",
+   "source": "pat02",
+   "page": "p. 199",
+   "quote": "Doña Esperanza Sagasta de Merino",
+   "date": "1902-07-11",
+   "speaker": "administration",
+   "object": "c02",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sag",
+   "predicate": "member_of",
+   "source": "pat02",
+   "page": "p. 199",
+   "quote": "Doña Esperanza Sagasta de Merino",
+   "date": "1902-07-11",
+   "speaker": "administration",
+   "object": "pr",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sab",
+   "predicate": "takes_part_in",
+   "source": "pat02",
+   "page": "p. 199",
+   "quote": "Doña María Sabater de Montilla",
+   "date": "1902-07-11",
+   "speaker": "administration",
+   "object": "c02",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sab",
+   "predicate": "member_of",
+   "source": "pat02",
+   "page": "p. 199",
+   "quote": "Doña María Sabater de Montilla",
+   "date": "1902-07-11",
+   "speaker": "administration",
+   "object": "pr",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sal",
+   "predicate": "takes_part_in",
+   "source": "pat02",
+   "page": "p. 199",
+   "quote": "D. Rafael Salillas y Panzano",
+   "date": "1902-07-11",
+   "speaker": "administration",
+   "object": "c02",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sal",
+   "predicate": "member_of",
+   "source": "pat02",
+   "page": "p. 199",
+   "quote": "D. Rafael Salillas y Panzano",
+   "date": "1902-07-11",
+   "speaker": "administration",
+   "object": "pr",
+   "modality": "recorded"
+  },
+  {
+   "subject": "me",
+   "predicate": "group",
+   "source": "men03",
+   "page": "p. 461",
+   "quote": "la presencia de jóvenes desgraciadas en casas de mal vivir",
+   "date": "1903-01-31",
+   "speaker": "administration",
+   "value": "OCC.SEX_SELLER",
+   "term": "casas de mal vivir",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "me",
+   "predicate": "takes_part_in",
+   "source": "men03",
+   "page": "p. 461",
+   "quote": "la presencia de jóvenes desgraciadas en casas de mal vivir",
+   "date": "1903-01-31",
+   "speaker": "administration",
+   "object": "m03",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "me",
+   "predicate": "other",
+   "source": "men03",
+   "page": "p. 461",
+   "quote": "varían entre los quince y los veintiún años las edades",
+   "date": "1903-01-31",
+   "speaker": "administration",
+   "value": "En algunas provincias las aceptaban desde los quince años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "me",
+   "predicate": "called",
+   "source": "men03",
+   "page": "p. 461",
+   "quote": "jóvenes desgraciadas en casas de mal vivir",
+   "date": "1903-01-31",
+   "speaker": "administration",
+   "term": "jóvenes desgraciadas",
+   "value": "Las llamaban jóvenes desgraciadas",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tr",
+   "predicate": "takes_part_in",
+   "source": "res03",
+   "page": "p. 742",
+   "quote": "rescate de 58 jóvenes en poder de los mismos y de otras 39",
+   "date": "1903-02-10",
+   "speaker": "administration",
+   "object": "r03",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "forced_prostitution"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "tr",
+   "predicate": "size",
+   "source": "res03",
+   "page": "p. 742",
+   "quote": "rescate de 58 jóvenes en poder de los mismos y de otras 39",
+   "date": "1903-02-10",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "helped",
+     "amount": "97 person",
+     "origin": "calculated",
+     "formula": "58 + 39"
+    }
+   ],
+   "note": "58 y 39 sumadas por nosotros",
+   "modality": "recorded"
+  },
+  {
+   "subject": "t54",
+   "predicate": "takes_part_in",
+   "source": "res03",
+   "page": "p. 742",
+   "quote": "la entrega á los Tribunales de 54 traficantes",
+   "date": "1903-02-10",
+   "speaker": "administration",
+   "object": "r03",
+   "value": "accused",
+   "modality": "recorded"
+  },
+  {
+   "subject": "t54",
+   "predicate": "size",
+   "source": "res03",
+   "page": "p. 742",
+   "quote": "la entrega á los Tribunales de 54 traficantes",
+   "date": "1903-02-10",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "tried",
+     "amount": "54 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "pr",
+   "predicate": "takes_part_in",
+   "source": "res03",
+   "page": "p. 742",
+   "quote": "las funciones de vigilancia, reintegración y tutela",
+   "date": "1903-02-10",
+   "speaker": "administration",
+   "object": "r03",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ad",
+   "predicate": "takes_part_in",
+   "source": "fis03",
+   "page": "pp. 1589-1590",
+   "quote": "En lo tocante á las mayores de veintitrés años",
+   "date": "1903-07-18",
+   "speaker": "administration",
+   "object": "f03",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ad",
+   "predicate": "group",
+   "source": "fis03",
+   "page": "pp. 1589-1590",
+   "quote": "disposición especial que coarte su voluntad de prostituirse",
+   "date": "1903-07-18",
+   "speaker": "administration",
+   "value": "OCC.SEX_SELLER",
+   "term": "prostituirse",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ad",
+   "predicate": "other",
+   "source": "fis03",
+   "page": "pp. 1589-1590",
+   "quote": "amenazas y coacciones para que emprendan ó perseveren en una vida que llega en ocasiones á hacérseles odiosa, so pretexto de deudas ó compromisos por tiempo determinado",
+   "date": "1903-07-18",
+   "speaker": "administration",
+   "value": "A muchas las retenían con amenazas y deudas",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bug",
+   "predicate": "takes_part_in",
+   "source": "fis03",
+   "page": "pp. 1589-1590",
+   "quote": "Gabino Bugallal",
+   "date": "1903-07-18",
+   "speaker": "administration",
+   "object": "f03",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ad",
+   "predicate": "takes_part_in",
+   "source": "pue03",
+   "page": "pp. 2514-2515",
+   "quote": "se coarte la libertad de las mujeres que en ellas habiten",
+   "date": "1903-09-22",
+   "speaker": "administration",
+   "object": "p03",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hs",
+   "predicate": "takes_part_in",
+   "source": "hos05",
+   "page": "pp. 653-654",
+   "quote": "los enfermos de ambos sexos en el Hospital de San Juan de Dios",
+   "date": "1905-02-20",
+   "speaker": "administration",
+   "object": "h05",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hs",
+   "predicate": "group",
+   "source": "hos05",
+   "page": "pp. 653-654",
+   "quote": "los enfermos de ambos sexos en el Hospital de San Juan de Dios",
+   "date": "1905-02-20",
+   "speaker": "administration",
+   "value": "HEA.HOSPITALISED",
+   "term": "enfermos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pr",
+   "predicate": "takes_part_in",
+   "source": "hos05",
+   "page": "pp. 653-654",
+   "quote": "auxiliarán á la Excma. Diputación provincial de Madrid",
+   "date": "1905-02-20",
+   "speaker": "administration",
+   "object": "h05",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ad",
+   "predicate": "group",
+   "source": "hig10",
+   "page": "pp. 872-873",
+   "quote": "todas las mujeres dedicadas al tráfico de la prostitución",
+   "date": "1910-09-28",
+   "speaker": "administration",
+   "value": "OCC.SEX_SELLER",
+   "term": "mujeres dedicadas al tráfico de la prostitución",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ad",
+   "predicate": "takes_part_in",
+   "source": "hig10",
+   "page": "pp. 872-873",
+   "quote": "todas las mujeres dedicadas al tráfico de la prostitución",
+   "date": "1910-09-28",
+   "speaker": "administration",
+   "object": "g10",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ad",
+   "predicate": "other",
+   "source": "hig10",
+   "page": "pp. 872-873",
+   "quote": "no podrá tener en su compañía persona menor de cuarenta años, salvo sus hijos, hasta los cinco años de edad",
+   "date": "1910-09-28",
+   "speaker": "administration",
+   "value": "No podían tener en casa a sus hijos mayores de cinco años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ad",
+   "predicate": "other",
+   "source": "hig10",
+   "page": "pp. 872-873",
+   "quote": "los antiguos padrones clasificadores que imponían á la mujer inscrita, aquélla á modo de pena infamante perpetua",
+   "date": "1910-09-28",
+   "speaker": "administration",
+   "value": "Antes las apuntaban en padrones que las marcaban para siempre",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ad",
+   "predicate": "called",
+   "source": "hig10",
+   "page": "pp. 872-873",
+   "quote": "sin hacer de aquellas desgraciadas clase aparte",
+   "date": "1910-09-28",
+   "speaker": "administration",
+   "term": "desgraciadas",
+   "value": "Las llamaban desgraciadas",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ad",
+   "predicate": "takes_part_in",
+   "source": "imp32",
+   "page": "p. 250",
+   "quote": "derechos por reconocimiento domiciliarios",
+   "date": "1932-04-09",
+   "speaker": "administration",
+   "object": "i32",
+   "value": "mentioned",
+   "modality": "recorded"
+  },
+  {
+   "subject": "du",
+   "predicate": "takes_part_in",
+   "source": "imp32",
+   "page": "p. 250",
+   "quote": "una cuota mensual a las dueñas de las casas de prostitución",
+   "date": "1932-04-09",
+   "speaker": "administration",
+   "object": "i32",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "du",
+   "predicate": "other",
+   "source": "imp32",
+   "page": "p. 250",
+   "quote": "la exacción de una cuota mensual a las dueñas",
+   "date": "1932-04-09",
+   "speaker": "administration",
+   "value": "Pagaban una cuota al mes al Estado",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ad",
+   "predicate": "takes_part_in",
+   "source": "abo35",
+   "page": "pp. 2556-2558",
+   "quote": "Queda suprimida la reglamentación de la prostitución",
+   "date": "1935-06-28",
+   "speaker": "administration",
+   "object": "a35",
+   "value": "affected",
+   "modality": "recorded"
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Informe de la junta del Patronato Real contra la trata de blancas, con los 54 traficantes y las 97 jóvenes, principios de 1903",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "place": "Madrid",
+   "seen_in": "Gaceta de Madrid, 1903/053, p. 742"
+  },
+  {
+   "what": "Avisos de los gobernadores al Patronato sobre denuncias y detenciones, desde septiembre de 1902",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "place": "España",
+   "seen_in": "Gaceta de Madrid, 1903/266, pp. 2514-2515"
+  },
+  {
+   "what": "Padrones antiguos en que inscribían a las prostitutas, anteriores a 1904",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "place": "España",
+   "seen_in": "Gaceta de Madrid, 1910/273, pp. 872-873"
+  }
+ ],
+ "readings": [
+  {
+   "source": "cad45",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "pat02",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "men03",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "res03",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "fis03",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "pue03",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "hos05",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "hig10",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "imp32",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "abo35",
+   "images_read": "1-3",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
