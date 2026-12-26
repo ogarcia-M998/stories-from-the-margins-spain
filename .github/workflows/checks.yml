@@ -36,3 +36,5 @@ jobs:
             python3 tools/check_batch.py "contributions/$n" > out.txt || { echo "FAILS $n"; head -20 out.txt; bad=1; }
           done
           exit $bad
+      - name: Every record of literary works
+        run: python3 tools/check_works.py contributions/*/works.json

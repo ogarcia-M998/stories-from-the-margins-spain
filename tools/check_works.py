@@ -13,7 +13,7 @@ CODES={
  'truth':('fiction','presented_as_true','mixed'),
  'form':('novel','short_novel','tale','play','poem','song','sketch','essay','other'),
  'read':('whole','part','not_opened'),
- 'edition_kind':('first','later','collected','facsimile','modern'),
+ 'edition_kind':('first','later','collected','facsimile','modern','unknown'),
  'read_from':('image','ocr'),
  'character.kind':('fictional','real_person_in_fiction','unclear'),
  'sex':('male','female','unknown','group'),
