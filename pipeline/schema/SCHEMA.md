@@ -1,0 +1,215 @@
+# Why the database is built this way
+
+Marginalia records lives, communities and events at the margins of society in Spain and its empire. This page explains the choices behind the design.
+
+- Every table and field: [data dictionary](data-dictionary.md).
+- How the tables connect: [diagram](diagram.md).
+- Working examples: [queries](QUERIES.md).
+- How to enter data: [extraction guide](EXTRACTION_GUIDE.md), [decision rules](DECISION_RULES.md) and [allowed keys](batch-keys.md).
+- How to join, refute or withdraw: [decisions](decisions.md).
+
+## A claim, not a fact
+
+Two papers can disagree about the same person. A plain table of people would have to choose one and lose the other. So the centre of the database is `claims`. **One row says that one source says one thing** about a person, an event or a collective. It reads: *subject, predicate, object or value*. The claim keeps its source, its page and its date, and points to the words it rests on, where we have them.
+
+The rows in `persons`, `events` and `collectives` are summaries worked out from the claims. The date, place, reality and size of an event are claims too, each with its source, so two versions of an event stand side by side whichever was entered first. `date_disputed`, `place_disputed` and `type_disputed` warn that there is more than one.
+
+Nothing is deleted when it turns out to be wrong, and three things are kept apart:
+
+- **We were wrong**: `corrected` or `refuted`.
+- **It was true and something replaced it**, such as a sentence changed on appeal: `superseded`, with a link to what came after.
+- **It was really said and later denied by whoever decides**: `overruled`.
+
+`standing = 1` means that a claim still stands. When something is refuted, whatever rests on it is marked in `undermined`.
+
+## The sources stand apart
+
+The documents and their words are kept away from everything we say about them, so that anyone can check us or read the evidence differently. Every table belongs to one layer, and the [data dictionary](data-dictionary.md) says which:
+
+1. **Sources.** `sources` lists the documents and on what terms their words may be published (`reuse`). `v_sources` shows how close we have come to each: its image, an automatic text, a study, or only a catalogue entry. `readings` lists what was read and what was not.
+2. **Passages.** `passages` holds words copied from a document and nothing else. No summary, no score, no modern spelling of ours. `words_by` says whose words they are, because the entry in an archive catalogue is not the document. `passage_locations` says on which folios and images they stand and who read them. `passage_checks` records each second reading, whether it was blind, what differed and which reading is preferred.
+3. **Statements.** `claims` and the tables around it: what we say that the sources say.
+4. **Analysis.** Joined persons, summaries, links, inferred ties and hypotheses.
+
+A passage is never edited or deleted. Its identifier depends on its letters, and the build stops if one changes or disappears. A better reading is a new passage. A quotation is accepted only if the report where it was first written down shows it, letter by letter, as somebody else's words. The rest wait in `unverified_quotes`, which is not evidence. A passage that turned out to hold words of ours is withdrawn, and `withdrawn` keeps its text and the reason.
+
+`claims.evidence` says what each claim rests on: words transcribed, words of a cataloguer or scholar, a quotation still to confirm, no transcription yet, or our inference. **Most claims have no transcription yet.** `v_to_transcribe` lists the documents to read again.
+
+`term` and every field called `words` pass a stricter test: the words must be quoted as the words of **that** document, not of another one in the same report. What does not pass it is in `term_unconfirmed` and `our_words`. About 2,000 names and most charges from the gazette are there today: the report gives the word, but does not show it between marks beside its document.
+
+That a passage is linked to a claim does not mean that it proves it. `passage_links.relation` is `supports` only when a reader has judged so, or when the very words of the claim stand in the passage. The rest are `not_judged`.
+
+Two limits. Nearly all readings from images were made by an AI model, not by a palaeographer, and `reader` says so. And the test proves that we copied our reports faithfully, not that the first reading was right: for that, go back to the image.
+
+The folder `generated/evidence/` holds the first two layers alone.
+
+## Lives, not only cases
+
+Marginality decides who enters the database. After that, everything the documents say about the person is recorded: birth, kin, work, journeys, houses, goods, faith, friendships and ordinary days. `concerns` on an event is worked out by the program, the same way for everybody: `marginalisation` when a group name, a charge or a measure against a group stands behind it, `life` when nothing of the kind is recorded. Readers do not enter it, because two of them never agreed on it. An ordinary event needs no impact. Life stories follow the order of the life and do not open with the accusation.
+
+Cases that are already well known enter like any other. `novelty` says how new a finding seems; it never decides whether it is kept.
+
+## A route through a life
+
+`v_stops` gives every place in the record of a person, a collective or an event, in order. Each stop says:
+
+- **what the place was**: where they were born, lived, passed through, were held, were sent, were only sought;
+- **who says otherwise** (`stance`): a place that a speaker denies stays in the list, with `was_there = no`;
+- **whether that puts them there** (`was_there`): `stated` by a source, `implied` when nobody says it in so many words but they married or took part in something there, the text of the event shows them there, or we deduce it, `legal` for a domicile in law, `origin`, `after_death`, `unknown` or `no`;
+- **where the order comes from** (`order_from`): a date, the order in which the source tells it, or unknown;
+- its date and kind of date, the certainty of the place, the rival places, and the source.
+
+`v_route_steps` joins one stop to the next and says how: the source tells the journey, the speaker gives the order, or only we join them because one date is earlier. `draw = 0` means that no line may be drawn. **A line is never the road they took.** No line is drawn from or to a place whose meaning we only assumed, between two rival birthplaces, or to a trial held when the person was dead or absent.
+
+Both are saved as tables too, `stops` and `route_steps`, for questions about everybody at once.
+
+The same data answers who passed through a place, how the people of a group moved (`v_group_moves`, with the number of people behind each line) and who may have been in one place at one time (`v_same_place`, which never says that they met).
+
+Two warnings. The meaning of most places of events was settled by reading our own descriptions, not the documents again: `meaning_assumed = 1` marks them, and `was_there` is then `unknown`. And most people have one or two located stops, not a route.
+
+## Who speaks, and with what force
+
+Most of these papers were written by courts, officials and priests. We cannot treat their words as neutral. Each claim can say:
+
+- `speaker`: the person concerned, a neighbour, a judge, a physician, a modern scholar, ourselves.
+- `speaker_id`: which witness, which court. When the report does not say, the field says so.
+- `modality`: recorded, alleged, charged, ruled, ordered, deduced or asked. An order is not proof that it was carried out, and a question put to a witness is not a statement.
+- `said_in`, `heard_from`, `on_behalf_of`, `decided_by`: in what act it was said, who told the speaker, for whom a lawyer speaks, which office decided.
+- `stance`: whether the speaker affirms, denies, doubts or only reports.
+- `coercion`: whether the speaker was in prison, threatened or tortured.
+- `why`, on a place: why somebody moved, stayed or left, according to the speaker. It is new, and still empty.
+
+There is no single score of confidence. Whether the text is read correctly, whether it means that, and whether this is the same person are separate questions, with separate fields. They are estimates. None of them measures whether the thing happened. Do not multiply them.
+
+## A group is a name that somebody applies
+
+`groups` holds names such as agote, xueta, gitano or morisco, each with a definition and with what it does not include. A claim with predicate `group` means that a speaker applied that name to a person. Every view that counts groups says who named: the period, a scholar, a cataloguer or us. It does not mean that the person "was" that. If the person denied it, the denial is another claim. A surname, a trade or a parent never gives anyone a group.
+
+If somebody denied the name, the word denied is in `term` and what they put in its place is in `contrast`. Any other word that classes a person, such as "cristiano viejo", is a claim `called`, so that the unmarked side is recorded too. `level` says why we follow a person, and `study` through which area we reached them. Neither is an identity.
+
+The groups are not all alike. Some are names of communities. Others are a legal condition, a trade, a religion or an illness. The first part of the code shows which.
+
+## A charge is not an identity
+
+What somebody was tried for goes in `offences`. How the case ended goes in `outcomes`, and what was imposed goes in `penalties`, with its amount and whether it was ordered or carried out. What somebody is said to have suffered goes in `harms`. What a speaker says about a person's will is a code `consent.*`, and we never infer it from silence. What was examined as evidence is a claim `proof`.
+
+So a person tried for sodomy is a person with a charge. The database does not turn that charge into a kind of person. Some names are also charges (judaizer, sorcerer, vagrant, bandit…): the program refuses them on an event or a collective, and takes them on a person only as somebody's word. A sentence is never a name either: the program refuses it, except for a condition that a ruling itself makes, such as freed. A charge that somebody denies is a claim with `stance: denies`. It shows as `denied_offence`, and no count takes it for a charge. What a case is about goes in `events.offences`, in our coding, and names nobody. For the same reason there is no group for delinquents, for queer people or for the mentally ill.
+
+## Joining people can be undone
+
+The same man may appear in three papers, or two men may share a name. Each appearance is a `record`. A `person` gathers the records that we judge to be the same human being. Each joining is a decision, with a probability and a reason. It can be cancelled, and nothing of it remains. `redirects` in the public copy, and `records` here, lead from every old identifier to the present one.
+
+Records are joined only at 95 out of 100 or more, and never on a name alone. Lower cases stay apart, linked by `possibly_same`.
+
+Between the two there is the **joined life** (`lives`, with an identifier V-…). It groups persons of whom it is at least 80 sure that all are one human being, with some reason beyond the name and the title. Nothing of theirs is moved: each person keeps its identifier, sources and words. `life_persons` gives the probability and the arguments of each one, `life_stops` and `life_route_steps` give one route in order of time, with the person of each stop, and `rests_on_join` marks the stretches that no source tells. `life_clashes` keeps what does not fit. To count human beings and not records, count `COALESCE(life_id, id)` in `persons`. A person is in one life at most, and cancelling the decision undoes it.
+
+Ties between people carry a `basis`. *Written* means that a source states the tie. *Inferred* means that we propose it, with a probability and arguments for and against. A written tie without an estimate shows "no estimate", not a number. A parent can be by birth, adoptive, foster or step. `tools/path_doubt.py` gives the doubt along a line of kinship, as a range.
+
+## The reasons that documents give
+
+A document may call somebody a slave or a vaquero, and it may also argue: this woman was born free, those men pay their taxes. Four tables keep those reasons apart from what happened and from what people were called. `argument_texts` holds each occasion on which somebody speaks. `arguments` holds each reason, with its exact words. `argument_links` says which one answers, settles or repeats which other. `argument_readings` holds what a reader thinks an argument does, with what speaks against it and whether a person has accepted it.
+
+An argument is always somebody's. It is never a fact, it gives nobody a group, and no count of people or events looks at it. Their number measures nothing: a long lawsuit has many and a short letter has few. The build refuses an argument whose words are not, letter by letter, in a passage of its document. In the files that contributions bring, the fields are called `source`, `text`, `from`, `to`, `on` and `speaker`: here they are `source_id`, `text_id`, `from_id`, `to_id`, `argument_ids` and `speaker_label`. [ARGUMENTS.md](../../docs/ARGUMENTS.md) gives the rules.
+
+## Identifiers
+
+Persons, events, collectives, claims, sources and passages each have an identifier that is given once, written into the batch and never changed: not when a page is added, a shelfmark corrected or two people joined. A ledger keeps every identifier ever given. The build stops if one disappears without a decision that names it.
+
+## Economic life for its own sake
+
+Papers about trials show people in trouble. A database built only from them would find authority everywhere. So wages, rents, debts, dowries, taxes, prices and property are recorded **whenever a source gives them**. No conflict and no label is needed. `money` holds sums, and `claim_codes` holds household, housing, tax status, literacy and hunger. Each is a statement at a date, by a speaker.
+
+### Money
+
+The amount is kept as the source counts it. The builder also works out a figure in the smallest unit, when it can. **Never add sums across systems.** A libra of Mallorca is not a libra of Barcelona.
+
+| System | Conversion in use | Checked? |
+|---|---|---|
+| Castile (`CAS`) | 1 real = 34 maravedís; 1 ducado = 375 maravedís | yes |
+| Castile, silver and vellón (`CAS.PLATA`, `CAS.VELLON`) | 1 real = 34 maravedís; ducado not converted | the ratio of the real, yes |
+| Mallorca, Barcelona, Valencia, Aragon, Sardinia (`MALL`, `BCN`, `VAL`, `JAQ`, `SAR`) | 1 libra = 20 sueldos = 240 dineros | **no** |
+| Indies (`PESO`) | 1 peso = 8 tomines | **no** |
+| Naples, Sicily, Navarre, Portugal (`NAP`, `SIC`, `NAV`, `POR`) | none: the amount stays as written | not applicable |
+
+Castilian sums in reales or ducados before 1497 are not converted. Sums in reales from 1620 on are marked uncertain.
+
+## Gender
+
+**Women are not a marginal group, and there is no group code for them.** They are in every group, as workers, owners, litigants, accusers and accused. The question is how being a woman or a man changed what happened to people, above all inside groups that were already pushed aside. The database keeps that question open.
+
+- `sex` on a person is a working index. If a source discusses or disputes it, that is a claim.
+- The view `v_by_sex_and_group` compares women and men **inside** each group: charges, outcomes, harms, money and situations.
+- `grounds` includes `sex`. It is used only when a source, or a speaker in it, gives being a woman or a man as the reason. The view `v_sex_as_reason` gathers these cases and says who speaks.
+- `applies_to_sex` marks a rule or harm that a speaker of the period says falls on women, or on men, as such. Our own inference is refused there: it is a `gender_reading`.
+- A harm done to a woman is not marginalisation by itself. `concerns = marginalisation` needs a name, a charge or a measure against a group behind the event.
+- `money.of_sex` tells what the women, or the men, of a mixed crew were paid.
+- `gender_reading` holds an argument that gender shaped a charge or a diagnosis. It is an argument, not a finding.
+
+Fewer women in the papers does **not** mean that fewer women were affected. Courts and clerks often wrote down the husband, the father or the owner. Read every count next to its number of sources.
+
+Three questions stay open, and [the queries](QUERIES.md) give each one its denominators and its speakers: whether some charges were gendered; whether women were more exposed inside a community already set apart; and how being a woman or a man changed who was given a name. None is answered by a field.
+
+## What an event did to people
+
+`event_impacts` says on what side of life an event fell (`domain`), whether it made things worse or better, and by what means (`mechanism`). The means are kept apart because the framework asks for it: to **expel** somebody (`relocate`), to **fix** them in a place (`settle`), to **shut them in** (`confine`), to **count** them (`register`) and to **keep them apart** among the rest (`separate`) are different ways of governing people. A sentence (`punish`) is not the suspicion before it (`accuse`), nor violence without a sentence (`attack`). An insult is not a badge. Plague and drought are `disaster`: nobody decided them. All the effects loaded by December 2026, 1,747 in both builds, were reread one by one with these definitions, by an AI model, against our own descriptions and not against the documents. (An earlier version of this page said so when a third had not been read. That was wrong. They have been read since.)
+
+`event_groups` is an index for finding events. `named_by` says whose word the name is: show it beside every count of events by group. `only_in_another_paper` means that the period does use the name of one of them, but not in the papers of this event. `basis` says how the name got there. With `named_in_its_papers` the program took it from a paper of the event, which gives that name to somebody the event is about. Names that we deduced, that a scholar gives, that were denied or doubted, or that only another paper gives do not enter that way. A state that begins and ends, such as being a prisoner or enslaved, enters only if its dates meet those of the event. An event with no group is one where no paper of ours names one, and not one where nobody was set apart.
+
+## The size of an event
+
+`measures` holds figures, each with a unit, a range, who gives it and whether it was stated, calculated or estimated. Rival figures stand side by side, and `v_event_size_range` shows from the lowest to the highest. A participating group whose size is recorded shows it in `v_event_size_range` under its own label, and it is never added up as the size of the event. **The number of people named here beside an event is never its size.**
+
+## Names and the public copy
+
+Every person appears with the names that the papers give, in every table and in the public copy: accused, victims, witnesses and children alike. This is a rule of the project (Óscar, 24 December 2026). Nothing is covered, and no program looks for names to hide.
+
+What is published is made by `tools/export_public.py`, from a list of tables and columns. It leaves out how we work (batches, reports, corrections, leads, discarded readings) and the text of modern editions and studies, which belongs to somebody else: there only the reference leaves. Every row and every identifier is the same as here.
+
+## Languages
+
+Tables, fields and codes are in English. Summaries, stories and event titles are written in Spanish, in fields ending in `_es`. Titles, summaries and life stories have a field ending in `_en`. Every other Spanish text (trades, dress, property, testimony, our words) finds its English in the table `translations`, by the Spanish text itself. All are empty today, and `v_untranslated` counts what is missing. Quotations stay in the language of the source. Labels for codes are in both languages. Their longer definitions are only in English, except those of the groups, which are in both.
+
+## What the database does not hold
+
+Some questions of the framework have no field. An empty answer to them means that nobody recorded it, and not that it did not happen.
+
+| Question | What there is instead |
+|---|---|
+| Could the office find the person again? | Only `register` as a means, and what a document says in words |
+| On whom did they depend? | Ties such as `master_of`, `employer_of`, `guardian_of`, `lives_with`. Not dependence as such |
+| What were the rules for entering or leaving a group? | The rules are events of type `RULE`; what they demand is in the description |
+| Was it known, or did somebody reveal it? | `accuses`, `heard_from` and the words of the speaker |
+| Which of the reasons did the authority answer? | `response` and `responds_to`: the answer, not the reason it picked |
+| What did the form ask of everybody? | Nothing. A formula and an answer look alike, unless the reader wrote it in `note` |
+| Compared with whom? | `event_impacts.compared_with`, new and empty so far. A name used as a comparison is `stance: compares` on the claim `group` (one row today) |
+| How did we find the document? | `sources.found_by`, filled only for the gazette notices |
+| Under which crown was a place at that date? | Nothing. `places` gives today's province and country. Perpignan before and after 1659 is the same place |
+| Why did they move, stay or leave? | `why` on a place, with its speaker. New and empty |
+| Was the ordinary law applied or set aside? | The claim `law_applied`, with its speaker. New and empty |
+| Who gained? | `agent` says who did it. `collected_by`, who took the money. Nothing else |
+
+Some fields exist and are empty in this build, because the papers were read before they existed: `said_in`, `decided_by`, `on_behalf_of`, the modality `asked`, and the claims `proof`, `started_by` and `at_stake`. So **no name is yet tied to the act that produced it**, and who decided is known only through the list of judges.
+
+## For whoever builds a website on this
+
+- Use the public copy, not `generated/`. `marginalia-public.sqlite` has the views, the example queries that run on it and `DICTIONARY.md`. Its identifiers are the same as here.
+- **A profile**: `persons`, `claims` and `stops`, all by the identifier of the person. **Its route on the map, followed through time**: `stops` in the order of `position`, with dates and coordinates, and `route_steps` for the lines, only where `draw = 1`.
+- **An event**: `events`, `event_impacts` and `measures`. **The timeline**: `events.date_from` and `date_to`, never a single invented day. Beside it, `searches`: how much was read.
+- **Spanish and English**: titles, summaries and life stories have `_es` and `_en`. For any other Spanish text of ours, look it up in `translations`. Labels of all codes and definitions of the groups are in both. Quotations stay in their language. Where there is no English yet, show the Spanish, marked as Spanish.
+- **Trades**: `claim_trades` sorts about 1,500 wordings into 38 kinds, by rules of ours. Show the wording of the source beside the kind.
+- **Names**: `names` says of each spelling which paper writes it, and `source_basis` how we know. Where it says `not_recorded`, say so.
+- Show who speaks beside every name. A surname never shows that somebody belonged to a group.
+
+## Known limits
+
+- **It counts papers read, not people who lived.** Archives of repression keep conflicts, not ordinary days. Some groups look large because one long series was read.
+- An empty field means "not recorded". It never means "no" or zero.
+- Quotations and claims were checked against our reading reports. That does not check the reading against the manuscript.
+- Many people are known only through a catalogue, a study or automatic reading. See `verification`.
+- When a reader left out something the program could fill in, it did, and `assumed` lists the fields. Filter by it before you trust a default.
+- Most offences entered so far were taken by a program from summaries of wanted notices. `derived = 1` marks them as unchecked.
+- No coordinate has been checked against a gazetteer. Each place has a radius of uncertainty.
+- `date` is in our reckoning: the year begins on 1 January. If the document counts otherwise, its own words are in `date_as_written`. Days before October 1582 are Julian, as written. **Nobody noted the style of the year in the data entered so far**: 1,247 exact days between 1 January and 24 March before 1700 may be a year out (STATUS says how to list them).
+- `hypotheses` holds our own explanations, each with its rivals and, in `hypothesis_evidence`, what speaks for and against. A third of those pieces point to an event or a person; the rest are remarks about studies, or about our own search.
+- Two in five of the people entered as convicted have no row in `penalties`: their sentence is told only in the description of the event. Counts of punishments are a floor.
+- `searches` says what was looked through, and how many units were read where we know it. Where it is empty, a wave of cases may be only a wave of reading.

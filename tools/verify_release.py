@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""python3 tools/verify_release.py            checks that this copy is whole and agrees with itself
+python3 tools/verify_release.py --full     also makes the SQLite file and the dictionary again from tables/, with the program of pipeline/, and compares
+Needs only Python 3.9 or later. It writes nothing in the repository and uses no network. What it cannot check is whether a reading of a document is right: for that see docs/PROVENANCE.md."""
+import sys,os,json,gzip,hashlib,sqlite3,tempfile,shutil,csv
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
+sha=lambda b:hashlib.sha256(b).hexdigest()
+def read(p):
+    with open(R+p,'rb') as f: return f.read()
+bad=[]
+def say(name,wrong,done): print(('FAILS ' if wrong else 'ok    ')+name+': '+(str(wrong)[:400] if wrong else done)); bad.extend([name] if wrong else [])
+def main(full):
+    m=json.loads(read('data/manifest.json')); V=m['release']; print('release',V,'| schema',m['schema'])
+    say('every file is the one of the manifest',[p for p,x in m['files'].items() if not os.path.exists(R+p) or sha(read(p))!=x['sha256']],f'{len(m["files"])} files')
+    extra=sorted(os.path.relpath(os.path.join(d,f),R) for d,_,F in os.walk(R+'data') for f in F); say('nothing in data/ is left out of the manifest',[p for p in extra if p not in m['files'] and p!='data/manifest.json' and not p.endswith('.sqlite') and '.cache' not in p],'none')
+    say('the checksum of data/SHA256SUMS',[] if read('data/SHA256SUMS').decode().split()[0]==m['files']['data/marginalia-public.sqlite.gz']['sha256'] else 'it is not that of the manifest','the same')
+    tmp=tempfile.mkdtemp(prefix='verify-')
+    try:
+        raw=gzip.decompress(read('data/marginalia-public.sqlite.gz')); say('the SQLite file inside the .gz',[] if sha(raw)==m['sqlite_sha256'] else 'another checksum','as in the manifest')
+        with open(tmp+'/a.sqlite','wb') as f: f.write(raw)
+        c=sqlite3.connect(tmp+'/a.sqlite'); say('SQLite finds the file whole',[r[0] for r in c.execute('PRAGMA integrity_check') if r[0]!='ok'],'ok')
+        n={t:c.execute(f'SELECT COUNT(*) FROM "{t}"').fetchone()[0] for t, in c.execute("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'")}
+        say('rows of each table',{t:(n.get(t),x) for t,x in m['rows'].items() if n.get(t)!=x},f'{len(n)} tables, {sum(n.values()):,} rows')
+        wrong=[]; F={}
+        for t in n:
+            p=f'data/tables/{t}.jsonl'
+            if not os.path.exists(R+p):
+                if t!='entities': wrong.append(t+' has no file')
+                continue
+            F[f'tables/{t}.jsonl']=text=read(p).decode(); col=[r[1] for r in c.execute(f'PRAGMA table_info("{t}")')]; f=lambda v:json.dumps(v,ensure_ascii=False) if isinstance(v,(list,dict)) else v
+            A=sorted(repr([f(x.get(k)) for k in col]) for x in map(json.loads,text.splitlines())); B=sorted(repr(list(r)) for r in c.execute(f'SELECT * FROM "{t}"'))
+            if A!=B: wrong.append(f'{t}: {len(set(A)^set(B))} rows differ')
+        say('tables/*.jsonl say the same as the SQLite file',wrong,f'{len(F)} tables')
+        lost={k:x for k,s in dict(claims_without_source="SELECT COUNT(*) FROM claims WHERE source_id IS NOT NULL AND source_id NOT IN (SELECT id FROM sources)",claims_about_nobody="SELECT COUNT(*) FROM claims WHERE subject NOT IN (SELECT id FROM entities)",objects_that_do_not_exist="SELECT COUNT(*) FROM claims WHERE object IS NOT NULL AND object NOT IN (SELECT id FROM entities)",passages_without_source="SELECT COUNT(*) FROM passages WHERE source_id NOT IN (SELECT id FROM sources)",links_without_passage="SELECT COUNT(*) FROM passage_links WHERE passage_id NOT IN (SELECT id FROM passages)",places_that_do_not_exist="SELECT COUNT(*) FROM claims WHERE place_id IS NOT NULL AND place_id NOT IN (SELECT id FROM places)",identifiers_twice="SELECT COUNT(*) FROM (SELECT id FROM claims GROUP BY id HAVING COUNT(*)>1)").items() for x in c.execute(s).fetchone() if x}
+        say('every reference leads somewhere',lost,'claims, passages, places')
+        e=list(csv.DictReader(read('data/graph/edges.csv').decode().splitlines())); say('the graph has one edge for each claim with an object',[] if len(e)==c.execute('SELECT COUNT(*) FROM claims WHERE object IS NOT NULL').fetchone()[0] else len(e),f'{len(e):,} edges')
+        say('README, data/README and the database name one release',[p for p in('README.md','data/README.md') if f'release {V}' not in read(p).decode()]+([] if c.execute("SELECT value FROM meta WHERE key='release'").fetchone()[0]==V else ['meta']),V)
+        if full:
+            sys.path.insert(0,R+'pipeline/tools'); sys.dont_write_bytecode=True; import export_public
+            text,*_=export_public.database(tmp+'/b.sqlite',F); say('the dictionary, made again',[] if text.encode()==read('data/DICTIONARY.md') else 'it differs','the same, byte for byte')
+            same=sha(open(tmp+'/b.sqlite','rb').read())==m['sqlite_sha256']; a,b=[list(sqlite3.connect(tmp+x).iterdump()) for x in('/a.sqlite','/b.sqlite')]
+            say('the SQLite file, made again from tables/',[] if a==b else 'the content differs','the same, byte for byte' if same else f'the same content; the bytes differ because this SQLite is {sqlite3.sqlite_version} and the release used {m["made_with"]["sqlite"]}')
+        c.close()
+    finally: shutil.rmtree(tmp,ignore_errors=True)
+    print('FAILS: '+', '.join(bad) if bad else 'all pass'); return bool(bad)
+if __name__=='__main__':
+    if set(sys.argv[1:])-{'--full'}: sys.exit(__doc__)
+    sys.exit(main('--full' in sys.argv))

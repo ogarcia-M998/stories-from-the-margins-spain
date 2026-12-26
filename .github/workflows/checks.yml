@@ -1,0 +1,32 @@
+name: checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: The copy is whole, and the database can be made again from its tables
+        run: python3 tools/verify_release.py --full
+      - name: The provenance report is the one the data gives
+        run: python3 tools/provenance.py | diff - docs/PROVENANCE.md
+      - name: The program that builds the database
+        run: python3 pipeline/tests/run.py
+      - name: From a contribution to a public copy, twice
+        run: python3 pipeline/tools/demo.py
+      - name: Every contribution
+        run: |
+          bad=0
+          for d in contributions/*/; do
+            n=$(basename "$d"); ls "$d$n.json" >/dev/null 2>&1 || continue
+            python3 tools/check_batch.py "contributions/$n" > out.txt || { echo "FAILS $n"; head -20 out.txt; bad=1; }
+          done
+          exit $bad

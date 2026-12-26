@@ -1,0 +1,317 @@
+#!/usr/bin/env python3
+"""python3 tests/run.py [part of a name, or 1/4 for the first of four parts, to run them side by side]   Tests the program on a small database of invented people, in a temporary folder. It never touches data/."""
+import re,sys,os,json,copy,shutil,subprocess,sqlite3,tempfile,traceback
+H=os.path.dirname(os.path.abspath(__file__)); R=os.path.dirname(H)
+M=tempfile.mkdtemp(prefix='marginalia-test-'); B=M+'/db'
+os.makedirs(M+'/t'); os.makedirs(B)
+[shutil.copytree(f'{R}/{x}',f'{B}/{x}',ignore=shutil.ignore_patterns('__pycache__')) for x in('tools','schema')]
+WORDS='Inés Prova dijo que venía huyendo de su amo y que no tenía casa'
+W2='la dicha moça se llama Lucía Escondida y es natural de Inca'
+open(M+'/t/r.md','w').write(f'# Report\n\nAHN, leg. 1, f. 1: «{WORDS}». Trade: «texedora».\n\nf. 9: «{W2}».\n\n«trató con ella por fuerza»\n')
+os.environ['PROJECT_ROOT']=M; sys.path[:0]=[B+'/tools',H]
+from lib import hid; import validate as VA; from bad_batches import BAD,BASE,make; import bad_sense
+def put(p,x): os.makedirs(os.path.dirname(f'{B}/{p}'),exist_ok=True); json.dump(x,open(f'{B}/{p}','w'),ensure_ascii=False)
+def build(*a,ok=True):
+    if not a and os.path.isdir(B+'/incoming') and os.listdir(B+'/incoming'): a=('--incorporate',)
+    r=subprocess.run([sys.executable,B+'/tools/build.py',*a],capture_output=True,text=True)
+    if ok and r.returncode: raise AssertionError('the build stopped: '+(r.stdout[-300:]+r.stderr)[-900:])
+    return r
+def q(s,*a): c=sqlite3.connect(f'{B}/generated/marginalia.sqlite'); L=c.execute(s,a).fetchall(); c.close(); return L
+def dump(skip=('meta','decisions','sqlite_stat1')):
+    c=sqlite3.connect(f'{B}/generated/marginalia.sqlite'); return {t:sorted(map(repr,c.execute(f'select * from "{t}"'))) for t, in c.execute("select name from sqlite_master where type='table'") if t not in skip}
+def S(*x): return dict(zip(('shelfmark','type','date','method'),x+('image',)*(4-len(x))))
+P=lambda name,sex='female',**k:dict(name=name,sex=sex,level='main',summary_es='x',**k)
+def c(s,p,v=None,o=None,src='s1',**k): d=dict(dict(subject=s,predicate=p,source=src,page='f. 1',modality='recorded'),**k); d.update({n:x for n,x in(('value',v),('object',o)) if x is not None}); return d
+def batch(n,**k): d=dict(schema=3,batch=n,study='several',created_on='2026-12-24',created_by='test',reports=['t/r.md']); d.update(k); put(f'incoming/{n}.json',d); return d
+def again(f):   # a second version of batch one
+    d=json.load(open(B+'/data/batches/one.json')); x=f(d); put('incoming/one.json',d); return x
+def I(n,k,t='P'): return hid(t,n,k)
+def dec(*L): put('data/decisions/tests.json',[dict(dict(decided_on='2026-12-24',author='test',reason='test'),**x) for x in L])
+def reset():
+    shutil.rmtree(B+'/data',ignore_errors=True); shutil.rmtree(B+'/generated',ignore_errors=True); shutil.rmtree(B+'/incoming',ignore_errors=True); os.makedirs(B+'/data/batches'); os.makedirs(B+'/generated'); shutil.copy(R+'/data/places.json',B+'/data/places.json')
+    batch('one',sources=dict(s1=S('PRUEBA, Inquisición, leg. 1','case_file','1604'),s2=S('PRUEBA, Hospital, leg. 2','register','1604')),
+     persons=dict(ines=P('Inés Prova'),mother=P('Isabel Prova'),boy=P('Tomás Prova','male'),judge=P('Pedro Juez','male')),
+     events=dict(trial=dict(title_es='Proceso de Inés',date='1604',description_es='d',type='PROSECUTION',reality='established',level='main',source='s1',place='Toledo',place_role='decided')),
+     claims=[c('ines','native_of','Granada',key='born'),c('ines','resides_in','Granada',date='1590'),c('ines','was_in','Jaén',journey='flight',sequence=1,presence='passed_through'),c('ines','was_in','Toledo',journey='flight',sequence=2,presence='arrived'),
+      c('ines','takes_part_in','accused','trial',modality='charged',speaker='judge',offences=[dict(code='theft')]),c('mother','mother_of',o='ines'),c('ines','mother_of',o='boy'),c('ines','occupation','tejedora',term='texedora',key='trade'),
+      c('ines','testimony','Huía',quote=WORDS,speaker='self'),c('ines','resides_in','Sevilla',date='1650',src='s2',key='late'),c('judge','was_in','Toledo',date='1604'),c('boy','was_in','Toledo',date='1604',src='s2')])
+    batch('two',sources=dict(s1=S('PRUEBA, Parroquia, lib. 3','parish_entry','1601')),persons=dict(ana=P('Ana Prova'),m2=P('Isabel Prova'),child=P('Tomás Prova','male')),
+     claims=[c('ana','occupation','partera',date='1601'),c('m2','mother_of',o='ana'),c('ana','mother_of',o='child')])
+T=[]
+def test(f): T.append(f); return f
+@test
+def mistakes_are_seen():
+    E0,A0=VA.validate(make(lambda d:0)); assert not E0,E0; out=[]
+    for n,f in BAD:
+        E,A=VA.validate(make(f)); A=[x for x in A if x not in A0]
+        if not E and not A: out.append(n)
+    assert not out,('nobody notices: ',out)
+@test
+def words_of_another_document_are_not_accepted():
+    open(M+'/t/two.md','w').write('# Two papers\n\n## AHN, leg. 44, exp. 5\n\nLlaman a Ana «buhonera».\n\n## AHN, leg. 61, exp. 8\n\nPedro, tendero.\n')
+    def go(src): return VA.validate(dict(schema=3,batch='words-01',study='several',created_on='2026-12-24',created_by='t',reports=['t/two.md'],sources=dict(a=S('AHN, leg. 44, exp. 5','case_file','1700'),b=S('AHN, leg. 61, exp. 8','case_file','1700')),persons=dict(x=P('Ana Prova')),claims=[c('x','occupation','vendedora',term='buhonera',src=src)]))[0]
+    assert not go('a'),go('a'); assert any('another document' in e for e in go('b')),go('b')
+@test
+def the_example_of_the_guide_is_valid():
+    t=open(B+'/schema/EXTRACTION_GUIDE.md').read(); d=json.loads(t.split('```json')[1].split('```')[0]); d['reports']=['t/r.md']; E,A=VA.validate(d); assert not E and not A,(E,A)
+@test
+def a_key_twice_in_a_file_is_refused():
+    from lib import read_json
+    open(M+'/dup.json','w').write('{"a":1,"a":2}')
+    try: read_json(M+'/dup.json')
+    except ValueError: return
+    raise AssertionError('accepted')
+@test
+def the_public_recipes_and_the_public_example_are_valid():
+    K=R+'/public-kit' if os.path.isdir(R+'/public-kit') else os.path.dirname(R); D={}   # in the public repository the kit is the repository itself
+    for b in re.findall(r'```json\n(.*?)```',open(K+'/prompts/recipes.md').read(),re.S):
+        for k,v in json.loads(b).items():
+            if isinstance(v,dict): D.setdefault(k,{}).update(v)
+            elif isinstance(v,list) and k!='reports': D.setdefault(k,[]).extend(v)
+            else: D[k]=v
+    for x in('example-area','example-recipes-01'): os.makedirs(M+'/'+x,exist_ok=True); shutil.copy(K+'/contributions/example-area/report.md',M+'/'+x+'/report.md')
+    for d in(D,json.load(open(K+'/contributions/example-area/example-area.json'))): E,A=VA.validate(d); assert not E and not A,(E,A)
+@test
+def a_doubtful_place_keeps_its_coordinates():
+    reset(); build(); again(lambda d:d['claims'].append(c('judge','was_in','Toledo',place_confidence=50))); build(); assert q("select place_id,place_confidence from claims where value='Toledo' and place_confidence=50")==[('L-toledo-toledo',50.0)]
+@test
+def two_builds_are_identical():
+    reset(); build(); build(); a=dump(()); build(); b=dump(()); assert a==b,[(t,[x for x in a[t] if x not in b[t]][:2],[x for x in b[t] if x not in a[t]][:2]) for t in a if a[t]!=b[t]]
+@test
+def a_bad_batch_changes_nothing():
+    reset(); build(); a=dump(()); d=make(BAD[0][1]); d['batch']='bad'; put('incoming/bad.json',d); r=build('--incorporate',ok=False); assert r.returncode; assert a['claims']==dump(())['claims'] and os.path.exists(B+'/incoming/bad.json') and not os.path.exists(B+'/data/batches/bad.json')
+@test
+def an_interrupted_build_leaves_the_last_one():
+    reset(); build(); a=dump(()); put('data/decisions/x.json',[dict(type='refute')]); assert build(ok=False).returncode and a==dump(())
+@test
+def identifiers_do_not_move():
+    reset(); build(); a={r[0] for r in q('select id from claims')}; again(lambda d:(d['claims'].insert(0,c('judge','occupation','juez')),d['claims'][-1].update(note='x'))); build(); assert a<={r[0] for r in q('select id from claims')}
+@test
+def nothing_disappears_in_silence():
+    reset(); build(); i=again(lambda d:d['claims'].pop())['id']; r=build(ok=False); assert 'loses' in r.stdout+r.stderr,r.stdout+r.stderr; assert q('select 1 from claims where id=?',i)
+    dec(dict(id='w',type='withdraw',targets=[i])); build(); assert q('select 1 from withdrawn where id=?',i)
+@test
+def what_makes_no_sense_is_noticed():
+    E0,A0=VA.validate(bad_sense.make(lambda d:0)); assert not E0,E0; out=[]
+    for n,f in bad_sense.BAD:
+        E,A=VA.validate(bad_sense.make(f))
+        if not E and not [x for x in A if x not in A0]: out.append(n)
+    assert not out,('nobody notices: ',out)
+@test
+def a_denied_charge_is_not_a_charge():
+    reset(); build(); again(lambda d:d['claims'].append(c('mother','charged_with',offences=[dict(code='sorcery')],speaker='witness',stance='denies',modality='alleged'))); build(); assert not q("select 1 from cases where who_id=? and measure='offence'",I('one','mother'))
+@test
+def the_dead_and_the_absent_are_not_there():
+    reset(); build(); again(lambda d:(d['events'].update(burnt=dict({k:v for k,v in d['events']['trial'].items() if k!='id'},title_es='Auto de fe',date='1660',place='Murcia',place_role='happened')),d['claims'].extend([c('ines','death',date='1655'),c('ines','takes_part_in','accused','burnt'),c('boy','takes_part_in','convicted','burnt',presence='not_there')]))); build()
+    L=q("select who_id,was_there from stops where place_text='Murcia' and who_kind='person'"); assert L and not [x for x in L if x[1] in('stated','implied')],L
+@test
+def the_place_of_a_punishment_follows_its_sentence():
+    reset(); build(); again(lambda d:d['claims'].append(c('ines','sentence','destierro',modality='ruled',speaker='judge',penalties=[dict(kind='banishment',state='ordered',our_words='destierro de Sevilla',places=['Sevilla'],place_sense='barred_from')]))); build(); i,m=I('one','ines'),I('one','mother'); h=q("select id from claims where predicate='sentence'")[0][0]
+    n=lambda p:q("select count(*) from stops where who_id=? and place_text='Sevilla' and stands=1 and meaning in('sent_to','barred_from')",p)[0][0]; assert n(i)==1
+    dec(dict(id='r',type='reassign',targets=[h],**{'from':i,'to':m})); build(); assert (n(i),n(m))==(0,1); dec(dict(id='r',type='change_status',targets=[h],status='overruled')); build(); assert (n(i),n(m))==(0,0)
+@test
+def a_replaced_event_keeps_its_charges():
+    reset(); build(); e=q('select id from events')[0][0]; dec(dict(id='r',type='change_status',targets=[e],status='overruled')); build(); assert q("select standing from claims where predicate='takes_part_in'")==[(1,)] and q("select count(*) from cases where measure='offence'")==[(1,)]
+@test
+def two_answers_about_one_claim_stop_the_build():
+    reset(); build(); i=q("select id from claims where predicate='native_of'")[0][0]; dec(dict(id='a',type='refute',targets=[i]),dict(id='b',type='change_status',targets=[i],status='current')); assert build(ok=False).returncode
+@test
+def words_that_do_not_say_it_are_not_support():
+    reset(); build(); again(lambda d:d['claims'].append(c('mother','charged_with',modality='alleged',speaker='witness',offences=[dict(code='sorcery')],quote=WORDS))); build(); L=q("select relation from passage_links l join offences o on o.claim_id=l.claim_id where o.code='sorcery'"); assert L==[('not_judged',)],L
+@test
+def joining_and_undoing():
+    A,C_=I('one','ines'),I('two','ana'); reset(); build(); a=dump(); J=dict(id='j',type='same_person',ids=[A,C_],probability=97); K=dict(J,ids=[C_,A])
+    dec(J); build(); x=dump(); n=q('select count(*) from persons where id in(?,?)',A,C_)[0][0]; assert n==1; dec(K); build(); assert x==dump(),'the order of the identifiers changes the result'
+    dec(J,dict(id='x',type='cancel',cancels='j')); build(); b=dump(); assert {t for t in a if a[t]!=b[t]}<={'ledger'},[t for t in a if a[t]!=b[t]]
+@test
+def a_joined_life_moves_nothing():
+    A,C_=I('one','ines'),I('two','ana'); reset(); build(); a=dump(); L=dict(id='j',type='same_life',main=A,probability=80,reason='La misma compañera',members=[dict(person=C_,linked_to=A,link_probability=85,probability=80,arguments=['+ la misma compañera','- dos años'])])
+    dec(L); build(); assert q('select count(*) from persons where id in(?,?)',A,C_)==[(2,)] and len(set(q('select life_id from persons where id in(?,?)',A,C_)))==1 and q('select count(*) from lives')==[(1,)]
+    assert q('select count(*) from life_stops')==q('select count(*) from stops where who_id in(?,?)',A,C_) and not q('select 1 from life_route_steps where rests_on_join<>(from_person_id<>to_person_id)')
+    x=dump(); assert all(a[t]==x[t] for t in('claims','stops','route_steps') if t in a),'the life moved something'
+    dec(dict(L,probability=75)); assert build(ok=False).returncode; dec(dict(L,members=[dict(L['members'][0],arguments=['+ solo a favor'])])); assert build(ok=False).returncode
+    dec(L,dict(id='n',type='not_same',ids=[A,C_],reason='dos personas')); assert build(ok=False).returncode
+    dec(L,dict(id='x',type='cancel',cancels='j')); build(); b=dump(); assert {t for t in a if a[t]!=b[t]}<={'ledger'},[t for t in a if a[t]!=b[t]]
+@test
+def an_argument_is_somebodys_and_labels_nobody():
+    reset(); build(); a=dump(); s=q("select id from sources where shelfmark like '%Inquisición%'")[0][0]
+    one=dict(schema=1,batch='why',created_by='t',created_on='2026-12-24',reports=[],texts=[dict(key='t1',source=s,images=[1],speaker='Inés Prova',speaker_persons=[I('one','ines')],composed_by='party',reaches_us='retold',kind='claim',date='1604'),dict(key='t2',source=s,images=[1],speaker='el juez',composed_by='authority',reaches_us='copied',kind='ruling',reasons='none_given',answers=['t1'])],
+     arguments=[dict(key='a1',text='t1',source=s,image=1,words='que no tenía casa',gist_es='No tenía casa.',kind='harm',side='for',act='states',even_if=False,sure=3,found_by=2),dict(key='a2',text='t2',source=s,image=1,words='venía huyendo de su amo',gist_es='Huía.',kind='status',side='against',act='states',even_if=False,sure=2,found_by=1)],
+     links=[{'from':'a2','to':'a1','kind':'answers','basis':'inferred','found_by':1}],readings=[dict(key='r1',on=['a1'],level='words_show',does_es='x',against_es='y',would_disprove_es='z',reader='t',date='2026-12-24',state='proposal')])
+    put('data/arguments/why.json',one); build(); b=dump(); assert q('select count(*) from arguments')==[(2,)] and q('select b.words from argument_links l join arguments b on b.id=l.to_id')==[('que no tenía casa',)]
+    assert {t for t in a if a[t]!=b[t]}<={'argument_texts','arguments','argument_links','argument_readings','ledger'},[t for t in a if a[t]!=b[t]]
+    def bad(f): x=copy.deepcopy(one); f(x); put('data/arguments/why.json',x); assert build(ok=False).returncode,'accepted'
+    bad(lambda x:x['arguments'][0].update(words='palabras que nadie dijo')); bad(lambda x:x['links'][0].update(to='a9')); bad(lambda x:x['readings'][0].update(state='accepted')); bad(lambda x:x['arguments'].pop()); bad(lambda x:x['arguments'][0].update(side='maybe'))
+@test
+def refuting_keeps_and_silences():
+    reset(); build(); i=q("select id from claims where predicate='native_of'")[0][0]; dec(dict(id='r',type='refute',targets=[i])); build(); assert q('select status,reason from claims where id=?',i)[0][0]=='refuted' and q('select stands from v_stops where claim_id=?',i)==[(0,)] and not q('select 1 from v_route_steps where ? in(from_claim_id,to_claim_id)',i)
+@test
+def an_event_refuted_takes_its_charge():
+    reset(); build(); e=q('select id from events')[0][0]; dec(dict(id='r',type='refute',targets=[e])); build(); assert q('select status from events where id=?',e)[0][0]=='refuted'
+def passages(): return q('select id,text from passages')
+@test
+def words_are_kept_as_copied():
+    reset(); build(); assert passages()[0][1]==WORDS; f=[x for x in os.listdir(B+'/data/passages') if x.startswith('harvest')][0]; x=json.load(open(f'{B}/data/passages/{f}')); L=x if isinstance(x,list) else x['passages']
+    keep=json.dumps(x)
+    L[0]['text']=L[0]['text'].replace('amo','ama'); put('data/passages/'+f,x); assert build(ok=False).returncode,'changed words were accepted'
+    x=json.loads(keep); L=x if isinstance(x,list) else x['passages']; L.pop(0); put('data/passages/'+f,x); r=build(ok=False); assert r.returncode or passages()[0][1]==WORDS,'a passage vanished'
+@test
+def the_route_of_a_person():
+    reset(); build(); p=I('one','ines'); L=q('select place_text,meaning,was_there from v_stops where who_id=?',p); D={(x[0],x[2]) for x in L}
+    assert ('Jaén','stated') in D and ('Toledo','stated') in D and ('Toledo','no') in D and ('Granada','origin') in D,L
+    J=q("select how,draw from v_route_steps where who_id=? and how='recorded_journey'",p); assert J==[('recorded_journey',1)],J
+@test
+def who_was_in_the_same_place():
+    reset(); build(); a,b=I('one','judge'),I('one','boy'); assert any({a,b}<=set(r) for r in q('select * from v_same_place'))
+@test
+def rival_sizes_are_not_added():
+    reset(); build(); again(lambda d:d['claims'].extend([c('trial','size',speaker='judge',measures=[dict(aspect='affected',amount=a,origin='stated')]) for a in('10 person','40.. person')])); build()
+    r=q("select lowest,highest from v_event_size_range where aspect='affected'"); assert r and r[0][0]==10 and len(r)==1,r
+def victim(**k):
+    return batch('three',sources=dict(s1=S('PRUEBA, Audiencia, leg. 7','case_file','1610')),persons=dict(v=P('Lucía Escondida'),brother=P('Marcos Escondida','male'),acc=P('Diego Acusado','male')),
+     events=dict(e=dict(title_es='Causa por Lucía Escondida',date='1610',description_es='Lucía Escondida denunció a Diego Acusado',type='PROSECUTION',reality='established',level='main',source='s1',place='Inca',place_role='happened')),
+     claims=[c('v','sibling_of',o='brother'),c('v','native_of','Inca',quote=W2),c('acc','takes_part_in','accused','e',modality='charged',speaker='judge',offences=[dict(code='sexual_force')],note='contra Lucía Escondida')]+([c('v','takes_part_in','victim','e',speaker='self',harms=[dict(code='sexual_force')])] if k.get('harm') else []))
+def export(*a):
+    o=M+'/pub'; shutil.rmtree(o,ignore_errors=True); r=subprocess.run([sys.executable,B+'/tools/export_public.py',o,*a],capture_output=True,text=True); t=''
+    for x,_,F in os.walk(o): t+=''.join(open(f'{x}/{f}',encoding='utf-8',errors='replace').read() for f in F)
+    return r,t
+@test
+def the_public_copy_is_a_database_and_names_everybody():
+    import tempfile as tf
+    reset(); victim(harm=True); build(); o=tf.mkdtemp(dir=M)+'/pub'
+    r=subprocess.run([sys.executable,B+'/tools/export_public.py',o],capture_output=True,text=True); assert not r.returncode,(r.stdout+r.stderr)[-600:]
+    d=sqlite3.connect(o+'/marginalia-public.sqlite'); V={x for x, in d.execute("select name from sqlite_master where type='view'")}
+    assert {'v_life','v_stops','v_route_steps','v_ties','v_cases','v_money','v_group_claims','v_by_sex_and_group','v_claim_evidence','v_sex_as_reason'}<=V,V
+    for v in V: d.execute(f'select * from {v}').fetchall()
+    for f in os.listdir(o+'/tables'): assert d.execute(f'select count(*) from "{f[:-6]}"').fetchone()[0]==sum(1 for _ in open(f'{o}/tables/{f}',encoding='utf-8')),f
+    assert set(d.execute('select id,name from persons'))==set(q('select id,name from persons')),'somebody lost their name'
+    for x in('claims','events','stops','route_steps','names','cases'): assert d.execute(f'select count(*) from {x}').fetchone()==q(f'select count(*) from {x}')[0],x
+    assert d.execute("select title_es,description_es from events where title_es like '%Lucía Escondida%'").fetchall(); assert os.path.getsize(o+'/DICTIONARY.md')>5000
+    r,a=export(); r,b=export(); assert a==b,'two copies of one database differ'
+@test
+def an_event_says_who_names_and_what_it_is_about():
+    reset(); build(); again(lambda d:(d['events']['trial'].update(groups=['COM.GITANO'],offences=['theft']),d['claims'].append(c('ines','group','COM.GITANO',speaker='researcher',stance='affirms',modality='deduced',grounds=['conduct'],key='g'))))
+    build(); assert q('select group_code,basis,named_by from event_groups')==[('COM.GITANO','participant','ours')]; assert q('select offences from events')[0][0]=='["theft"]'
+    again(lambda d:d['claims'].append(c('ines','group','COM.GITANO',speaker='judge',stance='affirms',modality='alleged',term_unconfirmed='x'))); build(); assert q('select named_by from event_groups')==[('period',)]
+    assert q("select by_the_period_word_not_copied,named_by_the_period_with_its_word from v_group_counts")==[(1,0)]
+@test
+def the_act_behind_a_name():
+    reset(); build(); again(lambda d:d['claims'].extend([c('ines','group','COM.GITANO',speaker='judge',speaker_id='judge',stance='affirms',modality='alleged',said_in='trial',term_unconfirmed='x',key='n'),c('ines','group','COM.GITANO',speaker='judge',modality='asked',stance='reports',said_in='trial',term_unconfirmed='x'),c('ines','takes_part_in','convicted','trial',modality='ruled',decided_by='judge',penalties=[dict(kind='galleys',state='ordered')]),c('trial','proof','examen',codes=['proof.document']) if 0 else c('trial','started_by','officer')])); build()
+    assert q("select said_in from claims where predicate='group' and standing=1")==[(I('one','trial','E'),)]; assert q("select count(*) from v_group_claims where standing=1")==[(1,)],'a question counted as a statement'; assert q("select office_basis from v_cases where measure='penalty'")==[('stated',)]
+@test
+def correcting_an_entry():
+    reset(); build(); i=q("select id from claims where predicate='occupation' and subject=?",I('one','ines'))[0][0]; X=[sys.executable,B+'/tools/correct.py']
+    r=subprocess.run(X+[i,'page=f. 2','--cause','entry','--reason','wrong folio'],capture_output=True,text=True); assert not r.returncode,r.stdout+r.stderr; build(); assert q('select page from claims where id=?',i)==[('f. 2',)] and q('select 1 from corrections')
+    r=subprocess.run(X+[i,'term=alfayate','--cause','entry','--reason','x'],capture_output=True,text=True); assert r.returncode; build(); assert q('select term from claims where id=?',i)==[('texedora',)]
+# --- the fourth review: what its reviewers tried, kept as tests
+@test
+def a_line_from_the_birthplace_only_to_the_first_stop():
+    reset(); build(); again(lambda d:d['claims'].extend([c('judge','native_of','Granada'),c('judge','was_in','Sevilla')])); build(); L=q("select how,draw from route_steps where who_id=? and from_meaning='origin'",I('one','judge')); assert L==[('maybe_not_first',0)],L
+@test
+def two_birthplaces_give_no_line():
+    reset(); build(); again(lambda d:d['claims'].extend([c('judge','native_of','Granada'),c('judge','native_of','Sevilla',src='s2')])); build(); assert not q("select 1 from route_steps where who_id=? and from_meaning='origin'",I('one','judge'))
+@test
+def no_line_leaves_a_death():
+    reset(); build(); again(lambda d:d['claims'].extend([c('judge','death',date='1600',place='Granada',modality='alleged',speaker='rumour')])); build(); assert not q("select 1 from route_steps where who_id=? and from_meaning='died'",I('one','judge'))
+@test
+def rival_witnesses_keep_their_own_route():
+    reset(); build(); X=[('Toledo',1,'witness','W1'),('Sevilla',2,'witness','W1'),('Valencia',1,'neighbour','W2'),('Toledo',2,'neighbour','W2')]
+    again(lambda d:d['claims'].extend([c('boy','was_in',p,sequence=n,speaker=s,speaker_id=i,presence='passed_through',modality='alleged') for p,n,s,i in X])); build(); L=sorted(q("select from_place,to_place from route_steps where who_id=? and how='told_order'",I('one','boy'))); assert L==[('Toledo','Sevilla'),('Valencia','Toledo')],L
+@test
+def married_by_proxy_is_not_there():
+    reset(); build(); again(lambda d:d['claims'].extend([c('judge','spouse_of',o='mother',date='1604-05-01',place='Granada'),c('judge','was_in','Granada',date='1604-05-01',presence='not_there')])); build(); L=dict(q("select who_id,was_there from stops where meaning='married'")); assert L[I('one','judge')]=='no' and L[I('one','mother')]=='implied',L
+@test
+def banished_from_a_town_is_not_having_been_there():
+    reset(); build(); again(lambda d:d['claims'].append(c('judge','was_in','Sevilla',presence='barred_from',modality='ordered',speaker='judge'))); build(); assert q("select what,was_there from v_life where person_id=? and place='Sevilla'",I('one','judge'))==[('barred_from','no')]
+@test
+def the_size_of_a_group_that_took_part_is_shown():
+    reset(); d=json.load(open(B+'/incoming/one.json')); d['collectives']=dict(g=dict(description_es='Vecinos',type='other')); d['claims']+=[c('g','takes_part_in','affected','trial'),c('g','size',speaker='judge',measures=[dict(aspect='population',amount='800 person',origin='stated')])]; put('incoming/one.json',d); r=build(ok=False); assert not r.returncode,r.stdout[-400:]
+    assert ('size_of_a_group_in_it',800) in q('select state,lowest from event_sizes'),q('select state,lowest from event_sizes')
+@test
+def decisions_that_cannot_be_right_stop_the_build():
+    reset(); build(); h=q("select id from claims where predicate='mother_of'")[0][0]; p,z=I('one','ines'),I('one','trial','E')
+    for x in(dict(id='a',type='refute',targets=[p]),dict(id='a',type='change_status',status='superseded',targets=[h],by=[h]),dict(id='a',type='reassign',targets=[h],**{'from':q('select subject_record from claims where id=?',h)[0][0],'to':z})): dec(x); assert build(ok=False).returncode,x
+@test
+def a_withdrawn_passage_cannot_come_back_in_silence():
+    reset(); build(); t=q('select id from passages')[0][0]; put('data/passages/withdrawn/t.json',[dict(id=t,code='wrong_document',reason='x',withdrawn_on='2026-12-24',decided_by='t')]); build(); assert not q('select 1 from passages where id=?',t); put('data/passages/withdrawn/t.json',[]); assert build(ok=False).returncode
+
+# --- the fifth and last review
+@test
+def two_papers_keep_their_own_journey():
+    reset(); build(); again(lambda d:d['claims'].extend([c('judge','was_in',p,src=s,sequence=n,journey='flight',presence='passed_through') for p,n,s in(('Granada',1,'s1'),('Sevilla',2,'s1'),('Toledo',1,'s2'),('Madrid',2,'s2'))])); build(); L=sorted(q("select from_place,to_place from route_steps where who_id=? and draw=1",I('one','judge'))); assert L==[('Granada','Sevilla'),('Toledo','Madrid')],L
+@test
+def one_journey_completed_by_a_second_paper():
+    reset(); build(); again(lambda d:d['claims'].extend([c('judge','was_in',p,src=s,sequence=n,journey='flight',presence='passed_through') for p,n,s in(('Granada',1,'s1'),('Sevilla',2,'s2'),('Madrid',3,'s1'))])); build(); L=sorted(q("select from_place,to_place from route_steps where who_id=?",I('one','judge'))); assert L==[('Granada','Sevilla'),('Sevilla','Madrid')],L
+@test
+def being_affected_is_not_being_there():
+    reset(); build(); again(lambda d:(d['events']['trial'].update(place='Murcia',place_role='happened'),d['claims'].extend([c('mother','takes_part_in','affected','trial')]))); build(); assert q("select was_there from stops where who_id=? and event_id=?",I('one','mother'),I('one','trial','E'))==[('unknown',)]
+@test
+def the_text_shows_them_there():
+    L=[c('mother','takes_part_in','affected','trial',presence='present'),c('boy','takes_part_in','accused','trial',presence='present')]
+    for role in('happened','decided'):
+        reset(); build(); again(lambda d:(d['events']['trial'].update(place='Murcia',place_role=role),d['claims'].extend(copy.deepcopy(L)))); build()
+        assert dict(q("select who_id,was_there from stops where event_id=? and who_id in(?,?)",I('one','trial','E'),I('one','mother'),I('one','boy')))=={I('one','mother'):'implied',I('one','boy'):'implied'},role
+    again(lambda d:d['claims'].append(c('boy','was_in','Murcia',presence='not_there'))); build(); assert q("select was_there from stops where event_id=? and who_id=?",I('one','trial','E'),I('one','boy'))==[('no',)]
+@test
+def a_study_names_the_document_behind_it():
+    reset(); build(); again(lambda d:d.update(primary_sources=[dict(event='trial',source='s2',primary_source='s1',stated_by='scholar'),dict(source='s2',reference='PRUEBA, leg. 9',stated_by='scholar')])); build()
+    assert q('select event_id,reference from primary_sources order by reference is null')==[(None,'PRUEBA, leg. 9'),(I('one','trial','E'),None)]; assert q('select s.shelfmark from primary_sources p join sources s on s.id=p.primary_source_id')==[('PRUEBA, Inquisición, leg. 1',)]
+    import validate as VA; d=json.load(open(B+'/data/batches/one.json')); d['primary_sources']=[dict(source='s1',primary_source='s1',stated_by='scholar'),dict(source='s1',stated_by='scholar')]; assert sum('primary_sources' in x for x in VA.validate(d)[0])>=2
+@test
+def an_old_claim_stays_beside_the_corrected_event():
+    reset(); build(); e=I('one','trial','E'); i,v=q("select id,date_text from claims where subject=? and predicate='occurred_on'",e)[0]
+    again(lambda d:(d['events']['trial'].update(date='1699-05-04',source='s2'),d['claims'].append(dict(c('trial','occurred_on',None,date=v,status='corrected',reason='A nearer source gives the day',superseded_by=['day'])|{'id':i})),d['claims'].append(c('trial','occurred_on',None,src='s2',date='1699-05-04',key='day')))); build()
+    assert q('select date_text,status from claims where id=?',i)==[(v,'corrected')]; assert q('select date_text,date_disputed from events where id=?',e)==[('1699-05-04',0)]
+    assert q("select l.kind from claim_links l where l.claim_id=?",i)==[('superseded_by',)] if 'kind' in {r[1] for r in q('pragma table_info(claim_links)')} else True
+@test
+def an_event_shows_its_nearest_date():
+    reset(); build(); e=I('one','trial','E'); v=q("select date_text from claims where subject=? and predicate='occurred_on'",e)[0][0]
+    again(lambda d:(d['events']['trial'].update(date=v[:4]),d['claims'].extend(c('trial','occurred_on',None,src=s,date=v[:4]+x) for s,x in(('s1','-11'),('s2','-11-20'))))); build(); assert q('select date_text,date_disputed from events where id=?',e)==[(v[:4]+'-11-20',0)]
+@test
+def a_decision_reaches_several_places():
+    reset(); build(); e=I('one','trial','E'); again(lambda d:d['events']['trial'].update(place='Sevilla',place_role='decided',places_affected=[dict(place='Tortosa (Tarragona)'),dict(place='Cataluña',confidence=70,reason='lo deducimos')])); build()
+    assert q("select place_text,modality,place_confidence from claims where subject=? and predicate='occurred_at' and value='took_effect' order by place_text",e)==[('Cataluña','deduced',70.0),('Tortosa (Tarragona)','recorded',None)]
+    assert q('select place,place_role,place_affected,place_affected_id,place_disputed from events where id=?',e)==[('Sevilla','decided','Cataluña, Tortosa (Tarragona)',None,0)] and {'decided','took_effect'}<={r[0] for r in q('select reach from v_event_reach where event_id=?',e)}
+    assert q("select arguments from claims where subject=? and value='took_effect' and place_text='Cataluña'",e)==[('["+ lo deducimos"]',)]
+@test
+def rival_places_of_an_event_are_kept():
+    reset(); build(); e=I('one','trial','E'); again(lambda d:(d['events']['trial'].pop('place',None),d['events']['trial'].update(place_role='happened',places=[dict(place='Montblanc (Tarragona)',confidence=70),dict(place='Montalbán (Teruel)',confidence=30)]))); build()
+    assert len(q("select 1 from place_readings r join claims c on c.id=r.claim_id where c.subject=?",e))==2 and q('select place,place_id from events where id=?',e)==[('Montblanc (Tarragona) o Montalbán (Teruel)',None)]
+@test
+def a_place_we_deduce_is_implied():
+    reset(); build(); again(lambda d:d['claims'].extend([c('judge','resides_in','Toledo',speaker='researcher',modality='deduced',basis='inferred',probability=80,arguments=['+ x']),c('judge','was_in','Sevilla')])); build()
+    assert dict(q("select place_text,was_there from stops where who_id=? and event_id is null",I('one','judge')))=={'Toledo':'implied','Sevilla':'stated'}
+@test
+def an_event_takes_the_names_that_its_own_papers_give():
+    g=lambda who,code,**k:c(who,'group',code,**dict(dict(speaker='judge',speaker_id='judge',stance='affirms',modality='alleged',term_unconfirmed='x'),**k))
+    reset(); build(); again(lambda d:(d['events']['trial'].pop('groups',None),d['events']['trial'].pop('impacts',None),d['claims'].extend([c('boy','takes_part_in','accused','trial'),c('mother','takes_part_in','mentioned','trial'),
+        g('boy','OCC.QUINCALLERO'),g('boy','COM.GITANO',stance='denies',speaker='self',speaker_id='boy'),g('boy','MOV.ITINERANT',speaker='researcher',speaker_id=None,modality='deduced'),g('mother','OCC.TINSMITH')]))); build()
+    assert q("select group_code,named_by from event_groups where event_id=? and basis='named_in_its_papers'",I('one','trial','E'))==[('OCC.QUINCALLERO','period')]
+@test
+def a_domicile_after_other_stops_says_so():
+    reset(); build(); again(lambda d:d['claims'].extend([c('judge','native_of','Granada'),c('judge','was_in','Sevilla',date='1600'),c('judge','vecino_of','Toledo',date='1620')])); build(); assert q("select another_stop_may_fall_between from route_steps where who_id=? and track='domicile'",I('one','judge'))==[(1,)]
+@test
+def a_batch_can_be_withdrawn_and_come_back():
+    reset(); build(); A_=dump(); assert q('select 1 from passages')
+    dec(dict(id='w',type='withdraw',batch='one')); build(); assert not q("select 1 from persons where id=?",I('one','ines')); assert not q('select 1 from passages where source_id not in(select id from sources)')
+    dec(dict(id='w',type='withdraw',batch='one'),dict(id='x',type='cancel',cancels='w')); build(); Z=dump(); assert {t for t in A_ if A_[t]!=Z[t]}<={'withdrawn'},[t for t in A_ if A_[t]!=Z[t]]
+@test
+def an_old_shelfmark_can_be_corrected():
+    reset(); build(); f,s=q('select s.id,s.shelfmark from sources s join claims c on c.source_id=s.id where c.term is not null')[0]
+    r=subprocess.run([sys.executable,B+'/tools/correct.py',f,'shelfmark='+s+', doc. 143','--cause','entry','--reason','x'],capture_output=True,text=True); assert not r.returncode,r.stdout+r.stderr; build(); assert q('select shelfmark from sources where id=?',f)==[(s+', doc. 143',)]; assert q('select 1 from claims where term is not null and source_id=?',f)
+@test
+def an_implausible_age_can_be_entered():
+    reset(); build(); again(lambda d:d['claims'].append(c('judge','age','130',exclude_from_dates=True))); build(); assert q("select value from claims where predicate='age' and subject=?",I('one','judge'))==[('130',)]
+    reset(); build(); again(lambda d:d['claims'].append(c('judge','age','130'))); assert build(ok=False).returncode
+@test
+def people_of_the_twentieth_century_enter_like_everybody_else():
+    reset(); build(); again(lambda d:(d['sources'].update(s9=S('Archivo Prova, exp. 9','case_file','1950')),d['persons'].update(recent=P('Vera Reciente')),d['claims'].append(c('recent','birth','Lugo',src='s9',date='1935')))); r=build()
+    assert q('select name,birth_from from persons where id=?',I('one','recent'))==[('Vera Reciente','1935-01-01')]; assert 'living' not in r.stdout
+
+if __name__=='__main__':
+    bad=0; a=sys.argv[1] if len(sys.argv)>1 else ''; k,n=map(int,a.split('/')) if '/' in a else (0,0)
+    for j,f in enumerate(T):
+        if n and j%n!=k-1 or not n and a not in f.__name__: continue
+        try: f(); print('ok   ',f.__name__.replace('_',' '),flush=True)
+        except Exception as x: bad+=1; print('FAILS',f.__name__.replace('_',' '),'|',str(x)[-500:] if isinstance(x,AssertionError) else traceback.format_exc()[-300:],flush=True)
+    shutil.rmtree(M,ignore_errors=True); print(f'{bad} fail' if bad else 'all pass'); sys.exit(bool(bad))
