@@ -32,6 +32,8 @@ Un pleito suele tener varios textos: una demanda, una respuesta, una sentencia. 
 | `date`, `place` | Cuándo y dónde |
 | `answers` | Los textos a los que contesta o sobre los que decide |
 | `reasons` | En las decisiones leídas enteras: `given` (da razones) o `none_given` (no las da). Si lo que leímos es una edición o un resumen que las quita, `left_out_by_edition`, y en la nota, qué edición. Una decisión sin razones se registra así, y nadie adivina la razón |
+| `discourse` | En qué ámbito se usaron las palabras: `legal` `administrative` `religious` `scholarly` `press` `literary` `oral` `private`. [La misma lista](WORKS.es.md#el-nivel-del-discurso) que para las obras literarias. Nunca se deduce del tipo de fuente: queda vacío hasta que alguien lee el texto para eso |
+| `discourse_sure`, `discourse_why_es`, `discourse_why_en` | Lo claro que está ese ámbito, de 1 a 3, y por qué. Van siempre con `discourse` |
 | `asks_es`, `asks_en` | Qué pide |
 
 ### `arguments`: una razón, afirmación, negación, petición u orden

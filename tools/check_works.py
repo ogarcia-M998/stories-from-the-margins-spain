@@ -7,9 +7,9 @@ a claim or a source of the database: whatever counts those never meets anything 
 import sys,os,json,re
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE); sys.path.insert(0,HERE)
 from lib import hid,parse_date
-import find
+import find,vocabulary as V_
 CODES={
- 'discourse':('legal','administrative','religious','scholarly','press','literary','oral','private'),
+ 'discourse':tuple(V_.VOCAB['discourse']),
  'truth':('fiction','presented_as_true','mixed'),
  'form':('novel','short_novel','tale','play','poem','song','sketch','essay','other'),
  'read':('whole','part','not_opened'),
@@ -59,7 +59,6 @@ def check(folder):
     I={z:{x['key']:x for x in j.get(z) or []} for z in TABLES}; W,D,P,C=I['works'],I['editions'],I['passages'],I['characters']
     q=lambda s: {r[0] for r in find.db().execute(s)}
     known={t:q(f'SELECT id FROM {t}') for t in('persons','places','events','sources','collectives')}; ever=set().union(*known.values())
-    import vocabulary as V_
     groups,acts=set(V_.GROUPS),set(V_.VOCAB['mechanism'])
     said=''
     for r in j['reports']:
