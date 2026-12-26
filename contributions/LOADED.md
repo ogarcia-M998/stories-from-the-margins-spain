@@ -182,3 +182,34 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [transcription-links-05](transcription-links-05/report.md) | 6.0.49 | 1,021 links between claims and the words of their documents, on property and places. |
 | [gaceta-comparacion-03](gaceta-comparacion-03/report.md) | 6.0.49 | Not loaded, on purpose: 29 notices of the Gaceta that call a man and a woman together, to compare. Outside all counts |
 | [lecturas-gaceta-comprobacion-01](lecturas-gaceta-comprobacion-01/report.md) | 6.0.49 | Not loaded, on purpose: second readings of notices of the Gaceta, to check how well they were read. Outside all counts |
+| [agotes-enlaces-1519-1749-01](agotes-enlaces-1519-1749-01/report.md) | 6.0.50 | Ties proposed between the agotes of 1519 and later families, and children baptised at Bozate in 1675-1677. |
+| [agotes-isturits-anhaux-1645-1683-01](agotes-isturits-anhaux-1645-1683-01/report.md) | 6.0.50 | Agotes of Isturits and Anhaux, in Lower Navarre, 1645 to 1683. |
+| [chuetas-taronji-1877-35](chuetas-taronji-1877-35/report.md) | 6.0.50 | José Taronjí's book of 1877 and a century of closed doors for the chuetas of Mallorca. |
+| [gitanos-gaceta-1874-1887-01](gitanos-gaceta-1874-1887-01/report.md) | 6.0.50 | People called gitanos in notices of the Gaceta de Madrid, 1874 to 1887. |
+| [gitanos-gaceta-1892-1908-01](gitanos-gaceta-1892-1908-01/report.md) | 6.0.50 | People called gitanos in notices of the Gaceta de Madrid, 1892 to 1908. |
+| [gitanos-navarra-1549-1802-01](gitanos-navarra-1549-1802-01/report.md) | 6.0.50 | Gitanos in Navarre, 1549 to 1802: laws, eleven files and the round-up of 1802. |
+| [lecturas-gaceta-edades-01](lecturas-gaceta-edades-01/report.md) | 6.0.50 | Ages in the Gaceta de Madrid read again on the image: 16 corrected. |
+| [moriscos-tierra-de-barros-familias-1543-1605-01](moriscos-tierra-de-barros-familias-1543-1605-01/report.md) | 6.0.50 | Morisco families of Tierra de Barros, 1543 to 1605. |
+| [pleitos-libertad-moriscos-01](pleitos-libertad-moriscos-01/report.md) | 6.0.50 | Six lawsuits for the freedom of Morisco children, 1573 to 1578, read in their images. |
+| [pleitos-libertad-valladolid-03](pleitos-libertad-valladolid-03/report.md) | 6.0.50 | Two more lawsuits for freedom in Valladolid, 1558 and 1608, read in their images. |
+| [transcription-links-06](transcription-links-06/report.md) | 6.0.50 | The list of Gitanos of Puerto Real (1785) and the vaqueros of Las Cerezales, joined to the words of their documents. |
+| [transcription-links-07](transcription-links-07/report.md) | 6.0.50 | The register of the Calle of Palma (1795), joined to its words row by row. |
+| [transcription-links-08](transcription-links-08/report.md) | 6.0.50 | The attacks on the chuetas of Llucmajor and Felanitx, joined to the words of their studies. |
+| [vaqueiros-familias-34](vaqueiros-familias-34/report.md) | 6.0.50 | Vaqueiro families of Navia and Llanera, 1795 to 1879. |
+| [lugares-nomenclator-01](lugares-nomenclator-01/report.md) | 6.0.50 | 1,239 places compared with a gazetteer (GeoNames). |
+| [gaceta-citas-confirmadas-01](gaceta-citas-confirmadas-01/report.md) | 6.0.50 | Nine quotations looked up on the page of five issues of the Gaceta de Madrid, and three errors corrected. |
+| [agotes-razones-normas-navarra-01](agotes-razones-normas-navarra-01/report.md) | 6.0.50 | The reasons that the rules of Navarre on agotes and cagots gave, 1579 to 1690. |
+| [bautismos-gaceta-1721-1782-36](bautismos-gaceta-1721-1782-36/report.md) | 6.0.50 | Baptisms of Muslims, Jews and Black people in the Gaceta de Madrid, 1721 to 1782. |
+| [bautismos-gaceta-1783-1865-37](bautismos-gaceta-1783-1865-37/report.md) | 6.0.50 | Baptisms of Jews, Muslims and Black people in the Gaceta de Madrid, 1783 to 1865. |
+| [cagots-bearn-landas-1649-1738-01](cagots-bearn-landas-1649-1738-01/report.md) | 6.0.50 | Cagot families of Béarn and the Landes, 1649 to 1738. |
+| [gitanos-alcala-la-real-1627-01](gitanos-alcala-la-real-1627-01/report.md) | 6.0.50 | The Gitano family that served in Flanders and settled in Alcalá la Real, 1602 to 1627. |
+| [gitanos-prensa-tarragona-1840-1885-01](gitanos-prensa-tarragona-1840-1885-01/report.md) | 6.0.50 | Gitanos in the press of Reus, Tarragona and Valls, 1840 to 1885. |
+| [gitanos-prensa-tarragona-1886-1936-01](gitanos-prensa-tarragona-1886-1936-01/report.md) | 6.0.50 | Gitanos in the press of Reus, Tarragona, Valls and Tortosa, 1886 to 1936. |
+| [gitanos-razones-1499-1551-01](gitanos-razones-1499-1551-01/report.md) | 6.0.50 | The order of 1499 on gitanos and five petitions of the Cortes, with their reasons. |
+| [esclavizados-canarias-familias-1505-1779-01](esclavizados-canarias-familias-1505-1779-01/report.md) | 6.0.50 | Families of enslaved and freed people in the Canary Islands, 1505 to 1783. |
+| [esclavizados-canarias-ventas-1510-1822-02](esclavizados-canarias-ventas-1510-1822-02/report.md) | 6.0.50 | People enslaved in the Canary Islands and those who sold and bought them, 1510 to 1822. |
+| [esclavizados-libertad-gaceta-1794-1884-38](esclavizados-libertad-gaceta-1794-1884-38/report.md) | 6.0.50 | Enslaved people who sought or gained freedom, in the Gaceta de Madrid, 1794 to 1884. |
+| [gitanas-presas-1749-1765-01](gitanas-presas-1749-1765-01/report.md) | 6.0.50 | The gitanas held after the round-up of 1749, until 1765. |
+| [gitanos-gipuzkoa-1661-1899-01](gitanos-gipuzkoa-1661-1899-01/report.md) | 6.0.50 | Gitanos in Gipuzkoa and the French Basque Country, 1661 to 1899. |
+| [lecturas-gaceta-edades-02](lecturas-gaceta-edades-02/report.md) | 6.0.50 | The other 445 ages of the Gaceta de Madrid (1870-1889) read again on the image: 57 corrected, and four names. |
+| [manumisiones-puerto-rico-1872-1873-39](manumisiones-puerto-rico-1872-1873-39/report.md) | 6.0.50 | People freed from slavery in Puerto Rico, by name, 1872 and 1873. |

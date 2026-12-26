@@ -38,6 +38,7 @@ for t,d in ORDERED:
 o+=['## Views','','Ready-made questions. They hold no data of their own.','']
 for v,(d,s) in D.VIEWS.items():
     cs=[x[1] for x in db.execute(f'PRAGMA table_info({v})')]; o+=[f'### {v}','',d,'','Fields: '+', '.join(f'`{c}`' for c in cs)+'.','']
+for v,(d,s) in D.PUBLIC_VIEWS.items(): o+=[f'### {v}','',d,'','Only in the public copy: its fields are in `data/DICTIONARY.md`.','']
 o+=['## Codes','','Every code has a label in English and in Spanish; the table `vocabulary` holds them all, and `groups` holds the names that sources apply to people.','']
 for v,L in V.VOCAB.items():
     o+=[f'### codes {v}','','| Code | Spanish label | Note |','|---|---|---|']+[f'| `{c}` | {esc(x[1])} | {esc(x[2] or "")} |' for c,x in L.items()]+['']

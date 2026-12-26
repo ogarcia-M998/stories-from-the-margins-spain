@@ -1,0 +1,1142 @@
+{
+ "schema": 3,
+ "batch": "gaceta-citas-confirmadas-01",
+ "study": "quinquis",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gaceta-citas-confirmadas-01/report.md"
+ ],
+ "notes": "Nueve citas que el informe de la contradicción ponía bajo otra referencia, comprobadas en la imagen de cinco números de la Gaceta de Madrid.",
+ "sources": {
+  "s1": {
+   "id": "F-10cfe801e041",
+   "shelfmark": "Gaceta de Madrid, 1888/356",
+   "type": "gazette",
+   "date": "1888-12-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1888/356/A00931-00935.pdf",
+   "method": "image"
+  },
+  "s2": {
+   "id": "F-ec344f08b9ab",
+   "shelfmark": "Gaceta de Madrid, 1888/063",
+   "type": "gazette",
+   "date": "1888-03-03",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1888/063/A00620-00623.pdf",
+   "method": "image"
+  },
+  "s3": {
+   "id": "F-ea12d4a760d7",
+   "shelfmark": "Gaceta de Madrid, 1889/295",
+   "type": "gazette",
+   "date": "1889-10-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1889/295/A00210-00211.pdf",
+   "method": "image"
+  },
+  "s4": {
+   "id": "F-97b7f1596d8a",
+   "shelfmark": "Gaceta de Madrid, 1887/248",
+   "type": "gazette",
+   "date": "1887-09-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1887/248/A00716-00720.pdf",
+   "method": "image"
+  },
+  "s5": {
+   "id": "F-33861ca5d8dd",
+   "shelfmark": "Gaceta de Madrid, 1893/021",
+   "type": "gazette",
+   "date": "1893-01-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1893/021/A00269-00270.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "raf": {
+   "name": "Rafael Pozo Jiménez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Jornalero de Coín, vecino de Málaga, de 38 años en 1888. Vivía con una mujer quincallera. El juez de Colmenar lo buscaba por amenazar a Carmen Espejo Ruiz."
+  },
+  "car": {
+   "name": "Carmen Espejo Ruiz",
+   "sex": "female",
+   "level": "background",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "En 1888 el juez de Colmenar, en Málaga, seguía causa contra Rafael Pozo Jiménez por haberla amenazado."
+  },
+  "anp": {
+   "name": "Antonio",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Padre de Rafael Pozo Jiménez, de Coín. El aviso de 1888 solo da su nombre de pila."
+  },
+  "mar": {
+   "name": "María",
+   "sex": "female",
+   "level": "background",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Madre de Rafael Pozo Jiménez, de Coín. El aviso de 1888 solo da su nombre de pila."
+  },
+  "per": {
+   "name": "Periquito",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Vivía en el despoblado de las Rozas de Villanueva, en Cangas de Onís. En 1888 el juez lo llamó a declarar con el quincallero Antonio López."
+  },
+  "lin": {
+   "name": "Pedro Linares Relaño",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Maestro espartero, natural de Bujalance. Tuvo causa por robo y juegos prohibidos con el quincallero Rafael Murcia Domínguez. En 1889 el juez de Villacarrillo lo llamó para devolverle lo que le habían quitado."
+  }
+ },
+ "events": {
+  "col": {
+   "title_es": "El juez de Colmenar busca a Rafael Pozo, que vivía en Málaga con una quincallera",
+   "type": "PROSECUTION",
+   "date": "1888-12-01",
+   "description_es": "Tenía que comunicarle algo en la causa que le seguía por amenazas a Carmen Espejo Ruiz. No sabían dónde estaba. El aviso dice que vivía con una quincallera, sin dar el nombre de ella ni acusarla de nada.",
+   "source": "s1",
+   "page": "932",
+   "reality": "established",
+   "level": "main",
+   "place": "Colmenar (Málaga)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Málaga"
+    }
+   ],
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Rafael Pozo Jiménez",
+     "agent_kind": "court"
+    }
+   ],
+   "reading_confidence": 98,
+   "interpretation_confidence": 95
+  }
+ },
+ "claims": [
+  {
+   "subject": "P-431345a97f11",
+   "predicate": "sibling_of",
+   "source": "s1",
+   "page": "935",
+   "quote": "Estos tres últimos son hermanos.",
+   "speaker": "judge",
+   "object": "P-a23d9f5c3fd4",
+   "interpretation_confidence": 96,
+   "note": "Van descritos seguidos el Patas, el Tocón y el Navarro, y después la frase"
+  },
+  {
+   "subject": "P-a23d9f5c3fd4",
+   "predicate": "sibling_of",
+   "source": "s1",
+   "page": "935",
+   "quote": "Estos tres últimos son hermanos.",
+   "speaker": "judge",
+   "object": "P-2daf7b72e080",
+   "interpretation_confidence": 96,
+   "note": "Van descritos seguidos el Patas, el Tocón y el Navarro, y después la frase"
+  },
+  {
+   "subject": "P-431345a97f11",
+   "predicate": "sibling_of",
+   "source": "s1",
+   "page": "935",
+   "quote": "Estos tres últimos son hermanos.",
+   "speaker": "judge",
+   "object": "P-2daf7b72e080",
+   "interpretation_confidence": 96,
+   "note": "Van descritos seguidos el Patas, el Tocón y el Navarro, y después la frase"
+  },
+  {
+   "subject": "P-431345a97f11",
+   "predicate": "age",
+   "source": "s1",
+   "page": "935",
+   "quote": "de veinticinco á veintiséis años de edad",
+   "speaker": "judge",
+   "value": "25 a 26 años",
+   "date": "1888-12-08"
+  },
+  {
+   "subject": "P-2daf7b72e080",
+   "predicate": "age",
+   "source": "s1",
+   "page": "935",
+   "quote": "de unos treinta y dos años de edad, y un poco picado de viruelas",
+   "speaker": "judge",
+   "value": "unos 32 años",
+   "date": "1888-12-08"
+  },
+  {
+   "subject": "P-b88d9035d05d",
+   "predicate": "age",
+   "source": "s1",
+   "page": "935",
+   "quote": "de unos treinta y dos años de edad y de color moreno",
+   "speaker": "judge",
+   "value": "unos 32 años",
+   "date": "1888-12-08"
+  },
+  {
+   "subject": "P-3fc1b79cf41b",
+   "predicate": "occupation",
+   "source": "s1",
+   "page": "935",
+   "quote": "de pelo negro, ojos ídem, imberbe, mimbreño",
+   "speaker": "judge",
+   "value": "mimbreño",
+   "term": "mimbreño",
+   "date": "1888-12-08"
+  },
+  {
+   "subject": "P-b88d9035d05d",
+   "predicate": "occupation",
+   "source": "s1",
+   "page": "935",
+   "quote": "estatura alta, mimbreño, cariseco",
+   "speaker": "judge",
+   "value": "mimbreño",
+   "term": "mimbreño",
+   "date": "1888-12-08"
+  },
+  {
+   "subject": "P-3fc1b79cf41b",
+   "predicate": "appearance",
+   "source": "s1",
+   "page": "935",
+   "quote": "viste pantalón de tela azul, elástica de color de café con rayas oscuras en la pechera, chaleco de paño, faja negra, alpargatas abiertas y pañuelo blanco y á cuadros en la cabeza",
+   "speaker": "judge",
+   "value": "Pantalón azul, faja negra, chaleco, alpargatas y un pañuelo blanco de cuadros en la cabeza. Sin barba",
+   "date": "1888-12-08"
+  },
+  {
+   "subject": "P-431345a97f11",
+   "predicate": "appearance",
+   "source": "s1",
+   "page": "935",
+   "quote": "viste pantalón negro con remonta de pana negra y chaqueta corta de paño negro, alpargatas abiertas y gorra de piel á la cabeza con pañuelo encarnado de seda debajo de la gorra",
+   "speaker": "judge",
+   "value": "Pantalón y chaqueta corta negros, alpargatas, gorra de piel y un pañuelo rojo de seda debajo. Barba negra recién afeitada",
+   "date": "1888-12-08"
+  },
+  {
+   "subject": "P-a23d9f5c3fd4",
+   "predicate": "appearance",
+   "source": "s1",
+   "page": "935",
+   "quote": "barba también cana y picado de viruelas; viste pantalón de paño oscuro, faja negra, chaqueta ídem, alpargatas abiertas y pañuelo encarnado de seda a la cabeza",
+   "speaker": "judge",
+   "value": "Barba cana y marcas de viruela. Pantalón oscuro, faja y chaqueta negras, alpargatas y pañuelo rojo de seda en la cabeza",
+   "date": "1888-12-08"
+  },
+  {
+   "subject": "P-2daf7b72e080",
+   "predicate": "appearance",
+   "source": "s1",
+   "page": "935",
+   "quote": "pañuelo encarnado de seda con rayas verdes, hecho gorro á la cabeza",
+   "speaker": "judge",
+   "value": "Alto, con alguna marca de viruela. Faja negra, chaleco negro de cuadros, calcetines blancos, alpargatas y un pañuelo rojo con rayas verdes atado como un gorro",
+   "date": "1888-12-08"
+  },
+  {
+   "subject": "P-b88d9035d05d",
+   "predicate": "appearance",
+   "source": "s1",
+   "page": "935",
+   "quote": "viste pantalón de pana labrada de color café, bastante ajustado, faja negra, blusa de tela clara y rayada, zapatos negros y gorra de paño y otras veces pañuelo á la cabeza",
+   "speaker": "judge",
+   "value": "Alto, moreno, de cara delgada y barba negra. Pantalón de pana ajustado, faja negra, blusa clara de rayas, zapatos negros y gorra, o a veces pañuelo",
+   "date": "1888-12-08"
+  },
+  {
+   "subject": "raf",
+   "predicate": "takes_part_in",
+   "source": "s1",
+   "page": "932",
+   "quote": "en la causa que se le instruye sobre amenazas á Carmen Espejo Ruiz",
+   "speaker": "judge",
+   "object": "col",
+   "value": "accused",
+   "modality": "charged",
+   "offences": [
+    {
+     "code": "insult_threat",
+     "words": "amenazas"
+    }
+   ]
+  },
+  {
+   "subject": "car",
+   "predicate": "takes_part_in",
+   "source": "s1",
+   "page": "932",
+   "quote": "en la causa que se le instruye sobre amenazas á Carmen Espejo Ruiz",
+   "speaker": "judge",
+   "object": "col",
+   "value": "victim",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "harm_not_stated",
+     "words": "amenazas"
+    }
+   ]
+  },
+  {
+   "subject": "P-35741ece0e2e",
+   "predicate": "takes_part_in",
+   "source": "s1",
+   "page": "932",
+   "quote": "reside en Málaga reunido con una mujer, de ejercicio quincallera",
+   "speaker": "judge",
+   "object": "col",
+   "value": "mentioned"
+  },
+  {
+   "subject": "raf",
+   "predicate": "lives_with",
+   "source": "s1",
+   "page": "932",
+   "quote": "aparece reside en Málaga reunido con una mujer, de ejercicio quincallera",
+   "speaker": "judge",
+   "object": "P-35741ece0e2e"
+  },
+  {
+   "subject": "raf",
+   "predicate": "age",
+   "source": "s1",
+   "page": "932",
+   "quote": "jornalero, de treinta y ocho años de edad",
+   "speaker": "judge",
+   "value": "38 años",
+   "date": "1888-12-01"
+  },
+  {
+   "subject": "raf",
+   "predicate": "occupation",
+   "source": "s1",
+   "page": "932",
+   "quote": "jornalero, de treinta y ocho años de edad",
+   "speaker": "judge",
+   "value": "jornalero",
+   "term": "jornalero",
+   "date": "1888-12-01"
+  },
+  {
+   "subject": "raf",
+   "predicate": "native_of",
+   "source": "s1",
+   "page": "932",
+   "quote": "natural de Coín, vecino de Málaga",
+   "speaker": "judge",
+   "value": "Coín (Málaga)"
+  },
+  {
+   "subject": "raf",
+   "predicate": "vecino_of",
+   "source": "s1",
+   "page": "932",
+   "quote": "vecino de Málaga, domiciliado junto al cuartel de Carabineros en la barriada del Palodús",
+   "speaker": "judge",
+   "value": "Málaga",
+   "date": "1888-12-01"
+  },
+  {
+   "subject": "anp",
+   "predicate": "father_of",
+   "source": "s1",
+   "page": "932",
+   "quote": "hijo de Antonio y de María",
+   "speaker": "judge",
+   "object": "raf"
+  },
+  {
+   "subject": "mar",
+   "predicate": "mother_of",
+   "source": "s1",
+   "page": "932",
+   "quote": "hijo de Antonio y de María",
+   "speaker": "judge",
+   "object": "raf"
+  },
+  {
+   "subject": "per",
+   "predicate": "takes_part_in",
+   "source": "s2",
+   "page": "620",
+   "quote": "se cite al conocido por Periquito el del despoblado de las Rozas de Villanueva",
+   "speaker": "judge",
+   "object": "E-af081b4eb685",
+   "value": "mentioned"
+  },
+  {
+   "subject": "per",
+   "predicate": "resides_in",
+   "source": "s2",
+   "page": "620",
+   "quote": "Periquito el del despoblado de las Rozas de Villanueva, de este término municipal de Cangas de Onís",
+   "speaker": "judge",
+   "value": "Cangas de Onís (Asturias)",
+   "note": "En el despoblado de las Rozas de Villanueva",
+   "date": "1888-02-19"
+  },
+  {
+   "subject": "lin",
+   "predicate": "takes_part_in",
+   "source": "s3",
+   "page": "211",
+   "quote": "en causa sobre robo y juegos prohibidos contra Pedro Linares Relaño",
+   "speaker": "judge",
+   "object": "E-88b1e18ecdb3",
+   "value": "accused",
+   "modality": "charged"
+  },
+  {
+   "subject": "lin",
+   "predicate": "native_of",
+   "source": "s3",
+   "page": "211",
+   "quote": "Pedro Linares Relaño, natural de Bujalance, mayor de edad, maestro espartero",
+   "speaker": "judge",
+   "value": "Bujalance (Córdoba)"
+  },
+  {
+   "subject": "lin",
+   "predicate": "occupation",
+   "source": "s3",
+   "page": "211",
+   "quote": "Pedro Linares Relaño, natural de Bujalance, mayor de edad, maestro espartero",
+   "speaker": "judge",
+   "value": "maestro espartero",
+   "term": "maestro espartero",
+   "date": "1889-10-09"
+  },
+  {
+   "subject": "P-ca8e7aa420bc",
+   "predicate": "other",
+   "source": "s3",
+   "page": "211",
+   "quote": "se presentarán ante este Juzgado á recoger las carteras de bolsillo, cédulas personales y una carta, que fueron ocupadas á los mismos y está mandado les sean devueltas",
+   "speaker": "judge",
+   "value": "El juez no lo busca para prenderlo: lo llama para devolverle la cartera, la cédula y una carta que le habían quitado",
+   "date": "1889-10-09"
+  },
+  {
+   "subject": "P-ba4c859df254",
+   "predicate": "other",
+   "source": "s4",
+   "page": "718",
+   "quote": "de unos sesenta años de edad, alto, canoso, desertor de presidio",
+   "speaker": "judge",
+   "value": "El juez dice que se había escapado de presidio",
+   "modality": "alleged",
+   "date": "1887-08-31"
+  }
+ ],
+ "passages": [
+  {
+   "key": "p1",
+   "source": "s1",
+   "page": "935",
+   "text": "D. Francisco de Paula Ayala y Guardabrazo, Juez de instrucción de esta ciudad de Sigüenza y su partido. Por la presente requisitoria se cita, llama y emplaza á cinco sujetos, quincalleros, conocidos con el nombre y apodos del Apolinar, el Patas, el Tocón, el Navarro y otro, cuyas señas se expresarán al final, y cuyo paradero se ignora, para que en el término de veinte días, á contar desde la publicación de la presente en la GACETA DE MADRID, comparezcan en este Juzgado á contestar á los cargos que les resultan y rendir declaración en la causa que se instruye por el delito de robo cometido en el pueblo de Castejón de Henares la noche del 19 al 20 de Noviembre último; bajo apercibimiento que de no verificarlo les parará el perjuicio que haya lugar. Asimismo se encarga á todas las Autoridades civiles y militares y dependientes de la policía judicial procedan á su busca y captura, y habidos que sean, se les conduzca, con las seguridades debidas, á la cárcel de esta ciudad y á disposición de este Juzgado. Dada en Sigüenza á 8 de Diciembre de 1888.=Francisco de Paula Ayala.=Por mandado de S. S., Santiago Raso.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ]
+  },
+  {
+   "key": "p2",
+   "source": "s1",
+   "page": "935",
+   "text": "Señas personales. Las del Apolinar son: estatura regular, de unos veinticinco años de edad, de pelo negro, ojos ídem, imberbe, mimbreño, y viste pantalón de tela azul, elástica de color de café con rayas oscuras en la pechera, chaleco de paño, faja negra, alpargatas abiertas y pañuelo blanco y á cuadros en la cabeza. Las del Patas son: estatura regular, pelo negro, ojos ídem, barba negra recién afeitada y espesa, de veinticinco á veintiséis años de edad, y viste pantalón negro con remonta de pana negra y chaqueta corta de paño negro, alpargatas abiertas y gorra de piel á la cabeza con pañuelo encarnado de seda debajo de la gorra. Las del Tocón son: estatura algo más alta que la de los anteriores, de unos cuarenta años de edad, tiene el pelo canoso y largo, barba también cana y picado de viruelas; viste pantalón de paño oscuro, faja negra, chaqueta ídem, alpargatas abiertas y pañuelo encarnado de seda a la cabeza. Las del Navarro son: estatura alta, pelo negro y largo, ojos negros, barba ídem, de unos treinta y dos años de edad, y un poco picado de viruelas; viste pantalón oscuro, faja negra, elástica de color café con rayas azules y encarnadas en el pecho, chaleco de veludillo negro y á cuadros pequeños, calcetines blancos, alpargatas abiertas y pañuelo encarnado de seda con rayas verdes, hecho gorro á la cabeza. Estos tres últimos son hermanos. Y las del último, cuyo nombre y apodo se ignoran son: estatura alta, mimbreño, cariseco, tiene los ojos tiernos, barba negra y poblada, de unos treinta y dos años de edad y de color moreno, y viste pantalón de pana labrada de color café, bastante ajustado, faja negra, blusa de tela clara y rayada, zapatos negros y gorra de paño y otras veces pañuelo á la cabeza.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ]
+  },
+  {
+   "key": "p3",
+   "source": "s1",
+   "page": "932",
+   "text": "D. Enrique Gómez de la Tía y Padilla, Juez de instrucción de esta villa y su partido. En virtud de la presente se cita, llama y emplaza á Rafael Pozo Jiménez, hijo de Antonio y de María, natural de Coín, vecino de Málaga, domiciliado junto al cuartel de Carabineros en la barriada del Palodús, jornalero, de treinta y ocho años de edad y de estatura regular, pelo castaño algo entrecano, ojos melados, nariz regular, boca inclinada á la izquierda, barba regular, por ignorarse cuál sea su paradero en la actualidad, si bien aparece reside en Málaga reunido con una mujer, de ejercicio quincallera, con el fin de que dentro del término de veinte días comparezca ante este Juzgado, al objeto de hacerle cierta notificación en la causa que se le instruye sobre amenazas á Carmen Espejo Ruiz; apercibido que de no verificarlo será declarado rebelde y le parará el perjuicio que haya lugar. Al mismo tiempo ruego y encargo á todas las Autoridades, así civiles como militares y demás dependientes de la policía judicial, procedan á la busca y captura de Rafael Pozo Jiménez, remitiéndolo, caso de ser habido, á la cárcel de esta cabeza de partido con las seguridades convenientes, dándome de ello el oportuno aviso. Dado en Colmenar de Málaga á 1.º de Diciembre de 1888.=Enrique Gómez de la Tía.=El Secretario, Antonio Rojas.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ]
+  },
+  {
+   "key": "p4",
+   "source": "s2",
+   "page": "620",
+   "text": "El Sr. Juez de instrucción de este partido de Cangas de Onís, en la causa que instruye sobre hurto de una tralla y collar con campanillas, acordó en proveído de ayer, se cite al conocido por Periquito el del despoblado de las Rozas de Villanueva, de este término municipal de Cangas de Onís, y á Antonio López, quincallero ambulante, de ignorado paradero, para que dentro del término de diez días, á contar desde la inserción en el Boletín oficial de la provincia y GACETA DE MADRID, comparezcan en este Juzgado de instrucción, hora de las once de la mañana, para prestar declaración; advertidos de la obligación que tienen de concurrir á este primer llamamiento bajo la multa de 5 á 50 pesetas. Cangas de Onís 19 de Febrero de 1888.=V.º B.º=Mira.=El Escribano de actuaciones, Gregorio Frade.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ]
+  },
+  {
+   "key": "p5",
+   "source": "s3",
+   "page": "211",
+   "text": "D. Julián Callejas López, Juez de instrucción de esta ciudad y su partido. Por el presente, y en diligencias que se siguen para su ejecución del auto fecha 29 de Marzo último, dictado por la Sala de lo criminal de la Audiencia de Ubeda en causa sobre robo y juegos prohibidos contra Pedro Linares Relaño, natural de Bujalance, mayor de edad, maestro espartero, y Rafael Murcia Domínguez, natural de Granada, también mayor de edad, quincallero, cito, llamo y emplazo á expresados dos sujetos, quienes en el término de quince días, siguientes al de la inserción de este edicto en los Boletines oficiales de esta provincia, Málaga, Córboba y Granada, y tambien en la GACETA DE MADRID, se presentarán ante este Juzgado á recoger las carteras de bolsillo, cédulas personales y una carta, que fueron ocupadas á los mismos y está mandado les sean devueltas; apercibidos que de no verificarlo les parará el perjuicio á que hubiere lugar. Dado en Villacarrillo á 9 de Octubre de 1889.=Julián Callejas.=Por su mandado, Antonio Manjón Magaña.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ]
+  },
+  {
+   "key": "p6",
+   "source": "s4",
+   "page": "718",
+   "text": "D. Millán Díaz y Medina, Juez de instrucción de este partido. Por la presente se cita y llama á Cristóbal García Guité, de unos sesenta años de edad, alto, canoso, desertor de presidio, y á José Villanolla, conocido por el Rubio, de unos veintiocho á treinta años, grueso y bajo de cuerpo, de oficio quincallero, á fin de que en el término de quince días, á contar desde la inserción de esta requisitoria en la GACETA DE MADRID, se presenten en este Juzgado á responder de los cargos que les resultan en causa por robo de caballerías, un aparejo y dos reatas de la venta de Puerto León, término de Almonaster; apercibidos que de no hacerlo serán declarados rebeldes y les parará el perjuicio que haya lugar en derecho.",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ]
+  },
+  {
+   "key": "p7",
+   "source": "s5",
+   "page": "270",
+   "text": "hija de Bautista y de Polonia, casada con Bautista Valdés, natural de Ermua, partido de Durango, provincia de Vizcaya, sin vecindad fija, y de profesión quincallera ambulante; á Juan Garmendia Echevarría, de veinticinco años, hijo de Francisco y María, soltero, natural de Bilbao, provincia de Vizcaya, ambulante, sin domicilio y profesión engarzador, y á Felipa Valdés Jiménez, de diez y nueve años de edad, hija de Bautista y Polonia, soltera, natural de Isasondo, partido de Tolosa, provincia de Guipúzcoa, sin vecindad fija y profesión ambulante, todos sin instrucción, cuyas señas particulares se expresan á continuación, procesados en causa sobre hurto de dos gallinas, que pende ante este Juzgado, en libertad provisional los tres primeros, mediante no haberse presentado en este Juzgado en 31 de Diciembre último, como se les ordenó, y á ello se obligaron, y presa provisionalmente en la cárcel de este partido la última, de la que se fugó la noche del 13 de Diciembre último;",
+   "words_by": "document",
+   "read_from": "image",
+   "languages": [
+    "es"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-03c10423161e",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The notice calls the five «quincalleros»."
+  },
+  {
+   "claim": "H-2f4e128dd3f5",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The notice calls the five «quincalleros»."
+  },
+  {
+   "claim": "H-59fe85f70bd2",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The notice calls the five «quincalleros»."
+  },
+  {
+   "claim": "H-f548db942991",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The notice calls the five «quincalleros»."
+  },
+  {
+   "claim": "H-f725b0ef190b",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The notice calls the five «quincalleros»."
+  },
+  {
+   "claim": "H-1f0cc6b6c0cc",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The notice calls the five «quincalleros»."
+  },
+  {
+   "claim": "H-409a20c5ce30",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The notice calls the five «quincalleros»."
+  },
+  {
+   "claim": "H-7fbc72aa6e8b",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The notice calls the five «quincalleros»."
+  },
+  {
+   "claim": "H-bc9a41f7cebb",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The notice calls the five «quincalleros»."
+  },
+  {
+   "claim": "H-cef89bec0545",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The notice calls the five «quincalleros»."
+  },
+  {
+   "claim": "H-1c7fac19c9fa",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The judge looks for the five together, for the robbery at Castejón de Henares."
+  },
+  {
+   "claim": "H-27a141c493fb",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The judge looks for the five together, for the robbery at Castejón de Henares."
+  },
+  {
+   "claim": "H-2f5f19fb56af",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The judge looks for the five together, for the robbery at Castejón de Henares."
+  },
+  {
+   "claim": "H-611daf0ecd0a",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The judge looks for the five together, for the robbery at Castejón de Henares."
+  },
+  {
+   "claim": "H-a88430c2f854",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The judge looks for the five together, for the robbery at Castejón de Henares."
+  },
+  {
+   "claim": "H-03e2bbfaeeb2",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The judge looks for the five together, for the robbery at Castejón de Henares."
+  },
+  {
+   "claim": "H-388e061e3322",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The judge looks for the five together, for the robbery at Castejón de Henares."
+  },
+  {
+   "claim": "H-7c6bf27c05fb",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The judge looks for the five together, for the robbery at Castejón de Henares."
+  },
+  {
+   "claim": "H-93afeb7beb95",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The judge looks for the five together, for the robbery at Castejón de Henares."
+  },
+  {
+   "claim": "H-c69de5ae3842",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The judge looks for the five together, for the robbery at Castejón de Henares."
+  },
+  {
+   "claim": "H-0b1e34bfb89f",
+   "passage": "p2",
+   "relation": "supports",
+   "reason": "The description of each man gives it."
+  },
+  {
+   "claim": "H-8b37c803cdd9",
+   "passage": "p2",
+   "relation": "supports",
+   "reason": "The description of each man gives it."
+  },
+  {
+   "claim": "H-8636f1270a9f",
+   "passage": "p2",
+   "relation": "supports",
+   "reason": "The description of each man gives it."
+  },
+  {
+   "claim": "H-267daf5a6e9c",
+   "passage": "p2",
+   "relation": "supports",
+   "reason": "The description of each man gives it."
+  },
+  {
+   "claim": "H-91b43240d6b8",
+   "passage": "p3",
+   "relation": "supports",
+   "reason": "The notice says that he lives in Málaga «reunido con una mujer, de ejercicio quincallera»."
+  },
+  {
+   "claim": "H-72dd5612c7b6",
+   "passage": "p3",
+   "relation": "supports",
+   "reason": "The notice says that he lives in Málaga «reunido con una mujer, de ejercicio quincallera»."
+  },
+  {
+   "claim": "H-c33bd5cc6178",
+   "passage": "p3",
+   "relation": "supports",
+   "reason": "The notice says that he lives in Málaga «reunido con una mujer, de ejercicio quincallera»."
+  },
+  {
+   "claim": "H-21d866adbc93",
+   "passage": "p4",
+   "relation": "supports",
+   "reason": "The notice calls him «quincallero ambulante» and cites him to testify."
+  },
+  {
+   "claim": "H-b561a60cef1e",
+   "passage": "p4",
+   "relation": "supports",
+   "reason": "The notice calls him «quincallero ambulante» and cites him to testify."
+  },
+  {
+   "claim": "H-c6c44b5e534f",
+   "passage": "p4",
+   "relation": "supports",
+   "reason": "The notice calls him «quincallero ambulante» and cites him to testify."
+  },
+  {
+   "claim": "H-5de968019c43",
+   "passage": "p4",
+   "relation": "supports",
+   "reason": "The notice calls him «quincallero ambulante» and cites him to testify."
+  },
+  {
+   "claim": "H-026d4021d3a0",
+   "passage": "p5",
+   "relation": "supports",
+   "reason": "The edict says it of him."
+  },
+  {
+   "claim": "H-bd12f5b695ac",
+   "passage": "p5",
+   "relation": "supports",
+   "reason": "The edict says it of him."
+  },
+  {
+   "claim": "H-8ec30fe7f799",
+   "passage": "p5",
+   "relation": "supports",
+   "reason": "The edict says it of him."
+  },
+  {
+   "claim": "H-4cd92287fb7e",
+   "passage": "p5",
+   "relation": "supports",
+   "reason": "The edict says it of him."
+  },
+  {
+   "claim": "H-af3ce863c87f",
+   "passage": "p5",
+   "relation": "supports",
+   "reason": "The edict says it of him."
+  },
+  {
+   "claim": "H-338bf1b2a066",
+   "passage": "p6",
+   "relation": "supports",
+   "reason": "The notice says it."
+  },
+  {
+   "claim": "H-3b58429fa312",
+   "passage": "p6",
+   "relation": "supports",
+   "reason": "The notice says it."
+  },
+  {
+   "claim": "H-5d499000acae",
+   "passage": "p6",
+   "relation": "supports",
+   "reason": "The notice says it."
+  },
+  {
+   "claim": "H-8c34cf2495cb",
+   "passage": "p6",
+   "relation": "supports",
+   "reason": "The notice says it."
+  },
+  {
+   "claim": "H-6a019102f80f",
+   "passage": "p6",
+   "relation": "supports",
+   "reason": "The notice says it."
+  },
+  {
+   "claim": "H-95e1649d2d73",
+   "passage": "p6",
+   "relation": "supports",
+   "reason": "The notice says it."
+  },
+  {
+   "claim": "H-82fb30adbd62",
+   "passage": "p6",
+   "relation": "supports",
+   "reason": "The notice says it."
+  },
+  {
+   "claim": "H-d1aff2d3fee8",
+   "passage": "p6",
+   "relation": "supports",
+   "reason": "The notice says it."
+  },
+  {
+   "claim": "H-552a8e71b5a9",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juana Berrio."
+  },
+  {
+   "claim": "H-22c467e46e42",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juana Berrio."
+  },
+  {
+   "claim": "H-1bc7db3dad24",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juana Berrio."
+  },
+  {
+   "claim": "H-031ba7b903ac",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juana Berrio."
+  },
+  {
+   "claim": "H-adb948c42f55",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juana Berrio."
+  },
+  {
+   "claim": "H-4da5f8461b6c",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juana Berrio."
+  },
+  {
+   "claim": "H-79cd139c9ba3",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juana Berrio."
+  },
+  {
+   "claim": "H-23631b8cc240",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juana Berrio."
+  },
+  {
+   "claim": "H-2fd6fd3fa2fe",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juana Berrio."
+  },
+  {
+   "claim": "H-c425428521dc",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juana Berrio."
+  },
+  {
+   "claim": "H-61282e6424e1",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juana Berrio."
+  },
+  {
+   "claim": "H-caa4e364ab7c",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juana Berrio."
+  },
+  {
+   "claim": "H-0c7dd3884b99",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juan Garmendia."
+  },
+  {
+   "claim": "H-11a9fdf2e9e0",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juan Garmendia."
+  },
+  {
+   "claim": "H-32a76023c4d5",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juan Garmendia."
+  },
+  {
+   "claim": "H-6d78fcd186b0",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juan Garmendia."
+  },
+  {
+   "claim": "H-a16de7f57e6e",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juan Garmendia."
+  },
+  {
+   "claim": "H-932f390b8a92",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juan Garmendia."
+  },
+  {
+   "claim": "H-d5b3198d0c36",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juan Garmendia."
+  },
+  {
+   "claim": "H-404005a67303",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Juan Garmendia."
+  },
+  {
+   "claim": "H-0cecf07588e2",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Felipa Valdés."
+  },
+  {
+   "claim": "H-2033b9e31e98",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Felipa Valdés."
+  },
+  {
+   "claim": "H-2117463ee5c4",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Felipa Valdés."
+  },
+  {
+   "claim": "H-328cbf8d059b",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Felipa Valdés."
+  },
+  {
+   "claim": "H-94a313daf144",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Felipa Valdés."
+  },
+  {
+   "claim": "H-b624fbd97f45",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Felipa Valdés."
+  },
+  {
+   "claim": "H-d0473798efbc",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Felipa Valdés."
+  },
+  {
+   "claim": "H-eb2cfdcfcb60",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "The notice says it of Felipa Valdés."
+  }
+ ],
+ "corrections": [
+  {
+   "about": "E-4d40ca009c18",
+   "what": "title_es",
+   "before": "Requisitoria o edicto de Sigüenza: robo en Castejón de Henares, 19-20 noviembre 1888",
+   "after": "El juez de Sigüenza busca a cinco quincalleros por un robo en Castejón de Henares el 19-20 de noviembre de 1888",
+   "reason": "Leído en la imagen de la página el 26 de diciembre de 2026.",
+   "cause": "omitted_context",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "E-4d40ca009c18",
+   "what": "description_es",
+   "before": "Gaceta de Madrid, 1888/356. Asuntos recogidos: robo en Castejón de Henares, 19-20 noviembre 1888",
+   "after": "Fue un robo en Castejón de Henares, en la noche del 19 al 20 de noviembre de 1888. El juez los conocía solo por los apodos, el Apolinar, el Patas, el Tocón y el Navarro, y del quinto ni eso. Describe la ropa y la cara de cada uno, y dice que tres eran hermanos. Mandó llevarlos presos a Sigüenza. (Gaceta de Madrid, 1888/356)",
+   "reason": "Leído en la imagen de la página el 26 de diciembre de 2026.",
+   "cause": "omitted_context",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "E-af081b4eb685",
+   "what": "title_es",
+   "before": "Requisitoria o edicto de Cangas de Onís: citado",
+   "after": "El juez de Cangas de Onís llama a declarar al quincallero Antonio López y a Periquito",
+   "reason": "Leído en la imagen de la página el 26 de diciembre de 2026.",
+   "cause": "omitted_context",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "E-af081b4eb685",
+   "what": "description_es",
+   "before": "Gaceta de Madrid, 1888/063. Asuntos recogidos: citado",
+   "after": "Había causa por el hurto de una tralla (un látigo) y un collar con campanillas. El aviso no los acusa. Si no iban, tenían que pagar entre 5 y 50 pesetas. (Gaceta de Madrid, 1888/063)",
+   "reason": "Leído en la imagen de la página el 26 de diciembre de 2026.",
+   "cause": "omitted_context",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "E-88b1e18ecdb3",
+   "what": "title_es",
+   "before": "Requisitoria o edicto de Villacarrillo: robo y juegos prohibidos",
+   "after": "El juez de Villacarrillo llama a Rafael Murcia y Pedro Linares para devolverles sus carteras",
+   "reason": "Leído en la imagen de la página el 26 de diciembre de 2026. El aviso no los busca para prenderlos.",
+   "cause": "wrong_inference",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "E-88b1e18ecdb3",
+   "what": "description_es",
+   "before": "Gaceta de Madrid, 1889/295. Asuntos recogidos: robo y juegos prohibidos",
+   "after": "Habían tenido causa por robo y juegos prohibidos en la Audiencia de Úbeda. El 29 de marzo de 1889 un auto de ese tribunal mandó devolverles las carteras, las cédulas y una carta que les habían quitado. El aviso no dice cómo acabó la causa. (Gaceta de Madrid, 1889/295)",
+   "reason": "Leído en la imagen de la página el 26 de diciembre de 2026.",
+   "cause": "wrong_inference",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "E-c409d4fadf0e",
+   "what": "description_es",
+   "before": "Gaceta de Madrid, 1887/248. Asuntos recogidos: robo de caballerías en la feria",
+   "after": "Se llevaron caballerías, un aparejo y dos reatas de la venta de Puerto León, en Almonaster. El aviso es del 31 de agosto de 1887 y repite otro del 19 de agosto. De los dos buscados, aquí solo llama quincallero a José Villanolla. (Gaceta de Madrid, 1887/248)",
+   "reason": "Leído en la imagen de la página el 26 de diciembre de 2026.",
+   "cause": "omitted_context",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-3fc1b79cf41b",
+   "what": "summary_es",
+   "before": "el Apolinar, quincallero, de 25 años. Buscado o procesado por: robo en Castejón de Henares, 19-20 noviembre 1888. Sigüenza, 1888-12-21.",
+   "after": "El Apolinar, quincallero y mimbreño, de unos 25 años. En diciembre de 1888 el juez de Sigüenza lo buscaba con otros cuatro por un robo en Castejón de Henares el 19-20 de noviembre. El juez no sabía su apellido. El aviso salió el 21-12-1888.",
+   "reason": "Leído en la imagen de la página el 26 de diciembre de 2026.",
+   "cause": "omitted_context",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-431345a97f11",
+   "what": "summary_es",
+   "before": "el Patas, quincallero. Buscado o procesado por: robo en Castejón de Henares, 19-20 noviembre 1888. Sigüenza, 1888-12-21.",
+   "after": "El Patas, quincallero, de 25 o 26 años, hermano del Tocón y del Navarro. En diciembre de 1888 el juez de Sigüenza lo buscaba con otros cuatro por un robo en Castejón de Henares el 19-20 de noviembre. El aviso salió el 21-12-1888.",
+   "reason": "Leído en la imagen de la página el 26 de diciembre de 2026.",
+   "cause": "omitted_context",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-a23d9f5c3fd4",
+   "what": "summary_es",
+   "before": "el Tocón, quincallero, de 40 años. Buscado o procesado por: robo en Castejón de Henares, 19-20 noviembre 1888. Sigüenza, 1888-12-21.",
+   "after": "El Tocón, quincallero, de unos 40 años, hermano del Patas y del Navarro. En diciembre de 1888 el juez de Sigüenza lo buscaba con otros cuatro por un robo en Castejón de Henares el 19-20 de noviembre. El aviso salió el 21-12-1888.",
+   "reason": "Leído en la imagen de la página el 26 de diciembre de 2026.",
+   "cause": "omitted_context",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-2daf7b72e080",
+   "what": "summary_es",
+   "before": "el Navarro, quincallero. Buscado o procesado por: robo en Castejón de Henares, 19-20 noviembre 1888. Sigüenza, 1888-12-21.",
+   "after": "El Navarro, quincallero, de unos 32 años, hermano del Patas y del Tocón. En diciembre de 1888 el juez de Sigüenza lo buscaba con otros cuatro por un robo en Castejón de Henares el 19-20 de noviembre. El aviso salió el 21-12-1888.",
+   "reason": "Leído en la imagen de la página el 26 de diciembre de 2026.",
+   "cause": "omitted_context",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-b88d9035d05d",
+   "what": "summary_es",
+   "before": "Sin nombre, quincallero. Buscado o procesado por: robo en Castejón de Henares, 19-20 noviembre 1888. Sigüenza, 1888-12-21.",
+   "after": "Quincallero y mimbreño, de unos 32 años. En diciembre de 1888 el juez de Sigüenza lo buscaba con otros cuatro por un robo en Castejón de Henares el 19-20 de noviembre, sin saber su nombre ni su apodo. El aviso salió el 21-12-1888.",
+   "reason": "Leído en la imagen de la página el 26 de diciembre de 2026.",
+   "cause": "omitted_context",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-35741ece0e2e",
+   "what": "summary_es",
+   "before": "Sin nombre, quincallera. Acompaña a Rafael Pozo Jiménez, jornalero. Málaga, 1888-12-21.",
+   "after": "Quincallera que vivía en Málaga con el jornalero Rafael Pozo Jiménez en 1888. El juez de Colmenar buscaba a él, por amenazas a otra mujer. A ella el aviso, que salió el 21-12-1888, no la acusa ni la nombra.",
+   "reason": "Leído en la imagen de la página el 26 de diciembre de 2026. La ficha la ponía en el aviso de Sigüenza sobre un robo, que es otro de la misma Gaceta.",
+   "cause": "entry",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-ca8e7aa420bc",
+   "what": "summary_es",
+   "before": "Rafael Murcia Domínguez, quincallero, natural de Granada. Buscado o procesado por: robo y juegos prohibidos. Villacarrillo, 1889-10-22.",
+   "after": "Rafael Murcia Domínguez, quincallero, natural de Granada. Tuvo causa por robo y juegos prohibidos con Pedro Linares Relaño. En octubre de 1889 el juez de Villacarrillo lo llamó para devolverle la cartera, la cédula y una carta que le habían quitado. El aviso salió el 22-10-1889.",
+   "reason": "Leído en la imagen de la página el 26 de diciembre de 2026.",
+   "cause": "wrong_inference",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-9db7c0ad5ae7",
+   "what": "summary_es",
+   "before": "Antonio López, quincallero ambulante. Citado. Cangas de Onís, 1888-03-03.",
+   "after": "Antonio López, quincallero ambulante. En febrero de 1888 el juez de Cangas de Onís lo llamó a declarar en una causa por el hurto de una tralla y un collar con campanillas. El aviso, que salió el 03-03-1888, no lo acusa.",
+   "reason": "Leído en la imagen de la página el 26 de diciembre de 2026.",
+   "cause": "omitted_context",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-df05b55ae3dd",
+   "what": "status",
+   "before": "current",
+   "after": "refuted",
+   "reason": "Error nuestro: esta mujer sale en el aviso del juez de Colmenar (página 932), y no en el de Sigüenza sobre el robo de Castejón de Henares (página 935).",
+   "cause": "entry",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-88d888ddd056",
+   "what": "status",
+   "before": "current",
+   "after": "refuted",
+   "reason": "Error nuestro sobre este aviso: en la imagen, «de oficio quincallero» va detrás de José Villanolla y en singular. De Cristóbal García dice «desertor de presidio». Que era quincallero lo dice el otro aviso de la misma causa (Gaceta de Madrid, 1887/231), y esa afirmación sigue.",
+   "cause": "misreading",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-7b29c09e5162",
+   "what": "status",
+   "before": "current",
+   "after": "refuted",
+   "reason": "Error nuestro sobre este aviso: en la imagen, «de oficio quincallero» va detrás de José Villanolla y en singular. De Cristóbal García dice «desertor de presidio». Que era quincallero lo dice el otro aviso de la misma causa (Gaceta de Madrid, 1887/231), y esa afirmación sigue.",
+   "cause": "misreading",
+   "corrected_on": "2026-12-26"
+  }
+ ]
+}

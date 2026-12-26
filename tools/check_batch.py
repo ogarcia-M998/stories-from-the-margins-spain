@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Checks a contribution.   python3 tools/check_batch.py contributions/<folder> [another folder…]
-It reads every batch (*.json, except places.json, lives.json and arguments.json) of the folder, with the reports that the batch names, which are looked for inside contributions/.
+It reads every batch (*.json, except places.json, places-corrections.json, lives.json and arguments.json) of the folder, with the reports that the batch names, which are looked for inside contributions/.
 It says whether the batch is well formed and warns of what is unlikely. It cannot say whether it is true."""
 import sys,os,glob,json,re
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE)
@@ -9,7 +9,7 @@ import validate as VA, find, passages as PS, vocabulary as V_
 from lib import source_key
 def files(arg):
     if os.path.isfile(arg): return [arg]
-    return sorted(p for p in glob.glob(os.path.join(arg,'*.json')) if os.path.basename(p)not in('places.json','lives.json','arguments.json'))
+    return sorted(p for p in glob.glob(os.path.join(arg,'*.json')) if os.path.basename(p)not in('places.json','places-corrections.json','lives.json','arguments.json'))
 def places(p):
     """The coordinates of new places"""
     d=json.load(open(p,encoding='utf-8')); L=d.get('places') or []; bad=[]
@@ -94,6 +94,14 @@ def without_words(d):
     for (read,w),L in sorted(miss.items(),reverse=True):
         (T if read else A).append(f'{len(L)} claims about {w} do not show the words they rest on'+(', although the document was read' if read else ' (known through a study or a catalogue: quote it if you can)')+f': {", ".join(L[:6])}'+(' and others' if len(L)>6 else '')+'. Add "quote", or a link to a passage, or a note that begins "No transcription:" and says why')
     return E,A,(n,k)
+def corrected_places(p):
+    """places-corrections.json: {place: {lat, lon, checked, reason…}}. Every correction says why, and is about a place that we have"""
+    known={r[0] for r in find.db().execute('SELECT id FROM places')}; bad=[]
+    for i,x in json.load(open(p,encoding='utf-8')).items():
+        if i not in known: bad.append(f'{i}: no place has that identifier')
+        if not str(x.get('reason') or '').strip(): bad.append(f'{i}: it does not say why ("reason")')
+        if ('lat' in x)!=('lon' in x) or 'lat' in x and not (-90<=x['lat']<=90 and -180<=x['lon']<=180): bad.append(f'{i}: lat and lon go together, and are degrees')
+    return bad
 def loaded():
     """-> the batches that are already in the database, and since which release"""
     p=os.path.join(BASE,'contributions','LOADED.md')
@@ -104,7 +112,8 @@ def main(args):
     for arg in args:
         F=files(arg)
         if os.path.exists(os.path.join(arg,'arguments.json')): print(f'{arg}: '+('only arguments here' if not F else 'there are arguments too')+f'. Check them with: python3 tools/check_arguments.py {arg}')
-        elif not F: print(arg+': no batch here (a .json file)'); wrong=1
+        elif not F and not os.path.exists(os.path.join(arg,'places-corrections.json')): print(arg+': no batch here (a .json file)'); wrong=1
+        if os.path.isdir(arg) and os.path.exists(os.path.join(arg,'places-corrections.json')): q=os.path.join(arg,'places-corrections.json'); b=corrected_places(q); print(f'{q}: {len(b)} errors'); [print('  ERROR',x) for x in b]; wrong|=bool(b)
         for p in F:
             try: d=json.load(open(p,encoding='utf-8'))
             except Exception as x: print(f'{p}: unreadable JSON: {x}'); wrong=1; continue
