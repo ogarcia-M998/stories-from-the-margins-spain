@@ -1,0 +1,2986 @@
+{
+ "schema": 3,
+ "batch": "gitanos-el-puerto-1745-1749-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-el-puerto-1745-1749-01/report.md"
+ ],
+ "notes": "Familias gitanas de El Puerto de Santa María en las redadas de 1745 y 1749, de un solo artículo sin signaturas.",
+ "sources": {
+  "ar": {
+   "type": "article",
+   "title": "L. Suárez Ávila, Los gitanos de El Puerto de Santa María en tiempos del Marqués de la Ensenada, Revista de Historia de El Puerto 70 (2023), pp. 71-84",
+   "date": "2023",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9074756.pdf",
+   "method": "study",
+   "note": "Es el texto de una conferencia. No da signaturas. Dice que los nombres de 1749 están en los autos generales que se formaron desde el 31 de julio."
+  }
+ },
+ "persons": {
+  "bm": {
+   "name": "Bartolomé Morón",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. Lo prendieron en El Puerto de Santa María en la redada de septiembre de 1745 con sus hijos y un hermano. El artículo no nombra a los hijos."
+  },
+  "bmm": {
+   "name": "Bartolomé Miguel Morón",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano de El Puerto de Santa María, preso en 1745. A él lo mandaron a los presidios como gastador, no a las minas."
+  },
+  "jma": {
+   "name": "Jerónimo Mateo",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano de El Puerto de Santa María, preso en 1745. Lo mandaron a los presidios como gastador, no a las minas."
+  },
+  "jgm": {
+   "name": "Jerónimo Gabriel Morón",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano de El Puerto de Santa María, preso en las minas de Almadén. Estaba enfermo de gravedad y pidió que lo pasaran a La Carraca. No se lo concedieron."
+  },
+  "pb": {
+   "name": "Pedro Bermúdez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. Marido de María Campos, la Cautiva. Lo prendieron en El Puerto de Santa María en la redada de septiembre de 1745 y lo mandaron cuatro años a las minas de Almadén. Iba con sus dos hijos."
+  },
+  "mc": {
+   "name": "María Campos",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "La llamaban la Cautiva. Madre de Pedro Bermúdez, Cantoral, uno de los gitanos de El Puerto de Santa María presos en 1745.",
+   "spellings": [
+    "La Cautiva"
+   ]
+  },
+  "pb2": {
+   "name": "Pedro Bermúdez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, a quien llamaban Cantoral. Hijo de Pedro Bermúdez y de María Campos. Estuvo seis años preso en África por una pelea con Juan de Soto. En 1745 lo prendieron en El Puerto de Santa María con su padre y su hermano, y en Almadén participó en la muerte de otro forzado.",
+   "spellings": [
+    "Cantoral"
+   ]
+  },
+  "phb": {
+   "name": "[otro hijo de Pedro Bermúdez, preso en El Puerto en 1745]",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. Lo prendieron en El Puerto de Santa María en la redada de septiembre de 1745 y lo mandaron cuatro años a las minas de Almadén. Iba con su padre, Pedro Bermúdez, y con su hermano Cantoral. El artículo no da su nombre."
+  },
+  "jso": {
+   "name": "Juan de Soto",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Se peleó con Pedro Bermúdez, Cantoral, antes de 1745. Por aquella riña mandaron a Cantoral seis años a África."
+  },
+  "jpi": {
+   "name": "José Pisón",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Forzado de las minas de Almadén. Lo mataron otros presos, entre ellos Pedro Bermúdez, Cantoral."
+  },
+  "fr": {
+   "name": "Francisco Romero",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, a quien llamaban Ballato. Lo prendieron en El Puerto de Santa María en la redada de septiembre de 1745 y lo mandaron cuatro años a las minas de Almadén. Iba con sus hermanos Cristóbal y Blas.",
+   "spellings": [
+    "Ballato"
+   ]
+  },
+  "cr": {
+   "name": "Cristóbal Romero",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. Lo prendieron en El Puerto de Santa María en la redada de septiembre de 1745 y lo mandaron cuatro años a las minas de Almadén. Iba con sus hermanos Francisco y Blas."
+  },
+  "br": {
+   "name": "Blas Romero",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. Lo prendieron en El Puerto de Santa María en la redada de septiembre de 1745 y lo mandaron cuatro años a las minas de Almadén. Iba con sus hermanos Francisco y Cristóbal."
+  },
+  "bs": {
+   "name": "Blas Suárez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. Lo prendieron en El Puerto de Santa María en la redada de septiembre de 1745 y lo mandaron cuatro años a las minas de Almadén. Iba con su hijo Juan, Salomón, y con su yerno Francisco Jiménez."
+  },
+  "jl": {
+   "name": "Juan López Suárez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, a quien llamaban Salomón. Hijo de Blas Suárez. Lo prendieron en El Puerto de Santa María en la redada de septiembre de 1745 y lo mandaron cuatro años a las minas de Almadén. Allí ayudó a calmar un motín y pidió que lo pasaran a La Carraca. No se lo concedieron, aunque estaba enfermo de gravedad.",
+   "spellings": [
+    "Salomón"
+   ]
+  },
+  "fj": {
+   "name": "Francisco Jiménez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. Yerno de Blas Suárez. Lo prendieron en El Puerto de Santa María en la redada de septiembre de 1745 y lo mandaron cuatro años a las minas de Almadén."
+  },
+  "hbs": {
+   "name": "[hija de Blas Suárez, mujer de Francisco Jiménez, 1745]",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Mujer del gitano Francisco Jiménez e hija de Blas Suárez. El artículo no la nombra. La conocemos porque llama yerno a Francisco."
+  },
+  "fv": {
+   "name": "Fernando Vargas",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. Lo prendieron en El Puerto de Santa María en la redada de septiembre de 1745 y lo mandaron cuatro años a las minas de Almadén. Iba con sus hijos Antonio y Juan."
+  },
+  "av": {
+   "name": "Antonio Vargas",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. Lo prendieron en El Puerto de Santa María en la redada de septiembre de 1745 y lo mandaron cuatro años a las minas de Almadén. Iba con su padre, Fernando, y con su hermano Juan."
+  },
+  "jv": {
+   "name": "Juan Vargas",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. Lo prendieron en El Puerto de Santa María en la redada de septiembre de 1745 y lo mandaron cuatro años a las minas de Almadén. Iba con su padre, Fernando, y con su hermano Antonio."
+  },
+  "ac": {
+   "name": "Andrés Contreras",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. Lo prendieron en El Puerto de Santa María en la redada de septiembre de 1745 y lo mandaron cuatro años a las minas de Almadén."
+  },
+  "jpa": {
+   "name": "Juan Pascual",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. Lo prendieron en El Puerto de Santa María en la redada de septiembre de 1745 y lo mandaron cuatro años a las minas de Almadén."
+  },
+  "jf": {
+   "name": "Juan de Fuentes",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, a quien llamaban Rentero. Lo prendieron en El Puerto de Santa María en la redada de septiembre de 1745 y lo mandaron cuatro años a las minas de Almadén. Antes que a otros le concedieron pasar a La Carraca.",
+   "spellings": [
+    "Rentero"
+   ]
+  },
+  "ms": {
+   "name": "Manuel Suárez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. Lo prendieron en El Puerto de Santa María en la redada de septiembre de 1745 y lo mandaron cuatro años a las minas de Almadén. Era hermano de Francisco Suárez."
+  },
+  "fs": {
+   "name": "Francisco Suárez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, a quien llamaban Porriana. Lo prendieron en El Puerto de Santa María en la redada de septiembre de 1745 y lo mandaron cuatro años a las minas de Almadén. Era hermano de Manuel Suárez.",
+   "spellings": [
+    "Porriana"
+   ]
+  },
+  "mj": {
+   "name": "Manuel Jiménez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Lo llamaban Periñán. Preso en las minas de Almadén, casado con la gitana María Francisca, la Berrenda. Decía que no era gitano, sino de Cuba.",
+   "spellings": [
+    "Periñán"
+   ]
+  },
+  "mf": {
+   "name": "María Francisca",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana, a quien llamaban la Berrenda. Mujer de Manuel Jiménez, Periñán. La prendieron en El Puerto de Santa María en 1745.",
+   "spellings": [
+    "La Berrenda"
+   ]
+  },
+  "mlj": {
+   "name": "Manuel López Jiménez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano de El Puerto de Santa María, preso en las minas de Almadén. Con Juan López Suárez calmó un motín. Pidió que lo pasaran a La Carraca y no se lo concedieron."
+  },
+  "mjj": {
+   "name": "Manuel José Jiménez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano de El Puerto de Santa María, preso en las minas de Almadén, enfermo de gravedad."
+  },
+  "drj": {
+   "name": "Diego Ramón Jiménez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano de El Puerto de Santa María. Murió preso en Almadén, donde lo habían mandado a las minas."
+  },
+  "jtb": {
+   "name": "Juan Tomás Bermúdez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano de El Puerto de Santa María. Murió preso en Almadén, donde lo habían mandado a las minas."
+  },
+  "pcr": {
+   "name": "Pedro Cristóbal",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano de El Puerto de Santa María. Murió preso en Almadén, donde lo habían mandado a las minas."
+  },
+  "jpe": {
+   "name": "Juan Pereira",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gallego que trabajaba en las fraguas de los gitanos de El Puerto de Santa María. En 1745 lo prendieron con ellos, aunque no era gitano."
+  },
+  "lm": {
+   "name": "Lorenzo Montoya",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Natural de Arcos. En 1745 estaba en El Puerto de Santa María comprando materiales y dormía en casa de un herrero gitano amigo suyo. Lo prendieron. Enseñó sus licencias para viajar y no lo mandaron a las minas."
+  },
+  "ro": {
+   "name": "Roque Monje",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Herrero gitano de El Puerto de Santa María. Se casó con María, la Rapada. En julio de 1749 lo prendieron y le embargaron las herramientas. Debía dos meses de alquiler de la herrería."
+  },
+  "mr": {
+   "name": "María",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "La llamaban la Rapada. Mujer del herrero gitano Roque Monje, de El Puerto de Santa María.",
+   "spellings": [
+    "La Rapada"
+   ]
+  },
+  "jca": {
+   "name": "Juan Carando",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Herrero gitano de El Puerto de Santa María. En 1749 le embargaron las herramientas. El catastro de Ensenada lo vuelve a poner como herrero."
+  },
+  "dj": {
+   "name": "Diego Jiménez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Picador de caballos de El Puerto de Santa María, con casa junto a la Fuente del Muelle. Se casó con Luisa de la Sera y tuvieron dos hijas. En 1749 el embargo de los gitanos empezó por él. Tenía una guitarra y dos tiples."
+  },
+  "ls": {
+   "name": "Luisa de la Sera",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Mujer del picador de caballos Diego Jiménez, de El Puerto de Santa María. Tenían dos hijas en 1749."
+  },
+  "pj": {
+   "name": "Paula Jiménez",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hija de Diego Jiménez y de Luisa de la Sera, de El Puerto de Santa María, en 1749."
+  },
+  "jj": {
+   "name": "Juana Jiménez",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hija de Diego Jiménez y de Luisa de la Sera, de El Puerto de Santa María, en 1749."
+  },
+  "as": {
+   "name": "Ana Suárez",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana, viuda de Juan Jiménez. Tenía una parte de una casa en la calle de la Rosa, en El Puerto de Santa María. En la redada de julio de 1749 no la encontraron. Se había ido trece días antes. Le embargaron la casa."
+  },
+  "jji": {
+   "name": "Juan Jiménez",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Marido de Ana Suárez, gitana de El Puerto de Santa María. En 1749 ya había muerto."
+  },
+  "go": {
+   "name": "Gaspar de la Oliva",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, dueño de una casa en la calle Espelete de El Puerto de Santa María. Se la embargaron en 1749."
+  },
+  "af": {
+   "name": "Antonia Fernández",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana presa en El Puerto de Santa María en 1749, recién parida. El 5 de agosto le llevaron a la cárcel un colchón, una sábana, una almohada y una manta de los bienes embargados."
+  },
+  "mji": {
+   "name": "María Jiménez",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana presa en El Puerto de Santa María en 1749. Criaba al pecho a su hija Francisca Gabriela, de año y medio, y por eso se la devolvieron."
+  },
+  "fg": {
+   "name": "Francisca Gabriela",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Niña gitana de año y medio. La sacaron con otros del monasterio de la Victoria en agosto de 1749 y la dejaron con su madre, María Jiménez, que la criaba."
+  },
+  "jcp": {
+   "name": "Juan del Castillo Pastrana",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Presbítero de El Puerto de Santa María. Alquilaba a Roque Monje el local de su herrería, y en 1749 reclamó dos meses de renta."
+  }
+ },
+ "claims": [
+  {
+   "subject": "bm",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "La lista de los gitanos portuenses aprehendidos es: Bartolomé Morón con sus hijos y un hermano; Pedro Bermúdez, apresado con sus dos hijos, uno conocido como Cantoral"
+  },
+  {
+   "subject": "bm",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es: Bartolomé Morón con sus hijos y un hermano; Pedro Bermúdez, apresado con sus dos hijos, uno conocido como Cantoral",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "pb",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "La lista de los gitanos portuenses aprehendidos es: Bartolomé Morón con sus hijos y un hermano; Pedro Bermúdez, apresado con sus dos hijos, uno conocido como Cantoral"
+  },
+  {
+   "subject": "pb",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es: Bartolomé Morón con sus hijos y un hermano; Pedro Bermúdez, apresado con sus dos hijos, uno conocido como Cantoral",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "pb2",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "La lista de los gitanos portuenses aprehendidos es: Bartolomé Morón con sus hijos y un hermano; Pedro Bermúdez, apresado con sus dos hijos, uno conocido como Cantoral"
+  },
+  {
+   "subject": "pb2",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es: Bartolomé Morón con sus hijos y un hermano; Pedro Bermúdez, apresado con sus dos hijos, uno conocido como Cantoral",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "phb",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "La lista de los gitanos portuenses aprehendidos es: Bartolomé Morón con sus hijos y un hermano; Pedro Bermúdez, apresado con sus dos hijos, uno conocido como Cantoral"
+  },
+  {
+   "subject": "phb",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es: Bartolomé Morón con sus hijos y un hermano; Pedro Bermúdez, apresado con sus dos hijos, uno conocido como Cantoral",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "fr",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan"
+  },
+  {
+   "subject": "fr",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "cr",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan"
+  },
+  {
+   "subject": "cr",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "br",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan"
+  },
+  {
+   "subject": "br",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "bs",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan"
+  },
+  {
+   "subject": "bs",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "jl",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan"
+  },
+  {
+   "subject": "jl",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "fj",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan"
+  },
+  {
+   "subject": "fj",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "fv",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan"
+  },
+  {
+   "subject": "fv",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "av",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan"
+  },
+  {
+   "subject": "av",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "jv",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan"
+  },
+  {
+   "subject": "jv",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "ac",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Andrés Contreras, Juan Pascual y Juan de Fuentes, alias Rentero, a los hermanos Manuel y Francisco Suárez, alias Porriana"
+  },
+  {
+   "subject": "ac",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "jpa",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Andrés Contreras, Juan Pascual y Juan de Fuentes, alias Rentero, a los hermanos Manuel y Francisco Suárez, alias Porriana"
+  },
+  {
+   "subject": "jpa",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "jf",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Andrés Contreras, Juan Pascual y Juan de Fuentes, alias Rentero, a los hermanos Manuel y Francisco Suárez, alias Porriana"
+  },
+  {
+   "subject": "jf",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "ms",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Andrés Contreras, Juan Pascual y Juan de Fuentes, alias Rentero, a los hermanos Manuel y Francisco Suárez, alias Porriana"
+  },
+  {
+   "subject": "ms",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "fs",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Andrés Contreras, Juan Pascual y Juan de Fuentes, alias Rentero, a los hermanos Manuel y Francisco Suárez, alias Porriana"
+  },
+  {
+   "subject": "fs",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "bmm",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Bartolomé Miguel Morón y Jerónimo Mateo que fueron enviados como gastadores a los presidios"
+  },
+  {
+   "subject": "jma",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Bartolomé Miguel Morón y Jerónimo Mateo que fueron enviados como gastadores a los presidios"
+  },
+  {
+   "subject": "jpe",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Fueron estos el gallego Juan Pereira que trabajaba en las fraguas de los gitanos y Lorenzo Montoya, natural de Arcos que acudió a El Puerto a comprar materiales"
+  },
+  {
+   "subject": "lm",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 77",
+   "quote": "Fueron estos el gallego Juan Pereira que trabajaba en las fraguas de los gitanos y Lorenzo Montoya, natural de Arcos que acudió a El Puerto a comprar materiales"
+  },
+  {
+   "subject": "mf",
+   "predicate": "takes_part_in",
+   "object": "r45",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 78",
+   "quote": "Manuel Jiménez , alias Periñán, casado con la gitana María Francisca, alias La Berrenda, de las detenidas en El Puerto en 1745, dice no ser gitano, sino oriundo de Cuba"
+  },
+  {
+   "subject": "mf",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "Manuel Jiménez , alias Periñán, casado con la gitana María Francisca, alias La Berrenda, de las detenidas en El Puerto en 1745, dice no ser gitano, sino oriundo de Cuba",
+   "term": "gitana",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "mj",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "Manuel Jiménez , alias Periñán, casado con la gitana María Francisca, alias La Berrenda, de las detenidas en El Puerto en 1745, dice no ser gitano, sino oriundo de Cuba",
+   "term": "gitano",
+   "stance": "denies",
+   "speaker": "self",
+   "speaker_id": "mj",
+   "note": "Lo decía él. El artículo lo cuenta entre los gitanos de El Puerto presos en Almadén."
+  },
+  {
+   "subject": "jgm",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "De todos los gitanos portuenses presos en las Minas",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "mlj",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "De todos los gitanos portuenses presos en las Minas",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "mjj",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "De todos los gitanos portuenses presos en las Minas",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "drj",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "alguno de los gitanos portuenses como Diego Ramón Jiménez, Juan Tomás Bermúdez, Pedro Cristóbal y muchos otros, yacen muertos, en tierras de Almadén",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "jtb",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "alguno de los gitanos portuenses como Diego Ramón Jiménez, Juan Tomás Bermúdez, Pedro Cristóbal y muchos otros, yacen muertos, en tierras de Almadén",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "pcr",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "alguno de los gitanos portuenses como Diego Ramón Jiménez, Juan Tomás Bermúdez, Pedro Cristóbal y muchos otros, yacen muertos, en tierras de Almadén",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "bmm",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "deduced",
+   "quote": "La lista de los gitanos portuenses aprehendidos es",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "jma",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "deduced",
+   "quote": "La lista de los gitanos portuenses aprehendidos es",
+   "term": "gitanos portuenses",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "pb",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "A los varones se les envió a las minas del azogue en Almadén, a cumplir condena por cuatro años, con la excepción de Lorenzo Montoya",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present",
+   "note": "El artículo dice que mandaron allí a todos los varones menos a tres."
+  },
+  {
+   "subject": "pb2",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "A los varones se les envió a las minas del azogue en Almadén, a cumplir condena por cuatro años, con la excepción de Lorenzo Montoya",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present",
+   "note": "El artículo dice que mandaron allí a todos los varones menos a tres."
+  },
+  {
+   "subject": "phb",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "A los varones se les envió a las minas del azogue en Almadén, a cumplir condena por cuatro años, con la excepción de Lorenzo Montoya",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present",
+   "note": "El artículo dice que mandaron allí a todos los varones menos a tres."
+  },
+  {
+   "subject": "fr",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "A los varones se les envió a las minas del azogue en Almadén, a cumplir condena por cuatro años, con la excepción de Lorenzo Montoya",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present",
+   "note": "El artículo dice que mandaron allí a todos los varones menos a tres."
+  },
+  {
+   "subject": "cr",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "A los varones se les envió a las minas del azogue en Almadén, a cumplir condena por cuatro años, con la excepción de Lorenzo Montoya",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present",
+   "note": "El artículo dice que mandaron allí a todos los varones menos a tres."
+  },
+  {
+   "subject": "br",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "A los varones se les envió a las minas del azogue en Almadén, a cumplir condena por cuatro años, con la excepción de Lorenzo Montoya",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present",
+   "note": "El artículo dice que mandaron allí a todos los varones menos a tres."
+  },
+  {
+   "subject": "bs",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "A los varones se les envió a las minas del azogue en Almadén, a cumplir condena por cuatro años, con la excepción de Lorenzo Montoya",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present",
+   "note": "El artículo dice que mandaron allí a todos los varones menos a tres."
+  },
+  {
+   "subject": "jl",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "A los varones se les envió a las minas del azogue en Almadén, a cumplir condena por cuatro años, con la excepción de Lorenzo Montoya",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present",
+   "note": "El artículo dice que mandaron allí a todos los varones menos a tres."
+  },
+  {
+   "subject": "fj",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "A los varones se les envió a las minas del azogue en Almadén, a cumplir condena por cuatro años, con la excepción de Lorenzo Montoya",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present",
+   "note": "El artículo dice que mandaron allí a todos los varones menos a tres."
+  },
+  {
+   "subject": "fv",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "A los varones se les envió a las minas del azogue en Almadén, a cumplir condena por cuatro años, con la excepción de Lorenzo Montoya",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present",
+   "note": "El artículo dice que mandaron allí a todos los varones menos a tres."
+  },
+  {
+   "subject": "av",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "A los varones se les envió a las minas del azogue en Almadén, a cumplir condena por cuatro años, con la excepción de Lorenzo Montoya",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present",
+   "note": "El artículo dice que mandaron allí a todos los varones menos a tres."
+  },
+  {
+   "subject": "jv",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "A los varones se les envió a las minas del azogue en Almadén, a cumplir condena por cuatro años, con la excepción de Lorenzo Montoya",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present",
+   "note": "El artículo dice que mandaron allí a todos los varones menos a tres."
+  },
+  {
+   "subject": "ac",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "A los varones se les envió a las minas del azogue en Almadén, a cumplir condena por cuatro años, con la excepción de Lorenzo Montoya",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present",
+   "note": "El artículo dice que mandaron allí a todos los varones menos a tres."
+  },
+  {
+   "subject": "jpa",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "A los varones se les envió a las minas del azogue en Almadén, a cumplir condena por cuatro años, con la excepción de Lorenzo Montoya",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present",
+   "note": "El artículo dice que mandaron allí a todos los varones menos a tres."
+  },
+  {
+   "subject": "jf",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "A los varones se les envió a las minas del azogue en Almadén, a cumplir condena por cuatro años, con la excepción de Lorenzo Montoya",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present",
+   "note": "El artículo dice que mandaron allí a todos los varones menos a tres."
+  },
+  {
+   "subject": "ms",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "A los varones se les envió a las minas del azogue en Almadén, a cumplir condena por cuatro años, con la excepción de Lorenzo Montoya",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present",
+   "note": "El artículo dice que mandaron allí a todos los varones menos a tres."
+  },
+  {
+   "subject": "fs",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "A los varones se les envió a las minas del azogue en Almadén, a cumplir condena por cuatro años, con la excepción de Lorenzo Montoya",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present",
+   "note": "El artículo dice que mandaron allí a todos los varones menos a tres."
+  },
+  {
+   "subject": "mj",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "De todos los gitanos portuenses presos en las Minas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "mlj",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "Juan López Suárez, alias Salomón y Manuel López Jiménez intervienen para calmar un motín que organizaron los forzados",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "jgm",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "De todos los gitanos portuenses presos en las Minas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "mjj",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "De todos los gitanos portuenses presos en las Minas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "drj",
+   "predicate": "death",
+   "place": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 78",
+   "quote": "alguno de los gitanos portuenses como Diego Ramón Jiménez, Juan Tomás Bermúdez, Pedro Cristóbal y muchos otros, yacen muertos, en tierras de Almadén",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "jtb",
+   "predicate": "death",
+   "place": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 78",
+   "quote": "alguno de los gitanos portuenses como Diego Ramón Jiménez, Juan Tomás Bermúdez, Pedro Cristóbal y muchos otros, yacen muertos, en tierras de Almadén",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "pcr",
+   "predicate": "death",
+   "place": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 78",
+   "quote": "alguno de los gitanos portuenses como Diego Ramón Jiménez, Juan Tomás Bermúdez, Pedro Cristóbal y muchos otros, yacen muertos, en tierras de Almadén",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "bm",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es: Bartolomé Morón con sus hijos y un hermano; Pedro Bermúdez, apresado con sus dos hijos, uno conocido como Cantoral",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "bmm",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Bartolomé Miguel Morón y Jerónimo Mateo que fueron enviados como gastadores a los presidios",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "jma",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Bartolomé Miguel Morón y Jerónimo Mateo que fueron enviados como gastadores a los presidios",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "jgm",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "De todos los gitanos portuenses presos en las Minas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "pb",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es: Bartolomé Morón con sus hijos y un hermano; Pedro Bermúdez, apresado con sus dos hijos, uno conocido como Cantoral",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "pb2",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es: Bartolomé Morón con sus hijos y un hermano; Pedro Bermúdez, apresado con sus dos hijos, uno conocido como Cantoral",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "phb",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es: Bartolomé Morón con sus hijos y un hermano; Pedro Bermúdez, apresado con sus dos hijos, uno conocido como Cantoral",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "fr",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "cr",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "br",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "bs",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "jl",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "fj",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "fv",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "av",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "jv",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "ac",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Andrés Contreras, Juan Pascual y Juan de Fuentes, alias Rentero, a los hermanos Manuel y Francisco Suárez, alias Porriana",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "jpa",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Andrés Contreras, Juan Pascual y Juan de Fuentes, alias Rentero, a los hermanos Manuel y Francisco Suárez, alias Porriana",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "jf",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Andrés Contreras, Juan Pascual y Juan de Fuentes, alias Rentero, a los hermanos Manuel y Francisco Suárez, alias Porriana",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "ms",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Andrés Contreras, Juan Pascual y Juan de Fuentes, alias Rentero, a los hermanos Manuel y Francisco Suárez, alias Porriana",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "fs",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Andrés Contreras, Juan Pascual y Juan de Fuentes, alias Rentero, a los hermanos Manuel y Francisco Suárez, alias Porriana",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "mj",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "De todos los gitanos portuenses presos en las Minas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "mf",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "Manuel Jiménez , alias Periñán, casado con la gitana María Francisca, alias La Berrenda, de las detenidas en El Puerto en 1745, dice no ser gitano, sino oriundo de Cuba",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "mlj",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "De todos los gitanos portuenses presos en las Minas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "mjj",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "De todos los gitanos portuenses presos en las Minas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "drj",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "De todos los gitanos portuenses presos en las Minas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "jtb",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "De todos los gitanos portuenses presos en las Minas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "pcr",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "De todos los gitanos portuenses presos en las Minas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "jpe",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Fueron estos el gallego Juan Pereira que trabajaba en las fraguas de los gitanos y Lorenzo Montoya, natural de Arcos que acudió a El Puerto a comprar materiales",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "lm",
+   "predicate": "was_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Fueron estos el gallego Juan Pereira que trabajaba en las fraguas de los gitanos y Lorenzo Montoya, natural de Arcos que acudió a El Puerto a comprar materiales",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "pb",
+   "predicate": "father_of",
+   "object": "pb2",
+   "source": "ar",
+   "page": "p. 77",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es: Bartolomé Morón con sus hijos y un hermano; Pedro Bermúdez, apresado con sus dos hijos, uno conocido como Cantoral",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "pb",
+   "predicate": "father_of",
+   "object": "phb",
+   "source": "ar",
+   "page": "p. 77",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es: Bartolomé Morón con sus hijos y un hermano; Pedro Bermúdez, apresado con sus dos hijos, uno conocido como Cantoral",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "bs",
+   "predicate": "father_of",
+   "object": "jl",
+   "source": "ar",
+   "page": "p. 77",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "fv",
+   "predicate": "father_of",
+   "object": "av",
+   "source": "ar",
+   "page": "p. 77",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "fv",
+   "predicate": "father_of",
+   "object": "jv",
+   "source": "ar",
+   "page": "p. 77",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "mc",
+   "predicate": "mother_of",
+   "object": "pb2",
+   "source": "ar",
+   "page": "p. 78",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Pedro Bermúdez, Cantoral, hijo de Pedro Bermúdez y de María Campos, alias La Cautiva, quien antes de estar en las minas, estuvo preso seis años en los presidios de África por una reyerta con Juan de Soto",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "pb",
+   "predicate": "spouse_of",
+   "object": "mc",
+   "source": "ar",
+   "page": "p. 78",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ Tienen un hijo juntos.",
+    "- El artículo no dice que estuvieran casados."
+   ],
+   "quote": "Pedro Bermúdez, Cantoral, hijo de Pedro Bermúdez y de María Campos, alias La Cautiva, quien antes de estar en las minas, estuvo preso seis años en los presidios de África por una reyerta con Juan de Soto"
+  },
+  {
+   "subject": "mc",
+   "predicate": "mother_of",
+   "object": "phb",
+   "source": "ar",
+   "page": "p. 78",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ Es la madre de Cantoral, y los dos hermanos son hijos de Pedro Bermúdez.",
+    "- El artículo no dice que fueran hijos de la misma madre."
+   ],
+   "quote": "Pedro Bermúdez, Cantoral, hijo de Pedro Bermúdez y de María Campos, alias La Cautiva, quien antes de estar en las minas, estuvo preso seis años en los presidios de África por una reyerta con Juan de Soto",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "fr",
+   "predicate": "sibling_of",
+   "object": "cr",
+   "source": "ar",
+   "page": "p. 77",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "fr",
+   "predicate": "sibling_of",
+   "object": "br",
+   "source": "ar",
+   "page": "p. 77",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "cr",
+   "predicate": "sibling_of",
+   "object": "br",
+   "source": "ar",
+   "page": "p. 77",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "ms",
+   "predicate": "sibling_of",
+   "object": "fs",
+   "source": "ar",
+   "page": "p. 77",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Andrés Contreras, Juan Pascual y Juan de Fuentes, alias Rentero, a los hermanos Manuel y Francisco Suárez, alias Porriana",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "pb2",
+   "predicate": "sibling_of",
+   "object": "phb",
+   "source": "ar",
+   "page": "p. 77",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "La lista de los gitanos portuenses aprehendidos es: Bartolomé Morón con sus hijos y un hermano; Pedro Bermúdez, apresado con sus dos hijos, uno conocido como Cantoral",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "av",
+   "predicate": "sibling_of",
+   "object": "jv",
+   "source": "ar",
+   "page": "p. 77",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "bs",
+   "predicate": "relative_of",
+   "object": "fj",
+   "source": "ar",
+   "page": "p. 77",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "value": "suegro"
+  },
+  {
+   "subject": "hbs",
+   "predicate": "spouse_of",
+   "object": "fj",
+   "source": "ar",
+   "page": "p. 77",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "note": "El artículo llama a Francisco yerno de Blas."
+  },
+  {
+   "subject": "bs",
+   "predicate": "father_of",
+   "object": "hbs",
+   "source": "ar",
+   "page": "p. 77",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisco Romero, alias Ballato, con sus hermanos Cristóbal y Blas; Blas Suárez , con su hijo Juan López Suárez, alias Salomón y su yerno Francisco Jiménez, Fernando Vargas y sus hijos Antonio y Juan",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "note": "El artículo llama a Francisco yerno de Blas."
+  },
+  {
+   "subject": "mj",
+   "predicate": "spouse_of",
+   "object": "mf",
+   "source": "ar",
+   "page": "p. 78",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Manuel Jiménez , alias Periñán, casado con la gitana María Francisca, alias La Berrenda, de las detenidas en El Puerto en 1745, dice no ser gitano, sino oriundo de Cuba",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "pb2",
+   "predicate": "tied_to",
+   "object": "jso",
+   "source": "ar",
+   "page": "p. 78",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Pedro Bermúdez, Cantoral, hijo de Pedro Bermúdez y de María Campos, alias La Cautiva, quien antes de estar en las minas, estuvo preso seis años en los presidios de África por una reyerta con Juan de Soto",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "value": "se pelearon"
+  },
+  {
+   "subject": "pb2",
+   "predicate": "tied_to",
+   "object": "jpi",
+   "source": "ar",
+   "page": "p. 78",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "En Almadén participó también en la muerte de otro forzado, José Pisón",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "value": "participó en su muerte"
+  },
+  {
+   "subject": "jpi",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "En Almadén participó también en la muerte de otro forzado, José Pisón",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "presence": "present"
+  },
+  {
+   "subject": "pb2",
+   "predicate": "other",
+   "value": "Estuvo castigado varias veces a media ración",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "en varias ocasiones, estuvo castigado a media ración",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "pb2",
+   "predicate": "other",
+   "value": "Antes de ir a las minas pasó seis años preso en África",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "Pedro Bermúdez, Cantoral, hijo de Pedro Bermúdez y de María Campos, alias La Cautiva, quien antes de estar en las minas, estuvo preso seis años en los presidios de África por una reyerta con Juan de Soto",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "jl",
+   "predicate": "tied_to",
+   "object": "mlj",
+   "source": "ar",
+   "page": "p. 78",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juan López Suárez, alias Salomón y Manuel López Jiménez intervienen para calmar un motín que organizaron los forzados",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "value": "calman juntos un motín en la mina"
+  },
+  {
+   "subject": "mj",
+   "predicate": "native_of",
+   "value": "Cuba",
+   "source": "ar",
+   "page": "p. 78",
+   "modality": "recorded",
+   "quote": "Manuel Jiménez , alias Periñán, casado con la gitana María Francisca, alias La Berrenda, de las detenidas en El Puerto en 1745, dice no ser gitano, sino oriundo de Cuba",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "note": "Lo decía él."
+  },
+  {
+   "subject": "lm",
+   "predicate": "native_of",
+   "value": "Arcos de la Frontera (Cádiz)",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Fueron estos el gallego Juan Pereira que trabajaba en las fraguas de los gitanos y Lorenzo Montoya, natural de Arcos que acudió a El Puerto a comprar materiales",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "jpe",
+   "predicate": "native_of",
+   "value": "Galicia",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Fueron estos el gallego Juan Pereira que trabajaba en las fraguas de los gitanos y Lorenzo Montoya, natural de Arcos que acudió a El Puerto a comprar materiales",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "jpe",
+   "predicate": "other",
+   "value": "Trabajaba en las fraguas de los gitanos",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "Fueron estos el gallego Juan Pereira que trabajaba en las fraguas de los gitanos y Lorenzo Montoya, natural de Arcos que acudió a El Puerto a comprar materiales",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "lm",
+   "predicate": "other",
+   "value": "Dormía en casa de un herrero gitano, amigo suyo",
+   "source": "ar",
+   "page": "p. 77",
+   "modality": "recorded",
+   "quote": "dormía, en esos momentos, en la casa de un gitano herrero amigo suyo",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "bmm",
+   "predicate": "relative_of",
+   "object": "bm",
+   "source": "ar",
+   "page": "p. 77",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Llevan el mismo apellido y los prendieron en el mismo lugar y año.",
+    "+ A Bartolomé lo prendieron con sus hijos y un hermano, sin nombrarlos.",
+    "- El artículo no dice que fuera uno de ellos."
+   ],
+   "quote": "Bartolomé Miguel Morón y Jerónimo Mateo que fueron enviados como gastadores a los presidios",
+   "value": "quizás su hijo o su hermano"
+  },
+  {
+   "subject": "jgm",
+   "predicate": "relative_of",
+   "object": "bm",
+   "source": "ar",
+   "page": "p. 78",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Llevan el mismo apellido y los prendieron en el mismo lugar y año.",
+    "+ A Bartolomé lo prendieron con sus hijos y un hermano, sin nombrarlos.",
+    "- El artículo no dice que fuera uno de ellos."
+   ],
+   "quote": "Ambos y Jerónimo Gabriel Morón, solicitaron que se les trasladaran a La Carraca, sin concedérselo",
+   "value": "quizás su hijo o su hermano"
+  },
+  {
+   "subject": "bmm",
+   "predicate": "possibly_same",
+   "object": "bm",
+   "source": "ar",
+   "page": "p. 77",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 35,
+   "arguments": [
+    "+ Los dos se llaman Bartolomé Morón, y los prendieron juntos.",
+    "- El hijo podía llevar el nombre del padre.",
+    "- El artículo no lo aclara."
+   ],
+   "quote": "Bartolomé Miguel Morón y Jerónimo Mateo que fueron enviados como gastadores a los presidios"
+  },
+  {
+   "subject": "jtb",
+   "predicate": "possibly_same",
+   "object": "phb",
+   "source": "ar",
+   "page": "p. 78",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 40,
+   "arguments": [
+    "+ El hermano de Cantoral no tiene nombre en la lista, y Juan Tomás Bermúdez murió en Almadén.",
+    "- Solo coincide el apellido."
+   ],
+   "quote": "alguno de los gitanos portuenses como Diego Ramón Jiménez, Juan Tomás Bermúdez, Pedro Cristóbal y muchos otros, yacen muertos, en tierras de Almadén"
+  },
+  {
+   "subject": "mjj",
+   "predicate": "possibly_same",
+   "object": "mj",
+   "source": "ar",
+   "page": "p. 78",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ Los dos se llaman Manuel Jiménez y estaban presos en Almadén.",
+    "- El uno aparece con el nombre de José y el otro con el apodo Periñán."
+   ],
+   "quote": "Algunos están enfermos de gravedad, como Juan López Suárez, Manuel José Jiménez o Jerónimo Gabriel Morón"
+  },
+  {
+   "subject": "dj",
+   "predicate": "spouse_of",
+   "object": "ls",
+   "source": "ar",
+   "page": "p. 81",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Diego Jiménez, picador de caballos, casado con Luisa de la Sera, con dos hijas, Paula y Juana, que vivía en el sitio de la Fuente del Muelle",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "dj",
+   "predicate": "father_of",
+   "object": "pj",
+   "source": "ar",
+   "page": "p. 81",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Diego Jiménez, picador de caballos, casado con Luisa de la Sera, con dos hijas, Paula y Juana, que vivía en el sitio de la Fuente del Muelle",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "ls",
+   "predicate": "mother_of",
+   "object": "pj",
+   "source": "ar",
+   "page": "p. 81",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Diego Jiménez, picador de caballos, casado con Luisa de la Sera, con dos hijas, Paula y Juana, que vivía en el sitio de la Fuente del Muelle",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "note": "El artículo dice «con dos hijas» del matrimonio."
+  },
+  {
+   "subject": "dj",
+   "predicate": "father_of",
+   "object": "jj",
+   "source": "ar",
+   "page": "p. 81",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Diego Jiménez, picador de caballos, casado con Luisa de la Sera, con dos hijas, Paula y Juana, que vivía en el sitio de la Fuente del Muelle",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "ls",
+   "predicate": "mother_of",
+   "object": "jj",
+   "source": "ar",
+   "page": "p. 81",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Diego Jiménez, picador de caballos, casado con Luisa de la Sera, con dos hijas, Paula y Juana, que vivía en el sitio de la Fuente del Muelle",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "note": "El artículo dice «con dos hijas» del matrimonio."
+  },
+  {
+   "subject": "pj",
+   "predicate": "sibling_of",
+   "object": "jj",
+   "source": "ar",
+   "page": "p. 81",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Diego Jiménez, picador de caballos, casado con Luisa de la Sera, con dos hijas, Paula y Juana, que vivía en el sitio de la Fuente del Muelle",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "ro",
+   "predicate": "spouse_of",
+   "object": "mr",
+   "source": "ar",
+   "page": "p. 81",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "los herreros Roque Monje, casado con María ”La Rapada”, o a Juan Carando",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "as",
+   "predicate": "spouse_of",
+   "object": "jji",
+   "source": "ar",
+   "page": "p. 81",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Gaspar de la Oliva que era dueño de una casa en la calle Espelete; otra, Ana Suárez, viuda de Juan Jiménez, tenía una pequeña parte de casa propia en la calle de la Rosa",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "mji",
+   "predicate": "mother_of",
+   "object": "fg",
+   "source": "ar",
+   "page": "p. 82",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "una niña gitana de año y medio, Francisca Gabriela, por estar criándola con el pecho su madre, María Jiménez",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "jcp",
+   "predicate": "tied_to",
+   "object": "ro",
+   "source": "ar",
+   "page": "p. 82",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el presbítero Juan del Castillo Pastrana reclama que Roque Monje le debe dos meses de renta de la accesoria que le tenía alquilada para herrería",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "value": "le alquila el local de la herrería"
+  },
+  {
+   "subject": "dj",
+   "predicate": "occupation",
+   "value": "picador de caballos",
+   "source": "ar",
+   "page": "p. 81",
+   "modality": "recorded",
+   "quote": "Diego Jiménez, picador de caballos, casado con Luisa de la Sera, con dos hijas, Paula y Juana, que vivía en el sitio de la Fuente del Muelle",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "picador de caballos"
+  },
+  {
+   "subject": "ro",
+   "predicate": "occupation",
+   "value": "herrero",
+   "source": "ar",
+   "page": "p. 81",
+   "modality": "recorded",
+   "quote": "los herreros Roque Monje, casado con María ”La Rapada”, o a Juan Carando",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "herreros"
+  },
+  {
+   "subject": "jca",
+   "predicate": "occupation",
+   "value": "herrero",
+   "source": "ar",
+   "page": "p. 81",
+   "modality": "recorded",
+   "quote": "los herreros Roque Monje, casado con María ”La Rapada”, o a Juan Carando",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "herreros"
+  },
+  {
+   "subject": "jcp",
+   "predicate": "occupation",
+   "value": "presbítero",
+   "source": "ar",
+   "page": "p. 82",
+   "modality": "recorded",
+   "quote": "el presbítero Juan del Castillo Pastrana reclama que Roque Monje le debe dos meses de renta de la accesoria que le tenía alquilada para herrería",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "presbítero"
+  },
+  {
+   "subject": "dj",
+   "predicate": "property",
+   "value": "Tenía una guitarra y dos tiples",
+   "source": "ar",
+   "page": "p. 81",
+   "modality": "recorded",
+   "quote": "Diego Jiménez tiene una guitarra y dos tiples",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "go",
+   "predicate": "property",
+   "value": "Una casa en la calle Espelete, que le embargaron",
+   "source": "ar",
+   "page": "p. 81",
+   "modality": "recorded",
+   "quote": "Gaspar de la Oliva que era dueño de una casa en la calle Espelete; otra, Ana Suárez, viuda de Juan Jiménez, tenía una pequeña parte de casa propia en la calle de la Rosa",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "as",
+   "predicate": "property",
+   "value": "Parte de una casa en la calle de la Rosa, que le embargaron",
+   "source": "ar",
+   "page": "p. 81",
+   "modality": "recorded",
+   "quote": "Gaspar de la Oliva que era dueño de una casa en la calle Espelete; otra, Ana Suárez, viuda de Juan Jiménez, tenía una pequeña parte de casa propia en la calle de la Rosa",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "ro",
+   "predicate": "property",
+   "value": "Debía dos meses de renta del local de la herrería",
+   "source": "ar",
+   "page": "p. 82",
+   "modality": "recorded",
+   "quote": "el presbítero Juan del Castillo Pastrana reclama que Roque Monje le debe dos meses de renta de la accesoria que le tenía alquilada para herrería",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "as",
+   "predicate": "other",
+   "value": "Había desaparecido trece días antes de la redada, según sus vecinas",
+   "source": "ar",
+   "page": "p. 80",
+   "modality": "recorded",
+   "quote": "Ana Suárez, ha desparecido hace trece días, como dicen sus vecinas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "af",
+   "predicate": "other",
+   "value": "Estaba recién parida en la cárcel y le llevaron un colchón, una sábana, una almohada y una manta",
+   "source": "ar",
+   "page": "p. 82",
+   "modality": "recorded",
+   "quote": "a la gitana Antonia Fernández que se hallaba recién parida",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "fg",
+   "predicate": "other",
+   "value": "Tenía año y medio",
+   "source": "ar",
+   "page": "p. 82",
+   "modality": "recorded",
+   "quote": "una niña gitana de año y medio, Francisca Gabriela, por estar criándola con el pecho su madre, María Jiménez",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "jca",
+   "predicate": "other",
+   "value": "El catastro de Ensenada lo pone después como herrero, y varios Monje, Ortega y Vargas llevan el apodo Carando",
+   "source": "ar",
+   "page": "p. 81",
+   "modality": "recorded",
+   "quote": "como herrero, con otros muchos gitanos Monje, Ortega y Vargas, casi todos con el apodo Carando que, sin duda, han sido liberados entre esos años",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "ro",
+   "predicate": "takes_part_in",
+   "object": "r49",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 81",
+   "quote": "los herreros Roque Monje, casado con María ”La Rapada”, o a Juan Carando"
+  },
+  {
+   "subject": "ro",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 80",
+   "modality": "deduced",
+   "quote": "fueron presos en El Puerto 216 gitanos y depositados en la Cárcel Pública",
+   "term": "gitanos",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "note": "El artículo los pone entre los gitanos a quienes embargaron en la redada."
+  },
+  {
+   "subject": "ro",
+   "predicate": "resides_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 81",
+   "modality": "recorded",
+   "quote": "los herreros Roque Monje, casado con María ”La Rapada”, o a Juan Carando",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1749"
+  },
+  {
+   "subject": "mr",
+   "predicate": "takes_part_in",
+   "object": "r49",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 81",
+   "quote": "los herreros Roque Monje, casado con María ”La Rapada”, o a Juan Carando"
+  },
+  {
+   "subject": "mr",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 80",
+   "modality": "deduced",
+   "quote": "fueron presos en El Puerto 216 gitanos y depositados en la Cárcel Pública",
+   "term": "gitanos",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "note": "El artículo los pone entre los gitanos a quienes embargaron en la redada."
+  },
+  {
+   "subject": "mr",
+   "predicate": "resides_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 81",
+   "modality": "recorded",
+   "quote": "los herreros Roque Monje, casado con María ”La Rapada”, o a Juan Carando",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1749"
+  },
+  {
+   "subject": "jca",
+   "predicate": "takes_part_in",
+   "object": "r49",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 81",
+   "quote": "los herreros Roque Monje, casado con María ”La Rapada”, o a Juan Carando"
+  },
+  {
+   "subject": "jca",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 80",
+   "modality": "deduced",
+   "quote": "fueron presos en El Puerto 216 gitanos y depositados en la Cárcel Pública",
+   "term": "gitanos",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "note": "El artículo los pone entre los gitanos a quienes embargaron en la redada."
+  },
+  {
+   "subject": "jca",
+   "predicate": "resides_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 81",
+   "modality": "recorded",
+   "quote": "los herreros Roque Monje, casado con María ”La Rapada”, o a Juan Carando",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1749"
+  },
+  {
+   "subject": "dj",
+   "predicate": "takes_part_in",
+   "object": "r49",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 81",
+   "quote": "Diego Jiménez, picador de caballos, casado con Luisa de la Sera, con dos hijas, Paula y Juana, que vivía en el sitio de la Fuente del Muelle"
+  },
+  {
+   "subject": "dj",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 80",
+   "modality": "deduced",
+   "quote": "fueron presos en El Puerto 216 gitanos y depositados en la Cárcel Pública",
+   "term": "gitanos",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "note": "El artículo los pone entre los gitanos a quienes embargaron en la redada."
+  },
+  {
+   "subject": "dj",
+   "predicate": "resides_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 81",
+   "modality": "recorded",
+   "quote": "Diego Jiménez, picador de caballos, casado con Luisa de la Sera, con dos hijas, Paula y Juana, que vivía en el sitio de la Fuente del Muelle",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1749"
+  },
+  {
+   "subject": "ls",
+   "predicate": "takes_part_in",
+   "object": "r49",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 81",
+   "quote": "Diego Jiménez, picador de caballos, casado con Luisa de la Sera, con dos hijas, Paula y Juana, que vivía en el sitio de la Fuente del Muelle"
+  },
+  {
+   "subject": "ls",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 80",
+   "modality": "deduced",
+   "quote": "fueron presos en El Puerto 216 gitanos y depositados en la Cárcel Pública",
+   "term": "gitanos",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "note": "El artículo los pone entre los gitanos a quienes embargaron en la redada."
+  },
+  {
+   "subject": "ls",
+   "predicate": "resides_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 81",
+   "modality": "recorded",
+   "quote": "Diego Jiménez, picador de caballos, casado con Luisa de la Sera, con dos hijas, Paula y Juana, que vivía en el sitio de la Fuente del Muelle",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1749"
+  },
+  {
+   "subject": "pj",
+   "predicate": "takes_part_in",
+   "object": "r49",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 81",
+   "quote": "Diego Jiménez, picador de caballos, casado con Luisa de la Sera, con dos hijas, Paula y Juana, que vivía en el sitio de la Fuente del Muelle"
+  },
+  {
+   "subject": "pj",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 80",
+   "modality": "deduced",
+   "quote": "fueron presos en El Puerto 216 gitanos y depositados en la Cárcel Pública",
+   "term": "gitanos",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "note": "El artículo los pone entre los gitanos a quienes embargaron en la redada."
+  },
+  {
+   "subject": "pj",
+   "predicate": "resides_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 81",
+   "modality": "recorded",
+   "quote": "Diego Jiménez, picador de caballos, casado con Luisa de la Sera, con dos hijas, Paula y Juana, que vivía en el sitio de la Fuente del Muelle",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1749"
+  },
+  {
+   "subject": "jj",
+   "predicate": "takes_part_in",
+   "object": "r49",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 81",
+   "quote": "Diego Jiménez, picador de caballos, casado con Luisa de la Sera, con dos hijas, Paula y Juana, que vivía en el sitio de la Fuente del Muelle"
+  },
+  {
+   "subject": "jj",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 80",
+   "modality": "deduced",
+   "quote": "fueron presos en El Puerto 216 gitanos y depositados en la Cárcel Pública",
+   "term": "gitanos",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "note": "El artículo los pone entre los gitanos a quienes embargaron en la redada."
+  },
+  {
+   "subject": "jj",
+   "predicate": "resides_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 81",
+   "modality": "recorded",
+   "quote": "Diego Jiménez, picador de caballos, casado con Luisa de la Sera, con dos hijas, Paula y Juana, que vivía en el sitio de la Fuente del Muelle",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1749"
+  },
+  {
+   "subject": "as",
+   "predicate": "takes_part_in",
+   "object": "r49",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 81",
+   "quote": "Gaspar de la Oliva que era dueño de una casa en la calle Espelete; otra, Ana Suárez, viuda de Juan Jiménez, tenía una pequeña parte de casa propia en la calle de la Rosa"
+  },
+  {
+   "subject": "as",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 80",
+   "modality": "deduced",
+   "quote": "fueron presos en El Puerto 216 gitanos y depositados en la Cárcel Pública",
+   "term": "gitanos",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "note": "El artículo los pone entre los gitanos a quienes embargaron en la redada."
+  },
+  {
+   "subject": "as",
+   "predicate": "resides_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 81",
+   "modality": "recorded",
+   "quote": "Gaspar de la Oliva que era dueño de una casa en la calle Espelete; otra, Ana Suárez, viuda de Juan Jiménez, tenía una pequeña parte de casa propia en la calle de la Rosa",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1749"
+  },
+  {
+   "subject": "go",
+   "predicate": "takes_part_in",
+   "object": "r49",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 81",
+   "quote": "Gaspar de la Oliva que era dueño de una casa en la calle Espelete; otra, Ana Suárez, viuda de Juan Jiménez, tenía una pequeña parte de casa propia en la calle de la Rosa"
+  },
+  {
+   "subject": "go",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 80",
+   "modality": "deduced",
+   "quote": "fueron presos en El Puerto 216 gitanos y depositados en la Cárcel Pública",
+   "term": "gitanos",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "note": "El artículo los pone entre los gitanos a quienes embargaron en la redada."
+  },
+  {
+   "subject": "go",
+   "predicate": "resides_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 81",
+   "modality": "recorded",
+   "quote": "Gaspar de la Oliva que era dueño de una casa en la calle Espelete; otra, Ana Suárez, viuda de Juan Jiménez, tenía una pequeña parte de casa propia en la calle de la Rosa",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1749"
+  },
+  {
+   "subject": "af",
+   "predicate": "takes_part_in",
+   "object": "r49",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 82",
+   "quote": "a la gitana Antonia Fernández que se hallaba recién parida"
+  },
+  {
+   "subject": "af",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 82",
+   "modality": "recorded",
+   "quote": "a la gitana Antonia Fernández que se hallaba recién parida",
+   "term": "gitana",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "af",
+   "predicate": "resides_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 82",
+   "modality": "recorded",
+   "quote": "a la gitana Antonia Fernández que se hallaba recién parida",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1749"
+  },
+  {
+   "subject": "mji",
+   "predicate": "takes_part_in",
+   "object": "r49",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 82",
+   "quote": "una niña gitana de año y medio, Francisca Gabriela, por estar criándola con el pecho su madre, María Jiménez"
+  },
+  {
+   "subject": "mji",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 82",
+   "modality": "recorded",
+   "quote": "una niña gitana de año y medio, Francisca Gabriela, por estar criándola con el pecho su madre, María Jiménez",
+   "term": "gitana",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "mji",
+   "predicate": "resides_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 82",
+   "modality": "recorded",
+   "quote": "una niña gitana de año y medio, Francisca Gabriela, por estar criándola con el pecho su madre, María Jiménez",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1749"
+  },
+  {
+   "subject": "fg",
+   "predicate": "takes_part_in",
+   "object": "r49",
+   "value": "affected",
+   "source": "ar",
+   "page": "p. 82",
+   "quote": "una niña gitana de año y medio, Francisca Gabriela, por estar criándola con el pecho su madre, María Jiménez"
+  },
+  {
+   "subject": "fg",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ar",
+   "page": "p. 82",
+   "modality": "recorded",
+   "quote": "una niña gitana de año y medio, Francisca Gabriela, por estar criándola con el pecho su madre, María Jiménez",
+   "term": "gitana",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "fg",
+   "predicate": "resides_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 82",
+   "modality": "recorded",
+   "quote": "una niña gitana de año y medio, Francisca Gabriela, por estar criándola con el pecho su madre, María Jiménez",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1749"
+  },
+  {
+   "subject": "jcp",
+   "predicate": "resides_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 82",
+   "modality": "recorded",
+   "quote": "el presbítero Juan del Castillo Pastrana reclama que Roque Monje le debe dos meses de renta de la accesoria que le tenía alquilada para herrería",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1749"
+  },
+  {
+   "subject": "jji",
+   "predicate": "resides_in",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "ar",
+   "page": "p. 81",
+   "modality": "recorded",
+   "quote": "Gaspar de la Oliva que era dueño de una casa en la calle Espelete; otra, Ana Suárez, viuda de Juan Jiménez, tenía una pequeña parte de casa propia en la calle de la Rosa",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "note": "Había muerto antes de 1749."
+  },
+  {
+   "subject": "r49",
+   "predicate": "part_of",
+   "object": "E-6bb9b75411e7",
+   "source": "ar",
+   "page": "p. 79",
+   "quote": "En toda España, la noche del miércoles día 30 de julio de 1749, todos Corregidores abrirían un sobre cerrado que habían recibido con las instrucciones de lo que habían de hacer"
+  },
+  {
+   "subject": "ro",
+   "predicate": "relative_of",
+   "object": "P-d754231c2f21",
+   "source": "ar",
+   "page": "p. 81",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 25,
+   "arguments": [
+    "+ Comparten apellido. Los dos son de familias gitanas de El Puerto de Santa María.",
+    "- Entre los dos papeles pasan 34 años.",
+    "- El artículo dice que había otros muchos Monje."
+   ],
+   "quote": "los herreros Roque Monje, casado con María ”La Rapada”, o a Juan Carando",
+   "value": "quizás pariente de Juana María Monge"
+  },
+  {
+   "subject": "bm",
+   "predicate": "relative_of",
+   "object": "P-14e2fe18a35d",
+   "source": "ar",
+   "page": "p. 77",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 35,
+   "arguments": [
+    "+ José Morón nació en El Puerto de Santa María, como María de Morón, su hermana. Es la ciudad y el apellido de Bartolomé.",
+    "- Entre los dos papeles pasan 38 años.",
+    "- Nadie dice quién era el padre de José."
+   ],
+   "quote": "La lista de los gitanos portuenses aprehendidos es: Bartolomé Morón con sus hijos y un hermano; Pedro Bermúdez, apresado con sus dos hijos, uno conocido como Cantoral",
+   "value": "quizás padre, abuelo o tío"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Autos generales de la prisión de los gitanos de El Puerto de Santa María, agosto de 1749, con 216 nombres. El artículo no da la signatura",
+   "seen_in": "L. Suárez Ávila, Los gitanos de El Puerto de Santa María en tiempos del Marqués de la Ensenada, Revista de Historia de El Puerto 70 (2023), pp. 71-84",
+   "date": "1749-08",
+   "place": "El Puerto de Santa María (Cádiz)",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "Expedientes de los forzados gitanos de El Puerto en Almadén, con los memoriales de sus mujeres",
+   "seen_in": "L. Suárez Ávila, Los gitanos de El Puerto de Santa María en tiempos del Marqués de la Ensenada, Revista de Historia de El Puerto 70 (2023), pp. 71-84",
+   "date": "1745..1765",
+   "place": "Almadén (Ciudad Real)",
+   "groups": [
+    "COM.GITANO"
+   ]
+  }
+ ],
+ "events": {
+  "r45": {
+   "title_es": "Prenden a todos los gitanos adultos de El Puerto de Santa María y mandan a los hombres a las minas de Almadén",
+   "type": "MEASURE",
+   "date": "1745-09-27",
+   "place": "El Puerto de Santa María (Cádiz)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "source": "ar",
+   "page": "p. 77",
+   "description_es": "Prendieron a 43 hombres y 32 mujeres, y también a dos que no eran gitanos y andaban con ellos. A los hombres los condenaron a cuatro años en Almadén. Según el artículo muchos pasaron allí más de veinte. A las mujeres las desterraron, hasta que una provisión de 7 de febrero de 1746 dejó vivir a los gitanos en la ciudad."
+  },
+  "r49": {
+   "title_es": "Redada general en El Puerto de Santa María: prenden a 216 gitanos y les embargan los bienes",
+   "type": "MEASURE",
+   "date": "1749-07-30",
+   "place": "El Puerto de Santa María (Cádiz)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "source": "ar",
+   "page": "pp. 79-82",
+   "description_es": "A los hombres y niños mayores de siete años los llevaron a La Carraca, y a las mujeres y los niños pequeños a Málaga. A trece que se habían acogido al monasterio de la Victoria los sacaron de allí por la fuerza. Entre las 216 personas había una mujer recién parida y una niña de pecho."
+  }
+ },
+ "not_same": [
+  {
+   "ids": [
+    "pb",
+    "pb2"
+   ],
+   "reason": "Son padre e hijo."
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "ar",
+   "reference": "Autos generales de la prisión de los gitanos de El Puerto de Santa María, 1749",
+   "stated_by": "scholar",
+   "note": "No da el archivo ni la signatura. No los hemos visto."
+  }
+ ]
+}
