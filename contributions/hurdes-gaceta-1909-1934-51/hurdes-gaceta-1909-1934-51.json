@@ -1,0 +1,1153 @@
+{
+ "schema": 3,
+ "batch": "hurdes-gaceta-1909-1934-51",
+ "study": "several",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "hurdes-gaceta-1909-1934-51/report.md"
+ ],
+ "sources": {
+  "esp09": {
+   "shelfmark": "Gaceta de Madrid, 1909/156",
+   "type": "gazette",
+   "date": "1909-06-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1909/156/A01411-01411.pdf",
+   "method": "image"
+  },
+  "pat22": {
+   "shelfmark": "Gaceta de Madrid, 1922/201",
+   "type": "gazette",
+   "date": "1922-07-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1922/201/A00229-00230.pdf",
+   "method": "image"
+  },
+  "med22": {
+   "shelfmark": "Gaceta de Madrid, 1922/329",
+   "type": "gazette",
+   "date": "1922-11-25",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1922/329/A00811-00812.pdf",
+   "method": "image"
+  },
+  "mis23": {
+   "shelfmark": "Gaceta de Madrid, 1923/037",
+   "type": "gazette",
+   "date": "1923-02-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1923/037/A00468-00469.pdf",
+   "method": "image"
+  },
+  "fac23": {
+   "shelfmark": "Gaceta de Madrid, 1923/073",
+   "type": "gazette",
+   "date": "1923-03-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1923/073/A00922-00923.pdf",
+   "method": "image"
+  },
+  "ter24": {
+   "shelfmark": "Gaceta de Madrid, 1924/082",
+   "type": "gazette",
+   "date": "1924-03-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1924/082/A01515-01516.pdf",
+   "method": "image"
+  },
+  "for27": {
+   "shelfmark": "Gaceta de Madrid, 1927/124",
+   "type": "gazette",
+   "date": "1927-05-04",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1927/124/A00843-00845.pdf",
+   "method": "image"
+  },
+  "esc27": {
+   "shelfmark": "Gaceta de Madrid, 1927/125",
+   "type": "gazette",
+   "date": "1927-05-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1927/125/A00868-00869.pdf",
+   "method": "image"
+  },
+  "col29": {
+   "shelfmark": "Gaceta de Madrid, 1929/213",
+   "type": "gazette",
+   "date": "1929-08-01",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1929/213/A00884-00884.pdf",
+   "method": "image"
+  },
+  "com30": {
+   "shelfmark": "Gaceta de Madrid, 1930/330",
+   "type": "gazette",
+   "date": "1930-11-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1930/330/A01186-01186.pdf",
+   "method": "image"
+  },
+  "rep31": {
+   "shelfmark": "Gaceta de Madrid, 1931/142",
+   "type": "gazette",
+   "date": "1931-05-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1931/142/A00866-00866.pdf",
+   "method": "image"
+  },
+  "leo34": {
+   "shelfmark": "Gaceta de Madrid, 1934/038",
+   "type": "gazette",
+   "date": "1934-02-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1934/038/A01019-01021.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "pol": {
+   "name": "José Polo Benito",
+   "level": "connected",
+   "summary_es": "Presidente de la junta de Esperanza de las Hurdes. En 1909 recibió 30.000 pesetas del Gobierno para la comarca.",
+   "sex": "male"
+  },
+  "seg": {
+   "name": "Pedro Segura Sáenz",
+   "level": "connected",
+   "summary_es": "Obispo de Coria. En 1922 lo nombraron vicepresidente del patronato de Las Hurdes.",
+   "sex": "male"
+  },
+  "sil": {
+   "name": "Luis de Silva y Carvajal",
+   "level": "connected",
+   "summary_es": "Duque de Miranda y tesorero del patronato de Las Hurdes desde 1922.",
+   "sex": "male"
+  },
+  "mar": {
+   "name": "Gregorio Marañón",
+   "level": "connected",
+   "summary_es": "En 1922 lo nombraron miembro de la junta del patronato de Las Hurdes.",
+   "sex": "male"
+  },
+  "goy": {
+   "name": "José Goyanes",
+   "level": "connected",
+   "summary_es": "En 1922 lo nombraron miembro de la junta del patronato de Las Hurdes.",
+   "sex": "male"
+  },
+  "arg": {
+   "name": "Santiago Pérez Argemí",
+   "level": "connected",
+   "summary_es": "En 1922 lo nombraron miembro de la junta del patronato de Las Hurdes.",
+   "sex": "male"
+  },
+  "hoy": {
+   "name": "Luis Hoyos Sáinz",
+   "level": "connected",
+   "summary_es": "En 1922 lo nombraron miembro de la junta del patronato de Las Hurdes.",
+   "sex": "male"
+  },
+  "amo": {
+   "name": "Amós Salvador y Carreras",
+   "level": "connected",
+   "summary_es": "En 1922 lo nombraron miembro de la junta del patronato de Las Hurdes.",
+   "sex": "male"
+  },
+  "pin": {
+   "name": "Vicente de Piniés",
+   "level": "connected",
+   "summary_es": "Ministro. En 1922 firmó la creación del patronato de Las Hurdes.",
+   "sex": "male"
+  },
+  "mal": {
+   "name": "Fausto Maldonado y Otero",
+   "level": "connected",
+   "summary_es": "Maestro. En 1929 dirigía la enseñanza en Las Hurdes y le encargaron unas vacaciones para los niños.",
+   "sex": "male"
+  }
+ },
+ "collectives": {
+  "hur": {
+   "description_es": "Vecinos de Las Hurdes (Cáceres), 1909-1934",
+   "type": "community",
+   "place": "Las Hurdes",
+   "source": "pat22",
+   "page": "pp. 229-230"
+  },
+  "cab": {
+   "description_es": "Vecinos de La Cabrera y otros pueblos de la montaña de León, 1934",
+   "type": "community",
+   "place": "La Cabrera (León)",
+   "source": "leo34",
+   "page": "pp. 1019-1021"
+  }
+ },
+ "events": {
+  "e09": {
+   "title_es": "El Gobierno da 30.000 pesetas a una sociedad de Plasencia que quiere cambiar Las Hurdes",
+   "type": "RELIEF",
+   "date": "1909-05-31",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "La sociedad Esperanza de las Hurdes la presidía el obispo. El dinero era para el «mejoramiento y regeneración» de la comarca. La orden no dice en qué se gastó ni qué pensaban los vecinos.",
+   "source": "esp09",
+   "page": "p. 1411",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "vecinos de Las Hurdes"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Las Hurdes"
+    }
+   ]
+  },
+  "p22": {
+   "title_es": "Tras el viaje del rey, el Gobierno crea un patronato para Las Hurdes y habla de renovar la raza",
+   "type": "RULE",
+   "date": "1922-07-18",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Quería llevar médicos y enseñanza, y explotar la tierra. Ayudaría a quien se marchara y traería a gente de fuera. Prometía un asilo para enfermos y desvalidos en alguna comarca cercana. El decreto trata a los vecinos como una raza enferma. Los siete miembros de la junta eran un obispo, un duque y otros cinco nombrados por el Gobierno.",
+   "source": "pat22",
+   "page": "pp. 229-230",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "vecinos de Las Hurdes"
+    },
+    {
+     "group_code": "COM.OTHER",
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "mark",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "vecinos de Las Hurdes"
+    },
+    {
+     "group_code": "COM.OTHER",
+     "domain": "residence",
+     "direction": "mixed",
+     "mechanism": "relocate",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "vecinos de Las Hurdes"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Las Hurdes"
+    }
+   ]
+  },
+  "m22": {
+   "title_es": "Buscan tres médicos que vivan en Las Hurdes",
+   "type": "RELIEF",
+   "date": "1922-11-24",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Cobrarían 5.000 pesetas y otras 10.000 para casa, caballo y otros gastos. Debían visitar en casa a los enfermos graves. Tendrían que quedarse tres años.",
+   "source": "med22",
+   "page": "pp. 811-812",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "vecinos de Las Hurdes"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Las Hurdes"
+    }
+   ]
+  },
+  "f23": {
+   "title_es": "Solo uno de los tres médicos prometidos empieza a trabajar en Las Hurdes",
+   "type": "MEASURE",
+   "date": "1923-03-13",
+   "place": "Las Hurdes",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Los otros dos no empezarían ni cobrarían hasta que se construyeran sus edificios. El Gobierno echa la culpa del retraso al invierno y a la falta de caminos.",
+   "source": "fac23",
+   "page": "pp. 922-923",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "life_body",
+     "direction": "undetermined",
+     "mechanism": "refuse",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "vecinos de Las Hurdes"
+    }
+   ]
+  },
+  "s23": {
+   "title_es": "El Gobierno manda maestros a Las Hurdes con internados para niños y niñas",
+   "type": "MEASURE",
+   "date": "..1923-02-06",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Serían siete maestros y maestras, obligados a vivir allí cinco años. Habría escuela para los más pequeños. La orden no cuenta si llegaron a abrirse los internados.",
+   "source": "mis23",
+   "page": "pp. 468-469",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "vecinos de Las Hurdes"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Las Hurdes"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "t24": {
+   "title_es": "El patronato se queda con las tierras públicas y las aguas de los cinco municipios de Las Hurdes",
+   "type": "MEASURE",
+   "date": "1924-03-20",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Eran Caminomorisco, Casares, Ladrillar, Nuñomoral y Pinofranqueado. Desde entonces el patronato decidía quién las usaba. El Gobierno reconoce que en dos años había conseguido poco. Los nuevos edificios servirían también para que la gente se mudara a lugares mejores.",
+   "source": "ter24",
+   "page": "pp. 1515-1516",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "property",
+     "direction": "undetermined",
+     "mechanism": "settle",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "vecinos de Las Hurdes"
+    },
+    {
+     "group_code": "COM.OTHER",
+     "domain": "residence",
+     "direction": "undetermined",
+     "mechanism": "relocate",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "vecinos de Las Hurdes"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Las Hurdes"
+    }
+   ]
+  },
+  "b27": {
+   "title_es": "El Gobierno quiere comprar 25.000 hectáreas de Las Hurdes para plantar árboles",
+   "type": "MEASURE",
+   "date": "..1927-05-04",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "El patronato decía que allí solo podía dar dinero el bosque. Repoblaría otras 12.500 hectáreas con los pueblos, que pagarían la mitad con trabajo y dinero. El plan costaba ocho millones de pesetas en ocho años. El texto no dice qué opinaban los vecinos.",
+   "source": "for27",
+   "page": "pp. 843-845",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "property",
+     "direction": "undetermined",
+     "mechanism": "settle",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "vecinos de Las Hurdes"
+    },
+    {
+     "group_code": "COM.OTHER",
+     "domain": "occupation",
+     "direction": "undetermined",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "vecinos de Las Hurdes"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Las Hurdes"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "c27": {
+   "title_es": "Pagan escuelas en veintiuna aldeas de Las Hurdes",
+   "type": "MEASURE",
+   "date": "1927-04-29",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Arreglarían ocho locales y levantarían trece. El maestro viviría en el mismo edificio, pero sin puerta entre la casa y la clase. El ministro dice que el comedor daba vida a la escuela.",
+   "source": "esc27",
+   "page": "pp. 868-869",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "vecinos de Las Hurdes"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Las Hurdes"
+    }
+   ]
+  },
+  "v29": {
+   "title_es": "Organizan unas vacaciones para niños de las escuelas de Las Hurdes",
+   "type": "RELIEF",
+   "date": "..1929-08-01",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "El ministerio puso 5.000 pesetas y el patronato otras 5.000. Las dirigía el maestro Fausto Maldonado. No se dice adónde irían ni cuántos.",
+   "source": "col29",
+   "page": "p. 884",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "vecinos de Las Hurdes"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Las Hurdes"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "o30": {
+   "title_es": "El Gobierno paga la comida de los niños en las escuelas de Las Hurdes",
+   "type": "RELIEF",
+   "date": "1930-10-29",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Dio 10.000 pesetas para los comedores. El texto no dice cuántos niños comían allí.",
+   "source": "com30",
+   "page": "p. 1186",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "vecinos de Las Hurdes"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Las Hurdes"
+    }
+   ]
+  },
+  "r31": {
+   "title_es": "La República mantiene el patronato de Las Hurdes y culpa al Estado de haberlas abandonado",
+   "type": "MEASURE",
+   "date": "1931-05-20",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Habla de «oprobio nacional». Quitó a la junta nombrada por el rey y puso a los jefes de los servicios de Madrid. Reconoce lo hecho: médicos, medicinas, escuelas y caminos.",
+   "source": "rep31",
+   "page": "p. 866",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "vecinos de Las Hurdes"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Las Hurdes"
+    }
+   ]
+  },
+  "l34": {
+   "title_es": "El patronato de Las Hurdes se encargará también de ocho municipios pobres de León",
+   "type": "MEASURE",
+   "date": "1934-02-06",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "El Gobierno los llamaba «Hurdes leonesas» por su miseria, su aislamiento y su abandono. Eran Truchas, Benuza, Castrillo de Cabrera, Encinedo, Peranzanes, Balboa, Barjas y Oencia. El propio decreto dice que el nombre correcto era Las Cabreras.",
+   "source": "leo34",
+   "page": "pp. 1019-1021",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "vecinos de La Cabrera y otros pueblos de la montaña de León"
+    },
+    {
+     "group_code": "COM.OTHER",
+     "domain": "honour",
+     "direction": "undetermined",
+     "mechanism": "mark",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "vecinos de La Cabrera y otros pueblos de la montaña de León"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "La Cabrera (León)"
+    },
+    {
+     "place": "Las Hurdes"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "hur",
+   "predicate": "takes_part_in",
+   "source": "esp09",
+   "page": "p. 1411",
+   "quote": "para mejoramiento y regeneración de dicha comarca",
+   "date": "1909-05-31",
+   "speaker": "administration",
+   "object": "e09",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pol",
+   "predicate": "takes_part_in",
+   "source": "esp09",
+   "page": "p. 1411",
+   "quote": "á favor del Presidente de la Junta directiva de la expresada Sociedad, D. José Polo Benito",
+   "date": "1909-05-31",
+   "speaker": "administration",
+   "object": "e09",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pol",
+   "predicate": "resides_in",
+   "source": "esp09",
+   "page": "p. 1411",
+   "quote": "D. José Polo Benito, residente en Cáceres",
+   "date": "1909-05-31",
+   "speaker": "administration",
+   "value": "Cáceres",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "takes_part_in",
+   "source": "pat22",
+   "page": "pp. 229-230",
+   "quote": "dedicada a remediar las singulares necesidades de la comarca de Las Hurdes",
+   "date": "1922-07-18",
+   "speaker": "administration",
+   "object": "p22",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "group",
+   "source": "pat22",
+   "page": "pp. 229-230",
+   "quote": "entre los propios jurdanos mediante conferencias",
+   "date": "1922-07-18",
+   "speaker": "administration",
+   "value": "COM.OTHER",
+   "term": "jurdanos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "group",
+   "source": "pat22",
+   "page": "pp. 229-230",
+   "quote": "un Asilo destinado a albergar jurdanos incurables y desvalidos",
+   "date": "1922-07-18",
+   "speaker": "administration",
+   "value": "COM.OTHER",
+   "term": "jurdanos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "called",
+   "source": "pat22",
+   "page": "pp. 229-230",
+   "quote": "el saneamiento y la reconstitución moral y fisiológica de aquella raza",
+   "date": "1922-07-18",
+   "speaker": "administration",
+   "term": "aquella raza",
+   "value": "Los llamaban raza",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "other",
+   "source": "pat22",
+   "page": "pp. 229-230",
+   "quote": "para constituir colonias que renueven la raza y exploten las riquezas naturales",
+   "date": "1922-07-18",
+   "speaker": "administration",
+   "value": "El Gobierno quería llevar familias de fuera para renovar la raza",
+   "modality": "recorded"
+  },
+  {
+   "subject": "seg",
+   "predicate": "takes_part_in",
+   "source": "pat22",
+   "page": "pp. 229-230",
+   "quote": "don Pedro Segura Sáenz, Obispo de Coria",
+   "date": "1922-07-18",
+   "speaker": "administration",
+   "object": "p22",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sil",
+   "predicate": "takes_part_in",
+   "source": "pat22",
+   "page": "pp. 229-230",
+   "quote": "don Luis de Silva y Carvajal, Duque de Miranda",
+   "date": "1922-07-18",
+   "speaker": "administration",
+   "object": "p22",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mar",
+   "predicate": "takes_part_in",
+   "source": "pat22",
+   "page": "pp. 229-230",
+   "quote": "D. Gregorio Marañón",
+   "date": "1922-07-18",
+   "speaker": "administration",
+   "object": "p22",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "goy",
+   "predicate": "takes_part_in",
+   "source": "pat22",
+   "page": "pp. 229-230",
+   "quote": "D. José Goyanes",
+   "date": "1922-07-18",
+   "speaker": "administration",
+   "object": "p22",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "arg",
+   "predicate": "takes_part_in",
+   "source": "pat22",
+   "page": "pp. 229-230",
+   "quote": "don Santiago Pérez Argemí",
+   "date": "1922-07-18",
+   "speaker": "administration",
+   "object": "p22",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hoy",
+   "predicate": "takes_part_in",
+   "source": "pat22",
+   "page": "pp. 229-230",
+   "quote": "D. Luis Hoyos Sáinz",
+   "date": "1922-07-18",
+   "speaker": "administration",
+   "object": "p22",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "amo",
+   "predicate": "takes_part_in",
+   "source": "pat22",
+   "page": "pp. 229-230",
+   "quote": "D. Amós Salvador y Carreras",
+   "date": "1922-07-18",
+   "speaker": "administration",
+   "object": "p22",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "seg",
+   "predicate": "occupation",
+   "source": "pat22",
+   "page": "pp. 229-230",
+   "quote": "don Pedro Segura Sáenz, Obispo de Coria",
+   "date": "1922-07-18",
+   "speaker": "administration",
+   "value": "obispo de Coria",
+   "term_unconfirmed": "obispo de Coria",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pin",
+   "predicate": "takes_part_in",
+   "source": "pat22",
+   "page": "pp. 229-230",
+   "quote": "Vicente de Piniés",
+   "date": "1922-07-18",
+   "speaker": "administration",
+   "object": "p22",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "takes_part_in",
+   "source": "med22",
+   "page": "pp. 811-812",
+   "quote": "asistiendo a los enfermos graves e impedidos en sus domicilios",
+   "date": "1922-11-24",
+   "speaker": "administration",
+   "object": "m22",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "takes_part_in",
+   "source": "fac23",
+   "page": "pp. 922-923",
+   "quote": "sólo uno de los facultativos designados, que residirá provisionalmente en cualquiera de los pueblos de la región, entrará en funciones por lo pronto",
+   "date": "1923-03-13",
+   "speaker": "administration",
+   "object": "f23",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "other",
+   "source": "fac23",
+   "page": "pp. 922-923",
+   "quote": "una región tan abrupta y falta de medios de comunicación como la de Las Hurdes",
+   "date": "1923-03-13",
+   "speaker": "administration",
+   "value": "Casi no había caminos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "takes_part_in",
+   "source": "mis23",
+   "page": "pp. 468-469",
+   "quote": "una misión pedagógica en Las Hurdes",
+   "date": "1923-02-06",
+   "speaker": "administration",
+   "object": "s23",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "takes_part_in",
+   "source": "ter24",
+   "page": "pp. 1515-1516",
+   "quote": "Los terrenos de dominio público enclavados en aquella comarca",
+   "date": "1924-03-20",
+   "speaker": "administration",
+   "object": "t24",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "other",
+   "source": "ter24",
+   "page": "pp. 1515-1516",
+   "quote": "viven donde apenas tienen medios de subsistencia",
+   "date": "1924-03-20",
+   "speaker": "administration",
+   "value": "Vivían donde apenas tenían de qué comer",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "takes_part_in",
+   "source": "for27",
+   "page": "pp. 843-845",
+   "quote": "la adquisición por el Estado de unas 25.000 hectáreas",
+   "date": "1927-05-04",
+   "speaker": "administration",
+   "object": "b27",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "called",
+   "source": "for27",
+   "page": "pp. 843-845",
+   "quote": "la miserable y tristísima situación que han sufrido sus desgraciados habitantes",
+   "date": "1927-05-04",
+   "speaker": "administration",
+   "term": "desgraciados habitantes",
+   "value": "Los llamaban desgraciados",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "takes_part_in",
+   "source": "esc27",
+   "page": "pp. 868-869",
+   "quote": "el comedor escolar es vida de la Escuela en aquella misérrima comarca",
+   "date": "1927-04-29",
+   "speaker": "administration",
+   "object": "c27",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "takes_part_in",
+   "source": "col29",
+   "page": "p. 884",
+   "quote": "una Colonia escolar de vacaciones para niños de las Escuelas nacionales de Las Hurdes",
+   "date": "1929-08-01",
+   "speaker": "administration",
+   "object": "v29",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "takes_part_in",
+   "source": "col29",
+   "page": "p. 884",
+   "quote": "D. Fausto Maldonado y Otero",
+   "date": "1929-08-01",
+   "speaker": "administration",
+   "object": "v29",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "occupation",
+   "source": "col29",
+   "page": "p. 884",
+   "quote": "Maestro encargado de la misión pedagógica de Las Hurdes",
+   "date": "1929-08-01",
+   "speaker": "administration",
+   "value": "maestro encargado de la misión pedagógica de Las Hurdes",
+   "term_unconfirmed": "maestro encargado de la misión pedagógica de Las Hurdes",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "was_in",
+   "source": "col29",
+   "page": "p. 884",
+   "quote": "Maestro encargado de la misión pedagógica de Las Hurdes",
+   "date": "1929-08-01",
+   "speaker": "administration",
+   "value": "Las Hurdes",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "takes_part_in",
+   "source": "com30",
+   "page": "p. 1186",
+   "quote": "como subvención para Cantinas escolares de aquélla",
+   "date": "1930-10-29",
+   "speaker": "administration",
+   "object": "o30",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sil",
+   "predicate": "takes_part_in",
+   "source": "com30",
+   "page": "p. 1186",
+   "quote": "D. Luis de Silva y Carvajal, Duque de Miranda",
+   "date": "1930-10-29",
+   "speaker": "administration",
+   "object": "o30",
+   "value": "mentioned",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "takes_part_in",
+   "source": "rep31",
+   "page": "p. 866",
+   "quote": "La lamentable incuria en que la Administración tuvo en otros tiempos a Las Hurdes",
+   "date": "1931-05-20",
+   "speaker": "administration",
+   "object": "r31",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cab",
+   "predicate": "takes_part_in",
+   "source": "leo34",
+   "page": "pp. 1019-1021",
+   "quote": "aquellos núcleos de población, con sus respectivos territorios",
+   "date": "1934-02-06",
+   "speaker": "administration",
+   "object": "l34",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cab",
+   "predicate": "called",
+   "source": "leo34",
+   "page": "pp. 1019-1021",
+   "quote": "se confíen las llamadas “Hurdes leonesas” a la acción tutelar",
+   "date": "1934-02-06",
+   "speaker": "administration",
+   "term": "Hurdes leonesas",
+   "value": "Llamaban a su tierra Hurdes leonesas",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cab",
+   "predicate": "group",
+   "source": "leo34",
+   "page": "pp. 1019-1021",
+   "quote": "se confíen las llamadas “Hurdes leonesas” a la acción tutelar",
+   "date": "1934-02-06",
+   "speaker": "administration",
+   "value": "COM.OTHER",
+   "term": "Hurdes leonesas",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hur",
+   "predicate": "takes_part_in",
+   "source": "leo34",
+   "page": "pp. 1019-1021",
+   "quote": "la afrenta nacional de Las Hurdes se borró en una buena parte",
+   "date": "1934-02-06",
+   "speaker": "administration",
+   "object": "l34",
+   "value": "mentioned",
+   "modality": "recorded"
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Memorias anuales de la Junta de Consiliarios del Real Patronato de Las Hurdes, 1922-1931, sin localizar",
+   "groups": [
+    "COM.OTHER"
+   ],
+   "place": "Las Hurdes",
+   "seen_in": "Gaceta de Madrid, 1922/201, pp. 229-230"
+  },
+  {
+   "what": "Estadística sanitaria de Las Hurdes que debían hacer los tres médicos, desde 1922",
+   "groups": [
+    "COM.OTHER"
+   ],
+   "place": "Las Hurdes",
+   "seen_in": "Gaceta de Madrid, 1922/329, pp. 811-812"
+  },
+  {
+   "what": "Estudios e informes sobre las llamadas Hurdes leonesas pedidos por el decreto de 18 de octubre de 1933",
+   "groups": [
+    "COM.OTHER"
+   ],
+   "place": "La Cabrera (León)",
+   "seen_in": "Gaceta de Madrid, 1934/038, pp. 1019-1021"
+  }
+ ],
+ "readings": [
+  {
+   "source": "esp09",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "pat22",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "med22",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mis23",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "fac23",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ter24",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "for27",
+   "images_read": "2-3",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "esc27",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "col29",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "com30",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "rep31",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "leo34",
+   "images_read": "1,3",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
