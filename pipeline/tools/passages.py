@@ -2,6 +2,10 @@
 data/passages/ apart from every claim. Rows are only added. A quotation enters only if the report shows it, letter by letter, between
 quotation marks, and never wider than the marks. An indented block without marks enters only if a reader has declared that the whole
 block is the document (data/passages/declared-blocks.json). Everything else waits in unverified_quotes for a reader.
+That rule is for quotations, which a program finds. A passage written out in a batch ("passages") was already chosen by a reader, who says
+that these are the words of the document: its words must all stand in the report, in the same order, but they need no marks around them, and
+points, line breaks and signs may differ. What stands in square brackets is the transcriber's. If its words are not there, the build stops:
+until version 6.0.51 such passages were left out with no more than a warning, and 260 were lost.
 Files:  <any>.json          passages: id, source_id, text, words_by…          (never edited)
         locations/*.json    where the words stand, how and by whom they were read (rows are only added)
         checks/*.json       second readings that were compared                    (rows are only added)
@@ -67,6 +71,31 @@ def declared(r,q):
     if not os.path.exists(f): return False
     D={(x['report'],x['block']):x for x in read_json(f)}
     return any(q in b and D.get((r,sha(b)),{}).get('whole_block_is_document') for b in spans(r)[3])
+def in_order(text,reports):
+    """The report where all the words of a passage written out by a reader stand, in this order, or None. Marks, points and line breaks do not count, and what the transcriber put in square brackets may be missing or worded in another way"""
+    z=lambda s:re.sub(r'[^\w]+','',norm(s))
+    whole=z(text); part=[y for y in map(z,re.split(r'\0+',cut_brackets(text))) if y]
+    for r in reports:
+        if not os.path.isfile(ROOT+r): continue
+        k=('letters',r)
+        if k not in _C: _C[k]=z(spans(r)[1])
+        t=_C[k]
+        if whole and whole in t: return r
+        at=t.find(part[0]) if part else -1
+        while at>=0:   # the pieces follow one another, with no more between them than the brackets and labels can take
+            i=at
+            for y in part:
+                j=t.find(y,i)
+                if j<0 or j-i>1500: i=-1; break
+                i=j+len(y)
+            if i>=0: return r
+            at=t.find(part[0],at+1)
+    return None
+def cut_brackets(s):
+    o=[]; n=0
+    for c in str(s):
+        n+=c=='['; o.append('\0' if n or c==']' else c); n-=c==']' and n>0
+    return ''.join(o)
 def quoted(reports):
     """All the words shown between marks in these reports, flattened: to test whether a word was really quoted."""
     k=tuple(sorted(reports))
@@ -195,11 +224,20 @@ def harvest(quotes,given,srcs,disk,today):
                         if x and x['whole_block_is_document'] and not OURS.search(b): return 'ok',b,r,freeze(r,t),'reader'
                         blk=True
         return amb or(('in_the_row_of_another_source' if other else 'has_our_words' if dirty else 'block_not_declared' if blk else 'not_shown_as_quotation' if lit else 'not_literal'),)
-    keys={}
+    keys={}; late=[]; new['refused']=[]
     for g in given:
         t=clean(g['text']); r=locate(t,g['reports'],srcs[g['source_id']].get('shelfmark'),g['source_id'])
-        if r[0]!='ok': bad.append(dict(where=g['where'],text=g['text'],why=r[0],source_id=g['source_id'],page=g.get('page'))); continue
+        if r[0]!='ok': late.append((g,t,r[0])); continue
         x=add(dict(g,text=t,words_by_basis='reader',report=r[2],report_hash=r[3]),g)
+        if x and g.get('key'): keys[g['key']]=x['id']
+    z=lambda s:re.sub(r'[^\w]+','',norm(s))
+    for g,t,why in late:   # after the others, so that a text already kept with its own signs is not kept twice
+        r=in_order(t,g['reports']); w=z(t); x=min((x for x in bysrc[g['source_id']] if x['id'] not in wd and w and w in z(x['text'])),key=lambda x:(len(x['text']),x['id']),default=None)
+        if x: put(x['id'],g)
+        elif r and not OURS.search(t): x=add(dict(g,text=t,words_by_basis='reader',report=r,report_hash=freeze(r,spans(r)[0])),g)
+        else:
+            bad.append(dict(where=g['where'],text=g['text'],why=why,source_id=g['source_id'],page=g.get('page')))
+            if any(os.path.isfile(ROOT+q) for q in g['reports']): new['refused'].append((g.get('key'),'it holds words of ours' if r else 'its words are not in the report',g['text'][:80]))
         if x and g.get('key'): keys[g['key']]=x['id']
     good=[]
     for q in quotes:   # first find every passage, then link: otherwise the links would depend on the order

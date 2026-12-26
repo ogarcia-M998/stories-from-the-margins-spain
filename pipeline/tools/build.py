@@ -586,6 +586,8 @@ def compute(batches,today,known_ledger,public,av):
         if o.get('quote'): QS.append(dict(z,text=o['quote'],en=o.get('quote_en'),where=dict(event_id=emap[i],impact=0,_v=i)))
         QS+=[dict(z,text=m['quote'],where=dict(event_id=emap[i],impact=1,_v=i)) for m in o.get('impacts') or [] if m.get('quote')]
     psg,locs,plinks,unver,new,PK=PS.harvest(QS,given,srcs,disk,today)
+    for k,why,t in new.pop('refused'): stop(f'passage {k[1] if k else ""} of {k[0] if k else "a batch"} cannot enter: {why}: {t}')
+    halt()
     if wb:   # a document that leaves with its batch takes with it the words copied from it. The files of data/passages/ keep them, so the decision can be undone
         off={i for i,x in psg.items() if x['source_id'] not in srcs}; psg={i:x for i,x in psg.items() if i not in off}; locs=[o for o in locs if o['passage_id'] not in off]; plinks=[o for o in plinks if o['passage_id'] not in off]
         for x in psg.values():
@@ -722,6 +724,7 @@ def database(ROWS):
         cs=d['columns']; cx.execute(D.create(t,V.VOCAB)); rows=[]
         for f in ROWS[t]:
             r=[cell(f.get(c['name'])) for c in cs]
+            r=[json.dumps([x],ensure_ascii=False) if c['type']=='J' and isinstance(x,str) and x[:1] not in '[{"' else x for c,x in zip(cs,r)]   # a batch may give a single reason as a word ("grounds": "document"); the table keeps lists
             for j,c in enumerate(cs):
                 if r[j] is None and c['required']:
                     if c['type']=='J': r[j]='{}'

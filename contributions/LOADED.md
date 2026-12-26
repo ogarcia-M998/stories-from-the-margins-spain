@@ -218,3 +218,19 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [esclavizados-tarifa-familias-1576-1785-01](esclavizados-tarifa-familias-1576-1785-01/report.md) | 6.0.51 | Enslaved and freed families of Tarifa, 1576 to 1785: 162 people. |
 | [judios-gaceta-1819-1935-41](judios-gaceta-1819-1935-41/report.md) | 6.0.51 | Jews in Spain in the Gaceta de Madrid, 1819 to 1935. |
 | [pobres-encerrados-vagos-gaceta-1779-1856-40](pobres-encerrados-vagos-gaceta-1779-1856-40/report.md) | 6.0.51 | Poor people shut in, foundlings and people called vagrants in the Gaceta de Madrid, 1779 to 1856. |
+| [conversos-santangel-pardo-mallorca-1451-1518-01](conversos-santangel-pardo-mallorca-1451-1518-01/report.md) | 6.0.52 | The converso families Santángel, Pardo and Vidal in Mallorca and Valencia, 1451-1518 |
+| [cuba-espana-gaceta-1818-1872-42](cuba-espana-gaceta-1818-1872-42/report.md) | 6.0.52 | Cuba, Puerto Rico and Spain in the Gaceta de Madrid, 1818-1872: enslaved people, uprisings, contracted Chinese workers |
+| [esclavizados-cadiz-turcos-familias-1675-1739-01](esclavizados-cadiz-turcos-familias-1675-1739-01/report.md) | 6.0.52 | Turkish women and their families, enslaved and freed in Cádiz, 1675-1739 |
+| [esclavizados-tierra-de-barros-familias-1543-1761-02](esclavizados-tierra-de-barros-familias-1543-1761-02/report.md) | 6.0.52 | Enslaved families of Tierra de Barros (Badajoz), 1543-1761 |
+| [esclavizados-tierra-de-barros-madres-1558-1750-01](esclavizados-tierra-de-barros-madres-1558-1750-01/report.md) | 6.0.52 | Enslaved mothers and their children in Tierra de Barros (Badajoz), 1558-1750 |
+| [expositos-plasencia-zamora-1799-1843-43](expositos-plasencia-zamora-1799-1843-43/report.md) | 6.0.52 | Foundlings of Plasencia, Zamora and Valladolid in the Gaceta de Madrid, 1799-1843 |
+| [gitanos-gaceta-1783-1856-01](gitanos-gaceta-1783-1856-01/report.md) | 6.0.52 | Gitanos in the Gaceta de Madrid and other papers, 1783-1856 |
+| [sordos-ciegos-gaceta-1805-1850-44](sordos-ciegos-gaceta-1805-1850-44/report.md) | 6.0.52 | Deaf and blind people and their schools in the Gaceta de Madrid, 1805-1850 |
+| [transcription-links-09](transcription-links-09/report.md) | 6.0.52 | 2,293 claims joined to the words of court notices of the Gaceta |
+| [argumentos-libertad-moriscos-01](argumentos-libertad-moriscos-01/report.md) | 6.0.52 | The arguments of eight freedom lawsuits, most of them of Moriscos |
+| [argumentos-razones-gitanos-01](argumentos-razones-gitanos-01/report.md) | 6.0.52 | The arguments of the first rules against gitanos |
+| [conversos-mallorca-matrimonios-1460-1531-01](conversos-mallorca-matrimonios-1460-1531-01/report.md) | 6.0.52 | Couples condemned by the Inquisition of Mallorca, 1460-1531 |
+| [conversos-xabi-malferit-tristany-1350-1530-01](conversos-xabi-malferit-tristany-1350-1530-01/report.md) | 6.0.52 | A converso family of Mallorca in six generations, from the judge Mossé Xabi, 1350-1530 |
+| [chuetas-valenti-forteza-pina-1664-1883-01](chuetas-valenti-forteza-pina-1664-1883-01/report.md) | 6.0.52 | The chueta families Valentí Forteza and Piña in Palma, 1664-1883 |
+| [conversos-tarongi-vallseca-sicilia-1395-1673-01](conversos-tarongi-vallseca-sicilia-1395-1673-01/report.md) | 6.0.52 | The converso families Tarongí and Vallseca, from Mallorca to Sicily, 1395-1673 |
+| [locura-encierro-gaceta-1846-1864-45](locura-encierro-gaceta-1846-1864-45/report.md) | 6.0.52 | People held as mad and the houses that held them, in the Gaceta de Madrid, 1846-1864 |

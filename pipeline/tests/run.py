@@ -156,6 +156,18 @@ def words_are_kept_as_copied():
     L[0]['text']=L[0]['text'].replace('amo','ama'); put('data/passages/'+f,x); assert build(ok=False).returncode,'changed words were accepted'
     x=json.loads(keep); L=x if isinstance(x,list) else x['passages']; L.pop(0); put('data/passages/'+f,x); r=build(ok=False); assert r.returncode or passages()[0][1]==WORDS,'a passage vanished'
 @test
+def a_passage_written_out_enters_or_stops_the_build():
+    r=B+'/t/r.md' if os.path.isfile(B+'/t/r.md') else M+'/t/r.md'; keep=open(r).read(); own=dict(source='s2',page='f. 9',words_by='document',read_from='image')
+    try:
+        open(r,'w').write(keep+'\n\n## Transcripción\n\nImagen 1. De la prueba, vezina;\nde Xaén que se fue [?] por su pie: e no bolvió.\n')
+        for text,ok in (('De la prueba vezina de Xaén [roto] que se fue por su pie, e no bolvió',True),('De la prueba, vezina de Xaén, que huyó a caballo',False)):
+            reset(); build(); again(lambda d:d.update(passages=[dict(own,key='p',text=text)])); x=build(ok=False)
+            got=[t for _,t in passages() if 'vezina' in t]; assert (not x.returncode and got==[text]) if ok else (x.returncode and 'cannot enter' in x.stdout+x.stderr or not got and x.returncode),(text,got,x.stdout[-300:])
+    finally: open(r,'w').write(keep)
+@test
+def one_reason_given_as_a_word_is_kept_as_a_list():
+    reset(); build(); again(lambda d:d['claims'].append(c('ines','group','COM.GITANO',term_unconfirmed='gitana',stance='affirms',speaker='researcher',modality='deduced',grounds='descent'))); build(); assert q("select grounds from claims where predicate='group'")==[('["descent"]',)]
+@test
 def the_route_of_a_person():
     reset(); build(); p=I('one','ines'); L=q('select place_text,meaning,was_there from v_stops where who_id=?',p); D={(x[0],x[2]) for x in L}
     assert ('Jaén','stated') in D and ('Toledo','stated') in D and ('Toledo','no') in D and ('Granada','origin') in D,L
