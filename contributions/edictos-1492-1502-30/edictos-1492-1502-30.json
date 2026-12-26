@@ -1,0 +1,564 @@
+{
+ "schema": 3,
+ "batch": "edictos-1492-1502-30",
+ "study": "several",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "edictos-1492-1502-30/report.md"
+ ],
+ "sources": {
+  "fit": {
+   "shelfmark": "Boletín de la Real Academia de la Historia, 11 (1887), ed. Fita, edicto de 31 de marzo de 1492",
+   "title": "Edicto de los Reyes Católicos (31 marzo, 1492) desterrando de sus Estados á todos los judíos",
+   "page": "pp. 512-520",
+   "type": "article",
+   "date": "1887",
+   "url": "https://archive.org/details/boletndelarealac11madr/page/512/mode/1up",
+   "method": "study",
+   "note": "Copia letra por letra el original del Archivo Municipal de Ávila, núm. 370, leg. 5.º"
+  },
+  "nov": {
+   "shelfmark": "Novísima Recopilación de las leyes de España, t. 5, Madrid, 1805, libro XII, título II, ley III",
+   "page": "pp. 311-312",
+   "type": "early_print",
+   "date": "1805",
+   "url": "https://archive.org/details/BRes002064/page/311/mode/1up",
+   "method": "study"
+  }
+ },
+ "persons": {},
+ "collectives": {
+  "jud": {
+   "description_es": "Judíos y judías de los reinos de Isabel y Fernando a los que se mandó salir en 1492, de cualquier edad, nacidos allí o no. El edicto no dice cuántos eran",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Castilla",
+   "date": "1492",
+   "level": "main",
+   "source": "fit",
+   "page": "p. 517"
+  },
+  "mor": {
+   "description_es": "Musulmanes y musulmanas libres de Castilla y León a los que se mandó salir en 1502. La ley no dice cuántos eran",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Castilla",
+   "date": "1502",
+   "level": "main",
+   "source": "nov",
+   "page": "p. 312"
+  },
+  "cap": {
+   "description_es": "Musulmanes esclavizados de Castilla y León que no podían irse en 1502 y tenían que llevar hierros. La ley no dice cuántos eran",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Castilla",
+   "date": "1502",
+   "level": "main",
+   "source": "nov",
+   "page": "p. 312"
+  }
+ },
+ "events": {
+  "j92": {
+   "title_es": "Los Reyes Católicos dan cuatro meses a los judíos para irse para siempre de sus reinos",
+   "type": "RULE",
+   "date": "1492-03-31",
+   "place": "Granada",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "fit",
+   "page": "pp. 512-520",
+   "description_es": "Tienen que salir antes de que acabe julio, también los niños y los que habían llegado de fuera. Quien se quede o vuelva morirá y perderá todo, sin juicio. Pueden vender sus bienes, pero no llevarse oro, plata ni moneda. Los reyes dicen que los judíos llevan a los cristianos a su religión, y castigan a todos por lo que atribuyen a algunos. Recuerdan que en 1480 ya los habían apartado en juderías y que luego los echaron de Andalucía. La carta no dice nada de bautizarse para poder quedarse. Este ejemplar es el que recibió Ávila el 1 de mayo.",
+   "places_affected": [
+    {
+     "place": "Castilla"
+    },
+    {
+     "place": "Ávila"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "group_code": "REL.JEW"
+    },
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "group_code": "REL.JEW"
+    },
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "dispossess",
+     "basis": "text",
+     "group_code": "REL.JEW"
+    },
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "group_code": "REL.JEW"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "m02": {
+   "title_es": "Los Reyes Católicos echan de Castilla a los musulmanes, aunque reconocen que viven en paz",
+   "type": "RULE",
+   "date": "1502-02-12",
+   "place": "Sevilla",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "nov",
+   "page": "pp. 311-312",
+   "description_es": "Los hombres desde los catorce años y las mujeres desde los doce deben irse antes de que acabe abril. Solo pueden salir por los puertos de Vizcaya, sin oro ni plata, y no pueden ir a Aragón, Valencia, Cataluña, Navarra, África ni Turquía. Quien se quede o vuelva morirá. Los esclavizados se quedan, con hierros para que se los conozca. La ley dice que es mejor echarlos antes de que hagan algo malo. No habla de bautizarse. La leemos en una recopilación de 1805, que da dos fechas, 20 de julio de 1501 y 12 de febrero de 1502, y corta algún trozo.",
+   "places_affected": [
+    {
+     "place": "Castilla"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "group_code": "REL.MUSLIM"
+    },
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "group_code": "REL.MUSLIM"
+    },
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "dispossess",
+     "basis": "text",
+     "group_code": "REL.MUSLIM"
+    },
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "group_code": "REL.MUSLIM"
+    }
+   ],
+   "speaker": "administration"
+  }
+ },
+ "claims": [
+  {
+   "subject": "jud",
+   "predicate": "group",
+   "source": "fit",
+   "page": "p. 517",
+   "value": "REL.JEW",
+   "term": "judíos é judías",
+   "stance": "affirms",
+   "date": "1492-03-31",
+   "quote": "mandamos á todos los judíos é judías de qualquier hedad que sean, que biven é moran é están en los dichos nuestros Reynos é señoríos",
+   "speaker": "administration"
+  },
+  {
+   "subject": "jud",
+   "predicate": "takes_part_in",
+   "source": "fit",
+   "page": "p. 517",
+   "object": "j92",
+   "value": "victim",
+   "modality": "ordered",
+   "date": "1492-03-31",
+   "harms": [
+    {
+     "code": "expulsion"
+    }
+   ],
+   "quote": "mandamos á todos los judíos é judías de qualquier hedad que sean, que biven é moran é están en los dichos nuestros Reynos é señoríos",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mor",
+   "predicate": "group",
+   "source": "nov",
+   "page": "p. 312",
+   "value": "REL.MUSLIM",
+   "term": "moros",
+   "stance": "affirms",
+   "date": "1502-02-12",
+   "quote": "mandamos á todos los moros de catorce años arriba, y á todas las moras de doce años arriba, que viven y moran y estan en los dichos nuestros Reynos y Señoríos de Castilla y de Leon",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mor",
+   "predicate": "takes_part_in",
+   "source": "nov",
+   "page": "p. 312",
+   "object": "m02",
+   "value": "victim",
+   "modality": "ordered",
+   "date": "1502-02-12",
+   "harms": [
+    {
+     "code": "expulsion"
+    }
+   ],
+   "quote": "mandamos á todos los moros de catorce años arriba, y á todas las moras de doce años arriba, que viven y moran y estan en los dichos nuestros Reynos y Señoríos de Castilla y de Leon",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cap",
+   "predicate": "group",
+   "source": "nov",
+   "page": "p. 312",
+   "value": "REL.MUSLIM",
+   "term": "moros captivos",
+   "stance": "affirms",
+   "date": "1502-02-12",
+   "quote": "excepro los moros captivos, con tanto que traigan hierros por que sean conoscidos",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cap",
+   "predicate": "group",
+   "source": "nov",
+   "page": "p. 312",
+   "value": "LEG.ENSLAVED",
+   "term": "captivos",
+   "stance": "affirms",
+   "date": "1502-02-12",
+   "quote": "excepro los moros captivos, con tanto que traigan hierros por que sean conoscidos",
+   "note": "“Captivo” era también la palabra para el esclavo. La ley los trata como propiedad de otros, que se quedan con ellos.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cap",
+   "predicate": "takes_part_in",
+   "source": "nov",
+   "page": "p. 312",
+   "object": "m02",
+   "value": "victim",
+   "modality": "ordered",
+   "date": "1502-02-12",
+   "harms": [
+    {
+     "code": "confinement"
+    }
+   ],
+   "quote": "excepro los moros captivos, con tanto que traigan hierros por que sean conoscidos",
+   "speaker": "administration"
+  },
+  {
+   "subject": "j92",
+   "predicate": "other",
+   "source": "fit",
+   "page": "p. 514",
+   "value": "Razón 1: los judíos intentan que los cristianos dejen su fe, y así lo dicen los inquisidores",
+   "quote": "procuran sienpre, por quantas vias é maneras pueden, de subertir é subtraer de nuestra Santa fe católica á los fieles christianos",
+   "date": "1492-03-31",
+   "speaker": "administration"
+  },
+  {
+   "subject": "j92",
+   "predicate": "other",
+   "source": "fit",
+   "page": "p. 515",
+   "value": "Razón 2: echarlos de Andalucía no bastó",
+   "quote": "quesímonos contentar con mandarlos salir de todas las çibdades é villas é lugares del andaluzía, donde paresçía que avían fecho mayor daño",
+   "date": "1492-03-31",
+   "speaker": "administration"
+  },
+  {
+   "subject": "j92",
+   "predicate": "other",
+   "source": "fit",
+   "page": "p. 516",
+   "value": "Razón 3: si algunos de un grupo hacen un delito grave, es justo castigar a todos",
+   "quote": "los menores por los mayores é los unos por los otros pugnidos",
+   "date": "1492-03-31",
+   "speaker": "administration"
+  },
+  {
+   "subject": "j92",
+   "predicate": "other",
+   "source": "fit",
+   "page": "p. 516",
+   "value": "Razón 4: lo compara con un contagio",
+   "quote": "por contagio que puede dañar á los otros, sean espelidos de los pueblos",
+   "date": "1492-03-31",
+   "speaker": "administration"
+  },
+  {
+   "subject": "j92",
+   "predicate": "other",
+   "source": "fit",
+   "page": "p. 514",
+   "value": "Dice que en 1480 los apartaron en juderías",
+   "quote": "año pasado de mill é quatroçientos é ochenta años mandamos apartar á los dichos Judíos en todas las çibdades, villas é lugares",
+   "date": "1492-03-31",
+   "speaker": "administration"
+  },
+  {
+   "subject": "j92",
+   "predicate": "other",
+   "source": "fit",
+   "page": "p. 518",
+   "value": "Podían vender y llevarse bienes, menos oro, plata y moneda",
+   "quote": "con tanto que non saquen oro, ni plata, ni moneda amonedada",
+   "date": "1492-03-31",
+   "speaker": "administration"
+  },
+  {
+   "subject": "j92",
+   "predicate": "other",
+   "source": "fit",
+   "page": "p. 518",
+   "value": "Hasta fin de julio nadie podía hacerles daño: quedaban bajo la protección real",
+   "quote": "non les sea fecho mal ni daño ni desaguisado alguno en sus personas, ni en sus bienes",
+   "date": "1492-03-31",
+   "speaker": "administration"
+  },
+  {
+   "subject": "j92",
+   "predicate": "threatens",
+   "source": "fit",
+   "page": "p. 517",
+   "value": "A quien se quede o vuelva, la muerte y perder todo, sin juicio",
+   "quote": "incurran en pena de muerte é confiscaçión de todos sus bienes",
+   "date": "1492-03-31",
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "threatened",
+     "our_words": "muerte"
+    },
+    {
+     "kind": "confiscation",
+     "state": "threatened",
+     "our_words": "todos sus bienes"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "j92",
+   "predicate": "threatens",
+   "source": "fit",
+   "page": "p. 518",
+   "value": "A quien esconda a un judío después de julio, perder sus bienes",
+   "quote": "so pena de perdimiento de todos sus bienes vasallos é fortalesas",
+   "date": "1492-03-31",
+   "penalties": [
+    {
+     "kind": "confiscation",
+     "state": "threatened",
+     "our_words": "bienes, vasallos y fortalezas"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "m02",
+   "predicate": "other",
+   "source": "nov",
+   "page": "p. 311",
+   "value": "Razón 1: ya no quedan musulmanes en Granada y no quieren que los haya en los otros reinos",
+   "quote": "que permitamos estar los miembros della en los otros nuestros Reynos, trae inconveniente",
+   "date": "1502-02-12",
+   "note": "Llama “cabeza” al reino de Granada y “miembros” a los demás.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "m02",
+   "predicate": "other",
+   "source": "nov",
+   "page": "p. 311",
+   "value": "Razón 2: agradecer a Dios la conquista",
+   "quote": "mostrándonos agradecidos desto, y de los otros grandes beneficios que habemos rescebido de su Divina Magestad, echemos de nuestros Reynos los enemigos de su Santísimo nombre",
+   "date": "1502-02-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "m02",
+   "predicate": "other",
+   "source": "nov",
+   "page": "p. 311",
+   "value": "Razón 3: los bautizados hace poco podrían volver a su religión si tratan con ellos",
+   "quote": "hay mucho peligro en la comunicacion de los dichos moros de los nuestros Reynos con los nuevamente convertidos",
+   "date": "1502-02-12",
+   "note": "Pone como ejemplo lo que se dijo de los judíos.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "m02",
+   "predicate": "other",
+   "source": "nov",
+   "page": "p. 311",
+   "value": "Razón 4: hay que echarlos antes de que cometan un delito",
+   "quote": "es mejor prevenir con el remedio, que esperar de castigar los yerros despues de hechos y cometidos los delitos",
+   "date": "1502-02-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "m02",
+   "predicate": "other",
+   "source": "nov",
+   "page": "p. 311",
+   "value": "Reconoce que viven en paz y aun así los echa",
+   "quote": "aunque sean pacíficos, y vivan quietamente, es razon, que sean expelidos de los pueblos",
+   "date": "1502-02-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "m02",
+   "predicate": "other",
+   "source": "nov",
+   "page": "p. 312",
+   "value": "Solo podían salir por los puertos de Vizcaya",
+   "quote": "solamente por los puertos del nuestro Condado de Vizcaya, y no por otros puertos ni lugares algunos",
+   "date": "1502-02-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "m02",
+   "predicate": "other",
+   "source": "nov",
+   "page": "p. 312",
+   "value": "No podían ir a los reinos vecinos",
+   "quote": "á los nuestros Reynos de Aragon y Valencia, y Principado de Cataluña, ni al Reyno de Navarra",
+   "date": "1502-02-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "m02",
+   "predicate": "other",
+   "source": "nov",
+   "page": "p. 312",
+   "value": "Tampoco a África ni a Turquía, porque había guerra. Sí a las tierras del sultán de Egipto",
+   "quote": "no puedan ir ni vayan á las partes de Africa ni á las tierras del Turco",
+   "date": "1502-02-12",
+   "note": "La ley las llama “tierra del Soldan”. Que el Soldán es el de Egipto lo decimos nosotros.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "m02",
+   "predicate": "threatens",
+   "source": "nov",
+   "page": "p. 312",
+   "value": "A quien se quede o vuelva, la muerte y perder todo, sin juicio",
+   "quote": "incurran por el mismo hecho, sin otro proceso ni sentencia ni declaracion, en la dicha pena de muerte y de confiscacion de todos sus bienes",
+   "date": "1502-02-12",
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "threatened",
+     "our_words": "muerte"
+    },
+    {
+     "kind": "confiscation",
+     "state": "threatened",
+     "our_words": "todos sus bienes"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "m02",
+   "predicate": "threatens",
+   "source": "nov",
+   "page": "p. 312",
+   "value": "A quien acoja a un musulmán después de abril, perder sus bienes",
+   "quote": "so pena de perdimiento de todos sus bienes, vasallos, y fortalezas y otros heredamientos",
+   "date": "1502-02-12",
+   "penalties": [
+    {
+     "kind": "confiscation",
+     "state": "threatened",
+     "our_words": "bienes, vasallos y fortalezas"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "m02",
+   "predicate": "threatens",
+   "source": "nov",
+   "page": "p. 312",
+   "value": "A quien intente que un bautizado deje la fe, la muerte",
+   "quote": "cosas que los atraigan á dexar nuestra Fe, so la dicha pena de muerte",
+   "date": "1502-02-12",
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "threatened",
+     "our_words": "muerte"
+    }
+   ],
+   "speaker": "administration"
+  }
+ ],
+ "corrections": [],
+ "primary_sources": [
+  {
+   "source": "fit",
+   "event": "j92",
+   "reference": "Archivo Municipal de Ávila, núm. 370, leg. 5.º",
+   "stated_by": "scholar",
+   "note": "Pliego original. En la última cara, la nota de que Ávila lo recibió el 1 de mayo de 1492."
+  },
+  {
+   "source": "nov",
+   "event": "m02",
+   "reference": "Pragmática de Granada, 20 de julio de 1501, y pragmática de Sevilla, 12 de febrero de 1502",
+   "stated_by": "administration",
+   "note": "La recopilación no dice dónde están los originales."
+  }
+ ],
+ "leads": [
+  {
+   "what": "Inventarios de bienes hechos por los judíos de Hita al ser expulsados",
+   "groups": [
+    "REL.JEW"
+   ],
+   "place": "Hita",
+   "seen_in": "PARES 12933260, solo visto en la lista de resultados"
+  },
+  {
+   "what": "Original o primer impreso de la pragmática de Sevilla de 12 de febrero de 1502",
+   "groups": [
+    "REL.MUSLIM"
+   ],
+   "place": "Sevilla",
+   "seen_in": "Novísima Recopilación, libro XII, título II, ley III"
+  }
+ ],
+ "readings": [
+  {
+   "source": "fit",
+   "images_read": "pp. 512-520",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "nov",
+   "images_read": "pp. 311-312",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
