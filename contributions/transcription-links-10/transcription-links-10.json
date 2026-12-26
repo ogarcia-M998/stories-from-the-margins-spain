@@ -1,0 +1,671 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-10",
+ "study": "agotes",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-10/report.md"
+ ],
+ "notes": "Joins existing claims to the lawsuit of Legorreta of 1696-1700, read on the images. No new person, event or claim.",
+ "sources": {
+  "s1": {
+   "id": "F-38642be3c98d",
+   "shelfmark": "AHM Ordizia, Judicial histórico, Asuntos judiciales criminales, Legajo 1, núm. 2",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/002/00060",
+   "type": "case_file",
+   "date": "1696..1700",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "auto",
+   "source": "s1",
+   "page": "img 2, f. 1r",
+   "text": "En la Villa de Legorretta A veintte de Agosto de mill, / Y seiscienttos y nobentta Y seis años, El S.r Juan de Albissu alcalde / y Juez Ordinario de esta dha Villa, sus terminos y Juris.on por su / Magesttad; Dijo Que esta Muy N.e Y muy Leal Provinzia de / Guipuz.a en su ultima Juntta General, Que zelebro, en la / N.e Y leal Villa de Tolosa, el dia Cattorze de Mayo de este presentte / año, hizo Un decretto y por el mando fuesen expelidos y echados / de ella, Los agottes, y aunque a su m.rd no le Constta Que lo sean, Juan / de echeverria y Gabriel de Ytturralde, Que viven en su jurisdizion / de esta Villa, Por ser personas Que moran en ella, de poco tiempo / a esta partte, y haverse benido a vivir a ella de fuera partte = de/via de Mandar y mando Que los suso dhos y cada Uno de / ellos dentro de Veintte dias de la nottificazion, que se les da / de termino Exivan antte su m.rd y presentten su filiaz.on y ori/gen, Con apercevim.tto que pasados y no lo haziendo seran expe/lidos y echados de esta provinzia sin remision alguna",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "junta",
+   "source": "s1",
+   "page": "img 3, f. 1v",
+   "text": "Haviendose leido Un Memorial de Miguel de Men[...] / En que haciendo relacion Que estando dispuestto por [...] / crettos, El que en el distritto de esta Provinzia, no pu[...]",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "junta2",
+   "source": "s1",
+   "page": "img 3, f. 1v",
+   "text": "acordo la Juntta, que los S.res Alcaldes [...] / en su jurisdicion, inquieran con gran bigilanzia [...] / que en ella havitan, y los echen de ella, denttro de do[...] / Pena de cinquentta Ducados que se sacaran [...] / En los quales des de luego Condena La Pr[...] / a los que fueren Omisos, Y para la Villa de Tolos[a...] / nombro La Juntta a el S.r D.n Benttura de Aya[...]",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "azna",
+   "source": "s1",
+   "page": "img 5, f. 3v",
+   "text": "puede dezir es que aoydo dezir por publico en e[...] / que Gabriel de Yturralde molinero en el molino d[...] / Jurisdizion desta dha Villa es Agote, Y aunque [...] / do dezir que Joan de echeverria molinero en [...] / Ygarauide tambien en esta dha Villa es de fuera [...] / Y [nazido?] en Uno delos lugares de Navarra [...] / zir no saue sea Agote",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "otta",
+   "source": "s1",
+   "page": "img 5, f. 4r",
+   "text": "aoydo por pu/blico en esta dha Villa que Gabriel de Yturralde moline/ro en el molino de Verostegui de ella, es agote Y que Joan / de Echeverria molinero en el molino de Ygarauide desta dha / Villa es de fuera desta Provinzia Y tambien aoydo que este / es agote Y tambien que es Exposito aunque no hace memo/ria delos demas de quienes oyo sino de Estevan de Arrue / Vezino desta dha Villa a quien oyo lo referido del dho / Joan de Echeverria",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "mor",
+   "source": "s1",
+   "page": "img 6, f. 5r",
+   "text": "Juanes de echeverria Natural de la Villa de elizon/do del Reino de Navarra y morador en la Villa / de legorreta de la mui Noble y mui leal Provy.a / de Guipuzcoa",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "casero",
+   "source": "s1",
+   "page": "img 11, f. 10r",
+   "text": "havien/do llegado a dho Molino, por mandado del señor Capittan Don / Domingo de Yun y barvia, alcalde y Juez Ordinario, de esta Villa / de Legorretta que dho Molino es en jurisdicion de ella, para efectto de / dar fee de como Gabriel de Yturralde Conttenido en esttos auttos, / se ausentto de dho Molino y de esta Villa, y preguntado por dho / Gabriel a Joan de gurug.tta, Casero que oy es en dho Molino / Dijo que dho Gabriel salio de dho Molino, y fue de esta Villa / no save adonde",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "ariz",
+   "source": "s1",
+   "page": "img 12, f. 11r",
+   "text": "soy hijo lex.mo / de Guillen de zilveti, y Maria de echeverria su lex.ma muger / Vecinos de dha Villa de Arizcun, y el dho Guillen mi Padre / fue nino espositto Criado y alimenttado por dha Villa de Ariz/cun. El qual se presume por dro ser hijo lex.mo de algunos, / Padres pobres aunque Ydalgos, Y por tal a sido, tenido havido / y Reputtado Comun mentte En dha Villa, y la dha Maria natu/ral y Vecina de ella",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "tras",
+   "source": "s1",
+   "page": "img 14, f. 12v",
+   "text": "Mrn ochoa de garicano sindico pror General / que dentro del termino de la ley Alegue de [...] / el Sr Capitan D.n Domingo de yun Ybarvia Al[calde] / Y Juez hordinario de esta V.a de Leg.ta",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "tes",
+   "source": "s1",
+   "page": "img 17, f. 16r",
+   "text": "Juan de Amorena Juan de Echaguirre Pedro de / Betronarena, y Gracian de Mastruarena Vez.os residentes en el dho lugar / para que so cargo del dho Juram.to digan la Ver.d de lo que supieren",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "amo",
+   "source": "s1",
+   "page": "img 17, f. 16r",
+   "text": "Prim.te el dho Juan de Amorena testigo Jurado y presentado dixo ser / de edad de setenta años poco mas o menos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "abu",
+   "source": "s1",
+   "page": "img 18, f. 17r",
+   "text": "sabe q. la dha Maria de Echeberria Madre del presentante / es hija legitima de Juanes de Echeberria y Catalina de Videgaina su / muger ya difuntos hijos originarios de las casas de sus apellidos / de la dha Parroquial",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "mas",
+   "source": "s1",
+   "page": "img 19, f. 17v",
+   "text": "Iten el dho Gracian de Mastruarena testigo Jurado [...] / de edad de cinquenta años poco mas o menos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bau",
+   "source": "s1",
+   "page": "img 20, f. 19r",
+   "text": "En el Lugar de Arizcun a siete de / Abril de mil seis.os sesenta y quatro baptize Yo D.n Nicolas / ortiz a J.nes de Cilbeti hijo legitimo de Guillen de Cilbeti y / Maria de Echeverria y fueron padrinos Juanes de Bidega/na y Madalena de Barrenechea",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "lic1",
+   "source": "s1",
+   "page": "img 22, f. 20v",
+   "text": "Con Vista de estos autos se da y Concede licencia a Juanes de Echeverria [para que] / pueda morar Y havitar en esta V.a, atento no Consta que sea Comprehen[dido en el de]/creto dela Vltima Junta Gen.l de esta Muy N.e Y muy leal Prov.a de [Guip.a] / Cuia Copia se halla fol. 1. = Y por este su auto Con acuerdo de ase[sor lo mando] / y firmo el S.r D.n Domingo de Yun y Barvia Alcalde y Juez [...] / de esta dha V.a de Legorreta en ella a Veinte Y quatro de Diz.e [de mil ...] / Y noventa y seis año",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "pad",
+   "source": "s1",
+   "page": "img 23, f. 22r",
+   "text": "yo el dho Gabriel soy hijo lex.mo de Leon de Ytu/rralde y Marina de errazquin. su muger Vecinos que / fueron de la V.a de echarri Aranaz",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "tio",
+   "source": "s1",
+   "page": "img 25, f. 23v",
+   "text": "Item entiendo probar q. soy primo her.o de Pedro d[e Yturralde] / q. a dado su inform.on ante la Just.a hordin.a de [...] / Villa de Villafranca, y por q. Joseph de Ytu[rralde] / su padre es her.o legitimo y entero del dho [...] / padre y como tales se comunicaron y fueron [...]",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bau2",
+   "source": "s1",
+   "page": "img 25, f. 24r",
+   "text": "En Catorze de Junio de mil seis.s treinta / y nuebe Baptize Vn hixo lexitimo de leon de Yturralde y su / mujer Marina de errazquin, fue el Compadre Gabriel de Artieda / y madrina Maria mug.r de elorriaga. y le dieron p.r nombre / Gabriel",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "exp",
+   "source": "s1",
+   "page": "img 26, f. 25r",
+   "text": "Juan de Arçaiz y Legorretazarra Alcalde y Juez hor/dinario desta Villa de Legorretta, y su termino y Juris/dicion por su Mag.d = Por quanto esta Muy noble y muy / leal Prou.a de Guipuzcoa en su Junta general que celebro / a los catorze de maio del año proximo passado de no/benta Y seis en la Noble y leal Villa de Tolosa acordo / que todos los Agotes que Viben en su distrito fuesen echa/dos y expelidos de el dentro de dos meses, y en su Cumpli/mi.to D.n Domingo de Yun Alde. que era dho año de esta / dha Villa expelio y echo con sus hijos a Gabriel de Yturral/de, quien fue a la de Ysasondo de donde tambien ha / sido echado por el Alde. de ella",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "tres",
+   "source": "s1",
+   "page": "img 26, f. 25r",
+   "text": "mando al dho Gabriel de Yturralde, que den/tro de tres dias de Como se le notifiicare este auto, en su per/so.a, y no pudiendo ser avido a su hijo, o muger, salga del / distritto desta dha V.a Juntam.te Con sus hijos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "pet",
+   "source": "s1",
+   "page": "img 28, f. 27r",
+   "text": "Y pedi / que Con zitaz.on del Sindico pror General de esta Villa se me / Despachase Requisittoria para las Justizias del Reino / de Navarra para que ante ellas diese la dha informazion",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "gar",
+   "source": "s1",
+   "page": "img 35, f. 32v",
+   "text": "He Visto el articulado por requ[isitoria] / despachada p.r Martin de Garicano al[calde y juez or]/dinario de la Villa de Legorreta",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "reg",
+   "source": "s1",
+   "page": "img 37, f. 34v",
+   "text": "tam.en q. el dicho Leon de Yturralde oc[...] / de Rexidor en el dicho lug.r de Narbarte [...] / en q.n Concurrian las calidades nezes[...] / p.r Cuia Razon Joseph de Yturralde He[rmano ...] / dicho Leon ocupo tam.en el puesto de A[lcalde y juez] / ordinario desta Valle de Bertizaran[a ...]",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "lic2",
+   "source": "s1",
+   "page": "img 48, f. 44v",
+   "text": "Con Vista de estos autos se da Y Concede [...] / Grabiel de Yturralde para que pueda [...] / havitar en esta Villa, Atento no Consta q[ue sea compre]/henso en el decreto dela hultzima junta [...] / N.e Y muy leal Prou.a de Guipuz.a, Cuia Copia [...] / Ono(?) Y por este su auto Con acuerdo de Ases[or lo man]/do Y firmo El S.r Mrn de Garican[o Alcalde y] / Juez hordinario de esta Villa de Leg[orreta ...] / ve de julio de mil Y setez.s años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-2e6ccedec328",
+   "passage": "auto",
+   "relation": "supports",
+   "reason": "The order itself: its date, the village, the two men and the decree of the Juntas that it carries out."
+  },
+  {
+   "claim": "H-7e0a284d7675",
+   "passage": "auto",
+   "relation": "supports",
+   "reason": "The order itself: its date, the village, the two men and the decree of the Juntas that it carries out."
+  },
+  {
+   "claim": "H-d69d370542df",
+   "passage": "auto",
+   "relation": "supports",
+   "reason": "The order itself: its date, the village, the two men and the decree of the Juntas that it carries out."
+  },
+  {
+   "claim": "H-76f74672a81a",
+   "passage": "auto",
+   "relation": "supports",
+   "reason": "The order itself: its date, the village, the two men and the decree of the Juntas that it carries out."
+  },
+  {
+   "claim": "H-d5523e0e8947",
+   "passage": "auto",
+   "relation": "supports",
+   "reason": "The order itself: its date, the village, the two men and the decree of the Juntas that it carries out."
+  },
+  {
+   "claim": "H-badb978266c2",
+   "passage": "auto",
+   "relation": "supports",
+   "reason": "The order itself: its date, the village, the two men and the decree of the Juntas that it carries out."
+  },
+  {
+   "claim": "H-7e118d0c16dd",
+   "passage": "junta",
+   "relation": "supports",
+   "reason": "The petitioner is named; the end of the surname is lost in the gutter."
+  },
+  {
+   "claim": "H-97cd07009390",
+   "passage": "junta2",
+   "relation": "supports",
+   "reason": "The Juntas order the agotes to be expelled."
+  },
+  {
+   "claim": "H-4c401fc1fb78",
+   "passage": "junta2",
+   "relation": "supports",
+   "reason": "The Juntas name him for Tolosa; the end of the surname is lost in the gutter."
+  },
+  {
+   "claim": "H-14a4b6cb2c8a",
+   "passage": "azna",
+   "relation": "supports",
+   "reason": "The words of the second witness, Pedro de Aznaola."
+  },
+  {
+   "claim": "H-184664b9dd01",
+   "passage": "azna",
+   "relation": "supports",
+   "reason": "The words of the second witness, Pedro de Aznaola."
+  },
+  {
+   "claim": "H-bd482929adc3",
+   "passage": "otta",
+   "relation": "supports",
+   "reason": "The words of the third witness."
+  },
+  {
+   "claim": "H-c4975444dfe0",
+   "passage": "otta",
+   "relation": "supports",
+   "reason": "The words of the third witness."
+  },
+  {
+   "claim": "H-7e756119b134",
+   "passage": "otta",
+   "relation": "supports",
+   "reason": "The witness heard it from Estevan de Arrue."
+  },
+  {
+   "claim": "H-357b1213fe07",
+   "passage": "otta",
+   "relation": "supports",
+   "reason": "The witness calls him a miller."
+  },
+  {
+   "claim": "H-72ae3ad2f0cb",
+   "passage": "mor",
+   "relation": "supports",
+   "reason": "He calls himself a dweller of Legorreta."
+  },
+  {
+   "claim": "H-6b7a7de6e61a",
+   "passage": "casero",
+   "relation": "supports",
+   "reason": "The clerk finds that Gabriel has left, and the tenant of the mill says so."
+  },
+  {
+   "claim": "H-2a8704bb474f",
+   "passage": "casero",
+   "relation": "supports",
+   "reason": "The clerk finds that Gabriel has left, and the tenant of the mill says so."
+  },
+  {
+   "claim": "H-36614acb4cb5",
+   "passage": "ariz",
+   "relation": "supports",
+   "reason": "The son says it of his parents."
+  },
+  {
+   "claim": "H-0eb404887d5f",
+   "passage": "ariz",
+   "relation": "supports",
+   "reason": "The son says it of his parents."
+  },
+  {
+   "claim": "H-c77d9a439077",
+   "passage": "ariz",
+   "relation": "supports",
+   "reason": "The son says it of his parents."
+  },
+  {
+   "claim": "H-a48d114e3420",
+   "passage": "ariz",
+   "relation": "supports",
+   "reason": "The son says it of his parents."
+  },
+  {
+   "claim": "H-d0d36f116150",
+   "passage": "ariz",
+   "relation": "supports",
+   "reason": "The son says it of his parents."
+  },
+  {
+   "claim": "H-8250c26e41a3",
+   "passage": "tras",
+   "relation": "supports",
+   "reason": "He is named with his office, in the case that ends with the licence."
+  },
+  {
+   "claim": "H-c608ae74c040",
+   "passage": "tras",
+   "relation": "supports",
+   "reason": "He is named with his office, in the case that ends with the licence."
+  },
+  {
+   "claim": "H-18585aacdfec",
+   "passage": "tras",
+   "relation": "supports",
+   "reason": "He is named with his office."
+  },
+  {
+   "claim": "H-0da422402d0a",
+   "passage": "tes",
+   "relation": "supports",
+   "reason": "The clerk lists the four witnesses, neighbours of Arizcun, presented by Juanes de Echeverria."
+  },
+  {
+   "claim": "H-af1623efe487",
+   "passage": "tes",
+   "relation": "supports",
+   "reason": "The clerk lists the four witnesses, neighbours of Arizcun, presented by Juanes de Echeverria."
+  },
+  {
+   "claim": "H-28103450c5fe",
+   "passage": "tes",
+   "relation": "supports",
+   "reason": "The clerk lists the four witnesses, neighbours of Arizcun, presented by Juanes de Echeverria."
+  },
+  {
+   "claim": "H-c5112f8016e6",
+   "passage": "tes",
+   "relation": "supports",
+   "reason": "The clerk lists the four witnesses, neighbours of Arizcun, presented by Juanes de Echeverria."
+  },
+  {
+   "claim": "H-4da55de76111",
+   "passage": "tes",
+   "relation": "supports",
+   "reason": "The clerk lists the four witnesses, neighbours of Arizcun, presented by Juanes de Echeverria."
+  },
+  {
+   "claim": "H-a98b54a5ebbb",
+   "passage": "tes",
+   "relation": "supports",
+   "reason": "The clerk lists the four witnesses, neighbours of Arizcun, presented by Juanes de Echeverria."
+  },
+  {
+   "claim": "H-3bfe86d0e370",
+   "passage": "tes",
+   "relation": "supports",
+   "reason": "The clerk lists the four witnesses, neighbours of Arizcun, presented by Juanes de Echeverria."
+  },
+  {
+   "claim": "H-b45b18167f5f",
+   "passage": "tes",
+   "relation": "supports",
+   "reason": "The clerk lists the four witnesses, neighbours of Arizcun, presented by Juanes de Echeverria."
+  },
+  {
+   "claim": "H-a35a87ca3ac0",
+   "passage": "amo",
+   "relation": "supports",
+   "reason": "He says his age."
+  },
+  {
+   "claim": "H-6db5845ee8fc",
+   "passage": "mas",
+   "relation": "supports",
+   "reason": "He says his age."
+  },
+  {
+   "claim": "H-3aceb6b18659",
+   "passage": "abu",
+   "relation": "supports",
+   "reason": "The witness names the couple, both dead by then, as parents of Maria."
+  },
+  {
+   "claim": "H-9cbf120c43ee",
+   "passage": "abu",
+   "relation": "supports",
+   "reason": "The witness names the couple, both dead by then, as parents of Maria."
+  },
+  {
+   "claim": "H-031ec1ebb8af",
+   "passage": "abu",
+   "relation": "supports",
+   "reason": "The witness names the couple, both dead by then, as parents of Maria."
+  },
+  {
+   "claim": "H-f0cd571fc13d",
+   "passage": "abu",
+   "relation": "supports",
+   "reason": "The witness names the couple, both dead by then, as parents of Maria."
+  },
+  {
+   "claim": "H-89e314a59e50",
+   "passage": "bau",
+   "relation": "supports",
+   "reason": "Copy of the entry of baptism."
+  },
+  {
+   "claim": "H-6764d5a0d4c3",
+   "passage": "lic1",
+   "relation": "supports",
+   "reason": "The licence, with the name of the judge."
+  },
+  {
+   "claim": "H-f277307b02b1",
+   "passage": "lic1",
+   "relation": "supports",
+   "reason": "The licence, with the name of the judge."
+  },
+  {
+   "claim": "H-1d6695dc9a52",
+   "passage": "pad",
+   "relation": "supports",
+   "reason": "The son says it of his parents."
+  },
+  {
+   "claim": "H-33a08cf31a01",
+   "passage": "pad",
+   "relation": "supports",
+   "reason": "The son says it of his parents."
+  },
+  {
+   "claim": "H-87aa83594f2e",
+   "passage": "tio",
+   "relation": "supports",
+   "reason": "Gabriel says that he is first cousin of Pedro, whose father Joseph is brother of his own father."
+  },
+  {
+   "claim": "H-cea049673df9",
+   "passage": "tio",
+   "relation": "supports",
+   "reason": "Gabriel says that he is first cousin of Pedro, whose father Joseph is brother of his own father."
+  },
+  {
+   "claim": "H-d980211a63da",
+   "passage": "tio",
+   "relation": "supports",
+   "reason": "Gabriel says that he is first cousin of Pedro, whose father Joseph is brother of his own father."
+  },
+  {
+   "claim": "H-b283b195ec34",
+   "passage": "bau2",
+   "relation": "supports",
+   "reason": "Copy of the entry of baptism, from which the year comes."
+  },
+  {
+   "claim": "H-6a4fa96b6264",
+   "passage": "exp",
+   "relation": "supports",
+   "reason": "The next alcalde tells both expulsions."
+  },
+  {
+   "claim": "H-a1fe732ed1dd",
+   "passage": "exp",
+   "relation": "supports",
+   "reason": "The next alcalde tells both expulsions."
+  },
+  {
+   "claim": "H-6a2673aabce8",
+   "passage": "exp",
+   "relation": "supports",
+   "reason": "The next alcalde tells both expulsions."
+  },
+  {
+   "claim": "H-e4af9024a290",
+   "passage": "exp",
+   "relation": "supports",
+   "reason": "The next alcalde tells both expulsions."
+  },
+  {
+   "claim": "H-e41313998a38",
+   "passage": "exp",
+   "relation": "supports",
+   "reason": "He is named with his office."
+  },
+  {
+   "claim": "H-78ee435c5e85",
+   "passage": "tres",
+   "relation": "supports",
+   "reason": "The order to leave within three days, with his children."
+  },
+  {
+   "claim": "H-9432963dd612",
+   "passage": "tres",
+   "relation": "supports",
+   "reason": "The order to leave within three days, with his children."
+  },
+  {
+   "claim": "H-376a3a026311",
+   "passage": "exp",
+   "relation": "supports",
+   "reason": "The alcalde begins the order with his name and with the decree of the Juntas."
+  },
+  {
+   "claim": "H-b3876183241c",
+   "passage": "exp",
+   "relation": "supports",
+   "reason": "The alcalde begins the order with his name and with the decree of the Juntas."
+  },
+  {
+   "claim": "H-a14185e28208",
+   "passage": "pet",
+   "relation": "supports",
+   "reason": "He asks for the letter to the courts of Navarre."
+  },
+  {
+   "claim": "H-0bd2858bc522",
+   "passage": "gar",
+   "relation": "supports",
+   "reason": "The alcalde of Bertizarana names him as the judge who sent the letter."
+  },
+  {
+   "claim": "H-e0f964c9c836",
+   "passage": "gar",
+   "relation": "supports",
+   "reason": "The alcalde of Bertizarana names him as the judge who sent the letter."
+  },
+  {
+   "claim": "H-5134e0a82347",
+   "passage": "reg",
+   "relation": "supports",
+   "reason": "The witness Martin de Garate says it of the two brothers."
+  },
+  {
+   "claim": "H-99f7f5fb3937",
+   "passage": "reg",
+   "relation": "supports",
+   "reason": "The witness Martin de Garate says it of the two brothers."
+  },
+  {
+   "claim": "H-4b4654670829",
+   "passage": "reg",
+   "relation": "supports",
+   "reason": "The witness Martin de Garate says it of the two brothers."
+  },
+  {
+   "claim": "H-7240d63579d3",
+   "passage": "lic2",
+   "relation": "supports",
+   "reason": "The licence, with the name of the judge."
+  },
+  {
+   "claim": "H-a6571964cfc4",
+   "passage": "lic2",
+   "relation": "supports",
+   "reason": "The licence, with the name of the judge."
+  },
+  {
+   "claim": "H-48e9b73ea002",
+   "passage": "auto",
+   "relation": "contradicts",
+   "reason": "The order of 20 August 1696 names Juan de Albissu as alcalde and judge. Domingo de Yun y Barvia appears in the office only from 16 October."
+  }
+ ]
+}
