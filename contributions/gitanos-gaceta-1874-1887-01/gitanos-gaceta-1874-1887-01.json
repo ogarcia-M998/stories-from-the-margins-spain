@@ -1,0 +1,2923 @@
+{
+ "schema": 3,
+ "batch": "gitanos-gaceta-1874-1887-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-gaceta-1874-1887-01/report.md"
+ ],
+ "sources": {
+  "g18740830": {
+   "shelfmark": "Gaceta de Madrid, 1874/242",
+   "type": "gazette",
+   "date": "1874-08-30",
+   "url": "https://www.boe.es/gazeta/dias/1874/08/30/pdfs/GMD-1874-242.pdf",
+   "method": "image"
+  },
+  "g18780610": {
+   "shelfmark": "Gaceta de Madrid, 1878/161",
+   "type": "gazette",
+   "date": "1878-06-10",
+   "url": "https://www.boe.es/gazeta/dias/1878/06/10/pdfs/GMD-1878-161.pdf",
+   "method": "image"
+  },
+  "g18781118": {
+   "shelfmark": "Gaceta de Madrid, 1878/322",
+   "type": "gazette",
+   "date": "1878-11-18",
+   "url": "https://www.boe.es/gazeta/dias/1878/11/18/pdfs/GMD-1878-322.pdf",
+   "method": "image"
+  },
+  "g18790209": {
+   "shelfmark": "Gaceta de Madrid, 1879/40",
+   "type": "gazette",
+   "date": "1879-02-09",
+   "url": "https://www.boe.es/gazeta/dias/1879/02/09/pdfs/GMD-1879-40.pdf",
+   "method": "image"
+  },
+  "g18851127": {
+   "shelfmark": "Gaceta de Madrid, 1885/331",
+   "type": "gazette",
+   "date": "1885-11-27",
+   "url": "https://www.boe.es/gazeta/dias/1885/11/27/pdfs/GMD-1885-331.pdf",
+   "method": "image"
+  },
+  "g18861127": {
+   "shelfmark": "Gaceta de Madrid, 1886/331",
+   "type": "gazette",
+   "date": "1886-11-27",
+   "url": "https://www.boe.es/gazeta/dias/1886/11/27/pdfs/GMD-1886-331.pdf",
+   "method": "image"
+  },
+  "g18871015": {
+   "shelfmark": "Gaceta de Madrid, 1887/288",
+   "type": "gazette",
+   "date": "1887-10-15",
+   "url": "https://www.boe.es/gazeta/dias/1887/10/15/pdfs/GMD-1887-288.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "mpo": {
+   "name": "Manuel, alias Portugués",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano soltero, de 22 años. En agosto de 1874 lo buscaban en Coria por un hurto de caballerías en Casillas de Coria.",
+   "spellings": [
+    "Manuel, álias Portugués"
+   ]
+  },
+  "mpc": {
+   "descriptor": "El gitano que acompañaba a Manuel, alias Portugués, en abril de 1874",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Lo buscaban en Coria con su compañero. El juez no sabía su nombre. Era mayor, más bajo y más delgado que él."
+  },
+  "mfv": {
+   "name": "María Fernández Vega",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana. En 1874 dio fianza de presentarse cada mes ante el juez de Coria, y dejó de ir desde el 26 de mayo.",
+   "spellings": [
+    "María Fernandez Vega"
+   ]
+  },
+  "lfv": {
+   "name": "Luisa Fernández Vázquez",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana procesada en Coria en 1874 por un hurto de caballerías. Había declarado, y después no volvió al juzgado.",
+   "spellings": [
+    "Luisa Fernandez Vazquez"
+   ]
+  },
+  "mjs": {
+   "name": "María Josefa Sánchez",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana. En 1874 la buscaban en Coria con otras dos mujeres, porque habían dejado de presentarse al juez cada mes.",
+   "spellings": [
+    "María Josefa Sanchez"
+   ]
+  },
+  "mca": {
+   "name": "María de Castro",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana, de 32 a 34 años. En 1878 la buscaban en Bujalance por el hurto de unas perlas y monedas de Rosario Muñoz. Había vivido en la calle del Carmen."
+  },
+  "rmu": {
+   "name": "Rosario Muñoz",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecina de Bujalance. En 1878 le robaron perlas, pendientes de oro y monedas."
+  },
+  "mva": {
+   "name": "Manuel Vargas León",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecino de Caudete, de 43 años en 1878. El juez escribió que era «de oficio gitano». La Audiencia lo había sentenciado por el robo de dos caballerías.",
+   "spellings": [
+    "Manuel Vargas Leon"
+   ]
+  },
+  "mji": {
+   "name": "Manuel Jiménez y Jiménez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Esquilador de unos 44 años, nacido en Gaucín y vecino de Granada. En 1878 el juez de Loja lo buscaba por el hurto de un burro y lo llamaba «castellano nuevo».",
+   "spellings": [
+    "Manuel Jimenez y Jimenez"
+   ]
+  },
+  "cha": {
+   "name": "Carmen Heredia Amaya",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Mujer de Manuel Jiménez, esquilador de Granada, en 1878. El aviso no dice nada más de ella.",
+   "spellings": [
+    "Cármen Heredia Amaya"
+   ]
+  },
+  "mjh": {
+   "descriptor": "Muchacho gitano de 15 o 16 años, buscado en Loja en 1878",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "El juez creía que era hijo de Manuel Jiménez, el esquilador. Lo buscaba con él por el hurto de un burro."
+  },
+  "jjr": {
+   "name": "Juan Jiménez Ruiz",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecino de Algarinejo. En 1878 le robaron un burro."
+  },
+  "gur": {
+   "name": "Antonio, el Gurique",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano de Huércal-Overa, de 24 años. En 1878 lo buscaban en Hellín por herir a Francisco Santiago Cortés. El aviso no da su apellido.",
+   "spellings": [
+    "Antonio, conocido por el Gurique"
+   ]
+  },
+  "gurf": {
+   "name": "Francisco",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Padre de Antonio, el Gurique, según el aviso del juez. No se dice su apellido."
+  },
+  "fsc": {
+   "name": "Francisco Santiago Cortés",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "En 1878 lo hirieron en Hellín o cerca. Acusaban a un gitano llamado Antonio, el Gurique. El aviso no dice si él también lo era."
+  },
+  "chj": {
+   "name": "Carmen Heredia Jarcés",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Nació en Nerja y vivía allí. En 1878 el juez de Torrox la buscaba por falso testimonio y la llamaba «castellana nueva».",
+   "spellings": [
+    "Cármen Heredia Jarcés"
+   ]
+  },
+  "jma": {
+   "name": "Josefa Malla",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana. En febrero de 1879 un juez de Barcelona la buscaba por estafa, con otra mujer. Era baja y morena, con marcas de viruela."
+  },
+  "crf": {
+   "name": "Carmen Reyes Filigrana",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana nacida en Escacena del Campo y vecina de Doña Mencía. En 1879 la buscaban en Cabra por estafa. Parecía embarazada. Su marido era Gregorio Antonio Salazar.",
+   "spellings": [
+    "Cármen Reyes Filigrana"
+   ]
+  },
+  "gas": {
+   "name": "Gregorio Antonio Salazar y Reyes",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Marido de Carmen Reyes Filigrana, de unos 42 años en 1879. Tenía cédula personal del alcalde de Doña Mencía. El aviso no lo acusa de nada."
+  },
+  "dsf": {
+   "name": "Dolores Santiago Fernández",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana de Lorca, de 43 años en 1885. La condenaron a dos meses y un día de arresto por herir a Antonia Salas. No la encontraron en su casa."
+  },
+  "asa": {
+   "name": "Antonia Salas",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "La hirieron en Lorca. En julio de 1885 condenaron por ello a Dolores Santiago."
+  },
+  "ega": {
+   "name": "Emeterio García y Navarlaz",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano y esquilador, de 23 años, nacido en Villarreal de la Canal y vecino de Lobera. En 1885 lo buscaban en Sos por lesiones. Estaba casado y tenía dos hijos."
+  },
+  "egaf": {
+   "name": "Bonifacio",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Padre de Emeterio García y Navarlaz, según el aviso del juez. No se dice su apellido."
+  },
+  "egam": {
+   "name": "Micaela",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Madre de Emeterio García y Navarlaz, según el aviso del juez. No se dice su apellido."
+  },
+  "fco": {
+   "name": "Francisco Cortés Flores",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Herrero de Pegalajar, de 28 años en 1886. La Audiencia de Úbeda lo buscaba por lesiones. Lo llama «castellano nuevo». Lo conocían por Aniceto."
+  },
+  "fcof": {
+   "name": "Sebastián",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Padre de Francisco Cortés Flores, según el aviso del juez. No se dice su apellido."
+  },
+  "fcom": {
+   "name": "María Dolores",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Madre de Francisco Cortés Flores, según el aviso del juez. No se dice su apellido."
+  },
+  "dca": {
+   "name": "Domingo Camacho",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. En 1886 lo llamaron a declarar en Cazorla por el hurto de dos caballerías en la Cañada de los Polainos. Iba con otro hombre."
+  },
+  "dcc": {
+   "descriptor": "El hombre que acompañaba a Domingo Camacho el 17 de julio de 1886",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "De unos treinta años, moreno y con bigote. Llevaba reloj e iba bien vestido. El juez de Cazorla no sabía su nombre."
+  },
+  "mvm": {
+   "name": "Mateo Valera Martínez",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecino de Cazorla. En julio de 1886 le robaron de noche dos caballerías que pastaban."
+  },
+  "jfa": {
+   "name": "José Fajardo Alameda",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano y herrero que vivía en Martos. Lo llamaban Pepillo. En 1886 el juez de Jaén lo buscaba por un robo en el cortijo de Casa Blanca."
+  },
+  "jrr": {
+   "name": "Juanarra",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano de Baena. Solo se conoce su apodo. Lo buscaban en Jaén en 1886 por el robo de Casa Blanca."
+  },
+  "pat": {
+   "name": "Patricio",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano de Baena, cazador, de 38 a 40 años. En 1886 lo buscaban en Jaén por un robo en un cortijo. El aviso solo dice cómo lo llamaban."
+  },
+  "jgo": {
+   "descriptor": "Gitano sin nombre, alto y con bigote, buscado en Jaén en 1886",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Tenía de 35 a 40 años. El juez no sabía ni su nombre ni de dónde era. Lo buscaba por el robo de Casa Blanca."
+  },
+  "amc": {
+   "name": "Antonio Moral Calle",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecino de Villargordo. En febrero de 1885 lo robaron en el cortijo de Casa Blanca, en Jaén."
+  },
+  "ros": {
+   "name": "la Rosa",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana de unos cincuenta años. En noviembre de 1886 la buscaban en Palencia con otra mujer, por llevarse ropa de una tienda."
+  },
+  "chi": {
+   "name": "la Chiquinaca o Minina",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana de unos cincuenta años. El juez de Palencia la buscaba en 1886 con la Rosa. Decía que se habían llevado unos pantalones de una tienda y que iban hacia Dueñas."
+  },
+  "mbh": {
+   "name": "Mariano Blanco Hermosilla",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Tenía una tienda de ropa hecha en Palencia. En noviembre de 1886 se llevaron de allí varios pantalones."
+  },
+  "bad": {
+   "name": "Juan José Santiago Hernández",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano nacido en Murcia y vecino de Orihuela, de 28 años y casado. Lo llamaban Badanas. En octubre de 1887 lo buscaban por hurto."
+  },
+  "badf": {
+   "name": "Juan",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Padre de Juan José Santiago Hernández, según el aviso del juez. No se dice su apellido."
+  },
+  "badm": {
+   "name": "María",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Madre de Juan José Santiago Hernández, según el aviso del juez. No se dice su apellido."
+  }
+ },
+ "collectives": {
+  "jot": {
+   "description_es": "Los otros cinco o seis hombres buscados por el robo de Casa Blanca",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Jaén",
+   "date": "1886-11-15",
+   "level": "connected",
+   "source": "g18861127",
+   "page": "p. 6 del PDF"
+  }
+ },
+ "events": {
+  "vn01": {
+   "title_es": "El juez de Coria busca a dos gitanos y a tres gitanas por un hurto de caballerías",
+   "type": "PROSECUTION",
+   "date": "1874-08-21",
+   "description_es": "Ellas habían declarado y habían dado fianza de presentarse cada mes. Dejaron de hacerlo desde mayo. A ellos los vieron en Casillas de Coria en abril.",
+   "source": "g18740830",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 6 del PDF",
+   "place": "Coria (Cáceres)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Casillas de Coria (Cáceres)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "theft"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn02": {
+   "title_es": "El juez de Bujalance busca a María de Castro por un hurto de perlas y monedas",
+   "type": "PROSECUTION",
+   "date": "1878-05-18",
+   "description_es": "Vivía hacía poco en la calle del Carmen de la ciudad. Lo robado era de Rosario Muñoz.",
+   "source": "g18780610",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 10 del PDF",
+   "place": "Bujalance (Córdoba)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Bujalance (Córdoba)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "theft"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn03": {
+   "title_es": "El juez de Cañete busca a Manuel Vargas León para leerle la sentencia",
+   "type": "PROSECUTION",
+   "date": "1878-05-20",
+   "description_es": "La Audiencia ya lo había sentenciado por el robo de dos caballerías. El aviso no dice cuál fue la pena. Escribe que era «de oficio gitano».",
+   "source": "g18780610",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 11 del PDF",
+   "place": "Cañete (Cuenca)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Cañete (Cuenca)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "robbery"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn04": {
+   "title_es": "El juez de Loja busca a un esquilador de Granada y a un muchacho por el hurto de un burro",
+   "type": "PROSECUTION",
+   "date": "1878-06",
+   "description_es": "El juez cree que son padre e hijo. Al padre lo llama «castellano nuevo» y al muchacho «gitano».",
+   "source": "g18780610",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 12 del PDF",
+   "place": "Loja (Granada)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Algarinejo (Granada)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "theft"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "date_kind": "within",
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn05": {
+   "title_es": "El juez de Hellín busca a Antonio, «el Gurique», por herir a Francisco Santiago Cortés",
+   "type": "PROSECUTION",
+   "date": "1878-10-24",
+   "description_es": "El aviso pide que se presente en la cárcel en diez días. No cuenta la pelea.",
+   "source": "g18781118",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 8 del PDF",
+   "place": "Hellín (Albacete)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Hellín (Albacete)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "wounding"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn06": {
+   "title_es": "El juez de Torrox busca a Carmen Heredia, de Nerja, por falso testimonio",
+   "type": "PROSECUTION",
+   "date": "1878-11-02",
+   "description_es": "La llama «castellana nueva». No sabía sus señas ni dónde estaba.",
+   "source": "g18781118",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 11 del PDF",
+   "place": "Torrox (Málaga)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Nerja (Málaga)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "fraud_forgery"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn07": {
+   "title_es": "Un juez de Barcelona busca a Josefa Malla y a otra gitana por estafa",
+   "type": "PROSECUTION",
+   "date": "1879-02",
+   "description_es": "El aviso solo describe a Josefa. De la otra mujer no dice ni el nombre.",
+   "source": "g18790209",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 6 del PDF",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Barcelona"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "fraud_forgery"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "date_kind": "within",
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn08": {
+   "title_es": "El juez de Cabra busca a Carmen Reyes Filigrana por estafa",
+   "type": "PROSECUTION",
+   "date": "1879-02",
+   "description_es": "Ella y su marido tenían cédula personal de Doña Mencía. El juez describe también al marido, pero solo la acusa a ella.",
+   "source": "g18790209",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 7 del PDF",
+   "place": "Cabra (Córdoba)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Doña Mencía (Córdoba)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "fraud_forgery"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "date_kind": "within",
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn09": {
+   "title_es": "El juez de Lorca busca a Dolores Santiago para que cumpla dos meses de arresto",
+   "type": "PROSECUTION",
+   "date": "1885-11-03",
+   "description_es": "La habían condenado en julio por herir a Antonia Salas. Fueron a buscarla a su casa y no estaba.",
+   "source": "g18851127",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 10 del PDF",
+   "place": "Lorca (Murcia)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Lorca (Murcia)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "wounding"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn10": {
+   "title_es": "El juez de Sos busca al esquilador Emeterio García por lesiones",
+   "type": "PROSECUTION",
+   "date": "1885-10-28",
+   "description_es": "Había una orden de prisión contra él. El aviso no dice a quién hirió.",
+   "source": "g18851127",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 11 del PDF",
+   "place": "Sos del Rey Católico (Zaragoza)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Lobera de Onsella (Zaragoza)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "wounding"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn11": {
+   "title_es": "La Audiencia de Úbeda busca al herrero Francisco Cortés Flores por lesiones",
+   "type": "PROSECUTION",
+   "date": "1886-11-17",
+   "description_es": "Lo llama «castellano nuevo» y dice que no tenía vecindad fija.",
+   "source": "g18861127",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 4 del PDF",
+   "place": "Úbeda (Jaén)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Pegalajar (Jaén)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "wounding"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn12": {
+   "title_es": "El juez de Cazorla llama a declarar a Domingo Camacho y a su compañero por un hurto de caballerías",
+   "type": "PROSECUTION",
+   "date": "1886-11-20",
+   "description_es": "Los llama a declarar, no los acusa. Si no iban, les pondrían una multa de 5 a 50 pesetas.",
+   "source": "g18861127",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 5 del PDF",
+   "place": "Cazorla (Jaén)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Cazorla (Jaén)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "theft"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn13": {
+   "title_es": "El juez de Jaén busca a cuatro gitanos y a otros hombres por un robo en un cortijo",
+   "type": "PROSECUTION",
+   "date": "1886-11-15",
+   "description_es": "El robo fue el 1 de febrero de 1885 en Casa Blanca. A los otros cinco o seis no los llama gitanos, y no sabía sus nombres.",
+   "source": "g18861127",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 6 del PDF",
+   "place": "Jaén",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Jaén"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "robbery"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn14": {
+   "title_es": "El juez de Palencia busca a dos gitanas, la Rosa y la Chiquinaca, por llevarse ropa de una tienda",
+   "type": "PROSECUTION",
+   "date": "1886-11-20",
+   "description_es": "Las vieron ir hacia Dueñas. El juez describe su ropa con detalle, y no sabía cómo se llamaban de verdad.",
+   "source": "g18861127",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 7 del PDF",
+   "place": "Palencia",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Palencia"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "theft"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  },
+  "vn15": {
+   "title_es": "El juez de Orihuela busca a Juan José Santiago, «Badanas», por hurto",
+   "type": "PROSECUTION",
+   "date": "1887-10-04",
+   "description_es": "Ya había declarado una vez, y el juez quería volver a preguntarle.",
+   "source": "g18871015",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 11 del PDF",
+   "place": "Orihuela (Alicante)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Orihuela (Alicante)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "offences": [
+    "theft"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Las personas buscadas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 97,
+   "interpretation_confidence": 95
+  }
+ },
+ "claims": [
+  {
+   "subject": "mpo",
+   "predicate": "takes_part_in",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "object": "vn01",
+   "value": "accused",
+   "quote": "se cita y llama por el término de 20 dias al jitano llamado Manuel, álias Portugués",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto de caballerías"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "mpo",
+   "predicate": "group",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "quote": "se cita y llama por el término de 20 dias al jitano llamado Manuel, álias Portugués",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "jitano",
+   "stance": "affirms",
+   "date": "1874-08-21"
+  },
+  {
+   "subject": "mpo",
+   "predicate": "age",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "quote": "soltero, de 22 años",
+   "speaker": "judge",
+   "value": "22 años",
+   "date": "1874-08-21"
+  },
+  {
+   "subject": "mpo",
+   "predicate": "marital_status",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "quote": "soltero, de 22 años",
+   "speaker": "judge",
+   "value": "soltero",
+   "date": "1874-08-21"
+  },
+  {
+   "subject": "mpo",
+   "predicate": "called",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "quote": "se cita y llama por el término de 20 dias al jitano llamado Manuel, álias Portugués",
+   "speaker": "judge",
+   "value": "Portugués (apodo)",
+   "term": "Portugués",
+   "date": "1874-08-21"
+  },
+  {
+   "subject": "mpo",
+   "predicate": "appearance",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "quote": "de bastante estatura, moreno",
+   "speaker": "judge",
+   "value": "Bastante alto, moreno",
+   "date": "1874-08-21"
+  },
+  {
+   "subject": "mpo",
+   "predicate": "dress",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "quote": "viste pantalon de paño moruno con franja al costado, chaqueta de astracan negro",
+   "speaker": "judge",
+   "value": "Pantalón de paño con franja al costado y chaqueta de astracán negro",
+   "date": "1874-08-21"
+  },
+  {
+   "subject": "mpc",
+   "predicate": "takes_part_in",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "object": "vn01",
+   "value": "accused",
+   "quote": "Otro gitano cuyo nombre se ignora, más edad, más bajo y delgado que el anterior",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto de caballerías"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "mpc",
+   "predicate": "group",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "quote": "Otro gitano cuyo nombre se ignora, más edad, más bajo y delgado que el anterior",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitano",
+   "stance": "affirms",
+   "date": "1874-08-21"
+  },
+  {
+   "subject": "mpc",
+   "predicate": "appearance",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "quote": "Otro gitano cuyo nombre se ignora, más edad, más bajo y delgado que el anterior",
+   "speaker": "judge",
+   "value": "Más bajo y delgado que Manuel",
+   "date": "1874-08-21"
+  },
+  {
+   "subject": "mfv",
+   "predicate": "takes_part_in",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "object": "vn01",
+   "value": "accused",
+   "quote": "á las gitanas María Fernandez Vega, Luisa Fernandez Vazquez y María Josefa Sanchez",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto de caballerías"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "mfv",
+   "predicate": "group",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "quote": "á las gitanas María Fernandez Vega, Luisa Fernandez Vazquez y María Josefa Sanchez",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitanas",
+   "stance": "affirms",
+   "date": "1874-08-21"
+  },
+  {
+   "subject": "mfv",
+   "predicate": "other",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "quote": "á pesar de haber prestado caucion de presentarse todos los meses en este Juzgado no lo han verificado desde el 26 de Mayo último",
+   "speaker": "judge",
+   "value": "Había dado fianza de presentarse cada mes, y dejó de hacerlo desde el 26 de mayo",
+   "date": "1874-08-21"
+  },
+  {
+   "subject": "lfv",
+   "predicate": "takes_part_in",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "object": "vn01",
+   "value": "accused",
+   "quote": "á las gitanas María Fernandez Vega, Luisa Fernandez Vazquez y María Josefa Sanchez",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto de caballerías"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "lfv",
+   "predicate": "group",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "quote": "á las gitanas María Fernandez Vega, Luisa Fernandez Vazquez y María Josefa Sanchez",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitanas",
+   "stance": "affirms",
+   "date": "1874-08-21"
+  },
+  {
+   "subject": "lfv",
+   "predicate": "other",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "quote": "á pesar de haber prestado caucion de presentarse todos los meses en este Juzgado no lo han verificado desde el 26 de Mayo último",
+   "speaker": "judge",
+   "value": "Había dado fianza de presentarse cada mes, y dejó de hacerlo desde el 26 de mayo",
+   "date": "1874-08-21"
+  },
+  {
+   "subject": "mjs",
+   "predicate": "takes_part_in",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "object": "vn01",
+   "value": "accused",
+   "quote": "á las gitanas María Fernandez Vega, Luisa Fernandez Vazquez y María Josefa Sanchez",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto de caballerías"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "mjs",
+   "predicate": "group",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "quote": "á las gitanas María Fernandez Vega, Luisa Fernandez Vazquez y María Josefa Sanchez",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitanas",
+   "stance": "affirms",
+   "date": "1874-08-21"
+  },
+  {
+   "subject": "mjs",
+   "predicate": "other",
+   "source": "g18740830",
+   "page": "p. 6 del PDF",
+   "quote": "á pesar de haber prestado caucion de presentarse todos los meses en este Juzgado no lo han verificado desde el 26 de Mayo último",
+   "speaker": "judge",
+   "value": "Había dado fianza de presentarse cada mes, y dejó de hacerlo desde el 26 de mayo",
+   "date": "1874-08-21"
+  },
+  {
+   "subject": "mca",
+   "predicate": "takes_part_in",
+   "source": "g18780610",
+   "page": "p. 10 del PDF",
+   "object": "vn02",
+   "value": "accused",
+   "quote": "á la gitana María de Castro, de 32 á 34 años de edad, alta, delgada, pelo y ojos negros",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "mca",
+   "predicate": "group",
+   "source": "g18780610",
+   "page": "p. 10 del PDF",
+   "quote": "á la gitana María de Castro, de 32 á 34 años de edad, alta, delgada, pelo y ojos negros",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitana",
+   "stance": "affirms",
+   "date": "1878-05-18"
+  },
+  {
+   "subject": "mca",
+   "predicate": "age",
+   "source": "g18780610",
+   "page": "p. 10 del PDF",
+   "quote": "á la gitana María de Castro, de 32 á 34 años de edad, alta, delgada, pelo y ojos negros",
+   "speaker": "judge",
+   "value": "de 32 a 34 años",
+   "date": "1878-05-18"
+  },
+  {
+   "subject": "mca",
+   "predicate": "appearance",
+   "source": "g18780610",
+   "page": "p. 10 del PDF",
+   "quote": "á la gitana María de Castro, de 32 á 34 años de edad, alta, delgada, pelo y ojos negros",
+   "speaker": "judge",
+   "value": "Alta y delgada, de pelo y ojos negros",
+   "date": "1878-05-18"
+  },
+  {
+   "subject": "mca",
+   "predicate": "dress",
+   "source": "g18780610",
+   "page": "p. 10 del PDF",
+   "quote": "vestida con traje del mismo color",
+   "speaker": "judge",
+   "value": "Traje negro",
+   "date": "1878-05-18"
+  },
+  {
+   "subject": "mca",
+   "predicate": "resides_in",
+   "source": "g18780610",
+   "page": "p. 10 del PDF",
+   "quote": "la cual vivia hace poco tiempo en la calle del Cármen de esta ciudad",
+   "speaker": "judge",
+   "value": "Bujalance (Córdoba)",
+   "date": "1878-05-18"
+  },
+  {
+   "subject": "rmu",
+   "predicate": "takes_part_in",
+   "source": "g18780610",
+   "page": "p. 10 del PDF",
+   "object": "vn02",
+   "value": "victim",
+   "quote": "á Rosario Muñoz, de esta vecindad",
+   "harms": [
+    {
+     "code": "dispossession",
+     "words": "hurto"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "mva",
+   "predicate": "takes_part_in",
+   "source": "g18780610",
+   "page": "p. 11 del PDF",
+   "object": "vn03",
+   "value": "accused",
+   "quote": "en causa seguida contra el mismo sobre robo de dos caballerías",
+   "offences": [
+    {
+     "code": "robbery",
+     "words": "robo de dos caballerías"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge",
+   "outcomes": [
+    {
+     "code": "sentence_not_seen"
+    }
+   ]
+  },
+  {
+   "subject": "mva",
+   "predicate": "group",
+   "source": "g18780610",
+   "page": "p. 11 del PDF",
+   "quote": "de oficio gitano",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitano",
+   "stance": "affirms",
+   "date": "1878-05-20"
+  },
+  {
+   "subject": "mva",
+   "predicate": "occupation",
+   "source": "g18780610",
+   "page": "p. 11 del PDF",
+   "quote": "de oficio gitano",
+   "speaker": "judge",
+   "value": "«gitano», como si fuera un oficio",
+   "term": "gitano",
+   "date": "1878-05-20"
+  },
+  {
+   "subject": "mva",
+   "predicate": "age",
+   "source": "g18780610",
+   "page": "p. 11 del PDF",
+   "quote": "de 43 años de edad",
+   "speaker": "judge",
+   "value": "43 años",
+   "date": "1878-05-20"
+  },
+  {
+   "subject": "mva",
+   "predicate": "vecino_of",
+   "source": "g18780610",
+   "page": "p. 11 del PDF",
+   "quote": "vecino de Caudete, provincia de Albacete",
+   "speaker": "judge",
+   "value": "Caudete (Albacete)",
+   "date": "1878-05-20"
+  },
+  {
+   "subject": "mva",
+   "predicate": "called",
+   "source": "g18780610",
+   "page": "p. 11 del PDF",
+   "quote": "conocido por los apellidos de Lopez y Manchego",
+   "speaker": "judge",
+   "value": "También lo llamaban López y Manchego",
+   "term": "Lopez y Manchego",
+   "date": "1878-05-20"
+  },
+  {
+   "subject": "mva",
+   "predicate": "other",
+   "source": "g18780610",
+   "page": "p. 11 del PDF",
+   "quote": "á Manuel Vargas Leon, natural de Culles",
+   "speaker": "judge",
+   "value": "El aviso dice que nació en Culles. No sabemos qué pueblo es",
+   "date": "1878-05-20"
+  },
+  {
+   "subject": "mji",
+   "predicate": "takes_part_in",
+   "source": "g18780610",
+   "page": "p. 12 del PDF",
+   "object": "vn04",
+   "value": "accused",
+   "quote": "á Manuel Jimenez y Jimenez, natural de Gatocin, partido de Ronda, vecino de Granada",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto de un burro"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "mji",
+   "predicate": "group",
+   "source": "g18780610",
+   "page": "p. 12 del PDF",
+   "quote": "castellano nuevo, de oficio esquilador",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "castellano nuevo",
+   "stance": "affirms",
+   "note": "«Castellano nuevo» era el nombre que muchos jueces daban a los gitanos en estos años",
+   "interpretation_confidence": 88,
+   "date": "1878-06"
+  },
+  {
+   "subject": "mji",
+   "predicate": "occupation",
+   "source": "g18780610",
+   "page": "p. 12 del PDF",
+   "quote": "de oficio esquilador",
+   "speaker": "judge",
+   "value": "esquilador",
+   "term": "esquilador",
+   "date": "1878-06"
+  },
+  {
+   "subject": "mji",
+   "predicate": "age",
+   "source": "g18780610",
+   "page": "p. 12 del PDF",
+   "quote": "como de 44 años",
+   "speaker": "judge",
+   "value": "unos 44 años",
+   "date": "1878-06"
+  },
+  {
+   "subject": "mji",
+   "predicate": "vecino_of",
+   "source": "g18780610",
+   "page": "p. 12 del PDF",
+   "quote": "vecino de Granada, en la cuesta de la Alcazaba",
+   "speaker": "judge",
+   "value": "Granada",
+   "date": "1878-06"
+  },
+  {
+   "subject": "mji",
+   "predicate": "native_of",
+   "source": "g18780610",
+   "page": "p. 12 del PDF",
+   "quote": "natural de Gatocin, partido de Ronda",
+   "speaker": "judge",
+   "value": "Gaucín (Málaga)",
+   "interpretation_confidence": 88,
+   "note": "El aviso escribe «Gatocin». Gaucín es el pueblo de ese partido con un nombre parecido"
+  },
+  {
+   "subject": "mji",
+   "predicate": "appearance",
+   "source": "g18780610",
+   "page": "p. 12 del PDF",
+   "quote": "estatura alta, delgado, pelo castaño, ojos pardos",
+   "speaker": "judge",
+   "value": "Alto y delgado, de pelo castaño, ojos pardos y color moreno",
+   "date": "1878-06"
+  },
+  {
+   "subject": "cha",
+   "predicate": "spouse_of",
+   "source": "g18780610",
+   "page": "p. 12 del PDF",
+   "quote": "casado con Cármen Heredia Amaya",
+   "speaker": "judge",
+   "object": "mji"
+  },
+  {
+   "subject": "mjh",
+   "predicate": "takes_part_in",
+   "source": "g18780610",
+   "page": "p. 12 del PDF",
+   "object": "vn04",
+   "value": "accused",
+   "quote": "á un gitano de 15 á 16 años de edad, estatura regular, delgado y amarillo",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto de un burro"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "mjh",
+   "predicate": "group",
+   "source": "g18780610",
+   "page": "p. 12 del PDF",
+   "quote": "á un gitano de 15 á 16 años de edad, estatura regular, delgado y amarillo",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitano",
+   "stance": "affirms",
+   "date": "1878-06"
+  },
+  {
+   "subject": "mjh",
+   "predicate": "age",
+   "source": "g18780610",
+   "page": "p. 12 del PDF",
+   "quote": "á un gitano de 15 á 16 años de edad, estatura regular, delgado y amarillo",
+   "speaker": "judge",
+   "value": "15 o 16 años",
+   "date": "1878-06"
+  },
+  {
+   "subject": "mjh",
+   "predicate": "dress",
+   "source": "g18780610",
+   "page": "p. 12 del PDF",
+   "quote": "viste pantalon y chaqueta con cintas por detrás de color oscuro",
+   "speaker": "judge",
+   "value": "Pantalón y chaqueta oscuros, con cintas por detrás",
+   "date": "1878-06"
+  },
+  {
+   "subject": "mji",
+   "predicate": "father_of",
+   "source": "g18780610",
+   "page": "p. 12 del PDF",
+   "quote": "que se presume sea padre del anterior",
+   "speaker": "judge",
+   "object": "mjh",
+   "interpretation_confidence": 88,
+   "modality": "alleged"
+  },
+  {
+   "subject": "jjr",
+   "predicate": "takes_part_in",
+   "source": "g18780610",
+   "page": "p. 12 del PDF",
+   "object": "vn04",
+   "value": "victim",
+   "quote": "hurto de un burro á Juan Jimenez Ruiz, vecino de Algarinejo",
+   "harms": [
+    {
+     "code": "dispossession",
+     "words": "hurto de un burro"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "jjr",
+   "predicate": "vecino_of",
+   "source": "g18780610",
+   "page": "p. 12 del PDF",
+   "quote": "Juan Jimenez Ruiz, vecino de Algarinejo",
+   "speaker": "judge",
+   "value": "Algarinejo (Granada)",
+   "date": "1878-06"
+  },
+  {
+   "subject": "gur",
+   "predicate": "takes_part_in",
+   "source": "g18781118",
+   "page": "p. 8 del PDF",
+   "object": "vn05",
+   "value": "accused",
+   "quote": "sobre lesiones á Francisco Santiago Cortés",
+   "offences": [
+    {
+     "code": "wounding",
+     "words": "lesiones"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "gur",
+   "predicate": "group",
+   "source": "g18781118",
+   "page": "p. 8 del PDF",
+   "quote": "al gitano Antonio, conocido por el Gurique, hijo de Francisco, natural de Huércal-Overa",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitano",
+   "stance": "affirms",
+   "date": "1878-10-24"
+  },
+  {
+   "subject": "gur",
+   "predicate": "age",
+   "source": "g18781118",
+   "page": "p. 8 del PDF",
+   "quote": "de 24 años de edad",
+   "speaker": "judge",
+   "value": "24 años",
+   "date": "1878-10-24"
+  },
+  {
+   "subject": "gur",
+   "predicate": "native_of",
+   "source": "g18781118",
+   "page": "p. 8 del PDF",
+   "quote": "natural de Huércal-Overa",
+   "speaker": "judge",
+   "value": "Huércal-Overa (Almería)"
+  },
+  {
+   "subject": "gur",
+   "predicate": "appearance",
+   "source": "g18781118",
+   "page": "p. 8 del PDF",
+   "quote": "Estatura alta, cara delgada, pelo y ojos negros, nariz afilada",
+   "speaker": "judge",
+   "value": "Alto, de cara delgada, pelo y ojos negros y nariz afilada",
+   "date": "1878-10-24"
+  },
+  {
+   "subject": "gur",
+   "predicate": "dress",
+   "source": "g18781118",
+   "page": "p. 8 del PDF",
+   "quote": "vestido de pantalon paño oscuro, chaqueta de tela parda, sombrero blanco, fino",
+   "speaker": "judge",
+   "value": "Pantalón oscuro, chaqueta parda y sombrero blanco fino",
+   "date": "1878-10-24"
+  },
+  {
+   "subject": "gur",
+   "predicate": "called",
+   "source": "g18781118",
+   "page": "p. 8 del PDF",
+   "quote": "al gitano Antonio, conocido por el Gurique, hijo de Francisco, natural de Huércal-Overa",
+   "speaker": "judge",
+   "value": "el Gurique (apodo)",
+   "term": "el Gurique",
+   "date": "1878-10-24"
+  },
+  {
+   "subject": "gurf",
+   "predicate": "father_of",
+   "source": "g18781118",
+   "page": "p. 8 del PDF",
+   "quote": "al gitano Antonio, conocido por el Gurique, hijo de Francisco, natural de Huércal-Overa",
+   "speaker": "judge",
+   "object": "gur"
+  },
+  {
+   "subject": "fsc",
+   "predicate": "takes_part_in",
+   "source": "g18781118",
+   "page": "p. 8 del PDF",
+   "object": "vn05",
+   "value": "victim",
+   "quote": "sobre lesiones á Francisco Santiago Cortés",
+   "harms": [
+    {
+     "code": "blows",
+     "words": "lesiones"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "chj",
+   "predicate": "takes_part_in",
+   "source": "g18781118",
+   "page": "p. 11 del PDF",
+   "object": "vn06",
+   "value": "accused",
+   "quote": "á los cargos que le resultan en la causa que se le sigue sobre falso testimonio",
+   "offences": [
+    {
+     "code": "fraud_forgery",
+     "words": "falso testimonio"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "chj",
+   "predicate": "group",
+   "source": "g18781118",
+   "page": "p. 11 del PDF",
+   "quote": "á la castellana nueva Cármen Heredia Jarcés, natural y vecina de Nerja",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "castellana nueva",
+   "stance": "affirms",
+   "note": "«Castellano nuevo» era el nombre que muchos jueces daban a los gitanos en estos años",
+   "interpretation_confidence": 88,
+   "date": "1878-11-02"
+  },
+  {
+   "subject": "chj",
+   "predicate": "vecino_of",
+   "source": "g18781118",
+   "page": "p. 11 del PDF",
+   "quote": "á la castellana nueva Cármen Heredia Jarcés, natural y vecina de Nerja",
+   "speaker": "judge",
+   "value": "Nerja (Málaga)",
+   "date": "1878-11-02"
+  },
+  {
+   "subject": "chj",
+   "predicate": "native_of",
+   "source": "g18781118",
+   "page": "p. 11 del PDF",
+   "quote": "á la castellana nueva Cármen Heredia Jarcés, natural y vecina de Nerja",
+   "speaker": "judge",
+   "value": "Nerja (Málaga)"
+  },
+  {
+   "subject": "jma",
+   "predicate": "takes_part_in",
+   "source": "g18790209",
+   "page": "p. 6 del PDF",
+   "object": "vn07",
+   "value": "accused",
+   "quote": "la causa criminal que estoy formando contra la misma y otra gitana sobre estafa",
+   "offences": [
+    {
+     "code": "fraud_forgery",
+     "words": "estafa"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "jma",
+   "predicate": "group",
+   "source": "g18790209",
+   "page": "p. 6 del PDF",
+   "quote": "á Josefa Malla, gitana, de estatura pequeña, morena, picada de viruelas",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitana",
+   "stance": "affirms",
+   "date": "1879-02"
+  },
+  {
+   "subject": "jma",
+   "predicate": "appearance",
+   "source": "g18790209",
+   "page": "p. 6 del PDF",
+   "quote": "de estatura pequeña, morena, picada de viruelas y que le falta un diente de la mandíbula superior",
+   "speaker": "judge",
+   "value": "Baja, morena, con marcas de viruela y sin un diente de arriba",
+   "date": "1879-02"
+  },
+  {
+   "subject": "crf",
+   "predicate": "takes_part_in",
+   "source": "g18790209",
+   "page": "p. 7 del PDF",
+   "object": "vn08",
+   "value": "accused",
+   "quote": "la causa que contra la misma estoy siguiendo por el delito de estafa",
+   "offences": [
+    {
+     "code": "fraud_forgery",
+     "words": "estafa"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "crf",
+   "predicate": "group",
+   "source": "g18790209",
+   "page": "p. 7 del PDF",
+   "quote": "á la gitana Cármen Reyes Filigrana, natural de Escacena del Campo, provincia de Huelva, vecina de Doña Mencía",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitana",
+   "stance": "affirms",
+   "date": "1879-02"
+  },
+  {
+   "subject": "crf",
+   "predicate": "vecino_of",
+   "source": "g18790209",
+   "page": "p. 7 del PDF",
+   "quote": "á la gitana Cármen Reyes Filigrana, natural de Escacena del Campo, provincia de Huelva, vecina de Doña Mencía",
+   "speaker": "judge",
+   "value": "Doña Mencía (Córdoba)",
+   "date": "1879-02"
+  },
+  {
+   "subject": "crf",
+   "predicate": "native_of",
+   "source": "g18790209",
+   "page": "p. 7 del PDF",
+   "quote": "á la gitana Cármen Reyes Filigrana, natural de Escacena del Campo, provincia de Huelva, vecina de Doña Mencía",
+   "speaker": "judge",
+   "value": "Escacena del Campo (Huelva)"
+  },
+  {
+   "subject": "crf",
+   "predicate": "other",
+   "source": "g18790209",
+   "page": "p. 7 del PDF",
+   "quote": "lleva cédula personal expedida en 10 de Diciembre último bajo el número 143",
+   "speaker": "judge",
+   "value": "Tenía cédula personal de Doña Mencía, de 10 de diciembre de 1878, número 143",
+   "date": "1879-02"
+  },
+  {
+   "subject": "crf",
+   "predicate": "other",
+   "source": "g18790209",
+   "page": "p. 7 del PDF",
+   "quote": "al parecer embarazada",
+   "speaker": "judge",
+   "value": "Parecía embarazada",
+   "date": "1879-02"
+  },
+  {
+   "subject": "crf",
+   "predicate": "appearance",
+   "source": "g18790209",
+   "page": "p. 7 del PDF",
+   "quote": "ojos grandes humildes y oscuros, nariz fina, cara ovalada",
+   "speaker": "judge",
+   "value": "Alta, de pelo negro, ojos grandes y oscuros, nariz fina y cara ovalada",
+   "date": "1879-02"
+  },
+  {
+   "subject": "crf",
+   "predicate": "dress",
+   "source": "g18790209",
+   "page": "p. 7 del PDF",
+   "quote": "vestía manton de merino liso y negro, vestido de indiana claro descolorido",
+   "speaker": "judge",
+   "value": "Mantón negro de merino, vestido claro descolorido y remendado, botines blancos de hombre y un saco negro con botones dorados",
+   "date": "1879-02"
+  },
+  {
+   "subject": "gas",
+   "predicate": "takes_part_in",
+   "source": "g18790209",
+   "page": "p. 7 del PDF",
+   "object": "vn08",
+   "value": "mentioned",
+   "quote": "cuya mujer se dice ser casada con Gregorio Antonio Salazar y Reyes"
+  },
+  {
+   "subject": "crf",
+   "predicate": "spouse_of",
+   "source": "g18790209",
+   "page": "p. 7 del PDF",
+   "quote": "cuya mujer se dice ser casada con Gregorio Antonio Salazar y Reyes",
+   "speaker": "judge",
+   "object": "gas",
+   "modality": "alleged"
+  },
+  {
+   "subject": "gas",
+   "predicate": "age",
+   "source": "g18790209",
+   "page": "p. 7 del PDF",
+   "quote": "de unos 42 años de edad",
+   "speaker": "judge",
+   "value": "unos 42 años",
+   "date": "1879-02"
+  },
+  {
+   "subject": "gas",
+   "predicate": "appearance",
+   "source": "g18790209",
+   "page": "p. 7 del PDF",
+   "quote": "de estatura alta, pelo negro, color moreno, barba poblada, hoyoso de viruelas",
+   "speaker": "judge",
+   "value": "Alto, moreno, de pelo negro y barba, con marcas de viruela",
+   "date": "1879-02"
+  },
+  {
+   "subject": "gas",
+   "predicate": "resides_in",
+   "source": "g18790209",
+   "page": "p. 7 del PDF",
+   "quote": "lleva cédula personal expedida en 28 de Noviembre del año próximo pasado por el Alcalde de Doña Mencía",
+   "speaker": "judge",
+   "value": "Doña Mencía (Córdoba)",
+   "date": "1879-02",
+   "interpretation_confidence": 88
+  },
+  {
+   "subject": "dsf",
+   "predicate": "takes_part_in",
+   "source": "g18851127",
+   "page": "p. 10 del PDF",
+   "object": "vn09",
+   "value": "convicted",
+   "quote": "cumplir la condena de dos meses y un día de arresto mayor",
+   "offences": [
+    {
+     "code": "wounding",
+     "words": "lesiones"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "prison",
+     "state": "ordered",
+     "amount": "2 month",
+     "words": "dos meses y un día de arresto mayor"
+    }
+   ],
+   "modality": "ruled",
+   "speaker": "judge"
+  },
+  {
+   "subject": "dsf",
+   "predicate": "group",
+   "source": "g18851127",
+   "page": "p. 10 del PDF",
+   "quote": "á la gitana Dolores Santiago Fernández, de estatura alta, ojos pardos, pelo castaño, color moreno",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitana",
+   "stance": "affirms",
+   "date": "1885-11-03"
+  },
+  {
+   "subject": "dsf",
+   "predicate": "age",
+   "source": "g18851127",
+   "page": "p. 10 del PDF",
+   "quote": "de 43 años de edad",
+   "speaker": "judge",
+   "value": "43 años",
+   "date": "1885-11-03"
+  },
+  {
+   "subject": "dsf",
+   "predicate": "resides_in",
+   "source": "g18851127",
+   "page": "p. 10 del PDF",
+   "quote": "domiciliada en esta ciudad",
+   "speaker": "judge",
+   "value": "Lorca (Murcia)",
+   "date": "1885-11-03"
+  },
+  {
+   "subject": "dsf",
+   "predicate": "appearance",
+   "source": "g18851127",
+   "page": "p. 10 del PDF",
+   "quote": "á la gitana Dolores Santiago Fernández, de estatura alta, ojos pardos, pelo castaño, color moreno",
+   "speaker": "judge",
+   "value": "Alta, morena, de ojos pardos y pelo castaño",
+   "date": "1885-11-03"
+  },
+  {
+   "subject": "asa",
+   "predicate": "takes_part_in",
+   "source": "g18851127",
+   "page": "p. 10 del PDF",
+   "object": "vn09",
+   "value": "victim",
+   "quote": "lesiones á Antonia Salas",
+   "harms": [
+    {
+     "code": "blows",
+     "words": "lesiones"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ega",
+   "predicate": "takes_part_in",
+   "source": "g18851127",
+   "page": "p. 11 del PDF",
+   "object": "vn10",
+   "value": "accused",
+   "quote": "causa criminal que se instruye contra dicho sujeto sobre lesiones",
+   "offences": [
+    {
+     "code": "wounding",
+     "words": "lesiones"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "ega",
+   "predicate": "group",
+   "source": "g18851127",
+   "page": "p. 11 del PDF",
+   "quote": "á Emeterio García y Navarlaz, gitano, hijo de Bonifacio y Micaela, natural de Villarreal, partido judicial de Jaca, y vecino de Lobera",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitano",
+   "stance": "affirms",
+   "date": "1885-10-28"
+  },
+  {
+   "subject": "ega",
+   "predicate": "age",
+   "source": "g18851127",
+   "page": "p. 11 del PDF",
+   "quote": "de 23 años de edad, casado, con dos hijos",
+   "speaker": "judge",
+   "value": "23 años",
+   "date": "1885-10-28"
+  },
+  {
+   "subject": "ega",
+   "predicate": "marital_status",
+   "source": "g18851127",
+   "page": "p. 11 del PDF",
+   "quote": "de 23 años de edad, casado, con dos hijos",
+   "speaker": "judge",
+   "value": "casado, con dos hijos",
+   "date": "1885-10-28"
+  },
+  {
+   "subject": "ega",
+   "predicate": "occupation",
+   "source": "g18851127",
+   "page": "p. 11 del PDF",
+   "quote": "de oficio esquilador",
+   "speaker": "judge",
+   "value": "esquilador",
+   "term": "esquilador",
+   "date": "1885-10-28"
+  },
+  {
+   "subject": "ega",
+   "predicate": "vecino_of",
+   "source": "g18851127",
+   "page": "p. 11 del PDF",
+   "quote": "á Emeterio García y Navarlaz, gitano, hijo de Bonifacio y Micaela, natural de Villarreal, partido judicial de Jaca, y vecino de Lobera",
+   "speaker": "judge",
+   "value": "Lobera de Onsella (Zaragoza)",
+   "date": "1885-10-28"
+  },
+  {
+   "subject": "ega",
+   "predicate": "native_of",
+   "source": "g18851127",
+   "page": "p. 11 del PDF",
+   "quote": "á Emeterio García y Navarlaz, gitano, hijo de Bonifacio y Micaela, natural de Villarreal, partido judicial de Jaca, y vecino de Lobera",
+   "speaker": "judge",
+   "value": "Villarreal de la Canal (Huesca)"
+  },
+  {
+   "subject": "ega",
+   "predicate": "appearance",
+   "source": "g18851127",
+   "page": "p. 11 del PDF",
+   "quote": "delgado de cuerpo, de color moreno, ojos y pelo negros",
+   "speaker": "judge",
+   "value": "Delgado y moreno, de ojos y pelo negros",
+   "date": "1885-10-28"
+  },
+  {
+   "subject": "ega",
+   "predicate": "dress",
+   "source": "g18851127",
+   "page": "p. 11 del PDF",
+   "quote": "calza alpargatas y viste de pantalón y elástica azul en mal estado",
+   "speaker": "judge",
+   "value": "Alpargatas, pantalón y elástica azul en mal estado",
+   "date": "1885-10-28"
+  },
+  {
+   "subject": "egaf",
+   "predicate": "father_of",
+   "source": "g18851127",
+   "page": "p. 11 del PDF",
+   "quote": "á Emeterio García y Navarlaz, gitano, hijo de Bonifacio y Micaela, natural de Villarreal, partido judicial de Jaca, y vecino de Lobera",
+   "speaker": "judge",
+   "object": "ega"
+  },
+  {
+   "subject": "egam",
+   "predicate": "mother_of",
+   "source": "g18851127",
+   "page": "p. 11 del PDF",
+   "quote": "á Emeterio García y Navarlaz, gitano, hijo de Bonifacio y Micaela, natural de Villarreal, partido judicial de Jaca, y vecino de Lobera",
+   "speaker": "judge",
+   "object": "ega"
+  },
+  {
+   "subject": "fco",
+   "predicate": "takes_part_in",
+   "source": "g18861127",
+   "page": "p. 4 del PDF",
+   "object": "vn11",
+   "value": "accused",
+   "quote": "causa que se instruye por el delito de lesiones menos graves contra Francisco Cortés Flores",
+   "offences": [
+    {
+     "code": "wounding",
+     "words": "lesiones menos graves"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "fco",
+   "predicate": "group",
+   "source": "g18861127",
+   "page": "p. 4 del PDF",
+   "quote": "sin vecindad fija, soltero, herrero, castellano nuevo",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "castellano nuevo",
+   "stance": "affirms",
+   "note": "«Castellano nuevo» era el nombre que muchos jueces daban a los gitanos en estos años",
+   "interpretation_confidence": 88,
+   "date": "1886-11-17"
+  },
+  {
+   "subject": "fco",
+   "predicate": "occupation",
+   "source": "g18861127",
+   "page": "p. 4 del PDF",
+   "quote": "soltero, herrero, castellano nuevo",
+   "speaker": "judge",
+   "value": "herrero",
+   "term": "herrero",
+   "date": "1886-11-17"
+  },
+  {
+   "subject": "fco",
+   "predicate": "age",
+   "source": "g18861127",
+   "page": "p. 4 del PDF",
+   "quote": "de veintiocho años de edad, sin instrucción",
+   "speaker": "judge",
+   "value": "28 años",
+   "date": "1886-11-17"
+  },
+  {
+   "subject": "fco",
+   "predicate": "marital_status",
+   "source": "g18861127",
+   "page": "p. 4 del PDF",
+   "quote": "soltero, herrero, castellano nuevo",
+   "speaker": "judge",
+   "value": "soltero",
+   "date": "1886-11-17"
+  },
+  {
+   "subject": "fco",
+   "predicate": "native_of",
+   "source": "g18861127",
+   "page": "p. 4 del PDF",
+   "quote": "Francisco Cortés Flores, conocido por Aniceto, hijo de Sebastián y de María Dolores, natural de Pegalajar",
+   "speaker": "judge",
+   "value": "Pegalajar (Jaén)"
+  },
+  {
+   "subject": "fco",
+   "predicate": "resides_in",
+   "source": "g18861127",
+   "page": "p. 4 del PDF",
+   "quote": "en donde residía el 16 de Septiembre de 1885",
+   "speaker": "judge",
+   "value": "Pegalajar (Jaén)",
+   "date": "1885-09-16"
+  },
+  {
+   "subject": "fco",
+   "predicate": "other",
+   "source": "g18861127",
+   "page": "p. 4 del PDF",
+   "quote": "pero sin vecindad fija",
+   "speaker": "judge",
+   "value": "No tenía vecindad fija",
+   "date": "1886-11-17"
+  },
+  {
+   "subject": "fco",
+   "predicate": "other",
+   "source": "g18861127",
+   "page": "p. 4 del PDF",
+   "quote": "sin instrucción",
+   "speaker": "judge",
+   "value": "No tenía instrucción",
+   "date": "1886-11-17"
+  },
+  {
+   "subject": "fco",
+   "predicate": "appearance",
+   "source": "g18861127",
+   "page": "p. 4 del PDF",
+   "quote": "color muy moreno, barba poblada con bigote",
+   "speaker": "judge",
+   "value": "Muy moreno, con barba y bigote y cara aguileña",
+   "date": "1886-11-17"
+  },
+  {
+   "subject": "fco",
+   "predicate": "called",
+   "source": "g18861127",
+   "page": "p. 4 del PDF",
+   "quote": "Francisco Cortés Flores, conocido por Aniceto, hijo de Sebastián y de María Dolores, natural de Pegalajar",
+   "speaker": "judge",
+   "value": "Aniceto",
+   "term": "Aniceto",
+   "date": "1886-11-17"
+  },
+  {
+   "subject": "fcof",
+   "predicate": "father_of",
+   "source": "g18861127",
+   "page": "p. 4 del PDF",
+   "quote": "Francisco Cortés Flores, conocido por Aniceto, hijo de Sebastián y de María Dolores, natural de Pegalajar",
+   "speaker": "judge",
+   "object": "fco"
+  },
+  {
+   "subject": "fcom",
+   "predicate": "mother_of",
+   "source": "g18861127",
+   "page": "p. 4 del PDF",
+   "quote": "Francisco Cortés Flores, conocido por Aniceto, hijo de Sebastián y de María Dolores, natural de Pegalajar",
+   "speaker": "judge",
+   "object": "fco"
+  },
+  {
+   "subject": "dca",
+   "predicate": "takes_part_in",
+   "source": "g18861127",
+   "page": "p. 5 del PDF",
+   "object": "vn12",
+   "value": "witness",
+   "quote": "mandando se cite al gitano Domingo Camacho y á otro que le acompañaba el expresado día"
+  },
+  {
+   "subject": "dcc",
+   "predicate": "takes_part_in",
+   "source": "g18861127",
+   "page": "p. 5 del PDF",
+   "object": "vn12",
+   "value": "witness",
+   "quote": "mandando se cite al gitano Domingo Camacho y á otro que le acompañaba el expresado día"
+  },
+  {
+   "subject": "dca",
+   "predicate": "group",
+   "source": "g18861127",
+   "page": "p. 5 del PDF",
+   "quote": "mandando se cite al gitano Domingo Camacho y á otro que le acompañaba el expresado día",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitano",
+   "stance": "affirms",
+   "date": "1886-11-20"
+  },
+  {
+   "subject": "dcc",
+   "predicate": "age",
+   "source": "g18861127",
+   "page": "p. 5 del PDF",
+   "quote": "de unos treinta años de edad, estatura regular, color moreno, pelo y bigote negro, usa reloj y está vestido decentemente",
+   "speaker": "judge",
+   "value": "unos 30 años",
+   "date": "1886-11-20"
+  },
+  {
+   "subject": "dcc",
+   "predicate": "appearance",
+   "source": "g18861127",
+   "page": "p. 5 del PDF",
+   "quote": "de unos treinta años de edad, estatura regular, color moreno, pelo y bigote negro, usa reloj y está vestido decentemente",
+   "speaker": "judge",
+   "value": "Moreno, de pelo y bigote negros",
+   "date": "1886-11-20"
+  },
+  {
+   "subject": "dcc",
+   "predicate": "dress",
+   "source": "g18861127",
+   "page": "p. 5 del PDF",
+   "quote": "de unos treinta años de edad, estatura regular, color moreno, pelo y bigote negro, usa reloj y está vestido decentemente",
+   "speaker": "judge",
+   "value": "Llevaba reloj e iba «vestido decentemente»",
+   "date": "1886-11-20"
+  },
+  {
+   "subject": "vn12",
+   "predicate": "threatens",
+   "source": "g18861127",
+   "page": "p. 5 del PDF",
+   "quote": "incurrirán en la multa de 5 á 50 pesetas",
+   "speaker": "judge",
+   "value": "Si no iban a declarar, una multa de 5 a 50 pesetas",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "words": "multa de 5 á 50 pesetas"
+    }
+   ]
+  },
+  {
+   "subject": "mvm",
+   "predicate": "takes_part_in",
+   "source": "g18861127",
+   "page": "p. 5 del PDF",
+   "object": "vn12",
+   "value": "victim",
+   "quote": "dos caballerías mayores pertenecientes á Mateo Valera Martínez, vecino de esta ciudad",
+   "harms": [
+    {
+     "code": "dispossession",
+     "words": "hurto de dos caballerías"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "jfa",
+   "predicate": "takes_part_in",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "object": "vn13",
+   "value": "accused",
+   "quote": "á los gitanos José Fajardo Alameda, conocido por Pepillo, de oficio herrero, y residente en Martos; el conocido por Juanarra, natural de Baena; el conocido por Patricio",
+   "offences": [
+    {
+     "code": "robbery",
+     "words": "robo"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "jfa",
+   "predicate": "group",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "quote": "á los gitanos José Fajardo Alameda, conocido por Pepillo, de oficio herrero, y residente en Martos; el conocido por Juanarra, natural de Baena; el conocido por Patricio",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1886-11-15"
+  },
+  {
+   "subject": "jrr",
+   "predicate": "takes_part_in",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "object": "vn13",
+   "value": "accused",
+   "quote": "á los gitanos José Fajardo Alameda, conocido por Pepillo, de oficio herrero, y residente en Martos; el conocido por Juanarra, natural de Baena; el conocido por Patricio",
+   "offences": [
+    {
+     "code": "robbery",
+     "words": "robo"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "jrr",
+   "predicate": "group",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "quote": "á los gitanos José Fajardo Alameda, conocido por Pepillo, de oficio herrero, y residente en Martos; el conocido por Juanarra, natural de Baena; el conocido por Patricio",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1886-11-15"
+  },
+  {
+   "subject": "pat",
+   "predicate": "takes_part_in",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "object": "vn13",
+   "value": "accused",
+   "quote": "á los gitanos José Fajardo Alameda, conocido por Pepillo, de oficio herrero, y residente en Martos; el conocido por Juanarra, natural de Baena; el conocido por Patricio",
+   "offences": [
+    {
+     "code": "robbery",
+     "words": "robo"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "pat",
+   "predicate": "group",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "quote": "á los gitanos José Fajardo Alameda, conocido por Pepillo, de oficio herrero, y residente en Martos; el conocido por Juanarra, natural de Baena; el conocido por Patricio",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1886-11-15"
+  },
+  {
+   "subject": "jgo",
+   "predicate": "takes_part_in",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "object": "vn13",
+   "value": "accused",
+   "quote": "otro gitano cuya naturaleza, vecindad y residencia se ignoran",
+   "offences": [
+    {
+     "code": "robbery",
+     "words": "robo"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "jgo",
+   "predicate": "group",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "quote": "otro gitano cuya naturaleza, vecindad y residencia se ignoran",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitano",
+   "stance": "affirms",
+   "date": "1886-11-15"
+  },
+  {
+   "subject": "jgo",
+   "predicate": "age",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "quote": "de treinta y cinco á cuarenta años de edad",
+   "speaker": "judge",
+   "value": "de 35 a 40 años",
+   "date": "1886-11-15"
+  },
+  {
+   "subject": "jgo",
+   "predicate": "appearance",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "quote": "es alto, moreno, de treinta y cinco á cuarenta años de edad, con bigote",
+   "speaker": "judge",
+   "value": "Alto y moreno, con bigote",
+   "date": "1886-11-15"
+  },
+  {
+   "subject": "jgo",
+   "predicate": "dress",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "quote": "viste pantalón y americana oscura",
+   "speaker": "judge",
+   "value": "Pantalón y americana oscura",
+   "date": "1886-11-15"
+  },
+  {
+   "subject": "jot",
+   "predicate": "takes_part_in",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "object": "vn13",
+   "value": "accused",
+   "quote": "y otros cinco ó seis individuos",
+   "offences": [
+    {
+     "code": "robbery",
+     "words": "robo"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "jfa",
+   "predicate": "occupation",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "quote": "conocido por Pepillo, de oficio herrero",
+   "speaker": "judge",
+   "value": "herrero",
+   "term": "herrero",
+   "date": "1886-11-15"
+  },
+  {
+   "subject": "jfa",
+   "predicate": "resides_in",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "quote": "residente en Martos",
+   "speaker": "judge",
+   "value": "Martos (Jaén)",
+   "date": "1886-11-15"
+  },
+  {
+   "subject": "jfa",
+   "predicate": "called",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "quote": "conocido por Pepillo",
+   "speaker": "judge",
+   "value": "Pepillo (apodo)",
+   "term": "Pepillo",
+   "date": "1886-11-15"
+  },
+  {
+   "subject": "jrr",
+   "predicate": "native_of",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "quote": "el conocido por Juanarra, natural de Baena",
+   "speaker": "judge",
+   "value": "Baena (Córdoba)"
+  },
+  {
+   "subject": "pat",
+   "predicate": "occupation",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "quote": "el conocido por Patricio, de oficio cazador",
+   "speaker": "judge",
+   "value": "cazador",
+   "term": "cazador",
+   "date": "1886-11-15"
+  },
+  {
+   "subject": "pat",
+   "predicate": "age",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "quote": "de treinta y ocho á cuarenta años",
+   "speaker": "judge",
+   "value": "de 38 a 40 años",
+   "date": "1886-11-15"
+  },
+  {
+   "subject": "pat",
+   "predicate": "native_of",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "quote": "natural y vecino de Baena",
+   "speaker": "judge",
+   "value": "Baena (Córdoba)"
+  },
+  {
+   "subject": "pat",
+   "predicate": "vecino_of",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "quote": "natural y vecino de Baena",
+   "speaker": "judge",
+   "value": "Baena (Córdoba)",
+   "date": "1886-11-15"
+  },
+  {
+   "subject": "pat",
+   "predicate": "dress",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "quote": "viste traje de artesano",
+   "speaker": "judge",
+   "value": "Traje de artesano",
+   "date": "1886-11-15"
+  },
+  {
+   "subject": "amc",
+   "predicate": "takes_part_in",
+   "source": "g18861127",
+   "page": "p. 6 del PDF",
+   "object": "vn13",
+   "value": "victim",
+   "quote": "á Antonio Moral Calle, vecino de Villargordo",
+   "harms": [
+    {
+     "code": "dispossession",
+     "words": "robo"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "ros",
+   "predicate": "takes_part_in",
+   "source": "g18861127",
+   "page": "p. 7 del PDF",
+   "object": "vn14",
+   "value": "accused",
+   "quote": "á dos gitanas, cuyos nombres y apellidos y actual paradero se ignoran, conocidas por la Rosa y la Chiquinaca ó Minina",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "sustracción"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "ros",
+   "predicate": "group",
+   "source": "g18861127",
+   "page": "p. 7 del PDF",
+   "quote": "á dos gitanas, cuyos nombres y apellidos y actual paradero se ignoran, conocidas por la Rosa y la Chiquinaca ó Minina",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitanas",
+   "stance": "affirms",
+   "date": "1886-11-20"
+  },
+  {
+   "subject": "ros",
+   "predicate": "age",
+   "source": "g18861127",
+   "page": "p. 7 del PDF",
+   "quote": "como de cincuenta años",
+   "speaker": "judge",
+   "value": "unos 50 años",
+   "date": "1886-11-20"
+  },
+  {
+   "subject": "chi",
+   "predicate": "takes_part_in",
+   "source": "g18861127",
+   "page": "p. 7 del PDF",
+   "object": "vn14",
+   "value": "accused",
+   "quote": "á dos gitanas, cuyos nombres y apellidos y actual paradero se ignoran, conocidas por la Rosa y la Chiquinaca ó Minina",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "sustracción"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "chi",
+   "predicate": "group",
+   "source": "g18861127",
+   "page": "p. 7 del PDF",
+   "quote": "á dos gitanas, cuyos nombres y apellidos y actual paradero se ignoran, conocidas por la Rosa y la Chiquinaca ó Minina",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitanas",
+   "stance": "affirms",
+   "date": "1886-11-20"
+  },
+  {
+   "subject": "chi",
+   "predicate": "age",
+   "source": "g18861127",
+   "page": "p. 7 del PDF",
+   "quote": "como de la misma edad",
+   "speaker": "judge",
+   "value": "unos 50 años",
+   "date": "1886-11-20"
+  },
+  {
+   "subject": "ros",
+   "predicate": "other",
+   "source": "g18861127",
+   "page": "p. 7 del PDF",
+   "quote": "una de ellas delgada, como de cincuenta años, muy descolorida, con un mantón claro y pañuelo á la cabeza de color; y la otra, gruesa, bastante morena",
+   "speaker": "judge",
+   "value": "Una era delgada y descolorida, con mantón claro y pañuelo de color. La otra era gruesa y morena, con mantón rojo de flores y falda azul. El aviso no dice cuál es cuál",
+   "date": "1886-11-20"
+  },
+  {
+   "subject": "mbh",
+   "predicate": "takes_part_in",
+   "source": "g18861127",
+   "page": "p. 7 del PDF",
+   "object": "vn14",
+   "value": "victim",
+   "quote": "del comercio de ropas hechas en esta ciudad de D. Mariano Blanco Hermosilla",
+   "harms": [
+    {
+     "code": "dispossession",
+     "words": "sustrajeron"
+    }
+   ],
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "mbh",
+   "predicate": "occupation",
+   "source": "g18861127",
+   "page": "p. 7 del PDF",
+   "quote": "del comercio de ropas hechas en esta ciudad de D. Mariano Blanco Hermosilla",
+   "speaker": "judge",
+   "value": "comerciante de ropa hecha",
+   "term": "comercio de ropas hechas",
+   "date": "1886-11-20"
+  },
+  {
+   "subject": "bad",
+   "predicate": "takes_part_in",
+   "source": "g18871015",
+   "page": "p. 11 del PDF",
+   "object": "vn15",
+   "value": "accused",
+   "quote": "la causa que se le instruye sobre hurto",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "bad",
+   "predicate": "group",
+   "source": "g18871015",
+   "page": "p. 11 del PDF",
+   "quote": "casado, de veintiocho años de edad, gitano, vecino de esta ciudad",
+   "speaker": "judge",
+   "value": "COM.GITANO",
+   "term": "gitano",
+   "stance": "affirms",
+   "date": "1887-10-04"
+  },
+  {
+   "subject": "bad",
+   "predicate": "age",
+   "source": "g18871015",
+   "page": "p. 11 del PDF",
+   "quote": "de veintiocho años de edad",
+   "speaker": "judge",
+   "value": "28 años",
+   "date": "1887-10-04"
+  },
+  {
+   "subject": "bad",
+   "predicate": "marital_status",
+   "source": "g18871015",
+   "page": "p. 11 del PDF",
+   "quote": "casado, de veintiocho años de edad",
+   "speaker": "judge",
+   "value": "casado",
+   "date": "1887-10-04"
+  },
+  {
+   "subject": "bad",
+   "predicate": "vecino_of",
+   "source": "g18871015",
+   "page": "p. 11 del PDF",
+   "quote": "gitano, vecino de esta ciudad",
+   "speaker": "judge",
+   "value": "Orihuela (Alicante)",
+   "date": "1887-10-04"
+  },
+  {
+   "subject": "bad",
+   "predicate": "native_of",
+   "source": "g18871015",
+   "page": "p. 11 del PDF",
+   "quote": "á Juan José Santiago Hernández, alias Badanas, hijo de Juan y de María, natural de Murcia",
+   "speaker": "judge",
+   "value": "Murcia"
+  },
+  {
+   "subject": "bad",
+   "predicate": "called",
+   "source": "g18871015",
+   "page": "p. 11 del PDF",
+   "quote": "á Juan José Santiago Hernández, alias Badanas, hijo de Juan y de María, natural de Murcia",
+   "speaker": "judge",
+   "value": "Badanas (apodo)",
+   "term": "Badanas",
+   "date": "1887-10-04"
+  },
+  {
+   "subject": "bad",
+   "predicate": "appearance",
+   "source": "g18871015",
+   "page": "p. 11 del PDF",
+   "quote": "usa bigote, color moreno y picado de viruela",
+   "speaker": "judge",
+   "value": "Moreno, de pelo negro largo, con bigote y marcas de viruela",
+   "date": "1887-10-04"
+  },
+  {
+   "subject": "bad",
+   "predicate": "dress",
+   "source": "g18871015",
+   "page": "p. 11 del PDF",
+   "quote": "alpargatas de tela, sombrero y faja negra",
+   "speaker": "judge",
+   "value": "Camisa de color, chaleco café, chaqueta y pantalón color tierra, alpargatas, sombrero y faja negra",
+   "date": "1887-10-04"
+  },
+  {
+   "subject": "badf",
+   "predicate": "father_of",
+   "source": "g18871015",
+   "page": "p. 11 del PDF",
+   "quote": "á Juan José Santiago Hernández, alias Badanas, hijo de Juan y de María, natural de Murcia",
+   "speaker": "judge",
+   "object": "bad"
+  },
+  {
+   "subject": "badm",
+   "predicate": "mother_of",
+   "source": "g18871015",
+   "page": "p. 11 del PDF",
+   "quote": "á Juan José Santiago Hernández, alias Badanas, hijo de Juan y de María, natural de Murcia",
+   "speaker": "judge",
+   "object": "bad"
+  }
+ ],
+ "readings": [
+  {
+   "source": "g18740830",
+   "images_read": "Buscadas las palabras gitano, gitana, jitano y castellano nuevo en el texto automático de todo el número. Leídos en la imagen los avisos copiados: páginas 6 del PDF",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g18780610",
+   "images_read": "Buscadas las palabras gitano, gitana, jitano y castellano nuevo en el texto automático de todo el número. Leídos en la imagen los avisos copiados: páginas 10, 11, 12 del PDF",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g18781118",
+   "images_read": "Buscadas las palabras gitano, gitana, jitano y castellano nuevo en el texto automático de todo el número. Leídos en la imagen los avisos copiados: páginas 8, 11 del PDF",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g18790209",
+   "images_read": "Buscadas las palabras gitano, gitana, jitano y castellano nuevo en el texto automático de todo el número. Leídos en la imagen los avisos copiados: páginas 6, 7 del PDF",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g18851127",
+   "images_read": "Buscadas las palabras gitano, gitana, jitano y castellano nuevo en el texto automático de todo el número. Leídos en la imagen los avisos copiados: páginas 10, 11 del PDF",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g18861127",
+   "images_read": "Buscadas las palabras gitano, gitana, jitano y castellano nuevo en el texto automático de todo el número. Leídos en la imagen los avisos copiados: páginas 4, 5, 6, 7 del PDF",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g18871015",
+   "images_read": "Buscadas las palabras gitano, gitana, jitano y castellano nuevo en el texto automático de todo el número. Leídos en la imagen los avisos copiados: páginas 11 del PDF",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Más gitanos en la Gaceta de Madrid",
+   "seen_in": "Texto automático de los 13 números leídos",
+   "note": "Cada número leído tiene de uno a cinco avisos con gitanos. El texto automático de boe.es deja buscarlos. No se han buscado en otros números.",
+   "groups": [
+    "COM.GITANO"
+   ]
+  }
+ ]
+}
