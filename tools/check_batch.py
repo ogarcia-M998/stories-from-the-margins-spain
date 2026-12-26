@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Checks a contribution.   python3 tools/check_batch.py contributions/<folder> [another folder…]
-It reads every batch (*.json, except places.json, places-corrections.json, lives.json and arguments.json) of the folder, with the reports that the batch names, which are looked for inside contributions/.
+It reads every batch (*.json, except places.json, places-corrections.json, lives.json, arguments.json and works.json) of the folder, with the reports that the batch names, which are looked for inside contributions/.
 It says whether the batch is well formed and warns of what is unlikely. It cannot say whether it is true."""
 import sys,os,glob,json,re
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE)
@@ -9,7 +9,7 @@ import validate as VA, find, passages as PS, vocabulary as V_
 from lib import source_key
 def files(arg):
     if os.path.isfile(arg): return [arg]
-    return sorted(p for p in glob.glob(os.path.join(arg,'*.json')) if os.path.basename(p)not in('places.json','places-corrections.json','lives.json','arguments.json'))
+    return sorted(p for p in glob.glob(os.path.join(arg,'*.json')) if os.path.basename(p)not in('places.json','places-corrections.json','lives.json','arguments.json','works.json'))
 def places(p):
     """The coordinates of new places"""
     d=json.load(open(p,encoding='utf-8')); L=d.get('places') or []; bad=[]
