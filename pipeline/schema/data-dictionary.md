@@ -126,37 +126,37 @@ Layer: sources. Which images of a source were read, which were not, and what was
 
 ### passages
 
-Layer: passages. Words copied from a source, and nothing else: no summary, no score, no judgement. Never changed. A better reading is another passage; one that turns out to hold words of ours is withdrawn, with a reason, to the table withdrawn. Rows today: 10,292.
+Layer: passages. Words copied from a source, and nothing else: no summary, no score, no judgement. Never changed. A better reading is another passage; one that turns out to hold words of ours is withdrawn, with a reason, to the table withdrawn. Rows today: 10,320.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `id` 🔑 | text | yes | Identifier T-…; depends on the source and the words, so any change of a letter would give another |  | 100% | T-52ad561e4d3d |
+| `id` 🔑 | text | yes | Identifier T-…; depends on the source and the words, so any change of a letter would give another |  | 100% | T-52b11a61ceec |
 | `source_id` | text | yes | The document the words belong to | → [`sources`](#sources).`id` | 100% | F-62a9cb70090c |
 | `read_in_source_id` | text |  | The edition, study, catalogue or later file where we read them, if it was not the document itself | → [`sources`](#sources).`id` | <1% | F-b7150a085ace |
-| `text` | text | yes | The words, exactly as the reader wrote them down, with the reader's signs |  | 100% | a pretesto de acompañar niños |
+| `text` | text | yes | The words, exactly as the reader wrote them down, with the reader's signs |  | 100% | a pedro el rromo e p° catalan dos rreales de un dia |
 | `languages` | JSON text |  | Languages (ISO codes); empty = not recorded |  | 3% | ["es"] |
 | `words_by` | text | yes | Whose words they are | codes: [words_by](#codes-words_by) | 100% | document |
 | `words_by_basis` | text | yes | Whether a rule or a reader decided whose words they are | codes: [decided_how](#codes-decided_how) | 100% | rule |
 | `read_from` | text |  | What was looked at to read them | codes: [read_from](#codes-read_from) | 100% | image |
 | `report` | text |  | Report in which the reading was first written down |  | 100% | esclavitud-africanos/indias.md |
-| `report_hash` | text | yes | Frozen copy of that report in data/frozen-reports/ |  | 100% | 4db966906a6e3b87 |
+| `report_hash` | text | yes | Frozen copy of that report in data/frozen-reports/ |  | 100% | 4f343f88cc96eb66 |
 | `recorded_on` | text |  | Date on which it entered this table |  | 100% | 2026-12-23 |
 
 ### passage_locations
 
-Layer: passages. Where in the document the words stand. The same words on two folios have two rows. Rows are only added. Rows today: 11,196.
+Layer: passages. Where in the document the words stand. The same words on two folios have two rows. Rows are only added. Rows today: 11,225.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-51798a09d4e4 |
-| `page` | text |  | Place as cited by the reader |  | 91% | img 18 |
+| `page` | text |  | Place as cited by the reader |  | 91% | img 18, f. 1 |
 | `folio` | text |  | Folio or page, taken from it |  | 44% | 231 |
 | `image_from` | whole number |  | First image, taken from it |  | 33% | 6 |
 | `image_to` | whole number |  | Last image |  | 33% | 7 |
 | `position` | text |  | Where on the page: body, margin… | codes: [position](#codes-position) | 1% | body |
 | `hand` | text |  | A different hand, as described by the reader |  | — | — |
 | `image_hash` | text |  | Fingerprint of the image, to find it again |  | — | — |
-| `transcription_rules` | JSON text | yes | How the words were copied, and what [...] stands for | codes: [transcription_rule](#codes-transcription_rule) | 99% | ["not_stated"] |
+| `transcription_rules` | JSON text | yes | How the words were copied, and what [...] stands for | codes: [transcription_rule](#codes-transcription_rule) | 98% | ["not_stated"] |
 | `reader` | text |  | What kind of reader wrote them down | codes: [reader](#codes-reader) | 95% | ai_model |
 | `read_on` | text |  | Date of the reading, if recorded |  | 2% | 2026-12-25 |
 | `added_on` | text |  | Date on which this row was added |  | 100% | 2026-12-23 |
@@ -764,20 +764,20 @@ Layer: analysis. Each time a passage was read again AND the two readings were co
 
 ### passage_links
 
-Layer: analysis. Which passage each statement rests on. The link is our judgement; the passage is not. Rows today: 23,276.
+Layer: analysis. Which passage each statement rests on. The link is our judgement; the passage is not. Rows today: 25,167.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-4f86d235a6d8 |
-| `claim_id` | text |  | Claim that rests on it | → [`claims`](#claims).`id` | 93% | H-55fd9c506fe2 |
+| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-4fc335d9e34d |
+| `claim_id` | text |  | Claim that rests on it | → [`claims`](#claims).`id` | 93% | H-55d8fed424f2 |
 | `event_id` | text |  | Event that rests on it, if it is not a claim | → [`events`](#events).`id` | 7% | E-53b1be8075d9 |
 | `impact` | 0 or 1 | yes | 1 if it supports an impact of the event |  | 100% | 0 |
 | `relation` | text | yes | Supports or contradicts | codes: [relation](#codes-relation) | 100% | not_judged |
-| `words` | text |  | The part of the passage that matters here |  | 88% | anda hostiatim pidiendo limosna sin domicilio |
+| `words` | text |  | The part of the passage that matters here |  | 81% | anda hostiatim pidiendo limosna sin domicilio |
 | `words_en` | text |  | English translation of that part, ours |  | — | — |
-| `page` | text |  | Page as cited with the claim |  | 78% | img 29-33 |
+| `page` | text |  | Page as cited with the claim |  | 72% | img 29-33 |
 | `decided_by` | text | yes | rule: a program matched the quotation of the claim; reader: somebody made the link | codes: [decided_how](#codes-decided_how) | 100% | rule |
-| `reason` | text |  | Why, if a reader made it |  | 12% | — |
+| `reason` | text |  | Why, if a reader made it |  | 19% | The words name the person and carry what the claim says |
 
 ### withdrawn
 
@@ -1030,7 +1030,7 @@ Layer: book-keeping. Each name of a place used in the claims, and where it was l
 
 ### batches
 
-Layer: book-keeping. Each file of extraction, with who made it and when. Rows today: 366.
+Layer: book-keeping. Each file of extraction, with who made it and when. Rows today: 367.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
@@ -1049,7 +1049,7 @@ Layer: book-keeping. About this build: release, licence, how to cite, and what t
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `key` 🔑 | text | yes | Key |  | 100% | release |
-| `value` | text |  | Value |  | 100% | 52e2838061f66d73 |
+| `value` | text |  | Value |  | 100% | 6.0.46 |
 
 ## Views
 

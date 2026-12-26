@@ -1,8 +1,8 @@
-# De dónde vienen los datos: versión 6.0.45
+# De dónde vienen los datos: versión 6.0.46
 
 *Lo hace `python3 tools/provenance.py --es`, que cuenta la base pública y nada más. No se edita a mano. [In English](PROVENANCE.md).*
 
-**En breve.** Modelos de IA leyeron los documentos, los introdujeron y los resumieron, bajo dirección humana. **Ninguna persona ha comparado estos datos con los documentos en su conjunto.** De las 72.666 afirmaciones introducidas desde una lectura, el 61 % se leyó en una imagen del documento. De las 94.438 afirmaciones que hay en total, 21.209 están enlazadas con palabras copiadas de una fuente, y en 10.033 se ha juzgado que esas palabras las apoyan. De las demás tienes la signatura, la página o la imagen, y casi siempre un enlace.
+**En breve.** Modelos de IA leyeron los documentos, los introdujeron y los resumieron, bajo dirección humana. **Ninguna persona ha comparado estos datos con los documentos en su conjunto.** De las 72.666 afirmaciones introducidas desde una lectura, el 61 % se leyó en una imagen del documento. De las 94.438 afirmaciones que hay en total, 23.100 están enlazadas con palabras copiadas de una fuente, y en 11.924 se ha juzgado que esas palabras las apoyan. De las demás tienes la signatura, la página o la imagen, y casi siempre un enlace.
 
 Para seguir una afirmación: `python3 tools/find.py show H-…` da su fuente, su página, las palabras copiadas, quién habla y qué se corrigió.
 
@@ -34,9 +34,9 @@ Solo las afirmaciones introducidas desde una lectura. «Leído en una imagen» q
 
 | Código en `evidence` | Significado | Afirmaciones | Parte |
 |---|---|---|---|
-| `no_transcription_yet` | Todavía sin transcripción: solo la página o la imagen | 46.884 | 65 % |
+| `no_transcription_yet` | Todavía sin transcripción: solo la página o la imagen | 44.993 | 62 % |
+| `transcribed` | Las palabras que la apoyan están aquí y la apoyan | 11.924 | 16 % |
 | `passage_not_judged` | Hay palabras del documento enlazadas, pero nadie ha juzgado si la apoyan | 10.103 | 14 % |
-| `transcribed` | Las palabras que la apoyan están aquí y la apoyan | 10.033 | 14 % |
 | `inferred` | Deducción nuestra, marcada como tal | 2.575 | 4 % |
 | `quote_unverified` | Se dio una cita, y ningún informe a mano la muestra palabra por palabra | 2.229 | 3 % |
 | `described` | Palabras de quien catalogó, de un índice o de un estudio, no del documento | 842 | 1 % |
@@ -45,15 +45,15 @@ Solo las afirmaciones introducidas desde una lectura. «Leído en una imagen» q
 
 ### Las dos cosas juntas
 
-| Lectura | `no_transcription_yet` | `passage_not_judged` | `transcribed` | `inferred` | `quote_unverified` | `described` |
+| Lectura | `no_transcription_yet` | `transcribed` | `passage_not_judged` | `inferred` | `quote_unverified` | `described` |
 |---|---|---|---|---|---|---|
-| `image` | 21.040 | 7.823 | 6.224 | 1.358 | 1.112 | 43 |
-| `ocr` | 13.775 | 1.011 | 2.380 | 351 | 27 | 120 |
-| `blind_rereading` | 3.754 | 695 | 1.388 | 210 | 887 | 1 |
-| `study` | 4.718 | 437 | 24 | 309 | 45 | 395 |
-| `catalogue` | 2.839 | 73 | 15 | 126 | 156 | 228 |
-| `index` | 710 | 63 | 2 | 220 | 2 | 55 |
-| `search` | 41 | 1 | 0 | 1 | 0 | 0 |
+| `image` | 19.149 | 8.115 | 7.823 | 1.358 | 1.112 | 43 |
+| `ocr` | 13.775 | 2.380 | 1.011 | 351 | 27 | 120 |
+| `blind_rereading` | 3.754 | 1.388 | 695 | 210 | 887 | 1 |
+| `study` | 4.718 | 24 | 437 | 309 | 45 | 395 |
+| `catalogue` | 2.839 | 15 | 73 | 126 | 156 | 228 |
+| `index` | 710 | 2 | 63 | 220 | 2 | 55 |
+| `search` | 41 | 0 | 1 | 1 | 0 | 0 |
 | `htr` | 7 | 0 | 0 | 0 | 0 | 0 |
 
 ## Quién lo dice
@@ -111,7 +111,7 @@ Este programa los agrupa por las primeras palabras de la signatura. La base no t
 
 | De quién son | De dónde se tomaron | Pasajes |
 |---|---|---|
-| `document` | `image` | 7.547 |
+| `document` | `image` | 7.575 |
 | `document` | `ocr` | 1.995 |
 | `unclear` | `edition_or_study` | 359 |
 | `unclear` | `ocr` | 163 |

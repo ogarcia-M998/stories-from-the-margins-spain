@@ -33,7 +33,7 @@ This repository contains the ongoing work of documenting people, families, event
    - Open, queryable dataset  
    - Clear documentation of uncertainty and source criticism
 
-### The database today: release 6.0.45
+### The database today: release 6.0.46
 
 | | |
 |---|---|
@@ -41,7 +41,7 @@ This repository contains the ongoing work of documenting people, families, event
 | Events | 5,895 |
 | Statements, each with its source | 94,438 |
 | Sources | 3,725 |
-| Passages copied from documents | 10,292 |
+| Passages copied from documents | 10,320 |
 | Sums of money | 2,427 |
 
 People appear with their full names, as the sources give them.
@@ -51,7 +51,7 @@ People appear with their full names, as the sources give them.
 - It is what we have read, not a sample of the past. A rise in one decade may be a rise in our reading.
 - A group name is what somebody called somebody. It does not say what the person was, and a surname proves nothing.
 - Documents were read, entered and summarised by AI models under human direction. No person has checked most of it. The fields `verification`, `evidence`, `assumed` and `derived` say how far each row can be trusted.
-- Most statements have no transcription yet: 21,209 are linked to words copied from a source, and for 10,052 it has been judged that those words support them. How everything was read is counted in [docs/PROVENANCE.md](docs/PROVENANCE.md).
+- Most statements have no transcription yet: 23,100 are linked to words copied from a source, and for 11,943 it has been judged that those words support them. How everything was read is counted in [docs/PROVENANCE.md](docs/PROVENANCE.md).
 - Summaries are in Spanish. The labels of the codes are in Spanish and English.
 - Coordinates come from an AI model and have not been checked.
 
@@ -84,4 +84,4 @@ The design has passed through five rounds of critical review. The data keeps gro
 Words copied from archives and books keep the terms of whoever holds them.
 
 ### Citation
-If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.45. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.
+If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.46. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.
