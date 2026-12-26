@@ -372,6 +372,23 @@ url T | Its address, if it has one that opens the document or its record
 stated_by T! #speaker | Who gives the reference: scholar, cataloguer, press, or researcher when it is us who found it
 note T | How far it was checked, or what is missing in the reference
 batch T! >batches.batch | Batch
+@rules_invoked | A rule that somebody leans on in a document: a law, a privilege, a statute, a custom. What it orders is told as the one who invokes it tells it. That somebody invokes a rule does not show that it existed, that it said so, or that it was obeyed. |
+claim_id T >claims.id | The claim in which it is invoked
+event_id T >events.id | The event in which it is invoked, if it is not in a claim
+source_id T! >sources.id | The document in which it is invoked
+page T | Where in the document
+rule T! | Which rule: kind, who gave it, date, as far as the document says
+rule_event_id T >events.id | The rule itself, if it is one of our events
+rule_source_id T >sources.id | The document or edition of the rule itself, if we have it
+given_as T! #rule_given | How the document gives it: copied, summarised, only named
+rule_read T! #rule_read | Whether we have read the rule itself
+words T | What it orders, in the words of the document that invokes it
+our_words T | What it orders, in our words
+invoked_by T! #speaker | Who invokes it
+invoked_by_name T | Name or description of whoever invokes it
+only_known_from_this_side B! | 1 if we know the rule only because this party, with an interest in the case, cites it
+note T | Note
+batch T! >batches.batch | Batch
 @passages | Words copied from a source, and nothing else: no summary, no score, no judgement. Never changed. A better reading is another passage; one that turns out to hold words of ours is withdrawn, with a reason, to the table withdrawn. | pk id
 id T! | Identifier T-…; depends on the source and the words, so any change of a letter would give another
 source_id T! >sources.id | The document the words belong to
@@ -412,6 +429,8 @@ source_id T! >sources.id | Source
 images_read T | Images, folios or pages read
 images_not_read T | Those left unread
 not_found T | What was looked for and does not appear
+copied T #extent_copied | How much of the document we copied. It is not text_state, which only says whether the public copy shows the words. Empty = nobody noted it
+not_copied T | Which part was not copied, and what it holds
 reader T #reader | Kind of reader
 read_on T | Date
 report T | Report
@@ -519,6 +538,9 @@ terms J | Words searched
 units_total I | Units in that series and period (issues, files, folios); empty = unknown
 units_read I | Units read; empty = unknown
 units_with_findings I | Units in which something was found; empty = unknown
+chosen_by T #chosen_by | How what was looked at was chosen: by a word, in order, at random, because something pointed there. Empty = nobody has said yet; not_known = asked, and nobody noted it
+unit T | What one unit is in the three counts: an issue, an image, a file
+count_note T | What is not known of the counts, and why
 status T #search_status | How it ended
 limits T | Limits of the search
 groups J | Group codes
@@ -658,7 +680,7 @@ for l in _T.strip().split('\n'):
             if x[0]=='#': c['vocab']=x[1:]
         TABLES[t]['columns'].append(c)
 LAYERS={1:('Sources','The documents themselves.'),2:('Passages','Words copied from the documents, never altered.'),3:('Statements','What we say that the sources say, each one tied to its source.'),4:('Analysis','What we add: joining, summaries, links, judgements, hypotheses.'),0:('Book-keeping','Lists of codes, places and files.')}
-LAYER={**dict.fromkeys(['sources','readings'],1),**dict.fromkeys(['passages','passage_locations'],2),**dict.fromkeys(['claims','claim_links','place_readings','records','names','versions','event_impacts','money','measures','claim_codes','offences','outcomes','penalties','harms','unverified_quotes','argument_texts','arguments','argument_links'],3),**dict.fromkeys(['entities','persons','lives','life_persons','life_clashes','argument_readings','events','collectives','event_groups','passage_checks','passage_links','source_remarks','primary_sources','withdrawn','claim_trades','corrections','novelty','discarded','searches','leads','hypotheses','hypothesis_evidence','objections','decisions'],4),**dict.fromkeys(['groups','vocabulary','places','place_wordings','batches','meta','translations'],0)}
+LAYER={**dict.fromkeys(['sources','readings'],1),**dict.fromkeys(['passages','passage_locations'],2),**dict.fromkeys(['claims','claim_links','place_readings','records','names','versions','event_impacts','money','measures','claim_codes','offences','outcomes','penalties','harms','unverified_quotes','argument_texts','arguments','argument_links','rules_invoked'],3),**dict.fromkeys(['entities','persons','lives','life_persons','life_clashes','argument_readings','events','collectives','event_groups','passage_checks','passage_links','source_remarks','primary_sources','withdrawn','claim_trades','corrections','novelty','discarded','searches','leads','hypotheses','hypothesis_evidence','objections','decisions'],4),**dict.fromkeys(['groups','vocabulary','places','place_wordings','batches','meta','translations'],0)}
 SQLTYPE=dict(T='TEXT',I='INTEGER',R='REAL',J='TEXT',B='INTEGER',D='TEXT')
 def create(t,vocab):
     d=TABLES[t]; L=[]
