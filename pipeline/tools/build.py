@@ -528,7 +528,7 @@ def compute(batches,today,known_ledger,public,av):
             elif st.get(v)==1: av.append(['parentage_cycle',u,v])
             elif v not in st: st[v]=1; stack.append((v,iter(sorted(kids.get(v,())))))
     # --- detail rows
-    imp=[]; eg={}; en_={}; money=[]; meas=[]; codes=[]; offs=[]; outs=[]; pens=[]; harms=[]; W=lambda o:dict(words=o.get('words'),our_words=o.get('our_words'))
+    imp=[]; eg={}; en_={}; off_={}; money=[]; meas=[]; codes=[]; offs=[]; outs=[]; pens=[]; harms=[]; W=lambda o:dict(words=o.get('words'),our_words=o.get('our_words'))
     for h in claims.values():
         y=int(h['date_from'][:4]) if h.get('date_from') else None; c=h['id']
         for n,m in enumerate(h['money']):
@@ -566,6 +566,7 @@ def compute(batches,today,known_ledger,public,av):
             here_=min(near,key=VO_.index) if near else None; best=min(vs,key=VO_.index) if vs else 'ours'
             en_[c,g]=here_ if here_ and here_.startswith('period') else 'only_in_another_paper' if best.startswith('period') else here_ or best
         off={x for i in e['_m'] for x in as_l(evs[i].get('offences'))}|{o['code'] for h in byP[c] if h['predicate']=='takes_part_in' and h['standing'] and h.get('stance')!='denies' for o in h.get('offences') or []}
+        off_[c]=off&V.WAY_OF_LIFE
         e['concerns']='marginalisation' if any(b!='our_reading' or g[:4]!='OCC.' for (e_,g),b in eg.items() if e_==c and (b=='impact' or g[:4]!='OCC.')) or off&V.WAY_OF_LIFE else 'life'
     for c in corr+nov:
         if c['about'][:2]=='T-': continue   # a passage: looked for when the passages are ready
@@ -620,6 +621,15 @@ def compute(batches,today,known_ledger,public,av):
     [pe[ce[x['claim_id']]].add(x['passage_id']) for x in plinks if x.get('claim_id') in ce]
     for (e,g),v in list(en_.items()):
         if v in('ours','only_in_another_paper') and g in V.GROUP_WORDS and any(re.search(V.GROUP_WORDS[g],norm(psg[t]['text'])) for t in pe[e] if t in psg and psg[t]['words_by'] in('document','archive_staff')): en_[e,g]='in_the_passage'
+    named_=DD(list); [named_[e].append((g,b)) for (e,g),b in eg.items()]
+    for e in ev2:   # which reasons put it under marginalisation: the same ones that decide `concerns`, told apart
+        c=e['id']; W_=set()
+        if off_.get(c): W_.add('charge')
+        for g,b in named_[c]:
+            if b=='impact': W_.add('measure')
+            elif g[:4]!='OCC.': W_.add('name_our_reading' if en_[c,g]=='ours' else 'name_in_source')
+        e['concerns_because']=[k for k in V.VOCAB['concerns_because'] if k in W_]
+        if bool(W_)!=(e['concerns']=='marginalisation'): stop(f'{c}: concerns and concerns_because disagree')
     # --- which paper writes each form of a name: what the reader says, else the one document whose copied words hold it, else the only document of the record
     cited=DD(set); fallen=DD(set); [(cited if h['standing'] else fallen)[h[k]].add(h['source_id']) for h in claims.values() if h['made_by']=='reader' and h.get('source_id') for k in('subject_record','object_record') if h.get(k) in records]; txt=DD(str)   # a claim that no longer stands gives the name only if no other does
     for x in psg.values(): txt[x['source_id']]+=' | '+norm(x['text'])

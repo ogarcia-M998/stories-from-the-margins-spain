@@ -971,6 +971,22 @@ only_source|único documento de esa ficha|
 not_recorded|no consta|Nobody noted which paper writes it so"""),
 concerns=_v("""marginalisation|marginación|A group name, a measure against a group, or a charge for what people believed, were or how they lived (17 codes) stands behind the event. Worked out by the program, never entered
 life|vida|None of those is recorded. There may be another charge, such as theft or killing"""),
+concerns_because=_v("""charge|un cargo|One of the 17 charges for what people believed, were or how they lived
+measure|una medida|An effect aimed at a group
+name_in_source|un nombre que da una fuente|A paper, a scholar or a catalogue gives a group name to somebody the event is about, or the words copied from its document have it
+name_our_reading|un nombre que ponemos nosotros|The group name is there only by our own reading"""),
+agent_kind=_v("""crown|corona|
+court|tribunal|
+inquisition|Inquisición|
+church|Iglesia|
+town_council|concejo o ayuntamiento|
+army_or_police|ejército o policía|
+guild_or_confraternity|gremio o cofradía|
+neighbours|vecinos|
+kin|parientes|
+owner_or_employer|dueño o patrón|
+other|otro|
+not_stated|la fuente no lo dice|The reader looked and the source does not say. Empty means that nobody has entered it"""),
 study=_v("""agotes|agotes|
 xuetas|chuetas|
 conversos_lepers|conversos, cofradías y leproserías|

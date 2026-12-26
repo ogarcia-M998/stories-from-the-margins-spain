@@ -4,7 +4,7 @@
 
 *Generated from the code by `tools/document.py`. Do not edit by hand.*
 
-53 tables and 33 views, in `generated/marginalia.sqlite`. The same tables are in `generated/tables/` as JSON Lines.
+53 tables and 35 views, in `generated/marginalia.sqlite`. The same tables are in `generated/tables/` as JSON Lines.
 
 ## How to read it
 
@@ -128,29 +128,29 @@ Layer: sources. Which images of a source were read, which were not, and what was
 
 ### passages
 
-Layer: passages. Words copied from a source, and nothing else: no summary, no score, no judgement. Never changed. A better reading is another passage; one that turns out to hold words of ours is withdrawn, with a reason, to the table withdrawn. Rows today: 10,115.
+Layer: passages. Words copied from a source, and nothing else: no summary, no score, no judgement. Never changed. A better reading is another passage; one that turns out to hold words of ours is withdrawn, with a reason, to the table withdrawn. Rows today: 10,292.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `id` 🔑 | text | yes | Identifier T-…; depends on the source and the words, so any change of a letter would give another |  | 100% | T-52880e6991cf |
+| `id` 🔑 | text | yes | Identifier T-…; depends on the source and the words, so any change of a letter would give another |  | 100% | T-52ad561e4d3d |
 | `source_id` | text | yes | The document the words belong to | → [`sources`](#sources).`id` | 100% | F-62a9cb70090c |
 | `read_in_source_id` | text |  | The edition, study, catalogue or later file where we read them, if it was not the document itself | → [`sources`](#sources).`id` | <1% | F-b7150a085ace |
-| `text` | text | yes | The words, exactly as the reader wrote them down, with the reader's signs |  | 100% | a sapata page para pagar un escriptorio chico de Alemania |
+| `text` | text | yes | The words, exactly as the reader wrote them down, with the reader's signs |  | 100% | a pretesto de acompañar niños |
 | `languages` | JSON text |  | Languages (ISO codes); empty = not recorded |  | 3% | ["es"] |
 | `words_by` | text | yes | Whose words they are | codes: [words_by](#codes-words_by) | 100% | document |
 | `words_by_basis` | text | yes | Whether a rule or a reader decided whose words they are | codes: [decided_how](#codes-decided_how) | 100% | rule |
 | `read_from` | text |  | What was looked at to read them | codes: [read_from](#codes-read_from) | 100% | image |
-| `report` | text |  | Report in which the reading was first written down |  | 100% | esclavitud-africanos/ciego-indias.md |
-| `report_hash` | text | yes | Frozen copy of that report in data/frozen-reports/ |  | 100% | 4d0014140dd18c23 |
+| `report` | text |  | Report in which the reading was first written down |  | 100% | esclavitud-africanos/indias.md |
+| `report_hash` | text | yes | Frozen copy of that report in data/frozen-reports/ |  | 100% | 4db966906a6e3b87 |
 | `recorded_on` | text |  | Date on which it entered this table |  | 100% | 2026-12-23 |
 
 ### passage_locations
 
-Layer: passages. Where in the document the words stand. The same words on two folios have two rows. Rows are only added. Rows today: 11,015.
+Layer: passages. Where in the document the words stand. The same words on two folios have two rows. Rows are only added. Rows today: 11,196.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-515f0f137899 |
+| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-51798a09d4e4 |
 | `page` | text |  | Place as cited by the reader |  | 91% | img 18 |
 | `folio` | text |  | Folio or page, taken from it |  | 44% | 231 |
 | `image_from` | whole number |  | First image, taken from it |  | 33% | 6 |
@@ -158,7 +158,7 @@ Layer: passages. Where in the document the words stand. The same words on two fo
 | `position` | text |  | Where on the page: body, margin… | codes: [position](#codes-position) | 1% | body |
 | `hand` | text |  | A different hand, as described by the reader |  | — | — |
 | `image_hash` | text |  | Fingerprint of the image, to find it again |  | — | — |
-| `transcription_rules` | JSON text | yes | How the words were copied, and what [...] stands for | codes: [transcription_rule](#codes-transcription_rule) | 100% | ["not_stated"] |
+| `transcription_rules` | JSON text | yes | How the words were copied, and what [...] stands for | codes: [transcription_rule](#codes-transcription_rule) | 99% | ["not_stated"] |
 | `reader` | text |  | What kind of reader wrote them down | codes: [reader](#codes-reader) | 95% | ai_model |
 | `read_on` | text |  | Date of the reading, if recorded |  | 2% | 2026-12-25 |
 | `added_on` | text |  | Date on which this row was added |  | 100% | 2026-12-23 |
@@ -245,6 +245,7 @@ Layer: statements. What an event changed, for whom, and by what means. Rows toda
 | `basis` | text | yes | Text, documented consequence or inference | codes: [impact_basis](#codes-impact_basis) | 100% | text |
 | `target` | text |  | Who or what was affected, in our words |  | 41% | Las personas reconciliadas |
 | `agent` | text |  | Who did it, in our words |  | 10% | Real Fisco de la Inquisición |
+| `agent_kind` | text |  | What kind of body or person did it, as the reader found it. Empty = nobody has entered it; not_stated = the source does not say. Never guessed from the type of event. Since release 6.0.45, so older effects are empty | codes: [agent_kind](#codes-agent_kind) | — | — |
 | `note` | text |  | Free note |  | 2% | El texto premia la limpieza; no nombra a conversos. |
 
 ### claims
@@ -662,6 +663,7 @@ Layer: analysis. One event, after joining versions judged to be the same event. 
 | `place_disputed` | 0 or 1 | yes | 1 if versions give different places for the same role. See v_event_places |  | 100% | 0 |
 | `reality` | text | yes | Whether it happened, was only ordered, alleged… | codes: [reality](#codes-reality) | 100% | established |
 | `concerns` | text | yes | marginalisation = a group name, a measure against a group, or one of the 17 charges for what people believed, were or how they lived (vagrancy, sodomy, bigamy, concubinage, adultery, procuring, prostitution, cross-dressing, sorcery, witchcraft, false sanctity, judaizing, secret Islam, Protestantism, propositions, blasphemy, other heresy) stands behind the event; life = none of those is recorded, though there may be another charge, such as theft or killing. Worked out by the program from what is entered, the same way for everybody. A group name counts wherever it comes from: a reader put it on the event, a measure names it, or the papers of the event use it (event_groups.basis = named_in_its_papers). So a wanted notice for a theft counts when it calls the person itinerant, and not when it only gives a trade. Until release 6.0.35 names found only in the papers did not count. Harm done to somebody is not marginalisation by itself. To find every event with a charge use offences, not this column | codes: [concerns](#codes-concerns) | 100% | marginalisation |
+| `concerns_because` | JSON text |  | Which reasons put the event under marginalisation, worked out by the program and never entered. A list; no value when concerns = life. A group at which a measure is aimed counts as measure and not again as a name. An event with only a name is not thereby ordinary: in a lawsuit for freedom the name is the whole matter. Since release 6.0.45 | codes: [concerns_because](#codes-concerns_because) | 72% | ["measure"] |
 | `offences` | JSON text |  | What a case, rule or measure is about, in our coding. It names nobody: who was charged is in the claims | codes: [offence](#codes-offence) | 6% | ["judaizing"] |
 | `speaker` | text |  | Who tells it | codes: [speaker](#codes-speaker) | 17% | judge |
 | `speaker_name` | text |  | Name or description of the speaker |  | 9% | Isabel Cortés |
@@ -764,20 +766,20 @@ Layer: analysis. Each time a passage was read again AND the two readings were co
 
 ### passage_links
 
-Layer: analysis. Which passage each statement rests on. The link is our judgement; the passage is not. Rows today: 20,457.
+Layer: analysis. Which passage each statement rests on. The link is our judgement; the passage is not. Rows today: 23,276.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-4fca3925629c |
-| `claim_id` | text |  | Claim that rests on it | → [`claims`](#claims).`id` | 92% | H-56677a97eae8 |
-| `event_id` | text |  | Event that rests on it, if it is not a claim | → [`events`](#events).`id` | 8% | E-53b1be8075d9 |
+| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-4f86d235a6d8 |
+| `claim_id` | text |  | Claim that rests on it | → [`claims`](#claims).`id` | 93% | H-55fd9c506fe2 |
+| `event_id` | text |  | Event that rests on it, if it is not a claim | → [`events`](#events).`id` | 7% | E-53b1be8075d9 |
 | `impact` | 0 or 1 | yes | 1 if it supports an impact of the event |  | 100% | 0 |
 | `relation` | text | yes | Supports or contradicts | codes: [relation](#codes-relation) | 100% | not_judged |
-| `words` | text |  | The part of the passage that matters here |  | 100% | anda hostiatim pidiendo limosna sin domicilio |
+| `words` | text |  | The part of the passage that matters here |  | 88% | anda hostiatim pidiendo limosna sin domicilio |
 | `words_en` | text |  | English translation of that part, ours |  | — | — |
-| `page` | text |  | Page as cited with the claim |  | 89% | img 29-33 |
+| `page` | text |  | Page as cited with the claim |  | 78% | img 29-33 |
 | `decided_by` | text | yes | rule: a program matched the quotation of the claim; reader: somebody made the link | codes: [decided_how](#codes-decided_how) | 100% | rule |
-| `reason` | text |  | Why, if a reader made it |  | — | — |
+| `reason` | text |  | Why, if a reader made it |  | 12% | — |
 
 ### withdrawn
 
@@ -988,14 +990,14 @@ Layer: book-keeping. Names that sources apply to people. A name applied, never a
 
 ### vocabulary
 
-Layer: book-keeping. Every controlled code used in the tables, with its label in both languages. Rows today: 1,240.
+Layer: book-keeping. Every controlled code used in the tables, with its label in both languages. Rows today: 1,256.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `vocabulary` 🔑 | text | yes | Name of the list |  | 100% | money_kind |
 | `code` 🔑 | text | yes | Code |  | 100% | early_print |
-| `label_en` | text | yes | Label in English |  | 100% | imprisoned |
-| `label_es` | text | yes | Label in Spanish |  | 100% | descrito por otros |
+| `label_en` | text | yes | Label in English |  | 100% | implied |
+| `label_es` | text | yes | Label in Spanish |  | 100% | desde el origen |
 | `definition_en` | text |  | Definition, where the label is not enough |  | 46% | Somebody says that it did not end so |
 
 ### places
@@ -1030,14 +1032,14 @@ Layer: book-keeping. Each name of a place used in the claims, and where it was l
 
 ### batches
 
-Layer: book-keeping. Each file of extraction, with who made it and when. Rows today: 365.
+Layer: book-keeping. Each file of extraction, with who made it and when. Rows today: 366.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `batch` 🔑 | text | yes | Name of the batch |  | 100% | esclavitud-corona-06 |
+| `batch` 🔑 | text | yes | Name of the batch |  | 100% | esclavitud-corona-07 |
 | `study` | text |  | What was being read | codes: [study](#codes-study) | 100% | local_economy |
 | `created_on` | text | yes | Date it was made |  | 100% | 2026-12-23 |
-| `created_by` | text | yes | Who made it |  | 100% | Claude, agent aa82e563 |
+| `created_by` | text | yes | Who made it |  | 100% | Claude, agent ab6093a5 |
 | `model` | text |  | Model, if a program read the reports |  | 99% | Claude (Anthropic), as of December 2026 |
 | `reports` | JSON text |  | Project reports it comes from |  | 100% | ["gitanos-siglo-xv-04/report.md"] |
 | `notes` | text |  | Notes |  | 62% | Importado de origen-quinquis/fichas/parejas.csv |
@@ -1049,7 +1051,7 @@ Layer: book-keeping. About this build: release, licence, how to cite, and what t
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `key` 🔑 | text | yes | Key |  | 100% | release |
-| `value` | text |  | Value |  | 100% | 6.0.44 |
+| `value` | text |  | Value |  | 100% | 52e2838061f66d73 |
 
 ## Views
 
@@ -1240,6 +1242,18 @@ Fields: `field`, `n`, `without_english`.
 Each joining of records, with its probability and who decided it. For the doubt along a path, use tools/path_doubt.py.
 
 Fields: `decision_id`, `type`, `record_a`, `record_b`, `probability`, `author`, `decided_on`, `reason`.
+
+### v_six_questions
+
+One row for each event, question and answer: 1 set_apart_by_institution, 2 set_apart_by_community, 3 own_name (a participant accepts a name, in the paper that puts them in the event), 4 name_refused (the same, denying it or its grounds), 5 took_part_or_let_in (admitted, recognised, exempted, or a wage, trade, loan, rent, dowry or annuity), 6 neither. Every event has at least six rows, so count events with COUNT(DISTINCT event_id), never rows. not_stated means that nothing here answers the question, and never no. In 1 and 2, either (a guild or confraternity), other_author (an owner, an employer, other) and author_not_stated stand under both questions: do not add 1 and 2. yes_under_constraint: coercion is filled. In 6 there is no yes, because a program cannot tell: nothing_recorded (concerns = life) or only_a_name (only a name and no effect: somebody has to read it). found_in and ref_id lead to the row that answers
+
+Fields: `event_id`, `title_es`, `question`, `asks`, `answer`, `found_in`, `ref_id`, `group_code`, `detail`, `agent`, `agent_kind`.
+
+### v_group_reading
+
+For each group and each voice that gives the name (named_by): how many sources give it, how each was read at best (on image, in automatic text, or sources_not_opened = known only through a study, a catalogue, an index or a search), and how many people and collectives carry it. NEVER add rows: one source and one person can stand under several voices. Sources, passages, people and collectives are four measures. passages_in_those_sources counts all their copied passages, not only those with the name. first_date and last_date are the dates of the names, not the span of the group. More sources for one group may only mean that more was kept, put online or read. Always show named_by
+
+Fields: `group_code`, `named_by`, `sources`, `sources_read_on_image`, `sources_read_in_automatic_text`, `sources_not_opened`, `passages_in_those_sources`, `people`, `collectives`, `first_date`, `last_date`, `names_without_date`.
 
 ### v_life_stops
 
@@ -2728,6 +2742,32 @@ Every code has a label in English and in Spanish; the table `vocabulary` holds t
 |---|---|---|
 | `marginalisation` | marginación | A group name, a measure against a group, or a charge for what people believed, were or how they lived (17 codes) stands behind the event. Worked out by the program, never entered |
 | `life` | vida | None of those is recorded. There may be another charge, such as theft or killing |
+
+### codes concerns_because
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `charge` | un cargo | One of the 17 charges for what people believed, were or how they lived |
+| `measure` | una medida | An effect aimed at a group |
+| `name_in_source` | un nombre que da una fuente | A paper, a scholar or a catalogue gives a group name to somebody the event is about, or the words copied from its document have it |
+| `name_our_reading` | un nombre que ponemos nosotros | The group name is there only by our own reading |
+
+### codes agent_kind
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `crown` | corona |  |
+| `court` | tribunal |  |
+| `inquisition` | Inquisición |  |
+| `church` | Iglesia |  |
+| `town_council` | concejo o ayuntamiento |  |
+| `army_or_police` | ejército o policía |  |
+| `guild_or_confraternity` | gremio o cofradía |  |
+| `neighbours` | vecinos |  |
+| `kin` | parientes |  |
+| `owner_or_employer` | dueño o patrón |  |
+| `other` | otro |  |
+| `not_stated` | la fuente no lo dice | The reader looked and the source does not say. Empty means that nobody has entered it |
 
 ### codes study
 
