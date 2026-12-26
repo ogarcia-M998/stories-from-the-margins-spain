@@ -152,3 +152,4 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [argumentos-vaqueiros-01](argumentos-vaqueiros-01/report.md) | 6.0.44 | Fifty-two arguments and forty replies in five lawsuits of the vaqueiros, 1577-1751 |
 | [gaceta-comparacion-01](gaceta-comparacion-01/report.md) | 6.0.44 | Not loaded, on purpose: 60 court notices of the Gaceta drawn at random, to compare with those on quincalleros. A file of its own, outside all counts |
 | [transcription-links-01](transcription-links-01/report.md) | 6.0.45 | Links between 2,819 statements and words already copied, with 179 passages from reports on file. No document was opened |
+| [transcription-links-02](transcription-links-02/report.md) | 6.0.46 | Links between 1,891 statements and the words of register 3684 of the chancery of Aragon, with 28 passages from reports on file. No document was opened |

@@ -1,8 +1,8 @@
-# Where the data comes from: release 6.0.45
+# Where the data comes from: release 6.0.46
 
 *Made by `python3 tools/provenance.py`, which counts the public database and nothing else. Do not edit by hand. The same figures are in `releases/<release>/provenance.json`. [En español](PROVENANCE.es.md).*
 
-**In short.** AI models read the documents, entered them and summarised them, under human direction. **No person has compared this data with the documents as a whole.** Of the 72,666 statements entered from a reading, 61% were read on an image of the document. Of all 94,438 statements, 21,209 are linked to words copied from a source, and for 10,033 it has been judged that those words support them. For the rest you have the shelfmark, the page or image, and usually a link.
+**In short.** AI models read the documents, entered them and summarised them, under human direction. **No person has compared this data with the documents as a whole.** Of the 72,666 statements entered from a reading, 61% were read on an image of the document. Of all 94,438 statements, 23,100 are linked to words copied from a source, and for 11,924 it has been judged that those words support them. For the rest you have the shelfmark, the page or image, and usually a link.
 
 To follow one statement: `python3 tools/find.py show H-…` gives its source, its page, the words copied, who speaks and what was corrected.
 
@@ -34,9 +34,9 @@ Only statements entered from a reading. "Read on an image" means that a model lo
 
 | Code in `evidence` | Meaning | Statements | Share |
 |---|---|---|---|
-| `no_transcription_yet` | No transcription yet: only the page or image | 46,884 | 65% |
+| `no_transcription_yet` | No transcription yet: only the page or image | 44,993 | 62% |
+| `transcribed` | The words that support it are here and support it | 11,924 | 16% |
 | `passage_not_judged` | Words of the document are linked, but nobody has judged whether they support it | 10,103 | 14% |
-| `transcribed` | The words that support it are here and support it | 10,033 | 14% |
 | `inferred` | Our deduction, marked as such | 2,575 | 4% |
 | `quote_unverified` | A quotation was given, and no report at hand shows it word for word | 2,229 | 3% |
 | `described` | Words of a cataloguer, an index or a study, not of the document | 842 | 1% |
@@ -45,15 +45,15 @@ Only statements entered from a reading. "Read on an image" means that a model lo
 
 ### Both together
 
-| Read | `no_transcription_yet` | `passage_not_judged` | `transcribed` | `inferred` | `quote_unverified` | `described` |
+| Read | `no_transcription_yet` | `transcribed` | `passage_not_judged` | `inferred` | `quote_unverified` | `described` |
 |---|---|---|---|---|---|---|
-| `image` | 21,040 | 7,823 | 6,224 | 1,358 | 1,112 | 43 |
-| `ocr` | 13,775 | 1,011 | 2,380 | 351 | 27 | 120 |
-| `blind_rereading` | 3,754 | 695 | 1,388 | 210 | 887 | 1 |
-| `study` | 4,718 | 437 | 24 | 309 | 45 | 395 |
-| `catalogue` | 2,839 | 73 | 15 | 126 | 156 | 228 |
-| `index` | 710 | 63 | 2 | 220 | 2 | 55 |
-| `search` | 41 | 1 | 0 | 1 | 0 | 0 |
+| `image` | 19,149 | 8,115 | 7,823 | 1,358 | 1,112 | 43 |
+| `ocr` | 13,775 | 2,380 | 1,011 | 351 | 27 | 120 |
+| `blind_rereading` | 3,754 | 1,388 | 695 | 210 | 887 | 1 |
+| `study` | 4,718 | 24 | 437 | 309 | 45 | 395 |
+| `catalogue` | 2,839 | 15 | 73 | 126 | 156 | 228 |
+| `index` | 710 | 2 | 63 | 220 | 2 | 55 |
+| `search` | 41 | 0 | 1 | 1 | 0 | 0 |
 | `htr` | 7 | 0 | 0 | 0 | 0 | 0 |
 
 ## Who says it
@@ -111,7 +111,7 @@ Grouped by the first words of the shelfmark, by this program. The database has n
 
 | Whose words | Taken from | Passages |
 |---|---|---|
-| `document` | `image` | 7,547 |
+| `document` | `image` | 7,575 |
 | `document` | `ocr` | 1,995 |
 | `unclear` | `edition_or_study` | 359 |
 | `unclear` | `ocr` | 163 |
