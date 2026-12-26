@@ -1,0 +1,843 @@
+{
+ "schema": 3,
+ "batch": "gitanos-alcala-la-real-1627-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-alcala-la-real-1627-01/report.md"
+ ],
+ "sources": {
+  "p23": {
+   "shelfmark": "Archivo Municipal de Alcalá la Real, Libro de Vecindad iniciado en 1587, provisión real de 7 de abril de 1623",
+   "type": "royal_order",
+   "date": "1623-04-07",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2071188.pdf",
+   "page": "pp. 14-17",
+   "method": "study",
+   "note": "No hemos visto el original. Lo leemos en la copia entera que publicó Carmen Juan Lovera, «Los gitanos y el Santo Reino», Boletín del Instituto de Estudios Giennenses, 55, pp. 9-20. La copia pone la ortografía de hoy."
+  },
+  "c20": {
+   "shelfmark": "Archivo Municipal de Alcalá la Real, Libro de Vecindad iniciado en 1587, sobrecarta de 1 de abril de 1620, copiada en la provisión",
+   "type": "royal_order",
+   "date": "1620-04-01",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2071188.pdf",
+   "page": "pp. 15-16",
+   "method": "study",
+   "note": "No hemos visto el original. Lo leemos en la copia entera que publicó Carmen Juan Lovera, «Los gitanos y el Santo Reino», Boletín del Instituto de Estudios Giennenses, 55, pp. 9-20. La copia pone la ortografía de hoy."
+  },
+  "a27": {
+   "shelfmark": "Archivo Municipal de Alcalá la Real, Libro de Vecindad iniciado en 1587, acta de 24 de marzo de 1627",
+   "type": "register",
+   "date": "1627-03-24",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2071188.pdf",
+   "page": "p. 17",
+   "method": "study",
+   "note": "No hemos visto el original. Lo leemos en la copia entera que publicó Carmen Juan Lovera, «Los gitanos y el Santo Reino», Boletín del Instituto de Estudios Giennenses, 55, pp. 9-20. La copia pone la ortografía de hoy."
+  }
+ },
+ "persons": {
+  "roc": {
+   "name": "Baltasar de Rocamora",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, hijo de Baltasar de Bustamante. En marzo de 1627 llevó a Alcalá la Real la carta del rey y lo recibieron por vecino, con sus parientes. La carta lo describe como hombre de buen cuerpo y rostro."
+  },
+  "die": {
+   "name": "Diego de Bustamante",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Padre de Baltasar de Bustamante. Sirvió al rey en Flandes, en la compañía de Alonso de Tauste, y allí lo mataron antes de 1602."
+  },
+  "moy": {
+   "name": "Antonio de Moya",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, hermano de Baltasar de Bustamante. En 1623 pidió al Consejo otra copia de la carta que protegía a la familia."
+  },
+  "jmo": {
+   "name": "Juan de Montoya",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, sobrino de Baltasar de Bustamante. En 1620 el rey lo dejó vivir y comerciar donde quisiera."
+  },
+  "fmo": {
+   "name": "Francisco de Montoya",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, sobrino de Baltasar de Bustamante. Está en la carta del rey de 1620 que protegía a la familia."
+  },
+  "afl": {
+   "name": "Andrés de Flores",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, sobrino de Baltasar de Bustamante. En 1620 y 1623 lo nombran las cartas del rey que protegían a la familia."
+  },
+  "mfl": {
+   "name": "Marcos de Flores",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, sobrino de Baltasar de Bustamante. En marzo de 1627 se presentó en Alcalá la Real con Baltasar de Rocamora y los recibieron por vecinos.",
+   "spellings": [
+    "Marcos Flores"
+   ]
+  },
+  "cer": {
+   "name": "Juan Cerón y de la Cerda",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Corregidor de Alcalá la Real. En 1627 recibió la carta del rey y mandó apuntar a los gitanos en el libro de vecinos."
+  },
+  "men": {
+   "name": "Luis Méndez",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Escribano mayor del cabildo de Alcalá la Real en 1627."
+  },
+  "tau": {
+   "name": "Alonso de Tauste",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Capitán de los tercios de Flandes. En su compañía sirvió una familia de gitanos más de 24 años."
+  }
+ },
+ "collectives": {
+  "mue": {
+   "description_es": "Los parientes de Baltasar de Bustamante que sirvieron en Flandes: tres hermanos, dos cuñados y cuatro sobrinos. Murieron los tres hermanos y un cuñado",
+   "type": "family",
+   "sex": "male",
+   "place": "Flandes",
+   "level": "connected",
+   "source": "c20",
+   "page": "pp. 15-16"
+  }
+ },
+ "events": {
+  "v20": {
+   "title_es": "El rey confirma a los Bustamante y sus parientes que las leyes contra gitanos no van con ellos",
+   "type": "GRACE",
+   "date": "1620-04-01",
+   "description_es": "Desde 1602 podían vivir donde quisieran, pero los jueces los prendían y multaban por las leyes nuevas. El rey mandó dejarlos comprar y vender en ferias. Puso 50.000 maravedís de pena a quien no obedeciera.",
+   "source": "c20",
+   "reality": "established",
+   "level": "main",
+   "page": "pp. 15-16",
+   "place": "Madrid",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Castilla"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "eases",
+     "mechanism": "exempt",
+     "basis": "text",
+     "target": "Los Bustamante, Rocamora, Montoya, Flores y Moya, con sus mujeres e hijos",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "occupation",
+     "direction": "eases",
+     "mechanism": "exempt",
+     "basis": "text",
+     "target": "Los Bustamante, Rocamora, Montoya, Flores y Moya, con sus mujeres e hijos",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 92,
+   "interpretation_confidence": 92,
+   "response": "granted"
+  },
+  "v23": {
+   "title_es": "El Consejo da una carta nueva a los Bustamante, por si se les perdía la vieja",
+   "type": "GRACE",
+   "date": "1623-04-07",
+   "description_es": "La pidió Antonio de Moya, porque Baltasar de Bustamante se volvía a Flandes. La carta da las señas de Baltasar y de su hijo para que los reconocieran.",
+   "source": "p23",
+   "reality": "established",
+   "level": "main",
+   "page": "pp. 14-17",
+   "place": "Madrid",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Castilla"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "eases",
+     "mechanism": "exempt",
+     "basis": "text",
+     "target": "Los Bustamante, Rocamora, Montoya, Flores y Moya, con sus mujeres e hijos",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 92,
+   "interpretation_confidence": 92,
+   "response": "granted"
+  },
+  "v27": {
+   "title_es": "Alcalá la Real recibe por vecinos a Baltasar de Rocamora, Marcos de Flores y sus parientes gitanos",
+   "type": "GRACE",
+   "date": "1627-03-24",
+   "description_es": "Llevaron la provisión real. El corregidor la besó, la puso sobre su cabeza y mandó escribir sus nombres en el libro de vecindad.",
+   "source": "a27",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 17",
+   "place": "Alcalá la Real (Jaén)",
+   "place_role": "happened",
+   "places_affected": [
+    {
+     "place": "Alcalá la Real (Jaén)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "eases",
+     "mechanism": "settle",
+     "basis": "text",
+     "target": "Los Bustamante, Rocamora, Montoya, Flores y Moya, con sus mujeres e hijos",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 92,
+   "interpretation_confidence": 92,
+   "response": "granted"
+  }
+ },
+ "claims": [
+  {
+   "subject": "jmo",
+   "predicate": "relative_of",
+   "source": "p23",
+   "page": "pp. 14-15",
+   "quote": "En su favor del dicho Baltasar de Rocamora, su hijo, y más consortes, sus sobrinos",
+   "object": "P-6ac8888a1d02",
+   "value": "sobrino",
+   "interpretation_confidence": 80,
+   "speaker": "administration"
+  },
+  {
+   "subject": "fmo",
+   "predicate": "relative_of",
+   "source": "p23",
+   "page": "pp. 14-15",
+   "quote": "En su favor del dicho Baltasar de Rocamora, su hijo, y más consortes, sus sobrinos",
+   "object": "P-6ac8888a1d02",
+   "value": "sobrino",
+   "interpretation_confidence": 80,
+   "speaker": "administration"
+  },
+  {
+   "subject": "afl",
+   "predicate": "relative_of",
+   "source": "p23",
+   "page": "pp. 14-15",
+   "quote": "En su favor del dicho Baltasar de Rocamora, su hijo, y más consortes, sus sobrinos",
+   "object": "P-6ac8888a1d02",
+   "value": "sobrino",
+   "interpretation_confidence": 80,
+   "speaker": "administration"
+  },
+  {
+   "subject": "mfl",
+   "predicate": "relative_of",
+   "source": "p23",
+   "page": "pp. 14-15",
+   "quote": "En su favor del dicho Baltasar de Rocamora, su hijo, y más consortes, sus sobrinos",
+   "object": "P-6ac8888a1d02",
+   "value": "sobrino",
+   "interpretation_confidence": 80,
+   "speaker": "administration"
+  },
+  {
+   "subject": "roc",
+   "predicate": "group",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "por parte de Baltasar de Bustamante y Baltasar de Rocamora su hijo, Juan de Montoya, Francisco de Montoya, Andrés y Marcos Flores, gitanos",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1620-04-01",
+   "speaker": "administration"
+  },
+  {
+   "subject": "roc",
+   "predicate": "takes_part_in",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "por parte de Baltasar de Bustamante y Baltasar de Rocamora su hijo, Juan de Montoya, Francisco de Montoya, Andrés y Marcos Flores, gitanos",
+   "object": "v20",
+   "value": "beneficiary",
+   "speaker": "administration"
+  },
+  {
+   "subject": "jmo",
+   "predicate": "group",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "por parte de Baltasar de Bustamante y Baltasar de Rocamora su hijo, Juan de Montoya, Francisco de Montoya, Andrés y Marcos Flores, gitanos",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1620-04-01",
+   "speaker": "administration"
+  },
+  {
+   "subject": "jmo",
+   "predicate": "takes_part_in",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "por parte de Baltasar de Bustamante y Baltasar de Rocamora su hijo, Juan de Montoya, Francisco de Montoya, Andrés y Marcos Flores, gitanos",
+   "object": "v20",
+   "value": "beneficiary",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fmo",
+   "predicate": "group",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "por parte de Baltasar de Bustamante y Baltasar de Rocamora su hijo, Juan de Montoya, Francisco de Montoya, Andrés y Marcos Flores, gitanos",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1620-04-01",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fmo",
+   "predicate": "takes_part_in",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "por parte de Baltasar de Bustamante y Baltasar de Rocamora su hijo, Juan de Montoya, Francisco de Montoya, Andrés y Marcos Flores, gitanos",
+   "object": "v20",
+   "value": "beneficiary",
+   "speaker": "administration"
+  },
+  {
+   "subject": "afl",
+   "predicate": "group",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "por parte de Baltasar de Bustamante y Baltasar de Rocamora su hijo, Juan de Montoya, Francisco de Montoya, Andrés y Marcos Flores, gitanos",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1620-04-01",
+   "speaker": "administration"
+  },
+  {
+   "subject": "afl",
+   "predicate": "takes_part_in",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "por parte de Baltasar de Bustamante y Baltasar de Rocamora su hijo, Juan de Montoya, Francisco de Montoya, Andrés y Marcos Flores, gitanos",
+   "object": "v20",
+   "value": "beneficiary",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mfl",
+   "predicate": "group",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "por parte de Baltasar de Bustamante y Baltasar de Rocamora su hijo, Juan de Montoya, Francisco de Montoya, Andrés y Marcos Flores, gitanos",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1620-04-01",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mfl",
+   "predicate": "takes_part_in",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "por parte de Baltasar de Bustamante y Baltasar de Rocamora su hijo, Juan de Montoya, Francisco de Montoya, Andrés y Marcos Flores, gitanos",
+   "object": "v20",
+   "value": "beneficiary",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-6ac8888a1d02",
+   "predicate": "group",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "por parte de Baltasar de Bustamante y Baltasar de Rocamora su hijo, Juan de Montoya, Francisco de Montoya, Andrés y Marcos Flores, gitanos",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1620-04-01",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-6ac8888a1d02",
+   "predicate": "takes_part_in",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "por parte de Baltasar de Bustamante y Baltasar de Rocamora su hijo, Juan de Montoya, Francisco de Montoya, Andrés y Marcos Flores, gitanos",
+   "object": "v20",
+   "value": "beneficiary",
+   "speaker": "administration"
+  },
+  {
+   "subject": "moy",
+   "predicate": "group",
+   "source": "p23",
+   "page": "pp. 14-15",
+   "quote": "Antonio de Moya, hermano de Baltasar de Bustamante y Baltasar de Rocamora, Juan de Montoya, Francisco de Montoya, Andrés de Flores, y Marcos Flores, gitanos",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1623-04-07",
+   "speaker": "administration"
+  },
+  {
+   "subject": "moy",
+   "predicate": "takes_part_in",
+   "source": "p23",
+   "page": "pp. 14-15",
+   "quote": "Antonio de Moya, hermano de Baltasar de Bustamante y Baltasar de Rocamora, Juan de Montoya, Francisco de Montoya, Andrés de Flores, y Marcos Flores, gitanos",
+   "object": "v23",
+   "value": "petitioner",
+   "speaker": "administration"
+  },
+  {
+   "subject": "moy",
+   "predicate": "sibling_of",
+   "source": "p23",
+   "page": "pp. 14-15",
+   "quote": "Antonio de Moya, hermano de Baltasar de Bustamante y Baltasar de Rocamora, Juan de Montoya, Francisco de Montoya, Andrés de Flores, y Marcos Flores, gitanos",
+   "object": "P-6ac8888a1d02",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-6ac8888a1d02",
+   "predicate": "father_of",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "por parte de Baltasar de Bustamante y Baltasar de Rocamora su hijo, Juan de Montoya, Francisco de Montoya, Andrés y Marcos Flores, gitanos",
+   "object": "roc",
+   "tie_kind": "birth",
+   "speaker": "administration"
+  },
+  {
+   "subject": "die",
+   "predicate": "father_of",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "Diego de Bustamante, su padre y tres hermanos, dos cuñados y cuatro sobrinos, me sirvieron en los Estados de Flandes más de veinte y cuatro años continuos",
+   "object": "P-6ac8888a1d02",
+   "tie_kind": "birth",
+   "speaker": "administration"
+  },
+  {
+   "subject": "die",
+   "predicate": "occupation",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "me sirvieron en los Estados de Flandes más de veinte y cuatro años continuos en la compañía del capitán Alonso de Tauste",
+   "value": "Soldado en Flandes",
+   "term": "sirvieron en los Estados de Flandes",
+   "date": "..1602",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  },
+  {
+   "subject": "die",
+   "predicate": "death",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "mataron al dicho su padre y un cuñado y tres hermanos",
+   "value": "Lo mataron en Flandes, sirviendo al rey",
+   "date": "..1602",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-6ac8888a1d02",
+   "predicate": "occupation",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "me sirvieron en los Estados de Flandes más de veinte y cuatro años continuos en la compañía del capitán Alonso de Tauste, del tercio de Don Agustín Mejía",
+   "value": "Soldado en Flandes, en el tercio de Agustín Mejía, más de 24 años con sus parientes",
+   "term": "sirvieron en los Estados de Flandes",
+   "date": "..1602",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-6ac8888a1d02",
+   "predicate": "was_in",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "la licencia que del archiduque Alberto trajo para venir a España",
+   "value": "Flandes",
+   "date": "..1602",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  },
+  {
+   "subject": "die",
+   "predicate": "was_in",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "en los Estados de Flandes",
+   "value": "Flandes",
+   "date": "..1602",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tau",
+   "predicate": "was_in",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "en los Estados de Flandes",
+   "value": "Flandes",
+   "date": "..1602",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mue",
+   "predicate": "tied_to",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "Diego de Bustamante, su padre y tres hermanos, dos cuñados y cuatro sobrinos, me sirvieron en los Estados de Flandes más de veinte y cuatro años continuos",
+   "object": "P-6ac8888a1d02",
+   "value": "hermanos, cuñados y sobrinos",
+   "tie_kind": "kin",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mue",
+   "predicate": "death",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "mataron al dicho su padre y un cuñado y tres hermanos",
+   "value": "Murieron en Flandes tres hermanos y un cuñado",
+   "date": "..1602",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  },
+  {
+   "subject": "v20",
+   "predicate": "follows",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "les había hecho merced de mi real cédula para que pudieran avecindarse en la ciudad, villa o lugar que quisiesen de nuestros reinos",
+   "object": "E-824ff4aeb74c",
+   "speaker": "administration"
+  },
+  {
+   "subject": "v23",
+   "predicate": "follows",
+   "source": "p23",
+   "page": "pp. 14-15",
+   "quote": "insertada en la dicha cédula y sobrecarta",
+   "object": "v20",
+   "speaker": "administration"
+  },
+  {
+   "subject": "v27",
+   "predicate": "follows",
+   "source": "a27",
+   "page": "p. 17",
+   "quote": "Le notifiqué esta real provisión de su Majestad",
+   "object": "v23",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-824ff4aeb74c",
+   "predicate": "occurred_on",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "como consta en la dicha real cédula, su fecha en Valladolid a seis de enero de 1602",
+   "value": "6 de enero de 1602",
+   "date": "1602-01-06",
+   "speaker": "administration"
+  },
+  {
+   "subject": "v20",
+   "predicate": "other",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "vos las dichas susodichas justicias les prendíais y multábais y hacíais otros agravios y vejaciones de que resultaba no se poder sustentar por ser pobres",
+   "value": "Los jueces los prendían y multaban, a pesar de la cédula de 1602, y no podían vivir",
+   "speaker": "administration"
+  },
+  {
+   "subject": "v20",
+   "predicate": "threatens",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "so pena de cincuenta mil maravedís para la nuestra cámara",
+   "value": "50.000 maravedís al juez que no la cumpliera",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "amount": "50000 maravedi",
+     "words": "cincuenta mil maravedís"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "v23",
+   "predicate": "at_stake",
+   "source": "p23",
+   "page": "pp. 14-15",
+   "quote": "porque la dicha cédula y sobrecarta se les podría perder",
+   "value": "Que no se perdiera el papel que los protegía",
+   "speaker": "complainant"
+  },
+  {
+   "subject": "roc",
+   "predicate": "appearance",
+   "source": "p23",
+   "page": "pp. 16-17",
+   "quote": "Baltasar de Rocamora, que ambos son de buen cuerpo y rostro, con una señal de herida en la ceja del ojo izquierdo",
+   "value": "De buen cuerpo y rostro. Uno de los dos, o ambos, con una herida en la ceja izquierda",
+   "date": "1623-04-07",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-6ac8888a1d02",
+   "predicate": "appearance",
+   "source": "p23",
+   "page": "pp. 16-17",
+   "quote": "Baltasar de Rocamora, que ambos son de buen cuerpo y rostro, con una señal de herida en la ceja del ojo izquierdo",
+   "value": "De buen cuerpo y rostro. Uno de los dos, o ambos, con una herida en la ceja izquierda",
+   "date": "1623-04-07",
+   "speaker": "administration"
+  },
+  {
+   "subject": "roc",
+   "predicate": "takes_part_in",
+   "source": "a27",
+   "page": "p. 17",
+   "quote": "de pedimento de Baltasar de Rocamora y Marcos de Flores, que así se dijeron llamar, por sí y en nombre de los demás",
+   "object": "v27",
+   "value": "petitioner",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mfl",
+   "predicate": "takes_part_in",
+   "source": "a27",
+   "page": "p. 17",
+   "quote": "de pedimento de Baltasar de Rocamora y Marcos de Flores, que así se dijeron llamar, por sí y en nombre de los demás",
+   "object": "v27",
+   "value": "petitioner",
+   "speaker": "administration"
+  },
+  {
+   "subject": "roc",
+   "predicate": "vecino_of",
+   "source": "a27",
+   "page": "p. 17",
+   "quote": "ponga, en el libro de vecindad, que esta ciudad tiene de los vecinos, a los dichos Baltasar de Rocamora y los demás consortes",
+   "value": "Alcalá la Real (Jaén)",
+   "date": "1627-03-24..",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mfl",
+   "predicate": "vecino_of",
+   "source": "a27",
+   "page": "p. 17",
+   "quote": "ponga, en el libro de vecindad, que esta ciudad tiene de los vecinos, a los dichos Baltasar de Rocamora y los demás consortes",
+   "value": "Alcalá la Real (Jaén)",
+   "date": "1627-03-24..",
+   "speaker": "administration"
+  },
+  {
+   "subject": "jmo",
+   "predicate": "takes_part_in",
+   "source": "a27",
+   "page": "p. 17",
+   "quote": "ponga, en el libro de vecindad, que esta ciudad tiene de los vecinos, a los dichos Baltasar de Rocamora y los demás consortes",
+   "object": "v27",
+   "value": "beneficiary",
+   "interpretation_confidence": 75,
+   "speaker": "administration"
+  },
+  {
+   "subject": "fmo",
+   "predicate": "takes_part_in",
+   "source": "a27",
+   "page": "p. 17",
+   "quote": "ponga, en el libro de vecindad, que esta ciudad tiene de los vecinos, a los dichos Baltasar de Rocamora y los demás consortes",
+   "object": "v27",
+   "value": "beneficiary",
+   "interpretation_confidence": 75,
+   "speaker": "administration"
+  },
+  {
+   "subject": "afl",
+   "predicate": "takes_part_in",
+   "source": "a27",
+   "page": "p. 17",
+   "quote": "ponga, en el libro de vecindad, que esta ciudad tiene de los vecinos, a los dichos Baltasar de Rocamora y los demás consortes",
+   "object": "v27",
+   "value": "beneficiary",
+   "interpretation_confidence": 75,
+   "speaker": "administration"
+  },
+  {
+   "subject": "moy",
+   "predicate": "takes_part_in",
+   "source": "a27",
+   "page": "p. 17",
+   "quote": "ponga, en el libro de vecindad, que esta ciudad tiene de los vecinos, a los dichos Baltasar de Rocamora y los demás consortes",
+   "object": "v27",
+   "value": "beneficiary",
+   "interpretation_confidence": 75,
+   "speaker": "administration"
+  },
+  {
+   "subject": "cer",
+   "predicate": "takes_part_in",
+   "source": "a27",
+   "page": "p. 17",
+   "quote": "al señor don Juan Cerón y de la Cerda, corregidor de la ciudad",
+   "object": "v27",
+   "value": "enforcer",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cer",
+   "predicate": "occupation",
+   "source": "a27",
+   "page": "p. 17",
+   "quote": "al señor don Juan Cerón y de la Cerda, corregidor de la ciudad",
+   "value": "Corregidor de Alcalá la Real",
+   "term": "corregidor",
+   "date": "1627-03-24",
+   "speaker": "administration"
+  },
+  {
+   "subject": "men",
+   "predicate": "takes_part_in",
+   "source": "a27",
+   "page": "p. 17",
+   "quote": "Don Luis Méndez, escribano mayor del Cabildo",
+   "object": "v27",
+   "value": "clerk",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tau",
+   "predicate": "tied_to",
+   "source": "c20",
+   "page": "pp. 15-16",
+   "quote": "en la compañía del capitán Alonso de Tauste",
+   "object": "P-6ac8888a1d02",
+   "value": "su capitán en Flandes",
+   "tie_kind": "work",
+   "date": "..1602",
+   "date_kind": "unknown",
+   "speaker": "administration"
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "p23",
+   "reference": "Archivo Municipal de Alcalá la Real, Libro de Vecindad iniciado en 1587, provisión real de 7 de abril de 1623",
+   "stated_by": "scholar"
+  },
+  {
+   "source": "c20",
+   "reference": "Archivo Municipal de Alcalá la Real, Libro de Vecindad iniciado en 1587, sobrecarta de 1 de abril de 1620, copiada en la provisión",
+   "stated_by": "scholar"
+  },
+  {
+   "source": "a27",
+   "reference": "Archivo Municipal de Alcalá la Real, Libro de Vecindad iniciado en 1587, acta de 24 de marzo de 1627",
+   "stated_by": "scholar"
+  }
+ ],
+ "readings": [
+  {
+   "source": "p23",
+   "images_read": "El texto entero, en la copia publicada, pp. 14-17",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "c20",
+   "images_read": "El texto entero, en la copia publicada, pp. 15-16",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "a27",
+   "images_read": "El texto entero, en la copia publicada, p. 17",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ],
+ "leads": [
+  {
+   "what": "El Libro de Vecindad de Alcalá la Real, desde 1587, con la vecindad de 1627",
+   "seen_in": "Juan Lovera, pp. 14 y 17",
+   "note": "Puede decir en qué calle vivieron y si siguieron allí. La estudiosa dice que los apellidos quedan en la ciudad.",
+   "date": "1587..1627",
+   "place": "Alcalá la Real (Jaén)",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "La cédula de 6 de enero de 1602 y los papeles de servicios en Flandes de Baltasar de Bustamante",
+   "seen_in": "La sobrecarta de 1620",
+   "note": "Pueden estar en Simancas, Guerra Antigua, o en el Consejo de Cámara.",
+   "date": "1602",
+   "groups": [
+    "COM.GITANO"
+   ]
+  }
+ ]
+}
