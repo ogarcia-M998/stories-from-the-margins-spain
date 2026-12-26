@@ -50,6 +50,7 @@ Names of database fields are given in `code`, and are explained in its data dict
 5. **We keep rival explanations side by side, including the dull ones.** A group may seem to appear in a certain year only because a new kind of register begins.
 6. **We count protection, admission and ordinary life as evidence**, as much as persecution. Work, wages, debt, food and illness are worth recording for their own sake, with or without a label.
 7. **We say what would prove us wrong.** If an idea fits every document, it is not helping.
+8. **We study people as historical actors, and not only as objects of repression.** Most of what a person did was neither exclusion nor integration, and we do not read it as one or the other because the person carries a name (§9.8, and objection 11 in §10).
 
 ---
 
@@ -873,6 +874,25 @@ The database was audited on 23 December 2026, when its first load closed. The fi
 
 Show who applied a label and whether it was denied. Let the reader switch between the source's words and our categories. Show areas and years *not searched* differently from those *searched without result*. Offer rival hypotheses together. Give protection, admission and ordinary life the same visual weight as punishment.
 
+### 9.8 Six things to keep apart
+
+Whoever starts from marginality risks finding it everywhere. So six things are asked separately. They are **six questions and not six boxes**: one event can answer several, and most answer only one or two. None of them is a type of person.
+
+| Question | What counts as an answer | Where it is today | What is missing |
+|---|---|---|---|
+| **1. Did an institution set them apart?** | An order, sentence, register or refusal by an office | `event_impacts` (`mechanism`, `direction`), `modality`, `decided_by` | Who did it: `agent` is free text, and is filled in 287 of 2,956 effects |
+| **2. Did a community do it?** | Neighbours, a guild, a parish or kin who insult, refuse, gossip or keep apart | The same effects; group claims whose speaker is `neighbour`, `rumour` or `witness` | The same. A guild or a confraternity can be both: write which body it was, and do not force the choice |
+| **3. What did they call themselves?** | Their own words, with the coercion and the question they were answering | Group claims with `speaker: self`; `called` | Little evidence. In 90 cases the person or collective accepts the name of a community, and these come from only 12 sources |
+| **4. Did they take up, refuse or change a name, and to what end?** | *That* they did it: `stance` (`denies`, `disputes_grounds`), `contrast`. *To what end*: only if a source says so | Claims for the first part. For the second, `argument_readings`: a signed reading with what speaks against it | "Strategic" is our word for a motive. It is never a value of a field |
+| **5. Where did they take part, or were let in?** | Work, credit, property, office, marriage, membership, a licence granted | `admit`, `recognise`, `exempt`; `money`, `member_of`, `business_partner_of`, `employer_of` | Nothing says whether the other party carried a name too. That none is recorded does not mean that they had none |
+| **6. What was neither?** | Friendship, courtship, illness, play, a loan, a journey, a quarrel about something else | Events, `tied_to` (friendship, neighbourhood, credit, care, love), `lives_with`, `godparent_of` | A way to see them, because the name hides them (below) |
+
+**The name swallows ordinary life.** The column `concerns` has two values, `marginalisation` and `life`, and a group name is enough for the first. In release 6.0.43, 4,235 of 5,860 events are under `marginalisation`. For 912 of them we record no effect, charge, outcome, penalty or harm: only the name. In 244 of those the name is there by our own reading alone. Of the 331 events of type `EVERYDAY`, 275 fall under `marginalisation`. *Two examples.* Úrsula Forteza tells a neighbour that she scorned a carnation sent by Onofre Cortés (AHN, Inquisición, 1713, exp. 13, images 102-103). Isabel Pomar, a widow, looks for a loan of five hundred libras on the houses where she lives (AHN, Inquisición, 1708, exp. 3, images 65-66).
+
+That does not make the 912 ordinary. Some are lawsuits for freedom, where the name is the whole matter. And we know of the carnation because the Inquisition wrote it down. The paper belongs to the machinery even when the act does not, and both things have to be said. So **until the column tells its reasons apart, do not use `concerns` to count marginalisation**: say what was done, by whom, and who gave the name.
+
+**An example with several answers.** In December 1572 seven people were seized in Vélez Málaga in a round-up of gitanos. Asked one by one, all denied being gitanos and said that they were "grecianos" (Greeks) (M. Martínez Martínez, *Chronica Nova* 30, p. 417, n. 49). The seizure answers question 1. Their answer, given as prisoners, belongs to 3 and to the first part of 4: they refused one name and gave another. Whether it was true, prudent or both the paper does not say, and we do not choose.
+
 ---
 
 ## 10. The case against this framework
@@ -901,6 +921,10 @@ These are the strongest objections we know.
 
 10. **To search for the truth about people may be to repeat the inquisitor.** Ibáñez ends his book of 1979 by saying that every pursuit of the good and the true is inquisitorial, and that the inquiry, the examination and the confession all belong to that strategy (pp. 360-361). We look for people whom offices looked for, with those offices' own papers, and we ask how sure each thing is. *We do not follow him to the end.* Without asking what is certain, a charge and a fact would look alike, and that would favour the accuser. But the objection sets limits: a person's record is not a verdict, a doubt stays written, and nobody is given a group to complete a table.
 
+11. **If we look for marginality, we will find it everywhere.** This is a different danger from the third. The lens may be right about an order of expulsion and still deform a courtship, a debt or a meal, which become episodes of exclusion only because one of those present carries a name. Our own data show it: a name alone was enough to file 912 events under marginalisation (§9.8). *What we do.* We ask the six questions of §9.8 apart, and let "neither" be an answer.
+
+    *The remedy has its own danger.* The historian Walter Johnson, writing on slavery in the United States, warns against setting out to give people back their "agency". The word brings with it a liberal idea of the free individual who chooses, and it tends to run together being human, acting and resisting ("On Agency", 2003, pp. 114-116; known to us through a machine summary of the text). He asks instead about the conditions in which people lived. So an ordinary act is not recorded here as proof of freedom, nor a denial as resistance. *A test.* Take twenty events that carry only a name, and let two readers answer the six questions without seeing each other's work. If they disagree on more than a quarter (our convention), the questions are badly put and must be rewritten. It has not been run.
+
 ### How to change this document
 
 Propose a change with a reason and, where possible, a document. Keep the old version. Record in the table `hypotheses` of the working database, and not here, any claim about when or why a particular group was made. Revise the whole when a reader has worked through the texts in section 11.
@@ -928,6 +952,7 @@ In order of usefulness. Full references are in section 12 where we have them.
 15. The pragmatics of 1499, 1633 and 1783 and the decrees of 1782-1788, from originals.
 16. Every quotation marked † and every claim marked ‡.
 17. Ibáñez, *Del algoritmo al sujeto* and *El regreso del sujeto*, not read; *Por una sociología de la vida cotidiana* (1994), read in part. Malaina's criticism of him, known only from a summary.
+18. Johnson, "On Agency" (2003), known only from a machine summary (objection 11 in §10).
 
 ---
 
@@ -957,7 +982,7 @@ Unless a note says otherwise, these works were **not opened** for this version. 
 
 **Theory, sources and archives** (works mentioned only in Appendix A are listed there)
 - G. Agamben, *Homo sacer* (1995); *Stato di eccezione* (2003). F. Barth (ed.), *Ethnic Groups and Boundaries* (1969). P. Bourdieu, "Les rites comme actes d'institution" (1982); *Language and Symbolic Power* (1991). R. Brubaker, "Ethnicity without Groups" (2002). J. Butler, *Excitable Speech* (1997). S. Castro-Gómez, *La hybris del punto cero* (2005). G. Deleuze and F. Guattari, *Mille plateaux* (1980).
-- N. Elias, *Über den Prozess der Zivilisation* (1939). N. Elias and J. Scotson, *The Established and the Outsiders* (1965; with Elias's later introduction, 1994 ed.). N. Fraser, "Foucault on Modern Power", *Praxis International* 1:3 (1981); "Rethinking Recognition" (2000). C. Ginzburg, *Il formaggio e i vermi* (1976); "The Inquisitor as Anthropologist" (1989). E. Goffman, *Stigma* (1963). J. Ibáñez, *Más allá de la sociología. El grupo de discusión: teoría y crítica* (1979), read in a scan as said above; *Por una sociología de la vida cotidiana* (1994).
+- N. Elias, *Über den Prozess der Zivilisation* (1939). N. Elias and J. Scotson, *The Established and the Outsiders* (1965; with Elias's later introduction, 1994 ed.). N. Fraser, "Foucault on Modern Power", *Praxis International* 1:3 (1981); "Rethinking Recognition" (2000). C. Ginzburg, *Il formaggio e i vermi* (1976); "The Inquisitor as Anthropologist" (1989). E. Goffman, *Stigma* (1963). J. Ibáñez, *Más allá de la sociología. El grupo de discusión: teoría y crítica* (1979), read in a scan as said above; *Por una sociología de la vida cotidiana* (1994). W. Johnson, "On Agency", *Journal of Social History* 37:1 (2003), pp. 113-124.
 - E. Said, *Orientalism* (1978; prologue to the Spanish edition, 2002). J. C. Scott, *The Art of Not Being Governed* (2009). G. Spivak, "Can the Subaltern Speak?" (1988).
 
 **Exclusion, blood, belonging and tribunal**
