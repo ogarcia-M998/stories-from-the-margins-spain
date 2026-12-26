@@ -14,7 +14,7 @@ def put(p,x): os.makedirs(os.path.dirname(f'{B}/{p}'),exist_ok=True); json.dump(
 def build(*a,ok=True):
     if not a and os.path.isdir(B+'/incoming') and os.listdir(B+'/incoming'): a=('--incorporate',)
     r=subprocess.run([sys.executable,B+'/tools/build.py',*a],capture_output=True,text=True)
-    if ok and r.returncode: raise AssertionError('the build stopped: '+(r.stdout[-300:]+r.stderr)[-900:])
+    if ok and r.returncode: raise AssertionError("the build stopped: "+(r.stdout[:900]+r.stderr)[:900])
     return r
 def q(s,*a): c=sqlite3.connect(f'{B}/generated/marginalia.sqlite'); L=c.execute(s,a).fetchall(); c.close(); return L
 def dump(skip=('meta','decisions','sqlite_stat1')):
@@ -307,6 +307,16 @@ def an_implausible_age_can_be_entered():
 def people_of_the_twentieth_century_enter_like_everybody_else():
     reset(); build(); again(lambda d:(d['sources'].update(s9=S('Archivo Prova, exp. 9','case_file','1950')),d['persons'].update(recent=P('Vera Reciente')),d['claims'].append(c('recent','birth','Lugo',src='s9',date='1935')))); r=build()
     assert q('select name,birth_from from persons where id=?',I('one','recent'))==[('Vera Reciente','1935-01-01')]; assert 'living' not in r.stdout
+@test
+def what_puts_an_event_under_marginalisation_is_said():
+    reset(); build()
+    def f(d):
+        ev=lambda t,**k:dict(dict(title_es=t,date='1604',description_es='d',type='PROSECUTION',reality='established',level='main',source='s1',place='Toledo',place_role='decided'),**k)
+        d['events'].update(theft=ev('Hurto'),bigamy=ev('Bigamia',offences=['bigamy']),order=ev('Orden',type='RULE',impacts=[dict(group_code='COM.GITANO',domain='residence',direction='worsens',mechanism='relocate',basis='text',agent='el rey',agent_kind='crown')]),named=ev('Pleito'),ours=ev('Riña',groups=['COM.GITANO']))
+        d['claims'].extend([c('judge','takes_part_in','judge',k,speaker='judge') for k in('theft','bigamy','order','ours')]+[c('ines','takes_part_in','accused','named',modality='charged',speaker='judge',offences=[dict(code='theft')]),c('ines','group','COM.GITANO',speaker='self',stance='denies'),c('mother','takes_part_in','defendant','named',speaker='judge'),c('mother','group','COM.GITANO',speaker='judge',stance='affirms')])
+    again(f); build(); W=dict(q('select title_es,concerns_because from events')); assert {k:json.loads(W[k] or '[]') for k in('Hurto','Bigamia','Orden','Pleito','Riña')}=={'Hurto':[],'Bigamia':['charge'],'Orden':['measure'],'Pleito':['name_in_source'],'Riña':['name_our_reading']},W
+    S=q("select e.title_es,s.question,s.answer from v_six_questions s join events e on e.id=s.event_id"); A={(a,b):x for a,b,x in S}; assert A['Orden',1]=='yes' and A['Orden',2]=='not_stated' and A['Hurto',6]=='nothing_recorded' and A['Riña',6]=='only_a_name' and A['Pleito',4]=='yes' and A['Pleito',3]=='not_stated',S
+    assert q("select named_by,sources,people from v_group_reading where group_code='COM.GITANO'")==[('period',1,1)],q('select * from v_group_reading')
 
 if __name__=='__main__':
     bad=0; a=sys.argv[1] if len(sys.argv)>1 else ''; k,n=map(int,a.split('/')) if '/' in a else (0,0)

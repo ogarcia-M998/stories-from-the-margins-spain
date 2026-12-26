@@ -151,3 +151,4 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [casas-correccion-26](casas-correccion-26/report.md) | 6.0.44 | Houses of correction for women in Valladolid, Valencia and Logroño, 1778-1830 |
 | [argumentos-vaqueiros-01](argumentos-vaqueiros-01/report.md) | 6.0.44 | Fifty-two arguments and forty replies in five lawsuits of the vaqueiros, 1577-1751 |
 | [gaceta-comparacion-01](gaceta-comparacion-01/report.md) | 6.0.44 | Not loaded, on purpose: 60 court notices of the Gaceta drawn at random, to compare with those on quincalleros. A file of its own, outside all counts |
+| [transcription-links-01](transcription-links-01/report.md) | 6.0.45 | Links between 2,819 statements and words already copied, with 179 passages from reports on file. No document was opened |

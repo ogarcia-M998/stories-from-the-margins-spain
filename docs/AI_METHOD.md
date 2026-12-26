@@ -1,6 +1,6 @@
 # How AI models read, enter and correct, and how to repeat it
 
-This page is for whoever wants to repeat the work, measure it or doubt it.
+This page is for whoever wants to repeat the work, measure it or doubt it. [En español](AI_METHOD.es.md).
 
 **What can be repeated, and what cannot.** The same model with the same instructions and the same document will not give the same words twice. So this project does not ask you to trust the run. It keeps what the run left behind: the image that was read, the words copied, the statement made, who says it, and every later correction. Anybody can go back to the page and compare. The part done by programs (checks, identifiers, joining, counting, export) does give the same result each time: see [BUILDING_A_RELEASE.md](BUILDING_A_RELEASE.md).
 

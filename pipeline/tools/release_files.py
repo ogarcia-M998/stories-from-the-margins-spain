@@ -46,7 +46,7 @@ def manifest(R,twice):
     dump(f'{R}releases/{V}/manifest.json',x); shutil.copy(f'{R}releases/{V}/manifest.json',R+'data/manifest.json'); dump(old,sh)
     L.append(dict(release=V,date=now,commit=None,sha256=F['data/marginalia-public.sqlite.gz']['sha256'],tables=len(sh['tables']),columns=sum(map(len,sh['tables'].values())),rows=n,schema_changes=ch,manifest=f'releases/{V}/manifest.json',tests=f'releases/{V}/tests.json'))
     dump(R+'releases/releases.json',L); history(R,L); c.close(); os.unlink(s)
-    sys.dont_write_bytecode=True; sys.path.insert(0,R+'tools'); import provenance; provenance.R=R; D=provenance.load(); dump(f'{R}releases/{V}/provenance.json',D); open(R+'docs/PROVENANCE.md','w',encoding='utf-8').write(provenance.text(D)); print('manifest of',V,'|',len(F),'files |',len(new),'contributions | schema changes:',ch or 'none')
+    sys.dont_write_bytecode=True; sys.path.insert(0,R+'tools'); import provenance; provenance.R=R; D=provenance.load(); dump(f'{R}releases/{V}/provenance.json',D); open(R+'docs/PROVENANCE.md','w',encoding='utf-8').write(provenance.text(D)); open(R+'docs/PROVENANCE.es.md','w',encoding='utf-8').write(provenance.text_es(D)); print('manifest of',V,'|',len(F),'files |',len(new),'contributions | schema changes:',ch or 'none')
 def tests(R,A):
     V=read(R+'data/manifest.json')['release']; G=lambda n:open(f'{A}/{n}',encoding='utf-8').read() if os.path.exists(f'{A}/{n}') else None; T=[l for p in sorted(glob.glob(A+'/t?.txt')) for l in open(p,encoding='utf-8').read().splitlines()]
     P=[l[6:].strip() for l in T if l.startswith('ok ')]; B=[l[6:] for l in T if l.startswith('FAILS')]; ver=(G('verify.txt') or '').splitlines(); con=(G('contributions.txt') or '').splitlines(); nw=(G('no_worse.txt') or '').strip().splitlines()

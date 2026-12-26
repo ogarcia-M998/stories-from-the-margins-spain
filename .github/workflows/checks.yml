@@ -17,7 +17,9 @@ jobs:
       - name: The copy is whole, and the database can be made again from its tables
         run: python3 tools/verify_release.py --full
       - name: The provenance report is the one the data gives
-        run: python3 tools/provenance.py | diff - docs/PROVENANCE.md
+        run: |
+          python3 tools/provenance.py | diff - docs/PROVENANCE.md
+          python3 tools/provenance.py --es | diff - docs/PROVENANCE.es.md
       - name: The program that builds the database
         run: python3 pipeline/tests/run.py
       - name: From a contribution to a public copy, twice

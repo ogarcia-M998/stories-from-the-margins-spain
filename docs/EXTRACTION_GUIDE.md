@@ -122,7 +122,7 @@ Record it for anyone. No conflict and no label is needed.
 
 ## What an event did (`impacts`)
 
-`[{"group_code","domain","direction","mechanism","basis","grounds","speaker","compared_with","target","agent"}]`. One row per side of life. `group_code` only if it was aimed at a group. `mechanism`: see the rules. `basis`: `text`, `documented_consequence` or `inference`. `compared_with`: who, in the same paper, was treated otherwise.
+`[{"group_code","domain","direction","mechanism","basis","grounds","speaker","compared_with","target","agent","agent_kind"}]`. `agent` is who did it, in your words. `agent_kind` is what kind of body or person that is: `crown`, `court`, `inquisition`, `church`, `town_council`, `army_or_police`, `guild_or_confraternity`, `neighbours`, `kin`, `owner_or_employer`, `other`, or `not_stated` if you looked and the source does not say. Never guess it from the type of event. One row per side of life. `group_code` only if it was aimed at a group. `mechanism`: see the rules. `basis`: `text`, `documented_consequence` or `inference`. `compared_with`: who, in the same paper, was treated otherwise.
 
 ## Stays (`stays_in`, in a collective)
 

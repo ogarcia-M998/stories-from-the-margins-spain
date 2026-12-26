@@ -117,6 +117,8 @@ def main(args):
             print(f'{p}: {len(E)} errors, {len(A)} warnings | '+', '.join(f'{len(d.get(k) or [])} {k}' for k in('sources','persons','collectives','events','claims')))
             for n,L in(('ERROR',E),('warning',A)):
                 for x in L: print('  '+n,x)
+            bare=[k for k,x in (d.get('events') or {}).items() if any(not z.get('agent_kind') for z in x.get('impacts') or [])]
+            if bare and not when and str(d.get('created_on') or '')>=WORDS_FROM: print(f'  note   effects without agent_kind (what kind of body did it; not_stated is an answer): {", ".join(bare[:6])}'+(' and others' if len(bare)>6 else ''))
             shelves={k:s.get('shelfmark') for k,s in (d.get('sources') or {}).items() if s.get('shelfmark')}
             for k,s in shelves.items():
                 for r in find.source_rows(s,exact=True): print(f'  note   sources.{k} is already here as {r["id"]}: see what we have with find.py show {r["id"]}')

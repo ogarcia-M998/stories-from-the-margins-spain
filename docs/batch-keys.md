@@ -184,6 +184,7 @@ Goes in: the claim or event that holds it.
 | `compared_with` | text |  |
 | `target` | text |  |
 | `agent` | text |  |
+| `agent_kind` | code [agent_kind](data-dictionary.md#codes-agent_kind) |  |
 | `quote` | text |  |
 | `note` | text |  |
 
