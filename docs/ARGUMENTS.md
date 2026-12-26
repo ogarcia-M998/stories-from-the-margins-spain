@@ -32,6 +32,8 @@ A lawsuit usually holds several texts: a claim, an answer, a ruling. A petition 
 | `date`, `place` | When and where |
 | `answers` | The texts that it replies to or decides on |
 | `reasons` | For decisions read whole: `given` or `none_given`. If what we read is an edition or summary that leaves the reasons out: `left_out_by_edition`, and which edition in the note. A decision without reasons is recorded as that, and nobody guesses the reason |
+| `discourse` | In what setting the words were used: `legal` `administrative` `religious` `scholarly` `press` `literary` `oral` `private`. [The same list](WORKS.md#the-level-of-the-discourse) as for literary works. It is never worked out from the kind of source: leave it empty until somebody has read the text for it |
+| `discourse_sure`, `discourse_why_es`, `discourse_why_en` | How clear that setting is, 1 to 3, and why. Both go with `discourse` |
 | `asks_es`, `asks_en` | What the speaker wants |
 
 ### `arguments`: one reason, claim, denial, request or order
