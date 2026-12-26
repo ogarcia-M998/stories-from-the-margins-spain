@@ -1,0 +1,2355 @@
+{
+ "schema": 3,
+ "batch": "gitanos-ortega-flamenco-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-ortega-flamenco-01/report.md"
+ ],
+ "notes": "Árbol de la familia Ortega, desde los herreros de Puerto Real hasta Manolo Caracol y los Gallos. Viene de un solo artículo que resume dos libros.",
+ "sources": {
+  "le": {
+   "type": "article",
+   "title": "C. León Benítez, Una mirada al flamenco atlántico de Puerto Real, Matagorda 5 (2023)",
+   "date": "2023-06",
+   "url": "https://puertoreal.es/wp-content/uploads/2025/01/MatagordaN05.pdf",
+   "method": "study",
+   "note": "Leídas las pp. 367-378. Para los Fillos se apoya en L. J. Vázquez Morilla, Silverio Franconetti y los Fillos (2018), y para Juan Pavón en M. Pavón Almagro, Juan Pavón Suárez. Recuerdos de un cantaor (2019). No hemos visto ninguno de los dos, ni las partidas."
+  }
+ },
+ "persons": {
+  "fp": {
+   "name": "Francisco de Paula Ortega Jiménez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Herrero. Nació en Puerto Real en 1773 y se fue a vivir a la Isla de León, hoy San Fernando, donde se casó con Josefa Heredia Fernández. Tuvieron ocho hijos. Tres fueron cantaores, y uno de ellos fue El Fillo."
+  },
+  "jh": {
+   "name": "Josefa Heredia Fernández",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Nació en la Isla de León, hoy San Fernando, en 1782. Se casó con el herrero Francisco de Paula Ortega Jiménez y tuvieron ocho hijos, entre ellos El Fillo."
+  },
+  "je": {
+   "name": "Juan de Dios Ortega Heredia",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor, a quien llamaban Juan Encueros. Nació en 1803. Era hermano de El Fillo.",
+   "spellings": [
+    "Juan Encueros"
+   ]
+  },
+  "an": {
+   "name": "Andrés Ortega Heredia",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Nació en 1810. Era hermano de El Fillo y padre de Tomás el Nitri."
+  },
+  "cp": {
+   "name": "Francisco de Paula Ortega Heredia",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor, a quien llamaban Curro Pabla. Nació en 1818. Era hermano de El Fillo.",
+   "spellings": [
+    "Curro Pabla"
+   ]
+  },
+  "ni": {
+   "name": "Tomás el Nitri",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hijo de Andrés Ortega Heredia y sobrino de El Fillo. Cantaba una seguiriya sobre la muerte en Lima del torero Ponce."
+  },
+  "lv": {
+   "name": "Leandra Vargas Filigrana",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Sevillana de San Roque. En familia la llamaban Alejandra. Se casó con El Fillo el 19 de julio de 1829, cuatro meses después de bautizar a su hijo Francisco de Paula.",
+   "spellings": [
+    "Alejandra Vargas Filigrana"
+   ]
+  },
+  "fh": {
+   "name": "Francisco de Paula Ortega Vargas",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "A él también lo llamaban El Fillo, como a su padre. Lo bautizaron el 10 de marzo de 1829, antes de la boda de sus padres. Alguna vez dijo que era natural de El Puerto de Santa María.",
+   "spellings": [
+    "El Fillo hijo"
+   ]
+  },
+  "eo": {
+   "name": "Enrique Ortega Díaz",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor y banderillero, a quien llamaban el Gordo Viejo. Se casó con Carlota Feria. Era bisabuelo de Manolo Caracol. Silverio Franconetti cantó su muerte en una seguiriya.",
+   "spellings": [
+    "el Gordo Viejo"
+   ]
+  },
+  "cf": {
+   "name": "Carlota Feria",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Mujer de Enrique Ortega Díaz, el Gordo Viejo. Venía de una familia de cantaores con raíces en la sierra de Cádiz."
+  },
+  "fa": {
+   "name": "Francisco de Asís Ortega Díaz",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Banderillero, a quien llamaban El Cuco. Era hermano de Enrique Ortega Díaz, el Gordo Viejo.",
+   "spellings": [
+    "El Cuco"
+   ]
+  },
+  "ml": {
+   "name": "Manuel Ortega Díaz",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Banderillero, a quien llamaban El Lillo. Era hermano de Enrique Ortega Díaz, el Gordo Viejo.",
+   "spellings": [
+    "El Lillo"
+   ]
+  },
+  "gb": {
+   "name": "Gabriel Ortega Díaz",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Banderillero, a quien llamaban Barrambín. Era hermano de Enrique Ortega Díaz, el Gordo Viejo.",
+   "spellings": [
+    "Barrambín"
+   ]
+  },
+  "cr": {
+   "name": "Cristina Ortega Díaz",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hermana de los banderilleros Ortega Díaz. Se casó con el torero José María Ponce y Albiñana. Una seguiriya cuenta que él murió en Lima llamándola."
+  },
+  "po": {
+   "name": "José María Ponce y Albiñana",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Ebanista y después torero. Se casó con Cristina Ortega Díaz. Según una seguiriya murió en Lima llamándola."
+  },
+  "jf": {
+   "name": "Juan Feria",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor de la familia Feria, de la sierra de Cádiz. Lo cita Demófilo."
+  },
+  "rb": {
+   "name": "Rosario Feria",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Bailaora de la familia Feria, a quien llamaban la Bonita.",
+   "spellings": [
+    "Rosario Feria la Bonita"
+   ]
+  },
+  "ja": {
+   "name": "José Ortega Feria",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "A él lo llamaban el Águila. Era hijo de Enrique Ortega Díaz, el Gordo Viejo, y de Carlota Feria. Se casó con Rufina Fernández Espeleta, hija de Curro Dulce, y tuvieron seis hijos.",
+   "spellings": [
+    "el Águila"
+   ]
+  },
+  "rf": {
+   "name": "Rufina Fernández Espeleta",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hija del cantaor gaditano Curro Dulce. Se casó con José Ortega Feria, el Águila. De sus seis hijos, tres hijas fueron bailaoras, dos hijos cantaores y uno torero."
+  },
+  "k1": {
+   "name": "Carlota Ortega Fernández",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Bailaora. Hija de José Ortega Feria, el Águila, y de Rufina Fernández Espeleta, y nieta de Curro Dulce."
+  },
+  "k2": {
+   "name": "Enrique Ortega Fernández",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Torero y banderillero, a quien llamaban Enrique el Cuco. Hijo de José Ortega Feria, el Águila, y de Rufina Fernández Espeleta, y nieto de Curro Dulce.",
+   "spellings": [
+    "Enrique el Cuco",
+    "Cuco"
+   ]
+  },
+  "k3": {
+   "name": "Rita Ortega Fernández",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Bailaora. Hija de José Ortega Feria, el Águila, y de Rufina Fernández Espeleta, y nieta de Curro Dulce."
+  },
+  "k4": {
+   "name": "Manuel Ortega Fernández",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor y mozo de espadas, a quien llamaban Caracol el del Bulto. Hijo de José Ortega Feria, el Águila, y de Rufina Fernández Espeleta, y nieto de Curro Dulce.",
+   "spellings": [
+    "Caracol el del Bulto"
+   ]
+  },
+  "k5": {
+   "name": "José Ortega Fernández",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor, a quien llamaban Joselón. Hijo de José Ortega Feria, el Águila, y de Rufina Fernández Espeleta, y nieto de Curro Dulce.",
+   "spellings": [
+    "Joselón"
+   ]
+  },
+  "k6": {
+   "name": "Rosario Ortega Fernández",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Bailaora. Hija de José Ortega Feria, el Águila, y de Rufina Fernández Espeleta, y nieta de Curro Dulce."
+  },
+  "dj": {
+   "name": "Dolores Juárez Soto",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Madre de Manolo Caracol y bisnieta de El Planeta."
+  },
+  "go": {
+   "name": "Gabriela Ortega Feria",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Bailaora. Actuó en el café cantante de Silverio, en Sevilla. Era hija de Enrique Ortega Díaz, el Gordo Viejo. Se casó con Fernando Gómez García y fue madre de Fernando, Rafael y Joselito, los Gallos. Sus cuatro hijas se casaron con toreros."
+  },
+  "fg": {
+   "name": "Fernando Gómez García",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "El artículo lo llama el Galo, y a sus hijos los Gallos. Se casó con la bailaora Gabriela Ortega Feria y fue padre de Fernando, Rafael y Joselito.",
+   "spellings": [
+    "El Galo"
+   ]
+  },
+  "g1": {
+   "name": "Fernando Gómez Ortega",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Uno de los tres hermanos a quienes llamaban los Gallos. Hijo de Fernando Gómez García y de la bailaora Gabriela Ortega Feria."
+  },
+  "g2": {
+   "name": "Rafael Gómez Ortega",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Uno de los tres hermanos a quienes llamaban los Gallos. Hijo de Fernando Gómez García y de la bailaora Gabriela Ortega Feria. Se casó con Pastora Imperio."
+  },
+  "g3": {
+   "name": "Joselito el Gallo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Torero, a quien llamaban Joselito el Gallo. Hijo de Fernando Gómez García y de la bailaora Gabriela Ortega Feria. En 1909, con trece años, estaba en la cuadrilla de los niños toreros sevillanos.",
+   "spellings": [
+    "Joselito"
+   ],
+   "not_to_confuse_with": "Joselito el de Arnedo, procesado en 1833, y Joselito el quinquillero, buscado en 1879."
+  },
+  "g4": {
+   "name": "Lola Gómez Ortega",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hija de la bailaora Gabriela Ortega Feria y hermana de los Gallos. Se casó con el torero Ignacio Sánchez Mejías."
+  },
+  "im": {
+   "name": "Ignacio Sánchez Mejías",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Torero. Se casó con Lola, hija de la bailaora Gabriela Ortega Feria."
+  },
+  "jb": {
+   "name": "José Blanco",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Torero, a quien llamaban Blanquito. Se casó con una de las cuatro hijas de la bailaora Gabriela Ortega Feria.",
+   "spellings": [
+    "Blanquito"
+   ]
+  },
+  "ec": {
+   "name": "Enrique Ortega Fernández",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Torero, a quien llamaban Cuco. Se casó con una de las cuatro hijas de la bailaora Gabriela Ortega Feria. Casi seguro es el hijo de José el Águila, sobrino de Gabriela.",
+   "spellings": [
+    "Cuco"
+   ]
+  },
+  "mm": {
+   "name": "Manuel Martín Gómez",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Torero, a quien llamaban Vázquez II. Se casó con una de las cuatro hijas de la bailaora Gabriela Ortega Feria.",
+   "spellings": [
+    "Vázquez II"
+   ]
+  },
+  "pi": {
+   "name": "Pastora Imperio",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Se casó con Rafael Gómez Ortega, uno de los Gallos. Era hija de Rosario la Mejorana y de Víctor Rojas, sastre de toreros."
+  },
+  "rm": {
+   "name": "Rosario la Mejorana",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Madre de Pastora Imperio. El padre era Víctor Rojas, sastre de toreros."
+  },
+  "vr": {
+   "name": "Víctor Rojas",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Sastre de toreros. Padre de Pastora Imperio, con Rosario la Mejorana."
+  },
+  "jp": {
+   "name": "Juan José Pavón Suárez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Barbero y cantaor aficionado, a quien llamaban Cojito Pavón porque de niño perdió una pierna. Nació en Puerto Real el 6 de septiembre de 1895 y murió el 8 de febrero de 1987. Dejó escritas sus memorias. Era pariente de los Pavón de Sevilla y amigo de los Ortega.",
+   "spellings": [
+    "Cojito Pavón",
+    "El Cojo Pavón",
+    "Juan Pavón"
+   ]
+  },
+  "pf": {
+   "name": "José Pavón Fernández",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Sevillano. Dejó la fragua de Triana para trabajar en el arsenal de La Carraca. Se casó con la cantaora Francisca Suárez Cruz y tuvieron siete hijos. Era primo de los padres de los Pavón de Sevilla."
+  },
+  "fs": {
+   "name": "Francisca Suárez Cruz",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaora y bailaora de Puerto Real, con el nombre de La Curra, y cigarrera en la Fábrica de Tabacos de Cádiz. Tenía trato con los Ortega. Fue madre de Juan Pavón.",
+   "spellings": [
+    "La Curra"
+   ]
+  },
+  "pp": {
+   "name": "Pastora Pavón",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "De los Pavón de Sevilla. Sus padres eran primos de los padres de Juan Pavón, de Puerto Real."
+  },
+  "tp": {
+   "name": "Tomás Pavón",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "De los Pavón de Sevilla. Sus padres eran primos de los padres de Juan Pavón, de Puerto Real."
+  },
+  "me": {
+   "name": "Enrique el Mellizo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Maestro de los cantes de Cádiz. Murió en 1906. Tres de sus hijos siguieron su cante. Juan Pavón decía que de niño aprendió de él."
+  },
+  "m1": {
+   "name": "Enrique Hermosilla",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hijo de Enrique el Mellizo, de quien heredó el cante."
+  },
+  "m2": {
+   "name": "Carlota Jiménez",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hija de Enrique el Mellizo, de quien heredó el cante."
+  },
+  "m3": {
+   "name": "Antonio el Mellizo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hijo de Enrique el Mellizo, de quien heredó el cante."
+  },
+  "as": {
+   "name": "Aurelio Sellés",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor de Cádiz, ocho años mayor que Juan Pavón. Recibió el cante de El Mellizo a través de los hijos de este."
+  }
+ },
+ "claims": [
+  {
+   "subject": "fp",
+   "predicate": "spouse_of",
+   "object": "jh",
+   "source": "le",
+   "page": "p. 368",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisco de Paula Ortega Jiménez, nacido en 1773 en Puerto Real, contrajo matrimonio con Josefa Heredia Fernández, nacida en 1782 en La Isla de León, y tuvieron ocho hijos",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "fp",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "le",
+   "page": "p. 369",
+   "modality": "recorded",
+   "quote": "Francisco de Paula Ortega Jiménez, herrero, que formaba parte de la amplia colonia de gitanos asentados en la localidad",
+   "term": "gitanos",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "fp",
+   "predicate": "birth",
+   "date": "1773",
+   "place": "Puerto Real (Cádiz)",
+   "source": "le",
+   "page": "p. 368",
+   "quote": "Francisco de Paula Ortega Jiménez, nacido en 1773 en Puerto Real",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "jh",
+   "predicate": "birth",
+   "date": "1782",
+   "place": "San Fernando (Cádiz)",
+   "source": "le",
+   "page": "p. 368",
+   "quote": "Josefa Heredia Fernández, nacida en 1782 en La Isla de León",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "fp",
+   "predicate": "occupation",
+   "value": "herrero",
+   "source": "le",
+   "page": "p. 369",
+   "modality": "recorded",
+   "quote": "Francisco de Paula Ortega Jiménez, herrero",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "herrero"
+  },
+  {
+   "subject": "fp",
+   "predicate": "resides_in",
+   "value": "San Fernando (Cádiz)",
+   "source": "le",
+   "page": "p. 369",
+   "modality": "recorded",
+   "quote": "se casó con una muchacha de San Fernando y se trasladó allí a vivir",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "fp",
+   "predicate": "other",
+   "value": "Trabajaba en torno al Trocadero de Puerto Real",
+   "source": "le",
+   "page": "p. 370",
+   "modality": "recorded",
+   "quote": "era uno de los herreros que ejercían su función en torno al Trocadero",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "fp",
+   "predicate": "father_of",
+   "object": "je",
+   "source": "le",
+   "page": "p. 369",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Otros dos hijos del matrimonio formado por Francisco de Paula Ortega Jiménez y Josefa Heredia Fernández fueron también cantaores",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "jh",
+   "predicate": "mother_of",
+   "object": "je",
+   "source": "le",
+   "page": "p. 369",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Otros dos hijos del matrimonio formado por Francisco de Paula Ortega Jiménez y Josefa Heredia Fernández fueron también cantaores",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "fp",
+   "predicate": "father_of",
+   "object": "cp",
+   "source": "le",
+   "page": "p. 369",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Otros dos hijos del matrimonio formado por Francisco de Paula Ortega Jiménez y Josefa Heredia Fernández fueron también cantaores",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "jh",
+   "predicate": "mother_of",
+   "object": "cp",
+   "source": "le",
+   "page": "p. 369",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Otros dos hijos del matrimonio formado por Francisco de Paula Ortega Jiménez y Josefa Heredia Fernández fueron también cantaores",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "fp",
+   "predicate": "father_of",
+   "object": "P-264c85bfbf91",
+   "source": "le",
+   "page": "p. 368",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "uno de los cuales es el que nos interesa para esta explicación. Se trata de Antonio Ortega Heredia, nacido en 1806 en La Isla de León",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "jh",
+   "predicate": "mother_of",
+   "object": "P-264c85bfbf91",
+   "source": "le",
+   "page": "p. 368",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "uno de los cuales es el que nos interesa para esta explicación. Se trata de Antonio Ortega Heredia, nacido en 1806 en La Isla de León",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "fp",
+   "predicate": "father_of",
+   "object": "an",
+   "source": "le",
+   "page": "p. 369",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 95,
+   "arguments": [
+    "+ La autora lo nombra con los otros hijos, y lleva los dos apellidos del matrimonio.",
+    "+ Dice que tuvieron ocho hijos y nombra a cuatro.",
+    "- No escribe que Andrés fuera uno de los ocho."
+   ],
+   "quote": "Andrés Ortega Heredia, nacido en 1810, sería el padre de Tomás el Nitri",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "jh",
+   "predicate": "mother_of",
+   "object": "an",
+   "source": "le",
+   "page": "p. 369",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 95,
+   "arguments": [
+    "+ La autora lo nombra con los otros hijos, y lleva los dos apellidos del matrimonio.",
+    "+ Dice que tuvieron ocho hijos y nombra a cuatro.",
+    "- No escribe que Andrés fuera uno de los ocho."
+   ],
+   "quote": "Andrés Ortega Heredia, nacido en 1810, sería el padre de Tomás el Nitri",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "je",
+   "predicate": "birth",
+   "date": "1803",
+   "source": "le",
+   "page": "p. 369",
+   "quote": "Juan de Dios, apodado Juan Encueros, nacido en 1803 y Francisco de Paula, llamado Curro Pabla, en 1818",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "cp",
+   "predicate": "birth",
+   "date": "1818",
+   "source": "le",
+   "page": "p. 369",
+   "quote": "Juan de Dios, apodado Juan Encueros, nacido en 1803 y Francisco de Paula, llamado Curro Pabla, en 1818",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "an",
+   "predicate": "birth",
+   "date": "1810",
+   "source": "le",
+   "page": "p. 369",
+   "quote": "Andrés Ortega Heredia, nacido en 1810, sería el padre de Tomás el Nitri",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "P-264c85bfbf91",
+   "predicate": "birth",
+   "date": "1806",
+   "place": "San Fernando (Cádiz)",
+   "source": "le",
+   "page": "p. 369",
+   "quote": "Antonio Ortega Heredia, nacido en San Fernando (Cádiz) en 1806 y fallecido en la actual calle Pelay Correa de Triana, en 1854",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "je",
+   "predicate": "occupation",
+   "value": "cantaor",
+   "source": "le",
+   "page": "p. 369",
+   "modality": "recorded",
+   "quote": "Otros dos hijos del matrimonio formado por Francisco de Paula Ortega Jiménez y Josefa Heredia Fernández fueron también cantaores",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "cantaor"
+  },
+  {
+   "subject": "cp",
+   "predicate": "occupation",
+   "value": "cantaor",
+   "source": "le",
+   "page": "p. 369",
+   "modality": "recorded",
+   "quote": "Otros dos hijos del matrimonio formado por Francisco de Paula Ortega Jiménez y Josefa Heredia Fernández fueron también cantaores",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "cantaor"
+  },
+  {
+   "subject": "an",
+   "predicate": "father_of",
+   "object": "ni",
+   "source": "le",
+   "page": "p. 369",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Andrés Ortega Heredia, nacido en 1810, sería el padre de Tomás el Nitri",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "P-264c85bfbf91",
+   "predicate": "other",
+   "value": "Se llamaba Antonio Ortega Heredia",
+   "source": "le",
+   "page": "p. 369",
+   "modality": "recorded",
+   "quote": "Antonio Ortega Heredia, El Fillo, nació en San Fernando, entonces La Isla de León, y no en Puerto Real",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "P-264c85bfbf91",
+   "predicate": "occupation",
+   "value": "herrero",
+   "source": "le",
+   "page": "p. 369",
+   "modality": "recorded",
+   "quote": "apodado como El Fillo, de profesión herrero y, a la vez, reconocido “cantador”",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "herrero"
+  },
+  {
+   "subject": "P-264c85bfbf91",
+   "predicate": "death",
+   "date": "1854",
+   "place": "Triana, Sevilla",
+   "source": "le",
+   "page": "p. 369",
+   "quote": "fallecido en la actual calle Pelay Correa de Triana, en 1854, a los cuarenta y siete de edad, debido a una afección pulmonar",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "P-264c85bfbf91",
+   "predicate": "resides_in",
+   "value": "Triana, Sevilla",
+   "source": "le",
+   "page": "p. 369",
+   "modality": "recorded",
+   "quote": "Antonio el Fillo se marchó a Sevilla, quedándose a vivir en Triana, donde la herrería era oficio común. Tenía entonces 22 años, pues llegó en 1828",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "date": "1828",
+   "note": "La autora escribe «Se supone que»."
+  },
+  {
+   "subject": "P-264c85bfbf91",
+   "predicate": "spouse_of",
+   "object": "lv",
+   "source": "le",
+   "page": "p. 369",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "nacido de su matrimonio el 19 de julio de 1829 con Leandra Vargas Filigrana, sevillana de San Roque, llamada familiarmente Alejandra",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "date": "1829-07-19"
+  },
+  {
+   "subject": "lv",
+   "predicate": "native_of",
+   "value": "Sevilla",
+   "source": "le",
+   "page": "p. 369",
+   "modality": "recorded",
+   "quote": "nacido de su matrimonio el 19 de julio de 1829 con Leandra Vargas Filigrana, sevillana de San Roque, llamada familiarmente Alejandra",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "P-264c85bfbf91",
+   "predicate": "father_of",
+   "object": "fh",
+   "source": "le",
+   "page": "p. 369",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "sino entre este y su hijo, Francisco de Paula Ortega Vargas, nacido de su matrimonio el 19 de julio de 1829 con Leandra Vargas Filigrana",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "note": "El 19 de julio es el día de la boda. Al hijo ya lo habían bautizado en marzo."
+  },
+  {
+   "subject": "lv",
+   "predicate": "mother_of",
+   "object": "fh",
+   "source": "le",
+   "page": "p. 369",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "sino entre este y su hijo, Francisco de Paula Ortega Vargas, nacido de su matrimonio el 19 de julio de 1829 con Leandra Vargas Filigrana",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "note": "El 19 de julio es el día de la boda. Al hijo ya lo habían bautizado en marzo."
+  },
+  {
+   "subject": "fh",
+   "predicate": "baptism",
+   "date": "1829-03-10",
+   "source": "le",
+   "page": "p. 369",
+   "quote": "Consta en partida de bautismo que Francisco de Paula Ortega, el Fillo hijo, tomó las aguas bautismales el 10 de marzo de 1829, es decir, antes de la boda de sus padres",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "fh",
+   "predicate": "native_of",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "le",
+   "page": "p. 369",
+   "modality": "recorded",
+   "quote": "el Fillo hijo manifestó en ocasiones que era natural de El Puerto de Santa María con lo que la cuestión se enrevesa más",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "note": "Lo decía él. La autora lo deja pendiente."
+  },
+  {
+   "subject": "fp",
+   "predicate": "possibly_same",
+   "object": "P-69c5308e02e1",
+   "source": "le",
+   "page": "p. 368",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ El Francisco de los padrones es hijo de Diego de Ortega y Ángela Jiménez, y los apellidos casan.",
+    "+ Tenía 11 años en 1783 y 13 en 1785. Nació hacia 1772, y este en 1773.",
+    "+ Los dos nacieron en Puerto Real. Diego era herrero en el Trocadero, y allí trabajó también Francisco de Paula.",
+    "- La autora no dice quiénes eran los padres de Francisco de Paula.",
+    "- Los padrones escriben solo Francisco."
+   ],
+   "quote": "Francisco de Paula Ortega Jiménez, nacido en 1773 en Puerto Real"
+  },
+  {
+   "subject": "eo",
+   "predicate": "sibling_of",
+   "object": "fa",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "La estirpe torera de Enrique el Gordo Viejo comienza con sus tres hermanos banderilleros: Francisco de Asís, El Cuco; Manuel, El Lillo y Gabriel, Barrambín",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "fa",
+   "predicate": "occupation",
+   "value": "banderillero",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "La estirpe torera de Enrique el Gordo Viejo comienza con sus tres hermanos banderilleros: Francisco de Asís, El Cuco; Manuel, El Lillo y Gabriel, Barrambín",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "banderillero"
+  },
+  {
+   "subject": "eo",
+   "predicate": "sibling_of",
+   "object": "ml",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "La estirpe torera de Enrique el Gordo Viejo comienza con sus tres hermanos banderilleros: Francisco de Asís, El Cuco; Manuel, El Lillo y Gabriel, Barrambín",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "ml",
+   "predicate": "occupation",
+   "value": "banderillero",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "La estirpe torera de Enrique el Gordo Viejo comienza con sus tres hermanos banderilleros: Francisco de Asís, El Cuco; Manuel, El Lillo y Gabriel, Barrambín",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "banderillero"
+  },
+  {
+   "subject": "eo",
+   "predicate": "sibling_of",
+   "object": "gb",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "La estirpe torera de Enrique el Gordo Viejo comienza con sus tres hermanos banderilleros: Francisco de Asís, El Cuco; Manuel, El Lillo y Gabriel, Barrambín",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "gb",
+   "predicate": "occupation",
+   "value": "banderillero",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "La estirpe torera de Enrique el Gordo Viejo comienza con sus tres hermanos banderilleros: Francisco de Asís, El Cuco; Manuel, El Lillo y Gabriel, Barrambín",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "banderillero"
+  },
+  {
+   "subject": "cr",
+   "predicate": "sibling_of",
+   "object": "eo",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Cristina Ortega Díaz, hermana de los anteriores, se casó con el ebanista metido a torero José María Ponce y Albiñana",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "cr",
+   "predicate": "spouse_of",
+   "object": "po",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Cristina Ortega Díaz, hermana de los anteriores, se casó con el ebanista metido a torero José María Ponce y Albiñana",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "po",
+   "predicate": "occupation",
+   "value": "ebanista",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "Cristina Ortega Díaz, hermana de los anteriores, se casó con el ebanista metido a torero José María Ponce y Albiñana",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "ebanista"
+  },
+  {
+   "subject": "po",
+   "predicate": "occupation",
+   "value": "torero",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "Cristina Ortega Díaz, hermana de los anteriores, se casó con el ebanista metido a torero José María Ponce y Albiñana",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "torero"
+  },
+  {
+   "subject": "po",
+   "predicate": "death",
+   "place": "Lima (Perú)",
+   "source": "le",
+   "page": "p. 371",
+   "quote": "Probesito e Ponse en Lima murió como murió llamando a Cristina miren qué doló",
+   "modality": "recorded",
+   "speaker": "witness",
+   "speaker_id": "seguiriya de Tomás el Nitri, recogida por Demófilo",
+   "note": "Lo dice una copla. La autora no da fecha."
+  },
+  {
+   "subject": "eo",
+   "predicate": "occupation",
+   "value": "cantaor",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "Enrique Ortega Díaz, el Gordo Viejo, cantaor y banderillero",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "cantaor"
+  },
+  {
+   "subject": "eo",
+   "predicate": "occupation",
+   "value": "banderillero",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "Enrique Ortega Díaz, el Gordo Viejo, cantaor y banderillero",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "banderillero"
+  },
+  {
+   "subject": "eo",
+   "predicate": "other",
+   "value": "Silverio Franconetti le dedicó una seguiriya: no quería pasar por Puerta Tierra porque se acordaba de su amigo Enrique",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "no quiero pasá porque m’acuerdo de mi amigo Enrique y m’echo a llorá",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "eo",
+   "predicate": "relative_of",
+   "object": "P-6b88f27d0add",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "La figura del patriarca de la familia y bisabuelo de Manolo Caracol, Enrique Ortega Díaz, el Gordo Viejo",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "value": "bisabuelo"
+  },
+  {
+   "subject": "eo",
+   "predicate": "relative_of",
+   "object": "fp",
+   "source": "le",
+   "page": "p. 370",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "son parientes cercanos de los Ortega, cuyo patriarca Francisco de Paula Ortega Jiménez, nacido en Puerto Real y padre de Antonio el Fillo",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "value": "pariente cercano",
+   "note": "La autora no dice el grado."
+  },
+  {
+   "subject": "eo",
+   "predicate": "spouse_of",
+   "object": "cf",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "de su esposa Carlota Feria, llamado José Ortega Feria, el Águila",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "jf",
+   "predicate": "relative_of",
+   "object": "cf",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los Feria son familia cantaora con ascendencia en la sierra de Cádiz, destacando en el cante Juan Feria, cuya cita refiere Demófilo, y la bailaora Rosario Feria la Bonita",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "value": "de la misma familia, los Feria",
+   "note": "La autora no dice el grado."
+  },
+  {
+   "subject": "rb",
+   "predicate": "relative_of",
+   "object": "cf",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los Feria son familia cantaora con ascendencia en la sierra de Cádiz, destacando en el cante Juan Feria, cuya cita refiere Demófilo, y la bailaora Rosario Feria la Bonita",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "value": "de la misma familia, los Feria",
+   "note": "La autora no dice el grado."
+  },
+  {
+   "subject": "jf",
+   "predicate": "occupation",
+   "value": "cantaor",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "Los Feria son familia cantaora con ascendencia en la sierra de Cádiz, destacando en el cante Juan Feria, cuya cita refiere Demófilo, y la bailaora Rosario Feria la Bonita",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "cantaor"
+  },
+  {
+   "subject": "rb",
+   "predicate": "occupation",
+   "value": "bailaora",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "Los Feria son familia cantaora con ascendencia en la sierra de Cádiz, destacando en el cante Juan Feria, cuya cita refiere Demófilo, y la bailaora Rosario Feria la Bonita",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "bailaora"
+  },
+  {
+   "subject": "P-69642130edf4",
+   "predicate": "father_of",
+   "object": "rf",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su hija, Rufina Fernández Espeleta, se casó con un hijo de Enrique Ortega Díaz, El Gordo Viejo, y de su esposa Carlota Feria, llamado José Ortega Feria, el Águila",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "ja",
+   "predicate": "spouse_of",
+   "object": "rf",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su hija, Rufina Fernández Espeleta, se casó con un hijo de Enrique Ortega Díaz, El Gordo Viejo, y de su esposa Carlota Feria, llamado José Ortega Feria, el Águila",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "eo",
+   "predicate": "father_of",
+   "object": "ja",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su hija, Rufina Fernández Espeleta, se casó con un hijo de Enrique Ortega Díaz, El Gordo Viejo, y de su esposa Carlota Feria, llamado José Ortega Feria, el Águila",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "cf",
+   "predicate": "mother_of",
+   "object": "ja",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su hija, Rufina Fernández Espeleta, se casó con un hijo de Enrique Ortega Díaz, El Gordo Viejo, y de su esposa Carlota Feria, llamado José Ortega Feria, el Águila",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "ja",
+   "predicate": "father_of",
+   "object": "k1",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "rf",
+   "predicate": "mother_of",
+   "object": "k1",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "k1",
+   "predicate": "occupation",
+   "value": "bailaora",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "bailaora"
+  },
+  {
+   "subject": "ja",
+   "predicate": "father_of",
+   "object": "k2",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "rf",
+   "predicate": "mother_of",
+   "object": "k2",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "k2",
+   "predicate": "occupation",
+   "value": "torero",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "torero"
+  },
+  {
+   "subject": "k2",
+   "predicate": "occupation",
+   "value": "banderillero",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "banderillero"
+  },
+  {
+   "subject": "ja",
+   "predicate": "father_of",
+   "object": "k3",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "rf",
+   "predicate": "mother_of",
+   "object": "k3",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "k3",
+   "predicate": "occupation",
+   "value": "bailaora",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "bailaora"
+  },
+  {
+   "subject": "ja",
+   "predicate": "father_of",
+   "object": "k4",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "rf",
+   "predicate": "mother_of",
+   "object": "k4",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "k4",
+   "predicate": "occupation",
+   "value": "cantaor",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "cantaor"
+  },
+  {
+   "subject": "k4",
+   "predicate": "occupation",
+   "value": "mozo de espadas",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "mozo de espadas"
+  },
+  {
+   "subject": "ja",
+   "predicate": "father_of",
+   "object": "k5",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "rf",
+   "predicate": "mother_of",
+   "object": "k5",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "k5",
+   "predicate": "occupation",
+   "value": "cantaor",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "cantaor"
+  },
+  {
+   "subject": "ja",
+   "predicate": "father_of",
+   "object": "k6",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "rf",
+   "predicate": "mother_of",
+   "object": "k6",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "k6",
+   "predicate": "occupation",
+   "value": "bailaora",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "bailaora"
+  },
+  {
+   "subject": "k4",
+   "predicate": "father_of",
+   "object": "P-6b88f27d0add",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 96,
+   "arguments": [
+    "+ Manolo Caracol se llamaba Manuel Ortega Juárez, y este es Manuel Ortega, Caracol el del Bulto.",
+    "+ En 1970 Manolo Caracol dijo que Curro Dulce era abuelo de su padre. Manuel era nieto de Curro Dulce.",
+    "+ La autora llama a Enrique Ortega Díaz bisabuelo de Manolo Caracol. Enrique era abuelo de Manuel.",
+    "- La autora no escribe que Manuel fuera su padre.",
+    "- José, Joselón, también era cantaor y nieto de Curro Dulce."
+   ],
+   "quote": "Del matrimonio de José el Águila y Rufina Fernández nacen seis hijos: Carlota, bailaora; Enrique el Cuco, torero y banderillero; Rita, bailaora; Manuel, Caracol el del Bulto, cantaor y mozo de espadas; José, Joselón, cantaor; Rosario, bailaora",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "dj",
+   "predicate": "mother_of",
+   "object": "P-6b88f27d0add",
+   "source": "le",
+   "page": "p. 370",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Manuel Ortega Juárez desciende por línea materna del Planeta y por la paterna de los Fillos. Su madre, Dolores Juárez Soto, era bisnieta del primero",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "P-b83c5f856abb",
+   "predicate": "relative_of",
+   "object": "dj",
+   "source": "le",
+   "page": "p. 370",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Manuel Ortega Juárez desciende por línea materna del Planeta y por la paterna de los Fillos. Su madre, Dolores Juárez Soto, era bisnieta del primero",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "value": "bisabuelo"
+  },
+  {
+   "subject": "eo",
+   "predicate": "father_of",
+   "object": "go",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los hijos de El Gordo Viejo fueron contemporáneos de los Fillos. Todos ellos se dedicaron al toro, o al cante y el baile. Una de ellas, Gabriela Ortega Feria, bailaora de postín, que actuó en el café cantante de Silverio en Sevilla",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "cf",
+   "predicate": "mother_of",
+   "object": "go",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 95,
+   "arguments": [
+    "+ Gabriela es hija de Enrique Ortega Díaz y su segundo apellido es Feria.",
+    "+ La mujer de Enrique se llamaba Carlota Feria.",
+    "- La autora no escribe que Carlota fuera su madre."
+   ],
+   "quote": "Los hijos de El Gordo Viejo fueron contemporáneos de los Fillos. Todos ellos se dedicaron al toro, o al cante y el baile. Una de ellas, Gabriela Ortega Feria, bailaora de postín, que actuó en el café cantante de Silverio en Sevilla",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "go",
+   "predicate": "occupation",
+   "value": "bailaora",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "Los hijos de El Gordo Viejo fueron contemporáneos de los Fillos. Todos ellos se dedicaron al toro, o al cante y el baile. Una de ellas, Gabriela Ortega Feria, bailaora de postín, que actuó en el café cantante de Silverio en Sevilla",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "bailaora"
+  },
+  {
+   "subject": "go",
+   "predicate": "was_in",
+   "value": "Sevilla",
+   "source": "le",
+   "page": "p. 371",
+   "modality": "recorded",
+   "quote": "Los hijos de El Gordo Viejo fueron contemporáneos de los Fillos. Todos ellos se dedicaron al toro, o al cante y el baile. Una de ellas, Gabriela Ortega Feria, bailaora de postín, que actuó en el café cantante de Silverio en Sevilla",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "presence": "present"
+  },
+  {
+   "subject": "go",
+   "predicate": "spouse_of",
+   "object": "fg",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "se casó con Fernando Gómez García, El Galo, con el que tuvo a sus hijos, los famosos Fernando, Rafael y Joselito, los Gallos",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "fg",
+   "predicate": "father_of",
+   "object": "g1",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "se casó con Fernando Gómez García, El Galo, con el que tuvo a sus hijos, los famosos Fernando, Rafael y Joselito, los Gallos",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "go",
+   "predicate": "mother_of",
+   "object": "g1",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "se casó con Fernando Gómez García, El Galo, con el que tuvo a sus hijos, los famosos Fernando, Rafael y Joselito, los Gallos",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "fg",
+   "predicate": "father_of",
+   "object": "g2",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "se casó con Fernando Gómez García, El Galo, con el que tuvo a sus hijos, los famosos Fernando, Rafael y Joselito, los Gallos",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "go",
+   "predicate": "mother_of",
+   "object": "g2",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "se casó con Fernando Gómez García, El Galo, con el que tuvo a sus hijos, los famosos Fernando, Rafael y Joselito, los Gallos",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "fg",
+   "predicate": "father_of",
+   "object": "g3",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "se casó con Fernando Gómez García, El Galo, con el que tuvo a sus hijos, los famosos Fernando, Rafael y Joselito, los Gallos",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "go",
+   "predicate": "mother_of",
+   "object": "g3",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "se casó con Fernando Gómez García, El Galo, con el que tuvo a sus hijos, los famosos Fernando, Rafael y Joselito, los Gallos",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "g1",
+   "predicate": "sibling_of",
+   "object": "g2",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "se casó con Fernando Gómez García, El Galo, con el que tuvo a sus hijos, los famosos Fernando, Rafael y Joselito, los Gallos",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "g1",
+   "predicate": "sibling_of",
+   "object": "g3",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "se casó con Fernando Gómez García, El Galo, con el que tuvo a sus hijos, los famosos Fernando, Rafael y Joselito, los Gallos",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "g2",
+   "predicate": "sibling_of",
+   "object": "g3",
+   "source": "le",
+   "page": "p. 371",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "se casó con Fernando Gómez García, El Galo, con el que tuvo a sus hijos, los famosos Fernando, Rafael y Joselito, los Gallos",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "go",
+   "predicate": "mother_of",
+   "object": "g4",
+   "source": "le",
+   "page": "p. 372",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Estos fueron Ignacio Sánchez Mejías, que se casó con Lola; José Blanco Blanquito; Enrique Ortega Fernández, Cuco; Manuel Martín Gómez, Vázquez II",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "fg",
+   "predicate": "father_of",
+   "object": "g4",
+   "source": "le",
+   "page": "p. 372",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ Es hija de Gabriela, que estaba casada con él.",
+    "- La autora solo habla de las hijas de Gabriela."
+   ],
+   "quote": "Estos fueron Ignacio Sánchez Mejías, que se casó con Lola; José Blanco Blanquito; Enrique Ortega Fernández, Cuco; Manuel Martín Gómez, Vázquez II",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "im",
+   "predicate": "spouse_of",
+   "object": "g4",
+   "source": "le",
+   "page": "p. 372",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Estos fueron Ignacio Sánchez Mejías, que se casó con Lola; José Blanco Blanquito; Enrique Ortega Fernández, Cuco; Manuel Martín Gómez, Vázquez II",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "im",
+   "predicate": "occupation",
+   "value": "torero",
+   "source": "le",
+   "page": "p. 372",
+   "modality": "recorded",
+   "quote": "La endogamia entre los Ortega y los toros se acentuó con las bodas de las cuatro hijas de Gabriela con toreros",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "torero"
+  },
+  {
+   "subject": "im",
+   "predicate": "relative_of",
+   "object": "go",
+   "source": "le",
+   "page": "p. 372",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Estos fueron Ignacio Sánchez Mejías, que se casó con Lola; José Blanco Blanquito; Enrique Ortega Fernández, Cuco; Manuel Martín Gómez, Vázquez II",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "value": "yerno"
+  },
+  {
+   "subject": "jb",
+   "predicate": "occupation",
+   "value": "torero",
+   "source": "le",
+   "page": "p. 372",
+   "modality": "recorded",
+   "quote": "La endogamia entre los Ortega y los toros se acentuó con las bodas de las cuatro hijas de Gabriela con toreros",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "torero"
+  },
+  {
+   "subject": "jb",
+   "predicate": "relative_of",
+   "object": "go",
+   "source": "le",
+   "page": "p. 372",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Estos fueron Ignacio Sánchez Mejías, que se casó con Lola; José Blanco Blanquito; Enrique Ortega Fernández, Cuco; Manuel Martín Gómez, Vázquez II",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "value": "yerno",
+   "note": "La autora no dice con cuál de las hijas se casó."
+  },
+  {
+   "subject": "ec",
+   "predicate": "occupation",
+   "value": "torero",
+   "source": "le",
+   "page": "p. 372",
+   "modality": "recorded",
+   "quote": "La endogamia entre los Ortega y los toros se acentuó con las bodas de las cuatro hijas de Gabriela con toreros",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "torero"
+  },
+  {
+   "subject": "ec",
+   "predicate": "relative_of",
+   "object": "go",
+   "source": "le",
+   "page": "p. 372",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Estos fueron Ignacio Sánchez Mejías, que se casó con Lola; José Blanco Blanquito; Enrique Ortega Fernández, Cuco; Manuel Martín Gómez, Vázquez II",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "value": "yerno",
+   "note": "La autora no dice con cuál de las hijas se casó."
+  },
+  {
+   "subject": "mm",
+   "predicate": "occupation",
+   "value": "torero",
+   "source": "le",
+   "page": "p. 372",
+   "modality": "recorded",
+   "quote": "La endogamia entre los Ortega y los toros se acentuó con las bodas de las cuatro hijas de Gabriela con toreros",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "torero"
+  },
+  {
+   "subject": "mm",
+   "predicate": "relative_of",
+   "object": "go",
+   "source": "le",
+   "page": "p. 372",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Estos fueron Ignacio Sánchez Mejías, que se casó con Lola; José Blanco Blanquito; Enrique Ortega Fernández, Cuco; Manuel Martín Gómez, Vázquez II",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "value": "yerno",
+   "note": "La autora no dice con cuál de las hijas se casó."
+  },
+  {
+   "subject": "ec",
+   "predicate": "possibly_same",
+   "object": "k2",
+   "source": "le",
+   "page": "p. 372",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 96,
+   "arguments": [
+    "+ Los dos se llaman Enrique, son Cuco de apodo y toreros.",
+    "+ Los apellidos Ortega y Fernández son los de José Ortega Feria y Rufina Fernández.",
+    "- La autora no dice que el yerno de Gabriela fuera también su sobrino.",
+    "- Había otro Cuco en la familia, Francisco de Asís Ortega Díaz."
+   ],
+   "quote": "Estos fueron Ignacio Sánchez Mejías, que se casó con Lola; José Blanco Blanquito; Enrique Ortega Fernández, Cuco; Manuel Martín Gómez, Vázquez II"
+  },
+  {
+   "subject": "g2",
+   "predicate": "spouse_of",
+   "object": "pi",
+   "source": "le",
+   "page": "p. 372",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Rafael Gómez Ortega, otro hijo, se casó con Pastora Imperio, hija de Rosario la Mejorana y de Víctor Rojas, sastre de torero",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "rm",
+   "predicate": "mother_of",
+   "object": "pi",
+   "source": "le",
+   "page": "p. 372",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Rafael Gómez Ortega, otro hijo, se casó con Pastora Imperio, hija de Rosario la Mejorana y de Víctor Rojas, sastre de torero",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "vr",
+   "predicate": "father_of",
+   "object": "pi",
+   "source": "le",
+   "page": "p. 372",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Rafael Gómez Ortega, otro hijo, se casó con Pastora Imperio, hija de Rosario la Mejorana y de Víctor Rojas, sastre de torero",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "vr",
+   "predicate": "occupation",
+   "value": "sastre de toreros",
+   "source": "le",
+   "page": "p. 372",
+   "modality": "recorded",
+   "quote": "Rafael Gómez Ortega, otro hijo, se casó con Pastora Imperio, hija de Rosario la Mejorana y de Víctor Rojas, sastre de torero",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "sastre de torero"
+  },
+  {
+   "subject": "g3",
+   "predicate": "occupation",
+   "value": "torero",
+   "source": "le",
+   "page": "p. 373",
+   "modality": "recorded",
+   "quote": "En 1909 se constituyó en Sevilla la cuadrilla de los niños toreros sevillanos: ahí estaban Joselito el Gallo, Limeño y Pacorro. Estos chicos tenían 13 años y estaban dirigidos por Los Ortega",
+   "date": "1909",
+   "speaker": "family",
+   "speaker_id": "Mariana Pavón Almagro",
+   "term": "torero"
+  },
+  {
+   "subject": "g3",
+   "predicate": "was_in",
+   "value": "Sevilla",
+   "source": "le",
+   "page": "p. 373",
+   "modality": "recorded",
+   "quote": "En 1909 se constituyó en Sevilla la cuadrilla de los niños toreros sevillanos: ahí estaban Joselito el Gallo, Limeño y Pacorro. Estos chicos tenían 13 años y estaban dirigidos por Los Ortega",
+   "date": "1909",
+   "presence": "present",
+   "speaker": "family",
+   "speaker_id": "Mariana Pavón Almagro"
+  },
+  {
+   "subject": "jp",
+   "predicate": "birth",
+   "date": "1895-09-06",
+   "place": "Puerto Real (Cádiz)",
+   "source": "le",
+   "page": "p. 372",
+   "quote": "nació el 6 de septiembre de 1895 Juan José Pavón Suárez, Cojito Pavón, cuyos padres eran primos de los padres de los Pavón de Sevilla",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "pf",
+   "predicate": "father_of",
+   "object": "jp",
+   "source": "le",
+   "page": "p. 372",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "José Pavón Fernández era de Sevilla y Francisca Suárez Cruz de Puerto Real. Tuvieron siete hijos y Juan fue el pequeño",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "fs",
+   "predicate": "mother_of",
+   "object": "jp",
+   "source": "le",
+   "page": "p. 372",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "José Pavón Fernández era de Sevilla y Francisca Suárez Cruz de Puerto Real. Tuvieron siete hijos y Juan fue el pequeño",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "pf",
+   "predicate": "native_of",
+   "value": "Sevilla",
+   "source": "le",
+   "page": "p. 372",
+   "modality": "recorded",
+   "quote": "José Pavón Fernández era de Sevilla y Francisca Suárez Cruz de Puerto Real. Tuvieron siete hijos y Juan fue el pequeño",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "fs",
+   "predicate": "native_of",
+   "value": "Puerto Real (Cádiz)",
+   "source": "le",
+   "page": "p. 372",
+   "modality": "recorded",
+   "quote": "José Pavón Fernández era de Sevilla y Francisca Suárez Cruz de Puerto Real. Tuvieron siete hijos y Juan fue el pequeño",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "pf",
+   "predicate": "spouse_of",
+   "object": "fs",
+   "source": "le",
+   "page": "p. 372",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "José Pavón conoció entonces a la que sería su futura esposa, buena cantaora y bailaora",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "pf",
+   "predicate": "other",
+   "value": "Pasó de la fragua de Triana a La Carraca",
+   "source": "le",
+   "page": "p. 372",
+   "modality": "recorded",
+   "quote": "el padre de Juan Pavón llegó desde la fragua de Triana hasta La Carraca, entonces y hasta 1924 perteneciente a Puerto Real",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "fs",
+   "predicate": "occupation",
+   "value": "cigarrera",
+   "source": "le",
+   "page": "p. 372",
+   "modality": "recorded",
+   "quote": "La Curra era su nombre artístico, que compaginaba ese trabajo con el de cigarrera en la Fábrica de Tabacos de Cádiz",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "cigarrera"
+  },
+  {
+   "subject": "fs",
+   "predicate": "occupation",
+   "value": "cantaora y bailaora",
+   "source": "le",
+   "page": "p. 372",
+   "modality": "recorded",
+   "quote": "buena cantaora y bailaora que frecuentaba los ambientes artísticos del barrio de Santa María en Cádiz",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "cantaora y bailaora"
+  },
+  {
+   "subject": "fs",
+   "predicate": "was_in",
+   "value": "Cádiz",
+   "source": "le",
+   "page": "p. 372",
+   "modality": "recorded",
+   "quote": "La Curra era su nombre artístico, que compaginaba ese trabajo con el de cigarrera en la Fábrica de Tabacos de Cádiz",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "presence": "present"
+  },
+  {
+   "subject": "pp",
+   "predicate": "relative_of",
+   "object": "jp",
+   "source": "le",
+   "page": "p. 372",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "nació el 6 de septiembre de 1895 Juan José Pavón Suárez, Cojito Pavón, cuyos padres eran primos de los padres de los Pavón de Sevilla",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "value": "sus padres eran primos de los de él"
+  },
+  {
+   "subject": "tp",
+   "predicate": "relative_of",
+   "object": "jp",
+   "source": "le",
+   "page": "p. 372",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "nació el 6 de septiembre de 1895 Juan José Pavón Suárez, Cojito Pavón, cuyos padres eran primos de los padres de los Pavón de Sevilla",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "value": "sus padres eran primos de los de él"
+  },
+  {
+   "subject": "jp",
+   "predicate": "occupation",
+   "value": "barbero",
+   "source": "le",
+   "page": "p. 373",
+   "modality": "recorded",
+   "quote": "mantenía su trabajo como barbero",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "barbero"
+  },
+  {
+   "subject": "jp",
+   "predicate": "other",
+   "value": "Perdió una pierna siendo niño",
+   "source": "le",
+   "page": "p. 373",
+   "modality": "recorded",
+   "quote": "cuyo apodo de Cojito Pavón era debido a que perdió una pierna siendo un niño",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "jp",
+   "predicate": "occupation",
+   "value": "cantaor aficionado",
+   "source": "le",
+   "page": "p. 373",
+   "modality": "recorded",
+   "quote": "no fue nunca un cantaor profesional sino un aficionado que cantaba muy bien",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez",
+   "term": "aficionado"
+  },
+  {
+   "subject": "jp",
+   "predicate": "death",
+   "date": "1987-02-08",
+   "source": "le",
+   "page": "p. 376",
+   "quote": "Murió el 8 de febrero de 1987",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "jp",
+   "predicate": "tied_to",
+   "object": "g3",
+   "source": "le",
+   "page": "p. 373",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juan Pavón tenía amistad con la familia de los Gallos",
+   "value": "amigo",
+   "speaker": "family",
+   "speaker_id": "Mariana Pavón Almagro",
+   "note": "Coincidían en Cádiz cuando venía la cuadrilla de los niños toreros. Juan cantaba."
+  },
+  {
+   "subject": "jp",
+   "predicate": "other",
+   "value": "Era amigo de Enrique Ortega y estaba orgulloso de esa amistad",
+   "source": "le",
+   "page": "p. 373",
+   "modality": "recorded",
+   "quote": "Pavón era amigo de Enrique Ortega y se sentía muy orgulloso de esta amistad",
+   "speaker": "family",
+   "speaker_id": "Mariana Pavón Almagro",
+   "note": "No sabemos a cuál de los Enrique Ortega se refiere."
+  },
+  {
+   "subject": "fs",
+   "predicate": "other",
+   "value": "Tenía trato con los Ortega, artistas del flamenco y del toro en Cádiz",
+   "source": "le",
+   "page": "p. 372",
+   "modality": "recorded",
+   "quote": "su madre tenía contactos con los Ortega, artistas del flamenco y del toro asentados en Cádiz",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "me",
+   "predicate": "father_of",
+   "object": "m1",
+   "source": "le",
+   "page": "p. 370",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "El legado del Mellizo se recoge por sus hijos Enrique Hermosilla, Carlota Jiménez y Antonio el Mellizo",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "me",
+   "predicate": "father_of",
+   "object": "m2",
+   "source": "le",
+   "page": "p. 370",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "El legado del Mellizo se recoge por sus hijos Enrique Hermosilla, Carlota Jiménez y Antonio el Mellizo",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "me",
+   "predicate": "father_of",
+   "object": "m3",
+   "source": "le",
+   "page": "p. 370",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "El legado del Mellizo se recoge por sus hijos Enrique Hermosilla, Carlota Jiménez y Antonio el Mellizo",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "me",
+   "predicate": "teacher_of",
+   "object": "jp",
+   "source": "le",
+   "page": "p. 375",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "su bisnieta asegura que conoció y aprendió de artistas como Enrique el Mellizo, maestro de los cantes de Cádiz",
+   "speaker": "family",
+   "speaker_id": "Mariana Pavón Almagro",
+   "note": "El Mellizo murió en 1906, cuando Juan tenía once años."
+  },
+  {
+   "subject": "me",
+   "predicate": "death",
+   "date": "1906",
+   "source": "le",
+   "page": "p. 375",
+   "quote": "El Mellizo murió en 1906, cuando Juan Pavón tenía solo once años",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Catalina León Benítez"
+  },
+  {
+   "subject": "jp",
+   "predicate": "tied_to",
+   "object": "as",
+   "source": "le",
+   "page": "p. 375",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Pavón asegura también haber tenido relación con Aurelio Sellés, que le llevaba ocho años de diferencia de edad",
+   "value": "trato entre cantaores",
+   "speaker": "self",
+   "speaker_id": "jp"
+  },
+  {
+   "subject": "jp",
+   "predicate": "other",
+   "value": "Aprendió el cante de sus padres. Decía que su madre bailaba «como las gitanas antiguas»",
+   "source": "le",
+   "page": "p. 376",
+   "modality": "recorded",
+   "quote": "lo he aprendido en la escuela de mis padres, mi madre cantaba los cantes puros por soleá y seguiriya, y bailaba superior, como las gitanas antiguas",
+   "speaker": "self",
+   "speaker_id": "jp"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Bautizo de Francisco de Paula Ortega Jiménez, que diría quiénes eran sus padres",
+   "seen_in": "C. León Benítez, Una mirada al flamenco atlántico de Puerto Real, Matagorda 5 (2023)",
+   "date": "1773",
+   "place": "Puerto Real (Cádiz)",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "Bautizos de los ocho hijos de Francisco de Paula Ortega y Josefa Heredia",
+   "seen_in": "C. León Benítez, Una mirada al flamenco atlántico de Puerto Real, Matagorda 5 (2023)",
+   "date": "1803..1818",
+   "place": "San Fernando (Cádiz)"
+  },
+  {
+   "what": "Boda de El Fillo con Leandra Vargas Filigrana, y su entierro",
+   "seen_in": "C. León Benítez, Una mirada al flamenco atlántico de Puerto Real, Matagorda 5 (2023)",
+   "date": "1829..1854",
+   "place": "Triana, Sevilla"
+  }
+ ],
+ "not_same": [
+  {
+   "ids": [
+    "fh",
+    "cp"
+   ],
+   "reason": "Uno es hijo de El Fillo y el otro su hermano."
+  },
+  {
+   "ids": [
+    "fp",
+    "P-460df379bec9"
+   ],
+   "reason": "Francisco de Ortega Monge era hijo de Ana Monge, no de una Jiménez."
+  },
+  {
+   "ids": [
+    "fh",
+    "P-264c85bfbf91"
+   ],
+   "reason": "Son padre e hijo, los dos con el apodo de El Fillo."
+  },
+  {
+   "ids": [
+    "fa",
+    "k2"
+   ],
+   "reason": "A los dos los llamaban el Cuco. Francisco de Asís era tío abuelo de Enrique."
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "le",
+   "reference": "Partida de bautismo de Francisco de Paula Ortega, el Fillo hijo, 10 de marzo de 1829",
+   "stated_by": "scholar",
+   "note": "El artículo no dice la parroquia, el libro ni el folio. No la hemos visto."
+  }
+ ]
+}
