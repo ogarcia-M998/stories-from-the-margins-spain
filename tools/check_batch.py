@@ -5,7 +5,7 @@ It says whether the batch is well formed and warns of what is unlikely. It canno
 import sys,os,glob,json,re
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE)
 os.environ['PROJECT_ROOT']=os.path.join(BASE,'contributions'); sys.path.insert(0,HERE)
-import validate as VA, find
+import validate as VA, find, passages as PS
 from lib import source_key
 def files(arg):
     if os.path.isfile(arg): return [arg]
@@ -61,6 +61,38 @@ def worse(d):
             if len(b)<0.8*len(a): A.append(f'{w}: the new text is shorter ({len(a)} to {len(b)} letters). Is everything still there?')
         if a and f and 'date' in f and a!=b and a.startswith(b): E.append(f'{w}: {b} is vaguer than {a}')
     return E,A
+WORDS_FROM='2026-12-27'   # batches created from this day on must bring the words of the document. Older ones are only warned
+OF_GROUP={'group','member_of','called'}; OF_KIN={'father_of','mother_of','spouse_of','partner_of','betrothed_to','sibling_of','relative_of','godparent_of','guardian_of','marriage'}
+OF_JUSTICE={'charged_with','sentence','accuses','death'}; OF_PLACE={'native_of','vecino_of','resides_in','was_in','stays_in','travels_with'}
+def weighty(h):
+    """-> the kind of a claim that nobody should have to take on trust, or None"""
+    p=h.get('predicate')
+    if p in OF_GROUP: return 'group'
+    if p in OF_KIN: return 'kinship'
+    if p in OF_JUSTICE or h.get('penalties') or h.get('harms') or p=='takes_part_in' and h.get('value') in('accused','convicted','victim'): return 'prosecution or punishment'
+    if p=='property': return 'property'
+    if p in OF_PLACE: return 'place'
+def without_words(d):
+    """What the batch says and does not show in the words of the document. The gap between claims and copied words must not grow. -> errors, warnings, (weighty claims, those that show their words)"""
+    E=[]; A=[]; S=d.get('sources') or {}; C=d.get('claims') or []; reports=d.get('reports') or []; n=k=0
+    strict=str(d.get('created_on') or '')>=WORDS_FROM; T=E if strict else A
+    linked={l.get('claim') for l in d.get('links') or []}; miss={}
+    given=[PS.clean(p.get('text') or '') for p in d.get('passages') or []]
+    held=[PS.clean(r['text']) for s in S.values() if s.get('id') for r in find.q('SELECT text FROM passages WHERE source_id=?',s['id'])]
+    marks=[x for r in reports if os.path.isfile(os.path.join(PS.ROOT,str(r))) for x in PS.spans(str(r))[2]+PS.spans(str(r))[3]]+given+held
+    for i,h in enumerate(C):
+        q=PS.clean(h.get('quote') or ''); shown=bool(q) and any(q in x for x in marks)
+        if q and not shown: T.append(f'claims[{i}] {h.get("subject")} {h.get("predicate")}: the quotation is not in the report, letter by letter, between «»: {find.cut(h["quote"],70)}')
+        w=weighty(h)
+        if not w or h.get('basis')=='inferred' or h.get('modality')=='deduced': continue
+        n+=1
+        if shown or h.get('id') in linked or h.get('key') and h['key'] in linked: k+=1; continue
+        if q or re.match(r'\s*No transcription:\s*\S.{9,}',str(h.get('note') or '')): continue
+        m=h.get('method') or (S.get(h.get('source')) or {}).get('method')
+        miss.setdefault((m in('image','blind_rereading','htr','ocr'),w),[]).append(f'claims[{i}] {h.get("subject")}')
+    for (read,w),L in sorted(miss.items(),reverse=True):
+        (T if read else A).append(f'{len(L)} claims about {w} do not show the words they rest on'+(', although the document was read' if read else ' (known through a study or a catalogue: quote it if you can)')+f': {", ".join(L[:6])}'+(' and others' if len(L)>6 else '')+'. Add "quote", or a link to a passage, or a note that begins "No transcription:" and says why')
+    return E,A,(n,k)
 def loaded():
     """-> the batches that are already in the database, and since which release"""
     p=os.path.join(BASE,'contributions','LOADED.md')
@@ -78,7 +110,9 @@ def main(args):
             E,A=VA.validate(d,p,known,new=True); lost=[r for r in d.get('reports') or [] if not os.path.isfile(os.path.join(BASE,'contributions',str(r)))]
             when=loaded().get(str(d.get('batch')))   # its corrections are already made: "before" is no longer what the database says
             if when: print(f'{d["batch"]} is already in the database, since release {when}. To change it now, write a new batch with corrections')
-            else: e,a=worse(d); E+=e; A+=a
+            else:
+                e,a=worse(d); E+=e; A+=a; e,a,(n,k)=without_words(d); E+=e; A+=a
+                if n: print(f'  words  {k} of {n} claims about groups, kinship, justice, property and places show the words of their source ({100*k//n} in 100)')
             E+=[f'reports: contributions/{r} is not there' for r in lost]
             print(f'{p}: {len(E)} errors, {len(A)} warnings | '+', '.join(f'{len(d.get(k) or [])} {k}' for k in('sources','persons','collectives','events','claims')))
             for n,L in(('ERROR',E),('warning',A)):
