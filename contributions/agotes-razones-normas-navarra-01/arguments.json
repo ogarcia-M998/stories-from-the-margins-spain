@@ -1,0 +1,322 @@
+{
+ "schema": 1,
+ "batch": "agotes-razones-normas-navarra-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-26",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "agotes-razones-normas-navarra-01/report.md"
+ ],
+ "notes": "Un solo lector, sobre la edición de Fay y no sobre la imagen.",
+ "texts": [
+  {
+   "key": "r1",
+   "source": "F-49f26fbd7724",
+   "images": [
+    175
+   ],
+   "speaker": "Los diputados de Cize",
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "el país de Cize",
+   "to_whom": "los Estados de Navarra",
+   "kind": "petition",
+   "date": "1672-07-08",
+   "asks_es": "Que los Estados pongan remedio.",
+   "asks_en": "That the Estates put it right."
+  },
+  {
+   "key": "r2",
+   "source": "F-49f26fbd7724",
+   "images": [
+    175
+   ],
+   "speaker": "Los Estados de Navarra",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "kind": "order",
+   "date": "1672-07-08",
+   "answers": [
+    "r1"
+   ],
+   "reasons": "given"
+  },
+  {
+   "key": "r3",
+   "source": "F-49f26fbd7724",
+   "images": [
+    349
+   ],
+   "speaker": "El síndico de los Estados de Navarra",
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "los Estados de Navarra",
+   "to_whom": "los Estados de Navarra",
+   "kind": "report",
+   "date": "1682-10-07"
+  },
+  {
+   "key": "r4",
+   "source": "F-49f26fbd7724",
+   "images": [
+    349
+   ],
+   "speaker": "Los Estados de Navarra",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "kind": "order",
+   "date": "1682-10-07",
+   "answers": [
+    "r3"
+   ],
+   "reasons": "given"
+  },
+  {
+   "key": "r5",
+   "source": "F-49f26fbd7724",
+   "images": [
+    465,
+    466,
+    467
+   ],
+   "speaker": "El síndico de los Estados de Navarra",
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "los Estados de Navarra",
+   "to_whom": "los Estados de Navarra",
+   "kind": "report",
+   "date": "1690-06-29",
+   "note_es": "No se sabe en cuál de las tres imágenes está cada frase: se da la primera."
+  },
+  {
+   "key": "r6",
+   "source": "F-49f26fbd7724",
+   "images": [
+    465,
+    466,
+    467
+   ],
+   "speaker": "Los Estados de Navarra",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "kind": "order",
+   "date": "1690-06-29",
+   "answers": [
+    "r5"
+   ],
+   "reasons": "given",
+   "note_es": "No se sabe en cuál de las tres imágenes está cada frase: se da la primera."
+  }
+ ],
+ "arguments": [
+  {
+   "key": "r1a",
+   "text": "r1",
+   "source": "F-49f26fbd7724",
+   "image": 175,
+   "words": "se veullent mesler avecq D'autres personnes quy ne le sont point, soit par Mariage que autrement",
+   "gist_es": "Quieren mezclarse con otros por matrimonio, contra lo mandado.",
+   "gist_en": "They want to mix with others by marriage, against the rules.",
+   "kind": "origin",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "cagots"
+  },
+  {
+   "key": "r1b",
+   "text": "r1",
+   "source": "F-49f26fbd7724",
+   "image": 175,
+   "words": "ils portent des armes à feu et autres armes tranchantes avec pointe",
+   "gist_es": "Llevan armas de fuego y de punta.",
+   "gist_en": "They carry firearms and pointed weapons.",
+   "kind": "harm",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "r2a",
+   "text": "r2",
+   "source": "F-49f26fbd7724",
+   "image": 175,
+   "words": "les antiens reglemens contre lesd. cagots, sortiront leur plein et entier effect",
+   "gist_es": "Que se cumplan los reglamentos antiguos.",
+   "gist_en": "The old rules are to be fully applied.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "cagots"
+  },
+  {
+   "key": "r3a",
+   "text": "r3",
+   "source": "F-49f26fbd7724",
+   "image": 349,
+   "words": "il permet à un cagot de se marier avec une fille non cagotte, ce qui tend a une infraction entière desd. réglemens",
+   "gist_es": "El Parlamento permite un matrimonio mixto, y eso deshace los reglamentos.",
+   "gist_en": "The Parlement allows a mixed marriage, and that undoes the rules.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "cagot"
+  },
+  {
+   "key": "r4a",
+   "text": "r4",
+   "source": "F-49f26fbd7724",
+   "image": 349,
+   "words": "les réglemens faitz contre les cagots seront exécutes Régulièrement",
+   "gist_es": "Que se cumplan los reglamentos.",
+   "gist_en": "The rules are to be applied.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "cagots"
+  },
+  {
+   "key": "r5a",
+   "text": "r5",
+   "source": "F-49f26fbd7724",
+   "image": 465,
+   "words": "la tache et le mépris qui suit encore les gens de cette sorte que rien n'est capable d'effacer",
+   "gist_es": "Llevan una mancha y un desprecio que nada puede borrar.",
+   "gist_en": "A stain and a contempt follow them that nothing can wipe out.",
+   "kind": "worth",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "gens de cette sorte"
+  },
+  {
+   "key": "r5b",
+   "text": "r5",
+   "source": "F-49f26fbd7724",
+   "image": 465,
+   "words": "la nécessité qu'il y a de les tenir dans les métiers qu'ils font qu'autres qu'eux ne voudraient faire",
+   "gist_es": "Hay que tenerlos en los oficios que hacen, porque nadie más querría hacerlos.",
+   "gist_en": "They must be kept in the trades they do, because nobody else would want to do them.",
+   "kind": "motive",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "r5c",
+   "text": "r5",
+   "source": "F-49f26fbd7724",
+   "image": 465,
+   "words": "passent tous pour nobles pourvu qu'ils aient des certificats comme ils ne sortent point de race ni de mélange des cagots",
+   "gist_es": "Los navarros tienen cargos en España y pasan por nobles si certifican que no descienden de cagots.",
+   "gist_en": "People of Navarre hold office in Spain and pass for nobles if they certify that they do not descend from cagots.",
+   "kind": "motive",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "cagots"
+  },
+  {
+   "key": "r6a",
+   "text": "r6",
+   "source": "F-49f26fbd7724",
+   "image": 465,
+   "words": "les habitans du royaume en général se rendroient le mépris et l'aversion de l'espaigne et deviendroient tous suspects de sortir de leur race ou d'y estre mêlés",
+   "gist_es": "Si se mezclan, en España despreciarían a todos los navarros y sospecharían de su sangre.",
+   "gist_en": "If they mix, Spain would despise all the people of Navarre and suspect their blood.",
+   "kind": "harm",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "leur race"
+  },
+  {
+   "key": "r6b",
+   "text": "r6",
+   "source": "F-49f26fbd7724",
+   "image": 465,
+   "words": "faire maintenir lesd. reglemens nonostant lesd. arrests qui seront casses et annulés",
+   "gist_es": "Que el síndico recurra al rey para mantener los reglamentos y anular las sentencias.",
+   "gist_en": "The syndic is to go to the king to keep the rules and have the rulings quashed.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  }
+ ],
+ "links": [
+  {
+   "from": "r2a",
+   "to": "r1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "r2a",
+   "to": "r1b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "r4a",
+   "to": "r3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "r6a",
+   "to": "r5c",
+   "kind": "takes_up",
+   "basis": "stated",
+   "found_by": 1
+  },
+  {
+   "from": "r6b",
+   "to": "r5a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "r6b",
+   "to": "r5b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "r6b",
+   "to": "r5c",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  }
+ ],
+ "readings": []
+}
