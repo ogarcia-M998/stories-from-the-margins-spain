@@ -1,0 +1,1913 @@
+{
+ "schema": 3,
+ "batch": "vaqueiros-familias-34",
+ "study": "vaqueiros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vaqueiros-familias-34/report.md"
+ ],
+ "sources": {
+  "lla": {
+   "shelfmark": "Vaquero Iglesias, «Sociedad familiar, familia troncal y vaqueiros de alzada en el concejo de Llanera en el siglo XIX»",
+   "type": "article",
+   "url": "https://vaquerosalzadatorrestio.com/wp-content/uploads/2018/01/Art%C3%ADculu-5-Julio-Antonio-Vaquero-Iglesias-Sociedad-familiar-familia-troncal-y-vaqueiros-de-alzada-en-el-concejo-de-Llanera-en-el-siglo-XIX.pdf",
+   "method": "study"
+  },
+  "nav": {
+   "shelfmark": "Fernández Pérez, «La constitución de la sociedá familiar ente xaldos ya vaqueiros nel concechu de Navia», Cultures 1 (1991)",
+   "type": "article",
+   "date": "1991",
+   "url": "https://cultures.alladixital.org/pdf/1527245001Art%C3%ADculu%202-Adolfo%20Fern%C3%A1ndez%20P%C3%A9rez-La%20constituci%C3%B3n%20de%20la%20socied%C3%A1%20familiar%20ente%20xaldos%20ya%20vaqueiros.pdf",
+   "method": "study"
+  }
+ },
+ "persons": {
+  "jal": {
+   "name": "José Álvarez",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vivía en Pruvia, en Llanera, y era vecino de Torrestío. En 1845 quiso probar su edad, porque el cura no había apuntado su bautizo y temía entrar otra vez en el sorteo de soldados."
+  },
+  "fal": {
+   "name": "Francisco Álvarez",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Padrino de José Álvarez, bautizado en Pruvia en 1823. Era vecino de Torrestío y había muerto antes de 1845."
+  },
+  "rga": {
+   "name": "Ramona García",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Madrina de José Álvarez, bautizado en Pruvia en 1823. Era vecina de Torrestío y había muerto antes de 1845."
+  },
+  "ber": {
+   "name": "Bernardo Fernández",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero, vecino de Torrestío, que vivía en Pruvia. En 1795 hizo testamento y contó qué ganado trajeron sus dos mujeres al casarse y qué dio él a su hija María."
+  },
+  "jer": {
+   "name": "Jerónima Álvarez",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Primera mujer del vaquero Bernardo Fernández. Al casarse trajo una vaca, un ternero, una potra y seis ovejas."
+  },
+  "mca": {
+   "name": "María Carril",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Segunda mujer del vaquero Bernardo Fernández. Al casarse trajo cuatro cabezas de ganado, seis ovejas y un cerdo."
+  },
+  "mfe": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Hija de Bernardo Fernández, vaquero de Pruvia, y de Jerónima Álvarez. Su padre le dio ganado como dote. El testamento es de 1795.",
+   "descriptor": "[María, hija del vaquero Bernardo Fernández y de Jerónima Álvarez]"
+  },
+  "rmo": {
+   "name": "Ramón Álvarez Montaña",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vivía en Villardebeyo, en Llanera, y era vecino de Torrestío. Él y su mujer dieron a su hijo José tierras y parte de su casa cuando se casó, entre 1837 y 1879."
+  },
+  "mrf": {
+   "name": "María Fernández",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Mujer de Ramón Álvarez Montaña. Vivía en Villardebeyo y era vecina de Torrestío. Dieron a su hijo José tierras y parte de su casa cuando se casó, entre 1837 y 1879."
+  },
+  "jaf": {
+   "name": "José Álvarez Fernández",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hijo de Ramón Álvarez Montaña y de María Fernández, vecinos de Torrestío. Al casarse, entre 1837 y 1879, recibió tierras en Villardebeyo y parte de la casa de Torrestío."
+  },
+  "pal": {
+   "name": "Pedro Álvarez",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaquero de Pruvia y vecino de Torrestío. Se casó con Teresa Blanco, vaquera de San Martín de Anes, entre 1837 y 1879."
+  },
+  "tbl": {
+   "name": "Teresa Blanco",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Vaquera de San Martín de Anes, en Siero, y vecina de Torrestío. Se casó con Pedro Álvarez, vaquero de Pruvia, entre 1837 y 1879."
+  },
+  "tal": {
+   "name": "Teresa Álvarez",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Vaquera de San Martín de Anes, en Siero. Dio a su hija María Feito la mitad de la casa de labranza que arrendaba, para que se casara y se quedara con ella."
+  },
+  "mfi": {
+   "name": "María Feito",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Hija de Teresa Álvarez, vaquera de San Martín de Anes. Se casó con Francisco Riesgo y se quedó en la casa de su madre."
+  },
+  "fri": {
+   "name": "Francisco Riesgo",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vivía en Villardebeyo, en Llanera. Se casó con María Feito, hija de una vaquera de San Martín de Anes, y fue a vivir a casa de ella."
+  },
+  "fga": {
+   "name": "Francisco García Fernández",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vivía en Pruvia y era vecino de Torrestío. Acordó llevar la casa junto con su hijo Francisco, con la condición de que cuidaran de su hija Rita."
+  },
+  "fgh": {
+   "name": "Francisco García",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hijo de Francisco García Fernández, de Pruvia. Llevaba la casa junto con su padre. El estudio lo llama Pedro una vez."
+  },
+  "rgl": {
+   "name": "Rita García Lorenzo",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Hija soltera de Francisco García Fernández, de Pruvia. Si morían sus padres, su hermano debía darle tierra y una habitación hasta que se casara."
+  },
+  "fpa": {
+   "name": "Francisco Parrondo",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaqueiro de la braña de Concernoso, en Navia. En 1806 dio 200 ducados a su hija Marían Antonia para casarse, con la condición de vivir juntos."
+  },
+  "mga": {
+   "name": "Mari Garrido",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Vaqueira de la braña de Concernoso, en Navia, casada con Francisco Parrondo. En 1806 dieron 200 ducados a su hija para casarse."
+  },
+  "man": {
+   "name": "Marían Antonia",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Hija de Francisco Parrondo y Mari Garrido, de la braña de Concernoso. En 1806 recibió 200 ducados para casarse y se quedó a vivir con sus padres."
+  },
+  "fpp": {
+   "name": "Francisca Parrondo",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Hija soltera de Francisco Parrondo y Mari Garrido, de la braña de Concernoso. En 1806 su hermana quedó obligada a ayudar a darle dote."
+  },
+  "mpa": {
+   "name": "Manuela Parrondo",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Viuda de la braña del Vidural, en Navia. En 1809 hizo testamento cuando dos de sus hijos estaban en la guerra contra los franceses y de otro no se sabía nada."
+  },
+  "gma": {
+   "name": "Manuel García Gavilán",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hijo mayor de Manuela Parrondo, de la braña del Vidural. En 1809 luchaba contra los franceses, y su madre lo eligió como heredero principal."
+  },
+  "gpe": {
+   "name": "Pedro García Gavilán",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hijo de Manuela Parrondo, de la braña del Vidural. En 1809 luchaba contra los franceses."
+  },
+  "gju": {
+   "name": "Juan García Gavilán",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hijo de Manuela Parrondo, de la braña del Vidural. Se fue a Madrid, y en 1809 llevaban años sin saber dónde estaba."
+  },
+  "gjo": {
+   "name": "Josef García Gavilán",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hijo menor de Manuela Parrondo, de la braña del Vidural. En 1809 vivía con su madre."
+  },
+  "vga": {
+   "name": "Vicente Gayo",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Viudo de la braña de Monterizo, en Tineo. En 1813, al ir a casarse otra vez, prometió a su futura mujer medio huerto y un rebaño de cabras si quedaba viuda."
+  }
+ },
+ "collectives": {
+  "vpr": {
+   "description_es": "Vaqueros de Torrestío que pasaban el invierno en Pruvia y en Lugo, en Llanera, y en 1834 defendieron su derecho a los pastos",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Pruvia (Llanera, Asturias)",
+   "date": "1834",
+   "level": "main",
+   "source": "lla",
+   "page": "pp. 21-22 del PDF"
+  },
+  "par": {
+   "description_es": "Once parejas de vaqueros de Llanera que se casaron entre 1837 y 1879. El estudio solo da sus apellidos",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Llanera (Asturias)",
+   "date": "1837..1879",
+   "level": "main",
+   "source": "lla",
+   "page": "p. 23 del PDF"
+  },
+  "vna": {
+   "description_es": "Vaqueiros de Navia que hicieron contratos de boda ante notario entre 1775 y 1874. El estudio vio unos 53",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Navia (Asturias)",
+   "date": "1775..1874",
+   "level": "main",
+   "source": "nav",
+   "page": "texto"
+  }
+ },
+ "events": {
+  "e34": {
+   "title_es": "Los vaqueros de Pruvia dan poder para defender su derecho a los pastos",
+   "type": "OWN_ACTION",
+   "date": "1834",
+   "place": "Pruvia (Llanera, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "lla",
+   "page": "pp. 21-22 del PDF",
+   "description_es": "Dicen que sus familias siempre pasaron el verano en Torrestío y el invierno en Pruvia y en Lugo, y que siempre usaron los pastos comunes. Ahora se los niegan, y los mayordomos de la iglesia de Lugo les piden el pago antiguo. El estudio no cuenta cómo acabó.",
+   "speaker": "clerk",
+   "places_affected": [
+    {
+     "place": "Lugo de Llanera (Asturias)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "m34": {
+   "title_es": "El mayordomo de Lugo quiere llevar a juicio a los vaqueros que no pagan por los pastos",
+   "type": "LAWSUIT",
+   "date": "1834",
+   "place": "Lugo de Llanera (Asturias)",
+   "place_role": "happened",
+   "reality": "ordered",
+   "level": "main",
+   "source": "lla",
+   "page": "pp. 21-22 del PDF",
+   "description_es": "Los llama “montañeses” y dice que no pagan desde 1831. Pide que un tribunal los obligue.",
+   "speaker": "clerk",
+   "places_affected": [
+    {
+     "place": "Pruvia (Llanera, Asturias)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "tax",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "n31": {
+   "title_es": "Los vaqueros de Llanera dejan de pagar por usar los pastos de Lugo",
+   "type": "OWN_ACTION",
+   "date": "1831",
+   "place": "Lugo de Llanera (Asturias)",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "source": "lla",
+   "page": "pp. 21-22 del PDF",
+   "description_es": "Lo dice en 1834 el mayordomo de la parroquia, que era su contrario. Después los vecinos de Lugo les niegan los pastos.",
+   "speaker": "litigant",
+   "places_affected": [
+    {
+     "place": "Pruvia (Llanera, Asturias)"
+    }
+   ]
+  },
+  "ig": {
+   "title_es": "Dividen la iglesia de Villardebeyo para que los vaqueros no ocupen los sitios de los demás",
+   "type": "MEASURE",
+   "date": "..1976",
+   "place": "Villardebeyo (Llanera, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "lla",
+   "page": "pp. 19-20 del PDF",
+   "description_es": "El estudio lo toma de un libro de Juan Uría y Ríu. No dice en qué años se hacía.",
+   "speaker": "scholar",
+   "date_kind": "unknown",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "separate",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "groups": [
+    "COM.VAQUEIRO"
+   ]
+  },
+  "j45": {
+   "title_es": "José Álvarez pide probar su edad para no entrar dos veces en el sorteo de soldados",
+   "type": "OWN_ACTION",
+   "date": "1845",
+   "place": "Pruvia (Llanera, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "lla",
+   "page": "p. 20 del PDF",
+   "description_es": "Nació en Pruvia en 1823, pero el cura no apuntó su bautizo. Ya había entrado en el sorteo en Babia en 1843 y en 1844, y oyó que querían meterlo otra vez. El día antes fue a casa del cura, que le certificó que no estaba en los libros.",
+   "speaker": "clerk",
+   "places_affected": [
+    {
+     "place": "Torrestío (León)"
+    }
+   ]
+  },
+  "b95": {
+   "title_es": "Bernardo Fernández cuenta en su testamento qué trajeron sus dos mujeres y qué dio a su hija",
+   "type": "EVERYDAY",
+   "date": "1795",
+   "place": "Pruvia (Llanera, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "lla",
+   "page": "pp. 22-23 del PDF",
+   "description_es": "La dote de los vaqueros era sobre todo ganado. Su primera mujer trajo una vaca, un ternero, una potra y seis ovejas. Él dio a su hija María ovejas merinas, una yegua, dos vacas, una novilla y un cerdo.",
+   "speaker": "clerk"
+  },
+  "ram": {
+   "title_es": "Unos vaqueros dan a su hijo tierras en Llanera y parte de su casa de Torrestío al casarse",
+   "type": "EVERYDAY",
+   "date": "1837..1879",
+   "place": "Villardebeyo (Llanera, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "description_es": "Ramón Álvarez Montaña y María Fernández viven en Villardebeyo y son vecinos de Torrestío. Dan a José la mitad de las tierras que arriendan al marqués de Santiago, un tercio de su casa de Torrestío, un prado y una finca. Tenían casa y tierras en los dos sitios.",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "places_affected": [
+    {
+     "place": "Torrestío (León)"
+    }
+   ]
+  },
+  "c06": {
+   "title_es": "Francisco Parrondo y Mari Garrido dan 200 ducados a su hija para que se case y viva con ellos",
+   "type": "EVERYDAY",
+   "date": "1806-05",
+   "place": "Braña de Concernoso (Navia, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "nav",
+   "page": "nota 20",
+   "description_es": "La pareja vivirá con los padres, ayudará en los gastos, los cuidará cuando estén enfermos y pagará su entierro. También ayudará a dar dote a Francisca, la hermana soltera. Si se separan, devuelve los 200 ducados.",
+   "speaker": "clerk"
+  },
+  "t09": {
+   "title_es": "Manuela Parrondo hace testamento con dos hijos en la guerra y otro perdido en Madrid",
+   "type": "EVERYDAY",
+   "date": "1809-11",
+   "place": "Vidural (Navia, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "nav",
+   "page": "nota 21",
+   "description_es": "Es viuda y tiene cuatro hijos solteros. Manuel y Pedro luchan contra los franceses. De Juan, que se fue a Madrid hace años, no se sabe nada. Josef, el menor, vive con ella. Elige como heredero principal a Manuel. Si muere, le siguen Juan, Pedro y Josef.",
+   "speaker": "clerk"
+  },
+  "g13": {
+   "title_es": "Vicente Gayo promete a su futura mujer medio huerto y un rebaño de cabras si queda viuda",
+   "type": "EVERYDAY",
+   "date": "1813",
+   "place": "Braña de Monterizo (Tineo, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "nav",
+   "page": "nota 28",
+   "description_es": "Él es viudo. Podrá usarlos mientras viva. El estudio no dice cómo se llamaba ella.",
+   "speaker": "clerk"
+  }
+ },
+ "claims": [
+  {
+   "subject": "vpr",
+   "predicate": "group",
+   "source": "lla",
+   "page": "pp. 21-22 del PDF",
+   "value": "COM.VAQUEIRO",
+   "date": "1834",
+   "speaker": "scholar",
+   "stance": "affirms",
+   "term_unconfirmed": "vaqueros",
+   "note": "No transcription: así los llama el estudio al presentar el poder."
+  },
+  {
+   "subject": "vpr",
+   "predicate": "called",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "value": "Montañeses",
+   "date": "1834",
+   "speaker": "litigant",
+   "term": "montañeses",
+   "quote": "montañeses"
+  },
+  {
+   "subject": "vpr",
+   "predicate": "takes_part_in",
+   "source": "lla",
+   "page": "pp. 21-22 del PDF",
+   "object": "e34",
+   "date": "1834",
+   "speaker": "clerk",
+   "value": "petitioner",
+   "quote": "nos han quitado el uso de dicho aprovechamiento"
+  },
+  {
+   "subject": "vpr",
+   "predicate": "takes_part_in",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "object": "m34",
+   "date": "1834",
+   "speaker": "clerk",
+   "value": "defendant",
+   "quote": "montañeses"
+  },
+  {
+   "subject": "vpr",
+   "predicate": "takes_part_in",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "object": "n31",
+   "date": "1831",
+   "speaker": "clerk",
+   "value": "author",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "vpr",
+   "predicate": "testimony",
+   "source": "lla",
+   "page": "pp. 21-22 del PDF",
+   "value": "Siempre pasaron el verano en Torrestío y el invierno en Pruvia y en Lugo",
+   "date": "1834",
+   "quote": "tanto los que otorgan como sus predecesores, residentes en la parroquia de Pruvia de ynmemorial tiempo a esta parte emberaramos en Torrestío y embernimos en la referida Pruvia y Lugo",
+   "speaker": "self"
+  },
+  {
+   "subject": "vpr",
+   "predicate": "testimony",
+   "source": "lla",
+   "page": "pp. 21-22 del PDF",
+   "value": "No es justo que los obliguen a pagar la cuota antigua cuando les han quitado los pastos",
+   "date": "1834",
+   "quote": "nos apremian por ello los mayordomos de la fábrica de Lugo, lo que no es justo",
+   "speaker": "self"
+  },
+  {
+   "subject": "vpr",
+   "predicate": "vecino_of",
+   "source": "lla",
+   "page": "pp. 21-22 del PDF",
+   "value": "Torrestío (León)",
+   "date": "1834",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "vpr",
+   "predicate": "resides_in",
+   "source": "lla",
+   "page": "pp. 21-22 del PDF",
+   "value": "Pruvia (Llanera, Asturias)",
+   "date": "1834",
+   "speaker": "self",
+   "quote": "residentes en la parroquia de Pruvia"
+  },
+  {
+   "subject": "m34",
+   "predicate": "responds_to",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "object": "n31",
+   "date": "1834",
+   "speaker": "scholar",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "jal",
+   "predicate": "takes_part_in",
+   "source": "lla",
+   "page": "p. 20 del PDF",
+   "object": "j45",
+   "date": "1845",
+   "speaker": "clerk",
+   "value": "author",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "jal",
+   "predicate": "birth",
+   "source": "lla",
+   "page": "p. 20 del PDF",
+   "date": "..1823-02-02",
+   "date_kind": "unknown",
+   "place": "Pruvia (Llanera, Asturias)",
+   "quote": "que yo nací en la expresada Pruvia",
+   "speaker": "self"
+  },
+  {
+   "subject": "jal",
+   "predicate": "baptism",
+   "source": "lla",
+   "page": "p. 20 del PDF",
+   "date": "1823-02-02",
+   "place": "Pruvia (Llanera, Asturias)",
+   "quote": "que yo nací en la expresada Pruvia y me bauticé en la Iglesia paroquial de la misma el día de la Purificación de Na. Sra., el dos de febrero del año 1823",
+   "speaker": "self"
+  },
+  {
+   "subject": "jal",
+   "predicate": "vecino_of",
+   "source": "lla",
+   "page": "p. 20 del PDF",
+   "value": "Torrestío (León)",
+   "date": "1845",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "jal",
+   "predicate": "resides_in",
+   "source": "lla",
+   "page": "p. 20 del PDF",
+   "value": "Pruvia (Llanera, Asturias)",
+   "date": "1845",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "jal",
+   "predicate": "group",
+   "source": "lla",
+   "page": "p. 20 del PDF",
+   "value": "COM.VAQUEIRO",
+   "date": "1845",
+   "speaker": "scholar",
+   "modality": "deduced",
+   "stance": "affirms",
+   "note": "No transcription: lo deduce el autor por la braña donde vive y por el apellido, o por ser vecino de Torrestío."
+  },
+  {
+   "subject": "jal",
+   "predicate": "testimony",
+   "source": "lla",
+   "page": "p. 20 del PDF",
+   "value": "Ya había entrado en el sorteo de soldados en 1843 y 1844",
+   "date": "1845",
+   "quote": "Que en los sorteos celebrados en los años 1843 y 1844 en el mencionado concejo de Babia jugué mi suerte de soldado en el escrutinio que me correspondía",
+   "speaker": "self"
+  },
+  {
+   "subject": "fal",
+   "predicate": "godparent_of",
+   "source": "lla",
+   "page": "p. 20 del PDF",
+   "object": "jal",
+   "date": "1823-02-02",
+   "speaker": "clerk",
+   "quote": "cuyos mis padrinos fueron Francisco Alvarez y Ramona García, hoy difuntos y también vecinos del citado lugar de Torrestío"
+  },
+  {
+   "subject": "fal",
+   "predicate": "vecino_of",
+   "source": "lla",
+   "page": "p. 20 del PDF",
+   "value": "Torrestío (León)",
+   "date": "..1845",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "quote": "cuyos mis padrinos fueron Francisco Alvarez y Ramona García, hoy difuntos y también vecinos del citado lugar de Torrestío"
+  },
+  {
+   "subject": "rga",
+   "predicate": "godparent_of",
+   "source": "lla",
+   "page": "p. 20 del PDF",
+   "object": "jal",
+   "date": "1823-02-02",
+   "speaker": "clerk",
+   "quote": "cuyos mis padrinos fueron Francisco Alvarez y Ramona García, hoy difuntos y también vecinos del citado lugar de Torrestío"
+  },
+  {
+   "subject": "rga",
+   "predicate": "vecino_of",
+   "source": "lla",
+   "page": "p. 20 del PDF",
+   "value": "Torrestío (León)",
+   "date": "..1845",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "quote": "cuyos mis padrinos fueron Francisco Alvarez y Ramona García, hoy difuntos y también vecinos del citado lugar de Torrestío"
+  },
+  {
+   "subject": "ber",
+   "predicate": "group",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "value": "COM.VAQUEIRO",
+   "date": "1795",
+   "speaker": "scholar",
+   "modality": "recorded",
+   "stance": "affirms",
+   "term_unconfirmed": "vaquero",
+   "note": "No transcription: el estudio lo llama vaquero o vaquera al resumir la escritura."
+  },
+  {
+   "subject": "ber",
+   "predicate": "takes_part_in",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "object": "b95",
+   "date": "1795",
+   "speaker": "clerk",
+   "value": "author",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "ber",
+   "predicate": "vecino_of",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "value": "Torrestío (León)",
+   "date": "1795",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "ber",
+   "predicate": "resides_in",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "value": "Pruvia (Llanera, Asturias)",
+   "date": "1795",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "jer",
+   "predicate": "spouse_of",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "object": "ber",
+   "date": "..1795",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "quote": "ésta trajo de capital al matrimonio una vaca"
+  },
+  {
+   "subject": "mca",
+   "predicate": "spouse_of",
+   "source": "lla",
+   "page": "pp. 22-23 del PDF",
+   "object": "ber",
+   "date": "..1795",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "ber",
+   "predicate": "father_of",
+   "source": "lla",
+   "page": "pp. 22-23 del PDF",
+   "object": "mfe",
+   "date": "..1795",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "jer",
+   "predicate": "mother_of",
+   "source": "lla",
+   "page": "pp. 22-23 del PDF",
+   "object": "mfe",
+   "date": "..1795",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "jer",
+   "predicate": "property",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "value": "Trajo al casarse una vaca, un ternero, una potra y seis ovejas",
+   "date": "..1795",
+   "speaker": "clerk",
+   "money": [
+    {
+     "amount": "20 ducado",
+     "kind": "dowry"
+    },
+    {
+     "amount": "200 real",
+     "kind": "dowry"
+    },
+    {
+     "amount": "6 ducado",
+     "kind": "dowry"
+    }
+   ],
+   "date_kind": "within",
+   "quote": "ésta trajo de capital al matrimonio una vaca, un jato de valor veinte ducados, una potra preciada en doscientos reales, seis ovejas de valer seis ducados"
+  },
+  {
+   "subject": "mca",
+   "predicate": "property",
+   "source": "lla",
+   "page": "pp. 22-23 del PDF",
+   "value": "Trajo al casarse cuatro cabezas de ganado, seis ovejas y un cerdo",
+   "date": "..1795",
+   "speaker": "clerk",
+   "money": [
+    {
+     "amount": "60 ducado",
+     "kind": "dowry"
+    },
+    {
+     "amount": "6 ducado",
+     "kind": "dowry"
+    },
+    {
+     "amount": "80 real",
+     "kind": "dowry"
+    }
+   ],
+   "date_kind": "within",
+   "quote": "cuatro cabezas de ganado de valor 60 ducados, seis ovejas de valor 6 ducados"
+  },
+  {
+   "subject": "mfe",
+   "predicate": "property",
+   "source": "lla",
+   "page": "pp. 22-23 del PDF",
+   "value": "Su padre le dio como dote ovejas merinas, una yegua, dos vacas, una novilla y un cerdo",
+   "date": "..1795",
+   "speaker": "clerk",
+   "money": [
+    {
+     "amount": "400 real",
+     "kind": "dowry"
+    }
+   ],
+   "date_kind": "within",
+   "quote": "para el dote ovejas merinas por valor de 400 rs."
+  },
+  {
+   "subject": "rmo",
+   "predicate": "takes_part_in",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "object": "ram",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "value": "author",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "rmo",
+   "predicate": "group",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "value": "COM.VAQUEIRO",
+   "date": "1837..1879",
+   "speaker": "scholar",
+   "modality": "deduced",
+   "stance": "affirms",
+   "note": "No transcription: lo deduce el autor por la braña donde vive y por el apellido, o por ser vecino de Torrestío.",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mrf",
+   "predicate": "takes_part_in",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "object": "ram",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "value": "author",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "mrf",
+   "predicate": "group",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "value": "COM.VAQUEIRO",
+   "date": "1837..1879",
+   "speaker": "scholar",
+   "modality": "deduced",
+   "stance": "affirms",
+   "note": "No transcription: lo deduce el autor por la braña donde vive y por el apellido, o por ser vecino de Torrestío.",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jaf",
+   "predicate": "takes_part_in",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "object": "ram",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "value": "beneficiary",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "jaf",
+   "predicate": "group",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "value": "COM.VAQUEIRO",
+   "date": "1837..1879",
+   "speaker": "scholar",
+   "modality": "deduced",
+   "stance": "affirms",
+   "note": "No transcription: lo deduce el autor por la braña donde vive y por el apellido, o por ser vecino de Torrestío.",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mrf",
+   "predicate": "spouse_of",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "object": "rmo",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "rmo",
+   "predicate": "father_of",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "object": "jaf",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "mrf",
+   "predicate": "mother_of",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "object": "jaf",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "rmo",
+   "predicate": "vecino_of",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "value": "Torrestío (León)",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "rmo",
+   "predicate": "resides_in",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "value": "Villardebeyo (Llanera, Asturias)",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "mrf",
+   "predicate": "vecino_of",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "value": "Torrestío (León)",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "mrf",
+   "predicate": "resides_in",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "value": "Villardebeyo (Llanera, Asturias)",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "jaf",
+   "predicate": "property",
+   "source": "lla",
+   "page": "p. 22 del PDF",
+   "value": "La tercera parte de la casa de Torrestío, el prado de Valverde y la finca de las Lombas",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "quote": "la tercera parte de la casa que habitan en Torrestío, un prado en este término, nominado Valverde, y una finca nominada las Lombas, sita en Torrestío, de sembradura cuatro copines de pan"
+  },
+  {
+   "subject": "pal",
+   "predicate": "group",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "value": "COM.VAQUEIRO",
+   "date": "1837..1879",
+   "speaker": "scholar",
+   "modality": "recorded",
+   "stance": "affirms",
+   "term_unconfirmed": "vaquero",
+   "note": "No transcription: el estudio lo llama vaquero o vaquera al resumir la escritura.",
+   "date_kind": "within"
+  },
+  {
+   "subject": "tbl",
+   "predicate": "group",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "value": "COM.VAQUEIRO",
+   "date": "1837..1879",
+   "speaker": "scholar",
+   "modality": "recorded",
+   "stance": "affirms",
+   "term_unconfirmed": "vaquero",
+   "note": "No transcription: el estudio lo llama vaquero o vaquera al resumir la escritura.",
+   "date_kind": "within"
+  },
+  {
+   "subject": "tal",
+   "predicate": "group",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "value": "COM.VAQUEIRO",
+   "date": "1837..1879",
+   "speaker": "scholar",
+   "modality": "recorded",
+   "stance": "affirms",
+   "term_unconfirmed": "vaquero",
+   "note": "No transcription: el estudio lo llama vaquero o vaquera al resumir la escritura.",
+   "date_kind": "within"
+  },
+  {
+   "subject": "tbl",
+   "predicate": "spouse_of",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "object": "pal",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "tal",
+   "predicate": "mother_of",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "object": "mfi",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "mfi",
+   "predicate": "spouse_of",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "object": "fri",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "fga",
+   "predicate": "father_of",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "object": "fgh",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "fga",
+   "predicate": "father_of",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "object": "rgl",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "rgl",
+   "predicate": "sibling_of",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "object": "fgh",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "pal",
+   "predicate": "resides_in",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "value": "Pruvia (Llanera, Asturias)",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "tbl",
+   "predicate": "resides_in",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "value": "San Martín de Anes (Siero, Asturias)",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "tal",
+   "predicate": "resides_in",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "value": "San Martín de Anes (Siero, Asturias)",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "fri",
+   "predicate": "resides_in",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "value": "Villardebeyo (Llanera, Asturias)",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "fga",
+   "predicate": "resides_in",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "value": "Pruvia (Llanera, Asturias)",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "pal",
+   "predicate": "vecino_of",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "value": "Torrestío (León)",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "tbl",
+   "predicate": "vecino_of",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "value": "Torrestío (León)",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "fga",
+   "predicate": "vecino_of",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "value": "Torrestío (León)",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "fga",
+   "predicate": "group",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "value": "COM.VAQUEIRO",
+   "date": "1837..1879",
+   "speaker": "scholar",
+   "modality": "deduced",
+   "stance": "affirms",
+   "note": "No transcription: lo deduce el autor por la braña donde vive y por el apellido, o por ser vecino de Torrestío.",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mfi",
+   "predicate": "property",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "value": "La mitad de la casa de labranza que su madre arrendaba a Pedro Salas Omañana",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "rgl",
+   "predicate": "other",
+   "source": "lla",
+   "page": "parte final, leído en la capa de texto del PDF",
+   "value": "Si morían sus padres, tendría una tierra de un día de bueyes y una habitación hasta casarse",
+   "date": "1837..1879",
+   "speaker": "clerk",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "par",
+   "predicate": "group",
+   "source": "lla",
+   "page": "p. 23 del PDF",
+   "value": "COM.VAQUEIRO",
+   "date": "1837..1879",
+   "speaker": "scholar",
+   "stance": "affirms",
+   "term_unconfirmed": "vaqueros",
+   "note": "No transcription: así los llama el estudio.",
+   "date_kind": "within"
+  },
+  {
+   "subject": "par",
+   "predicate": "other",
+   "source": "lla",
+   "page": "p. 23 del PDF",
+   "value": "En diez de las once parejas, los dos eran vecinos de Torrestío. Ninguno se casó con alguien de su misma parroquia",
+   "date": "1837..1879",
+   "speaker": "scholar",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "fpa",
+   "predicate": "takes_part_in",
+   "source": "nav",
+   "page": "nota 20",
+   "object": "c06",
+   "date": "1806-05",
+   "speaker": "clerk",
+   "value": "author",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "fpa",
+   "predicate": "group",
+   "source": "nav",
+   "page": "nota 20",
+   "value": "COM.VAQUEIRO",
+   "date": "1806-05",
+   "speaker": "scholar",
+   "modality": "deduced",
+   "stance": "affirms",
+   "note": "No transcription: lo deduce el autor por la braña donde vive y por el apellido, o por ser vecino de Torrestío."
+  },
+  {
+   "subject": "mga",
+   "predicate": "takes_part_in",
+   "source": "nav",
+   "page": "nota 20",
+   "object": "c06",
+   "date": "1806-05",
+   "speaker": "clerk",
+   "value": "author",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "mga",
+   "predicate": "group",
+   "source": "nav",
+   "page": "nota 20",
+   "value": "COM.VAQUEIRO",
+   "date": "1806-05",
+   "speaker": "scholar",
+   "modality": "deduced",
+   "stance": "affirms",
+   "note": "No transcription: lo deduce el autor por la braña donde vive y por el apellido, o por ser vecino de Torrestío."
+  },
+  {
+   "subject": "man",
+   "predicate": "takes_part_in",
+   "source": "nav",
+   "page": "nota 20",
+   "object": "c06",
+   "date": "1806-05",
+   "speaker": "clerk",
+   "value": "beneficiary",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "man",
+   "predicate": "group",
+   "source": "nav",
+   "page": "nota 20",
+   "value": "COM.VAQUEIRO",
+   "date": "1806-05",
+   "speaker": "scholar",
+   "modality": "deduced",
+   "stance": "affirms",
+   "note": "No transcription: lo deduce el autor por la braña donde vive y por el apellido, o por ser vecino de Torrestío."
+  },
+  {
+   "subject": "fpp",
+   "predicate": "takes_part_in",
+   "source": "nav",
+   "page": "nota 20",
+   "object": "c06",
+   "date": "1806-05",
+   "speaker": "clerk",
+   "value": "beneficiary",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "fpp",
+   "predicate": "group",
+   "source": "nav",
+   "page": "nota 20",
+   "value": "COM.VAQUEIRO",
+   "date": "1806-05",
+   "speaker": "scholar",
+   "modality": "deduced",
+   "stance": "affirms",
+   "note": "No transcription: lo deduce el autor por la braña donde vive y por el apellido, o por ser vecino de Torrestío."
+  },
+  {
+   "subject": "fpa",
+   "predicate": "vecino_of",
+   "source": "nav",
+   "page": "nota 20",
+   "value": "Braña de Concernoso (Navia, Asturias)",
+   "date": "1806-05",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "mga",
+   "predicate": "vecino_of",
+   "source": "nav",
+   "page": "nota 20",
+   "value": "Braña de Concernoso (Navia, Asturias)",
+   "date": "1806-05",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "mga",
+   "predicate": "spouse_of",
+   "source": "nav",
+   "page": "nota 20",
+   "object": "fpa",
+   "date": "1806-05",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "fpa",
+   "predicate": "father_of",
+   "source": "nav",
+   "page": "nota 20",
+   "object": "man",
+   "date": "1806-05",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "mga",
+   "predicate": "mother_of",
+   "source": "nav",
+   "page": "nota 20",
+   "object": "man",
+   "date": "1806-05",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "fpa",
+   "predicate": "father_of",
+   "source": "nav",
+   "page": "nota 20",
+   "object": "fpp",
+   "date": "1806-05",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "mga",
+   "predicate": "mother_of",
+   "source": "nav",
+   "page": "nota 20",
+   "object": "fpp",
+   "date": "1806-05",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "man",
+   "predicate": "sibling_of",
+   "source": "nav",
+   "page": "nota 20",
+   "object": "fpp",
+   "date": "1806-05",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "man",
+   "predicate": "property",
+   "source": "nav",
+   "page": "nota 20",
+   "value": "Recibió 200 ducados al casarse. Debía devolverlos si se separaban de sus padres",
+   "date": "1806-05",
+   "speaker": "clerk",
+   "money": [
+    {
+     "amount": "200 ducado",
+     "kind": "dowry"
+    }
+   ],
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "mpa",
+   "predicate": "takes_part_in",
+   "source": "nav",
+   "page": "nota 21",
+   "object": "t09",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "value": "author",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "mpa",
+   "predicate": "group",
+   "source": "nav",
+   "page": "nota 21",
+   "value": "COM.VAQUEIRO",
+   "date": "1809-11",
+   "speaker": "scholar",
+   "modality": "deduced",
+   "stance": "affirms",
+   "note": "No transcription: lo deduce el autor por la braña donde vive y por el apellido, o por ser vecino de Torrestío."
+  },
+  {
+   "subject": "mpa",
+   "predicate": "vecino_of",
+   "source": "nav",
+   "page": "nota 21",
+   "value": "Vidural (Navia, Asturias)",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "mpa",
+   "predicate": "marital_status",
+   "source": "nav",
+   "page": "nota 21",
+   "value": "viudo",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "mpa",
+   "predicate": "mother_of",
+   "source": "nav",
+   "page": "nota 21",
+   "object": "gma",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gma",
+   "predicate": "other",
+   "source": "nav",
+   "page": "nota 21",
+   "value": "Estaba en la guerra contra los franceses",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gma",
+   "predicate": "marital_status",
+   "source": "nav",
+   "page": "nota 21",
+   "value": "soltero",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gma",
+   "predicate": "group",
+   "source": "nav",
+   "page": "nota 21",
+   "value": "COM.VAQUEIRO",
+   "date": "1809-11",
+   "speaker": "scholar",
+   "modality": "deduced",
+   "stance": "affirms",
+   "note": "No transcription: lo deduce el autor por la braña donde vive y por el apellido, o por ser vecino de Torrestío."
+  },
+  {
+   "subject": "gma",
+   "predicate": "takes_part_in",
+   "source": "nav",
+   "page": "nota 21",
+   "object": "t09",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "value": "beneficiary",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "mpa",
+   "predicate": "mother_of",
+   "source": "nav",
+   "page": "nota 21",
+   "object": "gpe",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gpe",
+   "predicate": "other",
+   "source": "nav",
+   "page": "nota 21",
+   "value": "Estaba en la guerra contra los franceses",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gpe",
+   "predicate": "marital_status",
+   "source": "nav",
+   "page": "nota 21",
+   "value": "soltero",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gpe",
+   "predicate": "group",
+   "source": "nav",
+   "page": "nota 21",
+   "value": "COM.VAQUEIRO",
+   "date": "1809-11",
+   "speaker": "scholar",
+   "modality": "deduced",
+   "stance": "affirms",
+   "note": "No transcription: lo deduce el autor por la braña donde vive y por el apellido, o por ser vecino de Torrestío."
+  },
+  {
+   "subject": "gpe",
+   "predicate": "takes_part_in",
+   "source": "nav",
+   "page": "nota 21",
+   "object": "t09",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "value": "beneficiary",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "mpa",
+   "predicate": "mother_of",
+   "source": "nav",
+   "page": "nota 21",
+   "object": "gju",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gju",
+   "predicate": "other",
+   "source": "nav",
+   "page": "nota 21",
+   "value": "Se había ido a Madrid hacía años y no se sabía dónde estaba",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gju",
+   "predicate": "marital_status",
+   "source": "nav",
+   "page": "nota 21",
+   "value": "soltero",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gju",
+   "predicate": "group",
+   "source": "nav",
+   "page": "nota 21",
+   "value": "COM.VAQUEIRO",
+   "date": "1809-11",
+   "speaker": "scholar",
+   "modality": "deduced",
+   "stance": "affirms",
+   "note": "No transcription: lo deduce el autor por la braña donde vive y por el apellido, o por ser vecino de Torrestío."
+  },
+  {
+   "subject": "gju",
+   "predicate": "takes_part_in",
+   "source": "nav",
+   "page": "nota 21",
+   "object": "t09",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "value": "beneficiary",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "mpa",
+   "predicate": "mother_of",
+   "source": "nav",
+   "page": "nota 21",
+   "object": "gjo",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gjo",
+   "predicate": "other",
+   "source": "nav",
+   "page": "nota 21",
+   "value": "Era el menor y vivía con su madre",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gjo",
+   "predicate": "marital_status",
+   "source": "nav",
+   "page": "nota 21",
+   "value": "soltero",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gjo",
+   "predicate": "group",
+   "source": "nav",
+   "page": "nota 21",
+   "value": "COM.VAQUEIRO",
+   "date": "1809-11",
+   "speaker": "scholar",
+   "modality": "deduced",
+   "stance": "affirms",
+   "note": "No transcription: lo deduce el autor por la braña donde vive y por el apellido, o por ser vecino de Torrestío."
+  },
+  {
+   "subject": "gjo",
+   "predicate": "takes_part_in",
+   "source": "nav",
+   "page": "nota 21",
+   "object": "t09",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "value": "beneficiary",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gma",
+   "predicate": "sibling_of",
+   "source": "nav",
+   "page": "nota 21",
+   "object": "gpe",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gma",
+   "predicate": "sibling_of",
+   "source": "nav",
+   "page": "nota 21",
+   "object": "gju",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gma",
+   "predicate": "sibling_of",
+   "source": "nav",
+   "page": "nota 21",
+   "object": "gjo",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gpe",
+   "predicate": "sibling_of",
+   "source": "nav",
+   "page": "nota 21",
+   "object": "gju",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gpe",
+   "predicate": "sibling_of",
+   "source": "nav",
+   "page": "nota 21",
+   "object": "gjo",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "gju",
+   "predicate": "sibling_of",
+   "source": "nav",
+   "page": "nota 21",
+   "object": "gjo",
+   "date": "1809-11",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "vga",
+   "predicate": "takes_part_in",
+   "source": "nav",
+   "page": "nota 28",
+   "object": "g13",
+   "date": "1813",
+   "speaker": "clerk",
+   "value": "author",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "vga",
+   "predicate": "group",
+   "source": "nav",
+   "page": "nota 28",
+   "value": "COM.VAQUEIRO",
+   "date": "1813",
+   "speaker": "scholar",
+   "modality": "deduced",
+   "stance": "affirms",
+   "note": "No transcription: lo deduce el autor por la braña donde vive y por el apellido, o por ser vecino de Torrestío."
+  },
+  {
+   "subject": "vga",
+   "predicate": "vecino_of",
+   "source": "nav",
+   "page": "nota 28",
+   "value": "Braña de Monterizo (Tineo, Asturias)",
+   "date": "1813",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "vga",
+   "predicate": "marital_status",
+   "source": "nav",
+   "page": "nota 28",
+   "value": "viudo",
+   "date": "1813",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "vga",
+   "predicate": "property",
+   "source": "nav",
+   "page": "nota 28",
+   "value": "Medio huerto del Cavadoiro y un rebaño de cabras, que prometió a su futura mujer para el resto de su vida",
+   "date": "1813",
+   "speaker": "clerk",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "vna",
+   "predicate": "group",
+   "source": "nav",
+   "page": "texto",
+   "value": "COM.VAQUEIRO",
+   "date": "1775..1874",
+   "speaker": "scholar",
+   "stance": "affirms",
+   "term_unconfirmed": "vaqueiros",
+   "modality": "deduced",
+   "note": "No transcription: el autor los reconoce por la braña donde viven y por el apellido.",
+   "date_kind": "within"
+  },
+  {
+   "subject": "vna",
+   "predicate": "other",
+   "source": "nav",
+   "page": "texto",
+   "value": "Casi todos se casaban entre ellos",
+   "date": "1775..1874",
+   "speaker": "scholar",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "vna",
+   "predicate": "other",
+   "source": "nav",
+   "page": "texto",
+   "value": "La dote media era de 416 ducados, frente a 247 entre los demás campesinos. La media sale de solo 11 contratos",
+   "date": "1775..1874",
+   "speaker": "scholar",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "vna",
+   "predicate": "other",
+   "source": "nav",
+   "page": "texto",
+   "value": "Solo las novias vaqueiras llevaban ganado: vacas en 21 contratos, ovejas en 17 y cabras en 4",
+   "date": "1775..1874",
+   "speaker": "scholar",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  },
+  {
+   "subject": "vna",
+   "predicate": "other",
+   "source": "nav",
+   "page": "texto",
+   "value": "Ninguna mujer vaqueira de estos contratos fue elegida heredera principal",
+   "date": "1775..1874",
+   "speaker": "scholar",
+   "date_kind": "within",
+   "note": "No transcription: lo cuenta el estudio, que resume la escritura."
+  }
+ ],
+ "corrections": [],
+ "primary_sources": [
+  {
+   "source": "lla",
+   "event": "j45",
+   "reference": "Archivo Histórico de Asturias, protocolos notariales, caja 1911, f. 61",
+   "stated_by": "scholar"
+  },
+  {
+   "source": "lla",
+   "event": "e34",
+   "reference": "Archivo Histórico de Asturias, protocolos notariales, caja 1449, f. 11",
+   "stated_by": "scholar"
+  },
+  {
+   "source": "lla",
+   "event": "m34",
+   "reference": "Archivo Histórico de Asturias, protocolos notariales, caja 1449, f. 14",
+   "stated_by": "scholar"
+  },
+  {
+   "source": "lla",
+   "event": "b95",
+   "reference": "Archivo Histórico de Asturias, protocolos notariales, caja 1175",
+   "stated_by": "scholar"
+  },
+  {
+   "source": "lla",
+   "event": "ram",
+   "reference": "Archivo Histórico de Asturias, protocolos notariales, caja 2275",
+   "stated_by": "scholar"
+  },
+  {
+   "source": "nav",
+   "event": "c06",
+   "reference": "Archivo Histórico de Asturias, protocolos notariales, notario Juan Antonio Suárez, mayo de 1806",
+   "stated_by": "scholar"
+  },
+  {
+   "source": "nav",
+   "event": "t09",
+   "reference": "Archivo Histórico de Asturias, protocolos notariales, notario Juan Antonio Suárez, noviembre de 1809",
+   "stated_by": "scholar"
+  },
+  {
+   "source": "nav",
+   "event": "g13",
+   "reference": "Archivo Histórico de Asturias, protocolos notariales, notario Juan Antonio Suárez, 1813",
+   "stated_by": "scholar"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Cajas 1911 (ff. 6-7 y 61), 1449 (ff. 11 y 14), 1175, 2271 (ff. 53-54) y 2275 de los protocolos de Llanera: leer las escrituras de los vaqueros de Torrestío",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Llanera (Asturias)",
+   "seen_in": "Vaquero Iglesias, notas 23 a 38"
+  },
+  {
+   "what": "Vaquero Iglesias y Fernández Pérez, «Nuevos datos sobre la marginación de los vaqueiros de alzada», Astura 5 (1986), pp. 11-24",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Asturias",
+   "seen_in": "Vaquero Iglesias, nota 34"
+  },
+  {
+   "what": "Pleitos sobre las brañas de Orticeda, Pontigo, Modreros y Casabalez (1609-1715). Ver si nombran vaqueiros",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Asturias",
+   "seen_in": "Archivos de Asturias, Casa de Valdecarzana, 6/14, 6/15, 6/24, 8/15 y 8/19"
+  }
+ ],
+ "readings": [
+  {
+   "source": "lla",
+   "images_read": "20-23",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
