@@ -1,0 +1,1939 @@
+{
+ "schema": 3,
+ "batch": "casas-correccion-26",
+ "study": "outside_lineage",
+ "created_on": "2026-12-25",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "casas-correccion-26/report.md"
+ ],
+ "sources": {
+  "gal": {
+   "shelfmark": "ARCHV, Causas secretas, caja 33,21",
+   "type": "case_file",
+   "date": "1784-12-31..1807-11-23",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/545082",
+   "method": "image"
+  },
+  "log": {
+   "shelfmark": "ARCHV, Gobierno de la Sala del Crimen, caja 25,4",
+   "type": "case_file",
+   "date": "1828-04-13..1830-08-31",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12959044",
+   "method": "image"
+  },
+  "val": {
+   "shelfmark": "AHN, Consejos, 12001, Exp.58",
+   "type": "case_file",
+   "date": "1810-06-30..1811-10-19",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3620919",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "yeb": {
+   "name": "Antonio Ignacio González Yebra",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Juez de la Chancillería de Valladolid. En 1784 escribió unas reglas para que las presas de la Galera hilaran.",
+   "spellings": [
+    "Antonio Gonzalez Yebra",
+    "Ant.o Ign.o Gonz.z Yebra"
+   ]
+  },
+  "mor": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Firmó en 1778 las reglas de la cárcel de mujeres de Madrid.",
+   "descriptor": "[conde de Mora, que firma las reglas de la Galera de Madrid, 1778]"
+  },
+  "san": {
+   "name": "Manuel Santos",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Fabricante de Valladolid que en 1784 debía dar la lana que hilaban las presas de la Galera."
+  },
+  "buc": {
+   "name": "Tomás Buchan Pulgar",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Escribano que copió en 1786 las reglas de la Galera de Valladolid.",
+   "spellings": [
+    "Thomas Buchan Pulgar"
+   ]
+  },
+  "eus": {
+   "name": "Eugenia Sangrador",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Convaleciente en el Hospital General de Valladolid en agosto de 1800. Dormía en la sala y hacía de madre de las enfermas, porque la titular estaba mala.",
+   "spellings": [
+    "Eugenia Sangradon"
+   ]
+  },
+  "vip": {
+   "name": "Vicenta de la Peña",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Convaleciente en el Hospital General de Valladolid en agosto de 1800. Ayudaba a Eugenia Sangrador a cuidar de las enfermas."
+  },
+  "anl": {
+   "name": "Antonio López",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Soldado del regimiento de infantería de Castilla. En agosto de 1800 estaba enfermo en el Hospital General de Valladolid."
+  },
+  "mai": {
+   "name": "Martín Infante",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Enfermo en el Hospital General de Valladolid. En agosto de 1800 llevaba dos meses en la cama número once."
+  },
+  "urb": {
+   "name": "Cayetano de Urbina",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Intendente y corregidor de Valladolid. En agosto de 1800 visitó el hospital para ver por qué no entraban más pobres."
+  },
+  "cor": {
+   "name": "Manuel Correa",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Médico titular del Hospital General de Valladolid. En 1800 contó que le habían mandado no admitir males sin cura."
+  },
+  "mua": {
+   "name": "Francisco Muñoz Álvarez",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Médico segundo del Hospital General de Valladolid en 1800.",
+   "spellings": [
+    "Francisco Muñoz Albarez"
+   ]
+  },
+  "isi": {
+   "name": "Isidro García",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Cirujano titular del Hospital General de Valladolid. En 1800 pidió que volvieran a tratar la sífilis."
+  },
+  "fru": {
+   "name": "Francisca Ruiz",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Presa en la Galera de Valladolid. En septiembre de 1806 tenía fiebre, la llevaron al hospital y no la admitieron.",
+   "life_story_es": "Francisca Ruiz estaba presa en la Galera de Valladolid. El 2 de septiembre de 1806 el médico certificó que tenía fiebre y que allí no podía curarse. Al día siguiente el alcaide la llevó, con Isabel Aguilar, al Hospital General. No la admitieron, aunque el protector de la cárcel prometió pagar. Después el obispo y el protector discutieron por carta durante semanas. Ningún papel dice si se curó ni por qué la habían encerrado."
+  },
+  "iag": {
+   "name": "Isabel Aguilar",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Presa en la Galera de Valladolid. En septiembre de 1806 estaba enferma de sífilis, la llevaron al hospital y no la admitieron."
+  },
+  "mai2": {
+   "name": "Agustín Félix Maio",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Médico de Valladolid y de su Galera. En 1806 certificó que dos presas enfermas debían ir al hospital."
+  },
+  "mod": {
+   "name": "Miguel Ramón Modet",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Juez de Valladolid y protector de la cárcel de mujeres. En 1806 defendió que el hospital recibiera a las presas enfermas."
+  },
+  "obi": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Obispo de Valladolid y patrono de su Hospital General. En 1806 no quiso que entraran presas enfermas sin pagar.",
+   "descriptor": "[Vicente, obispo de Valladolid, 1806]"
+  },
+  "muz": {
+   "name": "Antonio Muñoz",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Clérigo y administrador del Hospital General de Valladolid. En 1806 no admitió a dos presas enfermas."
+  },
+  "hoc": {
+   "name": "Francisco de Horcasitas",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Presidente de la Chancillería de Valladolid. En 1806 apoyó ante el Gobierno a las presas enfermas."
+  },
+  "mir": {
+   "name": "Matías Miró",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "En mayo de 1810 pidió encerrar a las prostitutas de Valencia en San Narciso y en la Torre de Serranos."
+  },
+  "jar": {
+   "name": "José Jarques",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "En mayo de 1810 pidió encerrar a las prostitutas de Valencia en San Narciso y en la Torre de Serranos. Su apellido se lee con alguna duda.",
+   "spellings": [
+    "José Tarques"
+   ]
+  },
+  "gmo": {
+   "name": "Gaspar Morera",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Síndico personero de Valencia. En 1810 firmó el primero la petición de una casa de corrección de mujeres."
+  },
+  "tab": {
+   "name": "Francisco Tabares de Ulloa",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Canónigo y director de la Casa de Misericordia de Valencia. En 1810 ofreció sitio para encerrar a mujeres.",
+   "spellings": [
+    "Francisco Tavares de Ulloa"
+   ]
+  },
+  "car": {
+   "name": "José Caro",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Capitán general de Valencia en 1810. Le gustó la idea de encerrar a las prostitutas y pidió un plan."
+  },
+  "mah": {
+   "name": "Manuel Mahamud",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Regente de la Audiencia de Valencia. En 1811 mandó a la Regencia el plan de la casa de corrección."
+  }
+ },
+ "collectives": {
+  "gal": {
+   "description_es": "Casa Galera de Valladolid, la cárcel de mujeres de la Chancillería",
+   "type": "prison",
+   "sex": "female",
+   "place": "Valladolid",
+   "date": "1784..1807",
+   "level": "main",
+   "source": "gal",
+   "page": "imágenes 2-146"
+  },
+  "r84": {
+   "description_es": "Mujeres presas en la Galera de Valladolid en 1784-1786. Algunas tenían a sus hijos con ellas. No se dan sus nombres",
+   "type": "people_named_together",
+   "sex": "female",
+   "place": "Valladolid",
+   "date": "1784..1786",
+   "level": "main",
+   "source": "gal",
+   "page": "imágenes 4-18 y 46-63"
+  },
+  "hos": {
+   "description_es": "Hospital General de la Resurrección de Valladolid, que dependía del obispo",
+   "type": "hospital",
+   "sex": "mixed",
+   "place": "Valladolid",
+   "date": "1800..1807",
+   "level": "connected",
+   "source": "gal",
+   "page": "imágenes 116-136"
+  },
+  "pob": {
+   "description_es": "Pobres enfermos de Valladolid a los que el hospital no admitió en 1800. No se dan sus nombres",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Valladolid",
+   "date": "1800",
+   "level": "main",
+   "source": "gal",
+   "page": "imagen 116 (f. 58)"
+  },
+  "r06": {
+   "description_es": "Mujeres presas en la Galera de Valladolid en 1806, cerca de sesenta. La mayor parte eran de fuera",
+   "type": "people_named_together",
+   "sex": "female",
+   "place": "Valladolid",
+   "date": "1806",
+   "level": "main",
+   "source": "gal",
+   "page": "imágenes 97-98 (f. 41v-42)"
+  },
+  "un4": {
+   "description_es": "Cuatro presas de la Galera a las que el hospital de Valladolid sí trató de sífilis, después de junio de 1806, porque el protector pagó. No se dan sus nombres",
+   "type": "people_named_together",
+   "sex": "female",
+   "place": "Valladolid",
+   "date": "1806",
+   "level": "main",
+   "source": "gal",
+   "page": "imágenes 97-98"
+  },
+  "jlo": {
+   "description_es": "Jóvenes de Logroño de las que un informe de 1827 dice que provocaban por la calle. No se dan sus nombres ni cuántas eran",
+   "type": "people_named_together",
+   "sex": "female",
+   "place": "Logroño",
+   "date": "1827..1828",
+   "level": "main",
+   "source": "log",
+   "page": "imagen 5 (f. 3)"
+  },
+  "pro": {
+   "description_es": "Mujeres del reino a las que las órdenes de 1829 y 1830 llaman “prostituidas”. No se dan nombres",
+   "type": "people_named_together",
+   "sex": "female",
+   "date": "1829..1830",
+   "level": "main",
+   "source": "log",
+   "page": "imágenes 9 y 21-22"
+  },
+  "mva": {
+   "description_es": "Mujeres de Valencia que unos vecinos quieren encerrar en 1810 porque las acusan de “prostitutas”. No se dan nombres",
+   "type": "people_named_together",
+   "sex": "female",
+   "place": "Valencia",
+   "date": "1810..1811",
+   "level": "main",
+   "source": "val",
+   "page": "imágenes 10 y 13"
+  },
+  "vec": {
+   "description_es": "Vecinos de Valencia que se llaman a sí mismos “celosos patricios” y piden en 1810 una casa de corrección de mujeres. Firman 25, algunos clérigos y nobles",
+   "type": "people_named_together",
+   "sex": "male",
+   "place": "Valencia",
+   "date": "1810..1811",
+   "level": "connected",
+   "source": "val",
+   "page": "imágenes 10-18"
+  }
+ },
+ "events": {
+  "m78": {
+   "title_es": "La Galera de Madrid tiene horario de convento, y grillos, esposas y mordazas para castigar",
+   "type": "RULE",
+   "date": "1778-05-22",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "gal",
+   "page": "imágenes 24-26 (ff. 12-13)",
+   "description_es": "El conde de Mora firma cómo se vive en la cárcel de mujeres de Madrid. Se levantan a las cinco en verano y a las seis en invierno, van a misa y pasan el día hilando o haciendo calcetas mientras repasan la doctrina. Comen oyendo leer. Las encierran con llave después de comer y por la noche. En cada sala vigila una presa de confianza, la celadora. El alcaide puede castigar, pero tiene que avisar al protector, y a las 24 horas a los jueces.",
+   "places_affected": [
+    {
+     "place": "Madrid"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "LEG.PRISONER"
+    },
+    {
+     "domain": "worship",
+     "direction": "maintains",
+     "mechanism": "settle",
+     "basis": "text",
+     "group_code": "LEG.PRISONER"
+    },
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "group_code": "LEG.PRISONER"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "i84": {
+   "title_es": "El gobernador de las Salas escribe unas reglas para que las presas de Valladolid hilen",
+   "type": "RULE",
+   "date": "1784-12-31",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "gal",
+   "page": "imágenes 4-18 (ff. 1-8)",
+   "description_es": "Antonio González Yebra propone 26 reglas. Separa en otro piso a las castigadas “por causas de incontinencia”. Todas hilarán lana o lino. Tres partes de lo que ganen serán para pagar la casa y al alcaide, y la cuarta para ellas, para vestirse y tener algo al salir. A la que pierda lana se le descuenta de la comida. Manda que haya una cárcel dentro de la cárcel, con cepo. Las envía al Consejo de Castilla para que las apruebe.",
+   "impacts": [
+    {
+     "domain": "occupation",
+     "direction": "mixed",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "group_code": "LEG.PRISONER"
+    },
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "LEG.PRISONER"
+    },
+    {
+     "domain": "property",
+     "direction": "mixed",
+     "mechanism": "tax",
+     "basis": "text",
+     "group_code": "LEG.PRISONER"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "i86": {
+   "title_es": "Los jueces de Valladolid rehacen las reglas de la Galera y el Consejo nunca responde",
+   "type": "RULE",
+   "date": "1785-01-14..1786-06-02",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "gal",
+   "page": "imágenes 19-71 (ff. 9-29)",
+   "description_es": "El Consejo pide parecer a los alcaldes de Madrid. En septiembre de 1785 manda juntar las reglas de las dos cárceles en una sola. La nueva versión, de abril de 1786, tiene 34 reglas. Todas vestirán igual, con sayal o paño grueso de Astudillo y sin hebillas en los zapatos. Rezarán, comerán en silencio e hilarán. La junta podrá perdonarles parte de la condena, sobre todo a las encerradas “por causas de libiandad”. El fiscal no ve problema, pero el expediente vuelve al archivo sin decisión, porque nadie lo reclamó.",
+   "date_kind": "duration",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "maintains",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "LEG.PRISONER"
+    },
+    {
+     "domain": "occupation",
+     "direction": "mixed",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "group_code": "LEG.PRISONER"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "h00": {
+   "title_es": "Pobres enfermos mueren en las calles de Valladolid porque los hospitales no los admiten",
+   "type": "RELIEF",
+   "date": "1800-08-18..1801-03-20",
+   "place": "Valladolid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "gal",
+   "page": "imágenes 110-136 (ff. 55-68)",
+   "description_es": "La Chancillería oye que los hospitales no reciben a todos los pobres y que alguno ha muerto en la calle sin ayuda. El corregidor visita el Hospital General de la Resurrección y cuenta dieciséis mujeres en una sala pensada para ocho. El Ayuntamiento culpa al obispado, que manda en el hospital, de dejar las camas en cuarenta y no admitir males largos. Llevan cuatro años sin tratar la sífilis. En marzo de 1801 los jueces dejan el asunto al corregidor.",
+   "date_kind": "duration",
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "POV.POOR"
+    },
+    {
+     "domain": "institutional_access",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "POV.POOR"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "g06": {
+   "title_es": "El hospital de Valladolid rechaza a dos presas enfermas, aunque el protector ofrece pagar",
+   "type": "RELIEF",
+   "date": "1806-09-02..1806-09-17",
+   "place": "Valladolid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "gal",
+   "page": "imágenes 72-101 (ff. 30-43)",
+   "description_es": "El médico de la Galera dice que Francisca Ruiz e Isabel Aguilar no pueden curarse en la cárcel. El 3 de septiembre las llevan a la puerta del Hospital General y las hacen volver. El administrador solo obedece al obispo. El protector, Miguel Ramón Modet, escribe que echarlas es contrario a la humanidad. El obispo contesta que no hay dinero y que los jueces le deben quince mil reales por otros presos. Los dos escriben a Madrid. El papel no dice qué fue de las dos mujeres.",
+   "date_kind": "several_dates",
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "LEG.PRISONER"
+    },
+    {
+     "domain": "institutional_access",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "LEG.PRISONER"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "c07": {
+   "title_es": "El Consejo pide informe sobre las presas enfermas de Valladolid y los jueces lo aplazan",
+   "type": "JURISDICTION",
+   "date": "1806-10-26..1807-11-23",
+   "place": "Valladolid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "gal",
+   "page": "imágenes 104-105 y 138-146",
+   "description_es": "El rey pasa al Consejo las cartas del obispo y del protector. En junio de 1807 el Consejo pide informe a la Chancillería. En agosto los fiscales de Valladolid dicen que la regla que cita el protector no está en las ordenanzas que tienen, y piden verla. Quieren saber también qué se pagó otras veces por las enfermas. Los jueces lo aceptan el 23 de noviembre. El expediente acaba ahí.",
+   "date_kind": "duration",
+   "speaker": "administration"
+  },
+  "l28": {
+   "title_es": "El rey manda encerrar a las jóvenes “de clase inferior” de Logroño y pide prudencia con los demás",
+   "type": "RULE",
+   "date": "1828-02-20",
+   "place": "Logroño",
+   "place_role": "took_effect",
+   "reality": "ordered",
+   "level": "main",
+   "source": "log",
+   "page": "imágenes 5-8 (ff. 3-4)",
+   "description_es": "Alguien se queja de que en Logroño unas jóvenes provocan en calles y paseos. El rey manda que a las de clase inferior que sigan así las metan en la Casa de Misericordia hasta que den pruebas de arrepentirse. A las parejas que viven juntas sin casarse hay que avisarlas antes con cautela. Si no hacen caso, las castigarán sin juicio. Prohíbe a los soldados ir en público con mujeres. Y al corregidor le manda dejar el trato con liberales. Se extiende a todo el reino.",
+   "places_affected": [
+    {
+     "place": "Logroño"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "OCC.SEX_SELLER"
+    },
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "insult",
+     "basis": "text",
+     "group_code": "OCC.SEX_SELLER"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "l29": {
+   "title_es": "El rey deja que la policía persiga a las prostitutas y las encierre",
+   "type": "RULE",
+   "date": "1829-02-28",
+   "place": "Madrid",
+   "place_role": "took_effect",
+   "reality": "ordered",
+   "level": "main",
+   "source": "log",
+   "page": "imágenes 9-10 (f. 5)",
+   "description_es": "Lo piden los jefes de policía de Granada y de Extremadura, que hablan de Granada y de Badajoz. Hasta entonces era cosa de los jueces. La policía puede mandarlas a casas de corrección o a donde le parezca. Eso sí, no puede pagar con el dinero de la policía.",
+   "places_affected": [
+    {
+     "place": "Granada"
+    },
+    {
+     "place": "Badajoz"
+    },
+    {
+     "place": "Valladolid"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "OCC.SEX_SELLER"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "l30": {
+   "title_es": "El rey quita a la policía el poder de castigar a las prostitutas, porque no había juicio ni defensa",
+   "type": "RULE",
+   "date": "1830-08-12",
+   "place": "Madrid",
+   "place_role": "took_effect",
+   "reality": "ordered",
+   "level": "main",
+   "source": "log",
+   "page": "imágenes 17-24 (ff. 9-12)",
+   "description_es": "El Consejo avisó el 15 de julio de que la policía no podía seguir los pasos de la ley ni dejar que las acusadas se defendieran. El rey anula su orden de 1829. Desde ahora las castigan otra vez los jueces.",
+   "places_affected": [
+    {
+     "place": "Valladolid"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "mixed",
+     "mechanism": "protect",
+     "basis": "text",
+     "group_code": "OCC.SEX_SELLER"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "v10": {
+   "title_es": "Vecinos de Valencia piden una casa para encerrar y enseñar a las mujeres “extraviadas”",
+   "type": "ASSOCIATION",
+   "date": "1810-05-07..1811-10-19",
+   "place": "Valencia",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "val",
+   "page": "imágenes 1-29",
+   "description_es": "En plena guerra, Matías Miró y José Jarques piden al capitán general encerrar a las prostitutas en San Narciso y en la Torre de Serranos. Otros vecinos lo cambian por una casa de corrección que pagarían ellos, dentro de la Casa de Misericordia. No quieren que cause infamia, y piensan también en jóvenes pobres que aún no lo son. La Audiencia la aprueba, pero en otro edificio, para apartarlas de las niñas huérfanas. El 19 de octubre de 1811 el Consejo la deja para tiempos de paz.",
+   "date_kind": "duration",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "OCC.SEX_SELLER"
+    },
+    {
+     "domain": "occupation",
+     "direction": "mixed",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "group_code": "OCC.SEX_SELLER"
+    },
+    {
+     "domain": "honour",
+     "direction": "mixed",
+     "mechanism": "protect",
+     "basis": "text",
+     "group_code": "OCC.SEX_SELLER"
+    }
+   ],
+   "speaker": "administration"
+  }
+ },
+ "claims": [
+  {
+   "subject": "r84",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imágenes 4-14 (ff. 1-6)",
+   "object": "i84",
+   "value": "affected",
+   "date": "1784-12-31",
+   "speaker": "administration"
+  },
+  {
+   "subject": "r84",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imágenes 46-63 (ff. 18-26)",
+   "object": "i86",
+   "value": "affected",
+   "date": "1786-04-01",
+   "speaker": "administration"
+  },
+  {
+   "subject": "r84",
+   "predicate": "group",
+   "source": "gal",
+   "page": "imágenes 4-14 (ff. 1-6)",
+   "value": "LEG.PRISONER",
+   "term": "reclusas",
+   "stance": "affirms",
+   "date": "1784-12-31",
+   "speaker": "administration"
+  },
+  {
+   "subject": "r84",
+   "predicate": "called",
+   "source": "gal",
+   "page": "imagen 46 (f. 18)",
+   "value": "Mujeres vagas y ociosas",
+   "term": "mugeres vagas y ociosas",
+   "stance": "affirms",
+   "grounds": [
+    "conduct",
+    "way_of_life"
+   ],
+   "date": "1786-04-01",
+   "speaker": "judge"
+  },
+  {
+   "subject": "r84",
+   "predicate": "occupation",
+   "source": "gal",
+   "page": "imagen 53 (f. 21v)",
+   "value": "Hilanderas de lana y lino en la cárcel",
+   "term": "algunas reclusas que ilan lino mui bien",
+   "date": "1784..1786",
+   "speaker": "judge",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "r84",
+   "predicate": "other",
+   "source": "gal",
+   "page": "imagen 61 (f. 25v)",
+   "value": "Antes les daban ocho cuartos al día para comer, y cuatro a cada hijo que tenían con ellas. El juez prefería mandar al hospicio a los mayores de cuatro años",
+   "date": "1786-04-01",
+   "date_kind": "scope_only",
+   "speaker": "judge",
+   "quote": "aun que seria mexor pasar a el Hospicio los maiores de quatro años"
+  },
+  {
+   "subject": "r84",
+   "predicate": "other",
+   "source": "gal",
+   "page": "imágenes 16-18 (ff. 7-8)",
+   "value": "El juez dice que pasan mucho tiempo encerradas por sus relaciones con hombres, y que con una vida más dura bastaría menos",
+   "date": "1784-12-31",
+   "speaker": "judge",
+   "quote": "del largo tiempo q.e son detenidas por las fragilidades de la Carne"
+  },
+  {
+   "subject": "gal",
+   "predicate": "other",
+   "source": "gal",
+   "page": "imágenes 16-18 (ff. 7-8)",
+   "value": "Era la única para todo el distrito, porque los obispos de Zamora y Salamanca no querían presas en las suyas",
+   "date": "1784-12-31",
+   "date_kind": "scope_only",
+   "speaker": "judge",
+   "modality": "alleged"
+  },
+  {
+   "subject": "gal",
+   "predicate": "other",
+   "source": "gal",
+   "page": "imágenes 145 y 71",
+   "value": "El catálogo dice que el Consejo aprobó las reglas en 1785. El expediente dice que se recogió sin decisión. En 1807 los fiscales no encontraron en ellas la regla sobre el hospital",
+   "date": "1785..1807",
+   "speaker": "cataloguer",
+   "modality": "alleged",
+   "note": "El protector (1806) y el presidente de la Chancillería dicen también que el Consejo las había aprobado. Hay desacuerdo entre los papeles.",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "yeb",
+   "predicate": "occupation",
+   "source": "gal",
+   "page": "imágenes 28 y 42",
+   "value": "Gobernador de las Salas del Crimen de Valladolid",
+   "term": "Governador delas Salas del Crimen",
+   "date": "1784..1786",
+   "speaker": "administration",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "yeb",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imagen 14 (f. 6)",
+   "object": "i84",
+   "value": "author",
+   "date": "1784-12-31",
+   "speaker": "administration"
+  },
+  {
+   "subject": "yeb",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imágenes 42 y 66",
+   "object": "i86",
+   "value": "petitioner",
+   "date": "1785-10-12..1786-04-19",
+   "date_kind": "several_dates",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mor",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imagen 26 (f. 13)",
+   "object": "m78",
+   "value": "signatory",
+   "date": "1778-05-22",
+   "speaker": "administration"
+  },
+  {
+   "subject": "san",
+   "predicate": "occupation",
+   "source": "gal",
+   "page": "imagen 51 (f. 20v)",
+   "value": "Fabricante de tejidos de lana y barraganes",
+   "term": "fabricante de tegidos de lana, y barraganes",
+   "date": "1784..1786",
+   "speaker": "administration",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "san",
+   "predicate": "tied_to",
+   "source": "gal",
+   "page": "imagen 51 (f. 20v)",
+   "object": "r84",
+   "value": "Les daba la lana cada domingo y pagaba lo hilado",
+   "tie_kind": "work",
+   "modality": "ordered",
+   "date": "1784-12-31..1786-04-01",
+   "date_kind": "scope_only",
+   "speaker": "administration"
+  },
+  {
+   "subject": "buc",
+   "predicate": "occupation",
+   "source": "gal",
+   "page": "imagen 63 (f. 26v)",
+   "value": "Escribano de cámara",
+   "term": "escrivano de Camara",
+   "date": "1786-04-01",
+   "speaker": "administration"
+  },
+  {
+   "subject": "buc",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imagen 63 (f. 26v)",
+   "object": "i86",
+   "value": "clerk",
+   "date": "1786-04-01",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pob",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imagen 116 (f. 58)",
+   "object": "h00",
+   "value": "victim",
+   "date": "1800-08",
+   "modality": "alleged",
+   "harms": [
+    {
+     "code": "exclusion"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "pob",
+   "predicate": "group",
+   "source": "gal",
+   "page": "imagen 116 (f. 58)",
+   "value": "POV.POOR",
+   "term": "pobres enfermos",
+   "stance": "affirms",
+   "date": "1800-08-18",
+   "speaker": "judge"
+  },
+  {
+   "subject": "pob",
+   "predicate": "other",
+   "source": "gal",
+   "page": "imagen 129 (f. 64v)",
+   "value": "El corregidor tuvo que dar permisos para que parientes y vecinos pidieran limosna y los cuidaran en casa",
+   "date": "1800-08-22",
+   "date_kind": "scope_only",
+   "speaker": "judge",
+   "quote": "pidan Limosna p.r el Pueblo para el socorro en sus casas"
+  },
+  {
+   "subject": "hos",
+   "predicate": "other",
+   "source": "gal",
+   "page": "imagen 130 (f. 65)",
+   "value": "Una sala para tratar la sífilis llevaba cuatro años cerrada",
+   "date": "1796..1800",
+   "date_kind": "scope_only",
+   "speaker": "not_recorded",
+   "quote": "hacia quatro años, que no se daban"
+  },
+  {
+   "subject": "hos",
+   "predicate": "other",
+   "source": "gal",
+   "page": "imagen 121 (f. 60v)",
+   "value": "El Ayuntamiento dice que estaba en el lugar de una antigua mancebía",
+   "date": "1800-08-29",
+   "date_kind": "scope_only",
+   "speaker": "administration",
+   "quote": "que subcedio ala Mancebia, que en el mismo havia existido anteriormente"
+  },
+  {
+   "subject": "eus",
+   "predicate": "stays_in",
+   "source": "gal",
+   "page": "imagen 129 (f. 64v)",
+   "object": "hos",
+   "value": "patient",
+   "date": "1800-08-22",
+   "speaker": "administration"
+  },
+  {
+   "subject": "eus",
+   "predicate": "group",
+   "source": "gal",
+   "page": "imagen 129 (f. 64v)",
+   "value": "HEA.HOSPITALISED",
+   "term": "enfermas convalecientes",
+   "stance": "affirms",
+   "date": "1800-08-22",
+   "speaker": "administration"
+  },
+  {
+   "subject": "eus",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imagen 129 (f. 64v)",
+   "object": "h00",
+   "value": "witness",
+   "date": "1800-08-22",
+   "speaker": "self"
+  },
+  {
+   "subject": "vip",
+   "predicate": "stays_in",
+   "source": "gal",
+   "page": "imagen 129 (f. 64v)",
+   "object": "hos",
+   "value": "patient",
+   "date": "1800-08-22",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vip",
+   "predicate": "group",
+   "source": "gal",
+   "page": "imagen 129 (f. 64v)",
+   "value": "HEA.HOSPITALISED",
+   "term": "enfermas convalecientes",
+   "stance": "affirms",
+   "date": "1800-08-22",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vip",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imagen 129 (f. 64v)",
+   "object": "h00",
+   "value": "witness",
+   "date": "1800-08-22",
+   "speaker": "self"
+  },
+  {
+   "subject": "anl",
+   "predicate": "stays_in",
+   "source": "gal",
+   "page": "imagen 130 (f. 65)",
+   "object": "hos",
+   "value": "patient",
+   "date": "1800-08-22",
+   "speaker": "administration"
+  },
+  {
+   "subject": "anl",
+   "predicate": "group",
+   "source": "gal",
+   "page": "imagen 130 (f. 65)",
+   "value": "HEA.HOSPITALISED",
+   "term": "enfermo",
+   "stance": "affirms",
+   "date": "1800-08-22",
+   "speaker": "administration"
+  },
+  {
+   "subject": "anl",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imagen 130 (f. 65)",
+   "object": "h00",
+   "value": "witness",
+   "date": "1800-08-22",
+   "speaker": "self"
+  },
+  {
+   "subject": "mai",
+   "predicate": "stays_in",
+   "source": "gal",
+   "page": "imagen 130 (f. 65)",
+   "object": "hos",
+   "value": "patient",
+   "date": "1800-08-22",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mai",
+   "predicate": "group",
+   "source": "gal",
+   "page": "imagen 130 (f. 65)",
+   "value": "HEA.HOSPITALISED",
+   "term": "enfermo",
+   "stance": "affirms",
+   "date": "1800-08-22",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mai",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imagen 130 (f. 65)",
+   "object": "h00",
+   "value": "witness",
+   "date": "1800-08-22",
+   "speaker": "self"
+  },
+  {
+   "subject": "eus",
+   "predicate": "occupation",
+   "source": "gal",
+   "page": "imagen 129 (f. 64v)",
+   "value": "Hacía de madre de las enfermas en el hospital",
+   "term": "hacia de Madre delas Enfermas",
+   "date": "1800-08-22",
+   "speaker": "self"
+  },
+  {
+   "subject": "vip",
+   "predicate": "tied_to",
+   "source": "gal",
+   "page": "imagen 129 (f. 64v)",
+   "object": "eus",
+   "value": "La ayudaba a cuidar de las enfermas",
+   "tie_kind": "work",
+   "date": "1800-08-22",
+   "speaker": "self"
+  },
+  {
+   "subject": "eus",
+   "predicate": "testimony",
+   "source": "gal",
+   "page": "imagen 130 (f. 65)",
+   "value": "Dice con Vicenta de la Peña que no entraban más mujeres porque no cabían ni había más camas",
+   "date": "1800-08-22",
+   "speaker": "self"
+  },
+  {
+   "subject": "vip",
+   "predicate": "testimony",
+   "source": "gal",
+   "page": "imagen 130 (f. 65)",
+   "value": "Dice con Eugenia Sangrador que no entraban más mujeres porque no cabían ni había más camas",
+   "date": "1800-08-22",
+   "speaker": "self"
+  },
+  {
+   "subject": "anl",
+   "predicate": "occupation",
+   "source": "gal",
+   "page": "imagen 130 (f. 65)",
+   "value": "Soldado del regimiento de infantería de Castilla",
+   "term": "Soldado del Regim.to de Infanteria de Castilla",
+   "date": "1800-08-22",
+   "speaker": "self"
+  },
+  {
+   "subject": "mai",
+   "predicate": "testimony",
+   "source": "gal",
+   "page": "imagen 130 (f. 65)",
+   "value": "Vio cerrar la sala de cirugía y juntar a todos los enfermos en la suya. La abrieron a los seis u ocho días, cuando llegaron soldados",
+   "date": "1800-08-22",
+   "speaker": "self"
+  },
+  {
+   "subject": "urb",
+   "predicate": "occupation",
+   "source": "gal",
+   "page": "imagen 128 (f. 64)",
+   "value": "Intendente y corregidor de Valladolid",
+   "term": "Intendente General",
+   "date": "1800-08",
+   "speaker": "administration"
+  },
+  {
+   "subject": "urb",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imágenes 128-131",
+   "object": "h00",
+   "value": "enforcer",
+   "date": "1800-08-22",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cor",
+   "predicate": "occupation",
+   "source": "gal",
+   "page": "imágenes 131-133",
+   "value": "Médico titular del hospital",
+   "term": "Medico titular del Hospital General",
+   "date": "1800-08-23",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cor",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imágenes 131-133 (ff. 65v-66v)",
+   "object": "h00",
+   "value": "witness",
+   "date": "1800-08-23",
+   "speaker": "self"
+  },
+  {
+   "subject": "cor",
+   "predicate": "testimony",
+   "source": "gal",
+   "page": "imagen 132 (f. 66)",
+   "value": "Dice que les mandaron no admitir pobres con males incurables y largos, y que no sabe quién cerró la sala",
+   "date": "1800-08-23",
+   "speaker": "self",
+   "quote": "cuios males son incurables y duraderos"
+  },
+  {
+   "subject": "mua",
+   "predicate": "occupation",
+   "source": "gal",
+   "page": "imágenes 133-134",
+   "value": "Médico segundo del hospital",
+   "term": "Medico segundo del Hospital",
+   "date": "1800-08-23",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mua",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imágenes 133-134",
+   "object": "h00",
+   "value": "witness",
+   "date": "1800-08-23",
+   "speaker": "self"
+  },
+  {
+   "subject": "isi",
+   "predicate": "occupation",
+   "source": "gal",
+   "page": "imagen 134 (f. 67)",
+   "value": "Cirujano titular del hospital",
+   "term": "Cirujano titular del Hospital",
+   "date": "1800-08-23",
+   "speaker": "administration"
+  },
+  {
+   "subject": "isi",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imágenes 134-135 (f. 67)",
+   "object": "h00",
+   "value": "witness",
+   "date": "1800-08-23",
+   "speaker": "self"
+  },
+  {
+   "subject": "isi",
+   "predicate": "testimony",
+   "source": "gal",
+   "page": "imagen 135 (f. 67v)",
+   "value": "Cree que el remedio contra la sífilis se dejó de dar por caro, y que convendría darlo porque había mucha gente pobre enferma",
+   "date": "1800-08-23",
+   "speaker": "self",
+   "quote": "por que este remedio es costosisimo"
+  },
+  {
+   "subject": "fru",
+   "predicate": "stays_in",
+   "source": "gal",
+   "page": "imagen 88 (f. 37)",
+   "object": "gal",
+   "value": "prisoner",
+   "date": "1806-09-02",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fru",
+   "predicate": "group",
+   "source": "gal",
+   "page": "imagen 88 (f. 37)",
+   "value": "LEG.PRISONER",
+   "term": "Reclusas",
+   "stance": "affirms",
+   "date": "1806-09-02",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fru",
+   "predicate": "health",
+   "source": "gal",
+   "page": "imagen 88 (f. 37)",
+   "value": "Fiebre que el médico llama “eptica”",
+   "term": "fiebre eptica",
+   "date": "1806-09-02",
+   "speaker": "witness",
+   "speaker_id": "mai2"
+  },
+  {
+   "subject": "fru",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imágenes 72-99",
+   "object": "g06",
+   "value": "victim",
+   "date": "1806-09-03",
+   "harms": [
+    {
+     "code": "exclusion"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "no_known_end"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "fru",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imágenes 138-146",
+   "object": "c07",
+   "value": "affected",
+   "date": "1807",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fru",
+   "predicate": "was_in",
+   "source": "gal",
+   "page": "imágenes 72-73 (f. 30)",
+   "value": "Valladolid",
+   "presence": "present",
+   "date": "1806-09-03",
+   "note": "Llegó hasta la puerta del Hospital General y la hicieron volver a la cárcel.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "iag",
+   "predicate": "stays_in",
+   "source": "gal",
+   "page": "imagen 88 (f. 37)",
+   "object": "gal",
+   "value": "prisoner",
+   "date": "1806-09-02",
+   "speaker": "administration"
+  },
+  {
+   "subject": "iag",
+   "predicate": "group",
+   "source": "gal",
+   "page": "imagen 88 (f. 37)",
+   "value": "LEG.PRISONER",
+   "term": "Reclusas",
+   "stance": "affirms",
+   "date": "1806-09-02",
+   "speaker": "administration"
+  },
+  {
+   "subject": "iag",
+   "predicate": "health",
+   "source": "gal",
+   "page": "imagen 88 (f. 37)",
+   "value": "Reumatismo crónico causado por la sífilis, según el médico",
+   "term": "Reumatismo cronico sifilitico",
+   "date": "1806-09-02",
+   "speaker": "witness",
+   "speaker_id": "mai2"
+  },
+  {
+   "subject": "iag",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imágenes 72-99",
+   "object": "g06",
+   "value": "victim",
+   "date": "1806-09-03",
+   "harms": [
+    {
+     "code": "exclusion"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "no_known_end"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "iag",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imágenes 138-146",
+   "object": "c07",
+   "value": "affected",
+   "date": "1807",
+   "speaker": "administration"
+  },
+  {
+   "subject": "iag",
+   "predicate": "was_in",
+   "source": "gal",
+   "page": "imágenes 72-73 (f. 30)",
+   "value": "Valladolid",
+   "presence": "present",
+   "date": "1806-09-03",
+   "note": "Llegó hasta la puerta del Hospital General y la hicieron volver a la cárcel.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fru",
+   "predicate": "tied_to",
+   "source": "gal",
+   "page": "imagen 88 (f. 37)",
+   "object": "iag",
+   "value": "Presas en la misma cárcel, enfermas a la vez y llevadas juntas al hospital",
+   "tie_kind": "confinement",
+   "date": "1806-09",
+   "speaker": "administration"
+  },
+  {
+   "subject": "r06",
+   "predicate": "size",
+   "source": "gal",
+   "page": "imagen 97 (f. 41v)",
+   "date": "1806-09",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "60 person",
+     "origin": "stated"
+    }
+   ],
+   "quote": "en numero de cerca de sesenta que contiene la reclusion",
+   "speaker": "complainant"
+  },
+  {
+   "subject": "r06",
+   "predicate": "group",
+   "source": "gal",
+   "page": "imagen 98 (f. 42)",
+   "value": "LEG.PRISONER",
+   "term": "miserables reclusas dela galera",
+   "stance": "affirms",
+   "date": "1806-09",
+   "speaker": "complainant"
+  },
+  {
+   "subject": "r06",
+   "predicate": "other",
+   "source": "gal",
+   "page": "imagen 98 (f. 42)",
+   "value": "No tenían ayuda de sus parientes, porque la mayor parte eran de fuera",
+   "date": "1806-09",
+   "speaker": "complainant",
+   "quote": "por que la mayor parte son forasteras"
+  },
+  {
+   "subject": "r06",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imágenes 96-99",
+   "object": "g06",
+   "value": "affected",
+   "date": "1806-09",
+   "speaker": "administration"
+  },
+  {
+   "subject": "un4",
+   "predicate": "health",
+   "source": "gal",
+   "page": "imágenes 97-98 (ff. 41v-42)",
+   "value": "Las trataron de sífilis con friegas de mercurio",
+   "term": "fricciones mercuriales",
+   "date": "1806",
+   "date_kind": "scope_only",
+   "speaker": "complainant"
+  },
+  {
+   "subject": "un4",
+   "predicate": "stays_in",
+   "source": "gal",
+   "page": "imágenes 97-98 (ff. 41v-42)",
+   "object": "hos",
+   "value": "patient",
+   "date": "1806",
+   "speaker": "complainant"
+  },
+  {
+   "subject": "un4",
+   "predicate": "other",
+   "source": "gal",
+   "page": "imagen 98 (f. 42)",
+   "value": "El protector pagó noventa maravedís por persona y día",
+   "date": "1806",
+   "date_kind": "scope_only",
+   "speaker": "complainant",
+   "quote": "noventa m.rs por persona y dia"
+  },
+  {
+   "subject": "gal",
+   "predicate": "other",
+   "source": "gal",
+   "page": "imagen 97 (f. 41v)",
+   "value": "Antes de junio de 1806 las presas con sífilis iban al hospital de Barrantes, en Burgos",
+   "date": "..1806-06",
+   "date_kind": "scope_only",
+   "speaker": "complainant",
+   "quote": "al hospital titulado Barrantes dela ciudad de Burgos"
+  },
+  {
+   "subject": "gal",
+   "predicate": "other",
+   "source": "gal",
+   "page": "imagen 97 (f. 41v)",
+   "value": "El edificio era muy pequeño, y la enfermería no tenía aire",
+   "date": "1806-09",
+   "speaker": "complainant",
+   "quote": "es tan pequeña, y falta de ventilacion"
+  },
+  {
+   "subject": "mai2",
+   "predicate": "occupation",
+   "source": "gal",
+   "page": "imagen 88 (f. 37)",
+   "value": "Médico titular de Valladolid y de la Galera",
+   "term": "Medico titular en esta Ciudad",
+   "date": "1806-09-02",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mai2",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imagen 88 (f. 37)",
+   "object": "g06",
+   "value": "witness",
+   "date": "1806-09-02",
+   "speaker": "self"
+  },
+  {
+   "subject": "fru",
+   "predicate": "tied_to",
+   "source": "gal",
+   "page": "imagen 88 (f. 37)",
+   "object": "mai2",
+   "value": "Era el médico de la cárcel y pidió que la llevaran al hospital",
+   "tie_kind": "care",
+   "date": "1806-09-02",
+   "speaker": "administration"
+  },
+  {
+   "subject": "iag",
+   "predicate": "tied_to",
+   "source": "gal",
+   "page": "imagen 88 (f. 37)",
+   "object": "mai2",
+   "value": "Era el médico de la cárcel y pidió que la llevaran al hospital",
+   "tie_kind": "care",
+   "date": "1806-09-02",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mod",
+   "predicate": "occupation",
+   "source": "gal",
+   "page": "imagen 96 (f. 41)",
+   "value": "Alcalde del crimen más antiguo y protector de la Galera",
+   "term": "alcalde mas antiguo en las salas del crimen",
+   "date": "1806-09",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mod",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imágenes 72-99",
+   "object": "g06",
+   "value": "protector",
+   "date": "1806-09-05..1806-09-12",
+   "date_kind": "several_dates",
+   "speaker": "self"
+  },
+  {
+   "subject": "mod",
+   "predicate": "testimony",
+   "source": "gal",
+   "page": "imágenes 72-73 (f. 30)",
+   "value": "Dice que las presas merecen más ayuda que otros pobres, y que hacerlas volver desde la puerta es contrario a la humanidad",
+   "date": "1806-09-05",
+   "speaker": "self",
+   "quote": "hacerlas retroceder creo es contra los principios dela caridad y humanidad"
+  },
+  {
+   "subject": "mod",
+   "predicate": "testimony",
+   "source": "gal",
+   "page": "imagen 78 (f. 33)",
+   "value": "Pregunta si a las presas las rechazan solo por serlo",
+   "date": "1806-09-06",
+   "speaker": "self",
+   "quote": "por serlo han de ser desechadas"
+  },
+  {
+   "subject": "mod",
+   "predicate": "tied_to",
+   "source": "gal",
+   "page": "imágenes 72-99",
+   "object": "fru",
+   "value": "Protector de la cárcel. Ofreció pagar su cama y escribió al rey por ella",
+   "tie_kind": "defence",
+   "date": "1806-09",
+   "speaker": "self"
+  },
+  {
+   "subject": "mod",
+   "predicate": "tied_to",
+   "source": "gal",
+   "page": "imágenes 72-99",
+   "object": "iag",
+   "value": "Protector de la cárcel. Ofreció pagar su cama y escribió al rey por ella",
+   "tie_kind": "defence",
+   "date": "1806-09",
+   "speaker": "self"
+  },
+  {
+   "subject": "obi",
+   "predicate": "occupation",
+   "source": "gal",
+   "page": "imagen 76 (f. 32)",
+   "value": "Obispo de Valladolid",
+   "term": "Obispo de Valladolid",
+   "date": "1806-09",
+   "speaker": "administration"
+  },
+  {
+   "subject": "obi",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imágenes 76-87",
+   "object": "g06",
+   "value": "author",
+   "date": "1806-09-05..1806-09-10",
+   "date_kind": "several_dates",
+   "speaker": "self"
+  },
+  {
+   "subject": "obi",
+   "predicate": "testimony",
+   "source": "gal",
+   "page": "imagen 86 (f. 36)",
+   "value": "Dice que no buscan curar a las enfermas, sino ahorrar gastos y cargar al hospital",
+   "date": "1806-09-10",
+   "speaker": "self",
+   "quote": "no es el alivio de las Enfermas"
+  },
+  {
+   "subject": "obi",
+   "predicate": "testimony",
+   "source": "gal",
+   "page": "imagen 85 (f. 35v)",
+   "value": "Dice que casi nunca se había curado a una presa en el hospital, y siempre con permiso del obispo",
+   "date": "1806-09-10",
+   "speaker": "self",
+   "quote": "no siendo en algun muy raro caso"
+  },
+  {
+   "subject": "muz",
+   "predicate": "occupation",
+   "source": "gal",
+   "page": "imágenes 97-98",
+   "value": "Administrador del hospital y medio racionero de la catedral",
+   "term": "medio racionero",
+   "date": "1806-09",
+   "speaker": "administration"
+  },
+  {
+   "subject": "muz",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imagen 89 (f. 37v)",
+   "object": "g06",
+   "value": "enforcer",
+   "date": "1806-09-03",
+   "note": "Su nota habla de cuatro presas llevadas ese día. El protector habla de dos.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "hoc",
+   "predicate": "occupation",
+   "source": "gal",
+   "page": "imágenes 100-101 y 140",
+   "value": "Presidente de la Chancillería de Valladolid",
+   "term": "Presidente",
+   "date": "1806-09..1807-06",
+   "speaker": "administration",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "hoc",
+   "predicate": "takes_part_in",
+   "source": "gal",
+   "page": "imágenes 100-101 (f. 43)",
+   "object": "g06",
+   "value": "protector",
+   "date": "1806-09-17",
+   "speaker": "self"
+  },
+  {
+   "subject": "jlo",
+   "predicate": "takes_part_in",
+   "source": "log",
+   "page": "imagen 6 (f. 3v)",
+   "object": "l28",
+   "value": "victim",
+   "modality": "ordered",
+   "date": "1828-02-20",
+   "harms": [
+    {
+     "code": "confinement"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "jlo",
+   "predicate": "called",
+   "source": "log",
+   "page": "imagen 6 (f. 3v)",
+   "value": "Jóvenes de clase inferior",
+   "term": "jobenes de clase inferior",
+   "stance": "affirms",
+   "grounds": [
+    "poverty",
+    "conduct"
+   ],
+   "date": "1828-02-20",
+   "speaker": "administration"
+  },
+  {
+   "subject": "jlo",
+   "predicate": "other",
+   "source": "log",
+   "page": "imagen 5 (f. 3)",
+   "value": "Decían que cuidar niños era una excusa para ir por la calle",
+   "date": "1827",
+   "date_kind": "scope_only",
+   "speaker": "complainant",
+   "modality": "alleged",
+   "quote": "a pretesto de acompañar niños"
+  },
+  {
+   "subject": "pro",
+   "predicate": "takes_part_in",
+   "source": "log",
+   "page": "imagen 9 (f. 5)",
+   "object": "l29",
+   "value": "affected",
+   "date": "1829-02-28",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pro",
+   "predicate": "takes_part_in",
+   "source": "log",
+   "page": "imágenes 21-22 (f. 11)",
+   "object": "l30",
+   "value": "affected",
+   "date": "1830-08-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pro",
+   "predicate": "group",
+   "source": "log",
+   "page": "imagen 9 (f. 5)",
+   "value": "OCC.SEX_SELLER",
+   "term": "mugeres prostituidas",
+   "stance": "affirms",
+   "grounds": [
+    "conduct"
+   ],
+   "date": "1829-02-28",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pro",
+   "predicate": "other",
+   "source": "log",
+   "page": "imágenes 21-22 (f. 11)",
+   "value": "El Consejo dice que la policía las castigaba sin los pasos de la ley y sin defensa",
+   "date": "1830-07-15",
+   "date_kind": "scope_only",
+   "speaker": "judge",
+   "quote": "defensa de los procesados"
+  },
+  {
+   "subject": "mva",
+   "predicate": "takes_part_in",
+   "source": "val",
+   "page": "imágenes 10-28",
+   "object": "v10",
+   "value": "affected",
+   "date": "1810-06-30..1811-10-19",
+   "date_kind": "several_dates",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mva",
+   "predicate": "group",
+   "source": "val",
+   "page": "imagen 10",
+   "value": "OCC.SEX_SELLER",
+   "term": "mugeres prostitutas",
+   "stance": "affirms",
+   "grounds": [
+    "conduct"
+   ],
+   "date": "1810-09-25",
+   "speaker": "complainant"
+  },
+  {
+   "subject": "mva",
+   "predicate": "other",
+   "source": "val",
+   "page": "imagen 15",
+   "value": "Los vecinos dicen que otras jóvenes estaban en peligro por no tener de qué vivir ni educación",
+   "date": "1810-06-30",
+   "speaker": "complainant",
+   "quote": "por falta de medios de subsistir"
+  },
+  {
+   "subject": "mva",
+   "predicate": "other",
+   "source": "val",
+   "page": "imagen 26",
+   "value": "Hasta entonces a mujeres como ellas las mandaban a la Galera, después de un juicio o de una queja",
+   "date": "1810-06-30",
+   "date_kind": "scope_only",
+   "speaker": "complainant",
+   "quote": "han sido hasta de ahora destinadas à la Galera"
+  },
+  {
+   "subject": "mva",
+   "predicate": "other",
+   "source": "val",
+   "page": "imagen 25",
+   "value": "El plan esperaba que los propios padres llevaran a sus hijas",
+   "date": "1810-06-30",
+   "speaker": "complainant",
+   "quote": "hasta los mismos Padres presentaran à sus Hijas"
+  },
+  {
+   "subject": "vec",
+   "predicate": "takes_part_in",
+   "source": "val",
+   "page": "imágenes 10-18",
+   "object": "v10",
+   "value": "petitioner",
+   "date": "1810-06-30..1810-09-25",
+   "date_kind": "several_dates",
+   "speaker": "self"
+  },
+  {
+   "subject": "mir",
+   "predicate": "takes_part_in",
+   "source": "val",
+   "page": "imagen 13",
+   "object": "v10",
+   "value": "petitioner",
+   "date": "1810-05-07",
+   "speaker": "administration"
+  },
+  {
+   "subject": "jar",
+   "predicate": "takes_part_in",
+   "source": "val",
+   "page": "imagen 13",
+   "object": "v10",
+   "value": "petitioner",
+   "date": "1810-05-07",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gmo",
+   "predicate": "occupation",
+   "source": "val",
+   "page": "imagen 11",
+   "value": "Síndico personero",
+   "term": "Sindico Personero",
+   "date": "1810-06-30..1810-09-25",
+   "speaker": "administration",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "gmo",
+   "predicate": "takes_part_in",
+   "source": "val",
+   "page": "imagen 11",
+   "object": "v10",
+   "value": "signatory",
+   "date": "1810-06-30..1810-09-25",
+   "date_kind": "several_dates",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tab",
+   "predicate": "occupation",
+   "source": "val",
+   "page": "imágenes 14 y 23",
+   "value": "Director de la Casa de Misericordia",
+   "term": "Director dela Real Casa",
+   "date": "1810-06-30",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tab",
+   "predicate": "takes_part_in",
+   "source": "val",
+   "page": "imágenes 14 y 23",
+   "object": "v10",
+   "value": "petitioner",
+   "date": "1810-06-30",
+   "speaker": "administration"
+  },
+  {
+   "subject": "car",
+   "predicate": "occupation",
+   "source": "val",
+   "page": "imagen 10",
+   "value": "Capitán general",
+   "term": "Capitan General Don Jose Caro",
+   "date": "1810-05..1810-06",
+   "speaker": "administration",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "car",
+   "predicate": "takes_part_in",
+   "source": "val",
+   "page": "imagen 10",
+   "object": "v10",
+   "value": "protector",
+   "date": "1810-05..1810-06",
+   "date_kind": "several_dates",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mah",
+   "predicate": "occupation",
+   "source": "val",
+   "page": "imágenes 1 y 6",
+   "value": "Regente de la Audiencia de Valencia",
+   "term": "Regente de la R.l Audiencia",
+   "date": "1811-06-07",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mah",
+   "predicate": "takes_part_in",
+   "source": "val",
+   "page": "imágenes 1 y 6",
+   "object": "v10",
+   "value": "signatory",
+   "date": "1811-06-07",
+   "speaker": "administration"
+  },
+  {
+   "subject": "jar",
+   "predicate": "tied_to",
+   "source": "val",
+   "page": "imagen 13",
+   "object": "mir",
+   "value": "Pidieron juntos el encierro de las mujeres",
+   "tie_kind": "other",
+   "date": "1810-05-07",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gmo",
+   "predicate": "member_of",
+   "source": "val",
+   "page": "imagen 17",
+   "object": "vec",
+   "value": "Firmante",
+   "date": "1810-06-30",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tab",
+   "predicate": "member_of",
+   "source": "val",
+   "page": "imagen 17",
+   "object": "vec",
+   "value": "Firmante",
+   "date": "1810-06-30",
+   "speaker": "administration"
+  },
+  {
+   "subject": "san",
+   "predicate": "was_in",
+   "source": "gal",
+   "page": "imagen 51 (f. 20v)",
+   "value": "Valladolid",
+   "presence": "lived",
+   "date": "1784..1786",
+   "date_kind": "scope_only",
+   "note": "Las reglas cuentan con él como fabricante de la ciudad.",
+   "speaker": "administration"
+  }
+ ],
+ "corrections": [],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Ordenanzas de la Galera de Valladolid divididas en títulos, con un título 7.º, capítulo 2.º, sobre llevar enfermas al hospital. No son las de 1784 ni las de 1786",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "place": "Valladolid",
+   "seen_in": "ARCHV, Causas secretas, caja 33,21, imágenes 88 y 145"
+  },
+  {
+   "what": "Expediente del Consejo sobre la prohibición a la policía de castigar prostitutas: consulta de 15 de julio de 1830",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "place": "Madrid",
+   "seen_in": "ARCHV, Gobierno de la Sala del Crimen, caja 25,4, imagen 21"
+  }
+ ],
+ "readings": [
+  {
+   "source": "gal",
+   "images_read": "1-147, all",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "log",
+   "images_read": "1-24, all",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  },
+  {
+   "source": "val",
+   "images_read": "1-29, all",
+   "reader": "ai_model",
+   "read_on": "2026-12-25"
+  }
+ ]
+}
