@@ -1,0 +1,3588 @@
+{
+ "schema": 3,
+ "batch": "cuba-espana-gaceta-1818-1872-42",
+ "study": "indies",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "cuba-espana-gaceta-1818-1872-42/report.md"
+ ],
+ "sources": {
+  "orb18": {
+   "shelfmark": "Gaceta de Madrid, 1818/070",
+   "type": "gazette",
+   "date": "1818-06-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1818/070/A00576-00578.pdf",
+   "method": "image"
+  },
+  "emp35": {
+   "shelfmark": "Gaceta de Madrid, 1835/261",
+   "type": "gazette",
+   "date": "1835-09-15",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1835/261/A01040-01040.pdf",
+   "method": "image"
+  },
+  "lag42": {
+   "shelfmark": "Gaceta de Madrid, 1842/2962",
+   "type": "gazette",
+   "date": "1842-11-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1842/2962/A00001-00001.pdf",
+   "method": "image"
+  },
+  "toa43": {
+   "shelfmark": "Gaceta de Madrid, 1843/3137",
+   "type": "gazette",
+   "date": "1843-05-10",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1843/3137/A00002-00002.pdf",
+   "method": "image"
+  },
+  "cim43": {
+   "shelfmark": "Gaceta de Madrid, 1843/3138",
+   "type": "gazette",
+   "date": "1843-05-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1843/3138/A00001-00001.pdf",
+   "method": "image"
+  },
+  "bem43": {
+   "shelfmark": "Gaceta de Madrid, 1843/3178",
+   "type": "gazette",
+   "date": "1843-06-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1843/3178/A00002-00002.pdf",
+   "method": "image"
+  },
+  "mat43": {
+   "shelfmark": "Gaceta de Madrid, 1844/3402",
+   "type": "gazette",
+   "date": "1844-01-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1844/3402/A00001-00001.pdf",
+   "method": "image"
+  },
+  "mat44": {
+   "shelfmark": "Gaceta de Madrid, 1844/3527",
+   "type": "gazette",
+   "date": "1844-05-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1844/3527/A00001-00001.pdf",
+   "method": "image"
+  },
+  "mab44": {
+   "shelfmark": "Gaceta de Madrid, 1844/3551",
+   "type": "gazette",
+   "date": "1844-06-04",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1844/3551/A00001-00001.pdf",
+   "method": "image"
+  },
+  "ban44": {
+   "shelfmark": "Gaceta de Madrid, 1844/3662",
+   "type": "gazette",
+   "date": "1844-09-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1844/3662/A00003-00003.pdf",
+   "method": "image"
+  },
+  "cad45": {
+   "shelfmark": "Gaceta de Madrid, 1845/3810",
+   "type": "gazette",
+   "date": "1845-02-18",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/3810/A00002-00002.pdf",
+   "method": "image"
+  },
+  "sev45": {
+   "shelfmark": "Gaceta de Madrid, 1845/3812",
+   "type": "gazette",
+   "date": "1845-02-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/3812/A00003-00003.pdf",
+   "method": "image"
+  },
+  "tif45": {
+   "shelfmark": "Gaceta de Madrid, 1845/3828",
+   "type": "gazette",
+   "date": "1845-03-08",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/3828/A00002-00002.pdf",
+   "method": "image"
+  },
+  "fug45": {
+   "shelfmark": "Gaceta de Madrid, 1845/4048",
+   "type": "gazette",
+   "date": "1845-10-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/4048/A00002-00002.pdf",
+   "method": "image"
+  },
+  "bar48": {
+   "shelfmark": "Gaceta de Madrid, 1848/5086",
+   "type": "gazette",
+   "date": "1848-08-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1848/5086/A00004-00004.pdf",
+   "method": "image"
+  },
+  "inc53": {
+   "shelfmark": "Gaceta de Madrid, 1853/114",
+   "type": "gazette",
+   "date": "1853-04-24",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1853/114/A00001-00001.pdf",
+   "method": "image"
+  },
+  "sof53": {
+   "shelfmark": "Gaceta de Madrid, 1853/140",
+   "type": "gazette",
+   "date": "1853-05-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1853/140/A00001-00001.pdf",
+   "method": "image"
+  },
+  "gal55": {
+   "shelfmark": "Gaceta de Madrid, 1855/901",
+   "type": "gazette",
+   "date": "1855-06-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1855/901/A00004-00004.pdf",
+   "method": "image"
+  },
+  "gam55": {
+   "shelfmark": "Gaceta de Madrid, 1855/902",
+   "type": "gazette",
+   "date": "1855-06-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1855/902/A00004-00004.pdf",
+   "method": "image"
+  },
+  "mal56": {
+   "shelfmark": "Gaceta de Madrid, 1856/1358",
+   "type": "gazette",
+   "date": "1856-09-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1856/1358/A00003-00003.pdf",
+   "method": "image"
+  },
+  "gui59": {
+   "shelfmark": "Gaceta de Madrid, 1859/170",
+   "type": "gazette",
+   "date": "1859-06-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1859/170/A00004-00004.pdf",
+   "method": "image"
+  },
+  "boz59": {
+   "shelfmark": "Gaceta de Madrid, 1859/252",
+   "type": "gazette",
+   "date": "1859-09-09",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1859/252/A00001-00001.pdf",
+   "method": "image"
+  },
+  "chi60": {
+   "shelfmark": "Gaceta de Madrid, 1860/194",
+   "type": "gazette",
+   "date": "1860-07-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1860/194/A00001-00001.pdf",
+   "method": "image"
+  },
+  "col66": {
+   "shelfmark": "Gaceta de Madrid, 1866/102",
+   "type": "gazette",
+   "date": "1866-04-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1866/102/A00001-00001.pdf",
+   "method": "image"
+  },
+  "med66": {
+   "shelfmark": "Gaceta de Madrid, 1866/157",
+   "type": "gazette",
+   "date": "1866-06-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1866/157/A00001-00001.pdf",
+   "method": "image"
+  },
+  "pun66": {
+   "shelfmark": "Gaceta de Madrid, 1866/288",
+   "type": "gazette",
+   "date": "1866-10-15",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1866/288/A00004-00004.pdf",
+   "method": "image"
+  },
+  "her66": {
+   "shelfmark": "Gaceta de Madrid, 1866/349",
+   "type": "gazette",
+   "date": "1866-12-15",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1866/349/A00001-00001.pdf",
+   "method": "image"
+  },
+  "man67": {
+   "shelfmark": "Gaceta de Madrid, 1867/143",
+   "type": "gazette",
+   "date": "1867-05-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1867/143/A00001-00001.pdf",
+   "method": "image"
+  },
+  "reg67": {
+   "shelfmark": "Gaceta de Madrid, 1867/358",
+   "type": "gazette",
+   "date": "1867-12-24",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1867/358/A00001-00002.pdf",
+   "method": "image"
+  },
+  "exp71": {
+   "shelfmark": "Gaceta de Madrid, 1871/135",
+   "type": "gazette",
+   "date": "1871-05-15",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1871/135/A01106-01106.pdf",
+   "method": "image"
+  },
+  "dec72": {
+   "shelfmark": "Gaceta de Madrid, 1872/135",
+   "type": "gazette",
+   "date": "1872-05-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/135/A00440-00440.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "orb": {
+   "name": "José Orbeas",
+   "level": "main",
+   "summary_es": "Contramaestre casado en Bilbao. En 1816 unos árabes lo cautivaron en la costa de África. Lo tuvieron 23 meses y lo rescataron en 1818.",
+   "sex": "male",
+   "spellings": [
+    "Josef Orbeas"
+   ]
+  },
+  "alc": {
+   "name": "Mariano Alcatena",
+   "level": "connected",
+   "summary_es": "Capitán del bergantín María Crispina. En 1816 se lo llevaron preso los corsarios que asaltaron el barco.",
+   "sex": "male"
+  },
+  "alg": {
+   "name": "Gabriel Alcatena",
+   "level": "background",
+   "summary_es": "Marinero del bergantín María Crispina. En 1816 se lo llevaron preso los corsarios que asaltaron el barco.",
+   "sex": "male"
+  },
+  "ari": {
+   "name": "Mateo Ariñana",
+   "level": "background",
+   "summary_es": "Marinero del bergantín María Crispina. En 1816 se lo llevaron preso los corsarios que asaltaron el barco.",
+   "sex": "male"
+  },
+  "zv1": {
+   "name": "Juan Bautista Zavala",
+   "level": "background",
+   "summary_es": "Marinero del bergantín María Crispina. En 1816 se lo llevaron preso los corsarios que asaltaron el barco.",
+   "sex": "male"
+  },
+  "zv2": {
+   "name": "Juan Zavala",
+   "level": "background",
+   "summary_es": "Marinero del bergantín María Crispina. En 1816 se lo llevaron preso los corsarios que asaltaron el barco.",
+   "sex": "male"
+  },
+  "anc": {
+   "descriptor": "Anciano de la provincia de Málaga que volvió en 1856 tras muchos años de esclavo en África",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Pasó muchos años en África, primero esclavo y luego criado. En 1856 sus hijos, que no lo conocían, lo llevaron de vuelta a su pueblo."
+  },
+  "an1": {
+   "descriptor": "Hijo mayor del anciano de Málaga que volvió de África en 1856",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Tenía cuatro años cuando su padre desapareció en África. En 1856 fue con su hermano a buscarlo."
+  },
+  "an2": {
+   "descriptor": "Hijo menor del anciano de Málaga que volvió de África en 1856",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Era un niño de pecho cuando su padre desapareció en África. En 1856 fue con su hermano a buscarlo."
+  },
+  "ane": {
+   "descriptor": "Esposa del anciano de Málaga que volvió de África en 1856",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Se quedó en su pueblo con dos hijos pequeños cuando su marido pasó a África. La noticia no dice si vivía aún en 1856."
+  },
+  "ani": {
+   "descriptor": "Esclava o criada casada en África con el anciano de Málaga",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Estaba en casa del mismo amo que él. La noticia dice que él «tuvo que» casarse con ella."
+  },
+  "mro": {
+   "name": "Francisco Martínez de la Rosa",
+   "level": "connected",
+   "summary_es": "Ministro. En 1835 firmó con Gran Bretaña un tratado contra el tráfico de esclavos.",
+   "sex": "male",
+   "spellings": [
+    "Francisco Martinez de la Rosa"
+   ]
+  },
+  "vil": {
+   "name": "George Villiers",
+   "level": "connected",
+   "summary_es": "Representante británico. En 1835 firmó con España un tratado contra el tráfico de esclavos.",
+   "sex": "male",
+   "spellings": [
+    "Jorge Villiers"
+   ]
+  },
+  "odo": {
+   "name": "Leopoldo O’Donnell",
+   "level": "connected",
+   "summary_es": "Capitán general de Cuba en 1844. Dio dos bandos contra las personas negras, esclavas y libres. Después fue ministro y firmó más normas sobre Cuba.",
+   "sex": "male",
+   "spellings": [
+    "Leopoldo O’Donell"
+   ]
+  },
+  "les": {
+   "name": "José Joaquín de Lesaca",
+   "level": "connected",
+   "summary_es": "Alcalde de Sevilla en 1845. Propuso poner a trabajar en las calles a 100 presos negros deportados de Cuba.",
+   "sex": "male",
+   "spellings": [
+    "José Joaquin de Lesaca"
+   ]
+  },
+  "fal": {
+   "name": "Pablo Falety",
+   "level": "connected",
+   "summary_es": "Cabo de seguridad de Cádiz. En 1845 persiguió y capturó a cuatro presos negros de Cuba que se habían fugado.",
+   "sex": "male"
+  },
+  "bmu": {
+   "descriptor": "Hombre negro o mulato que vivía de engañar a crédulos en Barcelona en 1848",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Un periódico de Barcelona contaba en 1848 que sacaba dinero a los crédulos. Unos decían que era negro y otros que mulato."
+  },
+  "pmu": {
+   "descriptor": "Hombre de color hallado muerto en la playa de Puntales, en Cádiz, en 1865",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Encontraron su cuerpo el 24 de septiembre de 1865. Un año después aún buscaban a alguien que lo conociera."
+  },
+  "vag": {
+   "name": "Luis María Vago",
+   "level": "background",
+   "summary_es": "Segundo comandante de Marina en Cádiz. En 1866 buscó testigos para saber quién era un hombre de color hallado muerto.",
+   "sex": "male"
+  },
+  "car": {
+   "name": "Vicente Carranceja",
+   "level": "connected",
+   "summary_es": "Comerciante de Manila. En 1867 consiguió permiso para contratar a chinos y mandarlos a Cuba.",
+   "sex": "male"
+  },
+  "fei": {
+   "name": "Urbano Feijóo Sotomayor",
+   "level": "connected",
+   "summary_es": "Empresario de La Habana. En 1854 llevó a Cuba a gallegos pobres con contratos de cinco años y cedía su trabajo a otros.",
+   "sex": "male",
+   "spellings": [
+    "Urbano Feijóo y Sotomayor"
+   ]
+  },
+  "u1": {
+   "name": "José Arias Uría",
+   "level": "background",
+   "summary_es": "Diputado. En 1855 firmó el informe que pedía dejar libres de su contrato a los gallegos llevados a Cuba.",
+   "sex": "male",
+   "spellings": [
+    "José Arias Uria"
+   ]
+  },
+  "u2": {
+   "name": "Pedro Bayarri",
+   "level": "background",
+   "summary_es": "Diputado. En 1855 firmó el informe que pedía dejar libres de su contrato a los gallegos llevados a Cuba.",
+   "sex": "male"
+  },
+  "u3": {
+   "name": "Daniel Carballo",
+   "level": "background",
+   "summary_es": "Diputado. En 1855 firmó el informe que pedía dejar libres de su contrato a los gallegos llevados a Cuba.",
+   "sex": "male"
+  },
+  "u4": {
+   "name": "José Ordás",
+   "level": "background",
+   "summary_es": "Diputado. En 1855 firmó una opinión a favor de la empresa que llevó gallegos a Cuba.",
+   "sex": "male"
+  },
+  "u5": {
+   "name": "Juan Bautista Alonso",
+   "level": "background",
+   "summary_es": "Diputado. En 1855 firmó una opinión a favor de la empresa que llevó gallegos a Cuba.",
+   "sex": "male"
+  }
+ },
+ "collectives": {
+  "cem": {
+   "description_es": "Personas negras liberadas de barcos de esclavistas y puestas bajo tutela en Cuba",
+   "type": "people_named_together",
+   "place": "Cuba",
+   "source": "emp35",
+   "page": "p. 1040"
+  },
+  "lagc": {
+   "description_es": "Personas negras de un cafetal de Lagunillas, en Cuba, que se negaron a obedecer en 1842",
+   "type": "people_named_together",
+   "place": "Lagunillas (Cuba)",
+   "source": "lag42",
+   "page": "p. 1"
+  },
+  "toac": {
+   "description_es": "Personas negras de una hacienda de Toa Baja, en Puerto Rico, que se levantaron en 1843",
+   "type": "people_named_together",
+   "place": "Toa Baja",
+   "source": "toa43",
+   "page": "p. 2"
+  },
+  "cimc": {
+   "description_es": "Personas negras del ingenio «Alcencía» y de otros dos de Cimarrones, en Cuba, que se levantaron en 1843",
+   "type": "people_named_together",
+   "place": "Cimarrones (Cuba)",
+   "source": "cim43",
+   "page": "p. 1"
+  },
+  "matc": {
+   "description_es": "Personas negras de un ingenio de Matanzas, en Cuba, que se levantaron en noviembre de 1843",
+   "type": "people_named_together",
+   "place": "Matanzas",
+   "source": "mat43",
+   "page": "p. 1"
+  },
+  "escc": {
+   "description_es": "Personas negras acusadas de conspirar en Matanzas, en Cuba, en 1844",
+   "type": "people_named_together",
+   "place": "Matanzas",
+   "source": "mat44",
+   "page": "p. 1"
+  },
+  "ccl": {
+   "description_es": "Personas negras y mulatas, libres y esclavas, de Cuba en 1844",
+   "type": "people_named_together",
+   "place": "Cuba",
+   "source": "ban44",
+   "page": "p. 3"
+  },
+  "cde": {
+   "description_es": "Personas negras deportadas de Cuba y presas en Sevilla y Cádiz en 1845",
+   "type": "people_named_together",
+   "place": "Cádiz",
+   "source": "cad45",
+   "page": "p. 2"
+  },
+  "cf4": {
+   "description_es": "Cuatro presos negros de Cuba que se fugaron del presidio de Cádiz en 1845",
+   "type": "people_named_together",
+   "place": "Cádiz",
+   "source": "fug45",
+   "page": "p. 2"
+  },
+  "cgu": {
+   "description_es": "Tres jóvenes negros de la Guinea española llevados a estudiar a Madrid en 1859",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "source": "gui59",
+   "page": "p. 4"
+  },
+  "cch": {
+   "description_es": "Trabajadores chinos contratados para Cuba desde 1852",
+   "type": "people_named_together",
+   "place": "Cuba",
+   "source": "sof53",
+   "page": "p. 1"
+  },
+  "cco": {
+   "description_es": "Personas de color de Cuba a las que en 1864 prohibieron contratar a trabajadores chinos",
+   "type": "people_named_together",
+   "place": "Cuba",
+   "source": "col66",
+   "page": "p. 1"
+  },
+  "cga": {
+   "description_es": "Trabajadores gallegos llevados a Cuba por Urbano Feijóo Sotomayor en 1854",
+   "type": "people_named_together",
+   "place": "Cuba",
+   "source": "gal55",
+   "page": "p. 4"
+  }
+ },
+ "events": {
+  "cor": {
+   "title_es": "Unos corsarios insurgentes asaltan el bergantín María Crispina",
+   "type": "VIOLENCE",
+   "date": "1816",
+   "place": "Cabo de San Vicente",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El barco iba de Málaga con jabón, aceite y vino. La goleta llevaba bandera tricolor «de insurgentes» y 80 hombres. Se llevaron al capitán y a cuatro marineros. José Orbeas se quedó solo a bordo con cinco hombres de la goleta. A los catorce días, cuatro de ellos mataron a hachazos a su cabo y hundieron el barco. La fecha exacta no consta.",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ]
+  },
+  "orv": {
+   "title_es": "Venden a José Orbeas por cinco camellos y lo tienen cautivo 23 meses",
+   "type": "TRAFFICKING",
+   "date": "1816..1818-03-15",
+   "place": "Costa del Sáhara",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Lo contó él en Mogador cuando lo rescataron. Los árabes los apresaron al llegar a tierra y los vendieron en un lugar que él llama Haimenes, a cinco camellos cada uno. A él lo llevaron a otro lugar, Bonamer. Pasó siete meses encadenado para que no huyera. No dice quién pagó el rescate ni qué fue de los demás.",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "speaker": "administration",
+   "groups": [
+    "LEG.CAPTIVE"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.CAPTIVE",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "enslave",
+     "basis": "text",
+     "scope_ordered": "person"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "anv": {
+   "title_es": "Dos hermanos de Málaga traen de África a su padre, esclavo durante años",
+   "type": "RELIEF",
+   "date": "1856-09",
+   "place": "Málaga",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Un vecino de Málaga oyó en Tánger u Orán a un «supuesto moro» que hablaba español. Era un hombre que había pasado a África desde Melilla, hacía muchos años. Lo habían vendido dos veces, por 30 y por 60 reales. Quería morir con su familia. Los hijos fueron a por él y un patrón de barco los ayudó. La noticia no da ningún nombre.",
+   "source": "mal56",
+   "page": "p. 3",
+   "speaker": "administration",
+   "groups": [
+    "LEG.ENSLAVED"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.ENSLAVED",
+     "domain": "family",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "person"
+    }
+   ]
+  },
+  "emr": {
+   "title_es": "España promete libertad y buen trato a quienes saque de los barcos de esclavos",
+   "type": "RULE",
+   "date": "1835-06-28",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Es un anejo del tratado con Gran Bretaña. Un tribunal de los dos países condenaría los barcos. Las personas de a bordo pasarían al gobierno del buque que los apresara. En Cuba les enseñarían religión y un oficio. Habría un registro con los nombres que les pusieran, su barco y a quién los entregaran. El texto no fija cuándo serían del todo libres.",
+   "source": "emp35",
+   "page": "p. 1040",
+   "speaker": "administration",
+   "groups": [
+    "ORI.NEGRO",
+    "LEG.FREED"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.FREED",
+     "domain": "liberty",
+     "direction": "mixed",
+     "mechanism": "recognise",
+     "basis": "text",
+     "scope_ordered": "region"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Cuba"
+    }
+   ]
+  },
+  "bor": {
+   "title_es": "Los jueces decidirán si son libres los africanos apresados en barcos de esclavos",
+   "type": "RULE",
+   "date": "1859-09-05",
+   "place": "La Granja de San Ildefonso",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Hasta entonces se dudaba si tocaba al capitán general o a la Audiencia. La orden da una razón: si el gobernador los liberaba antes del juicio y el dueño del barco quedaba absuelto, ya no podrían volver a ser esclavos. El gobernador seguiría como tutor y les daría la carta de libertad. La firma Leopoldo O’Donnell.",
+   "source": "boz59",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "ORI.NEGRO",
+    "LEG.FREED"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.FREED",
+     "domain": "liberty",
+     "direction": "mixed",
+     "mechanism": "recognise",
+     "basis": "text",
+     "scope_ordered": "region"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Cuba"
+    }
+   ]
+  },
+  "lag": {
+   "title_es": "Los trabajadores negros de un cafetal de Cuba se niegan a obedecer",
+   "type": "OWN_ACTION",
+   "date": "1842-09-01..1842-10-01",
+   "place": "Lagunillas (Cuba)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Fue en Lagunillas. No obedecían al administrador. Según el capitán general, volvieron enseguida al trabajo. Detuvieron a dos y les abrieron causa. El aviso no dice si eran esclavos, por qué protestaban ni cómo se llamaban.",
+   "source": "lag42",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "ORI.NEGRO"
+   ],
+   "date_kind": "within"
+  },
+  "toa": {
+   "title_es": "Se levantan en una hacienda de Toa Baja, en Puerto Rico",
+   "type": "OWN_ACTION",
+   "date": "1843-03-01..1843-03-28",
+   "place": "Toa Baja",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El aviso habla de «unos cuantos negros». Los cogieron a todos. No dice cuántos eran, si eran esclavos, qué pedían ni qué castigo les dieron.",
+   "source": "toa43",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "ORI.NEGRO"
+   ],
+   "date_kind": "within"
+  },
+  "cim": {
+   "title_es": "Tres ingenios de Cuba se levantan y las tropas matan a varios",
+   "type": "OWN_ACTION",
+   "date": "1843-03-01..1843-03-29",
+   "place": "Cimarrones (Cuba)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Fue en la zona de Cimarrones. Salieron tropas de Cárdenas, mataron a algunos y cogieron a los demás. En mayo un consejo de guerra reunido en Bemba ya los había juzgado y se había cumplido la sentencia. Los avisos no dicen cuántos murieron ni cuál fue la pena.",
+   "source": "cim43",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "ORI.NEGRO"
+   ],
+   "date_kind": "within"
+  },
+  "bem": {
+   "title_es": "Un consejo de guerra juzga en Bemba a los sublevados de Cimarrones",
+   "type": "PROSECUTION",
+   "date": "1843-04-04..1843-05-10",
+   "place": "Bemba (Cuba)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La sentencia se cumplió antes del 10 de mayo de 1843. El aviso no dice qué penas puso ni a cuántas personas.",
+   "source": "bem43",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "ORI.NEGRO"
+   ],
+   "offences": [
+    "rebellion"
+   ],
+   "date_kind": "within"
+  },
+  "mat": {
+   "title_es": "Se levanta un ingenio de Matanzas y los lanceros matan a varios",
+   "type": "OWN_ACTION",
+   "date": "1843-11-05",
+   "place": "Matanzas",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Lanceros del Rey y vecinos los persiguieron. Mataron a algunos y capturaron a los demás. El aviso no da cifras, nombres ni el del ingenio.",
+   "source": "mat43",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "ORI.NEGRO"
+   ]
+  },
+  "esc": {
+   "title_es": "Acusan a personas negras de Matanzas de preparar un levantamiento",
+   "type": "PROSECUTION",
+   "date": "1844-03-31..1844-04-15",
+   "place": "Matanzas",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "description_es": "El capitán general dice que se descubrió una conspiración y que la causa sigue. Lo repite el capitán de un barco que salió de La Habana el 15 de abril. Aquí solo consta la acusación. En 1845 llegaron a Cádiz y Sevilla condenados «por resultas de la última conspiración» de Cuba, que puede ser esta.",
+   "source": "mat44",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "ORI.NEGRO"
+   ],
+   "offences": [
+    "rebellion"
+   ],
+   "date_kind": "within"
+  },
+  "ba1": {
+   "title_es": "Cuba refuerza el control de los esclavos: rondas, azotes y vigilancia",
+   "type": "RULE",
+   "date": "1844-05-31",
+   "place": "La Habana",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "O’Donnell lo ordena tras descubrirse «el proyecto de conspiración de esclavos». Cada finca tendría una ronda nocturna mandada por un blanco. Se podía castigar con azotes o prisión como quisiera el amo. A quien entrara sin papel firmado lo detenían, fuera libre o esclavo. Los carreteros y mandaderos tenían que ser blancos. Los amos debían dar comida, ropa y cuidados a su criterio.",
+   "source": "ban44",
+   "page": "p. 3",
+   "speaker": "administration",
+   "groups": [
+    "LEG.ENSLAVED",
+    "ORI.NEGRO"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.ENSLAVED",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "region"
+    },
+    {
+     "group_code": "LEG.ENSLAVED",
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "scope_ordered": "region"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Cuba"
+    }
+   ]
+  },
+  "ba2": {
+   "title_es": "Cuba expulsa a las personas negras libres que vengan de otros países",
+   "type": "RULE",
+   "date": "1844-05-31",
+   "place": "La Habana",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "También manda sacar de la isla a los «emancipados» cuando acaben su aprendizaje. Los libres sin oficio ni bienes irían al tribunal de vagos. Prohíbe sus reuniones sin permiso y que trabajen en boticas. Ninguna persona de color podía desembarcar, libre o esclava. O’Donnell habla de «la disciplina a que debe estar sometida la raza negra».",
+   "source": "ban44",
+   "page": "p. 3",
+   "speaker": "administration",
+   "groups": [
+    "ORI.NEGRO",
+    "ORI.MULATO",
+    "LEG.FREED"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.FREED",
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "scope_ordered": "region"
+    },
+    {
+     "group_code": "ORI.NEGRO",
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "scope_ordered": "region"
+    },
+    {
+     "group_code": "ORI.NEGRO",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "scope_ordered": "region"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Cuba"
+    }
+   ]
+  },
+  "dep": {
+   "title_es": "Llegan a Cádiz 39 personas negras condenadas en Cuba por la conspiración",
+   "type": "PROSECUTION",
+   "date": "1845-02-11",
+   "place": "Cádiz",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Vinieron en el correo de La Habana, condenadas a presidio. El periódico lo atribuye a «la última conspiración». No da nombres, condenas ni si eran libres o esclavas.",
+   "source": "cad45",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "ORI.NEGRO",
+    "LEG.PRISONER"
+   ],
+   "offences": [
+    "rebellion"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.PRISONER",
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "scope_ordered": "person"
+    }
+   ]
+  },
+  "obr": {
+   "title_es": "Sevilla quiere que 100 presos negros de Cuba arreglen sus calles casi gratis",
+   "type": "MEASURE",
+   "date": "1845-02-15",
+   "place": "Sevilla",
+   "place_role": "took_effect",
+   "reality": "attempted",
+   "level": "main",
+   "description_es": "Es un plan del alcalde Lesaca que aceptó el ayuntamiento. Los sacarían del presidio para trabajar en paseos, caminos y empedrados y ahorrar 10.000 duros al año. El periódico lo llama humanitario, porque los presos estaban desnudos en una cuadra húmeda, sin camas. No sabemos si llegó a hacerse.",
+   "source": "sev45",
+   "page": "p. 3",
+   "speaker": "administration",
+   "groups": [
+    "ORI.NEGRO",
+    "LEG.PRISONER"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.PRISONER",
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "tif": {
+   "title_es": "Un periódico niega que hayan muerto siete presos negros en Sevilla",
+   "type": "EVERYDAY",
+   "date": "1845-03-03",
+   "place": "Sevilla",
+   "place_role": "happened",
+   "reality": "disputed",
+   "level": "main",
+   "description_es": "Corría la noticia de que siete habían muerto de fiebres tifoideas en el presidio. El periódico preguntó y asegura que no murió nadie: solo unos pocos llegaron con sarna y los apartaron para curarlos. No dice quién le informó.",
+   "source": "tif45",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "ORI.NEGRO",
+    "LEG.PRISONER"
+   ]
+  },
+  "fug": {
+   "title_es": "Cuatro presos negros de Cuba se fugan en Cádiz para ir a México y los atrapan",
+   "type": "OWN_ACTION",
+   "date": "1845-10-01..1845-10-09",
+   "place": "Cádiz",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Se escondieron en el Trocadero. Querían embarcar hacia Gibraltar y de allí a Veracruz. El cabo Falety cruzó la bahía, corrió tras ellos y los devolvió al presidio. El periódico elogia al cabo y no da el nombre de ninguno.",
+   "source": "fug45",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "ORI.NEGRO",
+    "MOV.FUGITIVE",
+    "LEG.PRISONER"
+   ],
+   "offences": [
+    "escape"
+   ],
+   "places_affected": [
+    {
+     "place": "Cádiz"
+    },
+    {
+     "place": "El Trocadero (Puerto Real)"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "bar": {
+   "title_es": "Un periódico de Barcelona se burla de un hombre negro al que acusa de engañar",
+   "type": "EVERYDAY",
+   "date": "1848-08-11",
+   "place": "Barcelona",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "description_es": "Dice que saca dinero a quienes creen en sus «amaños». No lo identifica ni prueba nada. El periodista admite que ni siquiera sabe si es negro o mulato.",
+   "source": "bar48",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "ORI.NEGRO"
+   ]
+  },
+  "pun": {
+   "title_es": "Buscan a quien conociera a un hombre de color hallado muerto en Cádiz",
+   "type": "PROSECUTION",
+   "date": "1865-09-24..1866-09-20",
+   "place": "Playa de Puntales (Cádiz)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El juzgado de Marina publicó el último aviso un año después. No dice cómo murió, su edad ni de dónde podía venir.",
+   "source": "pun66",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "ORI.OTHER"
+   ],
+   "offences": [
+    "not_stated"
+   ],
+   "date_kind": "within"
+  },
+  "gui": {
+   "title_es": "La reina paga los estudios en Madrid a tres jóvenes de Guinea",
+   "type": "RELIEF",
+   "date": "1859-06",
+   "place": "Madrid",
+   "place_role": "took_effect",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Habían llegado a Cádiz. Irían al Colegio del Rosario para que después llevaran «la ilustración y la fe» a África. La noticia no da sus nombres ni edades, ni dice cómo habían venido o si querían quedarse.",
+   "source": "gui59",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "ORI.NEGRO"
+   ],
+   "impacts": [
+    {
+     "group_code": "ORI.NEGRO",
+     "domain": "institutional_access",
+     "direction": "mixed",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "person"
+    }
+   ]
+  },
+  "lle": {
+   "title_es": "Llegan a La Habana 458 trabajadores chinos en dos barcos",
+   "type": "TRAFFICKING",
+   "date": "1853-04-17..1853-04-18",
+   "place": "La Habana",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Venían de Macao y de Amoy. La Sofía traía a 233 personas y el Lady Auberts a 225. Los médicos no encontraron motivo para la cuarentena. En marzo ya había llegado otro barco, el Inchanan. Los avisos no dicen cuántos habían embarcado ni si murió alguien en el viaje.",
+   "source": "sof53",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "ORI.OTHER"
+   ],
+   "date_kind": "within"
+  },
+  "chr": {
+   "title_es": "España fija las reglas para llevar trabajadores chinos a Cuba",
+   "type": "RULE",
+   "date": "1860-07-06",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Son 82 artículos. Cada trabajador firmaba que cobraría mucho menos que un jornalero libre o un esclavo. Renunciaba a sus derechos civiles. Podían pasarlo a otro patrono. Necesitaba permiso para casarse o salir de la finca. El patrono podía arrestarlo hasta diez días. No podía exigirle más de doce horas al día de media. Podía comprar su libertad y quejarse a un protector. Al acabar tenía que contratarse otra vez o irse.",
+   "source": "chi60",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "ORI.OTHER"
+   ],
+   "impacts": [
+    {
+     "group_code": "ORI.OTHER",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "region"
+    },
+    {
+     "group_code": "ORI.OTHER",
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "scope_ordered": "region"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Cuba"
+    }
+   ]
+  },
+  "co6": {
+   "title_es": "Las personas de color de Cuba podrán contratar a chinos, pero no comprar sus contratos",
+   "type": "RULE",
+   "date": "1866-03-28",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "En 1864 el gobernador de Cuba les había prohibido todo contrato con chinos. El Gobierno lo limita: solo podrán contratarlos cuando estos hayan cumplido su primer contrato. La firma Cánovas.",
+   "source": "col66",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "ORI.OTHER"
+   ],
+   "impacts": [
+    {
+     "group_code": "ORI.OTHER",
+     "domain": "occupation",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "scope_ordered": "region"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Cuba"
+    }
+   ]
+  },
+  "med": {
+   "title_es": "Los barcos que llevan chinos a Cuba podrán llevar un médico chino",
+   "type": "RULE",
+   "date": "1866-05-28",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "La orden dice que los médicos chinos dan más confianza a los trabajadores y mejores resultados que los europeos. También ahorraba a los empresarios buscar médicos europeos. Mantiene el límite de una persona por cada dos toneladas.",
+   "source": "med66",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "ORI.OTHER"
+   ],
+   "impacts": [
+    {
+     "group_code": "ORI.OTHER",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "region"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Cuba"
+    }
+   ]
+  },
+  "hrc": {
+   "title_es": "España manda que las herencias de los chinos muertos en Cuba lleguen a sus familias",
+   "type": "RULE",
+   "date": "1866-12-05",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "En cada juzgado habría un chino que defendiera a los herederos ausentes. Debía hablar español y saber leer y escribir. Preguntaría a parientes y amigos del muerto por su pueblo y su familia. El juez escribiría a las autoridades de China. La orden admite que así vendrían más trabajadores.",
+   "source": "her66",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "ORI.OTHER"
+   ],
+   "impacts": [
+    {
+     "group_code": "ORI.OTHER",
+     "domain": "property",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "region"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Cuba"
+    }
+   ]
+  },
+  "mnl": {
+   "title_es": "Permiten contratar en Manila a chinos para Cuba si van por su voluntad",
+   "type": "MEASURE",
+   "date": "1867-04-26..1867-12-12",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Lo pidió el comerciante Vicente Carranceja. El jefe de la comunidad china de Manila tenía que preguntarles si iban voluntariamente. En diciembre el Gobierno aprobó las reglas: contratos por cuadruplicado, traducidos, y una lista con el sexo, la edad y las señas de cada uno. No sabemos si salió algún barco.",
+   "source": "man67",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "ORI.OTHER"
+   ],
+   "places_affected": [
+    {
+     "place": "Manila"
+    },
+    {
+     "place": "Cuba"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "exp": {
+   "title_es": "España deja de llevar chinos a Cuba y manda echar a los que no tienen contrato",
+   "type": "RULE",
+   "date": "1871-04-27",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "El gobernador de Cuba los acusaba de incumplir, de alterar el orden y de ayudar a los rebeldes. El Gobierno suspendió la entrada desde ocho meses después. Podían echar a quien hubiera acabado su contrato sin renovarlo, a quien trabajara en otra cosa y a los «chinos vagabundos».",
+   "source": "exp71",
+   "page": "p. 1106",
+   "speaker": "administration",
+   "groups": [
+    "ORI.OTHER"
+   ],
+   "impacts": [
+    {
+     "group_code": "ORI.OTHER",
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "scope_ordered": "region"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Cuba"
+    }
+   ]
+  },
+  "d72": {
+   "title_es": "Cuba expulsa a los chinos sin contrato y España vuelve a permitir que lleguen más",
+   "type": "RULE",
+   "date": "1872-05-11",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "El ministro dice que echaron de la isla a todos los chinos vagabundos y «de malos antecedentes» y que hicieron un padrón de los demás. Los dueños de las fincas se quejaron de la falta de trabajadores. El Gobierno les dio tres años más de permiso.",
+   "source": "dec72",
+   "page": "p. 440",
+   "speaker": "administration",
+   "groups": [
+    "ORI.OTHER"
+   ],
+   "impacts": [
+    {
+     "group_code": "ORI.OTHER",
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "scope_ordered": "region"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Cuba"
+    }
+   ]
+  },
+  "gal": {
+   "title_es": "Llevan a Cuba a gallegos hambrientos y venden su trabajo por menos que el de un esclavo",
+   "type": "TRAFFICKING",
+   "date": "1854",
+   "place": "Cuba",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Galicia pasaba hambre desde 1853. Feijóo Sotomayor los llevó con contratos de cinco años y cinco pesos al mes. Casi nadie los pidió. Muchos murieron por la epidemia, el viaje y el clima. Cobraban menos de la mitad que un esclavo. Desobedecieron y algunos huyeron. El capitán general José de la Concha retiró la ayuda a la empresa y se hizo cargo de 500.",
+   "source": "gal55",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "scope_ordered": "person"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Galicia"
+    },
+    {
+     "place": "Cuba"
+    }
+   ]
+  },
+  "gad": {
+   "title_es": "Una comisión de las Cortes pide que los gallegos de Cuba puedan romper su contrato",
+   "type": "MEASURE",
+   "date": "1855-06-18..1855-06-20",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "attempted",
+   "level": "main",
+   "description_es": "La mayoría dice que el contrato no era justo: no sabían adónde iban y la miseria los obligó. Pide que cada uno elija si sigue. Pero quien se fuera pagaría el viaje. Dos diputados, Ordás y Alonso, defendieron la empresa . Estos papeles no dicen qué votaron las Cortes.",
+   "source": "gal55",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "places_affected": [
+    {
+     "place": "Cuba"
+    }
+   ],
+   "date_kind": "within"
+  }
+ },
+ "claims": [
+  {
+   "subject": "orb",
+   "predicate": "group",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "el cautivo Josef Orbeas",
+   "date": "1818-03-15",
+   "speaker": "administration",
+   "value": "LEG.CAPTIVE",
+   "term": "cautivo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "orb",
+   "predicate": "age",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "es natural de Aspomasturia, de edad de 31 años",
+   "date": "1818-03",
+   "speaker": "administration",
+   "value": "31",
+   "modality": "recorded"
+  },
+  {
+   "subject": "orb",
+   "predicate": "native_of",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "es natural de Aspomasturia",
+   "date": "1818",
+   "speaker": "administration",
+   "value": "Aspomasturia",
+   "date_kind": "scope_only",
+   "note": "Quizá Azpeitia, Azpiroz u otro pueblo mal escrito. No lo hemos identificado.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "orb",
+   "predicate": "marital_status",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "casado en Bilbao",
+   "date": "1818-03",
+   "speaker": "administration",
+   "value": "married",
+   "modality": "recorded"
+  },
+  {
+   "subject": "orb",
+   "predicate": "occupation",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "navegaba de contramaestre",
+   "date": "1816",
+   "speaker": "administration",
+   "value": "contramaestre",
+   "term_unconfirmed": "contramaestre",
+   "modality": "recorded"
+  },
+  {
+   "subject": "orb",
+   "predicate": "takes_part_in",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "quedando el declarante solo en el bergantin",
+   "date": "1816",
+   "speaker": "administration",
+   "object": "cor",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "confinement"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "orb",
+   "predicate": "takes_part_in",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "fueron vendidos por cinco camellos cada uno",
+   "date": "1816..1818-03-15",
+   "speaker": "administration",
+   "object": "orv",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "enslavement"
+    }
+   ],
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "orb",
+   "predicate": "other",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "donde le tuvieron 23 meses, de los que siete estuvo con cadena para que no se huyese",
+   "date": "1816..1818-03-15",
+   "speaker": "administration",
+   "value": "Lo tuvieron 23 meses, siete de ellos con cadena",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "orb",
+   "predicate": "was_in",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "fue rescatado y conducido á Mogador, adonde llegó el dia 15 de Marzo último",
+   "date": "1818-03-15",
+   "speaker": "administration",
+   "value": "Mogador",
+   "presence": "arrived",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alc",
+   "predicate": "takes_part_in",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "llamado D. Mariano Alcatena con todos los papeles",
+   "date": "1816",
+   "speaker": "administration",
+   "object": "cor",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "confinement"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "alc",
+   "predicate": "occupation",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "llamado D. Mariano Alcatena con todos los papeles",
+   "date": "1816",
+   "speaker": "administration",
+   "value": "capitán de barco",
+   "term_unconfirmed": "capitán de barco",
+   "modality": "recorded"
+  },
+  {
+   "subject": "alg",
+   "predicate": "takes_part_in",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "los marineros Gabriel Alcatena, Mateo Ariñana, Juan Bautista Zavala y Juan Zavala",
+   "date": "1816",
+   "speaker": "administration",
+   "object": "cor",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "confinement"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "alg",
+   "predicate": "occupation",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "los marineros Gabriel Alcatena, Mateo Ariñana, Juan Bautista Zavala y Juan Zavala",
+   "date": "1816",
+   "speaker": "administration",
+   "value": "marinero",
+   "term_unconfirmed": "marinero",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ari",
+   "predicate": "takes_part_in",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "los marineros Gabriel Alcatena, Mateo Ariñana, Juan Bautista Zavala y Juan Zavala",
+   "date": "1816",
+   "speaker": "administration",
+   "object": "cor",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "confinement"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "ari",
+   "predicate": "occupation",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "los marineros Gabriel Alcatena, Mateo Ariñana, Juan Bautista Zavala y Juan Zavala",
+   "date": "1816",
+   "speaker": "administration",
+   "value": "marinero",
+   "term_unconfirmed": "marinero",
+   "modality": "recorded"
+  },
+  {
+   "subject": "zv1",
+   "predicate": "takes_part_in",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "los marineros Gabriel Alcatena, Mateo Ariñana, Juan Bautista Zavala y Juan Zavala",
+   "date": "1816",
+   "speaker": "administration",
+   "object": "cor",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "confinement"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "zv1",
+   "predicate": "occupation",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "los marineros Gabriel Alcatena, Mateo Ariñana, Juan Bautista Zavala y Juan Zavala",
+   "date": "1816",
+   "speaker": "administration",
+   "value": "marinero",
+   "term_unconfirmed": "marinero",
+   "modality": "recorded"
+  },
+  {
+   "subject": "zv2",
+   "predicate": "takes_part_in",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "los marineros Gabriel Alcatena, Mateo Ariñana, Juan Bautista Zavala y Juan Zavala",
+   "date": "1816",
+   "speaker": "administration",
+   "object": "cor",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "confinement"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "zv2",
+   "predicate": "occupation",
+   "source": "orb18",
+   "page": "pp. 576-577",
+   "quote": "los marineros Gabriel Alcatena, Mateo Ariñana, Juan Bautista Zavala y Juan Zavala",
+   "date": "1816",
+   "speaker": "administration",
+   "value": "marinero",
+   "term_unconfirmed": "marinero",
+   "modality": "recorded"
+  },
+  {
+   "subject": "anc",
+   "predicate": "group",
+   "source": "mal56",
+   "page": "p. 3",
+   "quote": "como esclavo primero, y luego sirviendo",
+   "date": "..1856",
+   "speaker": "administration",
+   "value": "LEG.ENSLAVED",
+   "term": "esclavo",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "anc",
+   "predicate": "takes_part_in",
+   "source": "mal56",
+   "page": "p. 3",
+   "quote": "pudieron embarcar al viejo y volverlo al seno de su familia",
+   "date": "1856-09",
+   "speaker": "administration",
+   "object": "anv",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "anc",
+   "predicate": "other",
+   "source": "mal56",
+   "page": "p. 3",
+   "quote": "cuando por primera vez cayó en poder de los moros fue vendido por 30 rs.; una segunda vez por 60",
+   "date": "..1856",
+   "speaker": "administration",
+   "value": "Lo vendieron dos veces en África",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "anc",
+   "predicate": "other",
+   "source": "mal56",
+   "page": "p. 3",
+   "quote": "se fugó del poder de su amo desde lo interior del pais, y pudo venirse al litoral, donde entró al servicio de otro moro",
+   "date": "..1856",
+   "speaker": "administration",
+   "value": "Se escapó de su amo hacia la costa y allí sirvió a otro",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "anc",
+   "predicate": "was_in",
+   "source": "mal56",
+   "page": "p. 3",
+   "quote": "Ultimamente estaba en Tánger ú Oran",
+   "date": "1855",
+   "speaker": "administration",
+   "value": "Tánger",
+   "presence": "lived",
+   "note": "El periódico no sabe si era Tánger u Orán.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "anc",
+   "predicate": "father_of",
+   "source": "mal56",
+   "page": "p. 3",
+   "quote": "dejó en su pueblo á su esposa y dos hijos",
+   "date": "1856",
+   "speaker": "administration",
+   "object": "an1",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ane",
+   "predicate": "mother_of",
+   "source": "mal56",
+   "page": "p. 3",
+   "quote": "dejó en su pueblo á su esposa y dos hijos",
+   "date": "1856",
+   "speaker": "administration",
+   "object": "an1",
+   "note": "Se deduce: la noticia habla de «su esposa y dos hijos».",
+   "modality": "deduced"
+  },
+  {
+   "subject": "an1",
+   "predicate": "takes_part_in",
+   "source": "mal56",
+   "page": "p. 3",
+   "quote": "acompañado de los referidos hijos",
+   "date": "1856-09",
+   "speaker": "administration",
+   "object": "anv",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "an1",
+   "predicate": "marital_status",
+   "source": "mal56",
+   "page": "p. 3",
+   "quote": "ya hombres y casados",
+   "date": "1856",
+   "speaker": "administration",
+   "value": "married",
+   "modality": "recorded"
+  },
+  {
+   "subject": "anc",
+   "predicate": "father_of",
+   "source": "mal56",
+   "page": "p. 3",
+   "quote": "dejó en su pueblo á su esposa y dos hijos",
+   "date": "1856",
+   "speaker": "administration",
+   "object": "an2",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ane",
+   "predicate": "mother_of",
+   "source": "mal56",
+   "page": "p. 3",
+   "quote": "dejó en su pueblo á su esposa y dos hijos",
+   "date": "1856",
+   "speaker": "administration",
+   "object": "an2",
+   "note": "Se deduce: la noticia habla de «su esposa y dos hijos».",
+   "modality": "deduced"
+  },
+  {
+   "subject": "an2",
+   "predicate": "takes_part_in",
+   "source": "mal56",
+   "page": "p. 3",
+   "quote": "acompañado de los referidos hijos",
+   "date": "1856-09",
+   "speaker": "administration",
+   "object": "anv",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "an2",
+   "predicate": "marital_status",
+   "source": "mal56",
+   "page": "p. 3",
+   "quote": "ya hombres y casados",
+   "date": "1856",
+   "speaker": "administration",
+   "value": "married",
+   "modality": "recorded"
+  },
+  {
+   "subject": "an1",
+   "predicate": "sibling_of",
+   "source": "mal56",
+   "page": "p. 3",
+   "quote": "dejó en su pueblo á su esposa y dos hijos",
+   "date": "1856",
+   "speaker": "administration",
+   "object": "an2",
+   "modality": "recorded"
+  },
+  {
+   "subject": "anc",
+   "predicate": "spouse_of",
+   "source": "mal56",
+   "page": "p. 3",
+   "quote": "dejó en su pueblo á su esposa y dos hijos",
+   "date": "..1856",
+   "speaker": "administration",
+   "object": "ane",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "anc",
+   "predicate": "spouse_of",
+   "source": "mal56",
+   "page": "p. 3",
+   "quote": "tuvo que contraer matrimonio con una esclava ó sirvienta del amo con quien estaba",
+   "date": "..1856",
+   "speaker": "administration",
+   "object": "ani",
+   "modality": "alleged",
+   "note": "La noticia dice «parece».",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ani",
+   "predicate": "group",
+   "source": "mal56",
+   "page": "p. 3",
+   "quote": "con una esclava ó sirvienta del amo con quien estaba",
+   "date": "..1856",
+   "speaker": "administration",
+   "value": "LEG.ENSLAVED",
+   "term": "esclava ó sirvienta",
+   "stance": "affirms",
+   "modality": "alleged",
+   "note": "El periódico duda entre esclava y criada.",
+   "date_kind": "within"
+  },
+  {
+   "subject": "cem",
+   "predicate": "group",
+   "source": "emp35",
+   "page": "p. 1040",
+   "quote": "un registro de todos los negros emancipados",
+   "date": "1835-06-28",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "negros emancipados",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cem",
+   "predicate": "group",
+   "source": "emp35",
+   "page": "p. 1040",
+   "quote": "un registro de todos los negros emancipados",
+   "date": "1835-06-28",
+   "speaker": "administration",
+   "value": "LEG.FREED",
+   "term": "emancipados",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cem",
+   "predicate": "takes_part_in",
+   "source": "emp35",
+   "page": "p. 1040",
+   "quote": "serán entregados al Gobierno á que pertenezca el crucero que haya hecho la presa",
+   "date": "1835-06-28",
+   "speaker": "administration",
+   "object": "emr",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mro",
+   "predicate": "takes_part_in",
+   "source": "emp35",
+   "page": "p. 1040",
+   "quote": "Francisco Martinez de la Rosa",
+   "date": "1835-06-28",
+   "speaker": "administration",
+   "object": "emr",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "takes_part_in",
+   "source": "emp35",
+   "page": "p. 1040",
+   "quote": "Jorge Villiers",
+   "date": "1835-06-28",
+   "speaker": "administration",
+   "object": "emr",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cem",
+   "predicate": "other",
+   "source": "emp35",
+   "page": "p. 1040",
+   "quote": "los nombres puestos á los negros",
+   "date": "1835-06-28",
+   "speaker": "administration",
+   "value": "Los apuntaban con «los nombres puestos», no con los suyos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cem",
+   "predicate": "takes_part_in",
+   "source": "boz59",
+   "page": "p. 1",
+   "quote": "la emancipacion de los negros bozales que lleguen á ser apresados en las provincias de Ultramar sea atribucion de la Real Audiencia",
+   "date": "1859-09-05",
+   "speaker": "administration",
+   "object": "bor",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lagc",
+   "predicate": "group",
+   "source": "lag42",
+   "page": "p. 1",
+   "quote": "un alboroto de negros en un cafetal del partido de Lagunillas",
+   "date": "1842-09",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "negros",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lagc",
+   "predicate": "takes_part_in",
+   "source": "lag42",
+   "page": "p. 1",
+   "quote": "un alboroto de negros en un cafetal del partido de Lagunillas, que se negaban á obedecer á su administrador",
+   "date": "1842-10-01",
+   "speaker": "administration",
+   "object": "lag",
+   "value": "accused",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lagc",
+   "predicate": "size",
+   "source": "lag42",
+   "page": "p. 1",
+   "quote": "habiendo sido presos los dos",
+   "date": "1842-10-01",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "imprisoned",
+     "amount": "2 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "toac",
+   "predicate": "group",
+   "source": "toa43",
+   "page": "p. 2",
+   "quote": "haberse sublevado unos cuantos negros",
+   "date": "1843-03-01..1843-03-28",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "negros",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "toac",
+   "predicate": "takes_part_in",
+   "source": "toa43",
+   "page": "p. 2",
+   "quote": "haberse sublevado unos cuantos negros en una hacienda del pueblo de Toa-baja, los cuales fueron cogidos",
+   "date": "1843-03",
+   "speaker": "administration",
+   "object": "toa",
+   "value": "accused",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cimc",
+   "predicate": "group",
+   "source": "cim43",
+   "page": "p. 1",
+   "quote": "un alzamiento de los negros de tres ingenios en la jurisdiccion de Cimarrones",
+   "date": "1843-03-20..1843-03-29",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "negros",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cimc",
+   "predicate": "takes_part_in",
+   "source": "cim43",
+   "page": "p. 1",
+   "quote": "salieron tropas de Cárdenas que los dispersaron, matando á algunos y cogiendo los restantes",
+   "date": "1843-03",
+   "speaker": "administration",
+   "object": "cim",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "killing"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cimc",
+   "predicate": "group",
+   "source": "bem43",
+   "page": "p. 2",
+   "quote": "los negros del ingenio Alcencía",
+   "date": "1843-05-10",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "negros",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cimc",
+   "predicate": "takes_part_in",
+   "source": "bem43",
+   "page": "p. 2",
+   "quote": "se ejecutó la sentencia pronunciada contra los sublevados por el consejo de guerra celebrado en el pueblo de Bemba",
+   "date": "1843-05-10",
+   "speaker": "administration",
+   "object": "bem",
+   "value": "convicted",
+   "modality": "recorded"
+  },
+  {
+   "subject": "matc",
+   "predicate": "group",
+   "source": "mat43",
+   "page": "p. 1",
+   "quote": "habiéndose sublevado el 5 del mismo mes los negros de un ingenio en la jurisdiccion de Matanzas",
+   "date": "1843-11-05",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "negros",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "matc",
+   "predicate": "takes_part_in",
+   "source": "mat43",
+   "page": "p. 1",
+   "quote": "lograron batirlos, matando algunos y capturando á los restantes",
+   "date": "1843-11-05",
+   "speaker": "administration",
+   "object": "mat",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "killing"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "escc",
+   "predicate": "group",
+   "source": "mat44",
+   "page": "p. 1",
+   "quote": "una conspiracion de negros proyectada en el partido de Matanzas",
+   "date": "1844-03-31..1844-04-15",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "negros",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "alleged"
+  },
+  {
+   "subject": "escc",
+   "predicate": "takes_part_in",
+   "source": "mat44",
+   "page": "p. 1",
+   "quote": "una conspiracion de negros proyectada en el partido de Matanzas",
+   "date": "1844-03-31",
+   "speaker": "administration",
+   "object": "esc",
+   "value": "accused",
+   "modality": "alleged"
+  },
+  {
+   "subject": "escc",
+   "predicate": "takes_part_in",
+   "source": "mab44",
+   "page": "p. 1",
+   "quote": "un proyecto de conspiracion tramada por los negros de aquella jurisdiccion",
+   "date": "1844-04-15",
+   "speaker": "administration",
+   "object": "esc",
+   "value": "accused",
+   "modality": "alleged"
+  },
+  {
+   "subject": "ccl",
+   "predicate": "group",
+   "source": "ban44",
+   "page": "p. 3",
+   "quote": "las proyectadas insurrecciones de los negros y mulatos",
+   "date": "1844-05-31",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "negros y mulatos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccl",
+   "predicate": "group",
+   "source": "ban44",
+   "page": "p. 3",
+   "quote": "las proyectadas insurrecciones de los negros y mulatos",
+   "date": "1844-05-31",
+   "speaker": "administration",
+   "value": "ORI.MULATO",
+   "term": "negros y mulatos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccl",
+   "predicate": "takes_part_in",
+   "source": "ban44",
+   "page": "p. 3",
+   "quote": "Que á todo individuo de color libre ó esclavo, y cualquier blanco sospechoso que entre en la finca sin presentar carta ó papel firmado por la persona que lo envia, se le arreste y remita al juez del partido",
+   "date": "1844-05-31",
+   "speaker": "administration",
+   "object": "ba1",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ccl",
+   "predicate": "takes_part_in",
+   "source": "ban44",
+   "page": "p. 3",
+   "quote": "En un término corto dado serán expulsados los hombres de color libres procedentes de cualquier otro pais",
+   "date": "1844-05-31",
+   "speaker": "administration",
+   "object": "ba2",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cem",
+   "predicate": "takes_part_in",
+   "source": "ban44",
+   "page": "p. 3",
+   "quote": "Los negros emancipados existentes en la isla se recogerán por el Gobierno",
+   "date": "1844-05-31",
+   "speaker": "administration",
+   "object": "ba2",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "odo",
+   "predicate": "takes_part_in",
+   "source": "ban44",
+   "page": "p. 3",
+   "quote": "los dos interesantes bandos que el capitan general de Cuba Sr. O’Donell ha dado",
+   "date": "1844-05-31",
+   "speaker": "administration",
+   "object": "ba1",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "odo",
+   "predicate": "takes_part_in",
+   "source": "ban44",
+   "page": "p. 3",
+   "quote": "los dos interesantes bandos que el capitan general de Cuba Sr. O’Donell ha dado",
+   "date": "1844-05-31",
+   "speaker": "administration",
+   "object": "ba2",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "odo",
+   "predicate": "takes_part_in",
+   "source": "boz59",
+   "page": "p. 1",
+   "quote": "San Ildefonso 5 de Setiembre de 1859.=O’Donnell.=Sr. Gobernador Capitan general de la isla de Cuba",
+   "date": "1859-09-05",
+   "speaker": "administration",
+   "object": "bor",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "odo",
+   "predicate": "occupation",
+   "source": "ban44",
+   "page": "p. 3",
+   "quote": "el capitan general de Cuba Sr. O’Donell",
+   "date": "1844-05-31",
+   "speaker": "administration",
+   "value": "capitán general de Cuba",
+   "term_unconfirmed": "capitán general de Cuba",
+   "modality": "recorded"
+  },
+  {
+   "subject": "odo",
+   "predicate": "was_in",
+   "source": "ban44",
+   "page": "p. 3",
+   "quote": "Habana y Mayo 31 de 1844.=Leopoldo O’Donnell. Gobierno",
+   "date": "1844-05-31",
+   "speaker": "administration",
+   "value": "La Habana",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ba1",
+   "predicate": "threatens",
+   "source": "ban44",
+   "page": "p. 3",
+   "quote": "se les castigue cuando delincan con azotes ó prisiones",
+   "date": "1844-05-31",
+   "speaker": "administration",
+   "penalties": [
+    {
+     "kind": "flogging",
+     "state": "threatened"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "ba2",
+   "predicate": "threatens",
+   "source": "ban44",
+   "page": "p. 3",
+   "quote": "En un término corto dado serán expulsados los hombres de color libres procedentes de cualquier otro pais",
+   "date": "1844-05-31",
+   "speaker": "administration",
+   "penalties": [
+    {
+     "kind": "banishment",
+     "state": "threatened"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cde",
+   "predicate": "group",
+   "source": "cad45",
+   "page": "p. 2",
+   "quote": "han llegado á esta ciudad 39 negros",
+   "date": "1845-02-11",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "negros",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cde",
+   "predicate": "group",
+   "source": "cad45",
+   "page": "p. 2",
+   "quote": "vienen condenados á presidio por resultas",
+   "date": "1845-02-11",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "condenados á presidio",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cde",
+   "predicate": "size",
+   "source": "cad45",
+   "page": "p. 2",
+   "quote": "han llegado á esta ciudad 39 negros",
+   "date": "1845-02-11",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "39 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Solo los que llegaron en ese correo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cde",
+   "predicate": "takes_part_in",
+   "source": "cad45",
+   "page": "p. 2",
+   "quote": "vienen condenados á presidio por resultas de la última conspiracion",
+   "date": "1845-02-11",
+   "speaker": "administration",
+   "object": "dep",
+   "value": "convicted",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cde",
+   "predicate": "was_in",
+   "source": "cad45",
+   "page": "p. 2",
+   "quote": "En el correo de la Habana han llegado á esta ciudad 39 negros",
+   "date": "1845-02-11",
+   "speaker": "administration",
+   "value": "Cádiz",
+   "presence": "arrived",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cde",
+   "predicate": "was_in",
+   "source": "cad45",
+   "page": "p. 2",
+   "quote": "En el correo de la Habana han llegado á esta ciudad 39 negros",
+   "date": "..1845-02-11",
+   "speaker": "administration",
+   "value": "Cuba",
+   "presence": "left",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cde",
+   "predicate": "group",
+   "source": "sev45",
+   "page": "p. 3",
+   "quote": "100 negros de los muchos que han venido expulsados de la isla de Cuba por causa de conspiracion",
+   "date": "1845-02-15",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "negros",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cde",
+   "predicate": "takes_part_in",
+   "source": "sev45",
+   "page": "p. 3",
+   "quote": "100 negros de los muchos que han venido expulsados de la isla de Cuba por causa de conspiracion",
+   "date": "1845-02-15",
+   "speaker": "administration",
+   "object": "obr",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cde",
+   "predicate": "was_in",
+   "source": "sev45",
+   "page": "p. 3",
+   "quote": "para extraer del presidio de esta provincia, con destino á los trabajos de las obras públicas, 100 negros de los muchos que han venido expulsados de la isla de Cuba por causa de conspiracion",
+   "date": "1845-02-15",
+   "speaker": "administration",
+   "value": "Sevilla",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cde",
+   "predicate": "other",
+   "source": "sev45",
+   "page": "p. 3",
+   "quote": "pues estos infelices se hallan completamente desnudos y reunidos en una cuadra húmeda, sin camas ni otro abrigo",
+   "date": "1845-02-15",
+   "speaker": "administration",
+   "value": "Desnudos en una cuadra húmeda, sin camas",
+   "modality": "recorded"
+  },
+  {
+   "subject": "les",
+   "predicate": "takes_part_in",
+   "source": "sev45",
+   "page": "p. 3",
+   "quote": "un proyecto del Sr. alcalde D. José Joaquin de Lesaca",
+   "date": "1845-02-15",
+   "speaker": "administration",
+   "object": "obr",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "les",
+   "predicate": "occupation",
+   "source": "sev45",
+   "page": "p. 3",
+   "quote": "un proyecto del Sr. alcalde D. José Joaquin de Lesaca",
+   "date": "1845-02-15",
+   "speaker": "administration",
+   "value": "alcalde",
+   "term_unconfirmed": "alcalde",
+   "modality": "recorded"
+  },
+  {
+   "subject": "les",
+   "predicate": "was_in",
+   "source": "sev45",
+   "page": "p. 3",
+   "quote": "un proyecto del Sr. alcalde D. José Joaquin de Lesaca, con el que se ha conformado el Excmo. ayuntamiento",
+   "date": "1845-02-15",
+   "speaker": "administration",
+   "value": "Sevilla",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cde",
+   "predicate": "takes_part_in",
+   "source": "tif45",
+   "page": "p. 2",
+   "quote": "de cuyas resultas habian sucumbido siete de aquellos",
+   "date": "1845-03-03",
+   "speaker": "administration",
+   "object": "tif",
+   "value": "affected",
+   "modality": "alleged",
+   "note": "El mismo artículo lo desmiente."
+  },
+  {
+   "subject": "cde",
+   "predicate": "health",
+   "source": "tif45",
+   "page": "p. 2",
+   "quote": "algunos de ellos vinieron con sarna, y se pusieron en un departamento separado del presidio",
+   "date": "1845-03-03",
+   "speaker": "administration",
+   "value": "Algunos llegaron con sarna",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cde",
+   "predicate": "other",
+   "source": "tif45",
+   "page": "p. 2",
+   "quote": "de la gente de color no ha muerto siquiera un individuo de la enfermedad que se ha dicho ni de ninguna otra",
+   "date": "1845-03-03",
+   "speaker": "administration",
+   "value": "El periódico asegura que no había muerto ninguno",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cf4",
+   "predicate": "group",
+   "source": "fug45",
+   "page": "p. 2",
+   "quote": "cuatro negros de los sentenciados",
+   "date": "1845-10",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "negros",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cf4",
+   "predicate": "group",
+   "source": "fug45",
+   "page": "p. 2",
+   "quote": "cuatro negros de los sentenciados de la isla de Cuba",
+   "date": "1845-10",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "sentenciados",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cf4",
+   "predicate": "group",
+   "source": "fug45",
+   "page": "p. 2",
+   "quote": "los desertores se hallaban escondidos en el Trocadero",
+   "date": "1845-10",
+   "speaker": "administration",
+   "value": "MOV.FUGITIVE",
+   "term": "desertores",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cf4",
+   "predicate": "size",
+   "source": "fug45",
+   "page": "p. 2",
+   "quote": "cuatro negros de los sentenciados",
+   "date": "1845-10",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "fled",
+     "amount": "4 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cf4",
+   "predicate": "takes_part_in",
+   "source": "fug45",
+   "page": "p. 2",
+   "quote": "se fugaron del presidio correccional de esta plaza cuatro negros de los sentenciados de la isla de Cuba",
+   "date": "1845-10",
+   "speaker": "administration",
+   "object": "fug",
+   "value": "accused",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cf4",
+   "predicate": "was_in",
+   "source": "fug45",
+   "page": "p. 2",
+   "quote": "los desertores se hallaban escondidos en el Trocadero",
+   "date": "1845-10",
+   "speaker": "administration",
+   "value": "El Trocadero (Puerto Real)",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cf4",
+   "predicate": "other",
+   "source": "fug45",
+   "page": "p. 2",
+   "quote": "en el cual pensaban dirigirse á Gibraltar, y desde esta ciudad á la de Veracruz",
+   "date": "1845-10",
+   "speaker": "administration",
+   "value": "Querían ir a Gibraltar y de allí a Veracruz",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cf4",
+   "predicate": "part_of",
+   "source": "fug45",
+   "page": "p. 2",
+   "quote": "cuatro negros de los sentenciados de la isla de Cuba",
+   "date": "1845-10",
+   "speaker": "administration",
+   "object": "cde",
+   "modality": "deduced",
+   "note": "Los llama «los sentenciados de la isla de Cuba». Suponemos que son del mismo grupo deportado en 1845."
+  },
+  {
+   "subject": "fal",
+   "predicate": "takes_part_in",
+   "source": "fug45",
+   "page": "p. 2",
+   "quote": "Vuelto á esta ciudad los entregó en el correccional",
+   "date": "1845-10",
+   "speaker": "administration",
+   "object": "fug",
+   "value": "enforcer",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fal",
+   "predicate": "occupation",
+   "source": "fug45",
+   "page": "p. 2",
+   "quote": "el cabo de la partida de seguridad D. Pablo Falety",
+   "date": "1845-10",
+   "speaker": "administration",
+   "value": "cabo de seguridad",
+   "term_unconfirmed": "cabo de seguridad",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fal",
+   "predicate": "was_in",
+   "source": "fug45",
+   "page": "p. 2",
+   "quote": "Vuelto á esta ciudad los entregó en el correccional",
+   "date": "1845-10",
+   "speaker": "administration",
+   "value": "Cádiz",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bmu",
+   "predicate": "group",
+   "source": "bar48",
+   "page": "p. 4",
+   "quote": "Segun unos un negro, y segun otros un mulato",
+   "date": "1848-08-11",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "negro",
+   "stance": "affirms",
+   "modality": "alleged",
+   "note": "Unos decían negro y otros mulato."
+  },
+  {
+   "subject": "bmu",
+   "predicate": "group",
+   "source": "bar48",
+   "page": "p. 4",
+   "quote": "Segun unos un negro, y segun otros un mulato",
+   "date": "1848-08-11",
+   "speaker": "administration",
+   "value": "ORI.MULATO",
+   "term": "mulato",
+   "stance": "affirms",
+   "modality": "alleged",
+   "note": "Unos decían negro y otros mulato."
+  },
+  {
+   "subject": "bmu",
+   "predicate": "takes_part_in",
+   "source": "bar48",
+   "page": "p. 4",
+   "quote": "saca algun cuarto con astucia á los que creen en sus amaños",
+   "date": "1848-08-11",
+   "speaker": "administration",
+   "object": "bar",
+   "value": "affected",
+   "modality": "alleged"
+  },
+  {
+   "subject": "bmu",
+   "predicate": "was_in",
+   "source": "bar48",
+   "page": "p. 4",
+   "quote": "un mulato que hay en esta ciudad",
+   "date": "1848-08-11",
+   "speaker": "administration",
+   "value": "Barcelona",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pmu",
+   "predicate": "group",
+   "source": "pun66",
+   "page": "p. 4",
+   "quote": "al hombre de color que fué encontrado cadáver",
+   "date": "1865-09-24",
+   "speaker": "administration",
+   "value": "ORI.OTHER",
+   "term": "hombre de color",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pmu",
+   "predicate": "death",
+   "source": "pun66",
+   "page": "p. 4",
+   "quote": "fué encontrado cadáver en la playa de Puntales, extramuros de esta ciudad, el 24 de Setiembre de 1865",
+   "date": "..1865-09-24",
+   "speaker": "administration",
+   "note": "Es la fecha en que lo encontraron.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pmu",
+   "predicate": "takes_part_in",
+   "source": "pun66",
+   "page": "p. 4",
+   "quote": "fué encontrado cadáver en la playa de Puntales, extramuros de esta ciudad, el 24 de Setiembre de 1865",
+   "date": "1865-09-24",
+   "speaker": "administration",
+   "object": "pun",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pmu",
+   "predicate": "was_in",
+   "source": "pun66",
+   "page": "p. 4",
+   "quote": "fué encontrado cadáver en la playa de Puntales",
+   "date": "1865-09-24",
+   "speaker": "administration",
+   "value": "Playa de Puntales (Cádiz)",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vag",
+   "predicate": "takes_part_in",
+   "source": "pun66",
+   "page": "p. 4",
+   "quote": "Por el presente cito, llamo y emplazo á las personas que conocieran al hombre de color que fué encontrado cadáver",
+   "date": "1866-09-20",
+   "speaker": "administration",
+   "object": "pun",
+   "value": "judge",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vag",
+   "predicate": "was_in",
+   "source": "pun66",
+   "page": "p. 4",
+   "quote": "Cádiz 20 de Setiembre de 1866.=Luis María Vago",
+   "date": "1866-09-20",
+   "speaker": "administration",
+   "value": "Cádiz",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cgu",
+   "predicate": "group",
+   "source": "gui59",
+   "page": "p. 4",
+   "quote": "tres negros jóvenes",
+   "date": "1859-06",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "negros",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cgu",
+   "predicate": "size",
+   "source": "gui59",
+   "page": "p. 4",
+   "quote": "tres negros jóvenes",
+   "date": "1859-06",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "3 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cgu",
+   "predicate": "was_in",
+   "source": "gui59",
+   "page": "p. 4",
+   "quote": "habian llegado á Cádiz tres negros jóvenes",
+   "date": "1859-06",
+   "speaker": "administration",
+   "value": "Cádiz",
+   "presence": "arrived",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cgu",
+   "predicate": "takes_part_in",
+   "source": "gui59",
+   "page": "p. 4",
+   "quote": "ha resuelto que reciban su educacion á expensas de la munificencia Real, en el Colegio del Rosario de esta corte",
+   "date": "1859-06",
+   "speaker": "administration",
+   "object": "gui",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "group",
+   "source": "sof53",
+   "page": "p. 1",
+   "quote": "225 colonos asiáticos",
+   "date": "1853-04-18",
+   "speaker": "administration",
+   "value": "ORI.OTHER",
+   "term": "colonos asiáticos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "size",
+   "source": "sof53",
+   "page": "p. 1",
+   "quote": "la primera 233, y la segunda 225 colonos asiáticos",
+   "date": "1853-04-18",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "458 person",
+     "origin": "calculated",
+     "formula": "233 + 225"
+    }
+   ],
+   "note": "Suma nuestra: 233 y 225.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "takes_part_in",
+   "source": "sof53",
+   "page": "p. 1",
+   "quote": "conduciendo, la primera 233, y la segunda 225 colonos asiáticos",
+   "date": "1853-04-18",
+   "speaker": "administration",
+   "object": "lle",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "was_in",
+   "source": "sof53",
+   "page": "p. 1",
+   "quote": "habian entrado en el puerto de la Habana, procedentes de Macao y de Amoy, las fragatas Sofia y Lady Auberts",
+   "date": "1853-04-18",
+   "speaker": "administration",
+   "value": "La Habana",
+   "presence": "arrived",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "other",
+   "source": "inc53",
+   "page": "p. 1",
+   "quote": "El 24 habia entrado la fragata inglesa Inchanan con nuevos colonos asiáticos, sin que hubiese ocurrido novedad notable en su larga travesía",
+   "date": "1853-03-24",
+   "speaker": "administration",
+   "value": "Otro grupo llegó en la fragata inglesa Inchanan",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "takes_part_in",
+   "source": "chi60",
+   "page": "p. 1",
+   "quote": "se entiende que renuncian al ejercicio de todos los derechos civiles que no sean compatibles con el cumplimiento de las obligaciones que contraigan",
+   "date": "1860-07-06",
+   "speaker": "administration",
+   "object": "chr",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "odo",
+   "predicate": "takes_part_in",
+   "source": "chi60",
+   "page": "p. 1",
+   "quote": "El Ministro de la Guerra y de Ultramar, LEOPOLDO O’DONNELL",
+   "date": "1860-07-06",
+   "speaker": "administration",
+   "object": "chr",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "other",
+   "source": "chi60",
+   "page": "p. 1",
+   "quote": "aunque sé y me consta que es mucho mayor el que ganan los jornaleros libres y los esclavos en la isla de Cuba",
+   "date": "1860-07-06",
+   "speaker": "administration",
+   "value": "Tenían que firmar que cobraban menos que los esclavos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "other",
+   "source": "chi60",
+   "page": "p. 1",
+   "quote": "no podrán salir de la finca ó establecimiento en que sirvieren sin permiso escrito de su patrono ó su delegado",
+   "date": "1860-07-06",
+   "speaker": "administration",
+   "value": "No podían salir de la finca sin permiso escrito",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "other",
+   "source": "chi60",
+   "page": "p. 1",
+   "quote": "Los hijos de los trabajadores seguirán la condicion de sus madres todo el tiempo que dure el contrato de estas, si nacieren durante el mismo",
+   "date": "1860-07-06",
+   "speaker": "administration",
+   "value": "Los hijos nacidos durante el contrato seguían la condición de la madre",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "other",
+   "source": "chi60",
+   "page": "p. 1",
+   "quote": "podrá redimirse en cualquier tiempo de la potestad de su patrono, siempre que le abone al contado",
+   "date": "1860-07-06",
+   "speaker": "administration",
+   "value": "Podían comprar su libertad al contado",
+   "modality": "recorded"
+  },
+  {
+   "subject": "chr",
+   "predicate": "threatens",
+   "source": "chi60",
+   "page": "p. 1",
+   "quote": "Arresto de uno á diez dias",
+   "date": "1860-07-06",
+   "speaker": "administration",
+   "penalties": [
+    {
+     "kind": "prison",
+     "state": "threatened",
+     "amount": "10 day"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "takes_part_in",
+   "source": "col66",
+   "page": "p. 1",
+   "quote": "para celebrar convenios con los expresados colonos despues de terminados los que estos hubieran efectuado con los empresarios que los importaron en la isla",
+   "date": "1866-03-28",
+   "speaker": "administration",
+   "object": "co6",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cco",
+   "predicate": "group",
+   "source": "col66",
+   "page": "p. 1",
+   "quote": "en favor de las personas de color",
+   "date": "1864-10-08",
+   "speaker": "administration",
+   "value": "ORI.OTHER",
+   "term": "personas de color",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cco",
+   "predicate": "takes_part_in",
+   "source": "col66",
+   "page": "p. 1",
+   "quote": "que no se permita la contratacion y traspasos de estos en favor de las personas de color",
+   "date": "1864-10-08..1866-03-28",
+   "speaker": "administration",
+   "object": "co6",
+   "value": "affected",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "takes_part_in",
+   "source": "med66",
+   "page": "p. 1",
+   "quote": "los buques que conducen colonos asiáticos y llevan á bordo un Médico chino cumplen con la condicion 3.ª del art. 12 del reglamento de 6 de Julio de 1860",
+   "date": "1866-05-28",
+   "speaker": "administration",
+   "object": "med",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "other",
+   "source": "med66",
+   "page": "p. 1",
+   "quote": "en general inspiran más confianza á los colonos",
+   "date": "1866-05-28",
+   "speaker": "administration",
+   "value": "Confiaban más en los médicos chinos que en los europeos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "takes_part_in",
+   "source": "her66",
+   "page": "p. 1",
+   "quote": "las herencias de los asiáticos fallecidos en esa isla lleguen con toda seguridad y prontitud á poder de sus herederos",
+   "date": "1866-12-05",
+   "speaker": "administration",
+   "object": "hrc",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "car",
+   "predicate": "takes_part_in",
+   "source": "man67",
+   "page": "p. 1",
+   "quote": "la instancia documentada de D. Vicente Carranceja, del comercio de esa capital, en solicitud de que se le autorice para llevar á efecto en la misma la contratacion de colonos chinos con destino á la isla de Cuba",
+   "date": "1867-04-26",
+   "speaker": "administration",
+   "object": "mnl",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "car",
+   "predicate": "occupation",
+   "source": "man67",
+   "page": "p. 1",
+   "quote": "D. Vicente Carranceja, del comercio de esa capital",
+   "date": "1867-04-26",
+   "speaker": "administration",
+   "value": "comerciante",
+   "term_unconfirmed": "comerciante",
+   "modality": "recorded"
+  },
+  {
+   "subject": "car",
+   "predicate": "was_in",
+   "source": "man67",
+   "page": "p. 1",
+   "quote": "D. Vicente Carranceja, del comercio de esa capital",
+   "date": "1867-04-26",
+   "speaker": "administration",
+   "value": "Manila",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "takes_part_in",
+   "source": "reg67",
+   "page": "pp. 1-2",
+   "quote": "El Gobernador las pasará al Gobernadorcillo de Sangleyes para que autorice los cuatro ejemplares despues de examinar á los koolis con objeto de hacer constar en las contratas si van ó no voluntariamente",
+   "date": "1867-12-12",
+   "speaker": "administration",
+   "object": "mnl",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "takes_part_in",
+   "source": "exp71",
+   "page": "p. 1106",
+   "quote": "á todo chino contratado que habiendo concluido su contrata no la haya renovado con arreglo á lo prevenido en las disposiciones vigentes, y á los que se dediquen á objetos ajenos al de su introduccion",
+   "date": "1871-04-27",
+   "speaker": "administration",
+   "object": "exp",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "other",
+   "source": "exp71",
+   "page": "p. 1106",
+   "quote": "cuyos individuos faltan á sus compromisos, quebrantan las leyes de hospitalidad, atacan y perturban el órden público, ayudan á los enemigos de la Nacion",
+   "date": "1870-08-29",
+   "speaker": "administration",
+   "value": "El gobernador los acusa de incumplir y de ayudar a los rebeldes",
+   "modality": "alleged"
+  },
+  {
+   "subject": "exp",
+   "predicate": "threatens",
+   "source": "exp71",
+   "page": "p. 1106",
+   "quote": "Se autoriza igualmente á V. E. para verificar el embarque á costa del Estado de los chinos vagabundos y de los demás que carezcan de recursos para ello",
+   "date": "1871-04-27",
+   "speaker": "administration",
+   "penalties": [
+    {
+     "kind": "banishment",
+     "state": "threatened"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cch",
+   "predicate": "takes_part_in",
+   "source": "dec72",
+   "page": "p. 440",
+   "quote": "los chinos vagabundos y de malos antecedentes, que en su totalidad fueron expulsados de la isla",
+   "date": "1872-05-11",
+   "speaker": "administration",
+   "object": "d72",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cga",
+   "predicate": "group",
+   "source": "gal55",
+   "page": "p. 4",
+   "quote": "para los infelices gallegos, que huyendo del hambre",
+   "date": "1855-06-18",
+   "speaker": "administration",
+   "value": "POV.POOR",
+   "term": "infelices gallegos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cga",
+   "predicate": "takes_part_in",
+   "source": "gal55",
+   "page": "p. 4",
+   "quote": "los infelices gallegos, que huyendo del hambre se vieron trasladados á extrañas tierras y climas no saludables",
+   "date": "1854",
+   "speaker": "administration",
+   "object": "gal",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "forced_labour"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cga",
+   "predicate": "other",
+   "source": "gal55",
+   "page": "p. 4",
+   "quote": "un jornal desproporcionalmente inferior al del trabajador libre, y que no llegaba á una mitad del que gana ordinariamente el obrero esclavo",
+   "date": "1854..1855",
+   "speaker": "administration",
+   "value": "Cobraban menos de la mitad que un esclavo",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cga",
+   "predicate": "other",
+   "source": "gal55",
+   "page": "p. 4",
+   "quote": "donde diezmados en su número por la epidemia y las contingencias precisas del viaje y aclimatacion",
+   "date": "1854..1855",
+   "speaker": "administration",
+   "value": "Muchos murieron por la epidemia, el viaje y el clima",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cga",
+   "predicate": "other",
+   "source": "gal55",
+   "page": "p. 4",
+   "quote": "la desobediencia mas completa, el desórden y la desercion de los trabajadores",
+   "date": "1854..1855",
+   "speaker": "administration",
+   "value": "Desobedecieron y algunos huyeron",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cga",
+   "predicate": "native_of",
+   "source": "gal55",
+   "page": "p. 4",
+   "quote": "para los infelices gallegos, que huyendo del hambre",
+   "date": "1855",
+   "speaker": "administration",
+   "value": "Galicia",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cga",
+   "predicate": "takes_part_in",
+   "source": "gal55",
+   "page": "p. 4",
+   "quote": "Que se declare la libertad del inmigrado á continuar ó no bajo las condiciones de la contrata celebrada con el Sr. Feijóo, la cual será rescindida á su eleccion",
+   "date": "1855-06-18",
+   "speaker": "administration",
+   "object": "gad",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cga",
+   "predicate": "size",
+   "source": "gam55",
+   "page": "p. 4",
+   "quote": "tomar á su cargo 500 trajadores",
+   "date": "1854..1855",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "500 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Solo los que tomó a su cargo el capitán general. El total no consta.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fei",
+   "predicate": "takes_part_in",
+   "source": "gam55",
+   "page": "p. 4",
+   "quote": "D. Urbano Feijóo y Sotomayor, formuló inmediatamente el plan",
+   "date": "1853",
+   "speaker": "administration",
+   "object": "gal",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fei",
+   "predicate": "employer_of",
+   "source": "gal55",
+   "page": "p. 4",
+   "quote": "el Sr. Feijóo tuvo que retener en su poder la mayor parte",
+   "date": "1854",
+   "speaker": "administration",
+   "object": "cga",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cga",
+   "predicate": "property",
+   "source": "gam55",
+   "page": "p. 4",
+   "quote": "médicos, botica y 5 pesos libres cada mes",
+   "date": "1854",
+   "speaker": "administration",
+   "value": "Les prometieron 5 pesos al mes",
+   "money": [
+    {
+     "kind": "wage",
+     "amount": "5 peso",
+     "direction": "in",
+     "words": "5 pesos libres cada mes"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "fei",
+   "predicate": "occupation",
+   "source": "gam55",
+   "page": "p. 4",
+   "quote": "solicitó el empresario la aprobacion",
+   "date": "1853",
+   "speaker": "administration",
+   "value": "empresario",
+   "term_unconfirmed": "empresario",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u1",
+   "predicate": "takes_part_in",
+   "source": "gal55",
+   "page": "p. 4",
+   "quote": "José Arias Uria",
+   "date": "1855-06-18",
+   "speaker": "administration",
+   "object": "gad",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u1",
+   "predicate": "was_in",
+   "source": "gal55",
+   "page": "p. 4",
+   "quote": "Palacio de las Córtes 18 de Junio de 1855.=José Arias Uria.=Pedro Bayarri.=Daniel Carballo, Secretario",
+   "date": "1855-06-18",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u2",
+   "predicate": "takes_part_in",
+   "source": "gal55",
+   "page": "p. 4",
+   "quote": "Pedro Bayarri",
+   "date": "1855-06-18",
+   "speaker": "administration",
+   "object": "gad",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u2",
+   "predicate": "was_in",
+   "source": "gal55",
+   "page": "p. 4",
+   "quote": "Palacio de las Córtes 18 de Junio de 1855.=José Arias Uria.=Pedro Bayarri.=Daniel Carballo, Secretario",
+   "date": "1855-06-18",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u3",
+   "predicate": "takes_part_in",
+   "source": "gal55",
+   "page": "p. 4",
+   "quote": "Daniel Carballo, Secretario",
+   "date": "1855-06-18",
+   "speaker": "administration",
+   "object": "gad",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u3",
+   "predicate": "was_in",
+   "source": "gal55",
+   "page": "p. 4",
+   "quote": "Palacio de las Córtes 18 de Junio de 1855.=José Arias Uria.=Pedro Bayarri.=Daniel Carballo, Secretario",
+   "date": "1855-06-18",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u4",
+   "predicate": "takes_part_in",
+   "source": "gam55",
+   "page": "p. 4",
+   "quote": "José Ordás",
+   "date": "1855-06-20",
+   "speaker": "administration",
+   "object": "gad",
+   "value": "signatory",
+   "note": "Firma la opinión contraria.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u4",
+   "predicate": "was_in",
+   "source": "gam55",
+   "page": "p. 4",
+   "quote": "Palacio de las Córtes 20 de Junio de 1855.=José Ordás.=Juan Bautista Alonso",
+   "date": "1855-06-20",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u5",
+   "predicate": "takes_part_in",
+   "source": "gam55",
+   "page": "p. 4",
+   "quote": "Juan Bautista Alonso",
+   "date": "1855-06-20",
+   "speaker": "administration",
+   "object": "gad",
+   "value": "signatory",
+   "note": "Firma la opinión contraria.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "u5",
+   "predicate": "was_in",
+   "source": "gam55",
+   "page": "p. 4",
+   "quote": "Palacio de las Córtes 20 de Junio de 1855.=José Ordás.=Juan Bautista Alonso",
+   "date": "1855-06-20",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Registros de «emancipados» de La Habana, con nombre, barco y persona a quien los entregaban, desde 1835",
+   "groups": [
+    "ORI.NEGRO",
+    "LEG.FREED"
+   ],
+   "place": "La Habana",
+   "seen_in": "Gaceta de Madrid, 1835/261, p. 1040"
+  },
+  {
+   "what": "Libros de los presidios de Sevilla y Cádiz de 1845, con los nombres de los deportados negros de Cuba",
+   "groups": [
+    "ORI.NEGRO",
+    "LEG.PRISONER"
+   ],
+   "place": "Sevilla",
+   "seen_in": "Gaceta de Madrid, 1845/3812, p. 3, y 1845/4048, p. 2"
+  },
+  {
+   "what": "Actas del Ayuntamiento de Sevilla de febrero de 1845 sobre los 100 presos negros para obras",
+   "groups": [
+    "ORI.NEGRO",
+    "LEG.PRISONER"
+   ],
+   "place": "Sevilla",
+   "seen_in": "Gaceta de Madrid, 1845/3812, p. 3"
+  },
+  {
+   "what": "Sumaria del juzgado de Marina de Cádiz por el hombre de color hallado en Puntales, 1865-1866",
+   "groups": [
+    "ORI.OTHER"
+   ],
+   "place": "Cádiz",
+   "seen_in": "Gaceta de Madrid, 1866/288, p. 4"
+  },
+  {
+   "what": "Expediente de las Cortes sobre los gallegos llevados a Cuba, 1855, con sus quejas",
+   "groups": [
+    "POV.POOR"
+   ],
+   "place": "Madrid",
+   "seen_in": "Gaceta de Madrid, 1855/901 y 1855/902, p. 4"
+  },
+  {
+   "what": "Listas de los trabajadores chinos de cada barco, con sexo, edad y señas, y padrón anual de Cuba, desde 1860",
+   "groups": [
+    "ORI.OTHER"
+   ],
+   "place": "Cuba",
+   "seen_in": "Gaceta de Madrid, 1860/194, p. 1"
+  },
+  {
+   "what": "Reglamento de 1854 para el registro civil de los esclavos de Cuba, Gaceta 1854/468, pp. 1-6 (sin leer)",
+   "groups": [
+    "LEG.ENSLAVED"
+   ],
+   "place": "Cuba",
+   "seen_in": "https://www.boe.es/datos/pdfs/BOE//1854/468/A00004-00006.pdf"
+  },
+  {
+   "what": "Colonos conchinchinos para Cuba, Gaceta 1864/196, p. 1 (sin leer)",
+   "groups": [
+    "ORI.OTHER"
+   ],
+   "place": "Cuba",
+   "seen_in": "https://www.boe.es/datos/pdfs/BOE//1864/196/A00001-00001.pdf"
+  },
+  {
+   "what": "Alijos de africanos recién traídos a Cuba, Gaceta 1866/340, p. 2, y 1867/210, p. 2 (sin leer)",
+   "groups": [
+    "ORI.NEGRO",
+    "LEG.ENSLAVED"
+   ],
+   "place": "Cuba",
+   "seen_in": "https://www.boe.es/datos/pdfs/BOE//1866/340/A00002-00002.pdf"
+  }
+ ],
+ "readings": [
+  {
+   "source": "orb18",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "emp35",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "lag42",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "toa43",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cim43",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "bem43",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mat43",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mat44",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mab44",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ban44",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cad45",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "sev45",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "tif45",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "fug45",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "bar48",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "inc53",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "sof53",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "gal55",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "gam55",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mal56",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "gui59",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "boz59",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "chi60",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "col66",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "med66",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "pun66",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "her66",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "man67",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "reg67",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "exp71",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "dec72",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
