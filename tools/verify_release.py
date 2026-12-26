@@ -38,8 +38,8 @@ def main(full):
         if full:
             sys.path.insert(0,R+'pipeline/tools'); sys.dont_write_bytecode=True; import export_public
             text,*_=export_public.database(tmp+'/b.sqlite',F); say('the dictionary, made again',[] if text.encode()==read('data/DICTIONARY.md') else 'it differs','the same, byte for byte')
-            same=sha(open(tmp+'/b.sqlite','rb').read())==m['sqlite_sha256']; a,b=[list(sqlite3.connect(tmp+x).iterdump()) for x in('/a.sqlite','/b.sqlite')]
-            say('the SQLite file, made again from tables/',[] if a==b else 'the content differs','the same, byte for byte' if same else f'the same content; the bytes differ because this SQLite is {sqlite3.sqlite_version} and the release used {m["made_with"]["sqlite"]}')
+            same=sha(open(tmp+'/b.sqlite','rb').read())==m['sqlite_sha256']; a,b=[[l for l in sqlite3.connect(tmp+x).iterdump() if 'sqlite_stat' not in l] for x in('/a.sqlite','/b.sqlite')]   # sqlite_stat1 holds the notes of SQLite on its own indexes, and each version writes others
+            say('the SQLite file, made again from tables/',[] if a==b else 'the content differs, for example: '+' <> '.join(next((x[:150],y[:150]) for x,y in zip(a+[''],b+['']) if x!=y)),'the same, byte for byte' if same else f'the same content; the bytes differ because this SQLite is {sqlite3.sqlite_version} and the release used {m["made_with"]["sqlite"]}')
         c.close()
     finally: shutil.rmtree(tmp,ignore_errors=True)
     print('FAILS: '+', '.join(bad) if bad else 'all pass'); return bool(bad)
