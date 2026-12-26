@@ -1,0 +1,718 @@
+{
+ "schema": 3,
+ "batch": "agotes-enlaces-1519-1749-01",
+ "study": "agotes",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "agotes-enlaces-1519-1749-01/report.md"
+ ],
+ "notes": "Lazos propuestos entre agotes de papeles distintos, de 1519 a 1749, y once niños bautizados en Bozate.",
+ "sources": {
+  "L": {
+   "id": "F-f860419f0ca5",
+   "title": "Sentencia de Juan de Santa María, chantre de Pamplona, a favor de los agotes, 30 de abril de 1519, editada en latín por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), II, pp. 215-228",
+   "type": "case_file",
+   "date": "1519-04-30",
+   "method": "study"
+  },
+  "P34": {
+   "id": "F-e396540201ee",
+   "shelfmark": "Archivo General de Navarra, Sección de procesos, año 1558, 2.ª serie, n.º 896, provisión de 1534",
+   "type": "royal_order",
+   "date": "1534-06-07",
+   "method": "study"
+  },
+  "P49": {
+   "id": "F-4dbed69a621a",
+   "shelfmark": "Archivo General de Navarra, Sección de procesos, pend., año 1613, fajo 3.º, n.º 14, provisión de 20 de marzo de 1549",
+   "type": "royal_order",
+   "date": "1549-03-20",
+   "method": "study"
+  },
+  "P25": {
+   "id": "F-f8977f2c4812",
+   "shelfmark": "Archivo General de Navarra, Sección de procesos, año 1725, n.º 22, escribanía P. de Beasoain Paulorena",
+   "type": "case_file",
+   "date": "1725-08-31",
+   "method": "study"
+  },
+  "B77": {
+   "id": "F-ca3c770dbbf3",
+   "shelfmark": "Libros parroquiales de Lesaka, bautizados, 19 de abril de 1677",
+   "type": "parish_entry",
+   "date": "1677-04-19",
+   "method": "study"
+  },
+  "H": {
+   "id": "F-8bec81467329",
+   "title": "P. Hors, Seroantropología e historia de los agotes, pp. 307-343",
+   "type": "article",
+   "method": "study"
+  }
+ },
+ "persons": {
+  "e1": {
+   "name": "Juan Maistrarena y Ustariz",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Lo bautizaron en Bozate, el barrio de los agotes de Arizkun, en 1675. Lo sabemos por una lista del libro de bautizados."
+  },
+  "e2": {
+   "name": "Ana Luisa Ambirena",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "La bautizaron en Bozate, el barrio de los agotes de Arizkun, en 1675. Lo sabemos por una lista del libro de bautizados. La lista dice que no tenía padre."
+  },
+  "e3": {
+   "name": "Juan Vildur y Echevarría",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Lo bautizaron en Bozate, el barrio de los agotes de Arizkun, en 1676. Lo sabemos por una lista del libro de bautizados."
+  },
+  "e4": {
+   "name": "Mariana Jabre y Oyetorena",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "La bautizaron en Bozate, el barrio de los agotes de Arizkun, en 1676. Lo sabemos por una lista del libro de bautizados."
+  },
+  "e5": {
+   "name": "Juana María Amorena y Ezponda",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "La bautizaron en Bozate, el barrio de los agotes de Arizkun, en 1677. Lo sabemos por una lista del libro de bautizados."
+  },
+  "e6": {
+   "name": "Juan Anbirena y Martingorena",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Lo bautizaron en Bozate, el barrio de los agotes de Arizkun, en 1677. Lo sabemos por una lista del libro de bautizados."
+  },
+  "e7": {
+   "name": "María Amorena y Oyamburu",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "La bautizaron en Bozate, el barrio de los agotes de Arizkun, en 1677. Lo sabemos por una lista del libro de bautizados."
+  },
+  "e8": {
+   "name": "Teresa Sanchotena Quisna",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "La bautizaron en Bozate, el barrio de los agotes de Arizkun, en 1677. Lo sabemos por una lista del libro de bautizados."
+  },
+  "e9": {
+   "name": "Catalina Alaco y Beñatena",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "La bautizaron en Bozate, el barrio de los agotes de Arizkun, en 1677. Lo sabemos por una lista del libro de bautizados."
+  },
+  "e10": {
+   "name": "Juana Maistrarena Echevarría",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "La bautizaron en Bozate, el barrio de los agotes de Arizkun, en 1677. Lo sabemos por una lista del libro de bautizados."
+  },
+  "e11": {
+   "name": "Eugenio Beñatena y Ezponda",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Lo bautizaron en Bozate, el barrio de los agotes de Arizkun, en 1677. Lo sabemos por una lista del libro de bautizados."
+  }
+ },
+ "claims": [
+  {
+   "subject": "e1",
+   "predicate": "baptism",
+   "date": "1675",
+   "place": "Bozate (Navarra)",
+   "source": "H",
+   "page": "p. 342",
+   "quote": "Juan Maistrarena y Ustariz.",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "P. Hors"
+  },
+  {
+   "subject": "e2",
+   "predicate": "baptism",
+   "date": "1675",
+   "place": "Bozate (Navarra)",
+   "source": "H",
+   "page": "p. 342",
+   "quote": "Ana Luisa Ambirena (sin padre).",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "P. Hors"
+  },
+  {
+   "subject": "e3",
+   "predicate": "baptism",
+   "date": "1676",
+   "place": "Bozate (Navarra)",
+   "source": "H",
+   "page": "p. 342",
+   "quote": "Juan Vildur y Echevarría",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "P. Hors"
+  },
+  {
+   "subject": "e4",
+   "predicate": "baptism",
+   "date": "1676",
+   "place": "Bozate (Navarra)",
+   "source": "H",
+   "page": "p. 342",
+   "quote": "Mariana Jabre y Oyetorena",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "P. Hors"
+  },
+  {
+   "subject": "e5",
+   "predicate": "baptism",
+   "date": "1677",
+   "place": "Bozate (Navarra)",
+   "source": "H",
+   "page": "p. 342",
+   "quote": "Juana María Amorena y Ezponda",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "P. Hors"
+  },
+  {
+   "subject": "e6",
+   "predicate": "baptism",
+   "date": "1677",
+   "place": "Bozate (Navarra)",
+   "source": "H",
+   "page": "p. 342",
+   "quote": "Juan Anbirena y Martingorena",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "P. Hors"
+  },
+  {
+   "subject": "e7",
+   "predicate": "baptism",
+   "date": "1677",
+   "place": "Bozate (Navarra)",
+   "source": "H",
+   "page": "p. 342",
+   "quote": "María Amorena y Oyamburu",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "P. Hors"
+  },
+  {
+   "subject": "e8",
+   "predicate": "baptism",
+   "date": "1677",
+   "place": "Bozate (Navarra)",
+   "source": "H",
+   "page": "p. 342",
+   "quote": "Teresa Sanchotena Quisna",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "P. Hors"
+  },
+  {
+   "subject": "e9",
+   "predicate": "baptism",
+   "date": "1677",
+   "place": "Bozate (Navarra)",
+   "source": "H",
+   "page": "p. 342",
+   "quote": "Catalina Alaco y Beñatena",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "P. Hors"
+  },
+  {
+   "subject": "e10",
+   "predicate": "baptism",
+   "date": "1677",
+   "place": "Bozate (Navarra)",
+   "source": "H",
+   "page": "p. 342",
+   "quote": "Juana Maistrarena Echevarría",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "P. Hors"
+  },
+  {
+   "subject": "e11",
+   "predicate": "baptism",
+   "date": "1677",
+   "place": "Bozate (Navarra)",
+   "source": "H",
+   "page": "p. 342",
+   "quote": "Eugenio Beñatena y Ezponda",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "P. Hors"
+  },
+  {
+   "subject": "P-6c6211943ba1",
+   "predicate": "possibly_same",
+   "object": "P-df435f0a712f",
+   "source": "P34",
+   "page": "según Idoate, p. 504",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 75,
+   "arguments": [
+    "+ Mismo nombre, mismo apellido y misma ciudad, Pamplona. Entre los dos papeles pasan quince años.",
+    "+ En 1534 pide que se cumplan las sentencias a favor de los agotes, y él mismo estaba en la de 1519.",
+    "- En Larrasoaña había otro Miguel, «el Viejo», y un hijo o un sobrino podía llevar el mismo nombre."
+   ]
+  },
+  {
+   "subject": "P-752f927df993",
+   "predicate": "possibly_same",
+   "object": "P-305f107d4120",
+   "source": "P49",
+   "page": "según Idoate, p. 508",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Los dos viven en Lantz y llevan el apellido Larrasoaña.",
+    "+ Domenjón es forma de Domingo. La lista de 1519 pone a otro «Domingo, alias Domenjón», de Echauz.",
+    "- Pasan treinta años, y podía ser su hijo."
+   ]
+  },
+  {
+   "subject": "P-51756c5a673a",
+   "predicate": "possibly_same",
+   "object": "P-939da64ff6dd",
+   "source": "P49",
+   "page": "según Idoate, p. 508",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 25,
+   "arguments": [
+    "+ Los dos se llaman Juan y viven en Lantz.",
+    "- El nombre es muy común y la lista de 1519 no da apellido.",
+    "- Pasan treinta años."
+   ]
+  },
+  {
+   "subject": "P-752f927df993",
+   "predicate": "relative_of",
+   "object": "P-08029ea2dde4",
+   "source": "P49",
+   "page": "según Idoate, p. 508",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 30,
+   "arguments": [
+    "+ Comparten el apellido Larrasoaña, que es el pueblo del segundo.",
+    "- El apellido puede decir solo de dónde venían."
+   ],
+   "value": "quizás de la misma familia"
+  },
+  {
+   "subject": "P-0db51c7f23cc",
+   "predicate": "relative_of",
+   "object": "P-08029ea2dde4",
+   "source": "L",
+   "page": "II, p. 217",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 50,
+   "arguments": [
+    "+ La lista los pone en el mismo pueblo, Larrasoaña.",
+    "+ A Miguel lo llaman «el Viejo», así que había más de la familia.",
+    "- La lista no dice que fueran parientes, y suele decirlo cuando lo sabe."
+   ],
+   "value": "quizás padre, hermano o tío"
+  },
+  {
+   "subject": "P-0db51c7f23cc",
+   "predicate": "relative_of",
+   "object": "P-df435f0a712f",
+   "source": "L",
+   "page": "II, pp. 216-217",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ Los dos se llaman Miguel de Larrasoaña en la misma lista. A uno lo llaman «el Viejo», y el de Pamplona podía ser el joven.",
+    "- Viven en lugares distintos y la lista no los une."
+   ],
+   "value": "quizás padre o tío"
+  },
+  {
+   "subject": "P-3a2b3fb4f55b",
+   "predicate": "relative_of",
+   "object": "P-f39ede3f5f14",
+   "source": "L",
+   "page": "II, p. 218",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 50,
+   "arguments": [
+    "+ Mismo apellido, poco común, y lugares de Irumberri los dos.",
+    "- La lista no dice que fueran parientes."
+   ],
+   "value": "quizás hermano, padre o hijo"
+  },
+  {
+   "subject": "P-7fe503b06cd1",
+   "predicate": "relative_of",
+   "object": "P-b3f9005dbf69",
+   "source": "L",
+   "page": "II, p. 217",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 50,
+   "arguments": [
+    "+ Mismo apellido y mismo pueblo, Salvatierra de Esca, en la misma lista.",
+    "- Arnaut es también nombre de pila. Podía decir solo que el padre se llamaba así.",
+    "- La lista da un hijo del uno y un yerno del otro, y no dice que los dos fueran parientes."
+   ],
+   "value": "quizás hermano o primo"
+  },
+  {
+   "subject": "P-07eaed46b071",
+   "predicate": "relative_of",
+   "object": "P-3a0318ef07b0",
+   "source": "L",
+   "page": "II, p. 217",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ Los dos son de Santesteban. Amunavidezarra quiere decir «Amunavide la vieja», y el otro es de Amunavide.",
+    "- Son nombres de casa, y dos familias podían tomarlos de casas vecinas."
+   ],
+   "value": "quizás de la misma familia"
+  },
+  {
+   "subject": "P-b9a7c0d85b01",
+   "predicate": "relative_of",
+   "object": "P-12c68ef47eb7",
+   "source": "L",
+   "page": "II, p. 218",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 35,
+   "arguments": [
+    "+ Los dos son de Arizkun y llevan el nombre de Bozate.",
+    "- Bozate era el barrio de los agotes de Arizkun. Puede ser el lugar y no una familia."
+   ],
+   "value": "quizás de la misma familia"
+  },
+  {
+   "subject": "P-ca9639cfda8f",
+   "predicate": "relative_of",
+   "object": "P-1a0efd140e30",
+   "source": "P25",
+   "page": "poder, según Idoate, pp. 511-513",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 35,
+   "arguments": [
+    "+ Berocoerrota y Bereco-Errota parecen el mismo nombre de casa, y los dos vivían en Bozate.",
+    "- Pasan 71 años.",
+    "- El nombre puede venir de la casa y no de la familia. En 1725 esa casa era de Miguel y Josefa de Maistruarena."
+   ],
+   "value": "quizás antepasada"
+  },
+  {
+   "subject": "P-6ed003970257",
+   "predicate": "relative_of",
+   "object": "P-c9db15966976",
+   "source": "P25",
+   "page": "poder, según Idoate, pp. 511-513",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 30,
+   "arguments": [
+    "+ Los dos son agotes de Baztan apellidados Elizondo.",
+    "- Pasan 71 años. Elizondo es también un pueblo del valle."
+   ],
+   "value": "quizás antepasado"
+  },
+  {
+   "subject": "P-1166903ca3e8",
+   "predicate": "relative_of",
+   "object": "P-de52aabfbbc1",
+   "source": "P25",
+   "page": "poder, según Idoate, pp. 511-513",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 30,
+   "arguments": [
+    "+ Los dos son agotes de Baztan apellidados Echeverría, y los dos pleitean contra el valle.",
+    "- Pasan 49 años, y el apellido es muy común."
+   ],
+   "value": "quizás padre o abuelo"
+  },
+  {
+   "subject": "P-5a2735380f6b",
+   "predicate": "relative_of",
+   "object": "P-d7f335340ce2",
+   "source": "B77",
+   "page": "según Zudaire, p. 421",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 30,
+   "arguments": [
+    "+ Los dos son agotes apellidados Ustáriz.",
+    "- Pasan 48 años y viven en pueblos distintos.",
+    "- Ustáriz es también un pueblo de Francia."
+   ],
+   "value": "quizás de la misma familia"
+  },
+  {
+   "subject": "P-d7f335340ce2",
+   "predicate": "relative_of",
+   "object": "P-04c4684ea568",
+   "source": "B77",
+   "page": "según Zudaire, p. 421",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 30,
+   "arguments": [
+    "+ Son dos agotes apellidados Ustáriz, con seis años entre los dos papeles.",
+    "- Uno aparece en Lesaka y el otro en Lantz."
+   ],
+   "value": "quizás de la misma familia"
+  },
+  {
+   "subject": "P-7cadd7e1b408",
+   "predicate": "relative_of",
+   "object": "P-31298864ff39",
+   "source": "P25",
+   "page": "poder, según Idoate, pp. 511-513",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ Los dos se llaman Beñatena y tenían casa en el mismo barrio el mismo año.",
+    "+ Hors cree que los agotes de Bozate se mezclaban poco con otros.",
+    "- El apellido viene de una casa, y el poder no dice que fueran parientes."
+   ],
+   "value": "quizás hermano o primo"
+  },
+  {
+   "subject": "P-7cadd7e1b408",
+   "predicate": "relative_of",
+   "object": "P-9a933044a3b1",
+   "source": "P25",
+   "page": "poder, según Idoate, pp. 511-513",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ Los dos se llaman Beñatena y tenían casa en el mismo barrio el mismo año.",
+    "+ Hors cree que los agotes de Bozate se mezclaban poco con otros.",
+    "- El apellido viene de una casa, y el poder no dice que fueran parientes."
+   ],
+   "value": "quizás hermano o primo"
+  },
+  {
+   "subject": "P-7cadd7e1b408",
+   "predicate": "relative_of",
+   "object": "P-360a31b56d72",
+   "source": "P25",
+   "page": "poder, según Idoate, pp. 511-513",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ Los dos se llaman Beñatena y tenían casa en el mismo barrio el mismo año.",
+    "+ Hors cree que los agotes de Bozate se mezclaban poco con otros.",
+    "- El apellido viene de una casa, y el poder no dice que fueran parientes."
+   ],
+   "value": "quizás hermano o primo"
+  },
+  {
+   "subject": "P-7cadd7e1b408",
+   "predicate": "relative_of",
+   "object": "P-c464a092b16d",
+   "source": "P25",
+   "page": "poder, según Idoate, pp. 511-513",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ Los dos se llaman Beñatena y tenían casa en el mismo barrio el mismo año.",
+    "+ Hors cree que los agotes de Bozate se mezclaban poco con otros.",
+    "- El apellido viene de una casa, y el poder no dice que fueran parientes."
+   ],
+   "value": "quizás hermano o primo"
+  },
+  {
+   "subject": "P-7cadd7e1b408",
+   "predicate": "relative_of",
+   "object": "P-9fa491a2866a",
+   "source": "P25",
+   "page": "poder, según Idoate, pp. 511-513",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ Los dos se llaman Beñatena y tenían casa en el mismo barrio el mismo año.",
+    "+ Hors cree que los agotes de Bozate se mezclaban poco con otros.",
+    "- El apellido viene de una casa, y el poder no dice que fueran parientes."
+   ],
+   "value": "quizás hermano o primo"
+  },
+  {
+   "subject": "e11",
+   "predicate": "possibly_same",
+   "object": "P-7cadd7e1b408",
+   "source": "H",
+   "page": "p. 342",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ Mismo nombre, mismo apellido y mismo barrio. En el poder de 1725 no hay otro Eugenio.",
+    "+ El niño de 1677 tendría 48 años en 1725, edad de ser dueño de una casa.",
+    "- Un hijo o un sobrino podía llevar el mismo nombre."
+   ]
+  },
+  {
+   "subject": "e11",
+   "predicate": "relative_of",
+   "object": "e5",
+   "source": "H",
+   "page": "p. 342",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 35,
+   "arguments": [
+    "+ Los dos llevan Ezponda de segundo apellido, y los bautizaron en el mismo barrio en 1677. Sus madres podían ser hermanas.",
+    "- La lista no nombra a los padres. Ezponda-Garaia y Ezpondabeerea eran casas de Bozate en 1725, y el apellido puede venir de ellas."
+   ],
+   "value": "quizás primo por la madre"
+  },
+  {
+   "subject": "e5",
+   "predicate": "relative_of",
+   "object": "e7",
+   "source": "H",
+   "page": "p. 342",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 35,
+   "arguments": [
+    "+ Las dos se apellidan Amorena y las bautizaron en el mismo barrio en 1677.",
+    "- La lista no nombra a los padres."
+   ],
+   "value": "quizás prima por el padre"
+  },
+  {
+   "subject": "e6",
+   "predicate": "relative_of",
+   "object": "e2",
+   "source": "H",
+   "page": "p. 342",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 30,
+   "arguments": [
+    "+ Comparten el apellido Ambirena, escrito también Anbirena, en el mismo barrio y con dos años de diferencia.",
+    "- La lista dice que ella no tenía padre, así que el apellido podía ser de la madre."
+   ],
+   "value": "quizás primo"
+  },
+  {
+   "subject": "e10",
+   "predicate": "relative_of",
+   "object": "e1",
+   "source": "H",
+   "page": "p. 342",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 35,
+   "arguments": [
+    "+ Los dos se apellidan Maistrarena y los bautizaron en el mismo barrio con dos años de diferencia.",
+    "- La lista no nombra a los padres. Los segundos apellidos son distintos, así que no eran hermanos de padre y madre."
+   ],
+   "value": "quizás prima"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Libros de bautizados de Arizkun desde 1675, con los padres y padrinos de los niños de Bozate. Hors solo copia nombres sueltos y no da el archivo",
+   "seen_in": "P. Hors, Seroantropología e historia de los agotes, p. 342",
+   "date": "1675..1700",
+   "place": "Bozate (Navarra)",
+   "groups": [
+    "COM.AGOTE"
+   ]
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "H",
+   "reference": "Libro de bautizados de Bozate (Arizkun), desde 1675",
+   "stated_by": "scholar",
+   "note": "Hors no da el archivo ni el folio. No lo hemos visto."
+  }
+ ]
+}
