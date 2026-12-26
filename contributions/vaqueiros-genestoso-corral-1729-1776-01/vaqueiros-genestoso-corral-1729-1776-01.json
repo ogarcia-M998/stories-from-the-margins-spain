@@ -1,0 +1,625 @@
+{
+ "schema": 3,
+ "batch": "vaqueiros-genestoso-corral-1729-1776-01",
+ "study": "vaqueiros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vaqueiros-genestoso-corral-1729-1776-01/report.md"
+ ],
+ "sources": {
+  "q": {
+   "type": "case_file",
+   "shelfmark": "Queja de los vecinos de Genestoso contra la familia Corral",
+   "date": "1729",
+   "url": "https://touspatous.es/memoria-canguesa/de-la-vida-rural/los-vaqueiros-de-alzada-en-xinestosu-y-una-suplica-de-los-vaqueiros-al-rey-carlos-iii-en-1776/",
+   "method": "study",
+   "note": "No hemos visto el papel. Lo copia en parte J. López Álvarez en la web Tous pa Tous (2013), que no da la signatura."
+  },
+  "r": {
+   "type": "case_file",
+   "shelfmark": "Archivo de la Casa de Miramontes, representación de Manuel Redruello al rey Carlos III",
+   "date": "1776",
+   "url": "https://touspatous.es/memoria-canguesa/de-la-vida-rural/los-vaqueiros-de-alzada-en-xinestosu-y-una-suplica-de-los-vaqueiros-al-rey-carlos-iii-en-1776/",
+   "method": "study",
+   "note": "No hemos visto el papel. Lo copia en parte J. López Álvarez en la web Tous pa Tous (2013), que no da la signatura."
+  },
+  "x": {
+   "type": "article",
+   "shelfmark": "J. López Álvarez, Los vaqueiros de alzada en Xinestosu (Tous pa Tous)",
+   "date": "2013",
+   "url": "https://touspatous.es/memoria-canguesa/de-la-vida-rural/los-vaqueiros-de-alzada-en-xinestosu-y-una-suplica-de-los-vaqueiros-al-rey-carlos-iii-en-1776/",
+   "method": "study",
+   "note": "Página web de historia local de Cangas del Narcea."
+  }
+ },
+ "persons": {
+  "ant": {
+   "name": "Antonio Corral",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vaqueiro de alzada que subía con su ganado a Genestoso, en Cangas del Narcea. Murió en 1729 o antes, y dejó tres hijos.",
+   "spellings": [
+    "Antonio Corral"
+   ],
+   "not_to_confuse_with": "Juan Corral y Esteban Corral, vaqueros de Las Lindes entre 1815 y 1831."
+  },
+  "luis": {
+   "name": "Luis Corral",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Hijo mayor de Antonio Corral. Los vecinos de Genestoso escribieron en 1729 que estaba «fatuo». Le quedó la cabaña de su padre.",
+   "spellings": [
+    "Luis Corral"
+   ]
+  },
+  "juan": {
+   "name": "Juan Corral, hijo de Antonio",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Segundo hijo de Antonio Corral. Se casó y se recogió en la cabaña de su padre, en Genestoso.",
+   "spellings": [
+    "Juan"
+   ],
+   "not_to_confuse_with": "Juan Corral, vaquero de Las Lindes entre 1815 y 1831."
+  },
+  "est": {
+   "name": "Esteban Corral, hijo de Antonio",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Hijo de Antonio Corral. Después de casarse volvió a Genestoso con su mujer y pidió su sitio como heredero. En 1729 los vecinos querían que se fuera.",
+   "spellings": [
+    "Esteban"
+   ],
+   "not_to_confuse_with": "Esteban Corral, vaquero de Las Lindes en 1826."
+  },
+  "jaq": {
+   "name": "Pedro Jaquete",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vaqueiro de alzada que subía con su ganado a Genestoso antes de 1729."
+  },
+  "gue": {
+   "name": "Alonso Guerrero",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vaqueiro de alzada que subía con su ganado a Genestoso antes de 1729."
+  },
+  "anton": {
+   "name": "Francisco Antón",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vaqueiro de alzada que subía con su ganado a Genestoso antes de 1729."
+  },
+  "red": {
+   "name": "Manuel Redruello",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vaquero de alzada de Genestoso. En 1776 pidió al rey Carlos III que parase la orden que quitaba los pastos a quien no viviera allí la mayor parte del año.",
+   "spellings": [
+    "Manuel Redruello"
+   ],
+   "not_to_confuse_with": "Juan, Pedro y Domingo Redruello, vaqueros de otras brañas."
+  },
+  "cal": {
+   "name": "Cayetano Calvín",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vecino de Genestoso. Con Francisco Gavilán llevó el pleito contra los vaqueiros de alzada.",
+   "spellings": [
+    "Cayetano Calvín"
+   ]
+  },
+  "gav": {
+   "name": "Francisco Gavilán",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "vaqueiros"
+   ],
+   "summary_es": "Vecino de Genestoso. Con Cayetano Calvín llevó el pleito contra los vaqueiros de alzada.",
+   "spellings": [
+    "Francisco Gavilán"
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "ant",
+   "predicate": "group",
+   "value": "COM.VAQUEIRO",
+   "source": "x",
+   "page": "web page, the author's text",
+   "modality": "recorded",
+   "quote": "venían a este pueblo los vaqueiros: Antonio Corral, Pedro Jaquete, Alonso Guerrero y Francisco Antón.",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1700..1729",
+   "speaker": "scholar",
+   "speaker_id": "J. López Álvarez",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jaq",
+   "predicate": "group",
+   "value": "COM.VAQUEIRO",
+   "source": "x",
+   "page": "web page, the author's text",
+   "modality": "recorded",
+   "quote": "venían a este pueblo los vaqueiros: Antonio Corral, Pedro Jaquete, Alonso Guerrero y Francisco Antón.",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1700..1729",
+   "speaker": "scholar",
+   "speaker_id": "J. López Álvarez",
+   "date_kind": "within"
+  },
+  {
+   "subject": "gue",
+   "predicate": "group",
+   "value": "COM.VAQUEIRO",
+   "source": "x",
+   "page": "web page, the author's text",
+   "modality": "recorded",
+   "quote": "venían a este pueblo los vaqueiros: Antonio Corral, Pedro Jaquete, Alonso Guerrero y Francisco Antón.",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1700..1729",
+   "speaker": "scholar",
+   "speaker_id": "J. López Álvarez",
+   "date_kind": "within"
+  },
+  {
+   "subject": "anton",
+   "predicate": "group",
+   "value": "COM.VAQUEIRO",
+   "source": "x",
+   "page": "web page, the author's text",
+   "modality": "recorded",
+   "quote": "venían a este pueblo los vaqueiros: Antonio Corral, Pedro Jaquete, Alonso Guerrero y Francisco Antón.",
+   "term": "vaqueiros",
+   "stance": "affirms",
+   "date": "1700..1729",
+   "speaker": "scholar",
+   "speaker_id": "J. López Álvarez",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ant",
+   "predicate": "tied_to",
+   "object": "jaq",
+   "source": "x",
+   "page": "web page, the author's text",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "venían a este pueblo los vaqueiros: Antonio Corral, Pedro Jaquete, Alonso Guerrero y Francisco Antón.",
+   "date": "1700..1729",
+   "speaker": "scholar",
+   "speaker_id": "J. López Álvarez",
+   "value": "Compañero de braña en Genestoso",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ant",
+   "predicate": "tied_to",
+   "object": "gue",
+   "source": "x",
+   "page": "web page, the author's text",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "venían a este pueblo los vaqueiros: Antonio Corral, Pedro Jaquete, Alonso Guerrero y Francisco Antón.",
+   "date": "1700..1729",
+   "speaker": "scholar",
+   "speaker_id": "J. López Álvarez",
+   "value": "Compañero de braña en Genestoso",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ant",
+   "predicate": "tied_to",
+   "object": "anton",
+   "source": "x",
+   "page": "web page, the author's text",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "venían a este pueblo los vaqueiros: Antonio Corral, Pedro Jaquete, Alonso Guerrero y Francisco Antón.",
+   "date": "1700..1729",
+   "speaker": "scholar",
+   "speaker_id": "J. López Álvarez",
+   "value": "Compañero de braña en Genestoso",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ant",
+   "predicate": "was_in",
+   "value": "Genestoso (Cangas del Narcea, Asturias)",
+   "source": "x",
+   "page": "web page, the author's text",
+   "modality": "recorded",
+   "quote": "venían a este pueblo los vaqueiros: Antonio Corral, Pedro Jaquete, Alonso Guerrero y Francisco Antón.",
+   "date": "1700..1729",
+   "speaker": "scholar",
+   "speaker_id": "J. López Álvarez",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jaq",
+   "predicate": "was_in",
+   "value": "Genestoso (Cangas del Narcea, Asturias)",
+   "source": "x",
+   "page": "web page, the author's text",
+   "modality": "recorded",
+   "quote": "venían a este pueblo los vaqueiros: Antonio Corral, Pedro Jaquete, Alonso Guerrero y Francisco Antón.",
+   "date": "1700..1729",
+   "speaker": "scholar",
+   "speaker_id": "J. López Álvarez",
+   "date_kind": "within"
+  },
+  {
+   "subject": "gue",
+   "predicate": "was_in",
+   "value": "Genestoso (Cangas del Narcea, Asturias)",
+   "source": "x",
+   "page": "web page, the author's text",
+   "modality": "recorded",
+   "quote": "venían a este pueblo los vaqueiros: Antonio Corral, Pedro Jaquete, Alonso Guerrero y Francisco Antón.",
+   "date": "1700..1729",
+   "speaker": "scholar",
+   "speaker_id": "J. López Álvarez",
+   "date_kind": "within"
+  },
+  {
+   "subject": "anton",
+   "predicate": "was_in",
+   "value": "Genestoso (Cangas del Narcea, Asturias)",
+   "source": "x",
+   "page": "web page, the author's text",
+   "modality": "recorded",
+   "quote": "venían a este pueblo los vaqueiros: Antonio Corral, Pedro Jaquete, Alonso Guerrero y Francisco Antón.",
+   "date": "1700..1729",
+   "speaker": "scholar",
+   "speaker_id": "J. López Álvarez",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ant",
+   "predicate": "father_of",
+   "object": "luis",
+   "source": "q",
+   "page": "web page, passage of the complaint",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "dejó por sus hijos a Luis Corral, su hijo mayor, que esta fatuo",
+   "tie_kind": "birth",
+   "date": "1729",
+   "speaker": "neighbour",
+   "note": "Lo dicen los vecinos de Genestoso, que querían echar a la familia."
+  },
+  {
+   "subject": "luis",
+   "predicate": "health",
+   "value": "Los vecinos lo llaman «fatuo»",
+   "source": "q",
+   "page": "web page, passage of the complaint",
+   "modality": "recorded",
+   "quote": "dejó por sus hijos a Luis Corral, su hijo mayor, que esta fatuo",
+   "date": "1729",
+   "term": "fatuo",
+   "speaker": "neighbour",
+   "note": "Lo dicen los vecinos de Genestoso, que querían echar a la familia."
+  },
+  {
+   "subject": "ant",
+   "predicate": "father_of",
+   "object": "juan",
+   "source": "q",
+   "page": "web page, passage of the complaint",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el segundo que se llama Juan tomó estado de matrimonio",
+   "tie_kind": "birth",
+   "date": "1729",
+   "speaker": "neighbour",
+   "note": "Lo dicen los vecinos de Genestoso, que querían echar a la familia."
+  },
+  {
+   "subject": "ant",
+   "predicate": "father_of",
+   "object": "est",
+   "source": "q",
+   "page": "web page, passage of the complaint",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "y después de algunos años lo tomó el dicho Esteban",
+   "tie_kind": "birth",
+   "date": "1729",
+   "speaker": "neighbour",
+   "note": "Lo dicen los vecinos de Genestoso, que querían echar a la familia."
+  },
+  {
+   "subject": "luis",
+   "predicate": "sibling_of",
+   "object": "juan",
+   "source": "q",
+   "page": "web page, passage of the complaint",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el segundo que se llama Juan tomó estado de matrimonio",
+   "date": "1729",
+   "speaker": "neighbour",
+   "note": "Lo dicen los vecinos de Genestoso, que querían echar a la familia."
+  },
+  {
+   "subject": "juan",
+   "predicate": "sibling_of",
+   "object": "est",
+   "source": "q",
+   "page": "web page, passage of the complaint",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "y después de algunos años lo tomó el dicho Esteban",
+   "date": "1729",
+   "speaker": "neighbour",
+   "note": "Lo dicen los vecinos de Genestoso, que querían echar a la familia."
+  },
+  {
+   "subject": "luis",
+   "predicate": "sibling_of",
+   "object": "est",
+   "source": "q",
+   "page": "web page, passage of the complaint",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "y después de algunos años lo tomó el dicho Esteban",
+   "date": "1729",
+   "speaker": "neighbour",
+   "note": "Lo dicen los vecinos de Genestoso, que querían echar a la familia."
+  },
+  {
+   "subject": "luis",
+   "predicate": "resides_in",
+   "value": "Genestoso (Cangas del Narcea, Asturias)",
+   "source": "q",
+   "page": "web page, passage of the complaint",
+   "modality": "recorded",
+   "quote": "dejó por sus hijos a Luis Corral, su hijo mayor, que esta fatuo",
+   "date": "1729",
+   "speaker": "neighbour",
+   "note": "Lo dicen los vecinos de Genestoso, que querían echar a la familia."
+  },
+  {
+   "subject": "juan",
+   "predicate": "resides_in",
+   "value": "Genestoso (Cangas del Narcea, Asturias)",
+   "source": "q",
+   "page": "web page, passage of the complaint",
+   "modality": "recorded",
+   "quote": "el segundo que se llama Juan tomó estado de matrimonio",
+   "date": "1729",
+   "speaker": "neighbour",
+   "note": "Lo dicen los vecinos de Genestoso, que querían echar a la familia."
+  },
+  {
+   "subject": "ant",
+   "predicate": "death",
+   "value": "Ya había muerto en 1729",
+   "source": "q",
+   "page": "web page, passage of the complaint",
+   "modality": "recorded",
+   "quote": "aviándose muerto el dicho Antonio Corral",
+   "date": "..1729",
+   "date_kind": "unknown",
+   "speaker": "neighbour",
+   "note": "Lo dicen los vecinos de Genestoso, que querían echar a la familia."
+  },
+  {
+   "subject": "juan",
+   "predicate": "marital_status",
+   "value": "Casado",
+   "source": "q",
+   "page": "web page, passage of the complaint",
+   "modality": "recorded",
+   "quote": "el segundo que se llama Juan tomó estado de matrimonio",
+   "date": "1729",
+   "speaker": "neighbour",
+   "note": "Lo dicen los vecinos de Genestoso, que querían echar a la familia."
+  },
+  {
+   "subject": "est",
+   "predicate": "marital_status",
+   "value": "Casado",
+   "source": "q",
+   "page": "web page, passage of the complaint",
+   "modality": "recorded",
+   "quote": "y después de algunos años lo tomó el dicho Esteban",
+   "date": "1729",
+   "speaker": "neighbour",
+   "note": "Lo dicen los vecinos de Genestoso, que querían echar a la familia."
+  },
+  {
+   "subject": "est",
+   "predicate": "resides_in",
+   "value": "Genestoso (Cangas del Narcea, Asturias)",
+   "source": "q",
+   "page": "web page, passage of the complaint",
+   "modality": "recorded",
+   "quote": "se vino a dicho lugar con su mujer",
+   "date": "1729",
+   "speaker": "neighbour",
+   "note": "Lo dicen los vecinos de Genestoso, que querían echar a la familia."
+  },
+  {
+   "subject": "red",
+   "predicate": "group",
+   "value": "COM.VAQUEIRO",
+   "source": "r",
+   "page": "web page, transcription of the petition",
+   "modality": "recorded",
+   "quote": "Manuel Redruello, vaquero de los que llaman del alzada en el Principado de Asturias",
+   "term": "vaquero de los que llaman del alzada",
+   "stance": "affirms",
+   "date": "1776",
+   "speaker": "self"
+  },
+  {
+   "subject": "red",
+   "predicate": "resides_in",
+   "value": "Genestoso (Cangas del Narcea, Asturias)",
+   "source": "r",
+   "page": "web page, transcription of the petition",
+   "modality": "recorded",
+   "quote": "Manuel Redruello, vaquero de los que llaman del alzada en el Principado de Asturias",
+   "date": "1776",
+   "speaker": "self",
+   "note": "La petición dice que él y otras familias se asentaron «en el lugar de Genestoso, hijuela de la parroquia de Cibea»."
+  },
+  {
+   "subject": "cal",
+   "predicate": "tied_to",
+   "object": "gav",
+   "source": "x",
+   "page": "web page, the author's text",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "los principales agentes y motores del pleito Cayetano Calvín y Francisco Gavilán, vecinos de Genestoso",
+   "date": "1771..1776",
+   "speaker": "scholar",
+   "speaker_id": "J. López Álvarez",
+   "value": "Compañero en el pleito contra los vaqueiros",
+   "date_kind": "within"
+  },
+  {
+   "subject": "cal",
+   "predicate": "vecino_of",
+   "value": "Genestoso (Cangas del Narcea, Asturias)",
+   "source": "x",
+   "page": "web page, the author's text",
+   "modality": "recorded",
+   "quote": "los principales agentes y motores del pleito Cayetano Calvín y Francisco Gavilán, vecinos de Genestoso",
+   "date": "1771..1776",
+   "speaker": "scholar",
+   "speaker_id": "J. López Álvarez",
+   "date_kind": "within"
+  },
+  {
+   "subject": "gav",
+   "predicate": "vecino_of",
+   "value": "Genestoso (Cangas del Narcea, Asturias)",
+   "source": "x",
+   "page": "web page, the author's text",
+   "modality": "recorded",
+   "quote": "los principales agentes y motores del pleito Cayetano Calvín y Francisco Gavilán, vecinos de Genestoso",
+   "date": "1771..1776",
+   "speaker": "scholar",
+   "speaker_id": "J. López Álvarez",
+   "date_kind": "within"
+  },
+  {
+   "subject": "est",
+   "predicate": "relative_of",
+   "object": "P-d19709492705",
+   "source": "q",
+   "page": "web page, passage of the complaint",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ También el nombre de pila se repite en la familia.",
+    "+ Tienen el mismo apellido, y las dos familias son de vaqueiros.",
+    "+ Genestoso y Las Lindes pertenecen a la misma parroquia de Cibea.",
+    "- Entre los dos hay unos cien años, y ningún papel cuenta las generaciones intermedias.",
+    "- Corral puede ser apellido de más de una familia vaqueira."
+   ],
+   "quote": "y después de algunos años lo tomó el dicho Esteban",
+   "value": "Posible antepasado o pariente mayor"
+  },
+  {
+   "subject": "juan",
+   "predicate": "relative_of",
+   "object": "P-532f0d7c6f42",
+   "source": "q",
+   "page": "web page, passage of the complaint",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "+ También el nombre de pila se repite en la familia.",
+    "+ Tienen el mismo apellido, y las dos familias son de vaqueiros.",
+    "+ Genestoso y Las Lindes pertenecen a la misma parroquia de Cibea.",
+    "- Entre los dos hay unos cien años, y ningún papel cuenta las generaciones intermedias.",
+    "- Corral puede ser apellido de más de una familia vaqueira."
+   ],
+   "quote": "el segundo que se llama Juan tomó estado de matrimonio",
+   "value": "Posible antepasado o pariente mayor"
+  },
+  {
+   "subject": "red",
+   "predicate": "relative_of",
+   "object": "P-8880a34230aa",
+   "source": "r",
+   "page": "web page, transcription of the petition",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 30,
+   "arguments": [
+    "+ Tienen el mismo apellido, los dos son vaqueros y viven en los mismos años.",
+    "- Uno está en Genestoso y el otro en Brañasivil, en el coto de Lavio.",
+    "- Redruello es un apellido de varias brañas."
+   ],
+   "quote": "Manuel Redruello, vaquero de los que llaman del alzada en el Principado de Asturias",
+   "value": "Posible pariente"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Archivo de la Casa de Miramontes (Cangas del Narcea): papeles del pleito de Genestoso",
+   "seen_in": "Página web citada en este lote",
+   "note": "Allí está la petición de 1776, y también un escrito de José Alfonso Argüelles de 1817. Pueden nombrar a más familias."
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "q",
+   "reference": "Queja de los vecinos de Genestoso contra la familia Corral",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "r",
+   "reference": "Archivo de la Casa de Miramontes, representación de Manuel Redruello al rey Carlos III",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  }
+ ]
+}
