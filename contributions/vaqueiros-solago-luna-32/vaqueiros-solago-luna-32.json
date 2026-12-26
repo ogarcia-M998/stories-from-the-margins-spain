@@ -1,0 +1,532 @@
+{
+ "schema": 3,
+ "batch": "vaqueiros-solago-luna-32",
+ "study": "vaqueiros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vaqueiros-solago-luna-32/report.md"
+ ],
+ "sources": {
+  "sol": {
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1738,22",
+   "type": "case_file",
+   "date": "1593-05-19",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5906087",
+   "method": "image"
+  },
+  "inf": {
+   "shelfmark": "AHNOB, FRIAS, C.1622, D.11",
+   "type": "case_file",
+   "date": "1527-09-07..1528-05-08",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/13486891",
+   "method": "catalogue",
+   "note": "Solo se ha leído la ficha del archivo. El documento no está en línea."
+  },
+  "pas": {
+   "shelfmark": "AHNOB, FRIAS, C.1622, D.18",
+   "type": "case_file",
+   "date": "1535-04-15..1535-08-16",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/13487007",
+   "method": "catalogue",
+   "note": "Solo se ha leído la ficha del archivo. El documento no está en línea."
+  },
+  "pan": {
+   "shelfmark": "AHNOB, FRIAS, C.1622, D.14",
+   "type": "case_file",
+   "date": "1568-07-09",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/13486958",
+   "method": "catalogue",
+   "note": "Solo se ha leído la ficha del archivo. El documento no está en línea."
+  },
+  "aga": {
+   "shelfmark": "AGA, 36, 04545",
+   "type": "case_file",
+   "date": "1939..1942",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1864170",
+   "method": "catalogue",
+   "note": "Solo se ha leído la ficha del archivo. El documento no está en línea."
+  }
+ },
+ "persons": {
+  "and": {
+   "name": "Andrés Panizo",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Clérigo de Caboalles de Abajo, en Laciana. En 1568 pleiteaba con varios vaqueros por un prado."
+  }
+ },
+ "collectives": {
+  "tin": {
+   "description_es": "Vaqueros de Tineo que en 1527 pidieron, con el concejo, un informe sobre los pastos del conde de Luna",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Tineo (Asturias)",
+   "date": "1527..1528",
+   "level": "main",
+   "source": "inf",
+   "page": "ficha del catálogo"
+  },
+  "cua": {
+   "description_es": "Los cuatro vaqueros que había que elegir en 1535 para señalar los límites de los puertos de Laciana. No sabemos sus nombres",
+   "type": "people_named_together",
+   "place": "Laciana (León)",
+   "date": "1535",
+   "level": "main",
+   "source": "pas",
+   "page": "ficha del catálogo"
+  },
+  "vpa": {
+   "description_es": "Vaqueros que en 1568 pleiteaban con un clérigo por un prado en los puertos de Laciana",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Laciana (León)",
+   "date": "1568",
+   "level": "main",
+   "source": "pan",
+   "page": "ficha del catálogo"
+  }
+ },
+ "events": {
+  "e1": {
+   "title_es": "A petición de los vaqueros y del concejo de Tineo, se hace un informe sobre los pastos del estado de Luna",
+   "type": "OWN_ACTION",
+   "date": "1527-09-07..1528-05-08",
+   "place": "Tineo (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "connected",
+   "source": "inf",
+   "page": "ficha del catálogo",
+   "description_es": "El informe empieza en Tineo en septiembre de 1527 y acaba en Laciana en mayo de 1528. Es el año en que los vaqueros pleiteaban con el conde de Luna por los puertos de verano. La ficha del archivo no dice más.",
+   "date_kind": "duration",
+   "places_affected": [
+    {
+     "place": "Laciana (León)"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "e2": {
+   "title_es": "El rey manda que Laciana y Asturias elijan a cuatro vaqueros para señalar los límites de los puertos",
+   "type": "RULE",
+   "date": "1535-04-15",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "pas",
+   "page": "ficha del catálogo",
+   "description_es": "La orden se da en Madrid. Los trámites acaban en Villablino el 16 de agosto. Son los propios vaqueros quienes tienen que decir dónde está cada puerto. La ficha del archivo no dice más.",
+   "places_affected": [
+    {
+     "place": "Laciana (León)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "undetermined",
+     "mechanism": "admit",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "e3": {
+   "title_es": "Un clérigo pleitea con varios vaqueros por un prado en los puertos de Laciana",
+   "type": "LAWSUIT",
+   "date": "1568-07-09",
+   "place": "Laciana (León)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "pan",
+   "page": "ficha del catálogo",
+   "description_es": "El clérigo es de Caboalles de Abajo. La ficha nombra también a Luis de Quiñones Pimentel. No dice quién ganó ni cómo se llamaban los vaqueros.",
+   "speaker": "administration"
+  },
+  "e4": {
+   "title_es": "La censura revisa el guion de una película titulada “Los vaqueros de alzada”",
+   "type": "MEASURE",
+   "date": "1939..1942",
+   "place": "España",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "connected",
+   "source": "aga",
+   "page": "ficha del catálogo",
+   "description_es": "El expediente está entre los de censura previa de guiones de cine. La ficha no dice quién escribió el guion, de qué trataba ni si lo aprobaron. Solo por el título se ha puesto aquí.",
+   "date_kind": "scope_only",
+   "speaker": "administration",
+   "groups": [
+    "COM.VAQUEIRO"
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "E-a29d254d8f6c",
+   "predicate": "other",
+   "source": "sol",
+   "page": "imagen 5",
+   "value": "Los vecinos no pueden hacer ni tener cabaña en la braña",
+   "date": "1592-11-24",
+   "quote": "en la braña sobre que es este pleito los dichos joan garcia de sierra y los demas sus consortes no puedan hacer ni tener cavana",
+   "speaker": "judge",
+   "modality": "ruled",
+   "note": "La copia de 1592 dice «pacer» donde esta dice «hacer»."
+  },
+  {
+   "subject": "E-a29d254d8f6c",
+   "predicate": "other",
+   "source": "sol",
+   "page": "imagen 5",
+   "value": "Confirma la sentencia de mayo, que dejaba pastar a los vecinos junto a los vaqueros",
+   "date": "1592-11-24",
+   "quote": "fue y es buena justa y derechamente dada y pronunciada",
+   "speaker": "judge",
+   "modality": "ruled"
+  },
+  {
+   "subject": "E-896228ab9888",
+   "predicate": "follows",
+   "source": "sol",
+   "page": "imágenes 5-6",
+   "object": "E-a29d254d8f6c",
+   "date": "1593-05-19",
+   "note": "No transcription: la fecha y las firmas están en la imagen 6, que no se copia entera.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-6bbaf8457a9d",
+   "predicate": "takes_part_in",
+   "source": "sol",
+   "page": "imagen 2",
+   "object": "E-896228ab9888",
+   "value": "petitioner",
+   "date": "1593-05-19",
+   "quote": "a pedimiento de juan garcia de sierra y consortes",
+   "speaker": "administration"
+  },
+  {
+   "subject": "C-303882ee1b4d",
+   "predicate": "takes_part_in",
+   "source": "sol",
+   "page": "imagen 2",
+   "object": "E-2979f9f0c57c",
+   "value": "defendant",
+   "date": "1590-07-23",
+   "quote": "baqueros del rrio de dagueño y de las brañas de la troncada y de las folgueras",
+   "speaker": "litigant",
+   "modality": "alleged"
+  },
+  {
+   "subject": "C-303882ee1b4d",
+   "predicate": "group",
+   "source": "sol",
+   "page": "imagen 2",
+   "value": "COM.VAQUEIRO",
+   "term": "baqueros",
+   "stance": "affirms",
+   "date": "1590-07-23",
+   "quote": "baqueros del rrio de dagueño y de las brañas de la troncada y de las folgueras",
+   "speaker": "litigant"
+  },
+  {
+   "subject": "C-74bba91083c1",
+   "predicate": "group",
+   "source": "sol",
+   "page": "imagen 2",
+   "value": "COM.VAQUEIRO",
+   "term": "baqueros",
+   "stance": "affirms",
+   "date": "1590-07-23",
+   "quote": "tenia de costunbre de arrendar a los baqueros",
+   "speaker": "litigant"
+  },
+  {
+   "subject": "C-74bba91083c1",
+   "predicate": "tied_to",
+   "source": "sol",
+   "page": "imagen 2",
+   "object": "P-b259003e6aa8",
+   "value": "Le arrendaban la braña de Solago",
+   "tie_kind": "other",
+   "date": "1590-07-23",
+   "quote": "tenia de costunbre de arrendar a los baqueros",
+   "speaker": "litigant"
+  },
+  {
+   "subject": "P-b259003e6aa8",
+   "predicate": "property",
+   "source": "sol",
+   "page": "imagen 2",
+   "value": "La renta de la braña de Solago, que calcula en seis mil maravedíes al año",
+   "date": "1590-07-23",
+   "quote": "que era de balor y estimacion de seis mil maravedis de rrenta en cada un año",
+   "speaker": "litigant",
+   "modality": "alleged"
+  },
+  {
+   "subject": "P-cdec5b125c5e",
+   "predicate": "called",
+   "source": "sol",
+   "page": "imagen 2",
+   "value": "Pedro Berdasco",
+   "term": "pedro berdasco",
+   "date": "1590",
+   "quote": "pedro berdasco vecino del rio de dagueno",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-cdec5b125c5e",
+   "predicate": "takes_part_in",
+   "source": "sol",
+   "page": "imagen 2",
+   "object": "E-2979f9f0c57c",
+   "value": "defendant",
+   "date": "1590",
+   "quote": "pedro berdasco vecino del rio de dagueno",
+   "speaker": "administration"
+  },
+  {
+   "subject": "P-f10eb1e9f3e0",
+   "predicate": "possibly_same",
+   "source": "sol",
+   "page": "imagen 2",
+   "object": "P-b259003e6aa8",
+   "probability": 99,
+   "speaker": "researcher",
+   "modality": "deduced",
+   "note": "No transcription: mismo nombre, misma braña y mismo pleito en los dos documentos."
+  },
+  {
+   "subject": "tin",
+   "predicate": "takes_part_in",
+   "source": "inf",
+   "page": "ficha del catálogo",
+   "object": "e1",
+   "value": "petitioner",
+   "date": "1527-09-07",
+   "speaker": "cataloguer",
+   "quote": "a instancia de los vaqueros y concejo de Tineo"
+  },
+  {
+   "subject": "tin",
+   "predicate": "group",
+   "source": "inf",
+   "page": "ficha del catálogo",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1527-09-07",
+   "speaker": "cataloguer",
+   "quote": "a instancia de los vaqueros y concejo de Tineo"
+  },
+  {
+   "subject": "cua",
+   "predicate": "takes_part_in",
+   "source": "pas",
+   "page": "ficha del catálogo",
+   "object": "e2",
+   "value": "affected",
+   "date": "1535-04-15",
+   "speaker": "cataloguer",
+   "quote": "nombren a cuatro vaqueros"
+  },
+  {
+   "subject": "cua",
+   "predicate": "group",
+   "source": "pas",
+   "page": "ficha del catálogo",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1535-04-15",
+   "speaker": "cataloguer",
+   "quote": "nombren a cuatro vaqueros"
+  },
+  {
+   "subject": "and",
+   "predicate": "takes_part_in",
+   "source": "pan",
+   "page": "ficha del catálogo",
+   "object": "e3",
+   "value": "claimant",
+   "date": "1568-07-09",
+   "speaker": "cataloguer",
+   "quote": "pleito seguido por Andrés Panizo, clérigo de Caboalles de Abajo, con varios vaqueros sobre un prado"
+  },
+  {
+   "subject": "vpa",
+   "predicate": "takes_part_in",
+   "source": "pan",
+   "page": "ficha del catálogo",
+   "object": "e3",
+   "value": "defendant",
+   "date": "1568-07-09",
+   "speaker": "cataloguer",
+   "quote": "pleito seguido por Andrés Panizo, clérigo de Caboalles de Abajo, con varios vaqueros sobre un prado"
+  },
+  {
+   "subject": "vpa",
+   "predicate": "group",
+   "source": "pan",
+   "page": "ficha del catálogo",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueros",
+   "stance": "affirms",
+   "date": "1568-07-09",
+   "speaker": "cataloguer",
+   "quote": "pleito seguido por Andrés Panizo, clérigo de Caboalles de Abajo, con varios vaqueros sobre un prado"
+  },
+  {
+   "subject": "and",
+   "predicate": "occupation",
+   "source": "pan",
+   "page": "ficha del catálogo",
+   "value": "Clérigo",
+   "term": "clérigo de Caboalles de Abajo",
+   "date": "1568-07-09",
+   "speaker": "cataloguer",
+   "quote": "pleito seguido por Andrés Panizo, clérigo de Caboalles de Abajo, con varios vaqueros sobre un prado"
+  },
+  {
+   "subject": "and",
+   "predicate": "resides_in",
+   "source": "pan",
+   "page": "ficha del catálogo",
+   "value": "Caboalles de Abajo (León)",
+   "date": "1568-07-09",
+   "speaker": "cataloguer",
+   "quote": "pleito seguido por Andrés Panizo, clérigo de Caboalles de Abajo, con varios vaqueros sobre un prado"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "E-a29d254d8f6c",
+   "what": "title_es",
+   "before": "La última sentencia de Solago deja la braña solo para Juan de Sierra y sus vaqueros",
+   "after": "La última sentencia prohíbe a los vecinos tener cabaña en Solago, y sus dos copias no dicen lo mismo de los pastos",
+   "cause": "omitted_context",
+   "reason": "Hay dos copias oficiales de la misma sentencia, y se han comparado en la imagen. La de 1592, para Juan de Sierra (caja 1730,76, img. 8), dice «no puedan pacer ni tener cavaña». La de 1593, para los vecinos (caja 1738,22, img. 5), dice «no puedan hacer ni tener cavana». Antes solo contábamos la primera."
+  },
+  {
+   "about": "E-a29d254d8f6c",
+   "what": "description_es",
+   "before": "Juan García de Sierra y los demás vecinos no pueden pastar en la braña ni tener cabaña en ella. Nadie paga las costas.",
+   "after": "Hay dos copias oficiales. La que pidió Juan de Sierra dice que los vecinos no pueden pastar en la braña ni tener cabaña en ella. La que pidieron Juan García de Sierra y los demás vecinos dice que no pueden hacer ni tener cabaña, y no habla de los pastos. Las dos dicen que confirman la sentencia de mayo, que los dejaba pastar mientras estuviera allí el ganado de los vaqueros. No sabemos cuál copió bien. Nadie paga las costas.",
+   "cause": "omitted_context",
+   "reason": "Hay dos copias oficiales de la misma sentencia, y se han comparado en la imagen. La de 1592, para Juan de Sierra (caja 1730,76, img. 8), dice «no puedan pacer ni tener cavaña». La de 1593, para los vecinos (caja 1738,22, img. 5), dice «no puedan hacer ni tener cavana». Antes solo contábamos la primera."
+  },
+  {
+   "about": "E-896228ab9888",
+   "what": "title_es",
+   "before": "Pleito de Sierra Pambley con Las Cuadrillas",
+   "after": "Los vecinos de Las Cuadrillas piden su propia copia de las sentencias del pleito con Sierra de Pambley",
+   "cause": "omitted_context",
+   "reason": "Se ha leído el documento en PARES (5906087). No es otro pleito: es la copia de las sentencias que pidieron los vecinos, cinco meses después de la de Juan de Sierra."
+  },
+  {
+   "about": "E-896228ab9888",
+   "what": "description_es",
+   "before": "Juan Sierra Pamblei acusa a vecinos de Las Cuadrillas, Ambres y Parrondo de cortar árboles y broza y pastar la hierba en su braña de Solago. Dice que la dejaron tan mal que ya no puede arrendarla a los vaqueros. El documento no se ha leído: solo la ficha del archivo.",
+   "after": "Juan Sierra Pamblei había acusado a vecinos de Las Cuadrillas, Ambres y Parrondo de cortar árboles y broza y pastar la hierba en su braña de Solago. Decía que la dejaron tan mal que ya no podía arrendarla a los vaqueros. La Chancillería cerró el pleito en noviembre de 1592 y le dio su copia en diciembre. En mayo de 1593 la piden Juan García de Sierra y los demás vecinos. Su copia no dice lo mismo que la otra sobre los pastos.",
+   "cause": "omitted_context",
+   "reason": "Se ha leído el documento en PARES (5906087)."
+  },
+  {
+   "about": "E-896228ab9888",
+   "what": "place",
+   "before": "Sierra Pambley (León)",
+   "after": "Valladolid",
+   "cause": "wrong_inference",
+   "reason": "La copia se da en Valladolid. Sierra de Pambley es el apellido del dueño y no el lugar del pleito."
+  },
+  {
+   "about": "E-896228ab9888",
+   "what": "place_role",
+   "before": "took_effect",
+   "after": "decided",
+   "cause": "wrong_inference",
+   "reason": "La copia se da en Valladolid y vale para la braña de Solago, en Cangas."
+  },
+  {
+   "about": "E-896228ab9888",
+   "what": "places_affected",
+   "after": "Braña de Solago (Cangas del Narcea, Asturias)",
+   "cause": "omitted_context",
+   "reason": "Es la braña del pleito (caja 1738,22, img. 2)."
+  },
+  {
+   "about": "F-5be73ac56bee",
+   "what": "shelfmark",
+   "before": "ARCHV, Registro de Ejecutorias, 1593",
+   "after": "ARCHV, Registro de Ejecutorias, caja 1738,22",
+   "cause": "omitted_context",
+   "reason": "La signatura estaba incompleta. Se han leído las imágenes del documento en PARES (5906087)."
+  },
+  {
+   "about": "F-5be73ac56bee",
+   "what": "date",
+   "before": "1593",
+   "after": "1593-05-19",
+   "cause": "omitted_context",
+   "reason": "El documento y la ficha dan el día."
+  },
+  {
+   "about": "E-2979f9f0c57c",
+   "what": "description_es",
+   "before": "Juan de Sierra dice que llevan dos o tres años cortando los árboles y pastando a la fuerza, y que ya no puede arrendar la braña a los vaqueros. El juez, que según los denunciados es primo hermano suyo, manda apresar a algunos.",
+   "after": "Juan de Sierra dice que llevan dos o tres años cortando los árboles y pastando a la fuerza, y que ya no puede arrendar la braña a los vaqueros. Calcula que ha perdido seis mil maravedíes al año. El juez, que según los denunciados es primo hermano suyo, manda apresar a algunos. Una copia del pleito fecha la denuncia el 23 de julio de 1590. La otra dice 1592, que no puede ser, porque la primera sentencia es de junio de 1591.",
+   "cause": "omitted_context",
+   "reason": "La copia de 1593 (caja 1738,22, img. 2) da el año que faltaba."
+  },
+  {
+   "about": "E-2979f9f0c57c",
+   "what": "date",
+   "before": "1590..1591-05",
+   "after": "1590-07-23",
+   "cause": "omitted_context",
+   "reason": "La copia de 1593 dice «a veinte y tres dias del mes de jullio del año passado de mily quinientos y noventa años» (caja 1738,22, img. 2). La de 1592 pone el mismo día y mes, pero escribe 1592, que es posterior a la primera sentencia."
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Copia del conde de Luna de la sentencia que ganó a los vaqueros en 1556 (30 de junio de 1557). Compararla con la copia de la Chancillería, caja 890,73, por si no dicen lo mismo",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Laciana (León)",
+   "seen_in": "PARES 3964893: AHNOB, FRIAS, C.1524, D.20. No está en línea"
+  },
+  {
+   "what": "Pleito de Catalina Rodríguez de Inclán por aldeas y brañas de Pravia, 1590. Leída solo la primera página. Falta saber si nombra vaqueros",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Pravia (Asturias)",
+   "seen_in": "PARES 5531679: ARCHV, Registro de Ejecutorias, caja 1667,2, 14 imágenes en línea"
+  },
+  {
+   "what": "Papeles originales del pleito de Solago, con los testigos",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Braña de Solago (Cangas del Narcea, Asturias)",
+   "seen_in": "No encontrados en PARES"
+  }
+ ],
+ "readings": [
+  {
+   "source": "sol",
+   "images_read": "2-6",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
