@@ -1,0 +1,1862 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-06",
+ "study": "several",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-06/report.md"
+ ],
+ "notes": "Links between claims and words of two documents: the list of Gitanos of Puerto Real of 1785 (compared again with the printed transcription) and the writ of the vaqueros of Las Cerezales, ARCHV, Registro de Ejecutorias, caja 3371,35 (words copied in vaqueiros-somiedo-10). No image was opened. See report.md.",
+ "sources": {
+  "s1": {
+   "id": "F-d7bff67a22fd",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 3371,35",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5816318",
+   "type": "case_file",
+   "date": "1773-11-16",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "p1",
+   "source": "s1",
+   "page": "img. 25",
+   "text": "nos querellamos criminalmente de los Baqueros asistentes y residentes al presente en la braña de las zerezales",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p2",
+   "source": "s1",
+   "page": "img. 2",
+   "text": "de Algunos años ha esta parte se han introducido a fabricar cabañas Algunos Baqueros de Alzada como son Juan Garrido, Pedro Rubio Alonso Garcia y otros que Doy aqui por expresados",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p3",
+   "source": "s1",
+   "page": "img. 26",
+   "text": "sesenta y ocho años poco mas omenos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p4",
+   "source": "s1",
+   "page": "img. 26",
+   "text": "asistente y residente al presente en la Braña de las zerezales",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p5",
+   "source": "s1",
+   "page": "img. 27",
+   "text": "ha nacido en la expresada Braña de vildedo en la que se ha criado en los meses de Verano y asistido en ella hasta el presente",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p6",
+   "source": "s1",
+   "page": "img. 27",
+   "text": "ha nacido y criado en la expresada Braña de vildedo en los meses de verano",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p7",
+   "source": "s1",
+   "page": "img. 27",
+   "text": "y algunos Baqueros de Alzada y asimismo la de las zerezales en la que tambien asisten Porcion de Baqueros de Alzada en la que pastan y amajadan sus Ganados en los meses de verano",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p8",
+   "source": "s1",
+   "page": "img. 3",
+   "text": "no lo firmaron por no saber",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-f11acf05efef",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-f11acf05efef",
+   "passage": "T-3dedd2d6a20b",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-75ad7c57f702",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-75ad7c57f702",
+   "passage": "T-c80f10240dcf",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-9ee38de52a85",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-9ee38de52a85",
+   "passage": "T-35eefb8196af",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-b2d458267252",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-b2d458267252",
+   "passage": "T-39d330baae46",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-dafe6fb8a378",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-dafe6fb8a378",
+   "passage": "T-55c748e550e3",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-d0fbad0d9f9d",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-d0fbad0d9f9d",
+   "passage": "T-ad41e33b78d1",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-a506a0f7fe4e",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-a506a0f7fe4e",
+   "passage": "T-39b1e210051a",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-5748ce2a9ac8",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-5748ce2a9ac8",
+   "passage": "T-3ebcf14706e8",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-ebd65c259249",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-ebd65c259249",
+   "passage": "T-967b1895e861",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-47ed01cb3d3b",
+   "passage": "T-3f1cde32d435",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-5fc3cc125dc5",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-5fc3cc125dc5",
+   "passage": "T-3f1cde32d435",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-1686c69855b2",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-1686c69855b2",
+   "passage": "T-36e596e60c35",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-8e5de3e120ce",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-8e5de3e120ce",
+   "passage": "T-e6f0fca6a9bd",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-727ea3880a55",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-727ea3880a55",
+   "passage": "T-2505c947b745",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-6a3c395a9d1b",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-6a3c395a9d1b",
+   "passage": "T-9a0833e0e4cb",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-cf68ac98e96d",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-cf68ac98e96d",
+   "passage": "T-d34090faef64",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-00c016ce3e38",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-00c016ce3e38",
+   "passage": "T-36e596e60c35",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-b40c64373d16",
+   "passage": "T-36e596e60c35",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-a7babadb2a53",
+   "passage": "T-36e596e60c35",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-d8da13645698",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-d8da13645698",
+   "passage": "T-36e596e60c35",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-584bfef9bf20",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-584bfef9bf20",
+   "passage": "T-6c6dff594e13",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-23515f5aaa19",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-23515f5aaa19",
+   "passage": "T-8f1ea85eb774",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-82330117a6e0",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-82330117a6e0",
+   "passage": "T-9a0833e0e4cb",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-1cd0201942de",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-1cd0201942de",
+   "passage": "T-1c5bc2895fb7",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-b6929d517be3",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-b6929d517be3",
+   "passage": "T-2505c947b745",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-27c368d6ed9a",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-27c368d6ed9a",
+   "passage": "T-09903e79a01b",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-b7baf5958126",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-b7baf5958126",
+   "passage": "T-c4b4e3b2401c",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-216f896802ee",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-216f896802ee",
+   "passage": "T-961dd11b94a7",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-b2b463723bbb",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-b2b463723bbb",
+   "passage": "T-2505c947b745",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-3178f34bdd32",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-3178f34bdd32",
+   "passage": "T-2505c947b745",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-c8f9537d4bf6",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-c8f9537d4bf6",
+   "passage": "T-36e596e60c35",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-2bf0eed2d0fa",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-2bf0eed2d0fa",
+   "passage": "T-3ebcf14706e8",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-b5dcb735e916",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-b5dcb735e916",
+   "passage": "T-ad41e33b78d1",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-cf858709b706",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-cf858709b706",
+   "passage": "T-35be036457e4",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-1471faf1a25a",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-1471faf1a25a",
+   "passage": "T-bc4d7359649c",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-1f8d54185a0c",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-1f8d54185a0c",
+   "passage": "T-3f1cde32d435",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-e516e0b5d054",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-e516e0b5d054",
+   "passage": "T-4169ab9cb22b",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-e3dfa7fa867c",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-e3dfa7fa867c",
+   "passage": "T-ad41e33b78d1",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-54895e3fbe56",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-54895e3fbe56",
+   "passage": "T-c80f10240dcf",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-9299e239b2bc",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-9299e239b2bc",
+   "passage": "T-930fd18d9103",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-e2fdad8edd3b",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-e2fdad8edd3b",
+   "passage": "T-c80f10240dcf",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-c0b14867b013",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-c0b14867b013",
+   "passage": "T-2505c947b745",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-d00048668433",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-d00048668433",
+   "passage": "T-2b4185912934",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-dc890b093746",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-dc890b093746",
+   "passage": "T-e6f0fca6a9bd",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-dbb6e1fe08c6",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-dbb6e1fe08c6",
+   "passage": "T-b82cee8ed0c9",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-4d84edf4d13b",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-4d84edf4d13b",
+   "passage": "T-35eefb8196af",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-8585138fcf17",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-8585138fcf17",
+   "passage": "T-9a0833e0e4cb",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-589ce66b195d",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-589ce66b195d",
+   "passage": "T-2b4185912934",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-5d7aabb45d58",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-5d7aabb45d58",
+   "passage": "T-c80f10240dcf",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-bdf1e82e5b58",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-bdf1e82e5b58",
+   "passage": "T-1c5bc2895fb7",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-a25494fd87da",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-a25494fd87da",
+   "passage": "T-09903e79a01b",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-7cf58d7d96e4",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-7cf58d7d96e4",
+   "passage": "T-ad41e33b78d1",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-0f2697786973",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-0f2697786973",
+   "passage": "T-3ebcf14706e8",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-25d2450c3e57",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-25d2450c3e57",
+   "passage": "T-9a0833e0e4cb",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-0832f1b3f402",
+   "passage": "T-36e596e60c35",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-7878dc158a85",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-7878dc158a85",
+   "passage": "T-36e596e60c35",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-93c0b00c233b",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-93c0b00c233b",
+   "passage": "T-ae86d68f3223",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-97bcacc6c2d4",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-97bcacc6c2d4",
+   "passage": "T-2505c947b745",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-a50a1fa3a5e8",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-a50a1fa3a5e8",
+   "passage": "T-e6f0fca6a9bd",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-7eaeb829a682",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-7eaeb829a682",
+   "passage": "T-930fd18d9103",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-30b11d6691cc",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-30b11d6691cc",
+   "passage": "T-f020283df400",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-a65f282b6d38",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-a65f282b6d38",
+   "passage": "T-6c6dff594e13",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-5d3e6adc93e3",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-5d3e6adc93e3",
+   "passage": "T-8ff83fe80420",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-8cf729d82a7c",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-8cf729d82a7c",
+   "passage": "T-a83b993f8b52",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-a2444ab30275",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-a2444ab30275",
+   "passage": "T-40c3507cfc2c",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-61853d4b53cc",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-61853d4b53cc",
+   "passage": "T-39b1e210051a",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-399456b36142",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-399456b36142",
+   "passage": "T-3ebcf14706e8",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-f4764e3e43fc",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-f4764e3e43fc",
+   "passage": "T-f136bc423a59",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-f4da03ca536e",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-f4da03ca536e",
+   "passage": "T-2b4185912934",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-78e3cfa79d98",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-78e3cfa79d98",
+   "passage": "T-56acc626366d",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-477fdd87fdc9",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-477fdd87fdc9",
+   "passage": "T-1c5bc2895fb7",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-b841a8f6f138",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-b841a8f6f138",
+   "passage": "T-dae63c603315",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-d301c327e576",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-d301c327e576",
+   "passage": "T-4169ab9cb22b",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-9097d8f45267",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-9097d8f45267",
+   "passage": "T-36e596e60c35",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-a491bf76dce8",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-a491bf76dce8",
+   "passage": "T-930fd18d9103",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-0b32318c7ded",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-0b32318c7ded",
+   "passage": "T-8f1ea85eb774",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-92626c3e43d6",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-92626c3e43d6",
+   "passage": "T-35eefb8196af",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-0e61a4c9a7c4",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-0e61a4c9a7c4",
+   "passage": "T-64a3bf4c899c",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-0115f70bcc9b",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-0115f70bcc9b",
+   "passage": "T-64a3bf4c899c",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-6cb14a904f67",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-6cb14a904f67",
+   "passage": "T-c4b4e3b2401c",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-22d0d95e20e3",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-22d0d95e20e3",
+   "passage": "T-4169ab9cb22b",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-90c75076bcaa",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-90c75076bcaa",
+   "passage": "T-e6f0fca6a9bd",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-2cf88f13b304",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-2cf88f13b304",
+   "passage": "T-56e5b5c69942",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-7932209e0137",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-7932209e0137",
+   "passage": "T-3ebcf14706e8",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-09865e150212",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-09865e150212",
+   "passage": "T-09903e79a01b",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-9924ea5c6003",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-9924ea5c6003",
+   "passage": "T-09903e79a01b",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-07df7dff4bc5",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-07df7dff4bc5",
+   "passage": "T-36e596e60c35",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-58e175d808c8",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-58e175d808c8",
+   "passage": "T-d34090faef64",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-7a83a8664e55",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-7a83a8664e55",
+   "passage": "T-5860762b3178",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-eeb8322cc37d",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-eeb8322cc37d",
+   "passage": "T-930fd18d9103",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-0f4e25df3484",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-0f4e25df3484",
+   "passage": "T-930fd18d9103",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-891cde235584",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-891cde235584",
+   "passage": "T-64a3bf4c899c",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-a0e565d2ffb3",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-a0e565d2ffb3",
+   "passage": "T-930fd18d9103",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-7b11b4d3c334",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-7b11b4d3c334",
+   "passage": "T-f136bc423a59",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-79a96fbb86e7",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-79a96fbb86e7",
+   "passage": "T-930fd18d9103",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-7420dfa1f87e",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-7420dfa1f87e",
+   "passage": "T-9a0833e0e4cb",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-55c4155a4b02",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-55c4155a4b02",
+   "passage": "T-64a3bf4c899c",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-08f6aea052e6",
+   "passage": "T-c4b4e3b2401c",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-8df3bfced13d",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-8df3bfced13d",
+   "passage": "T-c4b4e3b2401c",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-af5e5ecd9b9f",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-af5e5ecd9b9f",
+   "passage": "T-c80f10240dcf",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-8f52ec391314",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-8f52ec391314",
+   "passage": "T-2505c947b745",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-babcb33bbd7f",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-babcb33bbd7f",
+   "passage": "T-c80f10240dcf",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-d8744f95c1ca",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-d8744f95c1ca",
+   "passage": "T-d34090faef64",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-db1265e801a1",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-db1265e801a1",
+   "passage": "T-9a0833e0e4cb",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-9e45727e84d9",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-9e45727e84d9",
+   "passage": "T-3f1cde32d435",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-3106f07e0840",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-3106f07e0840",
+   "passage": "T-a7eae9d9de8a",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-d938ba5c272a",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-d938ba5c272a",
+   "passage": "T-3e71dd89eea3",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-25d6580629c1",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-25d6580629c1",
+   "passage": "T-36e596e60c35",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-3e1ed3cdbdcb",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-3e1ed3cdbdcb",
+   "passage": "T-e6f0fca6a9bd",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-c22485b7c486",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-c22485b7c486",
+   "passage": "T-3dedd2d6a20b",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-009c2101aef9",
+   "passage": "T-338ea2bbf4f0",
+   "relation": "supports",
+   "reason": "The heading of the list: those who appeared «se titulaban gitanos o castellanos nuevos». The person is one of those listed under it."
+  },
+  {
+   "claim": "H-009c2101aef9",
+   "passage": "T-f136bc423a59",
+   "relation": "supports",
+   "reason": "The entry of the list that names the person."
+  },
+  {
+   "claim": "H-dcf41dda38a4",
+   "passage": "T-2505c947b745",
+   "relation": "supports",
+   "reason": "«de la propia naturaleza y ejercicio» refers to the entry before, of a master smith and his sons."
+  },
+  {
+   "claim": "H-dcf41dda38a4",
+   "passage": "T-3dedd2d6a20b",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-edc5933aad80",
+   "passage": "T-ad41e33b78d1",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-6a3f65420be8",
+   "passage": "T-d34090faef64",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-3738ff36c3ca",
+   "passage": "T-2505c947b745",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-94216b776044",
+   "passage": "T-2505c947b745",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-c7f814b6b210",
+   "passage": "T-2505c947b745",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-e917cd5c1076",
+   "passage": "T-ad41e33b78d1",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-41ab20ff90a5",
+   "passage": "T-ad41e33b78d1",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-78e42315ae93",
+   "passage": "T-2505c947b745",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-79ae434dbb0d",
+   "passage": "T-2505c947b745",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-a10586f5ecd0",
+   "passage": "T-e6f0fca6a9bd",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-190a30d5e9cd",
+   "passage": "T-e6f0fca6a9bd",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-174bdda13556",
+   "passage": "T-930fd18d9103",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-5357218f0c7b",
+   "passage": "T-930fd18d9103",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-5f41e51e5ad5",
+   "passage": "T-930fd18d9103",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-07872896f17a",
+   "passage": "T-930fd18d9103",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-23ddf3312d59",
+   "passage": "T-35eefb8196af",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-e369b9a49738",
+   "passage": "T-55c748e550e3",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-6a04c97e593b",
+   "passage": "T-967b1895e861",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-1469c1d6c503",
+   "passage": "T-35be036457e4",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-9db4b53f8650",
+   "passage": "T-35be036457e4",
+   "relation": "supports",
+   "reason": "«dicho oficio» is that of the father, who is a smith."
+  },
+  {
+   "claim": "H-9db4b53f8650",
+   "passage": "T-b82cee8ed0c9",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-83211a75c581",
+   "passage": "T-6c6dff594e13",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-03134fa642e9",
+   "passage": "T-40c3507cfc2c",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-dcb26e217e37",
+   "passage": "T-34ec07b860e5",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-faf5af260d1e",
+   "passage": "T-1c5bc2895fb7",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-aadf14d60cd9",
+   "passage": "T-3ebcf14706e8",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-c0561ddb6113",
+   "passage": "T-1c5bc2895fb7",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-2deff4785de2",
+   "passage": "T-39b1e210051a",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-61633dcf1369",
+   "passage": "T-1c5bc2895fb7",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-5b4cafedca1f",
+   "passage": "T-64a3bf4c899c",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-fb8923c806a9",
+   "passage": "T-c80f10240dcf",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-2278aabfcca5",
+   "passage": "T-3e71dd89eea3",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-72864bf48c4b",
+   "passage": "T-3e71dd89eea3",
+   "relation": "supports",
+   "reason": "The entry of the list says it."
+  },
+  {
+   "claim": "H-6b75d3e1c064",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "Villar calls all those who live in the braña vaqueros."
+  },
+  {
+   "claim": "H-6b75d3e1c064",
+   "passage": "T-c77d67497260",
+   "relation": "supports",
+   "reason": "The clerk names the person among those of the cabins of the braña."
+  },
+  {
+   "claim": "H-f60c86bb37c1",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "Villar calls all those who live in the braña vaqueros."
+  },
+  {
+   "claim": "H-f60c86bb37c1",
+   "passage": "T-c77d67497260",
+   "relation": "supports",
+   "reason": "The clerk names the person among those of the cabins of the braña."
+  },
+  {
+   "claim": "H-01af16e2eb31",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "Villar calls all those who live in the braña vaqueros."
+  },
+  {
+   "claim": "H-01af16e2eb31",
+   "passage": "T-c77d67497260",
+   "relation": "supports",
+   "reason": "The clerk names the person among those of the cabins of the braña."
+  },
+  {
+   "claim": "H-38fb669cfd94",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "Villar calls all those who live in the braña vaqueros."
+  },
+  {
+   "claim": "H-38fb669cfd94",
+   "passage": "T-c77d67497260",
+   "relation": "supports",
+   "reason": "The clerk names the person among those of the cabins of the braña."
+  },
+  {
+   "claim": "H-eccd7cb69169",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "Villar calls all those who live in the braña vaqueros."
+  },
+  {
+   "claim": "H-eccd7cb69169",
+   "passage": "T-c77d67497260",
+   "relation": "supports",
+   "reason": "The clerk names the person among those of the cabins of the braña."
+  },
+  {
+   "claim": "H-03c7748a0ced",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "Villar calls all those who live in the braña vaqueros."
+  },
+  {
+   "claim": "H-03c7748a0ced",
+   "passage": "T-c77d67497260",
+   "relation": "supports",
+   "reason": "The clerk names the person among those of the cabins of the braña."
+  },
+  {
+   "claim": "H-fcfd511a1afc",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "Villar calls all those who live in the braña vaqueros."
+  },
+  {
+   "claim": "H-fcfd511a1afc",
+   "passage": "T-c77d67497260",
+   "relation": "supports",
+   "reason": "The clerk names the person among those of the cabins of the braña."
+  },
+  {
+   "claim": "H-da08d27571bf",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "Villar calls all those who live in the braña vaqueros."
+  },
+  {
+   "claim": "H-da08d27571bf",
+   "passage": "p4",
+   "relation": "supports",
+   "reason": "Said of Juan Garrido, the second witness: he lives in the braña."
+  },
+  {
+   "claim": "H-3404af5338e4",
+   "passage": "T-c77d67497260",
+   "relation": "supports",
+   "reason": "The clerk meets or names the person in his round of the cabins."
+  },
+  {
+   "claim": "H-710c0c4d30eb",
+   "passage": "T-c77d67497260",
+   "relation": "supports",
+   "reason": "The clerk meets or names the person in his round of the cabins."
+  },
+  {
+   "claim": "H-8af3b1923c28",
+   "passage": "T-c77d67497260",
+   "relation": "supports",
+   "reason": "The clerk meets or names the person in his round of the cabins."
+  },
+  {
+   "claim": "H-6bd33d337bda",
+   "passage": "T-c77d67497260",
+   "relation": "supports",
+   "reason": "The clerk meets or names the person in his round of the cabins."
+  },
+  {
+   "claim": "H-c577728fe1dd",
+   "passage": "T-c77d67497260",
+   "relation": "supports",
+   "reason": "The clerk meets or names the person in his round of the cabins."
+  },
+  {
+   "claim": "H-06e9dbbecf4c",
+   "passage": "T-c77d67497260",
+   "relation": "supports",
+   "reason": "His wife says that he is on the coast «a vender vino»."
+  },
+  {
+   "claim": "H-dab747c11f8d",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The complaint is against all those who live in the braña."
+  },
+  {
+   "claim": "H-dab747c11f8d",
+   "passage": "T-c77d67497260",
+   "relation": "supports",
+   "reason": "The person is named among them."
+  },
+  {
+   "claim": "H-9351fddbc9da",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The complaint is against all those who live in the braña."
+  },
+  {
+   "claim": "H-9351fddbc9da",
+   "passage": "T-c77d67497260",
+   "relation": "supports",
+   "reason": "The person is named among them."
+  },
+  {
+   "claim": "H-ccd8eed3e682",
+   "passage": "p1",
+   "relation": "supports",
+   "reason": "The complaint is against all those who live in the braña."
+  },
+  {
+   "claim": "H-ccd8eed3e682",
+   "passage": "T-c77d67497260",
+   "relation": "supports",
+   "reason": "The person is named among them."
+  },
+  {
+   "claim": "H-2f1865510178",
+   "passage": "p2",
+   "relation": "supports",
+   "reason": "The complaint names the person among the vaqueros de alzada."
+  },
+  {
+   "claim": "H-adbf6d2bca3a",
+   "passage": "p2",
+   "relation": "supports",
+   "reason": "The complaint names the person among the vaqueros de alzada."
+  },
+  {
+   "claim": "H-5e9e1649906d",
+   "passage": "p2",
+   "relation": "supports",
+   "reason": "The complaint names the person among the vaqueros de alzada."
+  },
+  {
+   "claim": "H-93f612bd90b5",
+   "passage": "p2",
+   "relation": "supports",
+   "reason": "Said of those who put up cabins in Las Cerezales."
+  },
+  {
+   "claim": "H-587b1e630dba",
+   "passage": "p7",
+   "relation": "supports",
+   "reason": "Said by the fifth witness of those of Las Cerezales."
+  },
+  {
+   "claim": "H-a6ed88f2dc68",
+   "passage": "p8",
+   "relation": "supports",
+   "reason": "Said of those of the braña whom the clerk called."
+  },
+  {
+   "claim": "H-f92f075eba7b",
+   "passage": "p3",
+   "relation": "supports",
+   "reason": "Said of Juan Garrido, the second witness."
+  },
+  {
+   "claim": "H-e28ff46feb10",
+   "passage": "p5",
+   "relation": "supports",
+   "reason": "Said by Domingo Rubio, the third witness, of himself."
+  },
+  {
+   "claim": "H-b1983236c63b",
+   "passage": "p6",
+   "relation": "supports",
+   "reason": "Said by Francisco de Castro, the fourth witness, of himself."
+  },
+  {
+   "claim": "H-0680dc34aa1a",
+   "passage": "T-fd195902fadd",
+   "relation": "supports",
+   "reason": "«una mujer que no quiso decir su nombre»"
+  },
+  {
+   "claim": "H-60d668785ddf",
+   "passage": "T-fd195902fadd",
+   "relation": "supports",
+   "reason": "She says that she is the wife of Alonso García."
+  },
+  {
+   "claim": "H-a8c854716714",
+   "passage": "T-fd195902fadd",
+   "relation": "supports",
+   "reason": "The clerk tells her of the lawsuit."
+  },
+  {
+   "claim": "H-7bd9f3e9f215",
+   "passage": "T-fd195902fadd",
+   "relation": "supports",
+   "reason": "The clerk goes to his cabin."
+  },
+  {
+   "claim": "H-41b155627da4",
+   "passage": "T-fd195902fadd",
+   "relation": "supports",
+   "reason": "The clerk goes to his cabin."
+  }
+ ]
+}
