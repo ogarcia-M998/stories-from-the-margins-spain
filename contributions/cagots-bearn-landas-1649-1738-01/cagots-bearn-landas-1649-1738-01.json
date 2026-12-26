@@ -1,0 +1,3984 @@
+{
+ "schema": 3,
+ "batch": "cagots-bearn-landas-1649-1738-01",
+ "study": "agotes",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "cagots-bearn-landas-1649-1738-01/report.md"
+ ],
+ "notes": "Cagotes de cinco parroquias de Bearne y las Landas, una fuente por partida. Pasa de las 60 personas aconsejadas porque las familias comparten padrinos y testigos.",
+ "sources": {
+  "s1": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Saint-Vincent de Séméac, bautismo de Guillaume de Labarrère, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1649-06-12",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El nombre del cura se lee mal."
+  },
+  "s2": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Saint-Vincent de Séméac, bautismo de Bernard de Labarrère, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1653-12-27",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. Un ejemplar da 1658 y dos dan 1653. En mayo de 1659 el padre tenía ya un hijo de otra mujer, y por eso leemos 1653."
+  },
+  "s3": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Saint-Vincent de Séméac, bautismo de Pierre de Labarrère, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1659-05-04",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "s4": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Saint-Vincent de Séméac, bautismo de Marie de Labarrère, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1660-12-28",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. Los tres ejemplares están rotos en esta partida. El apellido de la madre, Labaille, y el del padrino se leen mal. El de la madrina no se lee."
+  },
+  "s5": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Saint-Vincent de Séméac, bautismo de Marie de Labarrère, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1666-11-30",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "s6": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Saint-Vincent de Séméac, bautismo de Anne de Labarrère, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1669-03-13",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El apellido de la madre se lee Deubayle, Deabayle y Beubayle."
+  },
+  "s7": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Saint-Vincent de Séméac, bautismo de Anne Baradet, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1671-03-12",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El apellido del padre se lee Baradet en dos ejemplares y Beradet en otro."
+  },
+  "c1": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Caubios, bautismo de Pierre Testarrouge, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1692-10-12",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El lugar de la madre no se lee entero. Bournos se lee mal."
+  },
+  "a1": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Andoins, bautismo de Isabeau de Costet, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1659-03-25",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "a2": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Andoins, bautismo de Pierre de Sarthou, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1659-08",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El día se lee 12 en un ejemplar y 13 en otro. Por eso damos solo el mes."
+  },
+  "v1": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Sévignacq, muerte de Guirautine de Luzo, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1657-04-26",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "v2": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Sévignacq, muerte de Daniel de Lanabère, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1661-09",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El día de la muerte y el año se leen mal. El entierro fue el día 14."
+  },
+  "v3": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Sévignacq, muerte de Guilhem de Joangros, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1665-09-25",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. Un ejemplar da 1669 y dos dan 1665."
+  },
+  "v4": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Sévignacq, muerte de Jean de Joangros, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1669-02-15",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "v5": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Sévignacq, muerte de Mathieu de Joangros, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1672-04-16",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. Un ejemplar da 1679 y dos dan 1672."
+  },
+  "v6": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Sévignacq, muerte de Pierre de Lanabère, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1672-04-25",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. La edad se lee 8 en un ejemplar y mal en los otros."
+  },
+  "v7": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Sévignacq, muerte de Joanette de Joangros, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1674-01-07",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "v8": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Sévignacq, muerte de Jean de Lalassère, antignior, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1680-07-13",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "g1": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Le Vignau, bautismo de Pierre de Hustaillon, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1679-09",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí."
+  },
+  "g2": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Le Vignau, entierro de Jeanne de Salies, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1685-05-23",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El día y el año se leen mal. Un ejemplar da 1689. Leemos 1685 porque la partida va antes de una de noviembre de 1685."
+  },
+  "g3": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Le Vignau, boda de Joseph Hustaillon y Catherine Hustaillon, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1685-11-27",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El día se lee 27 en un ejemplar y 21 en otro."
+  },
+  "g4": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Le Vignau, muerte de Jean Hustaillon, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1695-01-31",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. La edad no se lee."
+  },
+  "g5": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Le Vignau, nacimiento de Joseph Hustaillon, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1728-07-26",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. La tercera cifra del año se lee mal. Leemos 1728 porque la partida va antes de una de abril de 1738."
+  },
+  "g6": {
+   "type": "parish_entry",
+   "shelfmark": "Registros de la parroquia de Le Vignau, muerte de Jeanne Claverie, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "date": "1738-04-04",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr",
+   "note": "No hemos visto el libro. Leemos la edición de 1847 en el texto automático de los ejemplares de archive.org, comparados entre sí. El nombre del vicario se lee mal."
+  },
+  "mich": {
+   "type": "article",
+   "title": "F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I, pp. 95-141",
+   "date": "1847",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr"
+  }
+ },
+ "persons": {
+  "jl": {
+   "name": "Jean de Labarrère",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Séméac. Casado con Gailhardine de Mocau. Casado con Marie de Labarthe. Fue padre de Guillaume de Labarrère, a quien bautizaron el 12 de junio de 1649 y de Bernard de Labarrère, a quien bautizaron el 27 de diciembre de 1653 y de Pierre de Labarrère, dit Crestiaa, a quien bautizaron el 4 de mayo de 1659 y de Marie de Labarrère, a quien bautizaron el 28 de diciembre de 1660 y de Marie de Labarrère, a quien bautizaron el 30 de noviembre de 1666."
+  },
+  "gm": {
+   "name": "Gailhardine de Mocau",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Séméac. Casada con Jean de Labarrère. Fue madre de Guillaume de Labarrère, a quien bautizaron el 12 de junio de 1649 y de Bernard de Labarrère, a quien bautizaron el 27 de diciembre de 1653.",
+   "spellings": [
+    "Goualhardine de Mocau"
+   ]
+  },
+  "gu": {
+   "name": "Guillaume de Labarrère",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Séméac. Hijo de Jean de Labarrère y de Gailhardine de Mocau. Lo bautizaron el 12 de junio de 1649."
+  },
+  "gg": {
+   "name": "Guilhaume de Labarrère",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Fue padrino de Guillaume de Labarrère el 12 de junio de 1649."
+  },
+  "an": {
+   "name": "Anne de Labarrère",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Fue madrina de Guillaume de Labarrère el 12 de junio de 1649."
+  },
+  "be": {
+   "name": "Bernard de Labarrère",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Séméac. Hijo de Jean de Labarrère y de Gailhardine de Mocau. Lo bautizaron el 27 de diciembre de 1653."
+  },
+  "bm": {
+   "name": "Bernard de Mocau",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Lalongue. Fue padrino de Bernard de Labarrère el 27 de diciembre de 1653."
+  },
+  "pm": {
+   "name": "Pierre de Mocau",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Lalongue. Fue padrino de Bernard de Labarrère el 27 de diciembre de 1653."
+  },
+  "ca": {
+   "name": "Catherine de Labarrère",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Séméac. Hermana de Bernard. En 1653 lo tuvo en la pila en lugar de Pierre de Mocau. Fue madrina de Bernard de Labarrère el 27 de diciembre de 1653."
+  },
+  "ml": {
+   "name": "Marie de Labarthe",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote. Era de Bentayou. Casada con Jean de Labarrère. Fue madre de Pierre de Labarrère, dit Crestiaa, a quien bautizaron el 4 de mayo de 1659 y de Marie de Labarrère, a quien bautizaron el 28 de diciembre de 1660 y de Marie de Labarrère, a quien bautizaron el 30 de noviembre de 1666.",
+   "spellings": [
+    "Marie de Labache",
+    "Marie de Labaille"
+   ]
+  },
+  "pi": {
+   "name": "Pierre de Labarrère, dit Crestiaa",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Séméac. Hijo de Jean de Labarrère y de Marie de Labarthe. Lo bautizaron el 4 de mayo de 1659."
+  },
+  "pa": {
+   "name": "Pierre de Labarthe",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Bentayou. Casado con Catherine Duplaa. Fue padrino de Pierre de Labarrère, dit Crestiaa el 4 de mayo de 1659."
+  },
+  "cd": {
+   "name": "Catherine Duplaa",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Casada con Pierre de Labarthe. Fue madrina de Pierre de Labarrère, dit Crestiaa el 4 de mayo de 1659."
+  },
+  "m1": {
+   "name": "Marie de Labarrère",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Séméac. Hija de Jean de Labarrère y de Marie de Labarthe. La bautizaron el 28 de diciembre de 1660."
+  },
+  "jd": {
+   "name": "Jean Duplaa",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Fue padrino de Marie de Labarrère el 28 de diciembre de 1660."
+  },
+  "m2": {
+   "name": "Marie de Labarrère",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Séméac. Hija de Jean de Labarrère y de Marie de Labarthe. La bautizaron el 30 de noviembre de 1666."
+  },
+  "md": {
+   "name": "Mathieu Duplaa",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Samsons. Casado con Anne de Lafon. Fue padrino de Marie de Labarrère el 30 de noviembre de 1666."
+  },
+  "af": {
+   "name": "Anne de Lafon",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Simacourbe. Casada con Mathieu Duplaa. Fue madrina de Marie de Labarrère el 30 de noviembre de 1666."
+  },
+  "jo": {
+   "name": "Jouandoudet de Labarrère",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Séméac. Casado con Marie Deubayle. Fue padre de Anne de Labarrère, a quien bautizaron el 13 de marzo de 1669."
+  },
+  "dy": {
+   "name": "Marie Deubayle",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Séméac. Casada con Jouandoudet de Labarrère. Fue madre de Anne de Labarrère, a quien bautizaron el 13 de marzo de 1669."
+  },
+  "a6": {
+   "name": "Anne de Labarrère",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Séméac. Hija de Jouandoudet de Labarrère y de Marie Deubayle. La bautizaron el 13 de marzo de 1669."
+  },
+  "lf": {
+   "name": "Pierre de Lafourcade",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Séméac. Era de Blachon. Casado con Anne d'Arruau. Fue padrino de Anne de Labarrère el 13 de marzo de 1669. Fue padrino de Anne Baradet el 12 de marzo de 1671."
+  },
+  "ar": {
+   "name": "Anne d'Arruau",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Séméac. Casada con Pierre de Lafourcade. Fue madrina de Anne de Labarrère el 13 de marzo de 1669. Fue madrina de Anne Baradet el 12 de marzo de 1671.",
+   "spellings": [
+    "Darricau"
+   ]
+  },
+  "pb": {
+   "name": "Pierre Baradet",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Séméac. Era de Saint-Jean-Poudge. Casado con Catherine de Marlet. Fue padre de Anne Baradet, a quien bautizaron el 12 de marzo de 1671."
+  },
+  "cm": {
+   "name": "Catherine de Marlet",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Séméac. Casada con Pierre Baradet. Fue madre de Anne Baradet, a quien bautizaron el 12 de marzo de 1671."
+  },
+  "ab": {
+   "name": "Anne Baradet",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Séméac. Hija de Pierre Baradet y de Catherine de Marlet. La bautizaron el 12 de marzo de 1671."
+  },
+  "jt": {
+   "name": "Jean Testarrouge",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Caubios. Casado con Marie du Chrestia. Fue padre de Pierre Testarrouge, a quien bautizaron el 12 de octubre de 1692."
+  },
+  "mc": {
+   "name": "Marie du Chrestia",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Caubios. Michel cree que era cagote por el apellido, y la partida no lo dice. Casada con Jean Testarrouge. Fue madre de Pierre Testarrouge, a quien bautizaron el 12 de octubre de 1692."
+  },
+  "pt": {
+   "name": "Pierre Testarrouge",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Caubios. Hijo de Jean Testarrouge y de Marie du Chrestia. Lo bautizaron el 12 de octubre de 1692."
+  },
+  "pp": {
+   "name": "Pascal de Testarrouge",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Fue padrino de Pierre Testarrouge el 12 de octubre de 1692."
+  },
+  "su": {
+   "name": "Suzanne de Testarrouge",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Bournos. Fue madrina de Pierre Testarrouge el 12 de octubre de 1692."
+  },
+  "ps": {
+   "name": "Pierre de Segau",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Andoins. Casado con Marie de Costet. Fue padre de Isabeau de Costet, a quien bautizaron el 25 de marzo de 1659."
+  },
+  "mo": {
+   "name": "Marie de Costet",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Andoins. Casada con Pierre de Segau. Fue madre de Isabeau de Costet, a quien bautizaron el 25 de marzo de 1659."
+  },
+  "ic": {
+   "name": "Isabeau de Costet",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Andoins. Lleva el apellido de la madre. Hija de Pierre de Segau y de Marie de Costet. La bautizaron el 25 de marzo de 1659."
+  },
+  "sx": {
+   "name": "[padrino] de Segau",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "La partida deja en blanco su nombre. Casado con Isabeau, mujer del padrino de Segau. Fue padrino de Isabeau de Costet el 25 de marzo de 1659."
+  },
+  "iw": {
+   "name": "Isabeau, mujer del padrino de Segau",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Casada con [padrino] de Segau. Fue madrina de Isabeau de Costet el 25 de marzo de 1659."
+  },
+  "js": {
+   "name": "Jean du Sarthou",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Casado con Marguoy de Rabbas. Fue padre de Pierre de Sarthou, a quien bautizaron en agosto de 1659."
+  },
+  "mr": {
+   "name": "Marguoy de Rabbas",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Casada con Jean du Sarthou. Fue madre de Pierre de Sarthou, a quien bautizaron en agosto de 1659."
+  },
+  "sk": {
+   "name": "Pierre de Sarthou",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Ouillon. Hijo de Jean du Sarthou y de Marguoy de Rabbas. Lo bautizaron en agosto de 1659."
+  },
+  "gs": {
+   "name": "Gassiot",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Sedzère. La partida deja en blanco su apellido. Casado con [mujer de Gassiot]. Fue padrino de Pierre de Sarthou en agosto de 1659."
+  },
+  "gw": {
+   "name": "[mujer de Gassiot]",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Sedzère. La partida no da su nombre. Casada con Gassiot. Fue madrina de Pierre de Sarthou en agosto de 1659."
+  },
+  "gl": {
+   "name": "Guirautine de Luzo",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Loubée, en Sévignacq. Murió el 26 de abril de 1657."
+  },
+  "dl": {
+   "name": "Daniel de Lanabère",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Loubée, en Sévignacq. Lo enterraron el 14 de septiembre de 1661. Murió en septiembre de 1661."
+  },
+  "gj": {
+   "name": "Guilhem de Joangros",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Sévignacq. Murió el 25 de septiembre de 1665."
+  },
+  "jj": {
+   "name": "Jean de Joangros",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Sévignacq. Murió el 15 de febrero de 1669."
+  },
+  "mj": {
+   "name": "Mathieu de Joangros",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Sévignacq. Murió el 16 de abril de 1672."
+  },
+  "pl": {
+   "name": "Pierre de Lanabère",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Loubée, en Sévignacq. Murió el 25 de abril de 1672, con unos 8 años."
+  },
+  "oj": {
+   "name": "Joanette de Joangros",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Sévignacq. Murió el 7 de enero de 1674."
+  },
+  "la": {
+   "name": "Jean de Lalassère, antignior",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Sévignacq. Murió el 13 de julio de 1680."
+  },
+  "jh": {
+   "name": "Jean Hustaillon",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Labrador. Casado con Catherine Hustaillon. Fue padre de Pierre de Hustaillon, a quien bautizaron en septiembre de 1679."
+  },
+  "ch": {
+   "name": "Catherine Hustaillon",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Labradora. Casada con Jean Hustaillon. Fue madre de Pierre de Hustaillon, a quien bautizaron en septiembre de 1679."
+  },
+  "ph": {
+   "name": "Pierre de Hustaillon",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Hijo de Jean Hustaillon y de Catherine Hustaillon. Lo bautizaron en septiembre de 1679."
+  },
+  "p2": {
+   "name": "Pierre de Hustaillon",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Labrador. Fue padrino de Pierre de Hustaillon en septiembre de 1679."
+  },
+  "fl": {
+   "name": "Françoise de Labarrere",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Labradora. Fue madrina de Pierre de Hustaillon en septiembre de 1679."
+  },
+  "w1": {
+   "name": "Jean de Hustaillon, primer testigo de 1679",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Labrador. Estuvo en el bautizo de Pierre de Hustaillon en septiembre de 1679."
+  },
+  "w2": {
+   "name": "Jean de Hustaillon, segundo testigo de 1679",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Labrador. Estuvo en el bautizo de Pierre de Hustaillon en septiembre de 1679."
+  },
+  "js2": {
+   "name": "Jeanne de Salies",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Le Vignau. Labradora. La enterraron el 23 de mayo de 1685, con unos 30 años."
+  },
+  "pc": {
+   "name": "Pierre Hustaillon",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Carpintero. Estuvo en el entierro de Jeanne de Salies en 1685."
+  },
+  "jc": {
+   "name": "Jean Hustaillon",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Carpintero. Estuvo en el entierro de Jeanne de Salies en 1685."
+  },
+  "jo2": {
+   "name": "Joseph Hustaillon",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Carpintero, vecino de Aurandet. Tenía unos 30 años al casarse. Casado con Catherine Hustaillon. Se casaron el 27 de noviembre de 1685."
+  },
+  "c3": {
+   "name": "Catherine Hustaillon",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Vecina de Aurandet. Tenía unos 30 años al casarse. Casada con Joseph Hustaillon. Se casaron el 27 de noviembre de 1685."
+  },
+  "cl": {
+   "name": "Jean Claverie",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Primo de Joseph Hustaillon."
+  },
+  "cx": {
+   "name": "Catherine Hustaillon",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Prima de Joseph Hustaillon."
+  },
+  "p3": {
+   "name": "Pierre Hustaillon",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Padre de Catherine, que se casó en 1685."
+  },
+  "f3": {
+   "name": "Françoise Labarrere",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Madre de Catherine, que se casó en 1685."
+  },
+  "j9": {
+   "name": "Jean Hustaillon",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Murió el 31 de enero de 1695."
+  },
+  "p9": {
+   "name": "Pierre Hustaillon",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Estuvo en el entierro de Jean Hustaillon el 1 de febrero de 1695."
+  },
+  "jx": {
+   "name": "Jean Hustaillon",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Estuvo en el entierro de Jean Hustaillon el 1 de febrero de 1695."
+  },
+  "na": {
+   "name": "Pierre Nanux",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Le Vignau. Casado con Jeanne Hustaillon. Fue padre de Joseph Hustaillon, que nació el 26 de julio de 1728."
+  },
+  "jn": {
+   "name": "Jeanne Hustaillon",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Casada con Pierre Nanux. Fue madre de Joseph Hustaillon, que nació el 26 de julio de 1728."
+  },
+  "jz": {
+   "name": "Joseph Hustaillon",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Cagote de Le Vignau. Lleva el apellido de la madre. Hijo de Pierre Nanux y de Jeanne Hustaillon. Nació el 26 de julio de 1728."
+  },
+  "gj2": {
+   "name": "Jean Hustaillon",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Fue padrino de Joseph Hustaillon el 26 de julio de 1728."
+  },
+  "gn": {
+   "name": "Jeanne Hustaillon",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Fue madrina de Joseph Hustaillon el 26 de julio de 1728."
+  },
+  "jv": {
+   "name": "Jeanne Claverie",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "De Le Vignau. La partida dice que era «de condition de travail». Murió el 4 de abril de 1738 en el barrio de los Capots."
+  },
+  "jp": {
+   "name": "Jean Pierre Hustaillon",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Estuvo en el entierro de Jeanne Claverie en 1738."
+  },
+  "bc": {
+   "name": "Bertrand Claverie",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "agotes"
+   ],
+   "summary_es": "Estuvo en el entierro de Jeanne Claverie en 1738."
+  }
+ },
+ "claims": [
+  {
+   "subject": "gu",
+   "predicate": "baptism",
+   "place": "Séméac (Bearne)",
+   "source": "s1",
+   "page": "según Michel, I, p. 95, n. 1",
+   "quote": "fils à Jean de Labarrère et à Gailhardine de Mocau, mariés",
+   "modality": "recorded",
+   "date": "1649-06-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jl",
+   "predicate": "father_of",
+   "object": "gu",
+   "source": "s1",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fils à Jean de Labarrère et à Gailhardine de Mocau, mariés",
+   "tie_kind": "birth",
+   "date": "1649-06-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gm",
+   "predicate": "mother_of",
+   "object": "gu",
+   "source": "s1",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fils à Jean de Labarrère et à Gailhardine de Mocau, mariés",
+   "tie_kind": "birth",
+   "date": "1649-06-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gg",
+   "predicate": "godparent_of",
+   "object": "gu",
+   "source": "s1",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrain Guilhaume et Anne de Labarrère",
+   "date": "1649-06-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "an",
+   "predicate": "godparent_of",
+   "object": "gu",
+   "source": "s1",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrain Guilhaume et Anne de Labarrère",
+   "date": "1649-06-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jl",
+   "predicate": "spouse_of",
+   "object": "gm",
+   "source": "s1",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fils à Jean de Labarrère et à Gailhardine de Mocau, mariés",
+   "date": "1649-06-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "be",
+   "predicate": "baptism",
+   "place": "Séméac (Bearne)",
+   "source": "s2",
+   "page": "según Michel, I, p. 95, n. 1",
+   "quote": "fils à Jean de Labarrère et à Goualhardine de Mocau, mariés",
+   "modality": "recorded",
+   "date": "1653-12-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jl",
+   "predicate": "father_of",
+   "object": "be",
+   "source": "s2",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fils à Jean de Labarrère et à Goualhardine de Mocau, mariés",
+   "tie_kind": "birth",
+   "date": "1653-12-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gm",
+   "predicate": "mother_of",
+   "object": "be",
+   "source": "s2",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fils à Jean de Labarrère et à Goualhardine de Mocau, mariés",
+   "tie_kind": "birth",
+   "date": "1653-12-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "bm",
+   "predicate": "godparent_of",
+   "object": "be",
+   "source": "s2",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrains Bernard et Pierre de Mocau, frères, du lieu de Lalongue",
+   "date": "1653-12-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pm",
+   "predicate": "godparent_of",
+   "object": "be",
+   "source": "s2",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrains Bernard et Pierre de Mocau, frères, du lieu de Lalongue",
+   "date": "1653-12-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ca",
+   "predicate": "godparent_of",
+   "object": "be",
+   "source": "s2",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Ledit Pierre a fait tenir l'enfant au fond du baptême, et substitué à sa place Catherine de Labarrère, sœur de l'enfant baptisé",
+   "date": "1653-12-27",
+   "speaker": "clergy",
+   "note": "Lo tuvo en la pila en lugar de Pierre de Mocau."
+  },
+  {
+   "subject": "bm",
+   "predicate": "sibling_of",
+   "object": "pm",
+   "source": "s2",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrains Bernard et Pierre de Mocau, frères",
+   "date": "1653-12-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ca",
+   "predicate": "sibling_of",
+   "object": "be",
+   "source": "s2",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Catherine de Labarrère, sœur de l'enfant baptisé",
+   "date": "1653-12-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pi",
+   "predicate": "baptism",
+   "place": "Séméac (Bearne)",
+   "source": "s3",
+   "page": "según Michel, I, p. 95, n. 1",
+   "quote": "fils à Jean de Labarrère et Marie de Labarthe, mariés",
+   "modality": "recorded",
+   "date": "1659-05-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jl",
+   "predicate": "father_of",
+   "object": "pi",
+   "source": "s3",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fils à Jean de Labarrère et Marie de Labarthe, mariés",
+   "tie_kind": "birth",
+   "date": "1659-05-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ml",
+   "predicate": "mother_of",
+   "object": "pi",
+   "source": "s3",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fils à Jean de Labarrère et Marie de Labarthe, mariés",
+   "tie_kind": "birth",
+   "date": "1659-05-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pa",
+   "predicate": "godparent_of",
+   "object": "pi",
+   "source": "s3",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrains Pierre de Labarthe, de Bentayou, et Catherine Duplaa, mariés",
+   "date": "1659-05-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cd",
+   "predicate": "godparent_of",
+   "object": "pi",
+   "source": "s3",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrains Pierre de Labarthe, de Bentayou, et Catherine Duplaa, mariés",
+   "date": "1659-05-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jl",
+   "predicate": "spouse_of",
+   "object": "ml",
+   "source": "s3",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fils à Jean de Labarrère et Marie de Labarthe, mariés",
+   "date": "1659-05-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pa",
+   "predicate": "spouse_of",
+   "object": "cd",
+   "source": "s3",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrains Pierre de Labarthe, de Bentayou, et Catherine Duplaa, mariés",
+   "date": "1659-05-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "m1",
+   "predicate": "baptism",
+   "place": "Séméac (Bearne)",
+   "source": "s4",
+   "page": "según Michel, I, pp. 95-96, n. 1",
+   "quote": "fille à Jean de Labarrère et Marie de Labaille, Capots",
+   "modality": "recorded",
+   "date": "1660-12-28",
+   "speaker": "clergy",
+   "note": "El apellido de la madre se lee mal. La tenemos por la Marie de Labarthe de 1659."
+  },
+  {
+   "subject": "jl",
+   "predicate": "father_of",
+   "object": "m1",
+   "source": "s4",
+   "page": "según Michel, I, pp. 95-96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille à Jean de Labarrère et Marie de Labaille, Capots",
+   "tie_kind": "birth",
+   "date": "1660-12-28",
+   "speaker": "clergy",
+   "note": "El apellido de la madre se lee mal. La tenemos por la Marie de Labarthe de 1659."
+  },
+  {
+   "subject": "ml",
+   "predicate": "mother_of",
+   "object": "m1",
+   "source": "s4",
+   "page": "según Michel, I, pp. 95-96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille à Jean de Labarrère et Marie de Labaille, Capots",
+   "tie_kind": "birth",
+   "date": "1660-12-28",
+   "speaker": "clergy",
+   "note": "El apellido de la madre se lee mal. La tenemos por la Marie de Labarthe de 1659."
+  },
+  {
+   "subject": "jd",
+   "predicate": "godparent_of",
+   "object": "m1",
+   "source": "s4",
+   "page": "según Michel, I, pp. 95-96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrains Jean Duplaa et Marie",
+   "date": "1660-12-28",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "m2",
+   "predicate": "baptism",
+   "place": "Séméac (Bearne)",
+   "source": "s5",
+   "page": "según Michel, I, p. 96, n. 1",
+   "quote": "une fille née le 30 novembre et de Jean de Labarrère, de Seméac, et de Marie de Labache, de la parroisse de Bentayou, mariés, Capots",
+   "modality": "recorded",
+   "date": "1666-11-30",
+   "speaker": "clergy",
+   "note": "La tenemos por la Marie de Labarthe de 1659, que era del mismo pueblo, Bentayou."
+  },
+  {
+   "subject": "jl",
+   "predicate": "father_of",
+   "object": "m2",
+   "source": "s5",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "une fille née le 30 novembre et de Jean de Labarrère, de Seméac, et de Marie de Labache, de la parroisse de Bentayou, mariés, Capots",
+   "tie_kind": "birth",
+   "date": "1666-11-30",
+   "speaker": "clergy",
+   "note": "La tenemos por la Marie de Labarthe de 1659, que era del mismo pueblo, Bentayou."
+  },
+  {
+   "subject": "ml",
+   "predicate": "mother_of",
+   "object": "m2",
+   "source": "s5",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "une fille née le 30 novembre et de Jean de Labarrère, de Seméac, et de Marie de Labache, de la parroisse de Bentayou, mariés, Capots",
+   "tie_kind": "birth",
+   "date": "1666-11-30",
+   "speaker": "clergy",
+   "note": "La tenemos por la Marie de Labarthe de 1659, que era del mismo pueblo, Bentayou."
+  },
+  {
+   "subject": "md",
+   "predicate": "godparent_of",
+   "object": "m2",
+   "source": "s5",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "le parrain a été Mathieu Duplaa, de la paroisse de Sansons, la marraine Anne de Lafon, de la paroisse de Simacourbe, mariés",
+   "date": "1666-11-30",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "af",
+   "predicate": "godparent_of",
+   "object": "m2",
+   "source": "s5",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "le parrain a été Mathieu Duplaa, de la paroisse de Sansons, la marraine Anne de Lafon, de la paroisse de Simacourbe, mariés",
+   "date": "1666-11-30",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "md",
+   "predicate": "spouse_of",
+   "object": "af",
+   "source": "s5",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Mathieu Duplaa, de la paroisse de Sansons, la marraine Anne de Lafon, de la paroisse de Simacourbe, mariés",
+   "date": "1666-11-30",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "a6",
+   "predicate": "baptism",
+   "place": "Séméac (Bearne)",
+   "source": "s6",
+   "page": "según Michel, I, p. 96, n. 1",
+   "quote": "fille à Jouandoudet de Labarrère, Capot, et Marie Deubayle, sa femme",
+   "modality": "recorded",
+   "date": "1669-03-13",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jo",
+   "predicate": "father_of",
+   "object": "a6",
+   "source": "s6",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille à Jouandoudet de Labarrère, Capot, et Marie Deubayle, sa femme",
+   "tie_kind": "birth",
+   "date": "1669-03-13",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dy",
+   "predicate": "mother_of",
+   "object": "a6",
+   "source": "s6",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille à Jouandoudet de Labarrère, Capot, et Marie Deubayle, sa femme",
+   "tie_kind": "birth",
+   "date": "1669-03-13",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lf",
+   "predicate": "godparent_of",
+   "object": "a6",
+   "source": "s6",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrains Pierre de Lafourcade et ... Darricau, sa femme, tous de Seméac",
+   "date": "1669-03-13",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ar",
+   "predicate": "godparent_of",
+   "object": "a6",
+   "source": "s6",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrains Pierre de Lafourcade et ... Darricau, sa femme, tous de Seméac",
+   "date": "1669-03-13",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jo",
+   "predicate": "spouse_of",
+   "object": "dy",
+   "source": "s6",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fille à Jouandoudet de Labarrère, Capot, et Marie Deubayle, sa femme",
+   "date": "1669-03-13",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lf",
+   "predicate": "spouse_of",
+   "object": "ar",
+   "source": "s7",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Pierre de Lafourcade, de Blachon, et la marraine Anne d'Arruau, mariés",
+   "date": "1671-03-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ab",
+   "predicate": "baptism",
+   "place": "Séméac (Bearne)",
+   "source": "s7",
+   "page": "según Michel, I, p. 96, n. 1",
+   "quote": "une fille née le jour susdit et de Pierre Baradet, de la paroisse de Saint-Jean-Poudge, et de Catherine de Marlet, mariés, Capots",
+   "modality": "recorded",
+   "date": "1671-03-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pb",
+   "predicate": "father_of",
+   "object": "ab",
+   "source": "s7",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "une fille née le jour susdit et de Pierre Baradet, de la paroisse de Saint-Jean-Poudge, et de Catherine de Marlet, mariés, Capots",
+   "tie_kind": "birth",
+   "date": "1671-03-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cm",
+   "predicate": "mother_of",
+   "object": "ab",
+   "source": "s7",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "une fille née le jour susdit et de Pierre Baradet, de la paroisse de Saint-Jean-Poudge, et de Catherine de Marlet, mariés, Capots",
+   "tie_kind": "birth",
+   "date": "1671-03-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lf",
+   "predicate": "godparent_of",
+   "object": "ab",
+   "source": "s7",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "le parrain a été Pierre de Lafourcade, de Blachon, et la marraine Anne d'Arruau, mariés",
+   "date": "1671-03-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ar",
+   "predicate": "godparent_of",
+   "object": "ab",
+   "source": "s7",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "le parrain a été Pierre de Lafourcade, de Blachon, et la marraine Anne d'Arruau, mariés",
+   "date": "1671-03-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pb",
+   "predicate": "spouse_of",
+   "object": "cm",
+   "source": "s7",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "une fille née le jour susdit et de Pierre Baradet, de la paroisse de Saint-Jean-Poudge, et de Catherine de Marlet, mariés, Capots",
+   "date": "1671-03-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gu",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "s1",
+   "page": "según Michel, I, p. 95, n. 1",
+   "modality": "recorded",
+   "quote": "Guillaume de Labarrère, Capot",
+   "stance": "affirms",
+   "date": "1649-06-12",
+   "term": "Capot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "be",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "s2",
+   "page": "según Michel, I, p. 95, n. 1",
+   "modality": "recorded",
+   "quote": "Bernard de Labarrère, Capot",
+   "stance": "affirms",
+   "date": "1653-12-27",
+   "term": "Capot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pi",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "s3",
+   "page": "según Michel, I, p. 95, n. 1",
+   "modality": "recorded",
+   "quote": "Pierre de Labarrère, dit Crestiaa",
+   "stance": "affirms",
+   "date": "1659-05-04",
+   "term": "Crestiaa",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jl",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "s4",
+   "page": "según Michel, I, pp. 95-96, n. 1",
+   "modality": "recorded",
+   "quote": "Jean de Labarrère et Marie de Labaille, Capots",
+   "stance": "affirms",
+   "date": "1660-12-28",
+   "term": "Capots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ml",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "s4",
+   "page": "según Michel, I, pp. 95-96, n. 1",
+   "modality": "recorded",
+   "quote": "Jean de Labarrère et Marie de Labaille, Capots",
+   "stance": "affirms",
+   "date": "1660-12-28",
+   "term": "Capots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jo",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "s6",
+   "page": "según Michel, I, p. 96, n. 1",
+   "modality": "recorded",
+   "quote": "Jouandoudet de Labarrère, Capot",
+   "stance": "affirms",
+   "date": "1669-03-13",
+   "term": "Capot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pb",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "s7",
+   "page": "según Michel, I, p. 96, n. 1",
+   "modality": "recorded",
+   "quote": "Pierre Baradet, de la paroisse de Saint-Jean-Poudge, et de Catherine de Marlet, mariés, Capots",
+   "stance": "affirms",
+   "date": "1671-03-12",
+   "term": "Capots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cm",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "s7",
+   "page": "según Michel, I, p. 96, n. 1",
+   "modality": "recorded",
+   "quote": "Pierre Baradet, de la paroisse de Saint-Jean-Poudge, et de Catherine de Marlet, mariés, Capots",
+   "stance": "affirms",
+   "date": "1671-03-12",
+   "term": "Capots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ca",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 97",
+   "modality": "deduced",
+   "quote": "c'est la famille Labarrère, qui, dans toute espèce d'acte, registre, ou livre terrier, est indiquée avec la qualification de Cagot, Capot, ou Chrestiaa",
+   "stance": "affirms",
+   "term": "Cagot",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "m1",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 97",
+   "modality": "deduced",
+   "quote": "c'est la famille Labarrère, qui, dans toute espèce d'acte, registre, ou livre terrier, est indiquée avec la qualification de Cagot, Capot, ou Chrestiaa",
+   "stance": "affirms",
+   "term": "Cagot",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "m2",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 97",
+   "modality": "deduced",
+   "quote": "c'est la famille Labarrère, qui, dans toute espèce d'acte, registre, ou livre terrier, est indiquée avec la qualification de Cagot, Capot, ou Chrestiaa",
+   "stance": "affirms",
+   "term": "Cagot",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "a6",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 97",
+   "modality": "deduced",
+   "quote": "c'est la famille Labarrère, qui, dans toute espèce d'acte, registre, ou livre terrier, est indiquée avec la qualification de Cagot, Capot, ou Chrestiaa",
+   "stance": "affirms",
+   "term": "Cagot",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "bm",
+   "predicate": "resides_in",
+   "value": "Lalongue (Bearne)",
+   "source": "s2",
+   "page": "según Michel, I, p. 95, n. 1",
+   "modality": "recorded",
+   "quote": "frères, du lieu de Lalongue",
+   "date": "1653-12-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pm",
+   "predicate": "resides_in",
+   "value": "Lalongue (Bearne)",
+   "source": "s2",
+   "page": "según Michel, I, p. 95, n. 1",
+   "modality": "recorded",
+   "quote": "frères, du lieu de Lalongue",
+   "date": "1653-12-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pa",
+   "predicate": "resides_in",
+   "value": "Bentayou (Bearne)",
+   "source": "s3",
+   "page": "según Michel, I, p. 95, n. 1",
+   "modality": "recorded",
+   "quote": "Pierre de Labarthe, de Bentayou",
+   "date": "1659-05-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ml",
+   "predicate": "native_of",
+   "value": "Bentayou (Bearne)",
+   "source": "s5",
+   "page": "según Michel, I, p. 96, n. 1",
+   "modality": "recorded",
+   "quote": "Marie de Labache, de la parroisse de Bentayou",
+   "date": "1666-11-30",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "md",
+   "predicate": "resides_in",
+   "value": "Samsons (Bearne)",
+   "source": "s5",
+   "page": "según Michel, I, p. 96, n. 1",
+   "modality": "recorded",
+   "quote": "Mathieu Duplaa, de la paroisse de Sansons",
+   "date": "1666-11-30",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "af",
+   "predicate": "resides_in",
+   "value": "Simacourbe (Bearne)",
+   "source": "s5",
+   "page": "según Michel, I, p. 96, n. 1",
+   "modality": "recorded",
+   "quote": "Anne de Lafon, de la paroisse de Simacourbe",
+   "date": "1666-11-30",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pb",
+   "predicate": "native_of",
+   "value": "Saint-Jean-Poudge (Bearne)",
+   "source": "s7",
+   "page": "según Michel, I, p. 96, n. 1",
+   "modality": "recorded",
+   "quote": "Pierre Baradet, de la paroisse de Saint-Jean-Poudge",
+   "date": "1671-03-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lf",
+   "predicate": "native_of",
+   "value": "Blachon (Bearne)",
+   "source": "s7",
+   "page": "según Michel, I, p. 96, n. 1",
+   "modality": "recorded",
+   "quote": "Pierre de Lafourcade, de Blachon",
+   "date": "1671-03-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pb",
+   "predicate": "resides_in",
+   "value": "Séméac (Bearne)",
+   "source": "s7",
+   "page": "según Michel, I, p. 96, n. 1",
+   "modality": "recorded",
+   "quote": "de Catherine de Marlet, mariés, Capots du présent lieu de Seméac",
+   "date": "1671-03-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cm",
+   "predicate": "resides_in",
+   "value": "Séméac (Bearne)",
+   "source": "s7",
+   "page": "según Michel, I, p. 96, n. 1",
+   "modality": "recorded",
+   "quote": "de Catherine de Marlet, mariés, Capots du présent lieu de Seméac",
+   "date": "1671-03-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lf",
+   "predicate": "resides_in",
+   "value": "Séméac (Bearne)",
+   "source": "s6",
+   "page": "según Michel, I, p. 96, n. 1",
+   "modality": "recorded",
+   "quote": "parrains Pierre de Lafourcade et ... Darricau, sa femme, tous de Seméac",
+   "date": "1669-03-13",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ar",
+   "predicate": "resides_in",
+   "value": "Séméac (Bearne)",
+   "source": "s6",
+   "page": "según Michel, I, p. 96, n. 1",
+   "modality": "recorded",
+   "quote": "parrains Pierre de Lafourcade et ... Darricau, sa femme, tous de Seméac",
+   "date": "1669-03-13",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pt",
+   "predicate": "baptism",
+   "place": "Caubios (Bearne)",
+   "source": "c1",
+   "page": "según Michel, I, p. 98, n. 1",
+   "quote": "un garçon né de Jean Testarrouge et de Marie du Chrestia",
+   "modality": "recorded",
+   "date": "1692-10-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jt",
+   "predicate": "father_of",
+   "object": "pt",
+   "source": "c1",
+   "page": "según Michel, I, p. 98, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "un garçon né de Jean Testarrouge et de Marie du Chrestia",
+   "tie_kind": "birth",
+   "date": "1692-10-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mc",
+   "predicate": "mother_of",
+   "object": "pt",
+   "source": "c1",
+   "page": "según Michel, I, p. 98, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "un garçon né de Jean Testarrouge et de Marie du Chrestia",
+   "tie_kind": "birth",
+   "date": "1692-10-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pp",
+   "predicate": "godparent_of",
+   "object": "pt",
+   "source": "c1",
+   "page": "según Michel, I, p. 98, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Parrain a été Pascal de Testarrouge, et la marraine Suzanne de Testarrouge",
+   "date": "1692-10-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "su",
+   "predicate": "godparent_of",
+   "object": "pt",
+   "source": "c1",
+   "page": "según Michel, I, p. 98, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Parrain a été Pascal de Testarrouge, et la marraine Suzanne de Testarrouge",
+   "date": "1692-10-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jt",
+   "predicate": "spouse_of",
+   "object": "mc",
+   "source": "c1",
+   "page": "según Michel, I, p. 98, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Jean Testarrouge et de Marie du Chrestia, de Doua[...], sa femme",
+   "date": "1692-10-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "su",
+   "predicate": "resides_in",
+   "value": "Bournos (Bearne)",
+   "source": "c1",
+   "page": "según Michel, I, p. 98, n. 1",
+   "modality": "recorded",
+   "quote": "Suzanne de Testarrouge, habitante à Bournos",
+   "date": "1692-10-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ic",
+   "predicate": "baptism",
+   "place": "Andoins (Bearne)",
+   "source": "a1",
+   "page": "según Michel, I, p. 101, n. 1",
+   "quote": "filhe de Pierre de Segau et de Marie de Costet, sa femme",
+   "modality": "recorded",
+   "date": "1659-03-25",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ps",
+   "predicate": "father_of",
+   "object": "ic",
+   "source": "a1",
+   "page": "según Michel, I, p. 101, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "filhe de Pierre de Segau et de Marie de Costet, sa femme",
+   "tie_kind": "birth",
+   "date": "1659-03-25",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mo",
+   "predicate": "mother_of",
+   "object": "ic",
+   "source": "a1",
+   "page": "según Michel, I, p. 101, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "filhe de Pierre de Segau et de Marie de Costet, sa femme",
+   "tie_kind": "birth",
+   "date": "1659-03-25",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "sx",
+   "predicate": "godparent_of",
+   "object": "ic",
+   "source": "a1",
+   "page": "según Michel, I, p. 101, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrain ... de Segau, et marraine Isabeau sa femme",
+   "date": "1659-03-25",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "iw",
+   "predicate": "godparent_of",
+   "object": "ic",
+   "source": "a1",
+   "page": "según Michel, I, p. 101, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrain ... de Segau, et marraine Isabeau sa femme",
+   "date": "1659-03-25",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ps",
+   "predicate": "spouse_of",
+   "object": "mo",
+   "source": "a1",
+   "page": "según Michel, I, p. 101, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "filhe de Pierre de Segau et de Marie de Costet, sa femme",
+   "date": "1659-03-25",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "sx",
+   "predicate": "spouse_of",
+   "object": "iw",
+   "source": "a1",
+   "page": "según Michel, I, p. 101, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrain ... de Segau, et marraine Isabeau sa femme",
+   "date": "1659-03-25",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ic",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a1",
+   "page": "según Michel, I, p. 101, n. 1",
+   "modality": "recorded",
+   "quote": "Isabeau de Costet, Capot, d'Andoins",
+   "stance": "affirms",
+   "date": "1659-03-25",
+   "term": "Capot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "sk",
+   "predicate": "baptism",
+   "place": "Andoins (Bearne)",
+   "source": "a2",
+   "page": "según Michel, I, p. 101, n. 1",
+   "quote": "fils légitime de Jean du Sarthou et de Marguoy de Rabbas, sa femme",
+   "modality": "recorded",
+   "date": "1659-08",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "js",
+   "predicate": "father_of",
+   "object": "sk",
+   "source": "a2",
+   "page": "según Michel, I, p. 101, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fils légitime de Jean du Sarthou et de Marguoy de Rabbas, sa femme",
+   "tie_kind": "birth",
+   "date": "1659-08",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mr",
+   "predicate": "mother_of",
+   "object": "sk",
+   "source": "a2",
+   "page": "según Michel, I, p. 101, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fils légitime de Jean du Sarthou et de Marguoy de Rabbas, sa femme",
+   "tie_kind": "birth",
+   "date": "1659-08",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gs",
+   "predicate": "godparent_of",
+   "object": "sk",
+   "source": "a2",
+   "page": "según Michel, I, p. 101, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrain Gassiot ... du lieu de Sedzère, et marraine sa femme, Capots",
+   "date": "1659-08",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gw",
+   "predicate": "godparent_of",
+   "object": "sk",
+   "source": "a2",
+   "page": "según Michel, I, p. 101, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrain Gassiot ... du lieu de Sedzère, et marraine sa femme, Capots",
+   "date": "1659-08",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "js",
+   "predicate": "spouse_of",
+   "object": "mr",
+   "source": "a2",
+   "page": "según Michel, I, p. 101, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fils légitime de Jean du Sarthou et de Marguoy de Rabbas, sa femme",
+   "date": "1659-08",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gs",
+   "predicate": "spouse_of",
+   "object": "gw",
+   "source": "a2",
+   "page": "según Michel, I, p. 101, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrain Gassiot ... du lieu de Sedzère, et marraine sa femme, Capots",
+   "date": "1659-08",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gs",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a2",
+   "page": "según Michel, I, p. 101, n. 1",
+   "modality": "recorded",
+   "quote": "parrain Gassiot ... du lieu de Sedzère, et marraine sa femme, Capots",
+   "stance": "affirms",
+   "date": "1659-08",
+   "term": "Capots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gw",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "a2",
+   "page": "según Michel, I, p. 101, n. 1",
+   "modality": "recorded",
+   "quote": "parrain Gassiot ... du lieu de Sedzère, et marraine sa femme, Capots",
+   "stance": "affirms",
+   "date": "1659-08",
+   "term": "Capots",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gs",
+   "predicate": "resides_in",
+   "value": "Sedzère (Bearne)",
+   "source": "a2",
+   "page": "según Michel, I, p. 101, n. 1",
+   "modality": "recorded",
+   "quote": "parrain Gassiot ... du lieu de Sedzère, et marraine sa femme",
+   "date": "1659-08",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gw",
+   "predicate": "resides_in",
+   "value": "Sedzère (Bearne)",
+   "source": "a2",
+   "page": "según Michel, I, p. 101, n. 1",
+   "modality": "recorded",
+   "quote": "parrain Gassiot ... du lieu de Sedzère, et marraine sa femme",
+   "date": "1659-08",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "sk",
+   "predicate": "native_of",
+   "value": "Ouillon (Bearne)",
+   "source": "a2",
+   "page": "según Michel, I, p. 101, n. 1",
+   "modality": "recorded",
+   "quote": "Pierre de Sarthou, d'Oilhon",
+   "date": "1659-08",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gl",
+   "predicate": "death",
+   "date": "1657-04-26",
+   "place": "Sévignacq (Bearne)",
+   "source": "v1",
+   "page": "según Michel, I, p. 110, n. 1",
+   "quote": "Guirautine de Luzo, Cagote, de Loubée, mourut le 26 avril 1657",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gl",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "v1",
+   "page": "según Michel, I, p. 110, n. 1",
+   "modality": "recorded",
+   "quote": "Guirautine de Luzo, Cagote",
+   "stance": "affirms",
+   "date": "1657-04-26",
+   "term": "Cagote",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dl",
+   "predicate": "death",
+   "date": "1661-09",
+   "place": "Sévignacq (Bearne)",
+   "source": "v2",
+   "page": "según Michel, I, p. 110, n. 1",
+   "quote": "Daniel de Lanabère, Cagot, de Loubée, mourut le [...] septembre 1661",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dl",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "v2",
+   "page": "según Michel, I, p. 110, n. 1",
+   "modality": "recorded",
+   "quote": "Daniel de Lanabère, Cagot",
+   "stance": "affirms",
+   "date": "1661-09",
+   "term": "Cagot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gj",
+   "predicate": "death",
+   "date": "1665-09-25",
+   "place": "Sévignacq (Bearne)",
+   "source": "v3",
+   "page": "según Michel, I, p. 110, n. 1",
+   "quote": "Guilhem de Joangros, Cagot, mourut muny des sacrements, le 25 septembre 1665",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gj",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "v3",
+   "page": "según Michel, I, p. 110, n. 1",
+   "modality": "recorded",
+   "quote": "Guilhem de Joangros, Cagot",
+   "stance": "affirms",
+   "date": "1665-09-25",
+   "term": "Cagot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jj",
+   "predicate": "death",
+   "date": "1669-02-15",
+   "place": "Sévignacq (Bearne)",
+   "source": "v4",
+   "page": "según Michel, I, p. 110, n. 1",
+   "quote": "Jean de Joangros, Capot, mourut le 15e février 1669",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jj",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "v4",
+   "page": "según Michel, I, p. 110, n. 1",
+   "modality": "recorded",
+   "quote": "Jean de Joangros, Capot",
+   "stance": "affirms",
+   "date": "1669-02-15",
+   "term": "Capot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mj",
+   "predicate": "death",
+   "date": "1672-04-16",
+   "place": "Sévignacq (Bearne)",
+   "source": "v5",
+   "page": "según Michel, I, p. 110, n. 1",
+   "quote": "Mathieu de Joangros, Capot, mourut le 16e avril 1672",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mj",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "v5",
+   "page": "según Michel, I, p. 110, n. 1",
+   "modality": "recorded",
+   "quote": "Mathieu de Joangros, Capot",
+   "stance": "affirms",
+   "date": "1672-04-16",
+   "term": "Capot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pl",
+   "predicate": "death",
+   "date": "1672-04-25",
+   "place": "Sévignacq (Bearne)",
+   "source": "v6",
+   "page": "según Michel, I, p. 110, n. 1",
+   "quote": "Pierre de Lanabère, Capot, de Loubée, aagé d'environ 8 ans, mourut et fut ensevely le 25 avril 1672",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pl",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "v6",
+   "page": "según Michel, I, p. 110, n. 1",
+   "modality": "recorded",
+   "quote": "Pierre de Lanabère, Capot",
+   "stance": "affirms",
+   "date": "1672-04-25",
+   "term": "Capot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "oj",
+   "predicate": "death",
+   "date": "1674-01-07",
+   "place": "Sévignacq (Bearne)",
+   "source": "v7",
+   "page": "según Michel, I, p. 110, n. 1",
+   "quote": "Joanette de Joangros, Capote, mourut le 7 janvier 1674",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "oj",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "v7",
+   "page": "según Michel, I, p. 110, n. 1",
+   "modality": "recorded",
+   "quote": "Joanette de Joangros, Capote",
+   "stance": "affirms",
+   "date": "1674-01-07",
+   "term": "Capote",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "la",
+   "predicate": "death",
+   "date": "1680-07-13",
+   "place": "Sévignacq (Bearne)",
+   "source": "v8",
+   "page": "según Michel, I, p. 110, n. 1",
+   "quote": "Jean de Lalassère, antignior, mourut le 13e juillet 1680",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ph",
+   "predicate": "baptism",
+   "place": "Le Vignau (Landas)",
+   "source": "g1",
+   "page": "según Michel, I, pp. 140-141, n. 3",
+   "quote": "fils légitime de Jean Hustaillon et de Catherine Hustaillon, mariés",
+   "modality": "recorded",
+   "date": "1679-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jh",
+   "predicate": "father_of",
+   "object": "ph",
+   "source": "g1",
+   "page": "según Michel, I, pp. 140-141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fils légitime de Jean Hustaillon et de Catherine Hustaillon, mariés",
+   "tie_kind": "birth",
+   "date": "1679-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ch",
+   "predicate": "mother_of",
+   "object": "ph",
+   "source": "g1",
+   "page": "según Michel, I, pp. 140-141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fils légitime de Jean Hustaillon et de Catherine Hustaillon, mariés",
+   "tie_kind": "birth",
+   "date": "1679-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "p2",
+   "predicate": "godparent_of",
+   "object": "ph",
+   "source": "g1",
+   "page": "según Michel, I, pp. 140-141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrain a esté Pierre de Hustaillon, et marrine Françoise de Labarrere",
+   "date": "1679-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "fl",
+   "predicate": "godparent_of",
+   "object": "ph",
+   "source": "g1",
+   "page": "según Michel, I, pp. 140-141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrain a esté Pierre de Hustaillon, et marrine Françoise de Labarrere",
+   "date": "1679-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jh",
+   "predicate": "spouse_of",
+   "object": "ch",
+   "source": "g1",
+   "page": "según Michel, I, pp. 140-141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fils légitime de Jean Hustaillon et de Catherine Hustaillon, mariés",
+   "date": "1679-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "w1",
+   "predicate": "tied_to",
+   "object": "ph",
+   "source": "g1",
+   "page": "según Michel, I, pp. 140-141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "présents à ce Jean et autre Jean de Hustaillon",
+   "date": "1679-09",
+   "speaker": "clergy",
+   "value": "testigo de su bautizo"
+  },
+  {
+   "subject": "w2",
+   "predicate": "tied_to",
+   "object": "ph",
+   "source": "g1",
+   "page": "según Michel, I, pp. 140-141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "présents à ce Jean et autre Jean de Hustaillon",
+   "date": "1679-09",
+   "speaker": "clergy",
+   "value": "testigo de su bautizo"
+  },
+  {
+   "subject": "js2",
+   "predicate": "burial",
+   "date": "1685-05-23",
+   "place": "Le Vignau (Landas)",
+   "source": "g2",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "et décéda la nuit précédente Jeanne de Salies",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pc",
+   "predicate": "tied_to",
+   "object": "js2",
+   "source": "g2",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "présents à ce Pierre et Jean Hustaillon, charpentiers, habitants aussi dudit Vignau",
+   "date": "1685-05-23",
+   "speaker": "clergy",
+   "value": "testigo de su entierro"
+  },
+  {
+   "subject": "pc",
+   "predicate": "occupation",
+   "value": "carpintero",
+   "source": "g2",
+   "page": "según Michel, I, p. 141, n. 3",
+   "modality": "recorded",
+   "quote": "présents à ce Pierre et Jean Hustaillon, charpentiers, habitants aussi dudit Vignau",
+   "date": "1685-05-23",
+   "speaker": "clergy",
+   "term": "charpentiers"
+  },
+  {
+   "subject": "jc",
+   "predicate": "tied_to",
+   "object": "js2",
+   "source": "g2",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "présents à ce Pierre et Jean Hustaillon, charpentiers, habitants aussi dudit Vignau",
+   "date": "1685-05-23",
+   "speaker": "clergy",
+   "value": "testigo de su entierro"
+  },
+  {
+   "subject": "jc",
+   "predicate": "occupation",
+   "value": "carpintero",
+   "source": "g2",
+   "page": "según Michel, I, p. 141, n. 3",
+   "modality": "recorded",
+   "quote": "présents à ce Pierre et Jean Hustaillon, charpentiers, habitants aussi dudit Vignau",
+   "date": "1685-05-23",
+   "speaker": "clergy",
+   "term": "charpentiers"
+  },
+  {
+   "subject": "jo2",
+   "predicate": "spouse_of",
+   "object": "c3",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "ont consenti mariage Joseph Hustaillon, charpentier, capot, âgé de 30 ans ou environ, avec Catherine Hustaillon, capote, fille de labeur",
+   "date": "1685-11-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jo2",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "modality": "recorded",
+   "quote": "ont consenti mariage Joseph Hustaillon, charpentier, capot, âgé de 30 ans ou environ, avec Catherine Hustaillon, capote, fille de labeur",
+   "stance": "affirms",
+   "date": "1685-11-27",
+   "term": "capot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "c3",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "modality": "recorded",
+   "quote": "ont consenti mariage Joseph Hustaillon, charpentier, capot, âgé de 30 ans ou environ, avec Catherine Hustaillon, capote, fille de labeur",
+   "stance": "affirms",
+   "date": "1685-11-27",
+   "term": "capot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jo2",
+   "predicate": "occupation",
+   "value": "carpintero",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "modality": "recorded",
+   "quote": "ont consenti mariage Joseph Hustaillon, charpentier, capot, âgé de 30 ans ou environ, avec Catherine Hustaillon, capote, fille de labeur",
+   "date": "1685-11-27",
+   "speaker": "clergy",
+   "term": "charpentier"
+  },
+  {
+   "subject": "jo2",
+   "predicate": "marriage",
+   "date": "1685-11-27",
+   "place": "Le Vignau (Landas)",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "ont consenti mariage Joseph Hustaillon, charpentier, capot, âgé de 30 ans ou environ, avec Catherine Hustaillon, capote, fille de labeur",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "c3",
+   "predicate": "marriage",
+   "date": "1685-11-27",
+   "place": "Le Vignau (Landas)",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "ont consenti mariage Joseph Hustaillon, charpentier, capot, âgé de 30 ans ou environ, avec Catherine Hustaillon, capote, fille de labeur",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cl",
+   "predicate": "relative_of",
+   "object": "jo2",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "ledit Hustaillon assisté de Jean Claverie et de Catherine Hustaillon, ses cousins",
+   "date": "1685-11-27",
+   "speaker": "clergy",
+   "value": "primo"
+  },
+  {
+   "subject": "cx",
+   "predicate": "relative_of",
+   "object": "jo2",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "ledit Hustaillon assisté de Jean Claverie et de Catherine Hustaillon, ses cousins",
+   "date": "1685-11-27",
+   "speaker": "clergy",
+   "value": "prima"
+  },
+  {
+   "subject": "p3",
+   "predicate": "father_of",
+   "object": "c3",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "ladite Hustaillon assistée aussi de Pierre Hustaillon et de Françoise Labarrere, ses père et mère",
+   "tie_kind": "birth",
+   "date": "1685-11-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "f3",
+   "predicate": "mother_of",
+   "object": "c3",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "ladite Hustaillon assistée aussi de Pierre Hustaillon et de Françoise Labarrere, ses père et mère",
+   "tie_kind": "birth",
+   "date": "1685-11-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "p3",
+   "predicate": "partner_of",
+   "object": "f3",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "ladite Hustaillon assistée aussi de Pierre Hustaillon et de Françoise Labarrere, ses père et mère",
+   "date": "1685-11-27",
+   "speaker": "clergy",
+   "note": "La partida los llama padre y madre de la novia. No dice que estuvieran casados."
+  },
+  {
+   "subject": "j9",
+   "predicate": "death",
+   "date": "1695-01-31",
+   "place": "Le Vignau (Landas)",
+   "source": "g4",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "Le dernier janvier 1695, décéda Jean Hustaillon, capot",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "j9",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "g4",
+   "page": "según Michel, I, p. 141, n. 3",
+   "modality": "recorded",
+   "quote": "décéda Jean Hustaillon, capot",
+   "stance": "affirms",
+   "date": "1695-01-31",
+   "term": "capot",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "p9",
+   "predicate": "tied_to",
+   "object": "j9",
+   "source": "g4",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "présents Pierre et Jean Hustaillon du présent lieu",
+   "date": "1695-01-31",
+   "speaker": "clergy",
+   "value": "testigo de su entierro"
+  },
+  {
+   "subject": "jx",
+   "predicate": "tied_to",
+   "object": "j9",
+   "source": "g4",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "présents Pierre et Jean Hustaillon du présent lieu",
+   "date": "1695-01-31",
+   "speaker": "clergy",
+   "value": "testigo de su entierro"
+  },
+  {
+   "subject": "jz",
+   "predicate": "birth",
+   "place": "Le Vignau (Landas)",
+   "source": "g5",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "naquit Joseph Hustaillon, fils légitime à Pierre Nanux et à Jeanne Hustaillon, mariés",
+   "modality": "recorded",
+   "date": "1728-07-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "na",
+   "predicate": "father_of",
+   "object": "jz",
+   "source": "g5",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "naquit Joseph Hustaillon, fils légitime à Pierre Nanux et à Jeanne Hustaillon, mariés",
+   "tie_kind": "birth",
+   "date": "1728-07-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jn",
+   "predicate": "mother_of",
+   "object": "jz",
+   "source": "g5",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "naquit Joseph Hustaillon, fils légitime à Pierre Nanux et à Jeanne Hustaillon, mariés",
+   "tie_kind": "birth",
+   "date": "1728-07-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gj2",
+   "predicate": "godparent_of",
+   "object": "jz",
+   "source": "g5",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrain et marrine, Jean et Jeanne Hustaillon",
+   "date": "1728-07-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gn",
+   "predicate": "godparent_of",
+   "object": "jz",
+   "source": "g5",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "parrain et marrine, Jean et Jeanne Hustaillon",
+   "date": "1728-07-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "na",
+   "predicate": "spouse_of",
+   "object": "jn",
+   "source": "g5",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "naquit Joseph Hustaillon, fils légitime à Pierre Nanux et à Jeanne Hustaillon, mariés",
+   "date": "1728-07-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jv",
+   "predicate": "death",
+   "date": "1738-04-04",
+   "place": "Le Vignau (Landas)",
+   "source": "g6",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "Aux Capots, le 4e jour du mois d'avril 1738, est décédée Jeanne Claverie",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jp",
+   "predicate": "tied_to",
+   "object": "jv",
+   "source": "g6",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "en présence de Jean Pierre Hustaillon et de Bertrand Claverie",
+   "date": "1738-04-04",
+   "speaker": "clergy",
+   "value": "testigo de su entierro"
+  },
+  {
+   "subject": "bc",
+   "predicate": "tied_to",
+   "object": "jv",
+   "source": "g6",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "en présence de Jean Pierre Hustaillon et de Bertrand Claverie",
+   "date": "1738-04-04",
+   "speaker": "clergy",
+   "value": "testigo de su entierro"
+  },
+  {
+   "subject": "jh",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 140",
+   "modality": "deduced",
+   "quote": "les Cagots du Vignau avaient tout cela; et pendant leur vie, comme après leur mort, ils figuraient sur les registres de l'état civil avec la désignation de Capots",
+   "stance": "affirms",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "ch",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 140",
+   "modality": "deduced",
+   "quote": "les Cagots du Vignau avaient tout cela; et pendant leur vie, comme après leur mort, ils figuraient sur les registres de l'état civil avec la désignation de Capots",
+   "stance": "affirms",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "ph",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 140",
+   "modality": "deduced",
+   "quote": "les Cagots du Vignau avaient tout cela; et pendant leur vie, comme après leur mort, ils figuraient sur les registres de l'état civil avec la désignation de Capots",
+   "stance": "affirms",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "p2",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 140",
+   "modality": "deduced",
+   "quote": "les Cagots du Vignau avaient tout cela; et pendant leur vie, comme après leur mort, ils figuraient sur les registres de l'état civil avec la désignation de Capots",
+   "stance": "affirms",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "fl",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 140",
+   "modality": "deduced",
+   "quote": "les Cagots du Vignau avaient tout cela; et pendant leur vie, comme après leur mort, ils figuraient sur les registres de l'état civil avec la désignation de Capots",
+   "stance": "affirms",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "w1",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 140",
+   "modality": "deduced",
+   "quote": "les Cagots du Vignau avaient tout cela; et pendant leur vie, comme après leur mort, ils figuraient sur les registres de l'état civil avec la désignation de Capots",
+   "stance": "affirms",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "w2",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 140",
+   "modality": "deduced",
+   "quote": "les Cagots du Vignau avaient tout cela; et pendant leur vie, comme après leur mort, ils figuraient sur les registres de l'état civil avec la désignation de Capots",
+   "stance": "affirms",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "pc",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 140",
+   "modality": "deduced",
+   "quote": "les Cagots du Vignau avaient tout cela; et pendant leur vie, comme après leur mort, ils figuraient sur les registres de l'état civil avec la désignation de Capots",
+   "stance": "affirms",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "jc",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 140",
+   "modality": "deduced",
+   "quote": "les Cagots du Vignau avaient tout cela; et pendant leur vie, comme après leur mort, ils figuraient sur les registres de l'état civil avec la désignation de Capots",
+   "stance": "affirms",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "p3",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 140",
+   "modality": "deduced",
+   "quote": "les Cagots du Vignau avaient tout cela; et pendant leur vie, comme après leur mort, ils figuraient sur les registres de l'état civil avec la désignation de Capots",
+   "stance": "affirms",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "f3",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 140",
+   "modality": "deduced",
+   "quote": "les Cagots du Vignau avaient tout cela; et pendant leur vie, comme après leur mort, ils figuraient sur les registres de l'état civil avec la désignation de Capots",
+   "stance": "affirms",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "p9",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 140",
+   "modality": "deduced",
+   "quote": "les Cagots du Vignau avaient tout cela; et pendant leur vie, comme après leur mort, ils figuraient sur les registres de l'état civil avec la désignation de Capots",
+   "stance": "affirms",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "jx",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 140",
+   "modality": "deduced",
+   "quote": "les Cagots du Vignau avaient tout cela; et pendant leur vie, comme après leur mort, ils figuraient sur les registres de l'état civil avec la désignation de Capots",
+   "stance": "affirms",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "jn",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 140",
+   "modality": "deduced",
+   "quote": "les Cagots du Vignau avaient tout cela; et pendant leur vie, comme après leur mort, ils figuraient sur les registres de l'état civil avec la désignation de Capots",
+   "stance": "affirms",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "jz",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "mich",
+   "page": "I, p. 140",
+   "modality": "deduced",
+   "quote": "les Cagots du Vignau avaient tout cela; et pendant leur vie, comme après leur mort, ils figuraient sur les registres de l'état civil avec la désignation de Capots",
+   "stance": "affirms",
+   "term": "Cagots",
+   "speaker": "scholar",
+   "speaker_id": "Francisque Michel",
+   "note": "La partida no pone la palabra a esta persona. Michel lo dice de toda la familia."
+  },
+  {
+   "subject": "jo",
+   "predicate": "relative_of",
+   "object": "jl",
+   "source": "s6",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 55,
+   "arguments": [
+    "+ Mismo apellido en el mismo pueblo, y a los dos los llaman Capot. Michel dice que en Séméac solo la familia Labarrère era antigua en el lugar.",
+    "- La partida no dice qué eran.",
+    "- Jouandoudet es una forma de Jean, y podía ser él mismo, casado otra vez."
+   ],
+   "quote": "Jouandoudet de Labarrère, Capot, et Marie Deubayle, sa femme",
+   "value": "quizás hijo o hermano"
+  },
+  {
+   "subject": "jo",
+   "predicate": "possibly_same",
+   "object": "jl",
+   "source": "s6",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 15,
+   "arguments": [
+    "+ Jouandoudet es una forma de Jean.",
+    "- En noviembre de 1666 Jean estaba casado con otra mujer. Tendría que haber enviudado y vuelto a casarse en poco más de dos años.",
+    "- El diminutivo sirve para distinguir a uno más joven."
+   ],
+   "quote": "Jouandoudet de Labarrère, Capot, et Marie Deubayle, sa femme"
+  },
+  {
+   "subject": "ca",
+   "predicate": "relative_of",
+   "object": "gm",
+   "source": "s2",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Es hermana de Bernard, hijo de Gailhardine, y tenía edad de sostenerlo en la pila.",
+    "- Podía ser solo hermana de padre."
+   ],
+   "quote": "Catherine de Labarrère, sœur de l'enfant baptisé",
+   "value": "quizás hija"
+  },
+  {
+   "subject": "jl",
+   "predicate": "father_of",
+   "object": "ca",
+   "source": "s2",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ Es hermana de Bernard y lleva el apellido de Jean, su padre.",
+    "- La partida no nombra a los padres de ella."
+   ],
+   "quote": "Catherine de Labarrère, sœur de l'enfant baptisé",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "bm",
+   "predicate": "relative_of",
+   "object": "gm",
+   "source": "s2",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 65,
+   "arguments": [
+    "+ Mismo apellido, poco común, y es padrino de su hijo.",
+    "- La partida no dice que fueran parientes."
+   ],
+   "quote": "parrains Bernard et Pierre de Mocau, frères, du lieu de Lalongue",
+   "value": "quizás hermano"
+  },
+  {
+   "subject": "gg",
+   "predicate": "relative_of",
+   "object": "jl",
+   "source": "s1",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 65,
+   "arguments": [
+    "+ Mismo apellido, y el niño lleva su nombre.",
+    "- La partida no dice que fueran parientes."
+   ],
+   "quote": "parrain Guilhaume et Anne de Labarrère",
+   "value": "quizás padre o hermano"
+  },
+  {
+   "subject": "an",
+   "predicate": "relative_of",
+   "object": "jl",
+   "source": "s1",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Mismo apellido, y es madrina de su hijo.",
+    "- Podía ser la mujer del padrino y no llevar ese apellido."
+   ],
+   "quote": "parrain Guilhaume et Anne de Labarrère",
+   "value": "quizás hermana"
+  },
+  {
+   "subject": "pa",
+   "predicate": "relative_of",
+   "object": "ml",
+   "source": "s3",
+   "page": "según Michel, I, p. 95, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 65,
+   "arguments": [
+    "+ Mismo apellido y mismo pueblo, Bentayou, y es padrino de su hijo.",
+    "- La partida no dice que fueran parientes."
+   ],
+   "quote": "parrains Pierre de Labarthe, de Bentayou, et Catherine Duplaa, mariés",
+   "value": "quizás padre o hermano"
+  },
+  {
+   "subject": "md",
+   "predicate": "relative_of",
+   "object": "cd",
+   "source": "s5",
+   "page": "según Michel, I, p. 96, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 35,
+   "arguments": [
+    "+ Mismo apellido, y los dos apadrinan a hijos de la misma pareja.",
+    "- Viven en pueblos distintos."
+   ],
+   "quote": "Mathieu Duplaa, de la paroisse de Sansons",
+   "value": "quizás hermano"
+  },
+  {
+   "subject": "pp",
+   "predicate": "relative_of",
+   "object": "jt",
+   "source": "c1",
+   "page": "según Michel, I, p. 98, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 60,
+   "arguments": [
+    "+ Mismo apellido, y es padrino de su hijo.",
+    "- La partida no dice que fueran parientes."
+   ],
+   "quote": "Parrain a été Pascal de Testarrouge",
+   "value": "quizás hermano o padre"
+  },
+  {
+   "subject": "su",
+   "predicate": "relative_of",
+   "object": "jt",
+   "source": "c1",
+   "page": "según Michel, I, p. 98, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 55,
+   "arguments": [
+    "+ Mismo apellido, y es madrina de su hijo.",
+    "- La partida no dice que fueran parientes."
+   ],
+   "quote": "la marraine Suzanne de Testarrouge",
+   "value": "quizás hermana"
+  },
+  {
+   "subject": "sx",
+   "predicate": "relative_of",
+   "object": "ps",
+   "source": "a1",
+   "page": "según Michel, I, p. 101, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 65,
+   "arguments": [
+    "+ Mismo apellido, y es padrino de su hija. La niña lleva el nombre de su mujer.",
+    "- La partida no dice que fueran parientes."
+   ],
+   "quote": "parrain ... de Segau, et marraine Isabeau sa femme",
+   "value": "quizás padre o hermano"
+  },
+  {
+   "subject": "jj",
+   "predicate": "relative_of",
+   "object": "gj",
+   "source": "v4",
+   "page": "según Michel, I, p. 110, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 55,
+   "arguments": [
+    "+ Mismo apellido y mismo pueblo, y a los dos los llaman cagotes.",
+    "- Las partidas no dicen que fueran parientes."
+   ],
+   "quote": "Jean de Joangros, Capot, mourut le 15e février 1669",
+   "value": "quizás hermano o hijo"
+  },
+  {
+   "subject": "mj",
+   "predicate": "relative_of",
+   "object": "jj",
+   "source": "v5",
+   "page": "según Michel, I, p. 110, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 55,
+   "arguments": [
+    "+ Mismo apellido y mismo pueblo, y a los dos los llaman Capot.",
+    "- Las partidas no dicen que fueran parientes."
+   ],
+   "quote": "Mathieu de Joangros, Capot, mourut le 16e avril 1672",
+   "value": "quizás hermano o hijo"
+  },
+  {
+   "subject": "oj",
+   "predicate": "relative_of",
+   "object": "mj",
+   "source": "v7",
+   "page": "según Michel, I, p. 110, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 55,
+   "arguments": [
+    "+ Mismo apellido y mismo pueblo, y a los dos los llaman cagotes.",
+    "- Las partidas no dicen que fueran parientes."
+   ],
+   "quote": "Joanette de Joangros, Capote, mourut le 7 janvier 1674",
+   "value": "quizás hija o hermana"
+  },
+  {
+   "subject": "pl",
+   "predicate": "relative_of",
+   "object": "dl",
+   "source": "v6",
+   "page": "según Michel, I, p. 110, n. 1",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 55,
+   "arguments": [
+    "+ Mismo apellido y el mismo barrio, Loubée, y a los dos los llaman cagotes.",
+    "- El niño nació unos tres años después de morir Daniel, así que no era su hijo."
+   ],
+   "quote": "Pierre de Lanabère, Capot, de Loubée, aagé d'environ 8 ans",
+   "value": "quizás nieto o sobrino"
+  },
+  {
+   "subject": "p3",
+   "predicate": "possibly_same",
+   "object": "p2",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ En 1679 Pierre de Hustaillon y Françoise de Labarrere son padrinos juntos. En 1685 Pierre Hustaillon y Françoise Labarrere son los padres de la novia.",
+    "- Había varios Pierre Hustaillon."
+   ],
+   "quote": "ladite Hustaillon assistée aussi de Pierre Hustaillon et de Françoise Labarrere, ses père et mère"
+  },
+  {
+   "subject": "f3",
+   "predicate": "possibly_same",
+   "object": "fl",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 85,
+   "arguments": [
+    "+ El mismo nombre junto al mismo hombre en 1679 y 1685. Es la única Labarrere de la parroquia en estas partidas.",
+    "- Podía haber otra del mismo nombre."
+   ],
+   "quote": "ladite Hustaillon assistée aussi de Pierre Hustaillon et de Françoise Labarrere, ses père et mère"
+  },
+  {
+   "subject": "p2",
+   "predicate": "relative_of",
+   "object": "ch",
+   "source": "g1",
+   "page": "según Michel, I, pp. 140-141, n. 3",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 50,
+   "arguments": [
+    "+ Es padrino del hijo de Catherine, y los dos se llaman Hustaillon.",
+    "- El marido también se llama Hustaillon, y el parentesco puede ser por él."
+   ],
+   "quote": "parrain a esté Pierre de Hustaillon, et marrine Françoise de Labarrere",
+   "value": "quizás padre o hermano"
+  },
+  {
+   "subject": "cx",
+   "predicate": "possibly_same",
+   "object": "ch",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 35,
+   "arguments": [
+    "+ Mismo nombre y misma parroquia, con seis años entre las partidas.",
+    "- En 1685 hay dos Catherine Hustaillon en la misma boda, así que el nombre se repetía."
+   ],
+   "quote": "ledit Hustaillon assisté de Jean Claverie et de Catherine Hustaillon, ses cousins"
+  },
+  {
+   "subject": "pc",
+   "predicate": "possibly_same",
+   "object": "p3",
+   "source": "g2",
+   "page": "según Michel, I, p. 141, n. 3",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 40,
+   "arguments": [
+    "+ Mismo nombre y misma parroquia, con seis meses entre las partidas.",
+    "- A uno lo llaman carpintero, y a los de 1679, labradores."
+   ],
+   "quote": "présents à ce Pierre et Jean Hustaillon, charpentiers, habitants aussi dudit Vignau"
+  },
+  {
+   "subject": "fl",
+   "predicate": "relative_of",
+   "object": "jl",
+   "source": "g1",
+   "page": "según Michel, I, pp. 140-141, n. 3",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 10,
+   "arguments": [
+    "+ Mismo apellido, y las dos familias eran cagotes.",
+    "- Hay muchos kilómetros entre Séméac y Le Vignau.",
+    "- Labarrère es un apellido común en esa tierra."
+   ],
+   "quote": "marrine Françoise de Labarrere",
+   "value": "quizás de la misma familia"
+  },
+  {
+   "subject": "jl",
+   "predicate": "was_in",
+   "value": "Séméac (Bearne)",
+   "presence": "present",
+   "source": "s1",
+   "page": "según Michel, I, p. 95, n. 1",
+   "quote": "fils à Jean de Labarrère et à Gailhardine de Mocau, mariés",
+   "date": "1649-06-12",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gm",
+   "predicate": "was_in",
+   "value": "Séméac (Bearne)",
+   "presence": "present",
+   "source": "s1",
+   "page": "según Michel, I, p. 95, n. 1",
+   "quote": "fils à Jean de Labarrère et à Gailhardine de Mocau, mariés",
+   "date": "1649-06-12",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gu",
+   "predicate": "was_in",
+   "value": "Séméac (Bearne)",
+   "presence": "present",
+   "source": "s1",
+   "page": "según Michel, I, p. 95, n. 1",
+   "quote": "fils à Jean de Labarrère et à Gailhardine de Mocau, mariés",
+   "date": "1649-06-12",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gg",
+   "predicate": "was_in",
+   "value": "Séméac (Bearne)",
+   "presence": "present",
+   "source": "s1",
+   "page": "según Michel, I, p. 95, n. 1",
+   "quote": "parrain Guilhaume et Anne de Labarrère",
+   "date": "1649-06-12",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "an",
+   "predicate": "was_in",
+   "value": "Séméac (Bearne)",
+   "presence": "present",
+   "source": "s1",
+   "page": "según Michel, I, p. 95, n. 1",
+   "quote": "parrain Guilhaume et Anne de Labarrère",
+   "date": "1649-06-12",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "be",
+   "predicate": "was_in",
+   "value": "Séméac (Bearne)",
+   "presence": "present",
+   "source": "s2",
+   "page": "según Michel, I, p. 95, n. 1",
+   "quote": "fils à Jean de Labarrère et à Goualhardine de Mocau, mariés",
+   "date": "1653-12-27",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ca",
+   "predicate": "was_in",
+   "value": "Séméac (Bearne)",
+   "presence": "present",
+   "source": "s2",
+   "page": "según Michel, I, p. 95, n. 1",
+   "quote": "Ledit Pierre a fait tenir l'enfant au fond du baptême, et substitué à sa place Catherine de Labarrère, sœur de l'enfant baptisé",
+   "date": "1653-12-27",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pi",
+   "predicate": "was_in",
+   "value": "Séméac (Bearne)",
+   "presence": "present",
+   "source": "s3",
+   "page": "según Michel, I, p. 95, n. 1",
+   "quote": "fils à Jean de Labarrère et Marie de Labarthe, mariés",
+   "date": "1659-05-04",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cd",
+   "predicate": "was_in",
+   "value": "Séméac (Bearne)",
+   "presence": "present",
+   "source": "s3",
+   "page": "según Michel, I, p. 95, n. 1",
+   "quote": "parrains Pierre de Labarthe, de Bentayou, et Catherine Duplaa, mariés",
+   "date": "1659-05-04",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "m1",
+   "predicate": "was_in",
+   "value": "Séméac (Bearne)",
+   "presence": "present",
+   "source": "s4",
+   "page": "según Michel, I, pp. 95-96, n. 1",
+   "quote": "fille à Jean de Labarrère et Marie de Labaille, Capots",
+   "date": "1660-12-28",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jd",
+   "predicate": "was_in",
+   "value": "Séméac (Bearne)",
+   "presence": "present",
+   "source": "s4",
+   "page": "según Michel, I, pp. 95-96, n. 1",
+   "quote": "parrains Jean Duplaa et Marie",
+   "date": "1660-12-28",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "m2",
+   "predicate": "was_in",
+   "value": "Séméac (Bearne)",
+   "presence": "present",
+   "source": "s5",
+   "page": "según Michel, I, p. 96, n. 1",
+   "quote": "une fille née le 30 novembre et de Jean de Labarrère, de Seméac, et de Marie de Labache, de la parroisse de Bentayou, mariés, Capots",
+   "date": "1666-11-30",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jo",
+   "predicate": "was_in",
+   "value": "Séméac (Bearne)",
+   "presence": "present",
+   "source": "s6",
+   "page": "según Michel, I, p. 96, n. 1",
+   "quote": "fille à Jouandoudet de Labarrère, Capot, et Marie Deubayle, sa femme",
+   "date": "1669-03-13",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dy",
+   "predicate": "was_in",
+   "value": "Séméac (Bearne)",
+   "presence": "present",
+   "source": "s6",
+   "page": "según Michel, I, p. 96, n. 1",
+   "quote": "fille à Jouandoudet de Labarrère, Capot, et Marie Deubayle, sa femme",
+   "date": "1669-03-13",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "a6",
+   "predicate": "was_in",
+   "value": "Séméac (Bearne)",
+   "presence": "present",
+   "source": "s6",
+   "page": "según Michel, I, p. 96, n. 1",
+   "quote": "fille à Jouandoudet de Labarrère, Capot, et Marie Deubayle, sa femme",
+   "date": "1669-03-13",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ab",
+   "predicate": "was_in",
+   "value": "Séméac (Bearne)",
+   "presence": "present",
+   "source": "s7",
+   "page": "según Michel, I, p. 96, n. 1",
+   "quote": "une fille née le jour susdit et de Pierre Baradet, de la paroisse de Saint-Jean-Poudge, et de Catherine de Marlet, mariés, Capots",
+   "date": "1671-03-12",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jt",
+   "predicate": "was_in",
+   "value": "Caubios (Bearne)",
+   "presence": "present",
+   "source": "c1",
+   "page": "según Michel, I, p. 98, n. 1",
+   "quote": "un garçon né de Jean Testarrouge et de Marie du Chrestia",
+   "date": "1692-10-12",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mc",
+   "predicate": "was_in",
+   "value": "Caubios (Bearne)",
+   "presence": "present",
+   "source": "c1",
+   "page": "según Michel, I, p. 98, n. 1",
+   "quote": "un garçon né de Jean Testarrouge et de Marie du Chrestia",
+   "date": "1692-10-12",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pt",
+   "predicate": "was_in",
+   "value": "Caubios (Bearne)",
+   "presence": "present",
+   "source": "c1",
+   "page": "según Michel, I, p. 98, n. 1",
+   "quote": "un garçon né de Jean Testarrouge et de Marie du Chrestia",
+   "date": "1692-10-12",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pp",
+   "predicate": "was_in",
+   "value": "Caubios (Bearne)",
+   "presence": "present",
+   "source": "c1",
+   "page": "según Michel, I, p. 98, n. 1",
+   "quote": "Parrain a été Pascal de Testarrouge, et la marraine Suzanne de Testarrouge",
+   "date": "1692-10-12",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ps",
+   "predicate": "was_in",
+   "value": "Andoins (Bearne)",
+   "presence": "present",
+   "source": "a1",
+   "page": "según Michel, I, p. 101, n. 1",
+   "quote": "filhe de Pierre de Segau et de Marie de Costet, sa femme",
+   "date": "1659-03-25",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mo",
+   "predicate": "was_in",
+   "value": "Andoins (Bearne)",
+   "presence": "present",
+   "source": "a1",
+   "page": "según Michel, I, p. 101, n. 1",
+   "quote": "filhe de Pierre de Segau et de Marie de Costet, sa femme",
+   "date": "1659-03-25",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ic",
+   "predicate": "was_in",
+   "value": "Andoins (Bearne)",
+   "presence": "present",
+   "source": "a1",
+   "page": "según Michel, I, p. 101, n. 1",
+   "quote": "filhe de Pierre de Segau et de Marie de Costet, sa femme",
+   "date": "1659-03-25",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "sx",
+   "predicate": "was_in",
+   "value": "Andoins (Bearne)",
+   "presence": "present",
+   "source": "a1",
+   "page": "según Michel, I, p. 101, n. 1",
+   "quote": "parrain ... de Segau, et marraine Isabeau sa femme",
+   "date": "1659-03-25",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "iw",
+   "predicate": "was_in",
+   "value": "Andoins (Bearne)",
+   "presence": "present",
+   "source": "a1",
+   "page": "según Michel, I, p. 101, n. 1",
+   "quote": "parrain ... de Segau, et marraine Isabeau sa femme",
+   "date": "1659-03-25",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "js",
+   "predicate": "was_in",
+   "value": "Andoins (Bearne)",
+   "presence": "present",
+   "source": "a2",
+   "page": "según Michel, I, p. 101, n. 1",
+   "quote": "fils légitime de Jean du Sarthou et de Marguoy de Rabbas, sa femme",
+   "date": "1659-08",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mr",
+   "predicate": "was_in",
+   "value": "Andoins (Bearne)",
+   "presence": "present",
+   "source": "a2",
+   "page": "según Michel, I, p. 101, n. 1",
+   "quote": "fils légitime de Jean du Sarthou et de Marguoy de Rabbas, sa femme",
+   "date": "1659-08",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jh",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g1",
+   "page": "según Michel, I, pp. 140-141, n. 3",
+   "quote": "fils légitime de Jean Hustaillon et de Catherine Hustaillon, mariés",
+   "date": "1679-09",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ch",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g1",
+   "page": "según Michel, I, pp. 140-141, n. 3",
+   "quote": "fils légitime de Jean Hustaillon et de Catherine Hustaillon, mariés",
+   "date": "1679-09",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ph",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g1",
+   "page": "según Michel, I, pp. 140-141, n. 3",
+   "quote": "fils légitime de Jean Hustaillon et de Catherine Hustaillon, mariés",
+   "date": "1679-09",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "p2",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g1",
+   "page": "según Michel, I, pp. 140-141, n. 3",
+   "quote": "parrain a esté Pierre de Hustaillon, et marrine Françoise de Labarrere",
+   "date": "1679-09",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "fl",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g1",
+   "page": "según Michel, I, pp. 140-141, n. 3",
+   "quote": "parrain a esté Pierre de Hustaillon, et marrine Françoise de Labarrere",
+   "date": "1679-09",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "w1",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g1",
+   "page": "según Michel, I, pp. 140-141, n. 3",
+   "quote": "présents à ce Jean et autre Jean de Hustaillon",
+   "date": "1679-09",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "w2",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g1",
+   "page": "según Michel, I, pp. 140-141, n. 3",
+   "quote": "présents à ce Jean et autre Jean de Hustaillon",
+   "date": "1679-09",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pc",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g2",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "présents à ce Pierre et Jean Hustaillon, charpentiers, habitants aussi dudit Vignau",
+   "date": "1685-05-23",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jc",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g2",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "présents à ce Pierre et Jean Hustaillon, charpentiers, habitants aussi dudit Vignau",
+   "date": "1685-05-23",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jo2",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "ont consenti mariage Joseph Hustaillon, charpentier, capot, âgé de 30 ans ou environ, avec Catherine Hustaillon, capote, fille de labeur",
+   "date": "1685-11-27",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "c3",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "ont consenti mariage Joseph Hustaillon, charpentier, capot, âgé de 30 ans ou environ, avec Catherine Hustaillon, capote, fille de labeur",
+   "date": "1685-11-27",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cl",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "ledit Hustaillon assisté de Jean Claverie et de Catherine Hustaillon, ses cousins",
+   "date": "1685-11-27",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cx",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "ledit Hustaillon assisté de Jean Claverie et de Catherine Hustaillon, ses cousins",
+   "date": "1685-11-27",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "p3",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "ladite Hustaillon assistée aussi de Pierre Hustaillon et de Françoise Labarrere, ses père et mère",
+   "date": "1685-11-27",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "f3",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g3",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "ladite Hustaillon assistée aussi de Pierre Hustaillon et de Françoise Labarrere, ses père et mère",
+   "date": "1685-11-27",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "p9",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g4",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "présents Pierre et Jean Hustaillon du présent lieu",
+   "date": "1695-01-31",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jx",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g4",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "présents Pierre et Jean Hustaillon du présent lieu",
+   "date": "1695-01-31",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "na",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g5",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "naquit Joseph Hustaillon, fils légitime à Pierre Nanux et à Jeanne Hustaillon, mariés",
+   "date": "1728-07-26",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jn",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g5",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "naquit Joseph Hustaillon, fils légitime à Pierre Nanux et à Jeanne Hustaillon, mariés",
+   "date": "1728-07-26",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jz",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g5",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "naquit Joseph Hustaillon, fils légitime à Pierre Nanux et à Jeanne Hustaillon, mariés",
+   "date": "1728-07-26",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gj2",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g5",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "parrain et marrine, Jean et Jeanne Hustaillon",
+   "date": "1728-07-26",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gn",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g5",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "parrain et marrine, Jean et Jeanne Hustaillon",
+   "date": "1728-07-26",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jp",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g6",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "en présence de Jean Pierre Hustaillon et de Bertrand Claverie",
+   "date": "1738-04-04",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "bc",
+   "predicate": "was_in",
+   "value": "Le Vignau (Landas)",
+   "presence": "present",
+   "source": "g6",
+   "page": "según Michel, I, p. 141, n. 3",
+   "quote": "en présence de Jean Pierre Hustaillon et de Bertrand Claverie",
+   "date": "1738-04-04",
+   "modality": "recorded",
+   "speaker": "clergy"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Registros parroquiales de Séméac, Caubios, Andoins, Sévignacq y Le Vignau, con más partidas de cagotes que las que copia Michel",
+   "seen_in": "F. Michel, Histoire des races maudites, I, pp. 95-141",
+   "date": "1649..1738",
+   "place": "Séméac (Bearne)",
+   "groups": [
+    "COM.AGOTE"
+   ]
+  }
+ ],
+ "not_same": [
+  {
+   "ids": [
+    "m1",
+    "m2"
+   ],
+   "reason": "Son dos hijas del mismo padre, bautizadas en 1660 y 1666."
+  },
+  {
+   "ids": [
+    "c3",
+    "cx"
+   ],
+   "reason": "La misma partida nombra a la novia y a la prima del novio."
+  },
+  {
+   "ids": [
+    "ch",
+    "c3"
+   ],
+   "reason": "Una estaba casada en 1679, y la otra se casó en 1685 con unos 30 años, llamada hija."
+  },
+  {
+   "ids": [
+    "jo2",
+    "jz"
+   ],
+   "reason": "Uno se casó en 1685, y el otro nació en 1728."
+  },
+  {
+   "ids": [
+    "jn",
+    "gn"
+   ],
+   "reason": "La misma partida nombra a la madre y a la madrina."
+  },
+  {
+   "ids": [
+    "ph",
+    "p2"
+   ],
+   "reason": "La misma partida nombra al niño y al padrino."
+  },
+  {
+   "ids": [
+    "j9",
+    "jx"
+   ],
+   "reason": "La misma partida nombra al muerto y al testigo."
+  },
+  {
+   "ids": [
+    "ph",
+    "p3"
+   ],
+   "reason": "Uno nació en 1679, y el otro era padre de la novia en 1685."
+  },
+  {
+   "ids": [
+    "an",
+    "a6"
+   ],
+   "reason": "Una fue madrina en 1649, y la otra nació en 1669."
+  },
+  {
+   "ids": [
+    "j9",
+    "gj2"
+   ],
+   "reason": "Uno murió en 1695, y el otro fue padrino en 1728."
+  }
+ ]
+}
