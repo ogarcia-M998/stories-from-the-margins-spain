@@ -1,0 +1,3724 @@
+{
+ "schema": 1,
+ "batch": "argumentos-libertad-moriscos-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-26",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "argumentos-libertad-moriscos-01/report.md"
+ ],
+ "notes": "Un solo lector. Las palabras salen de las transcripciones de los dos lotes.",
+ "texts": [
+  {
+   "key": "v_b0",
+   "source": "F-db1ab53f63d7",
+   "images": [
+    2,
+    3
+   ],
+   "speaker": "Juan y Catalina, por su procurador",
+   "speaker_persons": [
+    "P-0be03a06bbba",
+    "P-7efac2b70149"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Juan y Catalina",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "petition",
+   "date": "1558-01-11",
+   "place": "Valladolid",
+   "asks_es": "Que los declaren libres y los dejen ir.",
+   "asks_en": "That they be declared free and let go."
+  },
+  {
+   "key": "v_b1t",
+   "source": "F-db1ab53f63d7",
+   "images": [
+    3
+   ],
+   "speaker": "Simón y Vítores Ruiz, por su procurador",
+   "speaker_persons": [
+    "P-350385255772",
+    "P-9fb7a0fa5ef5"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Simón y Vítores Ruiz",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "answer",
+   "date": "1558-01-28..1558-11-26",
+   "place": "Valladolid",
+   "answers": [
+    "v_b0"
+   ],
+   "asks_es": "Que los den por libres de la demanda.",
+   "asks_en": "That the claim against them be dismissed."
+  },
+  {
+   "key": "v_b2t",
+   "source": "F-db1ab53f63d7",
+   "images": [
+    4
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de vista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1558-11-26",
+   "place": "Valladolid",
+   "answers": [
+    "v_b0",
+    "v_b1t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "v_b3t",
+   "source": "F-db1ab53f63d7",
+   "images": [
+    4
+   ],
+   "speaker": "Simón y Vítores Ruiz, por su procurador",
+   "speaker_persons": [
+    "P-350385255772",
+    "P-9fb7a0fa5ef5"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Simón y Vítores Ruiz",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1558-11-26..1559-01-31",
+   "place": "Valladolid",
+   "answers": [
+    "v_b2t"
+   ],
+   "asks_es": "Que revoquen la sentencia.",
+   "asks_en": "That the ruling be reversed."
+  },
+  {
+   "key": "v_b4t",
+   "source": "F-db1ab53f63d7",
+   "images": [
+    4
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de revista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1559-01-31",
+   "place": "Valladolid",
+   "answers": [
+    "v_b3t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "v_d0",
+   "source": "F-ddeac9c7e1ec",
+   "images": [
+    2,
+    3
+   ],
+   "speaker": "Diego Moreno",
+   "speaker_persons": [
+    "P-fdadd223c2d1"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "Diego Moreno",
+   "to_whom": "el teniente de corregidor de Plasencia",
+   "kind": "petition",
+   "date": "1608-09-23",
+   "place": "Plasencia (Cáceres)",
+   "asks_es": "Que lo declare libre y anule la venta.",
+   "asks_en": "That he be declared free and the sale be void."
+  },
+  {
+   "key": "v_d1t",
+   "source": "F-ddeac9c7e1ec",
+   "images": [
+    3
+   ],
+   "speaker": "El doctor Diego de Frías Carvajal, abogado",
+   "speaker_persons": [
+    "P-0df0efe18573"
+   ],
+   "composed_by": "party",
+   "reaches_us": "retold",
+   "for_whom": "el doctor Frías",
+   "to_whom": "el teniente de corregidor de Plasencia",
+   "kind": "answer",
+   "date": "1608-10-07",
+   "place": "Plasencia (Cáceres)",
+   "answers": [
+    "v_d0"
+   ],
+   "asks_es": "Que lo dé por libre de la demanda.",
+   "asks_en": "That the claim against him be dismissed.",
+   "note_es": "Era abogado y no se nombra otro letrado; que lo escribiera él es deducción."
+  },
+  {
+   "key": "v_d2t",
+   "source": "F-ddeac9c7e1ec",
+   "images": [
+    4
+   ],
+   "speaker": "El teniente de corregidor de Plasencia, sentencia",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el juzgado",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1608-11-08",
+   "place": "Plasencia (Cáceres)",
+   "answers": [
+    "v_d0",
+    "v_d1t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "v_d3t",
+   "source": "F-ddeac9c7e1ec",
+   "images": [
+    5
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de vista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1609-10-23",
+   "place": "Valladolid",
+   "answers": [
+    "v_d2t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "v_d4t",
+   "source": "F-ddeac9c7e1ec",
+   "images": [
+    5
+   ],
+   "speaker": "Diego Moreno, por su procurador",
+   "speaker_persons": [
+    "P-fdadd223c2d1"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Diego Moreno",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1609-10-23..1610-10-26",
+   "place": "Valladolid",
+   "answers": [
+    "v_d3t"
+   ],
+   "asks_es": "Que revoquen la sentencia.",
+   "asks_en": "That the ruling be reversed."
+  },
+  {
+   "key": "v_d5t",
+   "source": "F-ddeac9c7e1ec",
+   "images": [
+    5
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de revista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1610-10-26",
+   "place": "Valladolid",
+   "answers": [
+    "v_d4t"
+   ],
+   "reasons": "none_given",
+   "note_es": "Dice que decide por las pruebas nuevas, y que manda pagar «por justas causas», que no nombra."
+  },
+  {
+   "key": "m_a0t",
+   "source": "F-88546c5e8d14",
+   "images": [
+    2
+   ],
+   "speaker": "García de Almudey, por sus hermanos Juan y Lucas",
+   "speaker_persons": [
+    "P-7da99ba6273e"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "Juan y Lucas de Almudey",
+   "to_whom": "el corregidor de Valladolid",
+   "kind": "petition",
+   "date": "1574-07-10",
+   "place": "Valladolid",
+   "asks_es": "Que los declaren libres, que se diga dónde los compraron y que los pongan mientras en casa de otra persona.",
+   "asks_en": "That they be declared free, that it be said where they were bought, and that they be placed meanwhile in somebody else's house."
+  },
+  {
+   "key": "m_a1t",
+   "source": "F-88546c5e8d14",
+   "images": [
+    2,
+    3
+   ],
+   "speaker": "Don Juan de Menchaca, alguacil mayor",
+   "speaker_persons": [
+    "P-818fcff13849"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "don Juan de Menchaca",
+   "to_whom": "el corregidor de Valladolid",
+   "kind": "answer",
+   "date": "1574-07-10..1574-11-29",
+   "place": "Valladolid",
+   "answers": [
+    "m_a0t"
+   ],
+   "asks_es": "Que lo den por libre de la demanda.",
+   "asks_en": "That the claim against him be dismissed."
+  },
+  {
+   "key": "m_a2t",
+   "source": "F-88546c5e8d14",
+   "images": [
+    3
+   ],
+   "speaker": "El doctor Pareja, corregidor de Valladolid, sentencia",
+   "speaker_persons": [
+    "P-4fedbd832eb2"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el juzgado",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1574-11-29",
+   "place": "Valladolid",
+   "answers": [
+    "m_a0t",
+    "m_a1t"
+   ],
+   "reasons": "none_given",
+   "note_es": "Dice que miró las pruebas y el aspecto de los dos. No dice por qué separa a los hermanos."
+  },
+  {
+   "key": "m_a3t",
+   "source": "F-88546c5e8d14",
+   "images": [
+    3
+   ],
+   "speaker": "Don Juan de Menchaca, por su procurador",
+   "speaker_persons": [
+    "P-818fcff13849"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "don Juan de Menchaca",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1574-11-29..1575-07-29",
+   "place": "Valladolid",
+   "answers": [
+    "m_a2t"
+   ],
+   "asks_es": "Que los dos sean esclavos.",
+   "asks_en": "That both be slaves."
+  },
+  {
+   "key": "m_a4t",
+   "source": "F-88546c5e8d14",
+   "images": [
+    3
+   ],
+   "speaker": "Juan y Lucas de Almudey, por su procurador Maximiano de Burgos",
+   "speaker_persons": [
+    "P-48d6fd7b4d65",
+    "P-5554c01d7cea"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Juan y Lucas de Almudey",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1574-11-29..1575-07-29",
+   "place": "Valladolid",
+   "answers": [
+    "m_a2t",
+    "m_a3t"
+   ],
+   "asks_es": "Que los dos sean libres.",
+   "asks_en": "That both be free."
+  },
+  {
+   "key": "m_a5t",
+   "source": "F-88546c5e8d14",
+   "images": [
+    3
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de vista sobre Juan",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1575-07-29",
+   "place": "Valladolid",
+   "answers": [
+    "m_a3t",
+    "m_a4t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "m_a6t",
+   "source": "F-88546c5e8d14",
+   "images": [
+    3
+   ],
+   "speaker": "La Chancillería de Valladolid, otra sala, sentencia sobre Lucas",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1575-08-23",
+   "place": "Valladolid",
+   "answers": [
+    "m_a3t",
+    "m_a4t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "m_a7t",
+   "source": "F-88546c5e8d14",
+   "images": [
+    3,
+    4
+   ],
+   "speaker": "Don Juan de Menchaca, por su procurador Gaspar de Valcázar",
+   "speaker_persons": [
+    "P-818fcff13849"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "don Juan de Menchaca",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1575-08-23..1576-05-15",
+   "place": "Valladolid",
+   "answers": [
+    "m_a6t"
+   ],
+   "asks_es": "Que Lucas sea esclavo.",
+   "asks_en": "That Lucas be a slave."
+  },
+  {
+   "key": "m_a8t",
+   "source": "F-88546c5e8d14",
+   "images": [
+    4
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de revista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1576-05-15",
+   "place": "Valladolid",
+   "answers": [
+    "m_a7t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "m_s0t",
+   "source": "F-2b51e3e00e14",
+   "images": [
+    2,
+    3
+   ],
+   "speaker": "María Serón, por su procurador",
+   "speaker_persons": [
+    "P-4686206764d1"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "María Serón",
+   "to_whom": "el corregidor de Tordesillas",
+   "kind": "petition",
+   "date": "1573-06-11",
+   "place": "Tordesillas (Valladolid)",
+   "asks_es": "Que los declare libres según la pragmática, y los ponga con las personas que ella manda.",
+   "asks_en": "That they be declared free under the royal order, and placed with the people that it orders."
+  },
+  {
+   "key": "m_s1t",
+   "source": "F-2b51e3e00e14",
+   "images": [
+    3
+   ],
+   "speaker": "Doña Juana de Sotomayor y Gutierre de Vega, por su procurador",
+   "speaker_persons": [
+    "P-4364faddcdab",
+    "P-87b349be8444"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "doña Juana de Sotomayor y Gutierre de Vega",
+   "to_whom": "el corregidor de Tordesillas",
+   "kind": "answer",
+   "date": "1573-06-11..1573-10",
+   "place": "Tordesillas (Valladolid)",
+   "answers": [
+    "m_s0t"
+   ],
+   "asks_es": "Que los den por libres de la demanda, o al menos que les paguen cincuenta ducados.",
+   "asks_en": "That the claim be dismissed, or at least that they be paid fifty ducats."
+  },
+  {
+   "key": "m_s2t",
+   "source": "F-2b51e3e00e14",
+   "images": [
+    3,
+    4
+   ],
+   "speaker": "María Serón y Galaz de Burgos, defensor de los moriscos menores",
+   "speaker_persons": [
+    "P-4686206764d1",
+    "P-edf495d4751c"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "Luis y Francisco",
+   "to_whom": "el alcalde don Alonso de Arellano",
+   "kind": "appeal",
+   "date": "1573-06-11..1573-10",
+   "place": "Valladolid",
+   "answers": [
+    "m_s1t"
+   ],
+   "asks_es": "Que se quede con el pleito, que traigan a los niños y que los declare libres.",
+   "asks_en": "That he keep the case, have the children brought, and declare them free."
+  },
+  {
+   "key": "m_s3t",
+   "source": "F-2b51e3e00e14",
+   "images": [
+    4
+   ],
+   "speaker": "Don Alonso de Arellano, alcalde de la Chancillería, sentencia",
+   "speaker_persons": [
+    "P-70d13c439f25"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el juzgado",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1573-10",
+   "place": "Valladolid",
+   "answers": [
+    "m_s1t",
+    "m_s2t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "m_s4t",
+   "source": "F-2b51e3e00e14",
+   "images": [
+    5
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de vista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1573-12-04",
+   "place": "Valladolid",
+   "answers": [
+    "m_s1t",
+    "m_s2t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "m_h0t",
+   "source": "F-199ad7e08a38",
+   "images": [
+    2
+   ],
+   "speaker": "Luis Herrero, padre de Alonso",
+   "speaker_persons": [
+    "P-ee8605fd0ab3"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "Alonso Herrero",
+   "to_whom": "el corregidor de Ávila",
+   "kind": "petition",
+   "date": "1573-03-18",
+   "place": "Ávila",
+   "asks_es": "Que declaren libre a su hijo, y que lo pongan mientras en casa de otra persona.",
+   "asks_en": "That his son be declared free, and placed meanwhile in somebody else's house."
+  },
+  {
+   "key": "m_h1t",
+   "source": "F-199ad7e08a38",
+   "images": [
+    3
+   ],
+   "speaker": "Juan Vázquez Rengifo",
+   "speaker_persons": [
+    "P-74638e16d5d8"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "Juan Vázquez Rengifo",
+   "to_whom": "la justicia de Ávila",
+   "kind": "answer",
+   "date": "1573-03-18..1573-05-07",
+   "place": "Ávila",
+   "answers": [
+    "m_h0t"
+   ],
+   "asks_es": "Que declaren esclavo a Alonso.",
+   "asks_en": "That Alonso be declared a slave."
+  },
+  {
+   "key": "m_h2t",
+   "source": "F-199ad7e08a38",
+   "images": [
+    3
+   ],
+   "speaker": "El alcalde mayor de Ávila, sentencia",
+   "speaker_persons": [
+    "P-8295d9cd4abe"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el juzgado",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1573-05-07",
+   "place": "Ávila",
+   "answers": [
+    "m_h0t",
+    "m_h1t"
+   ],
+   "reasons": "given",
+   "note_es": "Se lee con huecos. La razón que se entiende es la edad."
+  },
+  {
+   "key": "m_h3t",
+   "source": "F-199ad7e08a38",
+   "images": [
+    3
+   ],
+   "speaker": "Luis Herrero, por su procurador",
+   "speaker_persons": [
+    "P-ee8605fd0ab3"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Alonso Herrero",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "answer",
+   "date": "1573-05-07..1574-01-29",
+   "place": "Valladolid",
+   "answers": [
+    "m_h1t"
+   ],
+   "asks_es": "Que confirmen la sentencia de Ávila.",
+   "asks_en": "That the ruling of Ávila be upheld."
+  },
+  {
+   "key": "m_h4t",
+   "source": "F-199ad7e08a38",
+   "images": [
+    3
+   ],
+   "speaker": "Juan Vázquez Rengifo, por su procurador Maximiano de Burgos",
+   "speaker_persons": [
+    "P-74638e16d5d8"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Juan Vázquez Rengifo",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1573-05-07..1574-01-29",
+   "place": "Valladolid",
+   "answers": [
+    "m_h2t"
+   ],
+   "asks_es": "Que revoquen la sentencia de Ávila.",
+   "asks_en": "That the ruling of Ávila be reversed."
+  },
+  {
+   "key": "m_h5t",
+   "source": "F-199ad7e08a38",
+   "images": [
+    3,
+    4
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de vista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1574-01-29",
+   "place": "Valladolid",
+   "answers": [
+    "m_h3t",
+    "m_h4t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "m_h6t",
+   "source": "F-199ad7e08a38",
+   "images": [
+    4
+   ],
+   "speaker": "Juan Vázquez Rengifo, por su procurador Maximiano de Burgos",
+   "speaker_persons": [
+    "P-74638e16d5d8"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Juan Vázquez Rengifo",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1574-01-29..1574-03-07",
+   "place": "Valladolid",
+   "answers": [
+    "m_h5t"
+   ],
+   "asks_es": "Que revoquen la sentencia.",
+   "asks_en": "That the ruling be reversed."
+  },
+  {
+   "key": "m_h7t",
+   "source": "F-199ad7e08a38",
+   "images": [
+    4
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de revista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1574-03-07",
+   "place": "Valladolid",
+   "answers": [
+    "m_h6t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "m_frt",
+   "source": "F-92a823833682",
+   "images": [
+    2,
+    3
+   ],
+   "speaker": "Felipe II, real provisión",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el rey",
+   "to_whom": "las justicias del reino",
+   "kind": "order",
+   "date": "1572-07-30",
+   "place": "Madrid",
+   "reasons": "given"
+  },
+  {
+   "key": "m_f0t",
+   "source": "F-92a823833682",
+   "images": [
+    2
+   ],
+   "speaker": "Juan Fernández, morisco, por su procurador Francisco de Salas",
+   "speaker_persons": [
+    "P-99f44fab4f6d"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Juan Fernández, hijo",
+   "to_whom": "el alcalde Gaspar Escudero",
+   "kind": "petition",
+   "date": "1573-05-07",
+   "place": "Valladolid",
+   "asks_es": "Que el conde le entregue a su hijo.",
+   "asks_en": "That the count hand over his son."
+  },
+  {
+   "key": "m_f1t",
+   "source": "F-92a823833682",
+   "images": [
+    3
+   ],
+   "speaker": "El conde de Andrade, por su procurador Melchor Ramírez",
+   "speaker_persons": [
+    "P-4879a3e0534f"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "el conde de Andrade",
+   "to_whom": "el alcalde Gaspar Escudero",
+   "kind": "answer",
+   "date": "1573-05-07..1574-05-14",
+   "place": "Valladolid",
+   "answers": [
+    "m_f0t"
+   ],
+   "asks_es": "Que lo den por libre de la demanda, y que levanten el embargo del muchacho.",
+   "asks_en": "That the claim be dismissed, and the order holding the boy be lifted."
+  },
+  {
+   "key": "m_f2t",
+   "source": "F-92a823833682",
+   "images": [
+    3
+   ],
+   "speaker": "Gaspar Escudero, alcalde de la Chancillería, sentencia",
+   "speaker_persons": [
+    "P-5d14539440f6"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el juzgado",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1573-05-07..1574-05-14",
+   "place": "Valladolid",
+   "answers": [
+    "m_f0t",
+    "m_f1t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "m_f3t",
+   "source": "F-92a823833682",
+   "images": [
+    4
+   ],
+   "speaker": "El conde de Andrade, por su procurador Lucas Jiménez",
+   "speaker_persons": [
+    "P-4879a3e0534f"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "el conde de Andrade",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1573-05-07..1574-05-14",
+   "place": "Valladolid",
+   "answers": [
+    "m_f2t"
+   ],
+   "asks_es": "Que revoquen la sentencia.",
+   "asks_en": "That the ruling be reversed."
+  },
+  {
+   "key": "m_f4t",
+   "source": "F-92a823833682",
+   "images": [
+    4
+   ],
+   "speaker": "Juan Fernández, por su procurador Francisco de Salas",
+   "speaker_persons": [
+    "P-99f44fab4f6d"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Juan Fernández, hijo",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "answer",
+   "date": "1573-05-07..1574-05-14",
+   "place": "Valladolid",
+   "answers": [
+    "m_f3t"
+   ],
+   "asks_es": "Que confirmen la sentencia, y que el conde no se lleve al muchacho ni lo maltrate.",
+   "asks_en": "That the ruling be upheld, and that the count neither take the boy away nor ill-treat him."
+  },
+  {
+   "key": "m_f5t",
+   "source": "F-92a823833682",
+   "images": [
+    4
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de vista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1574-05-14",
+   "place": "Valladolid",
+   "answers": [
+    "m_f3t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "m_f6t",
+   "source": "F-92a823833682",
+   "images": [
+    4,
+    5
+   ],
+   "speaker": "El conde de Andrade, por su procurador",
+   "speaker_persons": [
+    "P-4879a3e0534f"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "el conde de Andrade",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1574-05-14..1574-11-30",
+   "place": "Valladolid",
+   "answers": [
+    "m_f5t"
+   ],
+   "asks_es": "Que revoquen la sentencia.",
+   "asks_en": "That the ruling be reversed."
+  },
+  {
+   "key": "m_f7t",
+   "source": "F-92a823833682",
+   "images": [
+    5
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de revista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1574-05-14..1574-11-30",
+   "place": "Valladolid",
+   "answers": [
+    "m_f6t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "m_t0t",
+   "source": "F-1fbd3029c5b2",
+   "images": [
+    2
+   ],
+   "speaker": "Gabriel Tajen, padre de Lorenzo",
+   "speaker_persons": [
+    "P-5e0791e6c340"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "Lorenzo Tajen",
+   "to_whom": "el corregidor de Ávila",
+   "kind": "petition",
+   "date": "1573-12-23?",
+   "place": "Ávila",
+   "asks_es": "Que le entreguen a su hijo, en libertad.",
+   "asks_en": "That his son be handed over to him, free.",
+   "note_es": "Se lee con huecos, y el año no se lee entero."
+  },
+  {
+   "key": "m_t1t",
+   "source": "F-1fbd3029c5b2",
+   "images": [
+    3
+   ],
+   "speaker": "Juan Vázquez Rengifo",
+   "speaker_persons": [
+    "P-74638e16d5d8"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "Juan Vázquez Rengifo",
+   "to_whom": "el corregidor de Ávila",
+   "kind": "answer",
+   "date": "1573-12-23..1574-02-26",
+   "place": "Ávila",
+   "answers": [
+    "m_t0t"
+   ],
+   "asks_es": "Que declaren esclavo a Lorenzo.",
+   "asks_en": "That Lorenzo be declared a slave.",
+   "note_es": "Se lee con huecos."
+  },
+  {
+   "key": "m_t2t",
+   "source": "F-1fbd3029c5b2",
+   "images": [
+    3
+   ],
+   "speaker": "El licenciado Casasimarro, corregidor de Ávila, sentencia",
+   "speaker_persons": [
+    "P-0b4563d3d7ae"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el juzgado",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1574-02-26?",
+   "place": "Ávila",
+   "answers": [
+    "m_t0t",
+    "m_t1t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "m_t3t",
+   "source": "F-1fbd3029c5b2",
+   "images": [
+    3
+   ],
+   "speaker": "Juan Vázquez Rengifo, por su procurador Maximiano de Burgos",
+   "speaker_persons": [
+    "P-74638e16d5d8"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Juan Vázquez Rengifo",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1574-02-26..1576-01-14",
+   "place": "Valladolid",
+   "answers": [
+    "m_t2t"
+   ],
+   "asks_es": "Que revoquen la sentencia.",
+   "asks_en": "That the ruling be reversed."
+  },
+  {
+   "key": "m_t4t",
+   "source": "F-1fbd3029c5b2",
+   "images": [
+    3
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de vista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1576-01-14",
+   "place": "Valladolid",
+   "answers": [
+    "m_t3t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "m_t5t",
+   "source": "F-1fbd3029c5b2",
+   "images": [
+    4
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de revista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1576-10-30",
+   "place": "Valladolid",
+   "answers": [
+    "m_t3t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "m_e0t",
+   "source": "F-00d5142f41f6",
+   "images": [
+    2,
+    3
+   ],
+   "speaker": "Elvira Fernández, madre de Alonso",
+   "speaker_persons": [
+    "P-c5ce3bbc31e7"
+   ],
+   "composed_by": "not_stated",
+   "reaches_us": "retold",
+   "for_whom": "Alonso Morisco",
+   "to_whom": "el teniente de corregidor de Salamanca",
+   "kind": "petition",
+   "date": "1577-09-13",
+   "place": "Salamanca",
+   "asks_es": "Que declare libre a su hijo y se lo entregue, y que no dejen que lo lleven a Medina.",
+   "asks_en": "That her son be declared free and given to her, and not be taken to Medina."
+  },
+  {
+   "key": "m_e1t",
+   "source": "F-00d5142f41f6",
+   "images": [
+    4,
+    5
+   ],
+   "speaker": "Antonio de Valladolid, por su procurador Juan Cantero",
+   "speaker_persons": [
+    "P-3a8be01c63d8"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Antonio de Valladolid",
+   "to_whom": "el teniente de corregidor de Salamanca",
+   "kind": "answer",
+   "date": "1577-09-13..1577-09-15",
+   "place": "Salamanca",
+   "answers": [
+    "m_e0t"
+   ],
+   "asks_es": "Que le devuelvan a Alonso como esclavo suyo.",
+   "asks_en": "That Alonso be returned to him as his slave."
+  },
+  {
+   "key": "m_e2t",
+   "source": "F-00d5142f41f6",
+   "images": [
+    6
+   ],
+   "speaker": "El licenciado Rodrigo Domínguez, teniente de corregidor de Salamanca, sentencia",
+   "speaker_persons": [
+    "P-4ad4347c8aed"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el juzgado",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1577-11-19",
+   "place": "Salamanca",
+   "answers": [
+    "m_e0t",
+    "m_e1t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "m_e3t",
+   "source": "F-00d5142f41f6",
+   "images": [
+    7
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de vista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1578-04-15",
+   "place": "Valladolid",
+   "answers": [
+    "m_e1t"
+   ],
+   "reasons": "none_given"
+  },
+  {
+   "key": "m_e4t",
+   "source": "F-00d5142f41f6",
+   "images": [
+    7,
+    8
+   ],
+   "speaker": "Antonio de Valladolid, por su procurador Juan Toledano",
+   "speaker_persons": [
+    "P-3a8be01c63d8"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Antonio de Valladolid",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "appeal",
+   "date": "1578-04-15..1578-09-26",
+   "place": "Valladolid",
+   "answers": [
+    "m_e3t"
+   ],
+   "asks_es": "Que revoquen las dos sentencias.",
+   "asks_en": "That both rulings be reversed."
+  },
+  {
+   "key": "m_e5t",
+   "source": "F-00d5142f41f6",
+   "images": [
+    8,
+    9
+   ],
+   "speaker": "Elvira Fernández y Alonso, por su procurador Álvaro Pérez de Espinaredo",
+   "speaker_persons": [
+    "P-c5ce3bbc31e7",
+    "P-c00df468fb76"
+   ],
+   "composed_by": "lawyer",
+   "reaches_us": "retold",
+   "for_whom": "Alonso Morisco",
+   "to_whom": "la Chancillería de Valladolid",
+   "kind": "reply",
+   "date": "1578-04-15..1578-09-26",
+   "place": "Valladolid",
+   "answers": [
+    "m_e4t"
+   ],
+   "asks_es": "Que confirmen las sentencias.",
+   "asks_en": "That the rulings be upheld."
+  },
+  {
+   "key": "m_e6t",
+   "source": "F-00d5142f41f6",
+   "images": [
+    9
+   ],
+   "speaker": "La Chancillería de Valladolid, sentencia de revista",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "el tribunal",
+   "to_whom": "las partes",
+   "kind": "ruling",
+   "date": "1578-09-26",
+   "place": "Valladolid",
+   "answers": [
+    "m_e4t",
+    "m_e5t"
+   ],
+   "reasons": "none_given",
+   "note_es": "Antes de decidir, los jueces mandaron traer a Alonso y lo vieron."
+  }
+ ],
+ "arguments": [
+  {
+   "key": "v_b0a",
+   "text": "v_b0",
+   "source": "F-db1ab53f63d7",
+   "image": 2,
+   "words": "heran libres e no sujetos a servidunbre alguna e ansi se presumia ser conforme a derecho",
+   "gist_es": "Son libres, y el derecho supone que toda persona lo es.",
+   "gist_en": "They are free, and the law presumes that everybody is.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_b0b",
+   "text": "v_b0",
+   "source": "F-db1ab53f63d7",
+   "image": 2,
+   "words": "xpianos e nasçidos en çiertas yslas de portugal e traydos del rreino de françia[?]",
+   "gist_es": "Son cristianos y nacieron en unas islas de Portugal.",
+   "gist_en": "They are Christians, born in certain islands of Portugal.",
+   "group_named": "xpianos",
+   "kind": "origin",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_b0c",
+   "text": "v_b0",
+   "source": "F-db1ab53f63d7",
+   "image": 2,
+   "words": "aunque los dichos sus partes fueron de su natural negros e los ubieran captivado y hechos esclavos consiguieran la libertad",
+   "gist_es": "Aunque fueran negros y los hubieran cautivado, habrían ganado la libertad al venir de Francia.",
+   "gist_en": "Even if they were black and had been taken captive, they would have gained their freedom by coming from France.",
+   "group_named": "negros",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": true,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_b0d",
+   "text": "v_b0",
+   "source": "F-db1ab53f63d7",
+   "image": 3,
+   "words": "no les dexavan[?] yr donde quisiesen e les molestavan e maltratavan",
+   "gist_es": "No los dejan ir, y los maltratan.",
+   "gist_en": "They are not let go, and are ill-treated.",
+   "kind": "harm",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_b1a",
+   "text": "v_b1t",
+   "source": "F-db1ab53f63d7",
+   "image": 3,
+   "words": "el que estava en posesion de esclavo no se presumia ser libre si no lo provava",
+   "gist_es": "A quien vive como esclavo no se le supone libre: tiene que probarlo.",
+   "gist_en": "Somebody who lives as a slave is not presumed free: they must prove it.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_b1b",
+   "text": "v_b1t",
+   "source": "F-db1ab53f63d7",
+   "image": 3,
+   "words": "adquiridos por justos e derechos titulos",
+   "gist_es": "Los adquirieron con buen título.",
+   "gist_en": "They were acquired with good title.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_b2a",
+   "text": "v_b2t",
+   "source": "F-db1ab53f63d7",
+   "image": 4,
+   "words": "declaramos a los dichos juan e catalina por personas libres e no subjetos a ser vidunbre alguna",
+   "gist_es": "Son libres.",
+   "gist_en": "They are free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_b3a",
+   "text": "v_b3t",
+   "source": "F-db1ab53f63d7",
+   "image": 4,
+   "words": "fueran conprados[?] en el condado de britania y los dichos sus partes los tenian e poseian por justos e derechos titulos",
+   "gist_es": "Los compraron en Bretaña, con buen título.",
+   "gist_en": "They were bought in Brittany, with good title.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_b3b",
+   "text": "v_b3t",
+   "source": "F-db1ab53f63d7",
+   "image": 4,
+   "words": "no se avian podido mover los dichos mis juezes a dar la dicha sentençia[?] por dezir que avia ley e costunbre en el rreino de françia",
+   "gist_es": "La ley de Francia de que no haya esclavos no es motivo para la sentencia.",
+   "gist_en": "The law of France that there be no slaves is no ground for the ruling.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "v_b4a",
+   "text": "v_b4t",
+   "source": "F-db1ab53f63d7",
+   "image": 4,
+   "words": "la devemos confirmar e confirmamos en grado de rrebista",
+   "gist_es": "Se confirma que son libres.",
+   "gist_en": "It is upheld that they are free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_d0a",
+   "text": "v_d0",
+   "source": "F-ddeac9c7e1ec",
+   "image": 3,
+   "words": "el dicho frai miculas altamirano le abia elexido y tomado por suyo y le abia dado libertad",
+   "gist_es": "El hermano de su dueño lo escogió, con el poder del testamento, y le dio la libertad.",
+   "gist_en": "His owner's brother chose him, under the power given by the will, and set him free.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_d0b",
+   "text": "v_d0",
+   "source": "F-ddeac9c7e1ec",
+   "image": 3,
+   "words": "la benta abia sido nula y se abia de estar al fabor de la libertad",
+   "gist_es": "La venta es nula, y en la duda hay que favorecer la libertad.",
+   "gist_en": "The sale is void, and in doubt freedom must be favoured.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_d1a",
+   "text": "v_d1t",
+   "source": "F-ddeac9c7e1ec",
+   "image": 3,
+   "words": "nadie le abia echo libre ni abia quien le pudiese libertar",
+   "gist_es": "Nadie le dio la libertad, ni había quien pudiera dársela.",
+   "gist_en": "Nobody set him free, and there was nobody who could.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_d1b",
+   "text": "v_d1t",
+   "source": "F-ddeac9c7e1ec",
+   "image": 3,
+   "words": "era fraile profeso de la orden de san francisco",
+   "gist_es": "El hermano es fraile franciscano, y no puede tener bienes.",
+   "gist_en": "The brother is a Franciscan friar, and can own nothing.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_d1c",
+   "text": "v_d1t",
+   "source": "F-ddeac9c7e1ec",
+   "image": 3,
+   "words": "al fraile de san francisco le abia de dar un esclabo sino quando mucho conforme a calidad una ymaxen de estanpas",
+   "gist_es": "A un fraile no se le deja un esclavo, sino como mucho una estampa.",
+   "gist_en": "One does not leave a friar a slave, but at most a printed image.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_d1d",
+   "text": "v_d1t",
+   "source": "F-ddeac9c7e1ec",
+   "image": 3,
+   "words": "abiendo dexado tantas deudas",
+   "gist_es": "El arcediano dejó muchas deudas, y dar un esclavo perjudica a los acreedores.",
+   "gist_en": "The archdeacon left many debts, and giving away a slave harms the creditors.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_d2a",
+   "text": "v_d2t",
+   "source": "F-ddeac9c7e1ec",
+   "image": 4,
+   "words": "declaro no aber abido lugar la libertad por el pedida",
+   "gist_es": "No le corresponde la libertad.",
+   "gist_en": "He is not entitled to freedom.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_d3a",
+   "text": "v_d3t",
+   "source": "F-ddeac9c7e1ec",
+   "image": 5,
+   "words": "jusgo y pronuncio bien por ende debemos de confirmar y confirmamos",
+   "gist_es": "Se confirma lo que mandó el teniente.",
+   "gist_en": "The deputy's ruling is upheld.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_d4a",
+   "text": "v_d4t",
+   "source": "F-ddeac9c7e1ec",
+   "image": 5,
+   "words": "abia sido su determinada boluntad de dexarle libre",
+   "gist_es": "Su dueño quiso dejarlo libre al morir.",
+   "gist_en": "His owner meant to leave him free at his death.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_d4b",
+   "text": "v_d4t",
+   "source": "F-ddeac9c7e1ec",
+   "image": 5,
+   "words": "aunque no lo abia nonbrado en el testamento abia mandado quel dicho frai niculas altamirano diese libertad al dicho diego moreno",
+   "gist_es": "El testamento no lo nombra, pero el arcediano mandó de palabra a su hermano que lo hiciera libre.",
+   "gist_en": "The will does not name him, but the archdeacon told his brother to set him free.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_d5a",
+   "text": "v_d5t",
+   "source": "F-ddeac9c7e1ec",
+   "image": 5,
+   "words": "declaramos al dicho diego moreno por onbre libre y no suxeto a serbidunbre alguna",
+   "gist_es": "Es libre.",
+   "gist_en": "He is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v_d5b",
+   "text": "v_d5t",
+   "source": "F-ddeac9c7e1ec",
+   "image": 5,
+   "words": "de y pague a los acredores de don juan de inistrosa dentro de un año primero sigiente trescientos rreales",
+   "gist_es": "Debe pagar trescientos reales a los acreedores del arcediano.",
+   "gist_en": "He must pay three hundred reales to the archdeacon's creditors.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_a0a",
+   "text": "m_a0t",
+   "source": "F-88546c5e8d14",
+   "image": 2,
+   "words": "conforme a nuestra prematica por ser menores los dichos juan y lucas de diez años al tienpo que los avian cautibado en la dicha guerra no podian ni debian ser esclabos sino honbres libres",
+   "gist_es": "La pragmática dice que los menores de diez años no podían ser esclavos, y Juan tenía nueve y Lucas siete.",
+   "gist_en": "The royal order says that children under ten could not be slaves; Juan was nine and Lucas seven.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_a1a",
+   "text": "m_a1t",
+   "source": "F-88546c5e8d14",
+   "image": 2,
+   "words": "avian sido mayores y aun de quinze años y tal paresçia por sus aspectos y figuras",
+   "gist_es": "Tenían más de quince años, y se ve en su aspecto.",
+   "gist_en": "They were over fifteen, and it shows in their looks.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_a1b",
+   "text": "m_a1t",
+   "source": "F-88546c5e8d14",
+   "image": 2,
+   "words": "el los avia conprado y por el los avia conprado juan rruiz de v[illa]fuerte",
+   "gist_es": "Los compró, y los ha tenido desde entonces.",
+   "gist_en": "He bought them, and has held them since.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_a2a",
+   "text": "m_a2t",
+   "source": "F-88546c5e8d14",
+   "image": 3,
+   "words": "debo de declarar e declaro el dicho lucas de almudei no ser esclavo cautibo",
+   "gist_es": "Lucas es libre.",
+   "gist_en": "Lucas is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_a2b",
+   "text": "m_a2t",
+   "source": "F-88546c5e8d14",
+   "image": 3,
+   "words": "en quanto al dicho juan de almudei declaro ser esclavo cautivo",
+   "gist_es": "Juan es esclavo.",
+   "gist_en": "Juan is a slave.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_a3a",
+   "text": "m_a3t",
+   "source": "F-88546c5e8d14",
+   "image": 3,
+   "words": "porque los testigos en contrario presentados heran moriscos del dicho rreino de granada deudos e parientes de los dichos esclavos e ynteresados en el dicho negoçio",
+   "gist_es": "No hay que creer a los testigos, porque son moriscos y parientes.",
+   "gist_en": "The witnesses must not be believed, because they are Moriscos and relatives.",
+   "group_named": "moriscos",
+   "kind": "worth",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_a3b",
+   "text": "m_a3t",
+   "source": "F-88546c5e8d14",
+   "image": 3,
+   "words": "lo mesmo dezia[n] e deponian los mesmos que abian sido en cautibarlos",
+   "gist_es": "Los que los cautivaron dicen que eran mayores.",
+   "gist_en": "Those who captured them say that they were older.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_a3c",
+   "text": "m_a3t",
+   "source": "F-88546c5e8d14",
+   "image": 3,
+   "words": "lo mesmo abian dicho e confesado los mesmos esclavos",
+   "gist_es": "Ellos mismos confesaron su edad.",
+   "gist_en": "They themselves admitted their age.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "m_a4a",
+   "text": "m_a4t",
+   "source": "F-88546c5e8d14",
+   "image": 3,
+   "words": "siendo como heran menores de los dichos diez años no abian podido cometer delito contra nos atento que no tenian perfeto entendimiento para ello",
+   "gist_es": "Un menor de diez años no entiende lo que hace, y no pudo ser rebelde.",
+   "gist_en": "A child under ten does not fully understand, and could not have been a rebel.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_a4b",
+   "text": "m_a4t",
+   "source": "F-88546c5e8d14",
+   "image": 3,
+   "words": "demas de ser criados e paniaguados e no concluian cosa alguna",
+   "gist_es": "Los testigos de Menchaca son criados suyos y no prueban nada.",
+   "gist_en": "Menchaca's witnesses are his servants and prove nothing.",
+   "kind": "worth",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_a4c",
+   "text": "m_a4t",
+   "source": "F-88546c5e8d14",
+   "image": 3,
+   "words": "juan rruiz de villafuerte como su criado[?] se los abia presentado y ansi no osaba dezir que los abia conprado",
+   "gist_es": "No los compró: se los regalaron.",
+   "gist_en": "He did not buy them: they were given to him.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "m_a5a",
+   "text": "m_a5t",
+   "source": "F-88546c5e8d14",
+   "image": 3,
+   "words": "en quanto por ella declaro por esclavo cautibo al dicho juan de al mudei juzgo e pronunçio bien",
+   "gist_es": "Se confirma que Juan es esclavo.",
+   "gist_en": "It is upheld that Juan is a slave.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_a6a",
+   "text": "m_a6t",
+   "source": "F-88546c5e8d14",
+   "image": 3,
+   "words": "quanto al capitulo rremitido] quel dotor pareza corregidor desta villa de valladolid que deste pleito conosçio en la sentençia difinitiba que en el dio e pronunçio de que por parte del dicho don juan de menchaca fue apelado juzgo e pronunçio bien",
+   "gist_es": "Se confirma que Lucas es libre.",
+   "gist_en": "It is upheld that Lucas is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_a7a",
+   "text": "m_a7t",
+   "source": "F-88546c5e8d14",
+   "image": 4,
+   "words": "bien se abia podido conpadeçer al tienpo del lebantamiento e prençipio dello ser el dicho lucas menor de hedad e despues al tienpo de su presion e cautiberio por aber sido de ali a dos años e tres seria mayor",
+   "gist_es": "Pudo ser menor cuando empezó la guerra y mayor cuando lo tomaron, dos o tres años después.",
+   "gist_en": "He may have been under age when the war began and of age when he was taken, two or three years later.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_a7b",
+   "text": "m_a7t",
+   "source": "F-88546c5e8d14",
+   "image": 4,
+   "words": "personas prinçipales e sin sospecha y eçeçion",
+   "gist_es": "Sus testigos, de Granada, son personas principales y sin sospecha.",
+   "gist_en": "His witnesses, from Granada, are leading people above suspicion.",
+   "kind": "worth",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_a7c",
+   "text": "m_a7t",
+   "source": "F-88546c5e8d14",
+   "image": 4,
+   "words": "los esclavos del dicho su parte heran del lugar de xubiles",
+   "gist_es": "La demanda habla de otros: los suyos son de Juviles, y no de Jerez.",
+   "gist_en": "The claim is about others: his are from Juviles, not from Jerez.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_a8a",
+   "text": "m_a8t",
+   "source": "F-88546c5e8d14",
+   "image": 4,
+   "words": "la debemos confirmar e confirmamos en grado de rrebista",
+   "gist_es": "Se confirman las dos sentencias: Lucas libre y Juan esclavo.",
+   "gist_en": "Both rulings are upheld: Lucas free and Juan a slave.",
+   "kind": "measure",
+   "side": "neither",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_s0a",
+   "text": "m_s0t",
+   "source": "F-2b51e3e00e14",
+   "image": 3,
+   "words": "debajo de çierta forma y condiçion contenida y espresada en la dicha prematica eran libres",
+   "gist_es": "La pragmática los hace libres, con las condiciones que pone.",
+   "gist_en": "The royal order makes them free, on the conditions it sets.",
+   "group_named": "moriscos",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_s1a",
+   "text": "m_s1t",
+   "source": "F-2b51e3e00e14",
+   "image": 3,
+   "words": "avian sido ganados por buena guerra y abia costado la vida de uno de los ermanos y muchos ducados",
+   "gist_es": "Los ganaron en buena guerra, y les costaron mucho dinero.",
+   "gist_en": "They were won in a just war, and cost much money.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_s1b",
+   "text": "m_s1t",
+   "source": "F-2b51e3e00e14",
+   "image": 3,
+   "words": "el dicho luis era a la saçon mayor de doçe años y lo pedia por su aspeto",
+   "gist_es": "Luis pasa de doce años, y se ve en su aspecto.",
+   "gist_en": "Luis is over twelve, and it shows in his looks.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_s1c",
+   "text": "m_s1t",
+   "source": "F-2b51e3e00e14",
+   "image": 3,
+   "words": "andaba tras unas moçillas",
+   "gist_es": "Andaba ya detrás de las muchachas, así que no era tan niño.",
+   "gist_en": "He was already running after girls, so he was no small child.",
+   "kind": "character",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_s1d",
+   "text": "m_s1t",
+   "source": "F-2b51e3e00e14",
+   "image": 3,
+   "words": "la dicha maria de seron no era parte para lo que pedia",
+   "gist_es": "La madre no puede pedir esto.",
+   "gist_en": "The mother has no standing to ask for this.",
+   "kind": "status",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_s1e",
+   "text": "m_s1t",
+   "source": "F-2b51e3e00e14",
+   "image": 3,
+   "words": "primero e ante todas cosas se le abia de pagar el costo de traerlos y la criança",
+   "gist_es": "Si son libres, que paguen antes lo que costó traerlos y criar a Francisco.",
+   "gist_en": "If they are free, the cost of bringing them and of raising Francisco must be paid first.",
+   "kind": "right",
+   "side": "against",
+   "act": "asks",
+   "even_if": true,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_s2a",
+   "text": "m_s2t",
+   "source": "F-2b51e3e00e14",
+   "image": 4,
+   "words": "no se les avia de pagar pues el dicho françisco no era ni podia ser su esclavo por se aver cautibado seyendo tan niño",
+   "gist_es": "No hay que pagar nada: Francisco no podía ser esclavo, por ser tan niño.",
+   "gist_en": "Nothing is owed: Francisco could not be a slave, being so small.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_s2b",
+   "text": "m_s2t",
+   "source": "F-2b51e3e00e14",
+   "image": 4,
+   "words": "pareçia el dicho luis ser de seis años y el dicho françisco de tres o quatro años",
+   "gist_es": "Luis tenía seis años y Francisco tres o cuatro.",
+   "gist_en": "Luis was six and Francisco three or four.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_s2c",
+   "text": "m_s2t",
+   "source": "F-2b51e3e00e14",
+   "image": 4,
+   "words": "no alcançarian entera justiçia ante el dicho corregidor",
+   "gist_es": "En Tordesillas no les harían justicia, porque los dueños son ricos y poderosos allí.",
+   "gist_en": "They would not get full justice in Tordesillas, where the owners are rich and powerful.",
+   "group_named": "moriscos menores",
+   "kind": "harm",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_s3a",
+   "text": "m_s3t",
+   "source": "F-2b51e3e00e14",
+   "image": 4,
+   "words": "debo de declarar y declaro los dichos luis y françisco moriscos sobre que a sido y es este pleito ser libres e no cautibos",
+   "gist_es": "Los dos son libres.",
+   "gist_en": "Both are free.",
+   "group_named": "moriscos",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_s3b",
+   "text": "m_s3t",
+   "source": "F-2b51e3e00e14",
+   "image": 4,
+   "words": "los den y entreguen ante el corregidor desta dicha villa o a la persona que para ello esta diputada para que aga la distribuçion",
+   "gist_es": "Que los entreguen al corregidor de Valladolid, que los reparte.",
+   "gist_en": "They are to be handed to the corregidor of Valladolid, who allots them.",
+   "group_named": "moriscos",
+   "kind": "measure",
+   "side": "unclear",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_s4a",
+   "text": "m_s4t",
+   "source": "F-2b51e3e00e14",
+   "image": 5,
+   "words": "debemos confirmar y confirmamos su juiçio y sentençia del dicho alcalde",
+   "gist_es": "Se confirma que son libres.",
+   "gist_en": "It is upheld that they are free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_h0a",
+   "text": "m_h0t",
+   "source": "F-199ad7e08a38",
+   "image": 2,
+   "words": "los niños que en la rrevelion de nuestro rreyno de granada se avian levantado siendo de diez años y medio abaxo fuesen libres aunque los obiesen cautivado",
+   "gist_es": "La ley dice que los niños de diez años y medio para abajo son libres, aunque los cautivaran.",
+   "gist_en": "The law says that children of ten and a half or less are free, even if captured.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_h0b",
+   "text": "m_h0t",
+   "source": "F-199ad7e08a38",
+   "image": 2,
+   "words": "podria ser de hedad de siete años",
+   "gist_es": "Alonso tenía unos siete años.",
+   "gist_en": "Alonso was about seven.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_h0c",
+   "text": "m_h0t",
+   "source": "F-199ad7e08a38",
+   "image": 2,
+   "words": "teniendole herrado no lo pudiendo ni debiendo hazer",
+   "gist_es": "Lo tiene herrado, y no podía hacerlo.",
+   "gist_en": "He has him branded, which he had no right to do.",
+   "kind": "harm",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_h1a",
+   "text": "m_h1t",
+   "source": "F-199ad7e08a38",
+   "image": 3,
+   "words": "porque no hera padre del dicho alonso",
+   "gist_es": "Luis no es su padre.",
+   "gist_en": "Luis is not his father.",
+   "kind": "status",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_h1b",
+   "text": "m_h1t",
+   "source": "F-199ad7e08a38",
+   "image": 3,
+   "words": "por tal esclavo le avia conprado su parte en nuestra corte herrado y señalado",
+   "gist_es": "Lo compró en la corte, ya herrado, con escritura.",
+   "gist_en": "He bought him at court, already branded, with a deed.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_h1c",
+   "text": "m_h1t",
+   "source": "F-199ad7e08a38",
+   "image": 3,
+   "words": "no hera menor de hedad de los diez años y medio que rrequeria la dicha probision e agora hera mayor de quinze años",
+   "gist_es": "Tenía más de diez años y medio, y ahora pasa de quince.",
+   "gist_en": "He was over ten and a half, and is now over fifteen.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_h2a",
+   "text": "m_h2t",
+   "source": "F-199ad7e08a38",
+   "image": 3,
+   "words": "libre de serbidunbre por tal le pronunçio",
+   "gist_es": "Alonso es libre.",
+   "gist_en": "Alonso is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_h3a",
+   "text": "m_h3t",
+   "source": "F-199ad7e08a38",
+   "image": 3,
+   "words": "hera de hedad de nueve años e no avia podido ser sujetado a la dicha serbidumbre",
+   "gist_es": "Tenía nueve años, y no podía ser esclavo.",
+   "gist_en": "He was nine, and could not be made a slave.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_h4a",
+   "text": "m_h4t",
+   "source": "F-199ad7e08a38",
+   "image": 3,
+   "words": "moriscos a quien no se podia dar fe",
+   "gist_es": "No hay que creer a los testigos: son parientes y moriscos.",
+   "gist_en": "The witnesses must not be believed: they are relatives, and Moriscos.",
+   "group_named": "moriscos",
+   "kind": "worth",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_h4b",
+   "text": "m_h4t",
+   "source": "F-199ad7e08a38",
+   "image": 3,
+   "words": "la çedula y carta acordada en que la parte contraria se fundava estava ynpresa",
+   "gist_es": "La orden en que se funda no está impresa.",
+   "gist_en": "The order he relies on is not printed.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "m_h4c",
+   "text": "m_h4t",
+   "source": "F-199ad7e08a38",
+   "image": 3,
+   "words": "tendria mas de onze años",
+   "gist_es": "Tenía más de once años cuando lo cautivaron.",
+   "gist_en": "He was over eleven when he was captured.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_h5a",
+   "text": "m_h5t",
+   "source": "F-199ad7e08a38",
+   "image": 4,
+   "words": "a devida execuçion con efeto como en ella se qontiene",
+   "gist_es": "Se confirma que es libre.",
+   "gist_en": "It is upheld that he is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_h6a",
+   "text": "m_h6t",
+   "source": "F-199ad7e08a38",
+   "image": 4,
+   "words": "avia sido de mas hedad de quinze años",
+   "gist_es": "Tenía más de quince años cuando lo cautivaron.",
+   "gist_en": "He was over fifteen when he was captured.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_h6b",
+   "text": "m_h6t",
+   "source": "F-199ad7e08a38",
+   "image": 4,
+   "words": "en que la parte contraria se fundaba no estaba ynpresa",
+   "gist_es": "La orden no está impresa, y no se puede usar.",
+   "gist_en": "The order is not printed, and cannot be used.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "m_h7a",
+   "text": "m_h7t",
+   "source": "F-199ad7e08a38",
+   "image": 4,
+   "words": "la devemos confirmar y confirmamos",
+   "gist_es": "Se confirma otra vez.",
+   "gist_en": "It is upheld again.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_fra",
+   "text": "m_frt",
+   "source": "F-92a823833682",
+   "image": 3,
+   "words": "declaramos que los dichos moriscos rrebelados que fuesen tomados e cautivados assi honbres como mugeres siendo los honbres mayores de diez años e medio e las mugeres de nueve e medio fuesen e se entendiesen ser esclavos",
+   "gist_es": "Los moriscos que se rebelaron y fueron cautivados son esclavos, desde los diez años y medio los hombres y los nueve y medio las mujeres.",
+   "gist_en": "The Moriscos who rebelled and were captured are slaves, from ten and a half for men and nine and a half for women.",
+   "group_named": "moriscos rrebelados",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_frb",
+   "text": "m_frt",
+   "source": "F-92a823833682",
+   "image": 3,
+   "words": "no fueron ni son esclavos de los que los tomaron ni de aquellos a cuyo poder han benido",
+   "gist_es": "Los menores de esa edad no son esclavos, y sus ventas son nulas.",
+   "gist_en": "Those under that age are not slaves, and their sales are void.",
+   "group_named": "moriscos menores",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_frc",
+   "text": "m_frt",
+   "source": "F-92a823833682",
+   "image": 3,
+   "words": "que pudiesen ser sacados y llevados a otras partes fuera del dicho rreyno de granada e dados e entregados a personas a quien sirbiesen hasta tener hedad de veynte años",
+   "gist_es": "Los menores pueden ser sacados de Granada y dados a personas a quien sirvan hasta los veinte años.",
+   "gist_en": "The under-aged may be taken out of Granada and given to people whom they serve until they are twenty.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_frd",
+   "text": "m_frt",
+   "source": "F-92a823833682",
+   "image": 3,
+   "words": "para que pudiesen ser ynstruydos y ynseñados y christianamente criados",
+   "gist_es": "Se hace para enseñarlos y criarlos como cristianos.",
+   "gist_en": "It is done so that they be taught and raised as Christians.",
+   "kind": "motive",
+   "side": "unclear",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_fre",
+   "text": "m_frt",
+   "source": "F-92a823833682",
+   "image": 3,
+   "words": "los que con maliçia sabiendo e haviendo benido a su notiçia que no se podian vender los herraron vendieron e dispusieron dellos como de esclavos sean punidos e castigados",
+   "gist_es": "Quien los herró o vendió a sabiendas debe ser castigado.",
+   "gist_en": "Whoever knowingly branded or sold them must be punished.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_frf",
+   "text": "m_frt",
+   "source": "F-92a823833682",
+   "image": 3,
+   "words": "no permitan ni den lugar a que con maliçias e calunias e debaxo de titulo e color los dichos moriscos esclavos se ynquieten e desasosieguen",
+   "gist_es": "Los jueces no deben dejar que los esclavos moriscos pleiteen con malicia y molesten a sus dueños.",
+   "gist_en": "Judges must not let Morisco slaves sue in bad faith and trouble their owners.",
+   "group_named": "moriscos esclavos",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_f0a",
+   "text": "m_f0t",
+   "source": "F-92a823833682",
+   "image": 2,
+   "words": "siendo ninnos de menor de hedad de los diez años y medio al ovieso [?] no fuesen cautivos ni esclavos",
+   "gist_es": "La provisión de 1572 dice que los menores de diez años y medio no son esclavos, y su hijo tenía ocho.",
+   "gist_en": "The order of 1572 says that those under ten and a half are not slaves, and his son was eight.",
+   "group_named": "moriscos",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_f1a",
+   "text": "m_f1t",
+   "source": "F-92a823833682",
+   "image": 3,
+   "words": "porque el esclavo de su parte no hera hijo del dicho juan fernandez",
+   "gist_es": "El esclavo del conde no es hijo de Juan Fernández.",
+   "gist_en": "The count's slave is not Juan Fernández's son.",
+   "kind": "status",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_f1b",
+   "text": "m_f1t",
+   "source": "F-92a823833682",
+   "image": 3,
+   "words": "hera de mas hedad de veynte años",
+   "gist_es": "Tenía más de veinte años cuando lo prendieron.",
+   "gist_en": "He was over twenty when he was taken.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_f2a",
+   "text": "m_f2t",
+   "source": "F-92a823833682",
+   "image": 3,
+   "words": "ser libre e no captivo e como persona libre pueda hazer e disponer de si",
+   "gist_es": "Es libre, y puede hacer de sí lo que quiera.",
+   "gist_en": "He is free, and may do with himself as he wishes.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_f3a",
+   "text": "m_f3t",
+   "source": "F-92a823833682",
+   "image": 4,
+   "words": "no havian guardado la ley de dios e no se havia de creer guardaren el juramento",
+   "gist_es": "No hay que creer a los testigos: son moriscos que se alzaron, y quien no guarda la ley de Dios no guarda el juramento.",
+   "gist_en": "The witnesses must not be believed: they are Moriscos who rebelled, and whoever breaks God's law will not keep an oath.",
+   "group_named": "moriscos",
+   "kind": "worth",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_f3b",
+   "text": "m_f3t",
+   "source": "F-92a823833682",
+   "image": 4,
+   "words": "havia sido captibo de buena guerra por el capitan villarta",
+   "gist_es": "Lo cautivó un capitán en buena guerra.",
+   "gist_en": "A captain captured him in a just war.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_f3c",
+   "text": "m_f3t",
+   "source": "F-92a823833682",
+   "image": 4,
+   "words": "havia dentonçes doze años",
+   "gist_es": "Tenía entonces doce años.",
+   "gist_en": "He was then twelve.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "m_f4a",
+   "text": "m_f4t",
+   "source": "F-92a823833682",
+   "image": 4,
+   "words": "quel dicho conde trasportaria y ausentaria a el dicho moço",
+   "gist_es": "El conde se llevaría al muchacho, y el padre quedaría burlado.",
+   "gist_en": "The count would take the boy away, and the father would be cheated.",
+   "kind": "harm",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_f5a",
+   "text": "m_f5t",
+   "source": "F-92a823833682",
+   "image": 4,
+   "words": "juzgo e pronunçio bien y el dicho conde apelo mal",
+   "gist_es": "Se confirma que es libre.",
+   "gist_en": "It is upheld that he is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_f6a",
+   "text": "m_f6t",
+   "source": "F-92a823833682",
+   "image": 5,
+   "words": "hera mayor de quinze años porque le havian cautibado el año pasado de sesenta y nuebe",
+   "gist_es": "Tenía más de quince años: lo cautivaron en 1569, y se puede ver en el libro de su nacimiento.",
+   "gist_en": "He was over fifteen: he was captured in 1569, and the book of his birth shows it.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_f6b",
+   "text": "m_f6t",
+   "source": "F-92a823833682",
+   "image": 5,
+   "words": "todos ellos heran moriscos y no se les havia de dar fee ni credito",
+   "gist_es": "Los testigos del padre son todos moriscos, y no hay que creerlos.",
+   "gist_en": "The father's witnesses are all Moriscos, and must not be believed.",
+   "group_named": "moriscos",
+   "kind": "worth",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_f7a",
+   "text": "m_f7t",
+   "source": "F-92a823833682",
+   "image": 5,
+   "words": "la devemos confirmar y confirmamos en grado de rrebista",
+   "gist_es": "Se confirma otra vez.",
+   "gist_en": "It is upheld again.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_t0a",
+   "text": "m_t0t",
+   "source": "F-1fbd3029c5b2",
+   "image": 2,
+   "words": "siendo como al tienpo hera de siete años poco mas o menos",
+   "gist_es": "Lorenzo tenía unos siete años, y la pragmática lo hace libre.",
+   "gist_en": "Lorenzo was about seven, and the royal order makes him free.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_t1a",
+   "text": "m_t1t",
+   "source": "F-1fbd3029c5b2",
+   "image": 3,
+   "words": "negava el dicho lorenço ser hijo de la parte contraria",
+   "gist_es": "Gabriel no es su padre.",
+   "gist_en": "Gabriel is not his father.",
+   "kind": "status",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_t1b",
+   "text": "m_t1t",
+   "source": "F-1fbd3029c5b2",
+   "image": 3,
+   "words": "hera cautivo en justa guerra e avia cometido delito de rrebelion",
+   "gist_es": "Lo cautivaron en guerra justa, y había cometido delito de rebelión.",
+   "gist_en": "He was captured in a just war, and had committed the crime of rebellion.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_t2a",
+   "text": "m_t2t",
+   "source": "F-1fbd3029c5b2",
+   "image": 3,
+   "words": "devo de declarar e declaro el dicho lorenço ser libre e no esclavo ni sujeto a servidunbre",
+   "gist_es": "Lorenzo es libre.",
+   "gist_en": "Lorenzo is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_t3a",
+   "text": "m_t3t",
+   "source": "F-1fbd3029c5b2",
+   "image": 3,
+   "words": "andava en el campo con los demas que se rrebelaron",
+   "gist_es": "Andaba en el campo con los que se rebelaron.",
+   "gist_en": "He was out in the country with those who rebelled.",
+   "kind": "character",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_t3b",
+   "text": "m_t3t",
+   "source": "F-1fbd3029c5b2",
+   "image": 3,
+   "words": "no hazian fe por ser como heran moriscos",
+   "gist_es": "Los testigos no hacen fe, porque son moriscos.",
+   "gist_en": "The witnesses prove nothing, because they are Moriscos.",
+   "group_named": "moriscos",
+   "kind": "worth",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_t4a",
+   "text": "m_t4t",
+   "source": "F-1fbd3029c5b2",
+   "image": 3,
+   "words": "devemos confirmar e confirmamos [...] su sentençia del dicho corregidor",
+   "gist_es": "Se confirma que es libre.",
+   "gist_en": "It is upheld that he is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_t5a",
+   "text": "m_t5t",
+   "source": "F-1fbd3029c5b2",
+   "image": 4,
+   "words": "la devemos confirmar e confirmamos",
+   "gist_es": "Se confirma otra vez.",
+   "gist_en": "It is upheld again.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_e0a",
+   "text": "m_e0t",
+   "source": "F-00d5142f41f6",
+   "image": 3,
+   "words": "los moriscos abidos en la guerra e rebelion de moriscos de granada que fuesen de edad de asta diez años e medio fuessen libres",
+   "gist_es": "La pragmática hace libres a los moriscos de hasta diez años y medio, y su hijo tenía seis.",
+   "gist_en": "The royal order makes Moriscos of up to ten and a half free, and her son was six.",
+   "group_named": "moriscos",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_e0b",
+   "text": "m_e0t",
+   "source": "F-00d5142f41f6",
+   "image": 3,
+   "words": "por husurpar el dicho su hijo lo abia enbiado a la villa de medina del canpo",
+   "gist_es": "La viuda de Alcocer lo mandó fuera para quedarse con lo que no era suyo.",
+   "gist_en": "Alcocer's widow sent him away to keep what was not hers.",
+   "kind": "motive",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_e1a",
+   "text": "m_e1t",
+   "source": "F-00d5142f41f6",
+   "image": 4,
+   "words": "el dicho alonso no hera hijo de la dicha elbira",
+   "gist_es": "Alonso no es hijo de Elvira.",
+   "gist_en": "Alonso is not Elvira's son.",
+   "kind": "status",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_e1b",
+   "text": "m_e1t",
+   "source": "F-00d5142f41f6",
+   "image": 4,
+   "words": "las madres no tenian a los hijos debaxo de su poderio ni los podian rreibindicar porque el poderio se deçia paternal y no maternal",
+   "gist_es": "Aunque fuera su madre, las madres no tienen poder sobre los hijos ni pueden reclamarlos.",
+   "gist_en": "Even if she were his mother, mothers have no power over their children and cannot claim them.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": true,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_e1c",
+   "text": "m_e1t",
+   "source": "F-00d5142f41f6",
+   "image": 4,
+   "words": "el dicho alonso nunca abia rreclamado ni pedido libertad",
+   "gist_es": "Alonso nunca pidió la libertad.",
+   "gist_en": "Alonso never asked for his freedom.",
+   "kind": "status",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_e1d",
+   "text": "m_e1t",
+   "source": "F-00d5142f41f6",
+   "image": 4,
+   "words": "pues estaba herrado en la cara como esclabo",
+   "gist_es": "Lleva en la cara la marca de esclavo, y por tal se le tiene.",
+   "gist_en": "He bears a slave's brand on his face, and is held as one.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_e2a",
+   "text": "m_e2t",
+   "source": "F-00d5142f41f6",
+   "image": 6,
+   "words": "lo doi e declaro por libre y no sujeto a ninguna serbidunbre",
+   "gist_es": "Alonso es libre.",
+   "gist_en": "Alonso is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_e3a",
+   "text": "m_e3t",
+   "source": "F-00d5142f41f6",
+   "image": 7,
+   "words": "debemos confirmar y confirmamos su juiçio y sentençia del dicho tiniente",
+   "gist_es": "Se confirma que es libre.",
+   "gist_en": "It is upheld that he is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_e4a",
+   "text": "m_e4t",
+   "source": "F-00d5142f41f6",
+   "image": 8,
+   "words": "abian hecho y exerçitado las obras de morisco de rrebelion con mayor passion e obra que los demas moriscos de la rrebelion",
+   "gist_es": "Él y sus padres se rebelaron, y con más pasión que los demás moriscos.",
+   "gist_en": "He and his parents rebelled, and with more passion than the other Moriscos.",
+   "group_named": "morisco de rrebelion",
+   "kind": "character",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_e4b",
+   "text": "m_e4t",
+   "source": "F-00d5142f41f6",
+   "image": 8,
+   "words": "por sentençia passada en cossa juzgada se abia declarado por esclabo perpetuo",
+   "gist_es": "En Granada ya lo declararon esclavo por sentencia, por ser mayor de diez años y medio.",
+   "gist_en": "A ruling in Granada had already declared him a slave, being over ten and a half.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_e4c",
+   "text": "m_e4t",
+   "source": "F-00d5142f41f6",
+   "image": 8,
+   "words": "se abia mandado pagar el quinto que nos abiamos de aber del preçio",
+   "gist_es": "Se pagó al rey el quinto de su precio, como de un esclavo.",
+   "gist_en": "The king's fifth of his price was paid, as for a slave.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_e4d",
+   "text": "m_e4t",
+   "source": "F-00d5142f41f6",
+   "image": 7,
+   "words": "la dicha elbira hernandez no hera madre del dicho alonso y a casso negado que lo fuera no hera parte",
+   "gist_es": "Elvira no es su madre, y aunque lo fuera no puede pedir por él.",
+   "gist_en": "Elvira is not his mother, and even if she were, she could not sue for him.",
+   "kind": "status",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_e5a",
+   "text": "m_e5t",
+   "source": "F-00d5142f41f6",
+   "image": 8,
+   "words": "la dicha su parte solo pretendia que su hijo fuese libre no esclabo",
+   "gist_es": "No reclama a su hijo como cosa suya: solo quiere que sea libre. Y también pleitean él y su curador.",
+   "gist_en": "She does not claim her son as her own: she only wants him free. He and his guardian are suing too.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_e5b",
+   "text": "m_e5t",
+   "source": "F-00d5142f41f6",
+   "image": 8,
+   "words": "el dicho menor nunca abia sido dado por esclabo por sentençia",
+   "gist_es": "Nunca lo declararon esclavo por sentencia.",
+   "gist_en": "No ruling ever declared him a slave.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_e5c",
+   "text": "m_e5t",
+   "source": "F-00d5142f41f6",
+   "image": 8,
+   "words": "al tienpo de la rrebelion de granada hera de seis años",
+   "gist_es": "Tenía seis años, y está probado.",
+   "gist_en": "He was six, and it has been proved.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m_e6a",
+   "text": "m_e6t",
+   "source": "F-00d5142f41f6",
+   "image": 9,
+   "words": "la debemos confirmar y confirmamos",
+   "gist_es": "Se confirma otra vez que es libre.",
+   "gist_en": "It is upheld again that he is free.",
+   "kind": "measure",
+   "side": "for",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  }
+ ],
+ "links": [
+  {
+   "from": "v_b1a",
+   "to": "v_b0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_b1b",
+   "to": "v_b0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_b2a",
+   "to": "v_b0a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_b2a",
+   "to": "v_b1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_b3a",
+   "to": "v_b0b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_b3b",
+   "to": "v_b0c",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_b4a",
+   "to": "v_b3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_b4a",
+   "to": "v_b3b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_d1a",
+   "to": "v_d0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_d1b",
+   "to": "v_d0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_d1c",
+   "to": "v_d0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_d1d",
+   "to": "v_d0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_d2a",
+   "to": "v_d0a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_d2a",
+   "to": "v_d1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_d3a",
+   "to": "v_d2a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_d4a",
+   "to": "v_d1a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_d4b",
+   "to": "v_d1a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_d5a",
+   "to": "v_d3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_d5a",
+   "to": "v_d4a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_d5a",
+   "to": "v_d4b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "v_d5b",
+   "to": "v_d1d",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a1a",
+   "to": "m_a0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a2a",
+   "to": "m_a0a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a2a",
+   "to": "m_a1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a2b",
+   "to": "m_a0a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a2b",
+   "to": "m_a1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a3b",
+   "to": "m_a0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a3c",
+   "to": "m_a0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a4a",
+   "to": "m_a3b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a4b",
+   "to": "m_a3b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a4c",
+   "to": "m_a1b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a5a",
+   "to": "m_a4a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a6a",
+   "to": "m_a3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a6a",
+   "to": "m_a3b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a7a",
+   "to": "m_a0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a7b",
+   "to": "m_a4b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a7c",
+   "to": "m_a0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a8a",
+   "to": "m_a7a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a8a",
+   "to": "m_a7b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_a8a",
+   "to": "m_a7c",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_s1a",
+   "to": "m_s0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_s1b",
+   "to": "m_s0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_s1c",
+   "to": "m_s0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_s1d",
+   "to": "m_s0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_s1e",
+   "to": "m_s0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_s2a",
+   "to": "m_s1e",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_s2b",
+   "to": "m_s1b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_s3a",
+   "to": "m_s1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_s3a",
+   "to": "m_s1b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_s3a",
+   "to": "m_s1d",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_s3a",
+   "to": "m_s2a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_s3a",
+   "to": "m_s2b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_s4a",
+   "to": "m_s1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_s4a",
+   "to": "m_s1b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_s4a",
+   "to": "m_s2a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h1a",
+   "to": "m_h0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h1b",
+   "to": "m_h0c",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h1c",
+   "to": "m_h0b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h2a",
+   "to": "m_h0a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h2a",
+   "to": "m_h0b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h2a",
+   "to": "m_h1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h2a",
+   "to": "m_h1b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h2a",
+   "to": "m_h1c",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h3a",
+   "to": "m_h1c",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h4b",
+   "to": "m_h0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h4c",
+   "to": "m_h0b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h5a",
+   "to": "m_h3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h5a",
+   "to": "m_h4a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h5a",
+   "to": "m_h4b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h5a",
+   "to": "m_h4c",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h6a",
+   "to": "m_h3a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h6b",
+   "to": "m_h0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h7a",
+   "to": "m_h6a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_h7a",
+   "to": "m_h6b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_f1a",
+   "to": "m_f0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_f1b",
+   "to": "m_f0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_f2a",
+   "to": "m_f0a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_f2a",
+   "to": "m_f1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_f2a",
+   "to": "m_f1b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_f3b",
+   "to": "m_f0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_f3c",
+   "to": "m_f0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_f5a",
+   "to": "m_f3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_f5a",
+   "to": "m_f3b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_f5a",
+   "to": "m_f3c",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_f6a",
+   "to": "m_f0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_f7a",
+   "to": "m_f6a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_f7a",
+   "to": "m_f6b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_t1a",
+   "to": "m_t0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_t1b",
+   "to": "m_t0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_t2a",
+   "to": "m_t0a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_t2a",
+   "to": "m_t1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_t2a",
+   "to": "m_t1b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_t3a",
+   "to": "m_t0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_t4a",
+   "to": "m_t3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_t4a",
+   "to": "m_t3b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_t5a",
+   "to": "m_t3a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_t5a",
+   "to": "m_t3b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e1a",
+   "to": "m_e0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e1b",
+   "to": "m_e0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e1c",
+   "to": "m_e0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e1d",
+   "to": "m_e0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e2a",
+   "to": "m_e0a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e2a",
+   "to": "m_e1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e2a",
+   "to": "m_e1b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e2a",
+   "to": "m_e1c",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e2a",
+   "to": "m_e1d",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e3a",
+   "to": "m_e1a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e3a",
+   "to": "m_e1b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e3a",
+   "to": "m_e1d",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e4a",
+   "to": "m_e0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e4b",
+   "to": "m_e0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e4c",
+   "to": "m_e0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e4d",
+   "to": "m_e0a",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e5a",
+   "to": "m_e1b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e5a",
+   "to": "m_e4d",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e5b",
+   "to": "m_e4b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e5c",
+   "to": "m_e4b",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e6a",
+   "to": "m_e4a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e6a",
+   "to": "m_e4b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e6a",
+   "to": "m_e4c",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e6a",
+   "to": "m_e4d",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e6a",
+   "to": "m_e5a",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e6a",
+   "to": "m_e5b",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "m_e6a",
+   "to": "m_e5c",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  }
+ ],
+ "readings": []
+}

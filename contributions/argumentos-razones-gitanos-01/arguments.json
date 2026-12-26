@@ -1,0 +1,383 @@
+{
+ "schema": 1,
+ "batch": "argumentos-razones-gitanos-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-26",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "argumentos-razones-gitanos-01/report.md"
+ ],
+ "notes": "Un solo lector, sobre ediciones impresas. El número de imagen es el de la hoja o la página del libro.",
+ "texts": [
+  {
+   "key": "p99",
+   "source": "F-3eab2dd92f39",
+   "images": [
+    92
+   ],
+   "speaker": "Fernando e Isabel, reyes",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "to_whom": "los egipcianos",
+   "kind": "order",
+   "date": "1499-03-04",
+   "place": "Madrid",
+   "reasons": "given",
+   "note_es": "El número de imagen es el de la hoja o la página del libro impreso."
+  },
+  {
+   "key": "t25",
+   "source": "F-28dbaf1666a5",
+   "images": [
+    437
+   ],
+   "speaker": "Los procuradores de las Cortes de Toledo",
+   "composed_by": "not_stated",
+   "reaches_us": "copied",
+   "to_whom": "el rey",
+   "kind": "petition",
+   "date": "1525",
+   "place": "Toledo",
+   "asks_es": "Que se cumpla la pragmática y no se den licencias contra ella.",
+   "asks_en": "That the order be applied and no licences be given against it.",
+   "note_es": "El número de imagen es el de la hoja o la página del libro impreso."
+  },
+  {
+   "key": "t25r",
+   "source": "F-28dbaf1666a5",
+   "images": [
+    437
+   ],
+   "speaker": "El rey, respuesta a la petición",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "to_whom": "las Cortes",
+   "kind": "order",
+   "date": "1525",
+   "place": "Toledo",
+   "answers": [
+    "t25"
+   ],
+   "reasons": "none_given",
+   "note_es": "El número de imagen es el de la hoja o la página del libro impreso."
+  },
+  {
+   "key": "m28",
+   "source": "F-28dbaf1666a5",
+   "images": [
+    515
+   ],
+   "speaker": "Los procuradores de las Cortes de Madrid",
+   "composed_by": "not_stated",
+   "reaches_us": "copied",
+   "to_whom": "el rey",
+   "kind": "petition",
+   "date": "1528",
+   "place": "Madrid",
+   "asks_es": "Que se cumplan las pragmáticas.",
+   "asks_en": "That the orders be applied.",
+   "note_es": "El número de imagen es el de la hoja o la página del libro impreso."
+  },
+  {
+   "key": "m34",
+   "source": "F-28dbaf1666a5",
+   "images": [
+    618
+   ],
+   "speaker": "Los procuradores de las Cortes de Madrid",
+   "composed_by": "not_stated",
+   "reaches_us": "copied",
+   "to_whom": "el rey",
+   "kind": "petition",
+   "date": "1534",
+   "place": "Madrid",
+   "asks_es": "Que se cumpla la pragmática y se anulen las licencias.",
+   "asks_en": "That the order be applied and the licences be revoked.",
+   "note_es": "El número de imagen es el de la hoja o la página del libro impreso."
+  },
+  {
+   "key": "v42",
+   "source": "F-c9d5499848b0",
+   "images": [
+    253
+   ],
+   "speaker": "La ciudad de Salamanca, instrucción a sus procuradores",
+   "composed_by": "not_stated",
+   "reaches_us": "copied",
+   "to_whom": "los procuradores de Salamanca",
+   "kind": "petition",
+   "date": "1542",
+   "place": "Salamanca",
+   "asks_es": "Que pidan que se cumplan las leyes y se anulen las licencias.",
+   "asks_en": "That they ask for the laws to be applied and the licences revoked.",
+   "note_es": "El número de imagen es el de la hoja o la página del libro impreso."
+  },
+  {
+   "key": "m51",
+   "source": "F-c9d5499848b0",
+   "images": [
+    558
+   ],
+   "speaker": "Los procuradores de las Cortes de Madrid",
+   "composed_by": "not_stated",
+   "reaches_us": "copied",
+   "to_whom": "el rey",
+   "kind": "petition",
+   "date": "1551",
+   "place": "Madrid",
+   "asks_es": "Que se cumpla lo mandado y no se den licencias.",
+   "asks_en": "That the rules be applied and no licences be given.",
+   "note_es": "El número de imagen es el de la hoja o la página del libro impreso."
+  }
+ ],
+ "arguments": [
+  {
+   "key": "p99a",
+   "text": "p99",
+   "source": "F-3eab2dd92f39",
+   "image": 92,
+   "words": "sin tener officios ni otra manera de bivir alguna de que vos mantengays",
+   "group_named": "egypcianos",
+   "gist_es": "No tienen oficio ni otra forma de mantenerse.",
+   "gist_en": "They have no trade or other way to support themselves.",
+   "kind": "character",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "p99b",
+   "text": "p99",
+   "source": "F-3eab2dd92f39",
+   "image": 92,
+   "words": "salvo pidiendo limosnas e hurtando e trafagando, engañando e faziendo vos fechiceros e adevinos",
+   "gist_es": "Viven de pedir, hurtar, engañar y adivinar.",
+   "gist_en": "They live by begging, stealing, cheating and telling fortunes.",
+   "kind": "harm",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "p99c",
+   "text": "p99",
+   "source": "F-3eab2dd92f39",
+   "image": 92,
+   "words": "seyendo como soys los mas de vosotros personas dispuestas para trabajar o servir a otros",
+   "gist_es": "Los más podrían trabajar o servir, y no lo hacen.",
+   "gist_en": "Most of them could work or serve, and do not.",
+   "kind": "character",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "p99d",
+   "text": "p99",
+   "source": "F-3eab2dd92f39",
+   "image": 92,
+   "words": "muchos de nuestros subditos reciben dello agravio e mal exemplo e son damnificados de vosotros",
+   "gist_es": "Dañan a los súbditos y les dan mal ejemplo.",
+   "gist_en": "They harm the king's subjects and set them a bad example.",
+   "kind": "harm",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "p99e",
+   "text": "p99",
+   "source": "F-3eab2dd92f39",
+   "image": 92,
+   "words": "cada uno de vos bivays por officios conocidos",
+   "gist_es": "Que tomen oficio o señor en sesenta días, o salgan del reino.",
+   "gist_en": "They must take a trade or a master within sixty days, or leave the realm.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "p99f",
+   "text": "p99",
+   "source": "F-3eab2dd92f39",
+   "image": 92,
+   "words": "sin embargo de cualquier nuestra carta de seguro",
+   "gist_es": "Quedan revocados los seguros que tuvieran.",
+   "gist_en": "Any safe-conducts that they hold are revoked.",
+   "kind": "right",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t25a",
+   "text": "t25",
+   "source": "F-28dbaf1666a5",
+   "image": 437,
+   "words": "roban los canpos e destruyen las heredades, e matan e hieren a quien se lo defiende",
+   "gist_es": "Roban los campos, y hieren y matan a quien los defiende.",
+   "gist_en": "They rob the fields, and wound and kill whoever defends them.",
+   "kind": "harm",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t25b",
+   "text": "t25",
+   "source": "F-28dbaf1666a5",
+   "image": 437,
+   "words": "en los poblados hurtan e engañan a los que con ellos tratan",
+   "gist_es": "En los pueblos hurtan y engañan.",
+   "gist_en": "In the towns they steal and cheat.",
+   "kind": "harm",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t25c",
+   "text": "t25",
+   "source": "F-28dbaf1666a5",
+   "image": 437,
+   "words": "no tienen otra manera de bivienda",
+   "gist_es": "No tienen otra forma de vivir.",
+   "gist_en": "They have no other way to live.",
+   "kind": "character",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "t25ra",
+   "text": "t25r",
+   "source": "F-28dbaf1666a5",
+   "image": 437,
+   "words": "no sabemos que contra la dicha prematica se aya dado prouisyon ni çedula",
+   "gist_es": "El rey no sabe de ninguna licencia contra la pragmática.",
+   "gist_en": "The king knows of no licence given against the order.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m28a",
+   "text": "m28",
+   "source": "F-28dbaf1666a5",
+   "image": 515,
+   "words": "por ser la gente de la calidad que es",
+   "group_named": "gente de Egito",
+   "gist_es": "Hacen daño por ser la gente que son.",
+   "gist_en": "They do harm because of the kind of people they are.",
+   "kind": "character",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m34a",
+   "text": "m34",
+   "source": "F-28dbaf1666a5",
+   "image": 618,
+   "words": "porque agora andan por el reyno",
+   "group_named": "los de Egypto",
+   "gist_es": "La pragmática no se cumple: andan por el reino.",
+   "gist_en": "The order is not applied: they go about the realm.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "v42a",
+   "text": "v42",
+   "source": "F-c9d5499848b0",
+   "image": 253,
+   "words": "por los grandes daños e hurtos que en ellos fazen",
+   "group_named": "gitanos",
+   "gist_es": "Hacen grandes daños y hurtos.",
+   "gist_en": "They do great harm and theft.",
+   "kind": "harm",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m51a",
+   "text": "m51",
+   "source": "F-c9d5499848b0",
+   "image": 558,
+   "words": "haziendo grandes daños e insultos, e lo que peor es contra la pobre gente",
+   "group_named": "gitanos",
+   "gist_es": "Hacen daño, y sobre todo a la gente pobre.",
+   "gist_en": "They do harm, above all to poor people.",
+   "kind": "harm",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "m51b",
+   "text": "m51",
+   "source": "F-c9d5499848b0",
+   "image": 558,
+   "words": "con licencias particulares andan muchos por el reyno",
+   "group_named": "gitanos",
+   "gist_es": "Muchos andan con licencia, contra lo mandado.",
+   "gist_en": "Many go about with licences, against the rules.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  }
+ ],
+ "links": [
+  {
+   "from": "t25c",
+   "to": "p99a",
+   "kind": "takes_up",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "t25b",
+   "to": "p99b",
+   "kind": "takes_up",
+   "basis": "inferred",
+   "found_by": 1
+  }
+ ],
+ "readings": []
+}
