@@ -17,3 +17,5 @@
 El aviso llegó de otro lector, que leyó en la imagen las mismas palabras que nosotros. La imagen no se ha vuelto a abrir para esta corrección. Que fray Nicolás era hermano del arcediano sale de otra parte del mismo pleito.
 
 Las palabras copiadas, el tipo de argumento y los enlaces no cambian. El informe de [pleitos-libertad-valladolid-03](../pleitos-libertad-valladolid-03/report.md) conserva la frase antigua en `d4b` y en la lista de enlaces.
+
+La corrección se apunta sobre el pleito (E-7c9489e35c22), porque el lote no admite correcciones sobre un argumento. Quien haga la versión tiene que cambiar también las dos frases del argumento.
