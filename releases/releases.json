@@ -2763,7 +2763,7 @@
  {
   "release": "6.0.52",
   "date": "2026-12-26T15:11:57+00:00",
-  "commit": null,
+  "commit": "4e2fc9ff64596ef0d57d521915f366967a72cde8",
   "sha256": "9ff5ddf4b38a9e42ff6fd2c6a63f8aebc4be2a960ffa926c189f813d9f401e6f",
   "tables": 46,
   "columns": 626,
@@ -2818,5 +2818,78 @@
   "schema_changes": {},
   "manifest": "releases/6.0.52/manifest.json",
   "tests": "releases/6.0.52/tests.json"
+ },
+ {
+  "release": "6.0.53",
+  "date": "2026-12-26T16:24:14+00:00",
+  "commit": null,
+  "sha256": "02e51f1c52fc0e885e107ea723cd274ebe9a71c85b0af727654a081c3c7fa950",
+  "tables": 48,
+  "columns": 639,
+  "rows": {
+   "argument_links": 719,
+   "argument_readings": 18,
+   "argument_texts": 255,
+   "arguments": 737,
+   "cases": 11074,
+   "claim_codes": 899,
+   "claim_links": 115,
+   "claim_trades": 7355,
+   "claims": 118623,
+   "collectives": 1485,
+   "corrections": 3127,
+   "entities": 28350,
+   "event_groups": 8626,
+   "event_impacts": 3662,
+   "event_sizes": 6950,
+   "events": 6684,
+   "groups": 89,
+   "harms": 2047,
+   "life_clashes": 1,
+   "life_persons": 39,
+   "life_route_steps": 5,
+   "life_stops": 65,
+   "lives": 13,
+   "measures": 644,
+   "meta": 13,
+   "money": 2586,
+   "names": 26234,
+   "offences": 3784,
+   "outcomes": 3097,
+   "passage_checks": 23,
+   "passage_links": 54334,
+   "passage_locations": 18256,
+   "passages": 17190,
+   "penalties": 2146,
+   "persons": 20181,
+   "place_readings": 58,
+   "places": 2441,
+   "primary_sources": 839,
+   "readings": 1482,
+   "redirects": 21544,
+   "route_steps": 2008,
+   "searches": 22,
+   "source_remarks": 1972,
+   "sources": 4836,
+   "stops": 56915,
+   "translations": 0,
+   "unverified_quotes": 2765,
+   "vocabulary": 1258
+  },
+  "schema_changes": {
+   "new_tables": [
+    "readings",
+    "source_remarks"
+   ],
+   "new_views": [
+    "v_sources"
+   ],
+   "new_codes": [
+    "claim_relation:answers",
+    "reasons_given:left_out_by_edition"
+   ]
+  },
+  "manifest": "releases/6.0.53/manifest.json",
+  "tests": "releases/6.0.53/tests.json"
  }
 ]

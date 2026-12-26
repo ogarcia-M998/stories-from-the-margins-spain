@@ -597,6 +597,14 @@
    "stated_by",
    "note"
   ],
+  "readings": [
+   "source_id",
+   "images_read",
+   "images_not_read",
+   "not_found",
+   "reader",
+   "read_on"
+  ],
   "redirects": [
    "record_id",
    "person_id"
@@ -646,6 +654,15 @@
    "units_with_findings",
    "status",
    "limits"
+  ],
+  "source_remarks": [
+   "source_id",
+   "kind",
+   "value",
+   "other_source_id",
+   "words",
+   "speaker",
+   "reason"
   ],
   "sources": [
    "id",
@@ -747,6 +764,7 @@
   "v_sex_as_reason",
   "v_six_questions",
   "v_sizes",
+  "v_sources",
   "v_stops",
   "v_terms",
   "v_testimony",
@@ -868,6 +886,7 @@
   "case_measure:threatened_penalty",
   "check_result:agrees",
   "check_result:differs",
+  "claim_relation:answers",
   "claim_relation:rests_on",
   "claim_relation:rival_of",
   "claim_relation:same_statement",
@@ -1504,6 +1523,7 @@
   "reality:ordered",
   "reality:versions_differ",
   "reasons_given:given",
+  "reasons_given:left_out_by_edition",
   "reasons_given:none_given",
   "relation:contradicts",
   "relation:not_judged",

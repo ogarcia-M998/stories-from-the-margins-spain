@@ -140,7 +140,8 @@ deed|escritura|
 testament|testamento|
 power_of_attorney|poder|"""),
 reasons_given=_v("""given|las da|The decision gives its reasons
-none_given|no da ninguna|The decision was read whole and gives no reason"""),
+none_given|no da ninguna|The decision was read whole and gives no reason
+left_out_by_edition|la edición la quita|What we read is an edition or a summary that leaves the reasons out. The document may give them: say in the note which edition it is"""),
 argument_kind=_v("""origin|origen|Birth, descent, homeland
 character|carácter o costumbres|Habits, language, way of living
 comparison|comparación|
@@ -837,7 +838,8 @@ contradicts|contradice|"""),
 claim_relation=_v("""superseded_by|sustituido por|the first was so until the second took its place
 rests_on|se apoya en|the first is deduced from the second
 rival_of|rival de|two versions of the same thing
-same_statement|misma declaración|one statement written down twice, by two clerks or in two copies"""),
+same_statement|misma declaración|one statement written down twice, by two clerks or in two copies
+answers|responde a|the first is what somebody answers to the second: a question, a charge or an order"""),
 unverified=_v("""not_shown_as_quotation|no aparece como cita|The words are in the report, but not marked as somebody else's
 in_the_row_of_another_source|en la fila de otra fuente|The words are quoted in the report, but under the reference of another document
 not_literal|no es literal|The report does not have these exact words

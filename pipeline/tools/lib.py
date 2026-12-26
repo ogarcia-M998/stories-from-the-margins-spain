@@ -148,7 +148,7 @@ def parse_measure(s):
     n=lambda x:int(x) if x is not None and x==int(x) else x
     return n(lo),n(hi),u,int(bool(mark) or dots=='|')
 # --- identifiers: given once, written in the file, never computed again
-IDS={'P':'persons','E':'events','C':'collectives'}; ID=re.compile(r'[PEC]-[0-9a-f]{12}'); ANY_ID=re.compile(r'[PECHFT]-[0-9a-f]{12}')
+IDS={'P':'persons','E':'events','C':'collectives'}; ID=re.compile(r'[PEC]-[0-9a-f]{12}'); ANY_ID=re.compile(r'[PECHFT]-[0-9a-f]{12}'); ARG_ID=re.compile(r'A[GT]-[0-9a-f]{12}')   # AG: an argument, AT: a text that carries arguments
 def new_id(pre,taken,*parts):
     """An identifier nobody has. taken: every identifier ever given (the ledger and the files)."""
     n=0

@@ -37,6 +37,8 @@ BAD=[
 ('page is a list',C(subject='a',predicate='occupation',value='x',page=['f.1','f.2'])),
 ('value is an object',C(subject='a',predicate='occupation',value={'a':1})),
 ('speaker_id names nobody',C(subject='a',predicate='group',value='COM.XUETA',speaker='witness',speaker_id='bb')),
+('an answer to a claim that is not there',C(subject='a',predicate='other',value='x',answers=['zz'])),
+('an answer hung from what is only recorded',lambda d:d['claims'].append(dict(d['claims'][0],predicate='other',object=None,value='x',answered_by=['H-000000000000']))),
 ('the same claim twice',lambda d:d['claims'].append(dict(d['claims'][0]))),
 ('possibly the same: a man and a woman',C(subject='a',predicate='possibly_same',object='b',probability=90)),
 ('amount in words',SIZE(aspect='affected',amount='muchísimos',origin='stated')),

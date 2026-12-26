@@ -130,6 +130,8 @@ Record it for anyone. No conflict and no label is needed.
 
 For every case ask: `said_in` (in which act), `decided_by`, `on_behalf_of`, the questions put to witnesses (`modality: asked`), the evidence examined (`proof`), who set it going (`started_by`) and what was at stake (`at_stake`).
 
+**A question and its answer.** The question, the charge or the order is one claim (a question has `modality: asked`, and is never counted). Each answer is another claim, with its own speaker. Join them once: `answers: ["key of the question"]` on the answer, or `answered_by: ["key or H- identifier of the answer", …]` on the question, which also serves for answers that are already in the database. Join only what does answer. What somebody adds without being asked stays without a link, and that shows it.
+
 ## Sizes (`size`, on an event or a collective)
 
 `measures`: `[{"aspect","amount","origin","formula","sex","out_of"}]`, with `speaker`. `amount` has a unit: `300..400 household`, `1500.. person`. `origin`: `stated`, `calculated` or `estimated` (the last two need `formula`). Rival figures are rival claims. **Never use the number of people we have entered as the size of an event.**
@@ -156,8 +158,10 @@ The subject IS the predicate of the object: `isabel mother_of rafael`; `acosta m
 - `[...]` needs a rule in `transcription_rules`: `gap_unread`, `gap_damaged` or `gap_skipped`.
 - A long transcription goes in `passages`. All its words must stand in the report, in the same order, but they need no marks around them there. What is yours ("Imagen 2", "al margen") goes in square brackets. If its words are not in the report, `check_batch.py` gives an error and the build stops. If you read it in a study, `source` is the document and `read_in_source` is the study.
 - A second reading: a new passage with a key, and in `checks`: `{"passage":"T-…","second_passage":"my-key","result":"differs","differing_words":"…","preferred":"my-key","reason":"…"}`. If it was made without seeing the first, `blind: true`.
-- What was read and what was not: `readings`. Something seen only in a search engine: `leads`. It is not data. What stands behind a study, a web page or a catalogue entry (the document it cites, with shelfmark and folio): `primary_sources`, tied to the event or the claim, or to the whole source. It is a reference and not a reading: when somebody reads that document, it becomes a source of its own with its own claims. What somebody says about a document itself (`forged`, `misdated`, `copy`…): `source_remarks`.
+- What was read and what was not: `readings`. In `not_found`, begin with `no consta:` for what the document does not say, and with `se menciona y no se copia:` for a text that it names and does not copy. They are different silences: see [how to read a silence](https://github.com/ogarcia-M998/stories-from-the-margins-spain-db/blob/main/docs/SILENCES.md). Something seen only in a search engine: `leads`. It is not data. What stands behind a study, a web page or a catalogue entry (the document it cites, with shelfmark and folio): `primary_sources`, tied to the event or the claim, or to the whole source. It is a reference and not a reading: when somebody reads that document, it becomes a source of its own with its own claims. What somebody says about a document itself (`forged`, `misdated`, `copy`…): `source_remarks`.
 - `shelfmark` always complete and written the same way. Folio and image go in `page`.
+- **A law comes from an edition: always say which.** The register, a print of the time, the Nueva Recopilación, the Novísima, a modern study: each is a source of its own. Collections of laws cut the motives and change the words. If the reasons are missing because the edition leaves them out, a text of `arguments` has `reasons: left_out_by_edition`, never `none_given`.
+- **Refer to a passage by its identifier (T-…)**, in reports, notes and other projects. Never by its line in `passages.jsonl`: the lines move in every release and the identifiers do not.
 
 ## Complete example
 
