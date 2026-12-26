@@ -48,6 +48,7 @@ Made from the public files themselves: each release is compared with the one bef
 | 6.0.45 | 2026-12-26 | 46 | 626 | new views: `v_group_reading`, `v_six_questions`; new codes: `agent_kind:army_or_police`, `agent_kind:church`, `agent_kind:court`, `agent_kind:crown`, `agent_kind:guild_or_confraternity`, `agent_kind:inquisition`, `agent_kind:kin`, `agent_kind:neighbours`, `agent_kind:not_stated`, `agent_kind:other`, `agent_kind:owner_or_employer`, `agent_kind:town_council`, `concerns_because:charge`, `concerns_because:measure`, `concerns_because:name_in_source`, `concerns_because:name_our_reading`; new columns: `event_impacts.agent_kind`, `events.concerns_because` |
 | 6.0.46 to 6.0.49 | 2026-12-26 | 46 | 626 | Nothing |
 | 6.0.50 | 2026-12-26 | 46 | 626 | new views: `v_evidence_profile` |
+| 6.0.51 | 2026-12-26 | 46 | 626 | Nothing |
 <!-- end -->
 
 The file of release 6.0.6 says inside that it is 6.0.5. That was a mistake. Since then the export refuses to write when the two numbers differ.
