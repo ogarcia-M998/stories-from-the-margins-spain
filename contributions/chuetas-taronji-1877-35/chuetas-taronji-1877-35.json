@@ -1,0 +1,3494 @@
+{
+ "schema": 3,
+ "batch": "chuetas-taronji-1877-35",
+ "study": "xuetas",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "chuetas-taronji-1877-35/report.md"
+ ],
+ "sources": {
+  "tar": {
+   "shelfmark": "Taronjí, «Algo sobre el estado religioso y social de la isla de Mallorca» (Palma, 1877)",
+   "type": "book",
+   "date": "1877",
+   "url": "https://archive.org/details/algosobreelestad00taro/page/n5",
+   "method": "ocr"
+  },
+  "ced": {
+   "shelfmark": "Real cédula de 13 de abril de 1788, que copia las de 1782 y 1785, impresa en Taronjí (1877)",
+   "type": "royal_order",
+   "date": "1788-04-13",
+   "url": "https://archive.org/details/algosobreelestad00taro/page/287",
+   "method": "ocr"
+  },
+  "exp": {
+   "shelfmark": "Exposición de seis presbíteros al obispo Rafael Manso (1850), impresa en Taronjí (1877)",
+   "type": "letter",
+   "date": "1850",
+   "url": "https://archive.org/details/algosobreelestad00taro/page/266",
+   "method": "ocr"
+  },
+  "mau": {
+   "shelfmark": "Miguel Maura, «Una buena causa mal defendida» (29-12-1876), impresa en Taronjí (1877)",
+   "type": "article",
+   "date": "1876-12-29",
+   "url": "https://archive.org/details/algosobreelestad00taro/page/43",
+   "method": "ocr"
+  },
+  "pro": {
+   "shelfmark": "Protesta y Preguntas (Palma, 30-1-1877), impresas en Taronjí (1877)",
+   "type": "press",
+   "date": "1877-01-30",
+   "url": "https://archive.org/details/algosobreelestad00taro/page/125",
+   "method": "ocr"
+  },
+  "dia": {
+   "shelfmark": "Diario de Palma y El Palmesano, 3-10-1856, impresos en Taronjí (1877)",
+   "type": "press",
+   "date": "1856-10-03",
+   "url": "https://archive.org/details/algosobreelestad00taro/page/309",
+   "method": "ocr"
+  }
+ },
+ "persons": {
+  "tar": {
+   "name": "José Taronjí",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Sacerdote chueta de Palma. En septiembre de 1876 no le dejaron predicar por ser «de la Calle». Lo contó en la prensa y en 1877 publicó un libro contra esas exclusiones."
+  },
+  "mau": {
+   "name": "Miguel Maura",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Sacerdote de Palma. En diciembre de 1876 contestó a José Taronjí. Decía que el prejuicio era injusto, pero que había que quitarlo poco a poco y sin gritos."
+  },
+  "eco": {
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Llevaba la parroquia de San Miguel de Palma en 1876. Aceptó que predicara un sacerdote chueta y dos meses después se volvió atrás.",
+   "descriptor": "[Ecónomo de la parroquia de San Miguel de Palma en 1876]"
+  },
+  "jag": {
+   "name": "José Aguiló",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Sacerdote chueta ordenado fuera de Mallorca. En 1810 predicó en el Carmen de Palma y los frailes quemaron el púlpito. Según Taronjí, murió loco."
+  },
+  "fer": {
+   "name": "Padre Ferrer",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Fraile de Palma. Escribió canciones de burla contra las familias chuetas a principios del siglo XIX."
+  },
+  "nad": {
+   "name": "Bernardo Nadal y Crespí",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Obispo de Mallorca, muerto en 1818. Según Taronjí, fue el primero que ordenó en la isla a sacerdotes chuetas."
+  },
+  "des": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Sacerdote mallorquín ordenado en Roma. Al volver no lo admitieron por ser chueta y lo mandaron a Cabrera, donde lo encontró el obispo Nadal.",
+   "descriptor": "[Sacerdote chueta desterrado en Cabrera hacia 1812-1818]"
+  },
+  "pom": {
+   "name": "José Pomar",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Doctor y párroco en Tenerife. En 1824 volvió a Palma y no le dejaron predicar en la Merced por ser chueta. Regresó a Canarias."
+  },
+  "bva": {
+   "name": "Bartolomé Valentí y Forteza",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vecino rico de Palma. En agosto de 1812 dio de comer a 3.871 pobres para celebrar la Constitución. Prestó dinero para la guerra contra los franceses."
+  },
+  "mva": {
+   "name": "Mariano Valentí",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hijo de Bartolomé Valentí. Pagaba cada año una fiesta en la Merced de Palma y en 1824 eligió a un predicador chueta. Perdonó al gobierno la deuda con su padre."
+  },
+  "gta": {
+   "name": "Guillermo Taronjí",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Canónigo de San Antonio Abad, nacido hacia 1704. En 1739 el gobernador lo echó de Mallorca. Mandó en la casa de su orden en Marsella y murió en 1769."
+  },
+  "fta": {
+   "name": "Francisco Taronjí",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hermano de Guillermo. Llevaba como él el hábito de canónigo de San Antonio, recibido en Francia. En 1739 lo echaron de Mallorca."
+  },
+  "jco": {
+   "name": "Juan Cortés",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Llevaba el hábito de canónigo de San Antonio, recibido en Francia. En 1739 el gobernador lo echó de Mallorca con los hermanos Taronjí."
+  },
+  "bma": {
+   "name": "Bernardo María Aguiló y Forteza",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Sacerdote de Mallorca. En mayo de 1825 el rey le dio un beneficio de la Iglesia y en junio se lo quitaron."
+  },
+  "man": {
+   "name": "Rafael Manso",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Obispo de Mallorca desde 1848 y de Zamora desde 1851. Dejó que los jóvenes chuetas estudiaran en el seminario sin vivir en él."
+  },
+  "jpo": {
+   "name": "Juan Pomar",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Sacerdote chueta. En 1850 firmó con otros cinco una carta al obispo Rafael Manso contra el trato que recibían los de la Calle."
+  },
+  "ama": {
+   "name": "Antonio Maura",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Sacerdote chueta. En 1850 firmó con otros cinco una carta al obispo Rafael Manso contra el trato que recibían los de la Calle."
+  },
+  "jma": {
+   "name": "José Maura",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Sacerdote chueta. En 1850 firmó con otros cinco una carta al obispo Rafael Manso contra el trato que recibían los de la Calle."
+  },
+  "fco": {
+   "name": "Francisco Cortés",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Sacerdote chueta. En 1850 firmó con otros cinco una carta al obispo Rafael Manso contra el trato que recibían los de la Calle."
+  },
+  "pva": {
+   "name": "Pedro Nicolás Valls",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Sacerdote chueta. En 1850 firmó con otros cinco una carta al obispo Rafael Manso contra el trato que recibían los de la Calle."
+  },
+  "jfo": {
+   "name": "José Forteza",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Sacerdote chueta. En 1850 firmó con otros cinco una carta al obispo Rafael Manso contra el trato que recibían los de la Calle."
+  },
+  "agu": {
+   "name": "Agustín Cortés",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Miliciano nacional de Palma y abuelo de José Taronjí. En noviembre de 1823 no quería entregar el fusil. Se desmayó y lo entregaron sus amigos."
+  },
+  "icc": {
+   "name": "Ignacio Cortés",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Sacerdote, tío materno de José Taronjí. Se fue de Mallorca por el trato que recibía y fue canónigo en Jalapa, en México. Murió en Barcelona en 1876, cuando volvía."
+  },
+  "bcc": {
+   "name": "Bartolomé Cortés",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Primo de la madre de José Taronjí. Su familia tenía un escudo de nobleza en la tumba, en Santo Domingo de Palma."
+  },
+  "mta": {
+   "name": "Miguel Taronjí",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Sacerdote chueta. José Taronjí dice que murió consumido por lo que le hicieron sufrir."
+  },
+  "ona": {
+   "name": "Onofre Aguiló",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Elegido regidor del Ayuntamiento de Palma en 1836. Era chueta."
+  },
+  "bco": {
+   "name": "Benito Cortés",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Elegido regidor del Ayuntamiento de Palma en 1839. Era chueta."
+  },
+  "pet": {
+   "name": "Petatxo",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Había sido cabo de los realistas. En noviembre de 1823 dirigió a los que saquearon la Platería de Palma."
+  },
+  "l1": {
+   "name": "Francisco Forteza",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Abad de San Vicente, en la Iglesia de Toledo, y elegido obispo de Siracusa en 1676. Murió en 1693. Taronjí lo pone entre los sacerdotes chuetas."
+  },
+  "l2": {
+   "name": "Baltasar Aguiló",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Sacerdote que vivía en Roma. En 1717 recibió un beneficio en la catedral de Mallorca."
+  },
+  "l3": {
+   "name": "Nicolás Valls",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Sacerdote de la catedral de Mallorca en el siglo XVIII. Taronjí lo pone entre los sacerdotes chuetas."
+  },
+  "l4": {
+   "name": "Gabriel Pomar",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Sacerdote. En 1725 recibió un beneficio en la catedral de Mallorca."
+  },
+  "l6": {
+   "name": "Cayetano Aguiló",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Franciscano. Dirigió el convento de Belén y en 1753 el del Santo Sepulcro."
+  },
+  "l7": {
+   "name": "Mariano Aguiló",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Religioso en Italia hacia 1753. Predicó ante el papa."
+  },
+  "l8": {
+   "name": "Juan Pomar",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Juez del tribunal de la Rota, en Roma, por la Corona de Aragón."
+  },
+  "l9": {
+   "name": "José Aguiló",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Franciscano alcantarino. Visitó 27 provincias de su orden."
+  },
+  "l10": {
+   "name": "Justo Pastor Pina",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Sacerdote con un beneficio en la catedral de Mallorca. Murió en 1760."
+  },
+  "gpi": {
+   "name": "Gaspar Pina",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vecino de Palma, fiel a Felipe V. El gobierno del archiduque lo encarceló con sus hijos y les quitó bienes."
+  },
+  "cas": {
+   "name": "Antonio Castellá y Mora",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Profesor de la Escuela Normal de Palma. En febrero de 1877 defendió en la prensa a José Taronjí. No era chueta."
+  },
+  "o0": {
+   "name": "Juan Ramón",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Cestero de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "o1": {
+   "name": "Jaime Fernández",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Escultor de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "o2": {
+   "name": "Bartolomé Arbós",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Peluquero de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "o3": {
+   "name": "Antonio Oliver",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Colchonero de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "o4": {
+   "name": "Francisco Martí",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Platero de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "o5": {
+   "name": "Martin Cañellas",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Colchonero de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "o6": {
+   "name": "Gaspar Carreras",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Barbero de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "o7": {
+   "name": "Rafael Torrens",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Barbero de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "o8": {
+   "name": "Sebastian Jaume",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Barbero de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "o9": {
+   "name": "Fausto Fiol",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Ebanista de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "o10": {
+   "name": "José Sierra",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Cofrero de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "o11": {
+   "name": "Miguel Rodríguez",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Sillero de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "o12": {
+   "name": "Francisco Rodríguez",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Sillero de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "o13": {
+   "name": "Benjamín Grau",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Comerciante de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "o14": {
+   "name": "Ignacio Pomar",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Engastador de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "o15": {
+   "name": "Miguel Ramón",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Cestero de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "o16": {
+   "name": "Antonio García",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Herrero de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "o17": {
+   "name": "Manuel Arias",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Platero de Palma. En enero de 1877 firmó con otros diecisiete una protesta a favor de los sacerdotes chuetas."
+  },
+  "bla": {
+   "name": "Ignacio Aguiló Blandí",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Sacerdote chueta. En abril de 1877 predicó en la parroquia de San Nicolás de Palma, y Taronjí lo contó como una barrera caída."
+  }
+ },
+ "collectives": {
+  "po": {
+   "description_es": "Los 3.871 pobres que comieron en la Rambla de Palma el 23 de agosto de 1812",
+   "type": "other",
+   "sex": "mixed",
+   "place": "Palma de Mallorca",
+   "date": "1812-08-23",
+   "level": "connected",
+   "source": "tar",
+   "page": "p. 256"
+  },
+  "mil": {
+   "description_es": "La Milicia Nacional de Palma, donde entraron muchos chuetas en 1820 y que tuvo que entregar las armas en noviembre de 1823",
+   "type": "other",
+   "sex": "male",
+   "place": "Palma de Mallorca",
+   "date": "1820..1823",
+   "level": "background",
+   "source": "tar",
+   "page": "p. 257"
+  }
+ },
+ "events": {
+  "e88": {
+   "title_es": "El rey declara a los de la Calle aptos para los oficios y para labrar la tierra",
+   "type": "RULE",
+   "date": "1788-04-13",
+   "place": "Aranjuez",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "ced",
+   "page": "p. 296",
+   "description_es": "Es la tercera orden de Carlos III a su favor. Las dos primeras les dejaban vivir donde quisieran y servir en el ejército y en la marina. Esta copia las otras dos enteras.",
+   "speaker": "administration",
+   "places_affected": [
+    {
+     "place": "Mallorca"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "occupation",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "e39": {
+   "title_es": "El gobernador da quince días a tres canónigos chuetas para salir de Mallorca",
+   "type": "MEASURE",
+   "date": "1739",
+   "place": "Palma de Mallorca",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "tar",
+   "page": "p. 264",
+   "description_es": "Guillermo y Francisco Taronjí y Juan Cortés llevaban un hábito religioso que habían recibido en Francia. Taronjí no dice dónde lo leyó ni qué razón dio el gobernador.",
+   "speaker": "scholar",
+   "places_affected": [
+    {
+     "place": "Mallorca"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "e10": {
+   "title_es": "Predica un sacerdote chueta y los frailes del Carmen queman el púlpito",
+   "type": "MEASURE",
+   "date": "1810",
+   "place": "Palma de Mallorca",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "source": "tar",
+   "page": "p. 262",
+   "description_es": "Un gremio encargó a José Aguiló el sermón de San Antonio Abad. El párroco de Santa Eulalia y otras iglesias dijeron que no. Los carmelitas aceptaron. Después nadie quería subir a ese púlpito y lo quemaron ante testigos. Taronjí lo cuenta 67 años más tarde y vio las canciones de burla que escribió un fraile.",
+   "speaker": "scholar",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    },
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "insult",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "e12": {
+   "title_es": "Un chueta da de comer a 3.871 pobres para celebrar la Constitución",
+   "type": "RELIEF",
+   "date": "1812-08-23",
+   "place": "Palma de Mallorca",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "tar",
+   "page": "p. 256",
+   "description_es": "Bartolomé Valentí y Forteza pagó la comida en la Rambla. El poeta Guillermo Roca puso unos versos en la fuente del paseo.",
+   "speaker": "scholar",
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "s12": {
+   "title_es": "Quitan de Santo Domingo los retratos y nombres de los condenados por la Inquisición",
+   "type": "GRACE",
+   "date": "1812",
+   "place": "Palma de Mallorca",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "tar",
+   "page": "p. 257",
+   "description_es": "Los llamaban sambenitos y cubrían dos lados del claustro. Taronjí dice que los quitaron «por decoro».",
+   "speaker": "scholar",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "s14": {
+   "title_es": "Vuelven a colgar los sambenitos en Santo Domingo",
+   "type": "MEASURE",
+   "date": "1814",
+   "place": "Palma de Mallorca",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "tar",
+   "page": "p. 257",
+   "description_es": "Había vuelto el rey y se había acabado la Constitución. Taronjí dice que lo hicieron «por venganza». Siguieron allí hasta 1820.",
+   "speaker": "scholar",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "insult",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "n18": {
+   "title_es": "El obispo Bernardo Nadal ordena en Mallorca a los primeros sacerdotes chuetas",
+   "type": "GRACE",
+   "date": "1812..1818",
+   "place": "Palma de Mallorca",
+   "place_role": "decided",
+   "reality": "alleged",
+   "level": "main",
+   "source": "tar",
+   "page": "p. 263",
+   "description_es": "Hasta entonces tenían que ordenarse fuera. Nadal encontró en Cabrera a uno que se había ordenado en Roma y estaba desterrado. Se lo llevó con él. Lo cuenta Taronjí en 1877. No da nombres.",
+   "speaker": "scholar",
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "date_kind": "within",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "places_affected": [
+    {
+     "place": "Palma de Mallorca"
+    }
+   ]
+  },
+  "d18": {
+   "title_es": "Destierran a Cabrera a un sacerdote chueta ordenado en Roma",
+   "type": "MEASURE",
+   "date": "..1818",
+   "place": "Cabrera (Baleares)",
+   "place_role": "took_effect",
+   "reality": "alleged",
+   "level": "main",
+   "source": "tar",
+   "page": "p. 263",
+   "description_es": "Al volver a Mallorca no quisieron admitirlo. Lo encontró allí el obispo Nadal cuando volvía de Cádiz. Taronjí no dice su nombre.",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "e24": {
+   "title_es": "La policía prohíbe predicar en la Merced a un párroco chueta de Tenerife",
+   "type": "MEASURE",
+   "date": "1824",
+   "place": "Palma de Mallorca",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "tar",
+   "page": "p. 264",
+   "description_es": "Mariano Valentí pagaba la fiesta y tenía derecho a elegir predicador. Eligió a José Pomar. Los mercedarios se negaron, se pidió justicia a la Iglesia y al final la policía prohibió el sermón. Pomar volvió a Canarias.",
+   "speaker": "scholar",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "groups": [
+    "COM.XUETA"
+   ],
+   "places_affected": [
+    {
+     "place": "Palma de Mallorca"
+    }
+   ]
+  },
+  "e25": {
+   "title_es": "Quitan a Bernardo María Aguiló el beneficio que el rey le había dado el mes anterior",
+   "type": "MEASURE",
+   "date": "1825-06-27",
+   "place": "Mallorca",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "tar",
+   "page": "pp. 264-265",
+   "description_es": "Taronjí dice que está en las Gacetas de aquel tiempo. No las hemos buscado todavía.",
+   "speaker": "scholar",
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "worsens",
+     "mechanism": "dispossess",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "groups": [
+    "COM.XUETA"
+   ],
+   "places_affected": [
+    {
+     "place": "Mallorca"
+    }
+   ]
+  },
+  "e36": {
+   "title_es": "Dos chuetas son elegidos regidores de Palma",
+   "type": "ASSOCIATION",
+   "date": "1836..1839",
+   "place": "Palma de Mallorca",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "tar",
+   "page": "p. 259",
+   "description_es": "Onofre Aguiló en 1836 y Benito Cortés en 1839. Taronjí dice que así volvió una costumbre cortada durante dos siglos.",
+   "speaker": "scholar",
+   "date_kind": "several_dates",
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "e50": {
+   "title_es": "Seis sacerdotes chuetas piden al obispo que acabe con el trato que reciben",
+   "type": "OWN_ACTION",
+   "date": "1850",
+   "place": "Palma de Mallorca",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "exp",
+   "page": "p. 271",
+   "description_es": "Dicen que el pueblo ya no se opone y que es el clero el que los aparta. Hablan de más de seis mil familias. Taronjí cree que no eran tantas y recuerda que muchos emigraban.",
+   "speaker": "self",
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "m50": {
+   "title_es": "El obispo deja que los jóvenes chuetas estudien en el seminario, pero sin vivir en él",
+   "type": "MEASURE",
+   "date": "1848..1851",
+   "place": "Palma de Mallorca",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "tar",
+   "page": "p. 265",
+   "description_es": "El obispo Rafael Manso se fue a Zamora en 1851. Taronjí dice que quería hacer más y que no lo dejaron.",
+   "speaker": "scholar",
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "mixed",
+     "mechanism": "admit",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "date_kind": "within",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "places_affected": [
+    {
+     "place": "Palma de Mallorca"
+    }
+   ]
+  },
+  "e56": {
+   "title_es": "Llevan a juicio a unos socios del Círculo Balear y el fallo da la razón a los chuetas",
+   "type": "LAWSUIT",
+   "date": "1856",
+   "place": "Palma de Mallorca",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "source": "tar",
+   "page": "p. 259",
+   "description_es": "Taronjí solo dice que hubo pleito y que el fallo les dio la razón. No quiere contar más ni da nombres.",
+   "speaker": "scholar",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "groups": [
+    "COM.XUETA"
+   ],
+   "places_affected": [
+    {
+     "place": "Palma de Mallorca"
+    }
+   ]
+  },
+  "q56": {
+   "title_es": "Dos periódicos de Palma condenan un libro contra los chuetas",
+   "type": "OWN_ACTION",
+   "date": "1856-10-03",
+   "place": "Palma de Mallorca",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "dia",
+   "page": "pp. 309-310",
+   "description_es": "Se anunciaba La Sinagoga Balear, impreso en Valencia. José María Quadrado, en el Diario de Palma, y los redactores de El Palmesano pidieron que nadie lo comprara. No eran chuetas.",
+   "speaker": "witness",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "e66": {
+   "title_es": "El seminario de Palma obliga a vivir dentro y deja fuera a los chuetas",
+   "type": "MEASURE",
+   "date": "1866",
+   "place": "Palma de Mallorca",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "tar",
+   "page": "p. 95",
+   "description_es": "Una orden mandaba que todo futuro sacerdote viviera en el seminario. A los jóvenes chuetas no los admitieron. José Taronjí era uno de ellos y estudió en Menorca y en Valencia.",
+   "speaker": "self",
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "groups": [
+    "COM.XUETA"
+   ],
+   "places_affected": [
+    {
+     "place": "Palma de Mallorca"
+    }
+   ]
+  },
+  "e72": {
+   "title_es": "La congregación de San Felipe Neri rechaza a José Taronjí por su apellido",
+   "type": "MEASURE",
+   "date": "1872~",
+   "place": "Palma de Mallorca",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "source": "tar",
+   "page": "p. 80",
+   "description_es": "Taronjí culpa a los sacerdotes. Miguel Maura contesta que él y los demás sacerdotes votaron a favor y que lo rechazaron los socios que no eran sacerdotes.",
+   "speaker": "self",
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "groups": [
+    "COM.XUETA"
+   ],
+   "places_affected": [
+    {
+     "place": "Palma de Mallorca"
+    }
+   ]
+  },
+  "e76": {
+   "title_es": "Impiden predicar a José Taronjí en San Miguel por ser de la Calle",
+   "type": "MEASURE",
+   "date": "1876-09",
+   "place": "Palma de Mallorca",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "source": "tar",
+   "page": "p. IX",
+   "description_es": "El encargado de la parroquia lo había aceptado y dos meses después se volvió atrás. Dijo que nunca se había visto y que no querían ser los primeros.",
+   "speaker": "self",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "groups": [
+    "COM.XUETA"
+   ],
+   "places_affected": [
+    {
+     "place": "Palma de Mallorca"
+    }
+   ]
+  },
+  "p76": {
+   "title_es": "Un párroco se opone a que un sacerdote chueta predique en su pueblo",
+   "type": "MEASURE",
+   "date": "1876",
+   "place": "Mallorca",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "source": "tar",
+   "page": "p. 79",
+   "description_es": "El Ayuntamiento le había encargado el sermón. Taronjí no dice qué pueblo ni quién era el sacerdote.",
+   "speaker": "scholar",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "n76": {
+   "title_es": "Unas monjas de Palma no admiten en su escuela a una niña chueta",
+   "type": "MEASURE",
+   "date": "1876..1877-01-10",
+   "place": "Palma de Mallorca",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "source": "tar",
+   "page": "p. 79",
+   "description_es": "Fueron las de la Caridad de San Cayetano. Taronjí dice que pasó hacía unos meses. No da el nombre de la niña.",
+   "speaker": "scholar",
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "date_kind": "within",
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "wed": {
+   "title_es": "Un cura celebra un funeral el día en que su hermana se casa con un chueta",
+   "type": "EVERYDAY",
+   "date": "..1877-01-10",
+   "place": "Mallorca",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "source": "tar",
+   "page": "p. 77",
+   "description_es": "No quiso ir a la boda y pidió a sus parientes que le dieran el pésame. Taronjí lo cuenta como algo reciente y dice «se afirma».",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "impacts": [
+    {
+     "domain": "family",
+     "direction": "worsens",
+     "mechanism": "insult",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "e77": {
+   "title_es": "José Taronjí y Miguel Maura discuten en la prensa si hay que esperar",
+   "type": "OWN_ACTION",
+   "date": "1876-12-24..1877-01-26",
+   "place": "Palma de Mallorca",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "tar",
+   "page": "p. XI",
+   "description_es": "Taronjí publica un artículo el 24 de diciembre. Maura le contesta el 29: tiene razón, pero grita demasiado. Taronjí responde el 10 de enero con un folleto de 5.000 ejemplares. Maura se retira el 25.",
+   "speaker": "self",
+   "date_kind": "duration",
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "w77": {
+   "title_es": "Dieciocho trabajadores de Palma protestan: el pueblo sí está preparado para oír a un cura chueta",
+   "type": "OWN_ACTION",
+   "date": "1877-01-30",
+   "place": "Palma de Mallorca",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "pro",
+   "page": "p. 126",
+   "description_es": "Son barberos, cesteros, colchoneros, plateros y otros. Contestan a Miguel Maura, que había dicho que quizá el público no estaba preparado. Salió en todos los periódicos de Palma, según Taronjí.",
+   "speaker": "complainant",
+   "groups": [
+    "COM.XUETA"
+   ]
+  },
+  "a77": {
+   "title_es": "Un sacerdote chueta predica en la parroquia de San Nicolás de Palma",
+   "type": "EVERYDAY",
+   "date": "1877-04-15",
+   "place": "Palma de Mallorca",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "tar",
+   "page": "p. 335",
+   "description_es": "Taronjí lo añade al final de su libro como una barrera caída.",
+   "speaker": "witness",
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "group_code": "COM.XUETA"
+    }
+   ],
+   "groups": [
+    "COM.XUETA"
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "tar",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. IX",
+   "quote": "La circunstancia de habérseme impedido el ministerio de la predicación en Setiembre de 1876, por el ridículo motivo de ser yo de los que en Mallorca llaman de la Calle",
+   "date": "1876-09",
+   "speaker": "self",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term": "de los que en Mallorca llaman de la Calle"
+  },
+  {
+   "subject": "tar",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. IX",
+   "quote": "La circunstancia de habérseme impedido el ministerio de la predicación en Setiembre de 1876, por el ridículo motivo de ser yo de los que en Mallorca llaman de la Calle",
+   "date": "1876-09",
+   "speaker": "self",
+   "value": "Sacerdote",
+   "note": "Dice que le impidieron predicar.",
+   "term_unconfirmed": "presbítero"
+  },
+  {
+   "subject": "tar",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. IX",
+   "quote": "La circunstancia de habérseme impedido el ministerio de la predicación en Setiembre de 1876, por el ridículo motivo de ser yo de los que en Mallorca llaman de la Calle",
+   "date": "1876-09",
+   "speaker": "self",
+   "object": "e76",
+   "value": "affected"
+  },
+  {
+   "subject": "eco",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 30",
+   "quote": "nunca se ha visto cosa tal en la parroquia; nosotros no debemos ser los primeros en romper la valla",
+   "date": "1876-09",
+   "speaker": "self",
+   "object": "e76",
+   "value": "enforcer"
+  },
+  {
+   "subject": "eco",
+   "predicate": "testimony",
+   "source": "tar",
+   "page": "p. 30",
+   "quote": "nunca se ha visto cosa tal en la parroquia; nosotros no debemos ser los primeros en romper la valla",
+   "date": "1876-09",
+   "speaker": "litigant",
+   "value": "No quería ser el primero en dejar predicar a un chueta"
+  },
+  {
+   "subject": "tar",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. XI",
+   "quote": "Cinco mil ejemplares de mi folleto corrían al punto por todo Mallorca, eran arrebatados de mano en mano",
+   "date": "1877-01-10",
+   "speaker": "self",
+   "object": "e77",
+   "value": "author"
+  },
+  {
+   "subject": "mau",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. XI",
+   "quote": "D. Miguel Maura, en un Comunicado á los periódicos de Palma, dijo que se retiraba de la contienda.",
+   "date": "1876-12-29..1877-01-25",
+   "speaker": "litigant",
+   "date_kind": "within",
+   "object": "e77",
+   "value": "author"
+  },
+  {
+   "subject": "tar",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 80",
+   "quote": "pedí al superior de S. Felipe Neri que me inscribiese en la Congregación del Oficio Parvo de San Felipe",
+   "date": "1872~",
+   "speaker": "self",
+   "object": "e72",
+   "value": "affected"
+  },
+  {
+   "subject": "mau",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 121",
+   "quote": "en aquella ocasión yo voté al Sr. Taronjí, y empleé toda mi influencia para que me siguieran los demás compañeros",
+   "date": "1872~",
+   "speaker": "self",
+   "object": "e72",
+   "value": "mentioned",
+   "note": "Taronjí dice que Maura le dio la respuesta. Maura dice que votó a su favor."
+  },
+  {
+   "subject": "tar",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 95",
+   "quote": "excluyeron en 1866 á todos los jóvenes de la clase desheredada",
+   "date": "1866",
+   "speaker": "self",
+   "object": "e66",
+   "value": "affected"
+  },
+  {
+   "subject": "tar",
+   "predicate": "testimony",
+   "source": "tar",
+   "page": "p. 302",
+   "quote": "Soy de raza oprimida por los poderosos de la tierra.",
+   "date": "1877",
+   "speaker": "self",
+   "value": "Es de raza oprimida por los poderosos"
+  },
+  {
+   "subject": "tar",
+   "predicate": "testimony",
+   "source": "tar",
+   "page": "p. 303",
+   "quote": "me levanto á protestar de las vejaciones que sufrieron mis antepasados",
+   "date": "1877",
+   "speaker": "self",
+   "value": "Protesta por lo que sufrieron sus antepasados"
+  },
+  {
+   "subject": "tar",
+   "predicate": "testimony",
+   "source": "tar",
+   "page": "p. 94",
+   "quote": "En el Instituto, en la enseñanza secundaria, hallé la igualdad",
+   "date": "1877",
+   "speaker": "self",
+   "value": "En el instituto lo trataron como a los demás"
+  },
+  {
+   "subject": "tar",
+   "predicate": "testimony",
+   "source": "tar",
+   "page": "p. 95",
+   "quote": "Yo he vivido algún tiempo en el seminario de Menorca, y en el gran seminario de Valencia. Hallé en esos nobles establecimientos la igualdad",
+   "date": "1877",
+   "speaker": "self",
+   "value": "En los seminarios de Menorca y de Valencia halló igualdad"
+  },
+  {
+   "subject": "tar",
+   "predicate": "testimony",
+   "source": "tar",
+   "page": "p. 142",
+   "quote": "V., de raza privilegiada; yo de raza aborrecida",
+   "date": "1877-02-05",
+   "speaker": "self",
+   "value": "Es de raza aborrecida"
+  },
+  {
+   "subject": "tar",
+   "predicate": "was_in",
+   "source": "tar",
+   "page": "p. 95",
+   "quote": "Yo he vivido algún tiempo en el seminario de Menorca, y en el gran seminario de Valencia. Hallé en esos nobles establecimientos la igualdad",
+   "date": "1866..1876",
+   "speaker": "self",
+   "date_kind": "scope_only",
+   "value": "Menorca",
+   "presence": "lived"
+  },
+  {
+   "subject": "tar",
+   "predicate": "was_in",
+   "source": "tar",
+   "page": "p. 95",
+   "quote": "Yo he vivido algún tiempo en el seminario de Menorca, y en el gran seminario de Valencia. Hallé en esos nobles establecimientos la igualdad",
+   "date": "1866..1876",
+   "speaker": "self",
+   "date_kind": "scope_only",
+   "value": "Valencia",
+   "presence": "lived"
+  },
+  {
+   "subject": "mau",
+   "predicate": "testimony",
+   "source": "mau",
+   "page": "p. 50",
+   "quote": "El mal que se combate es un mal social, inveterado y terco, y por consiguiente su desarraigo no puede ser sino lento y paulatino.",
+   "date": "1876-12-29",
+   "speaker": "self",
+   "value": "El prejuicio solo se puede quitar poco a poco"
+  },
+  {
+   "subject": "mau",
+   "predicate": "testimony",
+   "source": "mau",
+   "page": "p. 47",
+   "quote": "Que esta preocupación hoy día no sólo no tenga razón de ser, sino que perjudique notablemente á los sentimientos y á los deberes cristianos, es una verdad",
+   "date": "1876-12-29",
+   "speaker": "self",
+   "value": "El prejuicio contra los chuetas ya no tiene razón de ser"
+  },
+  {
+   "subject": "mau",
+   "predicate": "testimony",
+   "source": "mau",
+   "page": "p. 50",
+   "quote": "se empeñen obstinadamente en anunciar la palabra de Dios á un público quizá todavía no suficientemente preparado para oírla de sus labios",
+   "date": "1876-12-29",
+   "speaker": "self",
+   "value": "Quizá el público no está preparado para oír predicar a un chueta"
+  },
+  {
+   "subject": "mau",
+   "predicate": "testimony",
+   "source": "tar",
+   "page": "p. 121",
+   "quote": "en aquella ocasión yo voté al Sr. Taronjí, y empleé toda mi influencia para que me siguieran los demás compañeros",
+   "date": "1877-01-25",
+   "speaker": "self",
+   "value": "Votó a favor de Taronjí y los que lo rechazaron no eran sacerdotes"
+  },
+  {
+   "subject": "mau",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. XI",
+   "quote": "D. Miguel Maura, en un Comunicado á los periódicos de Palma, dijo que se retiraba de la contienda.",
+   "date": "1877",
+   "speaker": "litigant",
+   "value": "Sacerdote",
+   "note": "Firma «Miguel Maura, Pro.», es decir, presbítero.",
+   "term_unconfirmed": "presbítero"
+  },
+  {
+   "subject": "icc",
+   "predicate": "relative_of",
+   "source": "tar",
+   "page": "p. 209",
+   "quote": "cuando á mi tío materno D. Ignacio Cortés, se le nombró canónigo de Jalapa, en Méjico, (muerto en Barcelona el año pasado al regresar á Mallorca, su patria), el Gobierno de aquel país le reconoció el título de descendiente del afamado extremeño",
+   "date": "1877",
+   "speaker": "family",
+   "object": "tar",
+   "value": "Tío materno"
+  },
+  {
+   "subject": "icc",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 209",
+   "quote": "cuando á mi tío materno D. Ignacio Cortés, se le nombró canónigo de Jalapa, en Méjico, (muerto en Barcelona el año pasado al regresar á Mallorca, su patria), el Gobierno de aquel país le reconoció el título de descendiente del afamado extremeño",
+   "date": "..1876",
+   "speaker": "family",
+   "date_kind": "scope_only",
+   "value": "Canónigo de Jalapa, en México",
+   "term": "canónigo de Jalapa"
+  },
+  {
+   "subject": "icc",
+   "predicate": "death",
+   "source": "tar",
+   "page": "p. 209",
+   "quote": "cuando á mi tío materno D. Ignacio Cortés, se le nombró canónigo de Jalapa, en Méjico, (muerto en Barcelona el año pasado al regresar á Mallorca, su patria), el Gobierno de aquel país le reconoció el título de descendiente del afamado extremeño",
+   "date": "1876",
+   "speaker": "family",
+   "place": "Barcelona"
+  },
+  {
+   "subject": "icc",
+   "predicate": "other",
+   "source": "tar",
+   "page": "p. 79",
+   "quote": "D. Ignacio Cortés, sacerdote de gran virtud y ciencia, se desterrase voluntariamente de Mallorca, y fuese á encontrar más allá del Occéano, entre los indios de Méjico, el consuelo",
+   "date": "..1876",
+   "speaker": "family",
+   "date_kind": "scope_only",
+   "value": "Se fue de Mallorca por el trato que recibía, según su sobrino"
+  },
+  {
+   "subject": "icc",
+   "predicate": "was_in",
+   "source": "tar",
+   "page": "p. 79",
+   "quote": "D. Ignacio Cortés, sacerdote de gran virtud y ciencia, se desterrase voluntariamente de Mallorca, y fuese á encontrar más allá del Occéano, entre los indios de Méjico, el consuelo",
+   "date": "..1876",
+   "speaker": "family",
+   "date_kind": "scope_only",
+   "value": "Jalapa (México)",
+   "presence": "lived"
+  },
+  {
+   "subject": "icc",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 79",
+   "quote": "D. Ignacio Cortés, sacerdote de gran virtud y ciencia, se desterrase voluntariamente de Mallorca, y fuese á encontrar más allá del Occéano, entre los indios de Méjico, el consuelo",
+   "date": "..1876",
+   "speaker": "family",
+   "date_kind": "scope_only",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "de mi clase",
+   "note": "Es su tío, y lo pone entre los sacerdotes de su clase que murieron locos, enfermos o lejos."
+  },
+  {
+   "subject": "bcc",
+   "predicate": "relative_of",
+   "source": "tar",
+   "page": "pp. 208-209",
+   "quote": "La familia de D. Bartolomé Cortés, primo de mi madre, ostentaba escudo heráldico, sobre su sepulcro del convento de Santo Domingo de Palma",
+   "date": "1877",
+   "speaker": "family",
+   "object": "tar",
+   "value": "Primo de su madre",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "bcc",
+   "predicate": "property",
+   "source": "tar",
+   "page": "pp. 208-209",
+   "quote": "La familia de D. Bartolomé Cortés, primo de mi madre, ostentaba escudo heráldico, sobre su sepulcro del convento de Santo Domingo de Palma",
+   "date": "1877",
+   "speaker": "family",
+   "value": "Su familia tenía una tumba con escudo en Santo Domingo de Palma",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "mta",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "pp. 78-79",
+   "quote": "Por algo fué que D. Miguel Taronjí, sabio sacerdote, de vida ejemplarísima, después de una existencia amargada por horribles padecimientos morales, muriese al fin de consunción, víctima de vuestras preocupaciones.",
+   "date": "..1877",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "Sacerdote",
+   "term": "sacerdote"
+  },
+  {
+   "subject": "mta",
+   "predicate": "death",
+   "source": "tar",
+   "page": "pp. 78-79",
+   "quote": "Por algo fué que D. Miguel Taronjí, sabio sacerdote, de vida ejemplarísima, después de una existencia amargada por horribles padecimientos morales, muriese al fin de consunción, víctima de vuestras preocupaciones.",
+   "date": "..1877",
+   "speaker": "scholar",
+   "date_kind": "unknown",
+   "note": "Dice que murió de consunción y que lo mató el trato recibido."
+  },
+  {
+   "subject": "mta",
+   "predicate": "group",
+   "source": "tar",
+   "page": "pp. 78-79",
+   "quote": "Por algo fué que D. Miguel Taronjí, sabio sacerdote, de vida ejemplarísima, después de una existencia amargada por horribles padecimientos morales, muriese al fin de consunción, víctima de vuestras preocupaciones.",
+   "date": "..1877",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "de mi clase"
+  },
+  {
+   "subject": "agu",
+   "predicate": "relative_of",
+   "source": "tar",
+   "page": "p. 257",
+   "object": "tar",
+   "value": "Abuelo materno",
+   "date": "1877",
+   "speaker": "family",
+   "note": "No transcription: el texto digital está dañado en esta palabra («Mi abuelo mau^no»). Se lee como «materno» porque el hermano de su madre también se llama Cortés. Falta verlo en la imagen."
+  },
+  {
+   "subject": "agu",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 258",
+   "quote": "El nacional se desmayó, y la congoja le impidió entregar el arma; la entregaron por él sus amigos, llenos de tristes presentimientos.",
+   "date": "1823-11-05..1823-11-06",
+   "speaker": "family",
+   "date_kind": "within",
+   "object": "E-d0adde6b8ca2",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "harm_not_stated"
+    }
+   ]
+  },
+  {
+   "subject": "agu",
+   "predicate": "testimony",
+   "source": "tar",
+   "page": "p. 257",
+   "quote": "No me despojaré de mi libertad.",
+   "date": "1823-11-05",
+   "speaker": "family",
+   "value": "No quería entregar el fusil porque era su libertad"
+  },
+  {
+   "subject": "agu",
+   "predicate": "member_of",
+   "source": "tar",
+   "page": "p. 257",
+   "quote": "rodeado de su familia deshecha en llanto, abrazábase al fusil, diciendo que antes que entregarlo tendrían que pasar sobre su cuerpo",
+   "date": "1820..1823-11-05",
+   "speaker": "family",
+   "date_kind": "within",
+   "object": "mil"
+  },
+  {
+   "subject": "agu",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 257",
+   "quote": "rodeado de su familia deshecha en llanto, abrazábase al fusil, diciendo que antes que entregarlo tendrían que pasar sobre su cuerpo",
+   "date": "1823-11-05",
+   "speaker": "family",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "nuestras familias",
+   "note": "Es su abuelo. Cuenta su historia al hablar de la entrada de los chuetas en la Milicia."
+  },
+  {
+   "subject": "pet",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 258",
+   "quote": "capitaneadas por un tal Petatxo, que había sido cabo de realistas, invadieron la Platería, á los gritos de ¡Viva Fernando! ¡Viva la Fe!",
+   "date": "1823-11-06",
+   "speaker": "scholar",
+   "object": "E-d0adde6b8ca2",
+   "value": "accused"
+  },
+  {
+   "subject": "pet",
+   "predicate": "called",
+   "source": "tar",
+   "page": "p. 258",
+   "quote": "capitaneadas por un tal Petatxo, que había sido cabo de realistas, invadieron la Platería, á los gritos de ¡Viva Fernando! ¡Viva la Fe!",
+   "date": "1823-11-06",
+   "speaker": "scholar",
+   "value": "Petatxo",
+   "term": "Petatxo"
+  },
+  {
+   "subject": "pet",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 258",
+   "quote": "capitaneadas por un tal Petatxo, que había sido cabo de realistas, invadieron la Platería, á los gritos de ¡Viva Fernando! ¡Viva la Fe!",
+   "date": "..1823-11-06",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "Cabo de realistas",
+   "term": "cabo de realistas"
+  },
+  {
+   "subject": "jag",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 262",
+   "quote": "El señor Aguiló murió loco.",
+   "date": "1810",
+   "speaker": "scholar",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "de mi clase",
+   "note": "Lo cuenta como ejemplo de lo que sufrieron «los eclesiásticos de mi clase»."
+  },
+  {
+   "subject": "jag",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 261",
+   "quote": "El cura párroco de Santa Eulalia se opuso, y negó el púlpito al nuevo predicador.",
+   "date": "1810",
+   "speaker": "scholar",
+   "value": "Sacerdote",
+   "term": "predicador"
+  },
+  {
+   "subject": "jag",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 261",
+   "quote": "El cura párroco de Santa Eulalia se opuso, y negó el púlpito al nuevo predicador.",
+   "date": "1810",
+   "speaker": "scholar",
+   "object": "e10",
+   "value": "affected"
+  },
+  {
+   "subject": "jag",
+   "predicate": "other",
+   "source": "tar",
+   "page": "p. 262",
+   "quote": "El señor Aguiló murió loco.",
+   "date": "1810..1877",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "Murió loco, según Taronjí"
+  },
+  {
+   "subject": "fer",
+   "predicate": "called",
+   "source": "tar",
+   "page": "p. 262",
+   "quote": "yo he visto las codolades ó canciones que hizo un fraile, el Padre Ferrer, burlándose de nuestras familias",
+   "date": "1810..1877",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "Padre Ferrer",
+   "term": "Padre Ferrer"
+  },
+  {
+   "subject": "fer",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 262",
+   "quote": "yo he visto las codolades ó canciones que hizo un fraile, el Padre Ferrer, burlándose de nuestras familias",
+   "date": "1810..1877",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "object": "e10",
+   "value": "mentioned",
+   "note": "No dice si las canciones se escribieron en 1810."
+  },
+  {
+   "subject": "nad",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 263",
+   "quote": "Y el primer obispo mallorquin que ordenó directamente á personas de la clase desheredada fué D. Bernardo Nadal.",
+   "date": "1812..1818",
+   "speaker": "scholar",
+   "date_kind": "within",
+   "object": "n18",
+   "value": "author"
+  },
+  {
+   "subject": "nad",
+   "predicate": "testimony",
+   "source": "tar",
+   "page": "p. 263",
+   "quote": "Vuecencia haga soldados y yo haré sacerdotes",
+   "date": "1812..1818",
+   "speaker": "scholar",
+   "date_kind": "within",
+   "value": "«Vuecencia haga soldados y yo haré sacerdotes», dijo a un general",
+   "note": "Taronjí lo cuenta de oídas."
+  },
+  {
+   "subject": "nad",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 263",
+   "quote": "Y el primer obispo mallorquin que ordenó directamente á personas de la clase desheredada fué D. Bernardo Nadal.",
+   "date": "1812..1818",
+   "speaker": "scholar",
+   "date_kind": "within",
+   "value": "Obispo de Mallorca",
+   "term": "obispo"
+  },
+  {
+   "subject": "des",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 263",
+   "quote": "me ordené en Roma, y al regresar á Mallorca no quisieron admitirme",
+   "date": "..1818",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "object": "d18",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "expulsion"
+    }
+   ]
+  },
+  {
+   "subject": "des",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 263",
+   "quote": "me ordené en Roma, y al regresar á Mallorca no quisieron admitirme",
+   "date": "..1818",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "Sacerdote ordenado en Roma",
+   "term": "me ordené en Roma"
+  },
+  {
+   "subject": "des",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 263",
+   "quote": "me ordené en Roma, y al regresar á Mallorca no quisieron admitirme",
+   "date": "..1818",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "chueta",
+   "note": "El sacerdote dice «porque soy de» y el texto deja puntos suspensivos. Taronjí lo explica por su clase."
+  },
+  {
+   "subject": "pom",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 263",
+   "quote": "En 1824 vino á Palma el doctor D. José Pomar, cura párroco de una parroquia de Tenerife en Canarias.",
+   "date": "1824",
+   "speaker": "scholar",
+   "value": "Párroco en Tenerife",
+   "term": "cura párroco"
+  },
+  {
+   "subject": "pom",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 264",
+   "quote": "El Intendente de policía prohibió el sermón",
+   "date": "1824",
+   "speaker": "scholar",
+   "object": "e24",
+   "value": "affected"
+  },
+  {
+   "subject": "pom",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 264",
+   "quote": "El Intendente de policía prohibió el sermón",
+   "date": "1824",
+   "speaker": "scholar",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "de mi clase",
+   "note": "Lo cuenta entre los eclesiásticos de su clase."
+  },
+  {
+   "subject": "pom",
+   "predicate": "was_in",
+   "source": "tar",
+   "page": "p. 263",
+   "quote": "En 1824 vino á Palma el doctor D. José Pomar, cura párroco de una parroquia de Tenerife en Canarias.",
+   "date": "1824",
+   "speaker": "scholar",
+   "value": "Palma de Mallorca",
+   "presence": "present"
+  },
+  {
+   "subject": "pom",
+   "predicate": "resides_in",
+   "source": "tar",
+   "page": "p. 263",
+   "quote": "En 1824 vino á Palma el doctor D. José Pomar, cura párroco de una parroquia de Tenerife en Canarias.",
+   "date": "1824",
+   "speaker": "scholar",
+   "value": "Tenerife"
+  },
+  {
+   "subject": "mva",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 263",
+   "quote": "Don Mariano Valentí costeaba anualmente unas cuarenta horas en el convento de la Merced",
+   "date": "1824",
+   "speaker": "scholar",
+   "object": "e24",
+   "value": "petitioner",
+   "note": "Encargó el sermón a José Pomar."
+  },
+  {
+   "subject": "bva",
+   "predicate": "father_of",
+   "source": "tar",
+   "page": "p. 256",
+   "quote": "D. Bartolomé Valentí adelantó al Gobierno cuantiosas sumas para cooperar al alzamiento nacional contra los franceses. Su hijo y sucesor D. Mariano las condonó; por lo cual fué nombrado Caballero de la Orden de San Juan en 1850.",
+   "date": "1812..1850",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "object": "mva"
+  },
+  {
+   "subject": "mva",
+   "predicate": "other",
+   "source": "tar",
+   "page": "p. 256",
+   "quote": "D. Bartolomé Valentí adelantó al Gobierno cuantiosas sumas para cooperar al alzamiento nacional contra los franceses. Su hijo y sucesor D. Mariano las condonó; por lo cual fué nombrado Caballero de la Orden de San Juan en 1850.",
+   "date": "1850",
+   "speaker": "scholar",
+   "value": "Caballero de la Orden de San Juan por perdonar la deuda del gobierno con su padre"
+  },
+  {
+   "subject": "bva",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 256",
+   "quote": "D. Bartolomé Valentí y Forteza dio en la Rambla una abundante comida á todos los pobres que se presentasen: acudieron al convite 3871",
+   "date": "1812-08-23",
+   "speaker": "scholar",
+   "object": "e12",
+   "value": "author"
+  },
+  {
+   "subject": "po",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 256",
+   "quote": "D. Bartolomé Valentí y Forteza dio en la Rambla una abundante comida á todos los pobres que se presentasen: acudieron al convite 3871",
+   "date": "1812-08-23",
+   "speaker": "scholar",
+   "object": "e12",
+   "value": "beneficiary"
+  },
+  {
+   "subject": "bva",
+   "predicate": "property",
+   "source": "tar",
+   "page": "p. 256",
+   "quote": "D. Bartolomé Valentí adelantó al Gobierno cuantiosas sumas para cooperar al alzamiento nacional contra los franceses. Su hijo y sucesor D. Mariano las condonó; por lo cual fué nombrado Caballero de la Orden de San Juan en 1850.",
+   "date": "1808..1814",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "Prestó mucho dinero al gobierno para la guerra contra los franceses"
+  },
+  {
+   "subject": "bva",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 256",
+   "quote": "D. Bartolomé Valentí y Forteza dio en la Rambla una abundante comida á todos los pobres que se presentasen: acudieron al convite 3871",
+   "date": "1812-08-23",
+   "speaker": "scholar",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "hijos oprimidos",
+   "modality": "deduced",
+   "note": "Taronjí no lo llama chueta con esas palabras. Pone su comida como respuesta de los «hijos oprimidos» de Mallorca a la Constitución."
+  },
+  {
+   "subject": "gta",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 264",
+   "quote": "En 1739 mandó el Gobernador que saliesen de la Isla, dentro de quince días, D. Guillermo Taronjí, D. Francisco su hermano, y D. Juan Cortés, que vestían el hábito de canónigos de San Antonio de Viana recibido en Francia.",
+   "date": "1739",
+   "speaker": "scholar",
+   "object": "e39",
+   "value": "affected"
+  },
+  {
+   "subject": "gta",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 264",
+   "quote": "En 1739 mandó el Gobernador que saliesen de la Isla, dentro de quince días, D. Guillermo Taronjí, D. Francisco su hermano, y D. Juan Cortés, que vestían el hábito de canónigos de San Antonio de Viana recibido en Francia.",
+   "date": "1739",
+   "speaker": "scholar",
+   "value": "Canónigo de San Antonio",
+   "term": "canónigos de San Antonio de Viana"
+  },
+  {
+   "subject": "gta",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 264",
+   "quote": "En 1739 mandó el Gobernador que saliesen de la Isla, dentro de quince días, D. Guillermo Taronjí, D. Francisco su hermano, y D. Juan Cortés, que vestían el hábito de canónigos de San Antonio de Viana recibido en Francia.",
+   "date": "1739",
+   "speaker": "scholar",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "de mi clase",
+   "note": "Lo cuenta entre los agravios a los eclesiásticos de su clase."
+  },
+  {
+   "subject": "fta",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 264",
+   "quote": "En 1739 mandó el Gobernador que saliesen de la Isla, dentro de quince días, D. Guillermo Taronjí, D. Francisco su hermano, y D. Juan Cortés, que vestían el hábito de canónigos de San Antonio de Viana recibido en Francia.",
+   "date": "1739",
+   "speaker": "scholar",
+   "object": "e39",
+   "value": "affected"
+  },
+  {
+   "subject": "fta",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 264",
+   "quote": "En 1739 mandó el Gobernador que saliesen de la Isla, dentro de quince días, D. Guillermo Taronjí, D. Francisco su hermano, y D. Juan Cortés, que vestían el hábito de canónigos de San Antonio de Viana recibido en Francia.",
+   "date": "1739",
+   "speaker": "scholar",
+   "value": "Canónigo de San Antonio",
+   "term": "canónigos de San Antonio de Viana"
+  },
+  {
+   "subject": "fta",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 264",
+   "quote": "En 1739 mandó el Gobernador que saliesen de la Isla, dentro de quince días, D. Guillermo Taronjí, D. Francisco su hermano, y D. Juan Cortés, que vestían el hábito de canónigos de San Antonio de Viana recibido en Francia.",
+   "date": "1739",
+   "speaker": "scholar",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "de mi clase",
+   "note": "Lo cuenta entre los agravios a los eclesiásticos de su clase."
+  },
+  {
+   "subject": "jco",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 264",
+   "quote": "En 1739 mandó el Gobernador que saliesen de la Isla, dentro de quince días, D. Guillermo Taronjí, D. Francisco su hermano, y D. Juan Cortés, que vestían el hábito de canónigos de San Antonio de Viana recibido en Francia.",
+   "date": "1739",
+   "speaker": "scholar",
+   "object": "e39",
+   "value": "affected"
+  },
+  {
+   "subject": "jco",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 264",
+   "quote": "En 1739 mandó el Gobernador que saliesen de la Isla, dentro de quince días, D. Guillermo Taronjí, D. Francisco su hermano, y D. Juan Cortés, que vestían el hábito de canónigos de San Antonio de Viana recibido en Francia.",
+   "date": "1739",
+   "speaker": "scholar",
+   "value": "Canónigo de San Antonio",
+   "term": "canónigos de San Antonio de Viana"
+  },
+  {
+   "subject": "jco",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 264",
+   "quote": "En 1739 mandó el Gobernador que saliesen de la Isla, dentro de quince días, D. Guillermo Taronjí, D. Francisco su hermano, y D. Juan Cortés, que vestían el hábito de canónigos de San Antonio de Viana recibido en Francia.",
+   "date": "1739",
+   "speaker": "scholar",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "de mi clase",
+   "note": "Lo cuenta entre los agravios a los eclesiásticos de su clase."
+  },
+  {
+   "subject": "gta",
+   "predicate": "sibling_of",
+   "source": "tar",
+   "page": "p. 264",
+   "quote": "En 1739 mandó el Gobernador que saliesen de la Isla, dentro de quince días, D. Guillermo Taronjí, D. Francisco su hermano, y D. Juan Cortés, que vestían el hábito de canónigos de San Antonio de Viana recibido en Francia.",
+   "date": "1739",
+   "speaker": "scholar",
+   "object": "fta"
+  },
+  {
+   "subject": "gta",
+   "predicate": "death",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "D. Guillermo Taronjí; canónigo regular de San Antonio Abad; fué Comendador de la Casa de Marsella, Visitador de la de Menorca, Consultor del Obispo de Marsella: murió á 26 de Noviembre de 1769, de edad de 65 años.",
+   "date": "1769-11-26",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "gta",
+   "predicate": "age",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "D. Guillermo Taronjí; canónigo regular de San Antonio Abad; fué Comendador de la Casa de Marsella, Visitador de la de Menorca, Consultor del Obispo de Marsella: murió á 26 de Noviembre de 1769, de edad de 65 años.",
+   "date": "1769-11-26",
+   "speaker": "scholar",
+   "value": "65"
+  },
+  {
+   "subject": "gta",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "D. Guillermo Taronjí; canónigo regular de San Antonio Abad; fué Comendador de la Casa de Marsella, Visitador de la de Menorca, Consultor del Obispo de Marsella: murió á 26 de Noviembre de 1769, de edad de 65 años.",
+   "date": "1739..1769",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "Comendador de la casa de San Antonio en Marsella",
+   "term": "Comendador de la Casa de Marsella"
+  },
+  {
+   "subject": "l1",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "D. Francisco Forteza; Abad de San Vicente (dignidad de la Iglesia de Toledo), Vicario general de Madrid y su partido, electo obispo de Siracusa en Sicilia en 1676; murió en 1693.",
+   "date": "1676..1693",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "Abad de San Vicente, en la Iglesia de Toledo",
+   "term": "Abad de San Vicente"
+  },
+  {
+   "subject": "l1",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "Hé aquí una lista de personas notables que han ocupado honrosos puestos, en la Iglesia, después de 1691, generalmente fuera de la Isla",
+   "date": "1691..1877",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "nuestras familias",
+   "modality": "deduced",
+   "note": "Taronjí lo pone en su lista de personas notables de las familias chuetas. No da más prueba. Este ya tenía cargos en 1676, antes de los autos de 1691 y fuera de Mallorca, así que puede no ser de esas familias."
+  },
+  {
+   "subject": "l2",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "D. Baltasar Aguiló, Presbítero residente en Roma; tomó posesión de un Beneficio en la Catedral en 15 de Mayo de 1717.",
+   "date": "1717-05-15",
+   "speaker": "scholar",
+   "value": "Sacerdote con beneficio en la catedral de Mallorca",
+   "term": "Presbítero"
+  },
+  {
+   "subject": "l2",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "Hé aquí una lista de personas notables que han ocupado honrosos puestos, en la Iglesia, después de 1691, generalmente fuera de la Isla",
+   "date": "1691..1877",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "nuestras familias",
+   "modality": "deduced",
+   "note": "Taronjí lo pone en su lista de personas notables de las familias chuetas. No da más prueba."
+  },
+  {
+   "subject": "l3",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "D. Nicolás Valls, Pro.; Beneficiado y cústos de la Santa Iglesia.",
+   "date": "1691..1800",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "Sacerdote con beneficio en la catedral de Mallorca",
+   "term": "Beneficiado"
+  },
+  {
+   "subject": "l3",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "Hé aquí una lista de personas notables que han ocupado honrosos puestos, en la Iglesia, después de 1691, generalmente fuera de la Isla",
+   "date": "1691..1877",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "nuestras familias",
+   "modality": "deduced",
+   "note": "Taronjí lo pone en su lista de personas notables de las familias chuetas. No da más prueba."
+  },
+  {
+   "subject": "l4",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "D. Gabriel Pomar, Pro.; tomó posesión de un Beneficio en la Catedral en 31 de Enero de 1725.",
+   "date": "1725-01-31",
+   "speaker": "scholar",
+   "value": "Sacerdote con beneficio en la catedral de Mallorca",
+   "term": "Beneficio en la Catedral"
+  },
+  {
+   "subject": "l4",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "Hé aquí una lista de personas notables que han ocupado honrosos puestos, en la Iglesia, después de 1691, generalmente fuera de la Isla",
+   "date": "1691..1877",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "nuestras familias",
+   "modality": "deduced",
+   "note": "Taronjí lo pone en su lista de personas notables de las familias chuetas. No da más prueba."
+  },
+  {
+   "subject": "l6",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "pp. 250-251",
+   "quote": "R. P. Fray Cayetano Aguiló, de la Orden de San Francisco de Asís: guardián del convento de Belén",
+   "date": "..1753-08-15",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "Franciscano, guardián del convento de Belén",
+   "term": "guardián del convento de Belén"
+  },
+  {
+   "subject": "l6",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "Hé aquí una lista de personas notables que han ocupado honrosos puestos, en la Iglesia, después de 1691, generalmente fuera de la Isla",
+   "date": "1691..1877",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "nuestras familias",
+   "modality": "deduced",
+   "note": "Taronjí lo pone en su lista de personas notables de las familias chuetas. No da más prueba."
+  },
+  {
+   "subject": "l7",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 251",
+   "quote": "R. P. Mariano Aguiló, en la misma época; predicador de S. S., de la congregación de clérigos regulares de San Pablo, en Italia.",
+   "date": "1753~",
+   "speaker": "scholar",
+   "value": "Clérigo regular de San Pablo, en Italia",
+   "term": "predicador de S. S."
+  },
+  {
+   "subject": "l7",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "Hé aquí una lista de personas notables que han ocupado honrosos puestos, en la Iglesia, después de 1691, generalmente fuera de la Isla",
+   "date": "1691..1877",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "nuestras familias",
+   "modality": "deduced",
+   "note": "Taronjí lo pone en su lista de personas notables de las familias chuetas. No da más prueba."
+  },
+  {
+   "subject": "l8",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 251",
+   "quote": "D. Juan Pomar; auditor de la Rota por la corona de Aragón, en tiempo del cardenal Despuig.",
+   "date": "1785..1800",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "Auditor de la Rota por la Corona de Aragón",
+   "term": "auditor de la Rota"
+  },
+  {
+   "subject": "l8",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "Hé aquí una lista de personas notables que han ocupado honrosos puestos, en la Iglesia, después de 1691, generalmente fuera de la Isla",
+   "date": "1691..1877",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "nuestras familias",
+   "modality": "deduced",
+   "note": "Taronjí lo pone en su lista de personas notables de las familias chuetas. No da más prueba."
+  },
+  {
+   "subject": "l9",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 251",
+   "quote": "M. R. P. Fray José Aguiló, Alcantarino, visitador de 27 provincias de su orden.",
+   "date": "1691..1800",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "Franciscano alcantarino, visitador de 27 provincias",
+   "term": "visitador de 27 provincias"
+  },
+  {
+   "subject": "l9",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "Hé aquí una lista de personas notables que han ocupado honrosos puestos, en la Iglesia, después de 1691, generalmente fuera de la Isla",
+   "date": "1691..1877",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "nuestras familias",
+   "modality": "deduced",
+   "note": "Taronjí lo pone en su lista de personas notables de las familias chuetas. No da más prueba."
+  },
+  {
+   "subject": "l10",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 251",
+   "quote": "D. Justo Pastor Pina; beneficiado en la Catedral, muerto en 3 Setiembre 1760.",
+   "date": "..1760-09-03",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "Sacerdote con beneficio en la catedral de Mallorca",
+   "term": "beneficiado en la Catedral"
+  },
+  {
+   "subject": "l10",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "Hé aquí una lista de personas notables que han ocupado honrosos puestos, en la Iglesia, después de 1691, generalmente fuera de la Isla",
+   "date": "1691..1877",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "nuestras familias",
+   "modality": "deduced",
+   "note": "Taronjí lo pone en su lista de personas notables de las familias chuetas. No da más prueba."
+  },
+  {
+   "subject": "l1",
+   "predicate": "death",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "D. Francisco Forteza; Abad de San Vicente (dignidad de la Iglesia de Toledo), Vicario general de Madrid y su partido, electo obispo de Siracusa en Sicilia en 1676; murió en 1693.",
+   "date": "1693",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "l10",
+   "predicate": "death",
+   "source": "tar",
+   "page": "p. 251",
+   "quote": "D. Justo Pastor Pina; beneficiado en la Catedral, muerto en 3 Setiembre 1760.",
+   "date": "1760-09-03",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "bma",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "pp. 264-265",
+   "quote": "En 27 de Junio de 1825 D. Bernardo María Aguiló y Forteza, Pbro., fué despojado injustamente de un beneficio real que le había concedido Fernando VII en 10 de Mayo del mismo año",
+   "date": "1825-06-27",
+   "speaker": "scholar",
+   "object": "e25",
+   "value": "affected"
+  },
+  {
+   "subject": "bma",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "pp. 264-265",
+   "quote": "En 27 de Junio de 1825 D. Bernardo María Aguiló y Forteza, Pbro., fué despojado injustamente de un beneficio real que le había concedido Fernando VII en 10 de Mayo del mismo año",
+   "date": "1825",
+   "speaker": "scholar",
+   "value": "Sacerdote",
+   "term": "Pbro."
+  },
+  {
+   "subject": "bma",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "la bisabuela del padre de D. Bernardo María Aguiló y Forteza, presbítero de principios de este siglo, fué en el coche del marques Dameto en compañía de una señora de dicha casa á presenciar el auto de Fe",
+   "date": "1825",
+   "speaker": "scholar",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "nuestras familias",
+   "note": "Taronjí añade que ningún pariente suyo murió en 1691. Lo deduce porque su bisabuela fue en coche a ver el auto."
+  },
+  {
+   "subject": "bma",
+   "predicate": "other",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "la bisabuela del padre de D. Bernardo María Aguiló y Forteza, presbítero de principios de este siglo, fué en el coche del marques Dameto en compañía de una señora de dicha casa á presenciar el auto de Fe",
+   "date": "1691",
+   "speaker": "scholar",
+   "value": "Una antepasada suya fue en el coche del marqués a ver las hogueras de 1691",
+   "note": "Era la bisabuela de su padre. Lo dice una nota que un amigo dio a Taronjí."
+  },
+  {
+   "subject": "man",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 265",
+   "quote": "Aun tuvo tiempo de disponer que los jóvenes aspirantes al Sacerdocio cursasen sus estudios en el seminario como externos.",
+   "date": "1848..1851",
+   "speaker": "scholar",
+   "date_kind": "within",
+   "object": "m50",
+   "value": "author"
+  },
+  {
+   "subject": "man",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 265",
+   "quote": "Aun tuvo tiempo de disponer que los jóvenes aspirantes al Sacerdocio cursasen sus estudios en el seminario como externos.",
+   "date": "1848..1851",
+   "speaker": "scholar",
+   "date_kind": "within",
+   "value": "Obispo de Mallorca",
+   "term_unconfirmed": "presbítero"
+  },
+  {
+   "subject": "jpo",
+   "predicate": "takes_part_in",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "self",
+   "object": "e50",
+   "value": "author"
+  },
+  {
+   "subject": "jpo",
+   "predicate": "occupation",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "self",
+   "value": "Sacerdote",
+   "term": "Pbro."
+  },
+  {
+   "subject": "jpo",
+   "predicate": "group",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "scholar",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "de mi clase",
+   "note": "Taronjí presenta a los seis como «los presbíteros de mi clase»."
+  },
+  {
+   "subject": "ama",
+   "predicate": "takes_part_in",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "self",
+   "object": "e50",
+   "value": "author"
+  },
+  {
+   "subject": "ama",
+   "predicate": "occupation",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "self",
+   "value": "Sacerdote",
+   "term": "Pbro."
+  },
+  {
+   "subject": "ama",
+   "predicate": "group",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "scholar",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "de mi clase",
+   "note": "Taronjí presenta a los seis como «los presbíteros de mi clase»."
+  },
+  {
+   "subject": "jma",
+   "predicate": "takes_part_in",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "self",
+   "object": "e50",
+   "value": "author"
+  },
+  {
+   "subject": "jma",
+   "predicate": "occupation",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "self",
+   "value": "Sacerdote",
+   "term": "Pbro."
+  },
+  {
+   "subject": "jma",
+   "predicate": "group",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "scholar",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "de mi clase",
+   "note": "Taronjí presenta a los seis como «los presbíteros de mi clase»."
+  },
+  {
+   "subject": "fco",
+   "predicate": "takes_part_in",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "self",
+   "object": "e50",
+   "value": "author"
+  },
+  {
+   "subject": "fco",
+   "predicate": "occupation",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "self",
+   "value": "Sacerdote",
+   "term": "Pbro."
+  },
+  {
+   "subject": "fco",
+   "predicate": "group",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "scholar",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "de mi clase",
+   "note": "Taronjí presenta a los seis como «los presbíteros de mi clase»."
+  },
+  {
+   "subject": "pva",
+   "predicate": "takes_part_in",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "self",
+   "object": "e50",
+   "value": "author"
+  },
+  {
+   "subject": "pva",
+   "predicate": "occupation",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "self",
+   "value": "Sacerdote",
+   "term": "Pbro."
+  },
+  {
+   "subject": "pva",
+   "predicate": "group",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "scholar",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "de mi clase",
+   "note": "Taronjí presenta a los seis como «los presbíteros de mi clase»."
+  },
+  {
+   "subject": "jfo",
+   "predicate": "takes_part_in",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "self",
+   "object": "e50",
+   "value": "author"
+  },
+  {
+   "subject": "jfo",
+   "predicate": "occupation",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "self",
+   "value": "Sacerdote",
+   "term": "Pbro."
+  },
+  {
+   "subject": "jfo",
+   "predicate": "group",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "scholar",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "de mi clase",
+   "note": "Taronjí presenta a los seis como «los presbíteros de mi clase»."
+  },
+  {
+   "subject": "jpo",
+   "predicate": "testimony",
+   "source": "exp",
+   "page": "p. 267",
+   "quote": "ahí tenéis, Ilmo. Sr., el enormísimo pecado que cometieron los que se dicen de la Calle, creídos de público descendientes de aquellos convertidos, y que el que menos puede contar en el día ocho ascendencias cristianas",
+   "date": "1850",
+   "speaker": "self",
+   "value": "Los que menos, llevan ocho generaciones de cristianos",
+   "note": "Lo dicen los seis juntos."
+  },
+  {
+   "subject": "man",
+   "predicate": "takes_part_in",
+   "source": "exp",
+   "page": "p. 267",
+   "quote": "ahí tenéis, Ilmo. Sr., el enormísimo pecado que cometieron los que se dicen de la Calle, creídos de público descendientes de aquellos convertidos, y que el que menos puede contar en el día ocho ascendencias cristianas",
+   "date": "1850",
+   "speaker": "self",
+   "object": "e50",
+   "value": "mentioned",
+   "note": "Es a quien escriben."
+  },
+  {
+   "subject": "ona",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 259",
+   "quote": "Don Onofre Aguiló, persona de gran probidad, fué elegido en 1836 regidor del M. I. Ayuntamiento de Palma, y en 1839 lo fué D. Benito Cortés, hombre de gran genio práctico",
+   "date": "1836",
+   "speaker": "scholar",
+   "value": "Regidor del Ayuntamiento de Palma",
+   "term": "regidor"
+  },
+  {
+   "subject": "bco",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 259",
+   "quote": "Don Onofre Aguiló, persona de gran probidad, fué elegido en 1836 regidor del M. I. Ayuntamiento de Palma, y en 1839 lo fué D. Benito Cortés, hombre de gran genio práctico",
+   "date": "1839",
+   "speaker": "scholar",
+   "value": "Regidor del Ayuntamiento de Palma",
+   "term": "regidor"
+  },
+  {
+   "subject": "ona",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 259",
+   "quote": "Don Onofre Aguiló, persona de gran probidad, fué elegido en 1836 regidor del M. I. Ayuntamiento de Palma, y en 1839 lo fué D. Benito Cortés, hombre de gran genio práctico",
+   "date": "1836",
+   "speaker": "scholar",
+   "object": "e36",
+   "value": "beneficiary"
+  },
+  {
+   "subject": "ona",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 259",
+   "quote": "Don Onofre Aguiló, persona de gran probidad, fué elegido en 1836 regidor del M. I. Ayuntamiento de Palma, y en 1839 lo fué D. Benito Cortés, hombre de gran genio práctico",
+   "date": "1836",
+   "speaker": "scholar",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "nuestras familias",
+   "note": "Dice que los dos «reanudaron en nuestras familias la tradición» de tener cargos en la ciudad."
+  },
+  {
+   "subject": "bco",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 259",
+   "quote": "Don Onofre Aguiló, persona de gran probidad, fué elegido en 1836 regidor del M. I. Ayuntamiento de Palma, y en 1839 lo fué D. Benito Cortés, hombre de gran genio práctico",
+   "date": "1839",
+   "speaker": "scholar",
+   "object": "e36",
+   "value": "beneficiary"
+  },
+  {
+   "subject": "bco",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 259",
+   "quote": "Don Onofre Aguiló, persona de gran probidad, fué elegido en 1836 regidor del M. I. Ayuntamiento de Palma, y en 1839 lo fué D. Benito Cortés, hombre de gran genio práctico",
+   "date": "1839",
+   "speaker": "scholar",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "nuestras familias",
+   "note": "Dice que los dos «reanudaron en nuestras familias la tradición» de tener cargos en la ciudad."
+  },
+  {
+   "subject": "gpi",
+   "predicate": "other",
+   "source": "tar",
+   "page": "p. 253",
+   "quote": "Gaspar Pina y sus hijos, como otros muchos ó los más de nuestras familias, sufrieron prisiones, embargos y aun crueles tratamientos del intruso Gobierno, porque no quisieron adherirse al partido austríaco",
+   "date": "1705..1715",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "Fue preso con sus hijos por ser fiel a Felipe V"
+  },
+  {
+   "subject": "gpi",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 253",
+   "quote": "Gaspar Pina y sus hijos, como otros muchos ó los más de nuestras familias, sufrieron prisiones, embargos y aun crueles tratamientos del intruso Gobierno, porque no quisieron adherirse al partido austríaco",
+   "date": "1705..1715",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "nuestras familias"
+  },
+  {
+   "subject": "gpi",
+   "predicate": "possibly_same",
+   "source": "tar",
+   "page": "p. 253",
+   "quote": "Gaspar Pina y sus hijos, como otros muchos ó los más de nuestras familias, sufrieron prisiones, embargos y aun crueles tratamientos del intruso Gobierno, porque no quisieron adherirse al partido austríaco",
+   "date": "1877",
+   "speaker": "scholar",
+   "object": "P-959836e69f5c",
+   "probability": 50,
+   "note": "Mismo nombre, misma ciudad y mismos años. En la base hay un Gaspar Piña, tendero de 58 años en 1713. Nada más los une.",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "bva",
+   "predicate": "possibly_same",
+   "source": "tar",
+   "page": "p. 256",
+   "quote": "D. Bartolomé Valentí y Forteza dio en la Rambla una abundante comida á todos los pobres que se presentasen: acudieron al convite 3871",
+   "date": "1877",
+   "speaker": "scholar",
+   "object": "P-808cad520cef",
+   "probability": 70,
+   "note": "Mismo nombre y misma ciudad, en 1812 y en 1816. Los dos eran ricos.",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "cas",
+   "predicate": "testimony",
+   "source": "tar",
+   "page": "p. 138",
+   "quote": "caiga para siempre de nuestros corazones esa necia y negra honrilla, que nos acibara y nos separa con injusticia á los unos de los otros",
+   "date": "1877-02-03",
+   "speaker": "self",
+   "value": "Pide que acabe esa «necia y negra honrilla»"
+  },
+  {
+   "subject": "cas",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 142",
+   "quote": "V., de raza privilegiada; yo de raza aborrecida",
+   "date": "1877-02-05",
+   "speaker": "litigant",
+   "value": "COM.XUETA",
+   "stance": "denies",
+   "term_unconfirmed": "raza privilegiada",
+   "note": "Taronjí le escribe que él es «de raza privilegiada»."
+  },
+  {
+   "subject": "o0",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Juan Ramón, cestero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o0",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Juan Ramón, cestero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Cestero",
+   "term": "cestero"
+  },
+  {
+   "subject": "o1",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Jaime Fernández, escultor",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o1",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Jaime Fernández, escultor",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Escultor",
+   "term": "escultor"
+  },
+  {
+   "subject": "o2",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Bartolomé Arbós, peluquero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o2",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Bartolomé Arbós, peluquero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Peluquero",
+   "term": "peluquero"
+  },
+  {
+   "subject": "o3",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Antonio Oliver, colchonero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o3",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Antonio Oliver, colchonero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Colchonero",
+   "term": "colchonero"
+  },
+  {
+   "subject": "o4",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Francisco Martí, platero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o4",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Francisco Martí, platero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Platero",
+   "term": "platero"
+  },
+  {
+   "subject": "o5",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Martin Cañellas, colchonero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o5",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Martin Cañellas, colchonero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Colchonero",
+   "term": "colchonero"
+  },
+  {
+   "subject": "o6",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Gaspar Carreras, barbero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o6",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Gaspar Carreras, barbero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Barbero",
+   "term": "barbero"
+  },
+  {
+   "subject": "o7",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Rafael Torrens, barbero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o7",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Rafael Torrens, barbero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Barbero",
+   "term": "barbero"
+  },
+  {
+   "subject": "o8",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Sebastian Jaume, barbero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o8",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Sebastian Jaume, barbero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Barbero",
+   "term": "barbero"
+  },
+  {
+   "subject": "o9",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Fausto Fiol, ebanista",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o9",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Fausto Fiol, ebanista",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Ebanista",
+   "term": "ebanista"
+  },
+  {
+   "subject": "o10",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "José Sierra, cofrero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o10",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "José Sierra, cofrero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Cofrero",
+   "term": "cofrero"
+  },
+  {
+   "subject": "o11",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Miguel Rodríguez, sillero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o11",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Miguel Rodríguez, sillero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Sillero",
+   "term": "sillero"
+  },
+  {
+   "subject": "o12",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Francisco Rodríguez, id.",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o12",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Francisco Rodríguez, id.",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Sillero",
+   "term": "sillero"
+  },
+  {
+   "subject": "o13",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Benjamín Grau, del comercio",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o13",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Benjamín Grau, del comercio",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Comerciante",
+   "term": "del comercio"
+  },
+  {
+   "subject": "o14",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Ignacio Pomar, engastador",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o14",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Ignacio Pomar, engastador",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Engastador",
+   "term": "engastador"
+  },
+  {
+   "subject": "o15",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Miguel Ramón, cestero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o15",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Miguel Ramón, cestero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Cestero",
+   "term": "cestero"
+  },
+  {
+   "subject": "o16",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Antonio García, herrero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o16",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Antonio García, herrero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Herrero",
+   "term": "herrero"
+  },
+  {
+   "subject": "o17",
+   "predicate": "takes_part_in",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Manuel Arias, platero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "object": "w77",
+   "value": "signatory"
+  },
+  {
+   "subject": "o17",
+   "predicate": "occupation",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "Manuel Arias, platero",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "Platero",
+   "term": "platero"
+  },
+  {
+   "subject": "o0",
+   "predicate": "testimony",
+   "source": "pro",
+   "page": "p. 126",
+   "quote": "nosotros creemos que para oír la palabra evangélica bastantes motivos tenemos ya para estar preparados; y aunque no lo estuviéramos la misma verdad evangélica nos prepararía",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "value": "El pueblo sí está preparado para oír a los sacerdotes chuetas",
+   "note": "Lo dicen los dieciocho juntos."
+  },
+  {
+   "subject": "bla",
+   "predicate": "takes_part_in",
+   "source": "tar",
+   "page": "p. 335",
+   "quote": "El orador fué D. Ignacio Aguiló Blandí, Pro. El pueblo escuchó religiosamente el sermón, y salió conmovido de la Iglesia.",
+   "date": "1877-04-15",
+   "speaker": "witness",
+   "object": "a77",
+   "value": "author",
+   "speaker_id": "tar"
+  },
+  {
+   "subject": "bla",
+   "predicate": "occupation",
+   "source": "tar",
+   "page": "p. 335",
+   "quote": "El orador fué D. Ignacio Aguiló Blandí, Pro. El pueblo escuchó religiosamente el sermón, y salió conmovido de la Iglesia.",
+   "date": "1877-04-15",
+   "speaker": "witness",
+   "value": "Sacerdote",
+   "term": "Pro.",
+   "speaker_id": "tar"
+  },
+  {
+   "subject": "bla",
+   "predicate": "group",
+   "source": "tar",
+   "page": "p. 335",
+   "quote": "Indica que ha caído una barrera, que se ha saltado una valla que hace siglos se interponía en el camino del deber.",
+   "date": "1877-04-15",
+   "speaker": "scholar",
+   "value": "COM.XUETA",
+   "stance": "affirms",
+   "term_unconfirmed": "chueta",
+   "modality": "deduced",
+   "note": "No lo dice con esa palabra. Se entiende porque lo cuenta como una barrera caída."
+  },
+  {
+   "subject": "P-88e0b9821890",
+   "predicate": "takes_part_in",
+   "source": "ced",
+   "page": "p. 289",
+   "quote": "en doce de Febrero del año de mil setecientos setenta y tres, ocurrieron á mi Real Persona Juan Bonin, Tomás Aguiló, Tomás Cortés, Francisco Forteza, Bernardo Aguiló, y Domingo Cortés",
+   "date": "1773-02-12..1782-12-10",
+   "speaker": "administration",
+   "date_kind": "scope_only",
+   "object": "E-ded731594852",
+   "value": "petitioner"
+  },
+  {
+   "subject": "P-c9a70f9b31ee",
+   "predicate": "takes_part_in",
+   "source": "ced",
+   "page": "p. 289",
+   "quote": "en doce de Febrero del año de mil setecientos setenta y tres, ocurrieron á mi Real Persona Juan Bonin, Tomás Aguiló, Tomás Cortés, Francisco Forteza, Bernardo Aguiló, y Domingo Cortés",
+   "date": "1773-02-12..1782-12-10",
+   "speaker": "administration",
+   "date_kind": "scope_only",
+   "object": "E-ded731594852",
+   "value": "petitioner"
+  },
+  {
+   "subject": "P-c5cda12c741a",
+   "predicate": "takes_part_in",
+   "source": "ced",
+   "page": "p. 289",
+   "quote": "en doce de Febrero del año de mil setecientos setenta y tres, ocurrieron á mi Real Persona Juan Bonin, Tomás Aguiló, Tomás Cortés, Francisco Forteza, Bernardo Aguiló, y Domingo Cortés",
+   "date": "1773-02-12..1782-12-10",
+   "speaker": "administration",
+   "date_kind": "scope_only",
+   "object": "E-ded731594852",
+   "value": "petitioner"
+  },
+  {
+   "subject": "P-400ee865acb5",
+   "predicate": "takes_part_in",
+   "source": "ced",
+   "page": "p. 289",
+   "quote": "en doce de Febrero del año de mil setecientos setenta y tres, ocurrieron á mi Real Persona Juan Bonin, Tomás Aguiló, Tomás Cortés, Francisco Forteza, Bernardo Aguiló, y Domingo Cortés",
+   "date": "1773-02-12..1782-12-10",
+   "speaker": "administration",
+   "date_kind": "scope_only",
+   "object": "E-ded731594852",
+   "value": "petitioner"
+  },
+  {
+   "subject": "P-017d27d2a111",
+   "predicate": "takes_part_in",
+   "source": "ced",
+   "page": "p. 289",
+   "quote": "en doce de Febrero del año de mil setecientos setenta y tres, ocurrieron á mi Real Persona Juan Bonin, Tomás Aguiló, Tomás Cortés, Francisco Forteza, Bernardo Aguiló, y Domingo Cortés",
+   "date": "1773-02-12..1782-12-10",
+   "speaker": "administration",
+   "date_kind": "scope_only",
+   "object": "E-ded731594852",
+   "value": "petitioner"
+  },
+  {
+   "subject": "P-cd7b453f3cf8",
+   "predicate": "takes_part_in",
+   "source": "ced",
+   "page": "p. 289",
+   "quote": "en doce de Febrero del año de mil setecientos setenta y tres, ocurrieron á mi Real Persona Juan Bonin, Tomás Aguiló, Tomás Cortés, Francisco Forteza, Bernardo Aguiló, y Domingo Cortés",
+   "date": "1773-02-12..1782-12-10",
+   "speaker": "administration",
+   "date_kind": "scope_only",
+   "object": "E-ded731594852",
+   "value": "petitioner"
+  },
+  {
+   "subject": "e88",
+   "predicate": "follows",
+   "source": "ced",
+   "page": "p. 296",
+   "object": "E-ce8899fee44c",
+   "date": "1788-04-13",
+   "speaker": "administration",
+   "quote": "idóneos para exercer las artes, oficios, y labranza, del mismo modo que á los demás vasallos del estado general del Reyno de Mallorca"
+  },
+  {
+   "subject": "w77",
+   "predicate": "responds_to",
+   "source": "pro",
+   "page": "p. 126",
+   "object": "e77",
+   "date": "1877-01-30",
+   "speaker": "self",
+   "quote": "nosotros creemos que para oír la palabra evangélica bastantes motivos tenemos ya para estar preparados; y aunque no lo estuviéramos la misma verdad evangélica nos prepararía"
+  },
+  {
+   "subject": "a77",
+   "predicate": "follows",
+   "source": "tar",
+   "page": "p. 335",
+   "object": "e76",
+   "date": "1877-04-15",
+   "speaker": "witness",
+   "quote": "Indica que ha caído una barrera, que se ha saltado una valla que hace siglos se interponía en el camino del deber.",
+   "speaker_id": "tar"
+  },
+  {
+   "subject": "s14",
+   "predicate": "follows",
+   "source": "tar",
+   "page": "p. 257",
+   "object": "s12",
+   "date": "1814",
+   "speaker": "scholar",
+   "quote": "Los sambenitos ó retratos que cubrían dos lados del claustro de Santo Domingo, y que por decoro habían sido quitados en 1812, y por venganza repuestos en 1814, fueron destruidos en 1820"
+  },
+  {
+   "subject": "E-c35fe2f5cf72",
+   "predicate": "follows",
+   "source": "tar",
+   "page": "p. 257",
+   "object": "s14",
+   "date": "1820",
+   "speaker": "scholar",
+   "quote": "Los sambenitos ó retratos que cubrían dos lados del claustro de Santo Domingo, y que por decoro habían sido quitados en 1812, y por venganza repuestos en 1814, fueron destruidos en 1820"
+  },
+  {
+   "subject": "E-e730ee67dca1",
+   "predicate": "occurred_on",
+   "source": "tar",
+   "page": "p. 255",
+   "date": "1809-02-22",
+   "speaker": "scholar",
+   "quote": "En 22 de Febrero de 1809 mandó el Gobierno que uno de los dos batallones del Regimiento Provincial que guarnecía esta plaza, se embarcase para el Continente.",
+   "note": "Taronjí pone el 22 de febrero, el día en que mandaron embarcar al batallón. El estudio que ya teníamos da el 24. Quedan las dos fechas."
+  },
+  {
+   "subject": "jpo",
+   "predicate": "possibly_same",
+   "source": "exp",
+   "page": "p. 272",
+   "quote": "Juan Pomar, Pbro. — Antonio Maura, Pbro. — José Maura, Pbro. — Francisco Cortés, Pbro. — Pedro Nicolás Valls, Pbro. — José Forteza, Pbro.",
+   "date": "1850",
+   "speaker": "scholar",
+   "object": "l8",
+   "probability": 5,
+   "note": "Se llaman igual. El otro era juez en Roma a finales del siglo XVIII, así que casi seguro son dos.",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "jag",
+   "predicate": "possibly_same",
+   "source": "tar",
+   "page": "p. 261",
+   "quote": "El cura párroco de Santa Eulalia se opuso, y negó el púlpito al nuevo predicador.",
+   "date": "1810",
+   "speaker": "scholar",
+   "object": "l9",
+   "probability": 5,
+   "note": "Se llaman igual. El otro era fraile alcantarino. Casi seguro son dos.",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "l3",
+   "predicate": "was_in",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "D. Nicolás Valls, Pro.; Beneficiado y cústos de la Santa Iglesia.",
+   "date": "1691..1800",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "Palma de Mallorca",
+   "presence": "present"
+  },
+  {
+   "subject": "l4",
+   "predicate": "was_in",
+   "source": "tar",
+   "page": "p. 250",
+   "quote": "D. Gabriel Pomar, Pro.; tomó posesión de un Beneficio en la Catedral en 31 de Enero de 1725.",
+   "date": "1725-01-31",
+   "speaker": "scholar",
+   "value": "Palma de Mallorca",
+   "presence": "present"
+  },
+  {
+   "subject": "l10",
+   "predicate": "was_in",
+   "source": "tar",
+   "page": "p. 251",
+   "quote": "D. Justo Pastor Pina; beneficiado en la Catedral, muerto en 3 Setiembre 1760.",
+   "date": "..1760-09-03",
+   "speaker": "scholar",
+   "date_kind": "scope_only",
+   "value": "Palma de Mallorca",
+   "presence": "present"
+  },
+  {
+   "subject": "jag",
+   "predicate": "was_in",
+   "source": "tar",
+   "page": "p. 261",
+   "quote": "El cura párroco de Santa Eulalia se opuso, y negó el púlpito al nuevo predicador.",
+   "date": "1810",
+   "speaker": "scholar",
+   "value": "Palma de Mallorca",
+   "presence": "present"
+  },
+  {
+   "subject": "gta",
+   "predicate": "was_in",
+   "source": "tar",
+   "page": "p. 264",
+   "quote": "En 1739 mandó el Gobernador que saliesen de la Isla, dentro de quince días, D. Guillermo Taronjí, D. Francisco su hermano, y D. Juan Cortés, que vestían el hábito de canónigos de San Antonio de Viana recibido en Francia.",
+   "date": "1739",
+   "speaker": "scholar",
+   "value": "Mallorca",
+   "presence": "present"
+  },
+  {
+   "subject": "fta",
+   "predicate": "was_in",
+   "source": "tar",
+   "page": "p. 264",
+   "quote": "En 1739 mandó el Gobernador que saliesen de la Isla, dentro de quince días, D. Guillermo Taronjí, D. Francisco su hermano, y D. Juan Cortés, que vestían el hábito de canónigos de San Antonio de Viana recibido en Francia.",
+   "date": "1739",
+   "speaker": "scholar",
+   "value": "Mallorca",
+   "presence": "present"
+  },
+  {
+   "subject": "jco",
+   "predicate": "was_in",
+   "source": "tar",
+   "page": "p. 264",
+   "quote": "En 1739 mandó el Gobernador que saliesen de la Isla, dentro de quince días, D. Guillermo Taronjí, D. Francisco su hermano, y D. Juan Cortés, que vestían el hábito de canónigos de San Antonio de Viana recibido en Francia.",
+   "date": "1739",
+   "speaker": "scholar",
+   "value": "Mallorca",
+   "presence": "present"
+  },
+  {
+   "subject": "icc",
+   "predicate": "native_of",
+   "source": "tar",
+   "page": "p. 209",
+   "quote": "cuando á mi tío materno D. Ignacio Cortés, se le nombró canónigo de Jalapa, en Méjico, (muerto en Barcelona el año pasado al regresar á Mallorca, su patria), el Gobierno de aquel país le reconoció el título de descendiente del afamado extremeño",
+   "date": "..1876",
+   "speaker": "family",
+   "date_kind": "scope_only",
+   "value": "Mallorca"
+  },
+  {
+   "subject": "nad",
+   "predicate": "was_in",
+   "source": "tar",
+   "page": "p. 263",
+   "quote": "Y el primer obispo mallorquin que ordenó directamente á personas de la clase desheredada fué D. Bernardo Nadal.",
+   "date": "1812..1818",
+   "speaker": "scholar",
+   "date_kind": "within",
+   "value": "Mallorca",
+   "presence": "lived"
+  },
+  {
+   "subject": "man",
+   "predicate": "was_in",
+   "source": "tar",
+   "page": "p. 265",
+   "quote": "Aun tuvo tiempo de disponer que los jóvenes aspirantes al Sacerdocio cursasen sus estudios en el seminario como externos.",
+   "date": "1848..1851",
+   "speaker": "scholar",
+   "date_kind": "within",
+   "value": "Mallorca",
+   "presence": "lived"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "E-ded731594852",
+   "what": "description_es",
+   "before": "Insertada en una cédula posterior junto con la de 1785. Solo se conoce por la ficha del catálogo.",
+   "after": "Contesta en 1782 a los seis diputados que se quejaron en 1773 en nombre de más de trescientas familias. El rey manda que puedan vivir en cualquier barrio y que se derribe todo arco o puerta que los señale. Prohíbe insultarlos y llamarlos judíos, hebreos o chuetas. La pena es de cuatro años de presidio para los nobles, cuatro de arsenales para los demás y ocho en la Marina para los muy jóvenes. Se habían opuesto el clero, la Universidad y la Ciudad. Las cédulas de 1785 y de 1788 la copian entera.",
+   "cause": "catalogue",
+   "reason": "Antes solo se había visto la ficha del archivo. Ahora se ha leído el texto de la cédula, que José Taronjí imprimió entero en 1877 a partir del impreso oficial de 1788.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "E-ce8899fee44c",
+   "what": "description_es",
+   "before": "Una cédula posterior inserta la del 9-10-1785 y la del 10-12-1782. Solo se conoce la ficha del catálogo; la legislación es conocida.",
+   "after": "Cédula de 9-10-1785. El rey los declara aptos para servir en el ejército, en la marina y en cualquier otro empleo del Estado, y anula las órdenes contrarias. Repite las penas de la cédula del 10-12-1782, que copia entera. La cédula de 13 de abril de 1788 copia las dos enteras y les abre los oficios y la labranza.",
+   "cause": "catalogue",
+   "reason": "Antes solo se había visto la ficha del archivo. Ahora se ha leído el texto de la cédula, que José Taronjí imprimió entero en 1877 a partir del impreso oficial de 1788.",
+   "corrected_on": "2026-12-26"
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "tar",
+   "event": "e25",
+   "reference": "Gaceta de Madrid, mayo y junio de 1825",
+   "stated_by": "scholar",
+   "note": "Taronjí dice que se lee en las Gacetas de aquel tiempo."
+  }
+ ],
+ "leads": [
+  {
+   "what": "Gacetas de mayo y junio de 1825: el beneficio dado y quitado a Bernardo María Aguiló y Forteza",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "place": "Palma de Mallorca",
+   "seen_in": "Taronjí (1877), pp. 264-265"
+  },
+  {
+   "what": "Pleito de 1856 contra socios del Círculo Balear de Palma: nombres, motivo y sentencia",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "place": "Palma de Mallorca",
+   "seen_in": "Taronjí (1877), pp. 259-260"
+  },
+  {
+   "what": "Memorias de Antonio Fernández de Córdoba, fiscal de la Audiencia de Mallorca, 1786, inéditas (Real Academia de la Historia)",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "place": "Mallorca",
+   "seen_in": "Taronjí (1877), p. 239, que lo toma de Francisque-Michel"
+  },
+  {
+   "what": "Tomás Bertrán Soler, Vindicación de los mallorquines cristianos de estirpe hebrea (Valencia, 1858)",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "place": "Mallorca",
+   "seen_in": "Taronjí (1877), pp. 75 y 308"
+  },
+  {
+   "what": "Joaquín Fiol, La preocupación mallorquina (Palma, Gelabert, febrero de 1877), 38 páginas",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "place": "Palma de Mallorca",
+   "seen_in": "Taronjí (1877), pp. 319-322"
+  },
+  {
+   "what": "Orden del gobernador de Mallorca de 1739 contra tres canónigos de San Antonio",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "place": "Mallorca",
+   "seen_in": "Taronjí (1877), p. 264"
+  }
+ ],
+ "readings": [
+  {
+   "source": "tar",
+   "images_read": "VII-XII, 15-52, 76-80, 94-96, 119-144, 208-210, 237-336",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ced",
+   "images_read": "287-297",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "exp",
+   "images_read": "266-272",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mau",
+   "images_read": "43-51",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "pro",
+   "images_read": "125-129",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "dia",
+   "images_read": "309-312",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
