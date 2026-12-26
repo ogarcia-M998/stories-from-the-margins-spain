@@ -1,0 +1,851 @@
+{
+ "schema": 3,
+ "batch": "gitanos-gaceta-1783-1856-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-gaceta-1783-1856-01/report.md"
+ ],
+ "sources": {
+  "p83": {
+   "shelfmark": "Gazeta de Madrid, suplemento, 30 de septiembre de 1783",
+   "type": "gazette",
+   "date": "1783-09-30",
+   "url": "https://www.boe.es/gazeta/dias/1783/09/30/pdfs/GMD-C-1783-78.pdf",
+   "page": "pp. 817-824",
+   "method": "image",
+   "note": "La ley entera, 44 artículos, leída en la imagen."
+  },
+  "b85": {
+   "shelfmark": "Gazeta de Madrid, n.º 100, 16 de diciembre de 1785",
+   "type": "gazette",
+   "date": "1785-12-16",
+   "url": "https://www.boe.es/gazeta/dias/1785/12/16/pdfs/GMD-1785-100.pdf",
+   "page": "pp. 822-823",
+   "method": "image",
+   "note": "La noticia entera, leída en la imagen."
+  },
+  "m03": {
+   "shelfmark": "Gazeta de Madrid, n.º 9, 1 de febrero de 1803",
+   "type": "gazette",
+   "date": "1803-02-01",
+   "url": "https://www.boe.es/gazeta/dias/1803/02/01/pdfs/GMD-1803-9.pdf",
+   "page": "p. 90",
+   "method": "image",
+   "note": "La noticia entera, leída en la imagen."
+  },
+  "t56": {
+   "shelfmark": "Gaceta de Madrid, n.º 1278, 4 de julio de 1856",
+   "type": "gazette",
+   "date": "1856-07-04",
+   "url": "https://www.boe.es/gazeta/dias/1856/07/04/pdfs/GMD-1856-1278.pdf",
+   "page": "p. 3",
+   "method": "image",
+   "note": "La noticia entera. La Gaceta la copia de El Porvenir de Sevilla."
+  },
+  "c02": {
+   "shelfmark": "AGN (Navarra), Procesos, VR_DOCUMENTOS, leg. 68, n.º 15",
+   "type": "case_file",
+   "date": "1802",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/6697869.pdf",
+   "page": "pp. 70-71 y notas 36-39",
+   "method": "study",
+   "note": "No hemos visto el original. Lo conocemos por D. Martín Sánchez, «El pueblo gitano vasco en el siglo XIX», Historia y Política, 40 (2018), pp. 70-71 y notas 36-39."
+  },
+  "e02": {
+   "id": "F-67050f36df46",
+   "shelfmark": "D. Martín Sánchez, «El pueblo gitano vasco en el siglo XIX», Historia y Política, 40 (2018)",
+   "type": "article",
+   "date": "2018",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/6697869.pdf",
+   "page": "pp. 70-72",
+   "method": "study",
+   "note": "Leído el artículo entero."
+  }
+ },
+ "persons": {
+  "zam": {
+   "name": "Francisco de Zamora y Aguilar",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Ministro del Crimen de la Audiencia de Barcelona. En 1785 se encargó de que los hijos de los gitanos de un cuartel de la ciudad aprendieran la doctrina y un oficio."
+  },
+  "cas": {
+   "name": "Castellane",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Prefecto de los distritos de Mauléon y Bayona. Ordenó la redada de gitanos de 1802. Quería mandarlos a todos a las colonias."
+  },
+  "van": {
+   "name": "Juan Vataneo de la Cruz",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Cónsul de España en Bayona en 1802. Avisó al virrey de Navarra de la redada que preparaba Francia, y pidió soldados en la frontera."
+  }
+ },
+ "collectives": {
+  "hb": {
+   "description_es": "Los hijos de los gitanos del quinto cuartel de Barcelona, a los que enseñaron oficio en 1785",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Barcelona",
+   "date": "1785",
+   "level": "main",
+   "source": "b85",
+   "page": "pp. 822-823"
+  },
+  "p02": {
+   "description_es": "Las 475 personas gitanas presas en el País Vasco francés en la madrugada del 6 al 7 de diciembre de 1802",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Bayona (Francia)",
+   "date": "1802-12-07",
+   "level": "main",
+   "source": "e02",
+   "page": "pp. 70-72"
+  },
+  "gt": {
+   "description_es": "Los gitanos de Triana y de Sevilla en julio de 1856",
+   "type": "community",
+   "sex": "mixed",
+   "place": "Triana (Sevilla)",
+   "date": "1856-07-01",
+   "level": "main",
+   "source": "t56",
+   "page": "p. 3"
+  }
+ },
+ "events": {
+  "vb": {
+   "title_es": "Barcelona enseña la doctrina y un oficio a los hijos de los gitanos del quinto cuartel",
+   "type": "MEASURE",
+   "date": "1785",
+   "description_es": "A los muchachos los mandaron a las fábricas. A las muchachas les enseñaron a hilar y a hacer cordones, cintas y encajes, con medias viejas. El rey vio las muestras.",
+   "source": "b85",
+   "reality": "established",
+   "level": "main",
+   "page": "pp. 822-823",
+   "place": "Barcelona",
+   "place_role": "happened",
+   "places_affected": [
+    {
+     "place": "Barcelona"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "occupation",
+     "direction": "mixed",
+     "mechanism": "settle",
+     "basis": "text",
+     "target": "Los hijos de los gitanos de Barcelona",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "worship",
+     "direction": "undetermined",
+     "mechanism": "settle",
+     "basis": "text",
+     "target": "Los hijos de los gitanos de Barcelona",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 88
+  },
+  "vo": {
+   "title_es": "El rey manda que los gitanos perseguidos en Francia no se refugien en España",
+   "type": "RULE",
+   "date": "1802",
+   "description_es": "Fue antes de la redada de diciembre. El estudio no da el día. El cónsul en Bayona pidió también al comandante de Gipuzkoa que cerrara su frontera.",
+   "source": "c02",
+   "reality": "established",
+   "level": "main",
+   "page": "pp. 70-71 y notas 36-39",
+   "place": null,
+   "place_role": "happened",
+   "places_affected": [
+    {
+     "place": "Navarra"
+    },
+    {
+     "place": "Gipuzkoa"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Los gitanos del País Vasco francés",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 88
+  },
+  "vs": {
+   "title_es": "Sueltan poco a poco a los gitanos presos en 1802 en el País Vasco francés",
+   "type": "GRACE",
+   "date": "1803~",
+   "description_es": "No los mandaron a las colonias. La mayoría volvió a su pueblo, vigilada. Otros habían perdido sus bienes y a su familia, y se quedaron en Borgoña o Auvernia.",
+   "source": "e02",
+   "reality": "established",
+   "level": "main",
+   "page": "pp. 70-72",
+   "place": "Bayona (Francia)",
+   "place_role": "happened",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "target": "Los presos de 1802",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "family",
+     "direction": "worsens",
+     "mechanism": "split_family",
+     "basis": "text",
+     "target": "Los que no volvieron",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 88
+  },
+  "vt": {
+   "title_es": "Un periódico desmiente que vayan a echar a los gitanos de Triana",
+   "type": "MEASURE",
+   "date": "1856-07-01",
+   "description_es": "Corrió la voz de que el gobernador los echaba. El Porvenir dijo que solo daría papeles a los que quisieran irse, y que protegería a los que se quedaran. No explica por qué querían irse ni de qué había que protegerlos.",
+   "source": "t56",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 3",
+   "place": "Triana (Sevilla)",
+   "place_role": "happened",
+   "places_affected": [
+    {
+     "place": "Triana (Sevilla)"
+    },
+    {
+     "place": "Sevilla"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "undetermined",
+     "mechanism": "protect",
+     "basis": "text",
+     "target": "Los gitanos de Triana y Sevilla",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 88
+  }
+ },
+ "claims": [
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "at_stake",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "cuyos desórdenes se han atribuido y atribuyen en mucha parte á los llamados Gitanos, justificando esta opinion la vida y costumbres estragadas de ellos",
+   "value": "La culpa de los asaltos se echaba a los gitanos, por la vida que llevaban",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "other",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "al modo de reducirlos á vida civil, ó de exterminarlos",
+   "value": "Se pensó también en exterminarlos",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "other",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "que los que llaman y se dicen Gitanos, no lo son por origen ni por naturaleza, ni provienen de raíz infecta alguna",
+   "value": "Declaraba que los gitanos no lo eran por origen ni por naturaleza",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "other",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "ellos y qualquiera de ellos no usen de la lengua, trage y método de vida vagante",
+   "value": "Prohibía su lengua, su traje y su vida errante",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "other",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "que llamen ó nombren á los referidos con las voces de Gitanos ó Castellanos nuevos, baxo las penas de los que injurian á otros",
+   "value": "Llamar a alguien gitano o castellano nuevo se castigaba como una injuria",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "other",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "Para mayor olvido de estas voces injuriosas y falsas quiero se tilden y borren de qualesquiera documentos",
+   "value": "Mandaba tachar esas palabras de los documentos",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "other",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "sean admitidos á qualesquiera oficios ó destinos á que se aplicáren, como tambien en qualesquiera Gremios ó Comunidades",
+   "value": "Los oficios y los gremios tenían que admitirlos",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "other",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "se retiren á los pueblos de los domicilios que eligieren, excepto por ahora la Corte y Sitios Reales",
+   "value": "Tenían noventa días para elegir pueblo y oficio. No podían elegir Madrid ni los sitios reales",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "other",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "no ha de bastar emplearse solo en la ocupacion de esquiladores, ni en el tráfico de mercados y ferias",
+   "value": "No bastaba con ser esquilador, tratante de ferias o ventero en despoblado",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "other",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "serán apartados de la de sus padres, que fueren vagos y sin oficio",
+   "value": "Los menores de dieciséis años se libraban del hierro. A los hijos de padres sin oficio los apartaban de ellos",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "other",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "concedo indulto de sus delitos y excesos anteriores",
+   "value": "Perdonaba los delitos anteriores a quien se asentara en noventa días, también el contrabando y la deserción",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "other",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "se leerá esta Pragmática en el primer Ayuntamiento de cada mes",
+   "value": "Había que leerla cada mes en el ayuntamiento",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "threatens",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "sellar en las espaldas á los contraventores con un pequeño hierro ardiente",
+   "value": "A quien siguiera con esa vida, un hierro ardiendo en la espalda, sin juicio",
+   "penalties": [
+    {
+     "kind": "other",
+     "state": "threatened",
+     "our_words": "marca con hierro en la espalda"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "threatens",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "se les impondrá irremisiblemente la pena de muerte",
+   "value": "A quien volviera a su vida anterior después del hierro, la muerte",
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "threatened",
+     "our_words": "muerte al reincidente"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "threatens",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "por la primera vez se las suspenda de sus oficios por el tiempo que les faltare para cumplirlos",
+   "value": "A las justicias que no cumplieran la ley, quedar sin el cargo y 200 ducados",
+   "penalties": [
+    {
+     "kind": "other",
+     "state": "threatened",
+     "our_words": "suspensión del cargo"
+    },
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "200 ducados"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "threatens",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "se les exigirán 200 ducados de multa por la primera vez, doble por la segunda, y hasta 1000 por la tercera",
+   "value": "A quien los ayudara o escondiera, de 200 a 1.000 ducados, o de tres a diez años de presidio si no podía pagar",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "de 200 a 1.000 ducados"
+    },
+    {
+     "kind": "forced_labour",
+     "state": "threatened",
+     "our_words": "de tres a diez años de presidio"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "cites",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "con lo declarado por los Sres. Reyes Felipe III y IV en Cédula y Pragmática de 28 de Junio de 1619, y 8 de Mayo de 1633",
+   "object": "E-233ff599471f",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-3dfeae53c628",
+   "predicate": "cites",
+   "source": "p83",
+   "page": "pp. 817-824",
+   "quote": "con lo declarado por los Sres. Reyes Felipe III y IV en Cédula y Pragmática de 28 de Junio de 1619, y 8 de Mayo de 1633",
+   "object": "E-bcc2ffc92181",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vb",
+   "predicate": "follows",
+   "source": "b85",
+   "page": "pp. 822-823",
+   "quote": "Una de las pruebas de la utilidad, que resulta al Estado de la observancia de la Real Pragmática de 19 de Setiembre de 1783",
+   "object": "E-3dfeae53c628",
+   "speaker": "press"
+  },
+  {
+   "subject": "hb",
+   "predicate": "group",
+   "source": "b85",
+   "page": "pp. 822-823",
+   "quote": "los hijos de los que hasta entónces se distinguiéron con el nombre de Gitanos ó Castellanos nuevos, establecidos en el Quartel 5.º de ella",
+   "value": "COM.GITANO",
+   "term": "Gitanos",
+   "stance": "affirms",
+   "date": "1785-12-16",
+   "speaker": "press"
+  },
+  {
+   "subject": "hb",
+   "predicate": "takes_part_in",
+   "source": "b85",
+   "page": "pp. 822-823",
+   "quote": "los hijos de los que hasta entónces se distinguiéron con el nombre de Gitanos ó Castellanos nuevos, establecidos en el Quartel 5.º de ella",
+   "object": "vb",
+   "value": "affected",
+   "speaker": "press"
+  },
+  {
+   "subject": "hb",
+   "predicate": "occupation",
+   "source": "b85",
+   "page": "pp. 822-823",
+   "quote": "destinando despues á los muchachos á las fábricas y oficios",
+   "value": "Los muchachos, en fábricas y oficios. Las muchachas, hilando y haciendo cordones, cintas y encajes",
+   "term": "fábricas y oficios",
+   "speaker": "press",
+   "date": "1785"
+  },
+  {
+   "subject": "hb",
+   "predicate": "other",
+   "source": "b85",
+   "page": "pp. 822-823",
+   "quote": "ruegan diariamente á Dios por la salud del Monarca y de los Ministros",
+   "value": "La Gaceta dice que las chicas lo agradecían y rezaban por el rey. No recoge palabras de ellas",
+   "speaker": "press",
+   "date": "1785"
+  },
+  {
+   "subject": "zam",
+   "predicate": "takes_part_in",
+   "source": "b85",
+   "page": "pp. 822-823",
+   "quote": "Habiéndose encargado Don Francisco de Zamora y Aguilar, Ministro del Crímen de esta Real Audiencia, del cuidado de su educacion",
+   "object": "vb",
+   "value": "author",
+   "speaker": "press"
+  },
+  {
+   "subject": "E-39f29b6ee4fa",
+   "predicate": "other",
+   "source": "m03",
+   "page": "p. 90",
+   "quote": "una tropa de gitanos sin domicilio ni profesion",
+   "value": "La Gaceta de Madrid lo contó así: gitanos sin casa ni oficio, que robaban aunque recibían limosna",
+   "speaker": "press"
+  },
+  {
+   "subject": "E-39f29b6ee4fa",
+   "predicate": "other",
+   "source": "m03",
+   "page": "p. 90",
+   "quote": "se ha mandado que todos ellos, sus mugeres é hijos fuesen presos y detenidos en las cárceles",
+   "value": "Mandaron prender también a las mujeres y a los hijos",
+   "speaker": "press"
+  },
+  {
+   "subject": "E-39f29b6ee4fa",
+   "predicate": "other",
+   "source": "m03",
+   "page": "p. 90",
+   "quote": "es sin embargo probable que otros hayan huido esparciéndose por las cercanías de estos departamentos",
+   "value": "Muchos se escaparon, según se creía en Bayona",
+   "speaker": "press"
+  },
+  {
+   "subject": "E-39f29b6ee4fa",
+   "predicate": "other",
+   "source": "e02",
+   "page": "pp. 70-72",
+   "value": "Fue en la madrugada del 6 al 7 de diciembre. Prendieron a 475 personas: 125 hombres, 155 mujeres y 195 niños menores de doce años. Marie Ithurbide recordaba el día 5",
+   "speaker": "scholar",
+   "date": "1802-12-07",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio."
+  },
+  {
+   "subject": "E-39f29b6ee4fa",
+   "predicate": "other",
+   "source": "e02",
+   "page": "pp. 70-72",
+   "value": "La dirigieron vecinos con peso en cada pueblo, y nadie se opuso",
+   "speaker": "scholar",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio."
+  },
+  {
+   "subject": "p02",
+   "predicate": "group",
+   "source": "e02",
+   "page": "pp. 70-72",
+   "value": "COM.GITANO",
+   "stance": "affirms",
+   "date": "1802",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar",
+   "term_unconfirmed": "gitanos"
+  },
+  {
+   "subject": "p02",
+   "predicate": "size",
+   "source": "e02",
+   "page": "pp. 70-72",
+   "value": "475 personas",
+   "measures": [
+    {
+     "amount": "475 person",
+     "aspect": "other",
+     "origin": "stated",
+     "our_words": "475 personas"
+    }
+   ],
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "p02",
+   "predicate": "takes_part_in",
+   "source": "e02",
+   "page": "pp. 70-72",
+   "object": "E-39f29b6ee4fa",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "confinement",
+     "our_words": "presos con sus mujeres y sus hijos"
+    }
+   ],
+   "modality": "alleged",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "cas",
+   "predicate": "takes_part_in",
+   "source": "e02",
+   "page": "pp. 70-72",
+   "object": "E-39f29b6ee4fa",
+   "value": "author",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "E-39f29b6ee4fa",
+   "predicate": "at_stake",
+   "source": "e02",
+   "page": "pp. 70-72",
+   "value": "El prefecto quería prenderlos a todos y mandarlos a las colonias, porque los tenía por criminales sin remedio",
+   "speaker": "scholar",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio."
+  },
+  {
+   "subject": "van",
+   "predicate": "takes_part_in",
+   "source": "c02",
+   "page": "pp. 70-71 y notas 36-39",
+   "quote": "necesitavan que V. E. se dignase poner un cordón de tropas en la frontera de la Navarra Alta",
+   "object": "E-1bd448dd57bb",
+   "value": "petitioner",
+   "speaker": "self"
+  },
+  {
+   "subject": "van",
+   "predicate": "resides_in",
+   "source": "c02",
+   "page": "pp. 70-71 y notas 36-39",
+   "value": "Bayona (Francia)",
+   "date": "1802",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "E-1bd448dd57bb",
+   "predicate": "other",
+   "source": "c02",
+   "page": "pp. 70-71 y notas 36-39",
+   "quote": "un sinfín de vagabundos de ambos sexos que se llaman gitanos o boemiens",
+   "value": "El cónsul de España escribió que eran un sinfín de vagabundos llamados gitanos o bohemios",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-1bd448dd57bb",
+   "predicate": "other",
+   "source": "c02",
+   "page": "pp. 70-71 y notas 36-39",
+   "quote": "para arrestarlos y entregarlos a las tropas de aquí, en caso de evadirse por esas fronteras",
+   "value": "Pedía que los soldados españoles prendieran a los que pasaran la frontera y los entregaran a Francia",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vo",
+   "predicate": "responds_to",
+   "source": "c02",
+   "page": "pp. 70-71 y notas 36-39",
+   "object": "E-1bd448dd57bb",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "vo",
+   "predicate": "at_stake",
+   "source": "c02",
+   "page": "pp. 70-71 y notas 36-39",
+   "quote": "robos y delitos en el País Basco y la Baja Navarra",
+   "value": "La razón que da son los robos que les achacaban",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vs",
+   "predicate": "follows",
+   "source": "e02",
+   "page": "pp. 70-72",
+   "object": "E-39f29b6ee4fa",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "p02",
+   "predicate": "takes_part_in",
+   "source": "e02",
+   "page": "pp. 70-72",
+   "object": "vs",
+   "value": "beneficiary",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "P-28bd9a44fa00",
+   "predicate": "other",
+   "source": "e02",
+   "page": "pp. 70-72",
+   "value": "Contó que les dijeron que los mandarían a otro país con tierras y herramientas. Los tuvieron primero en el convento de los Recoletos, entre Ciboure y San Juan de Luz",
+   "date": "1802-12",
+   "speaker": "self",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio."
+  },
+  {
+   "subject": "P-28bd9a44fa00",
+   "predicate": "age",
+   "source": "e02",
+   "page": "pp. 70-72",
+   "value": "88 años cuando la oyó el juez de paz",
+   "speaker": "self",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio."
+  },
+  {
+   "subject": "gt",
+   "predicate": "group",
+   "source": "t56",
+   "page": "p. 3",
+   "quote": "la expulsion de los gitanos, tanto de Triana como de Sevilla",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1856-07-04",
+   "speaker": "press"
+  },
+  {
+   "subject": "gt",
+   "predicate": "takes_part_in",
+   "source": "t56",
+   "page": "p. 3",
+   "quote": "la expulsion de los gitanos, tanto de Triana como de Sevilla",
+   "object": "vt",
+   "value": "affected",
+   "speaker": "press"
+  },
+  {
+   "subject": "vt",
+   "predicate": "other",
+   "source": "t56",
+   "page": "p. 3",
+   "quote": "Habiéndose creido por algunos que el Sr. Gobernador habia dispuesto la expulsion de los gitanos",
+   "value": "Se decía que el gobernador había mandado echarlos",
+   "speaker": "press"
+  },
+  {
+   "subject": "vt",
+   "predicate": "other",
+   "source": "t56",
+   "page": "p. 3",
+   "quote": "faciliten á los gitanos que voluntariamente quieran ausentarse los documentos de seguridad necesarios para que no sean molestados",
+   "value": "El gobernador mandó dar papeles a los que quisieran irse, para que nadie los molestara",
+   "speaker": "press"
+  },
+  {
+   "subject": "vt",
+   "predicate": "other",
+   "source": "t56",
+   "page": "p. 3",
+   "quote": "protegiendo á todo el que guste permanecer en esta ciudad y sus barrios",
+   "value": "Prometía proteger a los que se quedaran",
+   "speaker": "press"
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "c02",
+   "reference": "AGN (Navarra), Procesos, VR_DOCUMENTOS, leg. 68, n.º 15",
+   "stated_by": "scholar"
+  }
+ ],
+ "readings": [
+  {
+   "source": "p83",
+   "images_read": "pp. 817-824, el texto entero en la imagen",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "b85",
+   "images_read": "pp. 822-823, el texto entero en la imagen",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "m03",
+   "images_read": "p. 90, el texto entero en la imagen",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "t56",
+   "images_read": "p. 3, el texto entero en la imagen",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "c02",
+   "images_read": "Solo lo que cuenta y copia el estudio, pp. 70-71 y notas 36-39",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "e02",
+   "images_read": "Solo lo que cuenta y copia el estudio, pp. 70-72",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Qué pasó con los gitanos de Triana en junio de 1856, antes de este desmentido",
+   "seen_in": "Gaceta de Madrid, 4 de julio de 1856",
+   "note": "El Porvenir de Sevilla, junio y julio de 1856.",
+   "date": "1856-06",
+   "place": "Triana (Sevilla)",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "Los papeles de Francisco de Zamora sobre los gitanos de Barcelona y su escuela",
+   "seen_in": "Gazeta de Madrid, 16 de diciembre de 1785",
+   "date": "1785",
+   "place": "Barcelona",
+   "groups": [
+    "COM.GITANO"
+   ]
+  }
+ ]
+}
