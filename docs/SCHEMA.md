@@ -167,7 +167,7 @@ Three questions stay open, and [the queries](../data/DICTIONARY.md) give each on
 
 Every person appears with the names that the papers give, in every table and in the public copy: accused, victims, witnesses and children alike. This is a rule of the project (Óscar, 24 December 2026). Nothing is covered, and no program looks for names to hide.
 
-What is published is made by `tools/export_public.py`, from a list of tables and columns. It leaves out how we work (batches, reports, corrections, leads, discarded readings) and the text of modern editions and studies, which belongs to somebody else: there only the reference leaves. Every row and every identifier is the same as here.
+What is published is made by `tools/export_public.py`, from a list of tables and columns. It leaves out how we work (batches, reports, leads, discarded readings) and the text of modern editions and studies, which belongs to somebody else: there only the reference leaves. Every row and every identifier is the same as here.
 
 ## Languages
 
@@ -192,7 +192,9 @@ Some questions of the framework have no field. An empty answer to them means tha
 | Was the ordinary law applied or set aside? | The claim `law_applied`, with its speaker. New and empty |
 | Who gained? | `agent` says who did it. `collected_by`, who took the money. Nothing else |
 
-Some fields exist and are empty in this build, because the papers were read before they existed: `said_in`, `decided_by`, `on_behalf_of`, the modality `asked`, and the claims `proof`, `started_by` and `at_stake`. So **no name is yet tied to the act that produced it**, and who decided is known only through the list of judges.
+`claim_links` can join an answer to its question (`answers`), so that what was asked can be told from what people added. [How to read a silence](SILENCES.md) explains what an empty field means.
+
+Some fields exist and are empty in this build, because the papers were read before they existed: `said_in`, `decided_by`, `on_behalf_of`, the modality `asked` (first used in the contribution [preguntas-respuestas-castellon-1739-01](../contributions/preguntas-respuestas-castellon-1739-01/report.md)), and the claims `proof`, `started_by` and `at_stake`. So **no name is yet tied to the act that produced it**, and who decided is known only through the list of judges.
 
 ## For whoever builds a website on this
 

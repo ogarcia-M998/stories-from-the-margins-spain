@@ -244,6 +244,8 @@ Goes in: `claims`, a list.
 | `rests_on` | list of texts |  |
 | `rival_of` | list of texts |  |
 | `same_statement` | list of texts |  |
+| `answers` | list of texts |  |
+| `answered_by` | list of texts |  |
 | `alternative_reading` | text |  |
 | `exclude_from_dates` | true or false |  |
 | `assumed` | list of texts |  |

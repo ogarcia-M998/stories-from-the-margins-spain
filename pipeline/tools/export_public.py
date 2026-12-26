@@ -34,6 +34,7 @@ argument_texts='id batch position source_id images speaker_label speaker_persons
 arguments='id batch position text_id source_id image words gist_es gist_en group_named kind side act even_if sure found_by differences note_es',argument_links='id from_id to_id kind basis found_by note_es',
 argument_readings='id argument_ids level does_es does_en against_es against_en would_disprove_es would_disprove_en reader read_on state checked_by checked_on',
 corrections='about what before after cause reason corrected_on',
+readings='source_id images_read images_not_read not_found reader read_on',source_remarks='source_id kind value other_source_id words speaker reason',
 meta='key value')
 FROM=dict(claims='(SELECT claims.*,'+D_.voice('claims')+' voice FROM claims)',event_sizes='v_event_size_range',redirects='(SELECT id record_id,person_id FROM records)',stops='stops',route_steps='route_steps',life_stops='life_stops',life_route_steps='life_route_steps')
 PUBLIC['life_stops']=PUBLIC['stops']+' person_id'; PUBLIC['life_route_steps']=PUBLIC['route_steps']+' from_person_id to_person_id rests_on_join'
@@ -49,7 +50,7 @@ def make(db):
             if t=='passages':
                 x['text_state']='left_out_belongs_to_somebody_else' if x['id'] in barred else 'as_transcribed'
                 if x['id'] in barred: x.pop('text',None); n["passages without their text: the edition is somebody else's"]+=1
-            if t=='arguments' and x['source_id'] in shut: x.pop('words',None)
+            if t in('arguments','source_remarks') and x['source_id'] in shut: x.pop('words',None)
             if t=='passage_links' and x['passage_id'] in barred: x.pop('words',None); x.pop('words_en',None)
             rows[t].append(x)
     line=lambda x:json.dumps(x,ensure_ascii=False)+'\n'

@@ -329,6 +329,16 @@ def what_puts_an_event_under_marginalisation_is_said():
     again(f); build(); W=dict(q('select title_es,concerns_because from events')); assert {k:json.loads(W[k] or '[]') for k in('Hurto','Bigamia','Orden','Pleito','Riña')}=={'Hurto':[],'Bigamia':['charge'],'Orden':['measure'],'Pleito':['name_in_source'],'Riña':['name_our_reading']},W
     S=q("select e.title_es,s.question,s.answer from v_six_questions s join events e on e.id=s.event_id"); A={(a,b):x for a,b,x in S}; assert A['Orden',1]=='yes' and A['Orden',2]=='not_stated' and A['Hurto',6]=='nothing_recorded' and A['Riña',6]=='only_a_name' and A['Pleito',4]=='yes' and A['Pleito',3]=='not_stated',S
     assert q("select named_by,sources,people from v_group_reading where group_code='COM.GITANO'")==[('period',1,1)],q('select * from v_group_reading')
+@test
+def a_question_and_its_answer_are_one_link_wherever_it_is_written():
+    reset(); build()
+    def f(d): d['claims'].extend([c('ines','other','Si tenía casa',key='q1',modality='asked',speaker='judge',answered_by=['a1']),c('ines','other','No tenía casa',key='a1',modality='alleged',speaker='self',answers=['q1']),c('ines','other','Si tenía amo',key='q2',modality='asked',speaker='judge',answered_by=['a2']),c('ines','other','Huyó de su amo',key='a2',modality='alleged',speaker='self')])
+    again(f); build(); L=q("select a.value,q.value,q.standing from claim_links l join claims a on a.id=l.claim_id join claims q on q.id=l.other_id where l.relation='answers' order by 1")
+    assert L==[('Huyó de su amo','Si tenía amo',0),('No tenía casa','Si tenía casa',0)],L
+@test
+def what_was_read_and_not_found_is_published():
+    reset(); build(); again(lambda d:d.update(readings=[dict(source='s1',images_read='1-3',images_not_read='4-9',not_found='not copied: the sentence',reader='ai_model',read_on='2026-12-26')],source_remarks=[dict(source='s1',kind='misdated',value='El catálogo da otro año',speaker='researcher')])); build()
+    r=subprocess.run([sys.executable,'-c','import sys;sys.path.insert(0,sys.argv[1]);import export_public as X;F,n=X.make(sys.argv[2]);print(F["tables/readings.jsonl"]+F["tables/source_remarks.jsonl"])',B+'/tools',B+'/generated/marginalia.sqlite'],capture_output=True,text=True); assert '4-9' in r.stdout and 'not copied' in r.stdout and 'misdated' in r.stdout and '"batch"' not in r.stdout,r.stdout+r.stderr[-300:]
 
 if __name__=='__main__':
     bad=0; a=sys.argv[1] if len(sys.argv)>1 else ''; k,n=map(int,a.split('/')) if '/' in a else (0,0)

@@ -211,9 +211,11 @@ def compute(batches,today,known_ledger,public,av):
         l,c,h=L[0]; q=h['predicate']; v=None if h.get('value') is None else str(h['value'])
         f1,f2=parse_date(h.get('date')); _,g2=parse_date(h.get('date_end')); assumed=list(h.get('assumed') or [])
         x=dict(c,id=i,source_id=c['source'],value=v,batch=l,made_by='reader',date_text=h.get('date'),date_from=f1,date_to=f2,date_end_to=g2,status=h.get('status','current'),exclude_from_dates=int(bool(h.get('exclude_from_dates'))))
-        for k in('superseded_by','rests_on','rival_of','same_statement'):
+        for k in('superseded_by','rests_on','rival_of','same_statement','answers','answered_by'):
             for bl,_,hh in L:
-                for t in hh.get(k) or []: seen_links.append((i,k,KEYS[bl].get(t) or ST_.refs(batches[bl])(t) or t))
+                for t in hh.get(k) or []:
+                    j=KEYS[bl].get(t) or ST_.refs(batches[bl])(t) or t
+                    seen_links.append((j,'answers',i) if k=='answered_by' else (i,k,j))   # written on the question or on the answer, it is one link
         if not h.get('modality'): x['modality']='deduced' if h.get('basis')=='inferred' else 'recorded'; assumed.append('modality')
         if q=='group' and not h.get('stance'): x['stance']='affirms'; assumed.append('stance')
         if q in V.TIES and not h.get('basis'):   # with a probability somebody estimated it: nobody read it
