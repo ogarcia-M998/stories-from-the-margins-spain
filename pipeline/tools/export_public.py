@@ -30,7 +30,7 @@ groups='code name_en name_es definition_en definition_es not_included_en not_inc
 stops='who_id who_kind position order_from meaning was_there stance date_text date_from date_to began_by date_kind date_said sequence duration journey place_words place_text place_id place place_type lat lon radius_km place_confidence is_one_of_rival_places meaning_assumed event_id claim_id source_id page modality status standing speaker_label voice stands',
 route_steps='who_id who_kind track from_position to_position from_place to_place from_place_id to_place_id from_lat from_lon to_lat to_lon from_meaning to_meaning from_date to_date to_date_from to_date_to how draw another_stop_may_fall_between weakest_presence lowest_place_confidence meaning_assumed same_record from_claim_id to_claim_id',
 life_stops=None,life_route_steps=None,
-argument_texts='id batch position source_id images speaker_label speaker_persons composed_by reaches_us kind for_whom to_whom date_text date_from date_to place place_id answers reasons discourse discourse_sure discourse_why_es discourse_why_en asks_es asks_en note_es note_en',
+argument_texts='id batch position source_id images speaker_label speaker_persons composed_by reaches_us kind for_whom to_whom date_text date_from date_to place place_id answers reasons asks_es asks_en note_es note_en',
 arguments='id batch position text_id source_id image words gist_es gist_en group_named kind side act even_if sure found_by differences note_es',argument_links='id from_id to_id kind basis found_by note_es',
 argument_readings='id argument_ids level does_es does_en against_es against_en would_disprove_es would_disprove_en reader read_on state checked_by checked_on',
 corrections='about what before after cause reason corrected_on',

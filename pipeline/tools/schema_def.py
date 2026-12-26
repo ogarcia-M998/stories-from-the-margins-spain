@@ -552,10 +552,6 @@ place T | Where, in words
 place_id T >places.id | Where, if the place is in our list
 answers J | Identifiers of the texts that it replies to or decides on
 reasons T #reasons_given | Only for decisions read whole: whether they give reasons. Nobody guesses a reason that is not given
-discourse T #discourse | In what setting the words were used: not the trade of the speaker, nor the kind of book where we read them. Empty until somebody has read the text for it
-discourse_sure I | How clear the setting is, 1 to 3
-discourse_why_es T | Why this setting, in Spanish
-discourse_why_en T | The same, in English
 asks_es T | What the speaker wants, in Spanish
 asks_en T | The same, in English
 note_es T | Note, in Spanish
