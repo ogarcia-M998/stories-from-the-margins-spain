@@ -1,0 +1,4975 @@
+{
+ "schema": 3,
+ "batch": "esclavizados-mallorca-villalonga-1528-1609-01",
+ "study": "enslaved",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "esclavizados-mallorca-villalonga-1528-1609-01/report.md"
+ ],
+ "sources": {
+  "i28": {
+   "type": "register",
+   "shelfmark": "Arxiu del Regne de Mallorca, Protocols, T-499, inventario de Pere de Santjohan",
+   "date": "1528",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015)."
+  },
+  "alb": {
+   "type": "register",
+   "shelfmark": "Arxiu de Can Vivot (Palma), Llibre de albarans de Msr. Gaspar de Villalonga, compras de esclavos",
+   "date": "1534..1549",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015)."
+  },
+  "i58": {
+   "type": "register",
+   "shelfmark": "Arxiu de Can Vivot (Palma), 6091, esclavos de Francesc de Villalonga",
+   "date": "1558",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015)."
+  },
+  "t56": {
+   "type": "other",
+   "shelfmark": "Arxiu del Regne de Mallorca, Protocols, A-213, testamento de Francesc de Villalonga",
+   "date": "1556-07-01",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015)."
+  },
+  "t41": {
+   "type": "other",
+   "shelfmark": "Arxiu del Regne de Mallorca, Protocols, 6298, testamento de Prudència Martí",
+   "date": "1541",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015)."
+  },
+  "n57": {
+   "type": "parish_entry",
+   "shelfmark": "Arxiu Capitular de Mallorca, 1240, bautismo de Nadala Villalonga",
+   "date": "1557-12-25",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015)."
+  },
+  "n68": {
+   "type": "parish_entry",
+   "shelfmark": "Arxiu Capitular de Mallorca, 1251, bautismo de Marianna Villalonga",
+   "date": "1568",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015)."
+  },
+  "m65": {
+   "type": "parish_entry",
+   "shelfmark": "Arxiu Diocesà de Mallorca, Santa Eulàlia, matrimonios, Nicolau y Úrsula",
+   "date": "1565-07-05",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015)."
+  },
+  "m70": {
+   "type": "parish_entry",
+   "shelfmark": "Arxiu Diocesà de Mallorca, Santa Eulàlia, matrimonios, Joan Ballester y Joana",
+   "date": "1570",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015)."
+  },
+  "m75": {
+   "type": "parish_entry",
+   "shelfmark": "Arxiu Diocesà de Mallorca, Santa Eulàlia, matrimonios, Onofre Jover y Victòria",
+   "date": "1575",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015)."
+  },
+  "m90": {
+   "type": "parish_entry",
+   "shelfmark": "Arxiu Diocesà de Mallorca, Bunyola, matrimonios, Gregori Fuster y Francina Pax",
+   "date": "1590-01-27",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015)."
+  },
+  "m00": {
+   "type": "parish_entry",
+   "shelfmark": "Arxiu Diocesà de Mallorca, Santa Eulàlia, matrimonios, Antoni Seguí y Apol·lònia Aulí",
+   "date": "1600",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015). El artículo pone la abreviatura ALM, sin explicar la parroquia."
+  },
+  "ord": {
+   "type": "register",
+   "shelfmark": "Arxiu Diocesà de Mallorca, Registra Ordinum VII",
+   "date": "1537..1547",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015)."
+  },
+  "cot": {
+   "type": "other",
+   "shelfmark": "Arxiu Municipal de Palma, Cotoner, fideicomiso de Pelay Fuster",
+   "date": "1570",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015)."
+  },
+  "fun": {
+   "type": "register",
+   "shelfmark": "Arxiu de Can Vivot (Palma), cuentas de entierros y gastos",
+   "date": "1550..1583",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015)."
+  },
+  "nod": {
+   "type": "register",
+   "shelfmark": "Arxiu de Can Vivot (Palma), pago a la nodriza de Victòria",
+   "date": "1551",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015)."
+  },
+  "seb": {
+   "type": "register",
+   "shelfmark": "Arxiu del Regne de Mallorca, Protocols, 373, venta de Sebastiana Albertí",
+   "date": "1565",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015)."
+  },
+  "sim": {
+   "type": "letter",
+   "shelfmark": "Memorial del conde de Alcaudete a la princesa regente (Simancas)",
+   "date": "1554..1558",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita o lo copia P. de Montaner, MRAMEGH 25 (2015). Lo publicó Chantal de La Véronne."
+  },
+  "ar": {
+   "type": "article",
+   "shelfmark": "P. de Montaner, MRAMEGH, vol. veinticinco",
+   "date": "2015",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study",
+   "note": "Leído entero. El árbol de la última página se ha leído en la imagen."
+  }
+ },
+ "persons": {
+  "fra": {
+   "name": "Francesc de Villalonga i Martí",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Doncel de Mallorca. Tenía al menos diez esclavos en 1532 y otros diez al morir en 1558. En su testamento de 1556 liberó a siete, casi todos después de años de más servicio."
+  },
+  "gas": {
+   "name": "Gaspar de Villalonga i Martí",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Jurista de Mallorca, hijo de Príam y de Prudència. Compró y vendió esclavos entre 1534 y 1549, y anotó sus precios. Tuvo una hija con una esclava.",
+   "not_to_confuse_with": "Gaspar Villalonga, organista, que fue su esclavo."
+  },
+  "llv": {
+   "name": "Lluís de Villalonga i Martí",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Canónigo de Mallorca y maestro de matemáticas del futuro Felipe II. Dejó libre a su esclava Dorotea. Murió en Valladolid en 1551."
+  },
+  "pru": {
+   "name": "Prudència Martí i de Villalonga",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Señora de Mallorca, viuda de Príam de Villalonga. En su testamento de 1541 liberó al niño Pau y mandó que estudiara. A otro niño esclavo, Honorat, lo dejó a su nieto."
+  },
+  "pri": {
+   "name": "Príam de Villalonga i Brondo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Caballero de Mallorca, padre de Gaspar. En 1534 había vendido a su hijo un esclavo negro, Pedro. Murió en 1537."
+  },
+  "psj": {
+   "name": "Pere de Santjohan i de Tagamanent",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Doncel de Mallorca, señor de La Bastida. Cuando murió, en 1528, el inventario de sus bienes contó catorce esclavos."
+  },
+  "sj1": {
+   "name": "Benedicto (esclavizado de Santjohan)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo de Pere de Santjohan en Mallorca. El inventario de 1528 dice: «negro, 35 años».",
+   "spellings": [
+    "Benedicto"
+   ]
+  },
+  "sj2": {
+   "name": "Joan, turco (esclavizado de Santjohan)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo de Pere de Santjohan en Mallorca. El inventario de 1528 dice: «turco, 35 años».",
+   "spellings": [
+    "Joan"
+   ]
+  },
+  "sj3": {
+   "name": "Amet (esclavizado de Santjohan)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo de Pere de Santjohan en Mallorca. El inventario de 1528 dice: «25 años, tuerto».",
+   "spellings": [
+    "Amet"
+   ]
+  },
+  "sj4": {
+   "name": "Amor (esclavizado de Santjohan)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo de Pere de Santjohan en Mallorca. El inventario de 1528 dice: «20 años».",
+   "spellings": [
+    "Amor"
+   ]
+  },
+  "sj5": {
+   "name": "Pedro de Valencia (esclavizado de Santjohan)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo de Pere de Santjohan en Mallorca. El inventario de 1528 dice: «50 años, tuerto».",
+   "spellings": [
+    "Pedro de Valencia"
+   ]
+  },
+  "sj6": {
+   "name": "Joan, negro (esclavizado de Santjohan)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo de Pere de Santjohan en Mallorca. El inventario de 1528 dice: «negro, 28 años».",
+   "spellings": [
+    "Joan"
+   ]
+  },
+  "sj7": {
+   "name": "Joan, moro (esclavizado de Santjohan)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo de Pere de Santjohan en Mallorca. El inventario de 1528 dice: «moro, 30 años».",
+   "spellings": [
+    "Joan"
+   ]
+  },
+  "sj8": {
+   "name": "Gaspar, negro (esclavizado de Santjohan)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo de Pere de Santjohan en Mallorca. El inventario de 1528 dice: «negro, 30 años».",
+   "spellings": [
+    "Gaspar"
+   ]
+  },
+  "sj9": {
+   "name": "Llucia, negra (esclavizada de Santjohan)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Pere de Santjohan en Mallorca. El inventario de 1528 dice: «negra, 40 años».",
+   "spellings": [
+    "Llucia"
+   ]
+  },
+  "sj10": {
+   "name": "Pedro, moro (esclavizado de Santjohan)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo de Pere de Santjohan en Mallorca. El inventario de 1528 dice: «moro, 25 años».",
+   "spellings": [
+    "Pedro"
+   ]
+  },
+  "sj11": {
+   "name": "Joanillo (esclavizado de Santjohan)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo de Pere de Santjohan en Mallorca. El inventario de 1528 dice: «bastardo pequeño, 7 años».",
+   "spellings": [
+    "Joanillo"
+   ]
+  },
+  "sj12": {
+   "name": "Llucia, madre de Margalida (esclavizada de Santjohan)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Pere de Santjohan en Mallorca. El inventario de 1528 dice: «45 años».",
+   "spellings": [
+    "Llucia"
+   ]
+  },
+  "sj13": {
+   "name": "Margalida, hija de Llucia (esclavizada de Santjohan)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Pere de Santjohan en Mallorca. El inventario de 1528 dice: «12 años».",
+   "spellings": [
+    "Margalida"
+   ]
+  },
+  "sj14": {
+   "name": "Nicolau, nacido en la casa (esclavizado de Santjohan)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo de Pere de Santjohan en Mallorca. El inventario de 1528 dice: «25 años».",
+   "spellings": [
+    "Nicolau"
+   ]
+  },
+  "f1": {
+   "name": "Antoni (esclavizado de Francesc de Villalonga)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo de Francesc de Villalonga en Mallorca, en 1558. Quedaría libre tras nueve años de servicio al heredero.",
+   "spellings": [
+    "Antoni"
+   ]
+  },
+  "f2": {
+   "name": "Joan gran (esclavizado de Francesc de Villalonga)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo de Francesc de Villalonga en Mallorca, en 1558. Nació en Mallorca. Quedaría libre tras seis años de servicio al heredero.",
+   "spellings": [
+    "Joan gran",
+    "Joan major"
+   ]
+  },
+  "f3": {
+   "name": "Joanet (esclavizado de Francesc de Villalonga)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo de Francesc de Villalonga en Mallorca, en 1558. Quedaría libre tras diez años de servicio al heredero.",
+   "spellings": [
+    "Joanet"
+   ]
+  },
+  "f4": {
+   "name": "Pere (esclavizado de Francesc de Villalonga)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo de Francesc de Villalonga en Mallorca, en 1558. Quedaría libre tras nueve años de servicio al heredero.",
+   "spellings": [
+    "Pere",
+    "Pedro"
+   ]
+  },
+  "f5": {
+   "name": "Jaume (esclavizado de Francesc de Villalonga)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo de Francesc de Villalonga en Mallorca, en 1558. Tenía una mancha en la cara. Quedaría libre tras seis años de servicio al heredero.",
+   "spellings": [
+    "Jaume"
+   ]
+  },
+  "f6": {
+   "name": "Maria (esclavizada de Francesc de Villalonga)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Francesc de Villalonga en Mallorca, en 1558. Su dueño le dejó cincuenta libras y la libertad a los veinte años, si se mantenía casta.",
+   "spellings": [
+    "Maria"
+   ]
+  },
+  "f7": {
+   "name": "Bonaventura (esclavizada de Francesc de Villalonga)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Francesc de Villalonga en Mallorca, en 1558. Nació en la casa. Su dueño le dejó cincuenta libras y la libertad a los veinte años, si se mantenía casta.",
+   "spellings": [
+    "Bonaventura",
+    "Ventura"
+   ]
+  },
+  "f8": {
+   "name": "Joana (esclavizada de Francesc de Villalonga)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Francesc de Villalonga en Mallorca, en 1558. La compró la mujer de su dueño en 1558. Ya libre y viuda, se casó en 1570 con el jornalero Joan Ballester, también liberto.",
+   "spellings": [
+    "Joana"
+   ]
+  },
+  "f9": {
+   "name": "Antònia (esclavizada de Francesc de Villalonga)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Francesc de Villalonga en Mallorca, en 1558. Su dueño la trajo de Barcelona.",
+   "spellings": [
+    "Antònia"
+   ]
+  },
+  "jb": {
+   "name": "Joan Ballester, liberto",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Liberto y jornalero de Mallorca. En 1570 se casó con Joana, liberta de los Villalonga.",
+   "spellings": [
+    "Joan Ballester"
+   ]
+  },
+  "fvl": {
+   "name": "Francesc Villalonga, liberto",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Liberto de Francesc de Villalonga, en Mallorca. Fue testigo en muchas escrituras de su antiguo dueño. Padre de Nadala.",
+   "spellings": [
+    "Francesc Villalonga"
+   ],
+   "not_to_confuse_with": "Francesc de Villalonga i Martí, su antiguo dueño."
+  },
+  "nad": {
+   "name": "Nadala Villalonga",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija del liberto Francesc Villalonga. La bautizaron en Mallorca el día de Navidad de 1557, y de ahí su nombre."
+  },
+  "dor": {
+   "name": "Dorotea, liberta de los Villalonga",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Lluís de Villalonga, que la liberó y le dejó 25 libras. Después sirvió libre en casa de su hermano Francesc. En 1576 tenía casa propia en Mallorca, valorada en 250 libras.",
+   "spellings": [
+    "Dorothea libertina"
+   ]
+  },
+  "pau": {
+   "name": "Pau Villalonga, músico",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Compositor y maestro de música de la catedral de Mallorca. Nació hacia 1530 en África, y lo compraron de niño los Villalonga. Prudència Martí lo liberó en su testamento de 1541. Fue sacerdote y murió en 1609.",
+   "spellings": [
+    "Pau Villalonga",
+    "Paulus"
+   ]
+  },
+  "ant": {
+   "name": "Joan Antich, sacerdote",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Capellán de los Villalonga en Mallorca y confesor de Prudència Martí. Ella le encargó en 1541 los estudios de Pau.",
+   "spellings": [
+    "Mn. Joan Antich"
+   ]
+  },
+  "raf": {
+   "name": "Rafael Villalonga, sacerdote",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Capellán y mayordomo de los Villalonga en Mallorca. Era hijo de soltero, no liberto.",
+   "not_to_confuse_with": "Rafael de Villalonga i Martí, canónigo."
+  },
+  "pvb": {
+   "name": "Pere de Villalonga i Brondo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Doncel de Mallorca, padre de Rafael Villalonga, sacerdote."
+  },
+  "hon": {
+   "name": "Honorat, hijo de Helena",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Niño esclavo, hijo de la esclava Helena, en Mallorca. En 1541 su dueña lo dejó en herencia a su nieto Pere.",
+   "spellings": [
+    "Honorat"
+   ]
+  },
+  "hel": {
+   "name": "Helena, esclava de Prudència Martí",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava en casa de Prudència Martí, en Mallorca. Madre de Honorat.",
+   "spellings": [
+    "Helena"
+   ]
+  },
+  "pvn": {
+   "name": "Pere de Villalonga i Net",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Doncel de Mallorca, hijo de Gaspar. En 1541 su abuela le dejó un niño esclavo, Honorat. Tuvo una hija fuera del matrimonio, Hipòlita."
+  },
+  "org": {
+   "name": "Gaspar Villalonga, organista",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Músico de Mallorca, liberto de Gaspar de Villalonga. Un hijo suyo daba clases de música hacia 1553. Su hija Marianna nació hacia 1568.",
+   "spellings": [
+    "Mre. Gaspar Villalonga"
+   ],
+   "not_to_confuse_with": "Gaspar de Villalonga i Martí, su antiguo dueño."
+  },
+  "mar": {
+   "name": "Marianna Villalonga, hija del organista",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija de un liberto músico. La bautizaron en Mallorca en 1568, y fueron sus padrinos dos parientes de los antiguos dueños de su padre.",
+   "spellings": [
+    "Marianna Villalonga"
+   ],
+   "not_to_confuse_with": "Marianna Villalonga, hija de Horaci, que murió en 1583."
+  },
+  "fto": {
+   "name": "Francesc de Torrella i Nunis de Santjohan",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Noble de Mallorca. En 1568 fue padrino de la hija de un liberto."
+  },
+  "cbe": {
+   "name": "Catalina de Berga i de Lloscos",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Señora de Mallorca. En 1568 fue madrina de la hija de un liberto."
+  },
+  "vic": {
+   "name": "Victòria Villalonga",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija de Gaspar de Villalonga y de una esclava suya, en Mallorca. Nació esclava hacia 1551, y su padre no la liberó. La heredó su sobrino Jaume-Joan, que la liberó y la casó en 1575.",
+   "spellings": [
+    "Victòria"
+   ]
+  },
+  "jjt": {
+   "name": "Jaume-Joan de Villalonga i de Torrella",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Doncel de Mallorca, nieto de Gaspar. Heredó como esclava a su propia tía, Victòria, y la liberó.",
+   "not_to_confuse_with": "Jaume-Joan de Villalonga i Net, medio hermano de Horaci."
+  },
+  "ojo": {
+   "name": "Onofre Jover",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "De Inca, de una familia de mercaderes que comerciaban con esclavos. En 1575 se casó con Victòria, que había sido esclava."
+  },
+  "tjo": {
+   "name": "Tomàs Jover",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "De Inca, padre de Onofre. Ya había muerto en 1575."
+  },
+  "jta": {
+   "name": "Joaneta, esclava de Gaspar de Villalonga",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava en Mallorca. En junio de 1553 le tiñeron de negro la toca para el luto de Elisabet de Torrella, a la que había cuidado.",
+   "spellings": [
+    "na Joaneta"
+   ]
+  },
+  "ale": {
+   "name": "Alexandra, esclava de Gaspar de Villalonga",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava en Mallorca. En junio de 1553 le tiñeron de negro la toca para el luto de Elisabet de Torrella, a la que había cuidado.",
+   "spellings": [
+    "n’Alexandra"
+   ]
+  },
+  "nic": {
+   "name": "Nicolau Vica",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo negro de Etiopía, «del Preste Joan», en Mallorca. En 1565 se casó con Úrsula, esclava de otro dueño. Después los compró a los dos Gaspar de Villalonga."
+  },
+  "urs": {
+   "name": "Úrsula Callar",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava negra de «Almisiviam», que el autor cree que es Massawa, en Eritrea. En 1565 se casó en Mallorca con Nicolau, esclavo de otro dueño."
+  },
+  "jde": {
+   "name": "Joanot Descós",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "De Mallorca, dueño de Nicolau Vica en 1565."
+  },
+  "jdz": {
+   "name": "Jeroni Dezcallar",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "De Mallorca, dueño de Úrsula Callar en 1565."
+  },
+  "a1": {
+   "name": "Pedro, vendido por Príam",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo en Mallorca. Príam de Villalonga lo vendió a su hijo Gaspar por cien libras.",
+   "spellings": [
+    "Pedro"
+   ]
+  },
+  "a2": {
+   "name": "Antiga",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava en Mallorca. Había sido de Pere de Santjohan. Gaspar la compró por dieciséis libras, porque era mayor, y murió en su casa.",
+   "spellings": [
+    "Antiga"
+   ]
+  },
+  "a3": {
+   "name": "Catoy",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava en Mallorca. Gaspar la compró por cincuenta libras y la vendió, porque tenía una enfermedad.",
+   "spellings": [
+    "Catoy"
+   ]
+  },
+  "a4": {
+   "name": "Caterina, vendida por Boscà",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava en Mallorca. Tenía unos veintiún años cuando Gaspar la compró por cien libras.",
+   "spellings": [
+    "Catherina"
+   ]
+  },
+  "a5": {
+   "name": "Margalida de Tarragona",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava en Mallorca. Era de Francesc Mediona. Gaspar la compró en 1536 por ochenta libras, y después la vendió por lo mismo.",
+   "spellings": [
+    "Margalida de Tarragona"
+   ]
+  },
+  "a6": {
+   "name": "Joan, niño de Túnez",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo en Mallorca. Tenía siete u ocho años cuando un guantero lo vendió a Gaspar por 32 libras.",
+   "spellings": [
+    "Joan"
+   ]
+  },
+  "a7": {
+   "name": "Miquelegio",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo en Mallorca. Tenía unos veinte años cuando Gonzalo Hernández, jurado de Orán, lo vendió a Gaspar por 35 ducados.",
+   "spellings": [
+    "Miquelegio"
+   ]
+  },
+  "a8": {
+   "name": "Martina",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava en Mallorca. Tenía veinte años. Se empeñó con Gaspar por veinte libras: diez años de servicio, y después libre.",
+   "spellings": [
+    "Martina"
+   ]
+  },
+  "a9": {
+   "name": "Gaspar, vendido por los Martí",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo en Mallorca. Tenía dieciocho años cuando Gaspar de Villalonga lo compró por 84 libras.",
+   "spellings": [
+    "Gaspar"
+   ]
+  },
+  "a10": {
+   "name": "Haly Amet, bautizado Antoni",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo en Mallorca. Lo apresaron unas galeotas de Mallorca. Gaspar lo compró por sesenta libras, y se hizo cristiano.",
+   "spellings": [
+    "Haly Amet",
+    "Antoni"
+   ]
+  },
+  "a11": {
+   "name": "Joana, vendida por Terrades",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava en Mallorca. Gaspar la compró por cien libras y la vendió dos veces a Jeroni Janer.",
+   "spellings": [
+    "Joana"
+   ]
+  },
+  "a12": {
+   "name": "Joan Babtista",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo en Mallorca. Pere Abrí-Dezcallar lo vendió a Gaspar por 65 libras.",
+   "spellings": [
+    "Joan Babtista"
+   ]
+  },
+  "ban": {
+   "name": "Pere Banajam",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Guantero de Mallorca. En 1538 vendió a un niño de Túnez."
+  },
+  "bos": {
+   "name": "Guillem Boscà i de Berga",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Jurista y doncel de Mallorca. Vendió a su esclava Caterina."
+  },
+  "med": {
+   "name": "Francesc Mediona",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Doctor, hermano del arcediano Mediona. En 1536 vendió a su esclava Margalida."
+  },
+  "alt": {
+   "name": "Pere-Joan Albertí i Zaforteza",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Doncel de Mallorca, dueño de Martina antes de 1544."
+  },
+  "nma": {
+   "name": "Joan-Nadal Martí i Nadal",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Ciudadano de Mallorca. En 1545 vendió con su mujer a Gaspar, de dieciocho años."
+  },
+  "ter": {
+   "name": "Miquel Terrades",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Paborde de Mallorca. Vendió a su esclava Joana."
+  },
+  "dez": {
+   "name": "Pere Abrí-Dezcallar i Valentí",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Doncel de Mallorca. En 1549 vendió a Joan Babtista."
+  },
+  "jan": {
+   "name": "Jeroni Janer",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "De Mallorca. Compró a la esclava Joana por cien libras."
+  },
+  "hor": {
+   "name": "Horaci Villalonga",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Jurista de Mallorca, hijo de Gaspar fuera del matrimonio. Murió soltero el 17 de octubre de 1582. Dejó un esclavo preso, Andreu, y una hija, Marianna.",
+   "spellings": [
+    "Msr. Horàcio Villalonga",
+    "Mn. Oraci Villalonga"
+   ]
+  },
+  "jjn": {
+   "name": "Jaume-Joan de Villalonga i Net",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Doncel de Mallorca, medio hermano de Horaci. Heredó de él en 1582 al esclavo Andreu y lo vendió.",
+   "not_to_confuse_with": "Jaume-Joan de Villalonga i de Torrella, sobrino suyo."
+  },
+  "and": {
+   "name": "Andreu Villalonga",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo moro en Mallorca. Horaci Villalonga lo compró en 1577 a un pelaire por 150 libras. En 1582 estaba en la cárcel, y en 1583 lo vendieron."
+  },
+  "jer": {
+   "name": "Jeroni Villalonga, liberto",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Liberto de los Villalonga, en Mallorca. Padre del sacerdote Joan Villalonga.",
+   "spellings": [
+    "Jeroni Villalonga"
+   ]
+  },
+  "jvi": {
+   "name": "Joan Villalonga, sacerdote",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hijo de un liberto. Recibió la tonsura en 1537. En 1582 seguía unido a los Villalonga, que le pagaron la ropa de luto por Horaci.",
+   "spellings": [
+    "Mn. Joan Villalonga"
+   ]
+  },
+  "gho": {
+   "name": "Gaspar Villalonga, hijo de Horaci",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hijo de Horaci Villalonga fuera del matrimonio. Lo bautizaron en Mallorca el 30 de diciembre de 1560, y murió pronto, según parece."
+  },
+  "mah": {
+   "name": "Marianna Villalonga, hija de Horaci",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija de Horaci Villalonga fuera del matrimonio. Vivió en el colegio de la Criança, en Mallorca. En 1583 se casó con Gregori Fuster, y murió ese año.",
+   "spellings": [
+    "Marianna Villalonga"
+   ],
+   "not_to_confuse_with": "Marianna Villalonga, hija del organista, nacida en 1568."
+  },
+  "pel": {
+   "name": "Pelay Fuster i Sureda",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Doncel de Mallorca. Tuvo dos hijos con su esclava Joana. En 1570 los favoreció en su testamento, pero la hija seguía siendo su esclava."
+  },
+  "jof": {
+   "name": "Joana Fuster, liberta",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Pelay Fuster, en Mallorca. Él la liberó, y siguió en su casa como criada. Tuvo tres hijos: Gregori y Eulàlia, con él, y Antoni-Joan.",
+   "spellings": [
+    "Joana Fuster"
+   ]
+  },
+  "gre": {
+   "name": "Gregori Fuster",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Nació esclavo de su propio padre, Pelay Fuster, en Mallorca. Ya era libre en 1570. Se casó en 1583 con Marianna Villalonga y en 1590 con Francina Pax.",
+   "spellings": [
+    "Gregori Fuster",
+    "Jordi"
+   ]
+  },
+  "eul": {
+   "name": "Eulàlia Fuster",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija de Pelay Fuster y de su esclava Joana, en Mallorca. Fue esclava de su padre hasta 1570. Él la liberó con cincuenta libras, si no pedía nada por el trabajo de su madre.",
+   "spellings": [
+    "Eulàlia Fuster"
+   ]
+  },
+  "ajf": {
+   "name": "Antoni-Joan Fuster",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hijo de Joana Fuster y de un hombre que no se nombra. Esclavo y ahijado de Pelay Fuster, que lo liberó en 1570.",
+   "spellings": [
+    "Antoni-Joan Fuster"
+   ]
+  },
+  "fpx": {
+   "name": "Francina Pax",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija de Pere de Pax fuera del matrimonio. En 1590 se casó en Bunyola con Gregori Fuster, que había nacido esclavo."
+  },
+  "ppx": {
+   "name": "Pere de Pax i de Pax",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Barón de Bunyolí y procurador real de Mallorca. Murió en 1600."
+  },
+  "hip": {
+   "name": "Hipòlita Villalonga",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija de Pere de Villalonga fuera del matrimonio. En 1580 le pagaron 500 libras para que no pidiera la herencia."
+  },
+  "seg": {
+   "name": "Antoni Seguí",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo del obispo de Mallorca. En 1600 se casó contra la voluntad de su dueño con la liberta Apol·lònia Aulí."
+  },
+  "apo": {
+   "name": "Apol·lònia Aulí",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Liberta de Miquel de Comelles, en Mallorca. En 1600 se casó con un esclavo del obispo, y le avisaron de que lo podían vender."
+  },
+  "com": {
+   "name": "Miquel de Comelles",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "De Mallorca. Fue dueño de Apol·lònia Aulí."
+  },
+  "sba": {
+   "name": "Sebastiana Albertí",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Liberta de Mallorca. En 1565 se vendió a sí misma por 84 libras a un médico, que la vendió el mismo día.",
+   "spellings": [
+    "Sebastiana Albertí"
+   ]
+  },
+  "lfe": {
+   "name": "Llorenç Fe, médico",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Médico de Mallorca. En 1565 compró a la liberta Sebastiana y la vendió ese mismo día.",
+   "spellings": [
+    "Mre. Llorenç Fe"
+   ],
+   "not_to_confuse_with": "El Llorenç Fe que estudió medicina en Valencia en el siglo XVII."
+  },
+  "lso": {
+   "name": "Llorenç Soler, de Felanitx",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "De Felanitx, en Mallorca. En 1565 compró a Sebastiana Albertí por 84 libras."
+  },
+  "abd": {
+   "name": "Alcaide moro de Orán, de los Abdilguidis",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Caballero moro de Orán, de la familia de los reyes de Tremecén. Trató con los castellanos la entrega de la ciudad, que cayó en 1509. Quería bautizarse, y murió antes."
+  },
+  "frh": {
+   "name": "Francisco Hernández, de Orán",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hijo de un caballero moro de Orán, de la familia de los reyes de Tremecén. Se bautizó, y se casó con una hidalga de Córdoba."
+  },
+  "gon": {
+   "name": "Gonzalo Hernández, intérprete de Orán",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Capitán, jurado e intérprete de Orán, de familia de reyes de Tremecén por su abuelo. En octubre de 1541 vendió un esclavo en Mallorca, cuando esperaban a Carlos V para ir a Argel.",
+   "spellings": [
+    "Gonsaluo Fernández",
+    "Gonzalo Fernández"
+   ]
+  },
+  "luh": {
+   "name": "Luis Hernández, intérprete en 1530",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Jurado e intérprete de Orán, hermano de Gonzalo. Fue a la Corte con un embajador de Tremecén.",
+   "not_to_confuse_with": "Luis Hernández, su sobrino, que murió en 1570."
+  },
+  "lu2": {
+   "name": "Luis Hernández, hijo de Gonzalo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Capitán e intérprete de Orán. Murió en 1570."
+  },
+  "go2": {
+   "name": "Gonzalo Hernández, hijo de Gonzalo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Capitán. Se sabe de él en 1586."
+  },
+  "mco": {
+   "name": "Diego Fernández de Córdova, marqués de Comares",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Primer gobernador de Orán. Trató la entrega de la ciudad con el abuelo de Gonzalo Hernández, y fue suegro de Gonzalo. Murió en 1518."
+  },
+  "alc": {
+   "name": "Martín Fernández de Córdova, conde de Alcaudete",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Gobernador de Orán desde 1534. Era cuñado de Gonzalo Hernández, su intérprete. Murió en la batalla de Mazagán en 1558."
+  },
+  "isc": {
+   "name": "Isaac Cansino",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Judío de Orán, de una familia rica. En 1543 fue intérprete del gobernador con Gonzalo Hernández."
+  },
+  "jac": {
+   "name": "Jacob Cansino, intérprete en 1537",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Judío de Orán. Fue intérprete del gobernador en 1537, 1547 y 1551, con Gonzalo Hernández."
+  }
+ },
+ "claims": [
+  {
+   "subject": "pri",
+   "predicate": "father_of",
+   "object": "gas",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "El caballero Príam de Villalonga i Brondo (†1537), padre del propio Msr. Gaspar",
+   "tie_kind": "birth",
+   "date": "1534..1549",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "within"
+  },
+  {
+   "subject": "pru",
+   "predicate": "mother_of",
+   "object": "gas",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "confesor de su madre Prudència Martí i de Villalonga",
+   "tie_kind": "birth",
+   "date": "1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "pri",
+   "predicate": "spouse_of",
+   "object": "pru",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "la susodicha Prudència (†1542), ya viuda del caballero Príam de Villalonga i Brondo",
+   "date": "..1537",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "fra",
+   "predicate": "sibling_of",
+   "object": "llv",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el Rdo. Lluís de Villalonga i Martí, Dr. en ambos Derechos y Teología, difunto hermano de Francesc",
+   "date": "..1551",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "gas",
+   "predicate": "sibling_of",
+   "object": "fra",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 93,
+   "arguments": [
+    "+ Los dos se apellidan de Villalonga i Martí, y Lluís es hermano de Francesc.",
+    "+ El artículo llama a Rafael, el hijo de Francesc, primo hermano de un sobrino de Gaspar.",
+    "- El artículo llama una vez a Gaspar «hijo de aquel doncel Francesc», y otra vez hijo de Príam."
+   ],
+   "quote": "en el testamento de su padre Francesc (1556) a ser canónigo coadjutor de ese último Rafael, primo hermano suyo"
+  },
+  {
+   "subject": "psj",
+   "predicate": "master_of",
+   "object": "sj1",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Benedicto, negro, 35 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj1",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Benedicto, negro, 35 años",
+   "stance": "affirms",
+   "date": "1528",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj1",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Benedicto, negro, 35 años",
+   "term": "negro",
+   "stance": "affirms",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj1",
+   "predicate": "age",
+   "value": "35 años",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Benedicto, negro, 35 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "psj",
+   "predicate": "master_of",
+   "object": "sj2",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Joan, turco, 35 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj2",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Joan, turco, 35 años",
+   "stance": "affirms",
+   "date": "1528",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj2",
+   "predicate": "group",
+   "value": "ORI.TURCO",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Joan, turco, 35 años",
+   "term": "turco",
+   "stance": "affirms",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj2",
+   "predicate": "age",
+   "value": "35 años",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Joan, turco, 35 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "psj",
+   "predicate": "master_of",
+   "object": "sj3",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Amet, 25 años, tuerto",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj3",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Amet, 25 años, tuerto",
+   "stance": "affirms",
+   "date": "1528",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj3",
+   "predicate": "age",
+   "value": "25 años",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Amet, 25 años, tuerto",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "psj",
+   "predicate": "master_of",
+   "object": "sj4",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Amor, 20 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj4",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Amor, 20 años",
+   "stance": "affirms",
+   "date": "1528",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj4",
+   "predicate": "age",
+   "value": "20 años",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Amor, 20 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "psj",
+   "predicate": "master_of",
+   "object": "sj5",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Pedro de Valencia, 50 años, tuerto",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj5",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Pedro de Valencia, 50 años, tuerto",
+   "stance": "affirms",
+   "date": "1528",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj5",
+   "predicate": "age",
+   "value": "50 años",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Pedro de Valencia, 50 años, tuerto",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "psj",
+   "predicate": "master_of",
+   "object": "sj6",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Joan, negro, 28 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj6",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Joan, negro, 28 años",
+   "stance": "affirms",
+   "date": "1528",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj6",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Joan, negro, 28 años",
+   "term": "negro",
+   "stance": "affirms",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj6",
+   "predicate": "age",
+   "value": "28 años",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Joan, negro, 28 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "psj",
+   "predicate": "master_of",
+   "object": "sj7",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Joan, moro, 30 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj7",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Joan, moro, 30 años",
+   "stance": "affirms",
+   "date": "1528",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj7",
+   "predicate": "called",
+   "value": "Moro",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Joan, moro, 30 años",
+   "date": "1528",
+   "term": "moro",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj7",
+   "predicate": "age",
+   "value": "30 años",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Joan, moro, 30 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "psj",
+   "predicate": "master_of",
+   "object": "sj8",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Gaspar, negro, 30 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj8",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Gaspar, negro, 30 años",
+   "stance": "affirms",
+   "date": "1528",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj8",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Gaspar, negro, 30 años",
+   "term": "negro",
+   "stance": "affirms",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj8",
+   "predicate": "age",
+   "value": "30 años",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Gaspar, negro, 30 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "psj",
+   "predicate": "master_of",
+   "object": "sj9",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Llucia, negra, 40 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj9",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Llucia, negra, 40 años",
+   "stance": "affirms",
+   "date": "1528",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj9",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Llucia, negra, 40 años",
+   "term": "negra",
+   "stance": "affirms",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj9",
+   "predicate": "age",
+   "value": "40 años",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Llucia, negra, 40 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "psj",
+   "predicate": "master_of",
+   "object": "sj10",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Pedro, moro, 25 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj10",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Pedro, moro, 25 años",
+   "stance": "affirms",
+   "date": "1528",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj10",
+   "predicate": "called",
+   "value": "Moro",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Pedro, moro, 25 años",
+   "date": "1528",
+   "term": "moro",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj10",
+   "predicate": "age",
+   "value": "25 años",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Pedro, moro, 25 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "psj",
+   "predicate": "master_of",
+   "object": "sj11",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Joanillo, bastardo pequeño, 7 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj11",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Joanillo, bastardo pequeño, 7 años",
+   "stance": "affirms",
+   "date": "1528",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj11",
+   "predicate": "age",
+   "value": "7 años",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Joanillo, bastardo pequeño, 7 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "psj",
+   "predicate": "master_of",
+   "object": "sj12",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Llucia, 45 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj12",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Llucia, 45 años",
+   "stance": "affirms",
+   "date": "1528",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj12",
+   "predicate": "age",
+   "value": "45 años",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Llucia, 45 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "psj",
+   "predicate": "master_of",
+   "object": "sj13",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Margalida, bastardita, hija de la precedente, 12 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj13",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Margalida, bastardita, hija de la precedente, 12 años",
+   "stance": "affirms",
+   "date": "1528",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj13",
+   "predicate": "age",
+   "value": "12 años",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Margalida, bastardita, hija de la precedente, 12 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "psj",
+   "predicate": "master_of",
+   "object": "sj14",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Nicolau, bastardo de casa, 25 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj14",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Nicolau, bastardo de casa, 25 años",
+   "stance": "affirms",
+   "date": "1528",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj14",
+   "predicate": "age",
+   "value": "25 años",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Nicolau, bastardo de casa, 25 años",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj3",
+   "predicate": "appearance",
+   "value": "Tuerto",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Amet, 25 años, tuerto",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj5",
+   "predicate": "appearance",
+   "value": "Tuerto",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "modality": "recorded",
+   "quote": "Pedro de Valencia, 50 años, tuerto",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "sj12",
+   "predicate": "mother_of",
+   "object": "sj13",
+   "source": "i28",
+   "page": "ff. 38 ss.; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Margalida, bastardita, hija de la precedente, 12 años",
+   "tie_kind": "birth",
+   "date": "1528",
+   "speaker": "clerk",
+   "note": "La lista del estudio está en español. El inventario original no se ha visto."
+  },
+  {
+   "subject": "fra",
+   "predicate": "master_of",
+   "object": "f1",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Antoni, moro",
+   "date": "1558",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "f1",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "modality": "recorded",
+   "quote": "Antoni, moro",
+   "stance": "affirms",
+   "date": "1558",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "f1",
+   "predicate": "called",
+   "value": "Moro",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "modality": "recorded",
+   "quote": "Antoni, moro",
+   "date": "1558",
+   "term": "moro",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "fra",
+   "predicate": "master_of",
+   "object": "f2",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Joan “gran”, bord de la terra moreno",
+   "date": "1558",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "f2",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "modality": "recorded",
+   "quote": "Joan “gran”, bord de la terra moreno",
+   "stance": "affirms",
+   "date": "1558",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "f2",
+   "predicate": "group",
+   "value": "ORI.MULATO",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "modality": "recorded",
+   "quote": "Joan “gran”, bord de la terra moreno",
+   "stance": "affirms",
+   "date": "1558",
+   "speaker": "clerk",
+   "term_unconfirmed": "moreno"
+  },
+  {
+   "subject": "fra",
+   "predicate": "master_of",
+   "object": "f3",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Joanet, moro",
+   "date": "1558",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "f3",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "modality": "recorded",
+   "quote": "Joanet, moro",
+   "stance": "affirms",
+   "date": "1558",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "f3",
+   "predicate": "called",
+   "value": "Moro",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "modality": "recorded",
+   "quote": "Joanet, moro",
+   "date": "1558",
+   "term": "moro",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "fra",
+   "predicate": "master_of",
+   "object": "f4",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Pedro [sic], negro",
+   "date": "1558",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "f4",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "modality": "recorded",
+   "quote": "Pedro [sic], negro",
+   "stance": "affirms",
+   "date": "1558",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "f4",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "modality": "recorded",
+   "quote": "Pedro [sic], negro",
+   "term": "negro",
+   "stance": "affirms",
+   "date": "1558",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "fra",
+   "predicate": "master_of",
+   "object": "f5",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Jaume, blanch senyat en la cara de indí",
+   "date": "1558",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "f5",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "modality": "recorded",
+   "quote": "Jaume, blanch senyat en la cara de indí",
+   "stance": "affirms",
+   "date": "1558",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "fra",
+   "predicate": "master_of",
+   "object": "f6",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Maria, blanca",
+   "date": "1558",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "f6",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "modality": "recorded",
+   "quote": "Maria, blanca",
+   "stance": "affirms",
+   "date": "1558",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "fra",
+   "predicate": "master_of",
+   "object": "f7",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Bonaventura, borda de casa",
+   "date": "1558",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "f7",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "modality": "recorded",
+   "quote": "Bonaventura, borda de casa",
+   "stance": "affirms",
+   "date": "1558",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "fra",
+   "predicate": "master_of",
+   "object": "f8",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Joana, mora",
+   "date": "1558",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "f8",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "modality": "recorded",
+   "quote": "Joana, mora",
+   "stance": "affirms",
+   "date": "1558",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "f8",
+   "predicate": "called",
+   "value": "Mora",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "modality": "recorded",
+   "quote": "Joana, mora",
+   "date": "1558",
+   "term": "mora",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "fra",
+   "predicate": "master_of",
+   "object": "f9",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Antònia, negra",
+   "date": "1558",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "f9",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "modality": "recorded",
+   "quote": "Antònia, negra",
+   "stance": "affirms",
+   "date": "1558",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "f9",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "i58",
+   "page": "f. 78v; journal p. 96",
+   "modality": "recorded",
+   "quote": "Antònia, negra",
+   "term": "negra",
+   "stance": "affirms",
+   "date": "1558",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "jb",
+   "predicate": "spouse_of",
+   "object": "f8",
+   "source": "m70",
+   "page": "journal p. 96",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Una vez manumitida, se casará en la parroquia de Santa Eulàlia en 1570 como llibertina viuda con el también llibertí Joan Ballester, jornalero (brasser)",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "jb",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "m70",
+   "page": "journal p. 96",
+   "modality": "recorded",
+   "quote": "Una vez manumitida, se casará en la parroquia de Santa Eulàlia en 1570 como llibertina viuda con el también llibertí Joan Ballester, jornalero (brasser)",
+   "term": "llibertí",
+   "stance": "affirms",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "f8",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "m70",
+   "page": "journal p. 96",
+   "modality": "recorded",
+   "quote": "Una vez manumitida, se casará en la parroquia de Santa Eulàlia en 1570 como llibertina viuda con el también llibertí Joan Ballester, jornalero (brasser)",
+   "term": "llibertina",
+   "stance": "affirms",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "jb",
+   "predicate": "occupation",
+   "value": "Jornalero",
+   "source": "m70",
+   "page": "journal p. 96",
+   "modality": "recorded",
+   "quote": "Una vez manumitida, se casará en la parroquia de Santa Eulàlia en 1570 como llibertina viuda con el también llibertí Joan Ballester, jornalero (brasser)",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "term": "brasser"
+  },
+  {
+   "subject": "f2",
+   "predicate": "other",
+   "value": "Quedaría libre tras 6 años más de servicio al heredero",
+   "source": "t56",
+   "page": "ff. 175 ss.; journal pp. 76-77 and 97",
+   "modality": "recorded",
+   "quote": "Joan major libertad tras 6 años de servicio al heredero",
+   "date": "1556-07-01",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "f5",
+   "predicate": "other",
+   "value": "Quedaría libre tras 6 años más de servicio al heredero",
+   "source": "t56",
+   "page": "ff. 175 ss.; journal pp. 76-77 and 97",
+   "modality": "recorded",
+   "quote": "Jaume libertad tras 6 años de servicio al heredero",
+   "date": "1556-07-01",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "f3",
+   "predicate": "other",
+   "value": "Quedaría libre tras 10 años más de servicio al heredero",
+   "source": "t56",
+   "page": "ff. 175 ss.; journal pp. 76-77 and 97",
+   "modality": "recorded",
+   "quote": "Joanet libertad tras 10 años de servicio al heredero",
+   "date": "1556-07-01",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "f1",
+   "predicate": "other",
+   "value": "Quedaría libre tras 9 años más de servicio al heredero",
+   "source": "t56",
+   "page": "ff. 175 ss.; journal pp. 76-77 and 97",
+   "modality": "recorded",
+   "quote": "Antoni libertad tras 9 años de servicio al heredero",
+   "date": "1556-07-01",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "f4",
+   "predicate": "other",
+   "value": "Quedaría libre tras 9 años más de servicio al heredero",
+   "source": "t56",
+   "page": "ff. 175 ss.; journal pp. 76-77 and 97",
+   "modality": "recorded",
+   "quote": "Pere libertad tras 9 años de servicio al heredero",
+   "date": "1556-07-01",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "f6",
+   "predicate": "other",
+   "value": "Quedaría libre a los veinte años, con cincuenta libras",
+   "source": "t56",
+   "page": "ff. 175 ss.; journal pp. 76-77 and 97",
+   "modality": "recorded",
+   "quote": "Maria 50 £ para manumitirse al cumplir 20 años",
+   "date": "1556-07-01",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "f7",
+   "predicate": "other",
+   "value": "Quedaría libre a los veinte años, con cincuenta libras",
+   "source": "t56",
+   "page": "ff. 175 ss.; journal pp. 76-77 and 97",
+   "modality": "recorded",
+   "quote": "Ventura 50 £ para manumitirse al cumplir 20 años",
+   "date": "1556-07-01",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "fra",
+   "predicate": "master_of",
+   "object": "fvl",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francesc Villalonga, figura como llibertí habitualmente testificando en actas de su exdueño",
+   "date": "..1558",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "unknown",
+   "note": "Antes de darle la libertad."
+  },
+  {
+   "subject": "fvl",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "Francesc Villalonga, figura como llibertí habitualmente testificando en actas de su exdueño",
+   "term": "llibertí",
+   "stance": "affirms",
+   "date": "1532..1558",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fvl",
+   "predicate": "father_of",
+   "object": "nad",
+   "source": "n57",
+   "page": "f. 73v; journal p. 76",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Este Francesc fue padre de Nadala Villalonga, así llamada por haber sido bautizada el 25 dic. 1557",
+   "tie_kind": "birth",
+   "date": "1557-12-25",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "nad",
+   "predicate": "baptism",
+   "value": "Bautizada el 25 de diciembre de 1557",
+   "source": "n57",
+   "page": "f. 73v; journal p. 76",
+   "modality": "recorded",
+   "quote": "Este Francesc fue padre de Nadala Villalonga, así llamada por haber sido bautizada el 25 dic. 1557",
+   "date": "1557-12-25",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "fra",
+   "predicate": "employer_of",
+   "object": "dor",
+   "source": "t56",
+   "page": "ff. 175 ss.; journal pp. 76-77 and 97",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "a su criada Dorotea: le legó 25 £ dotales, misma cantidad que ya le había sido legada por su antiguo señor",
+   "date": "1556-07-01",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "llv",
+   "predicate": "master_of",
+   "object": "dor",
+   "source": "t56",
+   "page": "ff. 175 ss.; journal pp. 76-77 and 97",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "a su criada Dorotea: le legó 25 £ dotales, misma cantidad que ya le había sido legada por su antiguo señor",
+   "date": "..1551",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "dor",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "la documentamos como llibertina propietaria de una casa en la Ciutat de Mallorca valorada en 250 £",
+   "term": "llibertina",
+   "stance": "affirms",
+   "date": "1576",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "dor",
+   "predicate": "property",
+   "value": "Una casa en la Ciutat de Mallorca, de 250 libras",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "la documentamos como llibertina propietaria de una casa en la Ciutat de Mallorca valorada en 250 £",
+   "date": "1576",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "pau",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "Nacido hacia 1530, era un negro africano “hijo de paganos”. Fue comprado siendo niño por los Villalonga",
+   "term": "negro",
+   "stance": "affirms",
+   "date": "1530",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "pau",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "Nacido hacia 1530, era un negro africano “hijo de paganos”. Fue comprado siendo niño por los Villalonga",
+   "stance": "affirms",
+   "date": "1530..1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "term_unconfirmed": "esclavo",
+   "date_kind": "within"
+  },
+  {
+   "subject": "pau",
+   "predicate": "birth",
+   "value": "Hacia 1530, en África",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "Nacido hacia 1530, era un negro africano “hijo de paganos”. Fue comprado siendo niño por los Villalonga",
+   "date": "1530",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "pru",
+   "predicate": "master_of",
+   "object": "pau",
+   "source": "t41",
+   "page": "ff. 114 ss.; journal p. 83",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "esta señora le legó la libertad al testar en 1541",
+   "date": "..1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "pau",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "t41",
+   "page": "ff. 114 ss.; journal p. 83",
+   "modality": "recorded",
+   "quote": "esta señora le legó la libertad al testar en 1541",
+   "stance": "affirms",
+   "date": "1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "term_unconfirmed": "liberto"
+  },
+  {
+   "subject": "ant",
+   "predicate": "guardian_of",
+   "object": "pau",
+   "source": "t41",
+   "page": "ff. 114 ss.; journal p. 83",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "a su confesor Mn. Joan Antich, a quien ya conocemos, y a su hijo heredero Msr. Gaspar",
+   "date": "1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "note": "Los dos quedan encargados de sus estudios."
+  },
+  {
+   "subject": "gas",
+   "predicate": "guardian_of",
+   "object": "pau",
+   "source": "t41",
+   "page": "ff. 114 ss.; journal p. 83",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "a su confesor Mn. Joan Antich, a quien ya conocemos, y a su hijo heredero Msr. Gaspar",
+   "date": "1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "note": "Los dos quedan encargados de sus estudios."
+  },
+  {
+   "subject": "gas",
+   "predicate": "employer_of",
+   "object": "pau",
+   "source": "ord",
+   "page": "ff. 40 and 180; journal pp. 85-87",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "alumnus domus magnifici Gasparis de Villalonga Juris V[triusque] Doctoris",
+   "date": "1547",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "note": "El autor traduce «alumnus» por criado libre."
+  },
+  {
+   "subject": "pau",
+   "predicate": "occupation",
+   "value": "Maestro de música de la catedral de Mallorca",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "Fallecerá como primaxer y mestre de música catedralicio en la Ciutat de Mallorca en 1609",
+   "date": "1609",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "term": "mestre de música"
+  },
+  {
+   "subject": "pau",
+   "predicate": "death",
+   "value": "Murió en 1609",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "Fallecerá como primaxer y mestre de música catedralicio en la Ciutat de Mallorca en 1609",
+   "date": "1609",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "pau",
+   "predicate": "property",
+   "value": "Dos casas en la Ciutat de Mallorca, de 75 libras y de 60 libras y 10 sueldos",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "Mn. Pau Villalonga posee una casa valorada en 75 £",
+   "date": "1576",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "pvb",
+   "predicate": "father_of",
+   "object": "raf",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Era hijo natural del doncel Pere de Villalonga i Brondo",
+   "tie_kind": "birth",
+   "date": "1525",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "raf",
+   "predicate": "lives_with",
+   "object": "pau",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "con él convivía en Can Príam, donde aquél ejercía como capellán al tiempo que mayordomo",
+   "date": "1541..1564",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "within"
+  },
+  {
+   "subject": "hel",
+   "predicate": "mother_of",
+   "object": "hon",
+   "source": "t41",
+   "page": "ff. 114 ss.; journal p. 83",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "legó a su nieto Pere, susodicho hijo de Gaspar, un esclavo bastardo –burdus– llamado Honorat, hijo de su esclava Helena",
+   "tie_kind": "birth",
+   "date": "1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "pru",
+   "predicate": "master_of",
+   "object": "hon",
+   "source": "t41",
+   "page": "ff. 114 ss.; journal p. 83",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "legó a su nieto Pere, susodicho hijo de Gaspar, un esclavo bastardo –burdus– llamado Honorat, hijo de su esclava Helena",
+   "date": "1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "pru",
+   "predicate": "master_of",
+   "object": "hel",
+   "source": "t41",
+   "page": "ff. 114 ss.; journal p. 83",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "legó a su nieto Pere, susodicho hijo de Gaspar, un esclavo bastardo –burdus– llamado Honorat, hijo de su esclava Helena",
+   "date": "1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "pvn",
+   "predicate": "master_of",
+   "object": "hon",
+   "source": "t41",
+   "page": "ff. 114 ss.; journal p. 83",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "legó a su nieto Pere, susodicho hijo de Gaspar, un esclavo bastardo –burdus– llamado Honorat, hijo de su esclava Helena",
+   "date": "1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "gas",
+   "predicate": "father_of",
+   "object": "pvn",
+   "source": "t41",
+   "page": "ff. 114 ss.; journal p. 83",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "legó a su nieto Pere, susodicho hijo de Gaspar, un esclavo bastardo –burdus– llamado Honorat, hijo de su esclava Helena",
+   "tie_kind": "birth",
+   "date": "1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "hon",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "t41",
+   "page": "ff. 114 ss.; journal p. 83",
+   "modality": "recorded",
+   "quote": "legó a su nieto Pere, susodicho hijo de Gaspar, un esclavo bastardo –burdus– llamado Honorat, hijo de su esclava Helena",
+   "term": "esclavo",
+   "stance": "affirms",
+   "date": "1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "hel",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "t41",
+   "page": "ff. 114 ss.; journal p. 83",
+   "modality": "recorded",
+   "quote": "legó a su nieto Pere, susodicho hijo de Gaspar, un esclavo bastardo –burdus– llamado Honorat, hijo de su esclava Helena",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "org",
+   "predicate": "father_of",
+   "object": "mar",
+   "source": "n68",
+   "page": "f. 65v; journal pp. 82-83",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Era hija del músico Mre. Gaspar Villalonga, a quien ya hemos conocido como liberto de Msr. Gaspar",
+   "tie_kind": "birth",
+   "date": "1568",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "org",
+   "source": "n68",
+   "page": "f. 65v; journal pp. 82-83",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Era hija del músico Mre. Gaspar Villalonga, a quien ya hemos conocido como liberto de Msr. Gaspar",
+   "date": "..1553",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "org",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "n68",
+   "page": "f. 65v; journal pp. 82-83",
+   "modality": "recorded",
+   "quote": "Era hija del músico Mre. Gaspar Villalonga, a quien ya hemos conocido como liberto de Msr. Gaspar",
+   "term": "liberto",
+   "stance": "affirms",
+   "date": "1568",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "org",
+   "predicate": "occupation",
+   "value": "Músico",
+   "source": "n68",
+   "page": "f. 65v; journal pp. 82-83",
+   "modality": "recorded",
+   "quote": "Era hija del músico Mre. Gaspar Villalonga, a quien ya hemos conocido como liberto de Msr. Gaspar",
+   "date": "1568",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "term": "músico"
+  },
+  {
+   "subject": "fto",
+   "predicate": "godparent_of",
+   "object": "mar",
+   "source": "n68",
+   "page": "f. 65v; journal pp. 82-83",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Padrinos: Mn. Francesc de Torrella [i Nunis de Santjohan] (hermano de la nuera de Msr. Gaspar); Srª Catalina de Berga [i de Lloscos, soltera]",
+   "date": "1568",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "cbe",
+   "predicate": "godparent_of",
+   "object": "mar",
+   "source": "n68",
+   "page": "f. 65v; journal pp. 82-83",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Padrinos: Mn. Francesc de Torrella [i Nunis de Santjohan] (hermano de la nuera de Msr. Gaspar); Srª Catalina de Berga [i de Lloscos, soltera]",
+   "date": "1568",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "gas",
+   "predicate": "father_of",
+   "object": "vic",
+   "source": "nod",
+   "page": "no. 5353, f. 53; journal p. 82",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "per alletar una bordeta sua nomenada Victòria",
+   "tie_kind": "birth",
+   "date": "1551",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "vic",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Nunca liberada por él, acabará pasando en herencia a Jaume-Joan de Villalonga i de Torrella, el nieto mayor del mismo Msr. Gaspar",
+   "date": "1551..1559",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jjt",
+   "predicate": "master_of",
+   "object": "vic",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Nunca liberada por él, acabará pasando en herencia a Jaume-Joan de Villalonga i de Torrella, el nieto mayor del mismo Msr. Gaspar",
+   "date": "..1575",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "gas",
+   "predicate": "relative_of",
+   "object": "jjt",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Nunca liberada por él, acabará pasando en herencia a Jaume-Joan de Villalonga i de Torrella, el nieto mayor del mismo Msr. Gaspar",
+   "date": "1559",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "value": "abuelo"
+  },
+  {
+   "subject": "vic",
+   "predicate": "relative_of",
+   "object": "jjt",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "será tía carnal al tiempo que esclava de Jaume-Joan",
+   "date": "..1575",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "value": "tía",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "vic",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "será tía carnal al tiempo que esclava de Jaume-Joan",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1551..1575",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ojo",
+   "predicate": "spouse_of",
+   "object": "vic",
+   "source": "m75",
+   "page": "journal p. 82",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "la manumitirá –llibertina sclava qui fonch– y la casará en 1575 con el Sr. Onofre Jover, de Inca",
+   "date": "1575",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "vic",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "m75",
+   "page": "journal p. 82",
+   "modality": "recorded",
+   "quote": "la manumitirá –llibertina sclava qui fonch– y la casará en 1575 con el Sr. Onofre Jover, de Inca",
+   "term": "llibertina",
+   "stance": "affirms",
+   "date": "1575",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "tjo",
+   "predicate": "father_of",
+   "object": "ojo",
+   "source": "m75",
+   "page": "journal p. 82",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Onofre era hijo del entonces ya difunto Mn. Tomàs Jover",
+   "tie_kind": "birth",
+   "date": "1575",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "pvn",
+   "predicate": "father_of",
+   "object": "jjt",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Jaume-Joan, Ramon, Prudència, Drusiana y Pere de Villalonga i de Torrella",
+   "tie_kind": "birth",
+   "date": "1553",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "jta",
+   "source": "fun",
+   "page": "no. 3422, ff. 26-36v and 60-75; journal pp. 81-87",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "beatillas de las esclavas na Joaneta y n’Alexandra, que sin duda se ocuparon personalmente de la difunta en su última enfermedad",
+   "date": "1553-06-24",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "note": "Que la cuidaron lo supone el autor."
+  },
+  {
+   "subject": "jta",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "fun",
+   "page": "no. 3422, ff. 26-36v and 60-75; journal pp. 81-87",
+   "modality": "recorded",
+   "quote": "beatillas de las esclavas na Joaneta y n’Alexandra, que sin duda se ocuparon personalmente de la difunta en su última enfermedad",
+   "term": "esclavas",
+   "stance": "affirms",
+   "date": "1553-06-24",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "ale",
+   "source": "fun",
+   "page": "no. 3422, ff. 26-36v and 60-75; journal pp. 81-87",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "beatillas de las esclavas na Joaneta y n’Alexandra, que sin duda se ocuparon personalmente de la difunta en su última enfermedad",
+   "date": "1553-06-24",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "note": "Que la cuidaron lo supone el autor."
+  },
+  {
+   "subject": "ale",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "fun",
+   "page": "no. 3422, ff. 26-36v and 60-75; journal pp. 81-87",
+   "modality": "recorded",
+   "quote": "beatillas de las esclavas na Joaneta y n’Alexandra, que sin duda se ocuparon personalmente de la difunta en su última enfermedad",
+   "term": "esclavas",
+   "stance": "affirms",
+   "date": "1553-06-24",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "jta",
+   "predicate": "lives_with",
+   "object": "ale",
+   "source": "fun",
+   "page": "no. 3422, ff. 26-36v and 60-75; journal pp. 81-87",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "beatillas de las esclavas na Joaneta y n’Alexandra, que sin duda se ocuparon personalmente de la difunta en su última enfermedad",
+   "date": "1553-06-24",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "nic",
+   "predicate": "spouse_of",
+   "object": "urs",
+   "source": "m65",
+   "page": "journal p. 83, note 49",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Nicolau Vica y Úrsula Callar, también africanos, que se casaron en 1565",
+   "date": "1565-07-05",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "jde",
+   "predicate": "master_of",
+   "object": "nic",
+   "source": "m65",
+   "page": "journal p. 83, note 49",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Él era un negre del Preste Joan, esclavo de Mn. Joanot Descós; ella, una negra de Almisiviam, esclava de Mn. Jeroni Dezcallar",
+   "date": "1565-07-05",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "jdz",
+   "predicate": "master_of",
+   "object": "urs",
+   "source": "m65",
+   "page": "journal p. 83, note 49",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Él era un negre del Preste Joan, esclavo de Mn. Joanot Descós; ella, una negra de Almisiviam, esclava de Mn. Jeroni Dezcallar",
+   "date": "1565-07-05",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "nic",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "m65",
+   "page": "journal p. 83, note 49",
+   "modality": "recorded",
+   "quote": "Él era un negre del Preste Joan, esclavo de Mn. Joanot Descós; ella, una negra de Almisiviam, esclava de Mn. Jeroni Dezcallar",
+   "term": "esclavo",
+   "stance": "affirms",
+   "date": "1565-07-05",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "urs",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "m65",
+   "page": "journal p. 83, note 49",
+   "modality": "recorded",
+   "quote": "Él era un negre del Preste Joan, esclavo de Mn. Joanot Descós; ella, una negra de Almisiviam, esclava de Mn. Jeroni Dezcallar",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1565-07-05",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "nic",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "m65",
+   "page": "journal p. 83, note 49",
+   "modality": "recorded",
+   "quote": "Él era un negre del Preste Joan, esclavo de Mn. Joanot Descós; ella, una negra de Almisiviam, esclava de Mn. Jeroni Dezcallar",
+   "term": "negre",
+   "stance": "affirms",
+   "date": "1565-07-05",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "urs",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "m65",
+   "page": "journal p. 83, note 49",
+   "modality": "recorded",
+   "quote": "Él era un negre del Preste Joan, esclavo de Mn. Joanot Descós; ella, una negra de Almisiviam, esclava de Mn. Jeroni Dezcallar",
+   "term": "negra",
+   "stance": "affirms",
+   "date": "1565-07-05",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "nic",
+   "predicate": "native_of",
+   "value": "Tierra del Preste Juan (Etiopía)",
+   "source": "m65",
+   "page": "journal p. 83, note 49",
+   "modality": "recorded",
+   "quote": "Él era un negre del Preste Joan, esclavo de Mn. Joanot Descós; ella, una negra de Almisiviam, esclava de Mn. Jeroni Dezcallar",
+   "date": "1565-07-05",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "urs",
+   "predicate": "native_of",
+   "value": "Almisiviam (quizá Massawa, Eritrea)",
+   "source": "m65",
+   "page": "journal p. 83, note 49",
+   "modality": "recorded",
+   "quote": "Él era un negre del Preste Joan, esclavo de Mn. Joanot Descós; ella, una negra de Almisiviam, esclava de Mn. Jeroni Dezcallar",
+   "date": "1565-07-05",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "nic",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "ambos fueron comprados más adelante por Msr. Gaspar a sus respectivos dueños",
+   "date": "1565..",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "unknown",
+   "note": "El artículo llama aquí al marido «Miquel-Joan», no Nicolau."
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "urs",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "ambos fueron comprados más adelante por Msr. Gaspar a sus respectivos dueños",
+   "date": "1565..",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "unknown",
+   "note": "El artículo llama aquí al marido «Miquel-Joan», no Nicolau."
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "a1",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "aquelles cent £ del preu del sclau nomenat Pedro de nació de negres",
+   "date": "1534-01-27",
+   "speaker": "self"
+  },
+  {
+   "subject": "a1",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "aquelles cent £ del preu del sclau nomenat Pedro de nació de negres",
+   "term": "sclau",
+   "stance": "affirms",
+   "date": "1534-01-27",
+   "speaker": "self"
+  },
+  {
+   "subject": "a1",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "aquelles cent £ del preu del sclau nomenat Pedro de nació de negres",
+   "term": "negres",
+   "stance": "affirms",
+   "date": "1534-01-27",
+   "speaker": "self"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "a2",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "comprí abans vna sclaua negre, Antiga, de Mn. Antich notari",
+   "date": "..1534",
+   "date_kind": "unknown",
+   "speaker": "self"
+  },
+  {
+   "subject": "a2",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "comprí abans vna sclaua negre, Antiga, de Mn. Antich notari",
+   "term": "sclaua",
+   "stance": "affirms",
+   "date": "..1534",
+   "date_kind": "unknown",
+   "speaker": "self"
+  },
+  {
+   "subject": "a2",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "comprí abans vna sclaua negre, Antiga, de Mn. Antich notari",
+   "term": "negre",
+   "stance": "affirms",
+   "date": "..1534",
+   "date_kind": "unknown",
+   "speaker": "self"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "a3",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "comprí vna sclaua anomenada Catoy per cinquanta £",
+   "date": "1534..1536",
+   "speaker": "self",
+   "date_kind": "within"
+  },
+  {
+   "subject": "a3",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "comprí vna sclaua anomenada Catoy per cinquanta £",
+   "term": "sclaua",
+   "stance": "affirms",
+   "date": "1534..1536",
+   "speaker": "self",
+   "date_kind": "within"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "a4",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "comprí vna sclaua Catherina de edat de vint e vn any o cerca de Msr. Boschà",
+   "date": "1534..1536",
+   "speaker": "self",
+   "date_kind": "within"
+  },
+  {
+   "subject": "a4",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "comprí vna sclaua Catherina de edat de vint e vn any o cerca de Msr. Boschà",
+   "term": "sclaua",
+   "stance": "affirms",
+   "date": "1534..1536",
+   "speaker": "self",
+   "date_kind": "within"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "a5",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "na Margalida de Tarragona sclaua del dit doctor per preu de vuytanta £",
+   "date": "1536",
+   "speaker": "self"
+  },
+  {
+   "subject": "a5",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "na Margalida de Tarragona sclaua del dit doctor per preu de vuytanta £",
+   "term": "sclaua",
+   "stance": "affirms",
+   "date": "1536",
+   "speaker": "self"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "a6",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "vn bordet de Tunis appellat Joan de edat de set fins en vuyt anys per preu de xxxij £",
+   "date": "1538-01-09",
+   "speaker": "self"
+  },
+  {
+   "subject": "a6",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "vn bordet de Tunis appellat Joan de edat de set fins en vuyt anys per preu de xxxij £",
+   "stance": "affirms",
+   "date": "1538-01-09",
+   "term_unconfirmed": "esclavo",
+   "speaker": "self"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "a7",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "vn seu sclau anomenat Miquelegio, molt llor, de edat de cerca vint anys, per preu de xxxv ducats",
+   "date": "1541-10-06",
+   "speaker": "self"
+  },
+  {
+   "subject": "a7",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "vn seu sclau anomenat Miquelegio, molt llor, de edat de cerca vint anys, per preu de xxxv ducats",
+   "term": "sclau",
+   "stance": "affirms",
+   "date": "1541-10-06",
+   "speaker": "self"
+  },
+  {
+   "subject": "a7",
+   "predicate": "group",
+   "value": "ORI.LORO",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "vn seu sclau anomenat Miquelegio, molt llor, de edat de cerca vint anys, per preu de xxxv ducats",
+   "term": "llor",
+   "stance": "affirms",
+   "date": "1541-10-06",
+   "speaker": "self"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "a8",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Martina, borda de xx anys que fo de Mn. Pere Joan Albertí",
+   "date": "1544-02-20",
+   "speaker": "self"
+  },
+  {
+   "subject": "a8",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "Martina, borda de xx anys que fo de Mn. Pere Joan Albertí",
+   "stance": "affirms",
+   "date": "1544-02-20",
+   "term_unconfirmed": "esclavo",
+   "speaker": "self"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "a9",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "he comprat Gaspar, bort de xviij anys de Mn. Nadal Martí ciutadà y sa muller",
+   "date": "1545-08-05",
+   "speaker": "self"
+  },
+  {
+   "subject": "a9",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "he comprat Gaspar, bort de xviij anys de Mn. Nadal Martí ciutadà y sa muller",
+   "stance": "affirms",
+   "date": "1545-08-05",
+   "term_unconfirmed": "esclavo",
+   "speaker": "self"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "a10",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "he comprat el moro appellat Haly Amet de las presas que feren estas galeotas de açí per preu de sexanta £",
+   "date": "1545..1549",
+   "speaker": "self",
+   "date_kind": "within"
+  },
+  {
+   "subject": "a10",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "he comprat el moro appellat Haly Amet de las presas que feren estas galeotas de açí per preu de sexanta £",
+   "stance": "affirms",
+   "date": "1545..1549",
+   "term_unconfirmed": "esclavo",
+   "speaker": "self",
+   "date_kind": "within"
+  },
+  {
+   "subject": "a10",
+   "predicate": "called",
+   "value": "Moro",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "he comprat el moro appellat Haly Amet de las presas que feren estas galeotas de açí per preu de sexanta £",
+   "date": "1545..1549",
+   "term": "moro",
+   "speaker": "self",
+   "date_kind": "within"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "a11",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "he comprat del pabordre Mn. Miquell Terrades na Joana borda per preu de cent £ per taula",
+   "date": "1545..1549",
+   "speaker": "self",
+   "date_kind": "within"
+  },
+  {
+   "subject": "a11",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "he comprat del pabordre Mn. Miquell Terrades na Joana borda per preu de cent £ per taula",
+   "stance": "affirms",
+   "date": "1545..1549",
+   "term_unconfirmed": "esclavo",
+   "speaker": "self",
+   "date_kind": "within"
+  },
+  {
+   "subject": "gas",
+   "predicate": "master_of",
+   "object": "a12",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "he comprat vn bort de Mn. Pere Abrí Catlar anomenat Joan Babtista de nació de moros per preu de sexanta sinch £",
+   "date": "1549",
+   "speaker": "self"
+  },
+  {
+   "subject": "a12",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "he comprat vn bort de Mn. Pere Abrí Catlar anomenat Joan Babtista de nació de moros per preu de sexanta sinch £",
+   "stance": "affirms",
+   "date": "1549",
+   "term_unconfirmed": "esclavo",
+   "speaker": "self"
+  },
+  {
+   "subject": "a12",
+   "predicate": "called",
+   "value": "Moro",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "he comprat vn bort de Mn. Pere Abrí Catlar anomenat Joan Babtista de nació de moros per preu de sexanta sinch £",
+   "date": "1549",
+   "term": "moros",
+   "speaker": "self"
+  },
+  {
+   "subject": "pri",
+   "predicate": "master_of",
+   "object": "a1",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "aquelles cent £ del preu del sclau nomenat Pedro de nació de negres",
+   "date": "..1534",
+   "date_kind": "unknown",
+   "speaker": "master"
+  },
+  {
+   "subject": "ban",
+   "predicate": "master_of",
+   "object": "a6",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "comprat de mestre Pere Banhaiame guanter vn bordet de Tunis appellat Joan",
+   "date": "1538-01-09",
+   "speaker": "master"
+  },
+  {
+   "subject": "bos",
+   "predicate": "master_of",
+   "object": "a4",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "comprí vna sclaua Catherina de edat de vint e vn any o cerca de Msr. Boschà",
+   "date": "..1536",
+   "date_kind": "unknown",
+   "speaker": "master"
+  },
+  {
+   "subject": "med",
+   "predicate": "master_of",
+   "object": "a5",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "com a procurador de Msr. Francesch Mediona, jermà del ardiacha Mediona, na Margalida de Tarragona sclaua del dit doctor",
+   "date": "..1536",
+   "date_kind": "unknown",
+   "speaker": "master"
+  },
+  {
+   "subject": "alt",
+   "predicate": "master_of",
+   "object": "a8",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Martina, borda de xx anys que fo de Mn. Pere Joan Albertí",
+   "date": "..1544",
+   "date_kind": "unknown",
+   "speaker": "master"
+  },
+  {
+   "subject": "nma",
+   "predicate": "master_of",
+   "object": "a9",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "he comprat Gaspar, bort de xviij anys de Mn. Nadal Martí ciutadà y sa muller",
+   "date": "..1545",
+   "date_kind": "unknown",
+   "speaker": "master"
+  },
+  {
+   "subject": "ter",
+   "predicate": "master_of",
+   "object": "a11",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "he comprat del pabordre Mn. Miquell Terrades na Joana borda per preu de cent £ per taula",
+   "date": "..1549",
+   "date_kind": "unknown",
+   "speaker": "master"
+  },
+  {
+   "subject": "dez",
+   "predicate": "master_of",
+   "object": "a12",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "he comprat vn bort de Mn. Pere Abrí Catlar anomenat Joan Babtista de nació de moros per preu de sexanta sinch £",
+   "date": "..1549",
+   "date_kind": "unknown",
+   "speaker": "master"
+  },
+  {
+   "subject": "jan",
+   "predicate": "master_of",
+   "object": "a11",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "aquesta aprés jo vení per C £ a Mn. Jerònim Janer",
+   "date": "1545..1549",
+   "speaker": "master",
+   "date_kind": "within"
+  },
+  {
+   "subject": "psj",
+   "predicate": "master_of",
+   "object": "a2",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "la hagué de la heretat de Mn. Sanctjohan de la Bastida",
+   "date": "..1528",
+   "date_kind": "unknown",
+   "speaker": "master"
+  },
+  {
+   "subject": "a8",
+   "predicate": "other",
+   "value": "Diez años de servicio por veinte libras. Cada año se le descontaban dos libras y media, y al final quedaba libre",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "al cap de dits x anys sie folrra e libera",
+   "date": "1544-02-20",
+   "speaker": "self"
+  },
+  {
+   "subject": "a10",
+   "predicate": "baptism",
+   "value": "Se bautizó con el nombre de Antoni",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "modality": "recorded",
+   "quote": "És se fet cristià y se anomena Antoni",
+   "date": "1545..1549",
+   "speaker": "self",
+   "date_kind": "within"
+  },
+  {
+   "subject": "gas",
+   "predicate": "father_of",
+   "object": "hor",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Este último lo había heredado de su hermanastro jurista Msr. Horàcio Villalonga, un hijo ilegítimo de Msr. Gaspar",
+   "tie_kind": "birth",
+   "date": "1582",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "hor",
+   "predicate": "sibling_of",
+   "object": "jjn",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Este último lo había heredado de su hermanastro jurista Msr. Horàcio Villalonga, un hijo ilegítimo de Msr. Gaspar",
+   "date": "1582",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "note": "Medio hermano, por el padre."
+  },
+  {
+   "subject": "hor",
+   "predicate": "master_of",
+   "object": "and",
+   "source": "fun",
+   "page": "no. 3422, ff. 26-36v and 60-75; journal pp. 81-87",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Este último lo había heredado de su hermanastro jurista Msr. Horàcio Villalonga, un hijo ilegítimo de Msr. Gaspar",
+   "date": "1577..1582",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jjn",
+   "predicate": "master_of",
+   "object": "and",
+   "source": "fun",
+   "page": "no. 3422, ff. 26-36v and 60-75; journal pp. 81-87",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Este último lo había heredado de su hermanastro jurista Msr. Horàcio Villalonga, un hijo ilegítimo de Msr. Gaspar",
+   "date": "1582..1583",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "within"
+  },
+  {
+   "subject": "and",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "fun",
+   "page": "no. 3422, ff. 26-36v and 60-75; journal pp. 81-87",
+   "modality": "recorded",
+   "quote": "del esclavo moro Andreu Villalonga, que estaba causando problemas a su dueño",
+   "term": "esclavo",
+   "stance": "affirms",
+   "date": "1582",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "and",
+   "predicate": "called",
+   "value": "Moro",
+   "source": "fun",
+   "page": "no. 3422, ff. 26-36v and 60-75; journal pp. 81-87",
+   "modality": "recorded",
+   "quote": "del esclavo moro Andreu Villalonga, que estaba causando problemas a su dueño",
+   "date": "1582",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "term": "moro"
+  },
+  {
+   "subject": "and",
+   "predicate": "group",
+   "value": "LEG.PRISONER",
+   "source": "fun",
+   "page": "no. 3422, ff. 26-36v and 60-75; journal pp. 81-87",
+   "modality": "recorded",
+   "quote": "lo qual sclau stava en presó",
+   "term": "stava en presó",
+   "stance": "affirms",
+   "date": "1582",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "pau",
+   "predicate": "tied_to",
+   "object": "and",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "El entonces ya hombre libre y bien situado Mn. Pau continuó manteniendo relaciones con los Villalonga. Todavía en 1582/1583 se ocupará de tramitar la venta",
+   "date": "1582..1583",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "value": "Un antiguo esclavo tramita su venta",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jer",
+   "predicate": "father_of",
+   "object": "jvi",
+   "source": "ord",
+   "page": "ff. 40 and 180; journal pp. 85-87",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "por ser hijo ilegítimo del liberto Jeroni Villalonga y de una mujer no nombrada, ambos solteros",
+   "tie_kind": "birth",
+   "date": "1537",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "jer",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "ord",
+   "page": "ff. 40 and 180; journal pp. 85-87",
+   "modality": "recorded",
+   "quote": "por ser hijo ilegítimo del liberto Jeroni Villalonga y de una mujer no nombrada, ambos solteros",
+   "term": "liberto",
+   "stance": "affirms",
+   "date": "1537",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "hor",
+   "predicate": "tied_to",
+   "object": "jvi",
+   "source": "fun",
+   "page": "no. 3422, ff. 26-36v and 60-75; journal pp. 81-87",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "uno a favor de un presbítero llamado Mn. Joan Villalonga",
+   "date": "1582",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "value": "Le deja dinero para el luto"
+  },
+  {
+   "subject": "llv",
+   "predicate": "tied_to",
+   "object": "jvi",
+   "source": "ord",
+   "page": "ff. 40 and 180; journal pp. 85-87",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "contaba con la expresa influencia del más arriba citado Rdo. Dr. Lluís de Villalonga i Martí",
+   "date": "1537",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "value": "Lo recomienda para un cargo en la catedral"
+  },
+  {
+   "subject": "hor",
+   "predicate": "father_of",
+   "object": "gho",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "tuvo al menos dos hijos naturales: Gaspar, que al parecer murió a poco de nacer; y Marianna",
+   "tie_kind": "birth",
+   "date": "1560-12-30",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "hor",
+   "predicate": "father_of",
+   "object": "mah",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "tuvo al menos dos hijos naturales: Gaspar, que al parecer murió a poco de nacer; y Marianna",
+   "tie_kind": "birth",
+   "date": "1583",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "pel",
+   "predicate": "father_of",
+   "object": "gre",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "bastardo reconocido del doncel Pelay Fuster i Sureda y de su esclava Joana Fuster",
+   "tie_kind": "birth",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "jof",
+   "predicate": "mother_of",
+   "object": "gre",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "bastardo reconocido del doncel Pelay Fuster i Sureda y de su esclava Joana Fuster",
+   "tie_kind": "birth",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "pel",
+   "predicate": "master_of",
+   "object": "jof",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "bastardo reconocido del doncel Pelay Fuster i Sureda y de su esclava Joana Fuster",
+   "date": "..1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "jof",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "bastardo reconocido del doncel Pelay Fuster i Sureda y de su esclava Joana Fuster",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "..1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "pel",
+   "predicate": "partner_of",
+   "object": "jof",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "bastardo reconocido del doncel Pelay Fuster i Sureda y de su esclava Joana Fuster",
+   "date": "..1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "unknown",
+   "note": "Era su esclava. La fuente no dice si ella pudo negarse."
+  },
+  {
+   "subject": "jof",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "a la que Pelay manumitió y mantuvo en su casa como criada",
+   "stance": "affirms",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "term_unconfirmed": "liberto"
+  },
+  {
+   "subject": "pel",
+   "predicate": "employer_of",
+   "object": "jof",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "a la que Pelay manumitió y mantuvo en su casa como criada",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "mah",
+   "predicate": "spouse_of",
+   "object": "gre",
+   "source": "fun",
+   "page": "no. 3422, ff. 26-36v and 60-75; journal pp. 81-87",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Marianna Villalonga murió el mismo año de su boda con Gregori Fuster",
+   "date": "1583",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "gre",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "Así nacido esclavo de su propio padre",
+   "term": "esclavo",
+   "stance": "affirms",
+   "date": "..1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "pel",
+   "predicate": "master_of",
+   "object": "gre",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Así nacido esclavo de su propio padre",
+   "date": "..1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "pel",
+   "predicate": "father_of",
+   "object": "eul",
+   "source": "cot",
+   "page": "no. 1374; journal p. 87",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Aunque Pelay no cita a Eulàlia expresamente como hija suya, su filiación es clara porque se refiere a ella como hermana entera –soror ex utroque– del mismo Gregori",
+   "tie_kind": "birth",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "eul",
+   "predicate": "sibling_of",
+   "object": "gre",
+   "source": "cot",
+   "page": "no. 1374; journal p. 87",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Aunque Pelay no cita a Eulàlia expresamente como hija suya, su filiación es clara porque se refiere a ella como hermana entera –soror ex utroque– del mismo Gregori",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "jof",
+   "predicate": "mother_of",
+   "object": "eul",
+   "source": "cot",
+   "page": "no. 1374; journal p. 87",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "su esclava Eulàlia Fuster a condición de que no reclamase herencia a sus herederos por la servidumbre prestada por su madre –la susodicha esclava Joana Fuster",
+   "tie_kind": "birth",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "pel",
+   "predicate": "master_of",
+   "object": "eul",
+   "source": "cot",
+   "page": "no. 1374; journal p. 87",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "su esclava Eulàlia Fuster a condición de que no reclamase herencia a sus herederos por la servidumbre prestada por su madre –la susodicha esclava Joana Fuster",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "eul",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "cot",
+   "page": "no. 1374; journal p. 87",
+   "modality": "recorded",
+   "quote": "su esclava Eulàlia Fuster a condición de que no reclamase herencia a sus herederos por la servidumbre prestada por su madre –la susodicha esclava Joana Fuster",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "eul",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "cot",
+   "page": "no. 1374; journal p. 87",
+   "modality": "recorded",
+   "quote": "su esclava Eulàlia Fuster a condición de que no reclamase herencia a sus herederos por la servidumbre prestada por su madre –la susodicha esclava Joana Fuster",
+   "stance": "affirms",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "term_unconfirmed": "liberto"
+  },
+  {
+   "subject": "pel",
+   "predicate": "master_of",
+   "object": "ajf",
+   "source": "cot",
+   "page": "no. 1374; journal p. 87",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "otorgó la libertad a su esclavo y ahijado Antoni-Joan Fuster, servus et filiolus meus",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "pel",
+   "predicate": "godparent_of",
+   "object": "ajf",
+   "source": "cot",
+   "page": "no. 1374; journal p. 87",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "otorgó la libertad a su esclavo y ahijado Antoni-Joan Fuster, servus et filiolus meus",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "ajf",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "cot",
+   "page": "no. 1374; journal p. 87",
+   "modality": "recorded",
+   "quote": "otorgó la libertad a su esclavo y ahijado Antoni-Joan Fuster, servus et filiolus meus",
+   "term": "esclavo",
+   "stance": "affirms",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "ajf",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "cot",
+   "page": "no. 1374; journal p. 87",
+   "modality": "recorded",
+   "quote": "otorgó la libertad a su esclavo y ahijado Antoni-Joan Fuster, servus et filiolus meus",
+   "stance": "affirms",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "term_unconfirmed": "liberto"
+  },
+  {
+   "subject": "jof",
+   "predicate": "mother_of",
+   "object": "ajf",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "era un hijo natural de la misma Joana y de un desconocido",
+   "tie_kind": "birth",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "ajf",
+   "predicate": "sibling_of",
+   "object": "gre",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "era un hijo natural de la misma Joana y de un desconocido",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "note": "Medio hermano, por la madre."
+  },
+  {
+   "subject": "ajf",
+   "predicate": "sibling_of",
+   "object": "eul",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "era un hijo natural de la misma Joana y de un desconocido",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "note": "Medio hermano, por la madre."
+  },
+  {
+   "subject": "gre",
+   "predicate": "spouse_of",
+   "object": "fpx",
+   "source": "m90",
+   "page": "journal pp. 87-88",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "al casarse en 1590 con Francina Pax, hija natural reconocida de Pere de Pax i de Pax",
+   "date": "1590-01-27",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "ppx",
+   "predicate": "father_of",
+   "object": "fpx",
+   "source": "m90",
+   "page": "journal pp. 87-88",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "al casarse en 1590 con Francina Pax, hija natural reconocida de Pere de Pax i de Pax",
+   "tie_kind": "birth",
+   "date": "1590-01-27",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "pvn",
+   "predicate": "father_of",
+   "object": "hip",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Hipòlita Villalonga, hija bastarda del doncel Pere de Villalonga i Net",
+   "tie_kind": "birth",
+   "date": "1580",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "pau",
+   "predicate": "tied_to",
+   "object": "hip",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "se había encargado de los problemas causados por Hipòlita Villalonga",
+   "date": "1580",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "value": "Se ocupa de su pleito por la herencia"
+  },
+  {
+   "subject": "seg",
+   "predicate": "spouse_of",
+   "object": "apo",
+   "source": "m00",
+   "page": "journal p. 85, note 56",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Antoni Seguí, esclavo de Monsenyor [i.e. el obispo de Mallorca], con Apol·lònia Aulí, liberta, esclava que fue del Sr. Miquel de Comelles",
+   "date": "1600",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "com",
+   "predicate": "master_of",
+   "object": "apo",
+   "source": "m00",
+   "page": "journal p. 85, note 56",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Antoni Seguí, esclavo de Monsenyor [i.e. el obispo de Mallorca], con Apol·lònia Aulí, liberta, esclava que fue del Sr. Miquel de Comelles",
+   "date": "..1600",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "seg",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "m00",
+   "page": "journal p. 85, note 56",
+   "modality": "recorded",
+   "quote": "Antoni Seguí, esclavo de Monsenyor [i.e. el obispo de Mallorca], con Apol·lònia Aulí, liberta, esclava que fue del Sr. Miquel de Comelles",
+   "term": "esclavo",
+   "stance": "affirms",
+   "date": "1600",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "apo",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "m00",
+   "page": "journal p. 85, note 56",
+   "modality": "recorded",
+   "quote": "Antoni Seguí, esclavo de Monsenyor [i.e. el obispo de Mallorca], con Apol·lònia Aulí, liberta, esclava que fue del Sr. Miquel de Comelles",
+   "term": "liberta",
+   "stance": "affirms",
+   "date": "1600",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "seg",
+   "predicate": "other",
+   "value": "Se casó contra la voluntad de su dueño, el obispo",
+   "source": "m00",
+   "page": "journal p. 85, note 56",
+   "modality": "recorded",
+   "quote": "este esclavo se casa contra la voluntad de su dueño: dissentiente Monsenyor",
+   "date": "1600",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "lfe",
+   "predicate": "master_of",
+   "object": "sba",
+   "source": "seb",
+   "page": "ff. 12 and 30v, and 374, f. 19v; journal p. 77, note 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "la liberta Sebastiana Albertí se vende –me ipsam– al médico Mre. Llorenç Fe por 84 £",
+   "date": "1565",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "sba",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "seb",
+   "page": "ff. 12 and 30v, and 374, f. 19v; journal p. 77, note 7",
+   "modality": "recorded",
+   "quote": "la liberta Sebastiana Albertí se vende –me ipsam– al médico Mre. Llorenç Fe por 84 £",
+   "term": "liberta",
+   "stance": "affirms",
+   "date": "..1565",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "sba",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "seb",
+   "page": "ff. 12 and 30v, and 374, f. 19v; journal p. 77, note 7",
+   "modality": "recorded",
+   "quote": "la liberta Sebastiana Albertí se vende –me ipsam– al médico Mre. Llorenç Fe por 84 £",
+   "stance": "affirms",
+   "date": "1565",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "term_unconfirmed": "esclavo"
+  },
+  {
+   "subject": "lso",
+   "predicate": "master_of",
+   "object": "sba",
+   "source": "seb",
+   "page": "ff. 12 and 30v, and 374, f. 19v; journal p. 77, note 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el comprador la vende el mismo día y por la misma cantidad a Llorenç Soler, de Felanitx",
+   "date": "1565",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "abd",
+   "predicate": "relative_of",
+   "object": "gon",
+   "source": "sim",
+   "page": "journal p. 90, after La Véronne (1956), pp. 364-367",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "es nieto [paterno] de un cavallero moro, vezino de esta çibdad [Orán], de los Abdilguidis, que es linaje de los reyes de Tremeçén",
+   "date": "1554..1558",
+   "value": "abuelo",
+   "speaker": "administration",
+   "date_kind": "within"
+  },
+  {
+   "subject": "abd",
+   "predicate": "vecino_of",
+   "value": "Orán",
+   "source": "sim",
+   "page": "journal p. 90, after La Véronne (1956), pp. 364-367",
+   "modality": "recorded",
+   "quote": "es nieto [paterno] de un cavallero moro, vezino de esta çibdad [Orán], de los Abdilguidis, que es linaje de los reyes de Tremeçén",
+   "date": "1509",
+   "speaker": "administration"
+  },
+  {
+   "subject": "abd",
+   "predicate": "called",
+   "value": "Moro",
+   "source": "sim",
+   "page": "journal p. 90, after La Véronne (1956), pp. 364-367",
+   "modality": "recorded",
+   "quote": "es nieto [paterno] de un cavallero moro, vezino de esta çibdad [Orán], de los Abdilguidis, que es linaje de los reyes de Tremeçén",
+   "date": "1509",
+   "term": "moro",
+   "speaker": "administration"
+  },
+  {
+   "subject": "abd",
+   "predicate": "father_of",
+   "object": "frh",
+   "source": "sim",
+   "page": "journal p. 90, after La Véronne (1956), pp. 364-367",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "con fin de tornarse cristiano, como lo hizo su hijo [Francisco Hernández] porque él murió antes que lo pudiese hazer",
+   "tie_kind": "birth",
+   "date": "1554..1558",
+   "speaker": "administration",
+   "date_kind": "within"
+  },
+  {
+   "subject": "frh",
+   "predicate": "baptism",
+   "value": "Se hizo cristiano",
+   "source": "sim",
+   "page": "journal p. 90, after La Véronne (1956), pp. 364-367",
+   "modality": "recorded",
+   "quote": "con fin de tornarse cristiano, como lo hizo su hijo [Francisco Hernández] porque él murió antes que lo pudiese hazer",
+   "date": "1509..1541",
+   "speaker": "administration",
+   "note": "Sin fecha en la carta.",
+   "date_kind": "within"
+  },
+  {
+   "subject": "frh",
+   "predicate": "father_of",
+   "object": "gon",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "su hijo neófito Francisco Hernández > su hijo Gonzalo Hernández",
+   "tie_kind": "birth",
+   "date": "1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "frh",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "por nacimiento era hijo de un cristiano nuevo “de moro”",
+   "term": "cristiano nuevo",
+   "stance": "affirms",
+   "date": "1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "note": "Lo dice el autor. No era un morisco de España: se bautizó en Orán."
+  },
+  {
+   "subject": "gon",
+   "predicate": "sibling_of",
+   "object": "luh",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el “castellano” Luis Hernández, jurado de Orán a la sazón –y hermano de nuestro Gonzalo",
+   "date": "1530",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "frh",
+   "predicate": "father_of",
+   "object": "luh",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisco Hernández [antes N. ‘Abd al-Wâd] capitán/intérprete […] Luis fl. 1530 intérprete",
+   "tie_kind": "birth",
+   "date": "1530",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "gon",
+   "predicate": "father_of",
+   "object": "lu2",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Gonzalo […] Luis †1570 intérprete/capitán",
+   "tie_kind": "birth",
+   "date": "1570",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "gon",
+   "predicate": "father_of",
+   "object": "go2",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Gonzalo […] Gonzalo fl. 1586 capitán",
+   "tie_kind": "birth",
+   "date": "1586",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "mco",
+   "predicate": "relative_of",
+   "object": "gon",
+   "source": "sim",
+   "page": "journal p. 90, after La Véronne (1956), pp. 364-367",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "con quien el marqués de Comares, su suegro [de Gonzalo], tuvo trato de entregalle esta çibdad",
+   "date": "1554..1558",
+   "value": "suegro",
+   "speaker": "administration",
+   "date_kind": "within"
+  },
+  {
+   "subject": "alc",
+   "predicate": "relative_of",
+   "object": "gon",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "eran cuñados porque ambos estaban casados con sendas hijas del I marqués de Comares",
+   "date": "1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "value": "cuñado"
+  },
+  {
+   "subject": "alc",
+   "predicate": "employer_of",
+   "object": "gon",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Actuaba por expresa recomendación del susodicho conde de Alcaudete, de quien documentalmente resulta inseparable",
+   "date": "1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "note": "Gonzalo era su intérprete."
+  },
+  {
+   "subject": "gon",
+   "predicate": "native_of",
+   "value": "Orán",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "Aunque Gonzalo era natural de Orán",
+   "date": "1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "gon",
+   "predicate": "occupation",
+   "value": "Intérprete y jurado de Orán",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "desempeñaba una imprescindible labor como intérprete –“lengua”– en negociaciones entre la Corona española y monarcas magrebíes",
+   "date": "1541",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "term": "intérprete"
+  },
+  {
+   "subject": "gon",
+   "predicate": "master_of",
+   "object": "a7",
+   "source": "alb",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Lo nom del dit caualler venedor [és] el señor Gonsaluo Fernández, jurado de Orà",
+   "date": "..1541-10-06",
+   "date_kind": "unknown",
+   "speaker": "master"
+  },
+  {
+   "subject": "gon",
+   "predicate": "tied_to",
+   "object": "isc",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "junto al intérprete judío Don Isaac Cansino, Gonzalo se encarga de la correspondencia oficial",
+   "date": "1543",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "value": "Compañero, intérpretes los dos",
+   "tie_kind": "work"
+  },
+  {
+   "subject": "isc",
+   "predicate": "group",
+   "value": "REL.JEW",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "junto al intérprete judío Don Isaac Cansino, Gonzalo se encarga de la correspondencia oficial",
+   "term": "judío",
+   "stance": "affirms",
+   "date": "1543",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner"
+  },
+  {
+   "subject": "isc",
+   "predicate": "occupation",
+   "value": "Intérprete",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "junto al intérprete judío Don Isaac Cansino, Gonzalo se encarga de la correspondencia oficial",
+   "date": "1543",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "term": "intérprete"
+  },
+  {
+   "subject": "gon",
+   "predicate": "tied_to",
+   "object": "jac",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Gonzalo Hernández y Jacob Cansino continúan como intérpretes en negociaciones",
+   "date": "1547",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "value": "Compañero, intérpretes los dos",
+   "tie_kind": "work"
+  },
+  {
+   "subject": "jac",
+   "predicate": "group",
+   "value": "REL.JEW",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "modality": "recorded",
+   "quote": "Isaac Ternero en 1536 y Jacob Cansino en 1537",
+   "stance": "affirms",
+   "date": "1537",
+   "speaker": "scholar",
+   "speaker_id": "P. de Montaner",
+   "term_unconfirmed": "judíos"
+  },
+  {
+   "subject": "isc",
+   "predicate": "relative_of",
+   "object": "jac",
+   "source": "ar",
+   "page": "no. 25, pp. 75-104; page in the report",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 85,
+   "arguments": [
+    "+ Tienen el mismo apellido, son de la misma ciudad y del mismo oficio.",
+    "+ El autor habla de los Cansino como de una sola familia.",
+    "- No dice el parentesco."
+   ],
+   "quote": "judío Don Isaac Cansino",
+   "value": "pariente"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Arxiu de Can Vivot (Palma), Llibre de albarans de Msr. Gaspar de Villalonga, ff. 5v y ss.",
+   "seen_in": "P. de Montaner (2015)",
+   "note": "El libro original puede decir más de cada persona. Es un archivo privado."
+  },
+  {
+   "what": "Tesis de Cristina Menzel Sansó sobre Pau Villalonga (Pavía, 2004)",
+   "seen_in": "P. de Montaner (2015)",
+   "note": "Estudia la vida del músico, que había sido esclavo."
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "i28",
+   "reference": "Arxiu del Regne de Mallorca, Protocols, T-499, inventario de Pere de Santjohan",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "alb",
+   "reference": "Arxiu de Can Vivot (Palma), Llibre de albarans de Msr. Gaspar de Villalonga, compras de esclavos",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "i58",
+   "reference": "Arxiu de Can Vivot (Palma), 6091, esclavos de Francesc de Villalonga",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "t56",
+   "reference": "Arxiu del Regne de Mallorca, Protocols, A-213, testamento de Francesc de Villalonga",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "t41",
+   "reference": "Arxiu del Regne de Mallorca, Protocols, 6298, testamento de Prudència Martí",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "n57",
+   "reference": "Arxiu Capitular de Mallorca, 1240, bautismo de Nadala Villalonga",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "n68",
+   "reference": "Arxiu Capitular de Mallorca, 1251, bautismo de Marianna Villalonga",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "m65",
+   "reference": "Arxiu Diocesà de Mallorca, Santa Eulàlia, matrimonios, Nicolau y Úrsula",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "m70",
+   "reference": "Arxiu Diocesà de Mallorca, Santa Eulàlia, matrimonios, Joan Ballester y Joana",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "m75",
+   "reference": "Arxiu Diocesà de Mallorca, Santa Eulàlia, matrimonios, Onofre Jover y Victòria",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "m90",
+   "reference": "Arxiu Diocesà de Mallorca, Bunyola, matrimonios, Gregori Fuster y Francina Pax",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "m00",
+   "reference": "Arxiu Diocesà de Mallorca, Santa Eulàlia, matrimonios, Antoni Seguí y Apol·lònia Aulí",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "ord",
+   "reference": "Arxiu Diocesà de Mallorca, Registra Ordinum VII",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "cot",
+   "reference": "Arxiu Municipal de Palma, Cotoner, fideicomiso de Pelay Fuster",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "fun",
+   "reference": "Arxiu de Can Vivot (Palma), cuentas de entierros y gastos",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "nod",
+   "reference": "Arxiu de Can Vivot (Palma), pago a la nodriza de Victòria",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "seb",
+   "reference": "Arxiu del Regne de Mallorca, Protocols, 373, venta de Sebastiana Albertí",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "sim",
+   "reference": "Memorial del conde de Alcaudete a la princesa regente (Simancas)",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  }
+ ]
+}
