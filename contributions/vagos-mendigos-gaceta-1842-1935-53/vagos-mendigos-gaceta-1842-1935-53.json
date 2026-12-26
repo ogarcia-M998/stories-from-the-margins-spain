@@ -1,0 +1,1512 @@
+{
+ "schema": 3,
+ "batch": "vagos-mendigos-gaceta-1842-1935-53",
+ "study": "itinerants",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vagos-mendigos-gaceta-1842-1935-53/report.md"
+ ],
+ "sources": {
+  "ber42": {
+   "shelfmark": "Gaceta de Madrid, 1842/2800",
+   "type": "gazette",
+   "date": "1842-06-10",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1842/2800/A00002-00002.pdf",
+   "method": "image"
+  },
+  "sev46": {
+   "shelfmark": "Gaceta de Madrid, 1846/4430",
+   "type": "gazette",
+   "date": "1846-10-31",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1846/4430/A00001-00002.pdf",
+   "method": "image"
+  },
+  "bar52": {
+   "shelfmark": "Gaceta de Madrid, 1852/6575",
+   "type": "gazette",
+   "date": "1852-06-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1852/6575/A00002-00002.pdf",
+   "method": "image"
+  },
+  "mad56": {
+   "shelfmark": "Gaceta de Madrid, 1856/1327",
+   "type": "gazette",
+   "date": "1856-08-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1856/1327/A00003-00003.pdf",
+   "method": "image"
+  },
+  "vag68": {
+   "shelfmark": "Gaceta de Madrid, 1868/088",
+   "type": "gazette",
+   "date": "1868-03-28",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1868/088/A00001-00001.pdf",
+   "method": "image"
+  },
+  "der68": {
+   "shelfmark": "Gaceta de Madrid, 1868/295",
+   "type": "gazette",
+   "date": "1868-10-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1868/295/A00005-00005.pdf",
+   "method": "image"
+  },
+  "ley33": {
+   "shelfmark": "Gaceta de Madrid, 1933/217",
+   "type": "gazette",
+   "date": "1933-08-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1933/217/A00874-00877.pdf",
+   "method": "image"
+  },
+  "cir34": {
+   "shelfmark": "Gaceta de Madrid, 1934/073",
+   "type": "gazette",
+   "date": "1934-03-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1934/073/A01981-01983.pdf",
+   "method": "image"
+  },
+  "alc34": {
+   "shelfmark": "Gaceta de Madrid, 1934/163",
+   "type": "gazette",
+   "date": "1934-06-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1934/163/A01647-01647.pdf",
+   "method": "image"
+  },
+  "reg35": {
+   "shelfmark": "Gaceta de Madrid, 1935/125",
+   "type": "gazette",
+   "date": "1935-05-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1935/125/A01044-01053.pdf",
+   "method": "image"
+  },
+  "tie35": {
+   "shelfmark": "Gaceta de Madrid, 1935/173",
+   "type": "gazette",
+   "date": "1935-06-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1935/173/A02347-02347.pdf",
+   "method": "image"
+  },
+  "mod35": {
+   "shelfmark": "Gaceta de Madrid, 1935/205",
+   "type": "gazette",
+   "date": "1935-07-24",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1935/205/A00808-00809.pdf",
+   "method": "image"
+  },
+  "ons35": {
+   "shelfmark": "Gaceta de Madrid, 1935/298",
+   "type": "gazette",
+   "date": "1935-10-25",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1935/298/A00691-00692.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "ord": {
+   "name": "Melchor Ordóñez",
+   "level": "connected",
+   "summary_es": "Gobernador de Sevilla en 1846. Abrió el asilo de mendigos de San Fernando.",
+   "sex": "male",
+   "spellings": [
+    "Melchor Ordoñez"
+   ]
+  },
+  "sop": {
+   "name": "Manuela Moreno de Sopranis",
+   "level": "connected",
+   "summary_es": "Ayudó a abrir la casa de maternidad de Sevilla en 1846.",
+   "sex": "female"
+  },
+  "ser": {
+   "name": "Serra y Monclús",
+   "level": "connected",
+   "summary_es": "Dirigió redadas de gente sin casa en el puerto de Barcelona en 1852.",
+   "sex": "male"
+  },
+  "rom": {
+   "name": "Antonio Romero Ortiz",
+   "level": "connected",
+   "summary_es": "Ministro de Justicia. En 1868 anuló la ley de vagos de ese año.",
+   "sex": "male"
+  },
+  "mar": {
+   "name": "Antonio Marsá",
+   "level": "connected",
+   "summary_es": "Fiscal general de la República en 1934. Explicó a los fiscales cómo aplicar la ley de vagos y maleantes.",
+   "sex": "male"
+  },
+  "mal": {
+   "name": "Fausto Maldonado y Otero",
+   "level": "main",
+   "summary_es": "Fue pastor en las sierras de Guadalupe y a los veinte años aún no sabía leer. Llegó a dirigir las escuelas de Las Hurdes. Murió allí en 1935.",
+   "sex": "male"
+  },
+  "jos": {
+   "name": "Josefa Gallardo Rosado",
+   "level": "main",
+   "summary_es": "Viuda del maestro de Las Hurdes. En 1935 el Gobierno pidió para ella una pensión.",
+   "sex": "female"
+  },
+  "jac": {
+   "name": "Jacinto Maldonado y Gallardo",
+   "level": "main",
+   "summary_es": "Hijo del maestro de Las Hurdes. En 1935 era menor de edad y huérfano de padre.",
+   "sex": "male"
+  }
+ },
+ "collectives": {
+  "ni": {
+   "description_es": "Niñas acogidas en el asilo de San Bernardino de Madrid, 1842",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "source": "ber42",
+   "page": "p. 2"
+  },
+  "mt": {
+   "description_es": "Mujeres embarazadas que podían parir en secreto en el asilo de maternidad de Sevilla, 1846",
+   "type": "people_named_together",
+   "place": "Sevilla",
+   "source": "sev46",
+   "page": "pp. 1-2"
+  },
+  "bv": {
+   "description_es": "Personas sin casa que dormían en las barcas del puerto de Barcelona, 1852",
+   "type": "people_named_together",
+   "place": "Barcelona",
+   "source": "bar52",
+   "page": "p. 2"
+  },
+  "cu": {
+   "description_es": "Hombres y mujeres enviados cada semana de Madrid a sus pueblos por vagancia, 1856",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "source": "mad56",
+   "page": "p. 3"
+  },
+  "va": {
+   "description_es": "Hombres a los que la ley española llamaba «vagos», 1868",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "vag68",
+   "page": "p. 1"
+  },
+  "vm": {
+   "description_es": "Personas a las que podían encerrar por la ley de vagos y maleantes, 1933-1935",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "ley33",
+   "page": "pp. 874-877"
+  },
+  "ref": {
+   "description_es": "Cárcel de Alcalá de Henares llamada «Reformatorio de Vagos y Maleantes»",
+   "type": "prison",
+   "place": "Alcalá de Henares",
+   "source": "alc34",
+   "page": "p. 1647"
+  },
+  "mv": {
+   "description_es": "Mujeres a las que podían encerrar por la ley de vagos y maleantes, 1935",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "reg35",
+   "page": "pp. 1044-1053"
+  }
+ },
+ "events": {
+  "b42": {
+   "title_es": "Los pobres del asilo de San Bernardino de Madrid enseñan a la reina lo que fabrican",
+   "type": "EVERYDAY",
+   "date": "1842-06-04",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Le regalaron un piano hecho en su taller. Las niñas dieron a su hermana un bastidor y doce pares de guantes hechos por ellas. Ocho niñas bailaron para las dos.",
+   "source": "ber42",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "life_body",
+     "direction": "undetermined",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "s46": {
+   "title_es": "Abren en Sevilla un asilo para los mendigos de la calle",
+   "type": "RELIEF",
+   "date": "1846-10-24",
+   "place": "Sevilla",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Lo inauguraron para celebrar la boda de la reina, con música, discursos y una comida. El periódico se admira de que las damas rozaran las camas de los pobres sin mostrar asco. El gobernador dijo que así se evitaba ver la miseria en la calle.",
+   "source": "sev46",
+   "page": "pp. 1-2",
+   "speaker": "administration",
+   "groups": [
+    "MOV.BEGGAR",
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    },
+    {
+     "group_code": "MOV.BEGGAR",
+     "domain": "liberty",
+     "direction": "undetermined",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "m46": {
+   "title_es": "Abren en Sevilla una casa donde las mujeres pueden parir en secreto",
+   "type": "RELIEF",
+   "date": "1846-10-25",
+   "place": "Sevilla",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El periódico espera que así haya menos infanticidios y menos mujeres empujadas a la prostitución. Dice que, por un solo desliz, todos las señalaban. Da las gracias a Manuela Moreno de Sopranis.",
+   "source": "sev46",
+   "page": "pp. 1-2",
+   "speaker": "administration",
+   "groups": [
+    "GEN.ILLEGITIMATE"
+   ],
+   "impacts": [
+    {
+     "group_code": "GEN.ILLEGITIMATE",
+     "domain": "honour",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "v52": {
+   "title_es": "Detienen de noche a gente sin casa que dormía en las barcas del puerto de Barcelona",
+   "type": "MEASURE",
+   "date": "1852-06",
+   "place": "Barcelona",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Lo hizo durante varias noches un tal Serra y Monclús. El periódico los llama vagos y dice que a muchos no les gustaba trabajar. No cuenta cuántos eran ni adónde los llevaron.",
+   "source": "bar52",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "c56": {
+   "title_es": "Cada semana sacan de Madrid con escolta a hombres y mujeres acusados de vagancia",
+   "type": "MEASURE",
+   "date": "1856-08",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Los mandaban a los pueblos donde habían nacido. Iban en dos cuerdas, una de hombres y otra de mujeres. Se llamaba cuerda a los presos que caminaban atados. La noticia no dice cuántos eran.",
+   "source": "mad56",
+   "page": "p. 3",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "scope_ordered": "locality"
+    },
+    {
+     "group_code": "POV.POOR",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "l68": {
+   "title_es": "Una ley castiga como vagos a los hombres que pueden trabajar y no lo hacen",
+   "type": "RULE",
+   "date": "1868-03-27",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Bastaba con no tener rentas ni oficio, o con tenerlo y no trabajar. También valía ir a menudo a casas de juego. Daba igual que estuvieran casados y con casa. A los menores de dieciocho años los vigilarían un año. La ley solo habla de varones.",
+   "source": "vag68",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "d68": {
+   "title_es": "El Gobierno de la revolución anula la ley de vagos de ese mismo año",
+   "type": "RULE",
+   "date": "1868-10-19",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "La ley había durado menos de siete meses. El decreto deja otra vez el artículo del Código penal como estaba antes. No explica por qué.",
+   "source": "der68",
+   "page": "p. 5",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "liberty",
+     "direction": "undetermined",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "l33": {
+   "title_es": "La ley de vagos y maleantes permite encerrar a personas que no han cometido un delito",
+   "type": "RULE",
+   "date": "1933-08-04",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "La aprobaron las Cortes de la República. Un juez podía declarar peligroso a un vago, a un mendigo «profesional», a un borracho o a quien ocultara su nombre. Podía encerrarlo durante años, prohibirle vivir en un sitio y ponerlo bajo vigilancia. El acusado podía defenderse probando de qué había vivido los cinco años anteriores.",
+   "source": "ley33",
+   "page": "pp. 874-877",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR",
+    "MOV.BEGGAR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "POV.POOR",
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "MOV.BEGGAR",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "i34": {
+   "title_es": "El fiscal general dice que estar en paro o mendigar por necesidad no es ser un vago",
+   "type": "RULE",
+   "date": "1934-03-12",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Había crisis y mucho paro. El fiscal Antonio Marsá pide mirar cada caso, porque el Estado no aseguraba lo básico a todos. Pero también escribe que la humillación de un inocente era un precio aceptable por la seguridad.",
+   "source": "cir34",
+   "page": "pp. 1981-1983",
+   "speaker": "administration",
+   "groups": [
+    "MOV.BEGGAR",
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "MOV.BEGGAR",
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "POV.POOR",
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "a34": {
+   "title_es": "La antigua cárcel de mujeres de Alcalá de Henares pasa a encerrar a vagos y maleantes",
+   "type": "MEASURE",
+   "date": "1934-06-09",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "La llamaron Reformatorio de Vagos y Maleantes. Antes de abrirla hicieron obras en el edificio.",
+   "source": "alc34",
+   "page": "p. 1647",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Alcalá de Henares"
+    }
+   ]
+  },
+  "r35": {
+   "title_es": "El reglamento de la ley de vagos alcanza también a quien lleve una vida inmoral",
+   "type": "RULE",
+   "date": "1935-05-03",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Es una de las cosas que añade el reglamento. No valía para quien estuviera en paro sin querer. Los primeros días los pasaban en una celda y en silencio, y solo podían escribir una vez a la familia. Querían que olvidaran lo que habían sido. A las mujeres las encerrarían en una parte aparte de las cárceles.",
+   "source": "reg35",
+   "page": "pp. 1044-1053",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "POV.POOR",
+     "domain": "family",
+     "direction": "worsens",
+     "mechanism": "separate",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "t35": {
+   "title_es": "El Gobierno compra tiendas de lona para encerrar a 1.500 personas por la ley de vagos",
+   "type": "MEASURE",
+   "date": "1935-06-19",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Las cárceles estaban llenas y cada vez había más presos. La mayoría trabajaba en el campo. El decreto habla de «campos de concentración» y quiere usar su trabajo para construirlos. Un decreto de 1934 ya les había destinado las cárceles de Alcalá de Henares y El Puerto de Santa María y unos terrenos en Burgos.",
+   "source": "tie35",
+   "page": "p. 2347",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR",
+    "LEG.PRISONER"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "POV.POOR",
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    },
+    {
+     "place": "Alcalá de Henares"
+    },
+    {
+     "place": "El Puerto de Santa María"
+    },
+    {
+     "place": "Burgos"
+    }
+   ]
+  },
+  "n35": {
+   "title_es": "El Gobierno quiere usar la ley de vagos contra quienes hagan propaganda del terrorismo",
+   "type": "RULE",
+   "date": "1935-07-17",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "attempted",
+   "level": "main",
+   "description_es": "Es un proyecto que el ministro manda a las Cortes. Los declararían peligrosos «como antisociales» si animaban a cometer atracos o atentados, o si los elogiaban. En estos documentos no se ve si llegó a aprobarse.",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "speaker": "administration",
+   "groups": [],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "h35": {
+   "title_es": "El Gobierno pide una pensión para la viuda y el hijo del maestro de Las Hurdes",
+   "type": "RELIEF",
+   "date": "1935-07-21",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "attempted",
+   "level": "main",
+   "description_es": "Fausto Maldonado había muerto el 10 de junio en Vegas de Coria, con 44 años y debilitado por el paludismo. Dirigía 22 escuelas. A Josefa Gallardo y a su hijo Jacinto les tocaban 1.000 pesetas al año, y el proyecto las subía a 3.000.",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "speaker": "administration",
+   "groups": [],
+   "places_affected": [
+    {
+     "place": "Las Hurdes"
+    }
+   ]
+  },
+  "o35": {
+   "title_es": "El Gobierno quiere comprar la isla de Ons para encerrar a vagos y maleantes",
+   "type": "MEASURE",
+   "date": "..1935-10-25",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "El precio era de 600.000 pesetas. La eligieron porque estaba aislada y se podía cultivar y pescar. El decreto no dice si vivía alguien en ella.",
+   "source": "ons35",
+   "page": "pp. 691-692",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Isla de Ons"
+    }
+   ],
+   "date_kind": "within"
+  }
+ },
+ "claims": [
+  {
+   "subject": "ni",
+   "predicate": "takes_part_in",
+   "source": "ber42",
+   "page": "p. 2",
+   "quote": "un bailete nacional que ejecutaron ocho niñas",
+   "date": "1842-06-04",
+   "speaker": "administration",
+   "object": "b42",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ni",
+   "predicate": "group",
+   "source": "ber42",
+   "page": "p. 2",
+   "quote": "construidas por las niñas acogidas",
+   "date": "1842-06-04",
+   "speaker": "administration",
+   "value": "POV.POOR",
+   "term": "acogidas",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ni",
+   "predicate": "occupation",
+   "source": "ber42",
+   "page": "p. 2",
+   "quote": "un bastidor de bordar y dos cajas de guantes con seis pares cada una, construidas por las niñas acogidas",
+   "date": "1842-06-04",
+   "speaker": "administration",
+   "value": "Hacían guantes y bastidores de bordar",
+   "term_unconfirmed": "Hacían guantes y bastidores de bordar",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ni",
+   "predicate": "was_in",
+   "source": "ber42",
+   "page": "p. 2",
+   "quote": "presentarse en el asilo de mendicidad de San Bernardino",
+   "date": "1842-06-04",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "C-c4c8fe7ff544",
+   "predicate": "group",
+   "source": "sev46",
+   "page": "pp. 1-2",
+   "quote": "infinitos mendigos que cruzaban las calles enmedio de la desnudez y miseria",
+   "date": "1846-10-24",
+   "speaker": "administration",
+   "value": "MOV.BEGGAR",
+   "term": "mendigos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "C-c4c8fe7ff544",
+   "predicate": "takes_part_in",
+   "source": "sev46",
+   "page": "pp. 1-2",
+   "quote": "infinitos mendigos que cruzaban las calles enmedio de la desnudez y miseria",
+   "date": "1846-10-24",
+   "speaker": "administration",
+   "object": "s46",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "C-c4c8fe7ff544",
+   "predicate": "called",
+   "source": "sev46",
+   "page": "pp. 1-2",
+   "quote": "halagueño semblante de aquellos infelices",
+   "date": "1846-10-24",
+   "speaker": "administration",
+   "term": "infelices",
+   "value": "Los llamaban infelices",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ord",
+   "predicate": "takes_part_in",
+   "source": "sev46",
+   "page": "pp. 1-2",
+   "quote": "Se evita con ellas el repugnante cuadro que ofrece la miseria en su inmunda desnudez",
+   "date": "1846-10-24",
+   "speaker": "administration",
+   "object": "s46",
+   "value": "protector",
+   "note": "Palabras del discurso que firma Melchor Ordoñez",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mt",
+   "predicate": "takes_part_in",
+   "source": "sev46",
+   "page": "pp. 1-2",
+   "quote": "tantas infelices que, impreso en su frente el anatema público por el primer desliz que cometieran",
+   "date": "1846-10-25",
+   "speaker": "administration",
+   "object": "m46",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mt",
+   "predicate": "called",
+   "source": "sev46",
+   "page": "pp. 1-2",
+   "quote": "las incautas víctimas de extravíos deplorables",
+   "date": "1846-10-25",
+   "speaker": "administration",
+   "term": "incautas víctimas",
+   "value": "Las llamaban incautas víctimas",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mt",
+   "predicate": "other",
+   "source": "sev46",
+   "page": "pp. 1-2",
+   "quote": "impreso en su frente el anatema público por el primer desliz que cometieran, tenian que abandonarse para vivir á los excesos de un meretricio vergonzoso",
+   "date": "1846-10-25",
+   "speaker": "administration",
+   "value": "El periódico dice que tras un embarazo así tenían que prostituirse para vivir",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sop",
+   "predicate": "takes_part_in",
+   "source": "sev46",
+   "page": "pp. 1-2",
+   "quote": "la respetable y cristiana señora Doña Manuela Moreno de Sopranis",
+   "date": "1846-10-25",
+   "speaker": "administration",
+   "object": "m46",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bv",
+   "predicate": "group",
+   "source": "bar52",
+   "page": "p. 2",
+   "quote": "una completa leva de vagos y de otras personas de dudosos antecedentes",
+   "date": "1852-06",
+   "speaker": "administration",
+   "value": "MOV.VAGRANT",
+   "term": "vagos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bv",
+   "predicate": "takes_part_in",
+   "source": "bar52",
+   "page": "p. 2",
+   "quote": "una completa leva de vagos y de otras personas de dudosos antecedentes",
+   "date": "1852-06",
+   "speaker": "administration",
+   "object": "v52",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bv",
+   "predicate": "was_in",
+   "source": "bar52",
+   "page": "p. 2",
+   "quote": "se albergan de noche en las barcas del puerto y puestos inmediatos",
+   "date": "1852-06",
+   "speaker": "administration",
+   "value": "Barcelona",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bv",
+   "predicate": "other",
+   "source": "bar52",
+   "page": "p. 2",
+   "quote": "careciendo de casa y hogar",
+   "date": "1852-06",
+   "speaker": "administration",
+   "value": "No tenían casa",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ser",
+   "predicate": "takes_part_in",
+   "source": "bar52",
+   "page": "p. 2",
+   "quote": "el Sr. Serra y Monclús ha conseguido",
+   "date": "1852-06",
+   "speaker": "administration",
+   "object": "v52",
+   "value": "enforcer",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cu",
+   "predicate": "takes_part_in",
+   "source": "mad56",
+   "page": "p. 3",
+   "quote": "una cuerda de hombres y otra de mujeres",
+   "date": "1856-08",
+   "speaker": "administration",
+   "object": "c56",
+   "value": "convicted",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cu",
+   "predicate": "charged_with",
+   "source": "mad56",
+   "page": "p. 3",
+   "quote": "por delito de vagancia van destinados á los pueblos de su naturaleza",
+   "date": "1856-08",
+   "speaker": "administration",
+   "offences": [
+    {
+     "code": "vagrancy",
+     "words": "vagancia"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "va",
+   "predicate": "takes_part_in",
+   "source": "vag68",
+   "page": "p. 1",
+   "quote": "Son vagos los varones, aun cuando estén casados y tengan domicilio fijo",
+   "date": "1868-03-27",
+   "speaker": "administration",
+   "object": "l68",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "va",
+   "predicate": "group",
+   "source": "vag68",
+   "page": "p. 1",
+   "quote": "Son vagos los varones, aun cuando estén casados y tengan domicilio fijo",
+   "date": "1868-03-27",
+   "speaker": "administration",
+   "value": "MOV.VAGRANT",
+   "term": "vagos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "va",
+   "predicate": "takes_part_in",
+   "source": "der68",
+   "page": "p. 5",
+   "quote": "Quedan derogadas en todas sus partes las disposiciones que contiene la ley de 27 de Marzo de 1868 sobre vagancia",
+   "date": "1868-10-19",
+   "speaker": "administration",
+   "object": "d68",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rom",
+   "predicate": "takes_part_in",
+   "source": "der68",
+   "page": "p. 5",
+   "quote": "El Ministro de Gracia y Justicia, ANTONIO ROMERO ORTIZ",
+   "date": "1868-10-19",
+   "speaker": "administration",
+   "object": "d68",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vm",
+   "predicate": "takes_part_in",
+   "source": "ley33",
+   "page": "pp. 874-877",
+   "quote": "Podrán ser declarados en estado peligroso y sometidos a las medidas de seguridad de la presente Ley: Primero. Los vagos habituales.",
+   "date": "1933-08-04",
+   "speaker": "administration",
+   "object": "l33",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vm",
+   "predicate": "group",
+   "source": "ley33",
+   "page": "pp. 874-877",
+   "quote": "Primero. Los vagos habituales.",
+   "date": "1933-08-04",
+   "speaker": "administration",
+   "value": "MOV.VAGRANT",
+   "term": "vagos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vm",
+   "predicate": "group",
+   "source": "ley33",
+   "page": "pp. 874-877",
+   "quote": "Los mendigos profesionales y los que vivan de la mendicidad ajena",
+   "date": "1933-08-04",
+   "speaker": "administration",
+   "value": "MOV.BEGGAR",
+   "term": "mendigos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vm",
+   "predicate": "other",
+   "source": "ley33",
+   "page": "pp. 874-877",
+   "quote": "Internado de un Establecimiento de régimen de trabajo o colonias agrícolas por tiempo indeterminado, que no podrá exceder de tres años",
+   "date": "1933-08-04",
+   "speaker": "administration",
+   "value": "Podían encerrarlos hasta tres años en una casa de trabajo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vm",
+   "predicate": "other",
+   "source": "ley33",
+   "page": "pp. 874-877",
+   "quote": "Podrán estimarse también como síntomas de peligrosidad los hechos reguladores de actividad antisocial, aunque no estuvieren sancionados como delictivos en el momento de su ejecución",
+   "date": "1933-08-04",
+   "speaker": "administration",
+   "value": "Podían declararlos peligrosos por hechos que no eran delito",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vm",
+   "predicate": "other",
+   "source": "ley33",
+   "page": "pp. 874-877",
+   "quote": "Prohibición de residir en el lugar o territorio que el Tribunal designe",
+   "date": "1933-08-04",
+   "speaker": "administration",
+   "value": "Podían prohibirles vivir en un lugar",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vm",
+   "predicate": "takes_part_in",
+   "source": "cir34",
+   "page": "pp. 1981-1983",
+   "quote": "Diez categorías de sujetos socialmente peligrosos, pero cuya peligrosidad no se ha concretado aún en hechos delictivos determinantes de condena penal",
+   "date": "1934-03-12",
+   "speaker": "administration",
+   "object": "i34",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vm",
+   "predicate": "called",
+   "source": "cir34",
+   "page": "pp. 1981-1983",
+   "quote": "Diez categorías de sujetos socialmente peligrosos",
+   "date": "1934-03-12",
+   "speaker": "administration",
+   "term": "sujetos socialmente peligrosos",
+   "value": "Los llamaban sujetos socialmente peligrosos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mar",
+   "predicate": "takes_part_in",
+   "source": "cir34",
+   "page": "pp. 1981-1983",
+   "quote": "Madrid, 12 de Marzo de 1934.—Antonio Marsá",
+   "date": "1934-03-12",
+   "speaker": "administration",
+   "object": "i34",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ref",
+   "predicate": "takes_part_in",
+   "source": "alc34",
+   "page": "p. 1647",
+   "quote": "con la denominación de Reformatorio de Vagos y Maleantes",
+   "date": "1934-06-09",
+   "speaker": "administration",
+   "object": "a34",
+   "value": "enforcer",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vm",
+   "predicate": "takes_part_in",
+   "source": "alc34",
+   "page": "p. 1647",
+   "quote": "dicho edificio sea utilizado para aplicación de la Ley expresada",
+   "date": "1934-06-09",
+   "speaker": "administration",
+   "object": "a34",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vm",
+   "predicate": "takes_part_in",
+   "source": "reg35",
+   "page": "pp. 1044-1053",
+   "quote": "todas aquellas personas que por su forma de vida habitual, dedicada a actividades inmorales, demuestren un estado de peligrosidad por analogía",
+   "date": "1935-05-03",
+   "speaker": "administration",
+   "object": "r35",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vm",
+   "predicate": "other",
+   "source": "reg35",
+   "page": "pp. 1044-1053",
+   "quote": "se observará, tanto en la celda como en el paseo, régimen de silencio",
+   "date": "1935-05-03",
+   "speaker": "administration",
+   "value": "Pasaban los primeros días en una celda y en silencio",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vm",
+   "predicate": "other",
+   "source": "reg35",
+   "page": "pp. 1044-1053",
+   "quote": "permitiéndoles escribir a sus familiares una vez, pero no pudiendo comunicar con ellos",
+   "date": "1935-05-03",
+   "speaker": "administration",
+   "value": "Al principio solo podían escribir una vez a su familia",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mv",
+   "predicate": "takes_part_in",
+   "source": "reg35",
+   "page": "pp. 1044-1053",
+   "quote": "Las mujeres sometidas a medidas de seguridad, por aplicación de la Ley, se internarán en pabellón independiente en algunas de las Prisiones de mujeres existentes",
+   "date": "1935-05-03",
+   "speaker": "administration",
+   "object": "r35",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vm",
+   "predicate": "takes_part_in",
+   "source": "tie35",
+   "page": "p. 2347",
+   "quote": "para instalar un campamento capaz para 1.500 personas",
+   "date": "1935-06-19",
+   "speaker": "administration",
+   "object": "t35",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vm",
+   "predicate": "occupation",
+   "source": "tie35",
+   "page": "p. 2347",
+   "quote": "siendo su mayoría pertenecientes al ramo de la agricultura",
+   "date": "1935-06-19",
+   "speaker": "administration",
+   "value": "La mayoría trabajaba en el campo",
+   "term_unconfirmed": "La mayoría trabajaba en el campo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vm",
+   "predicate": "other",
+   "source": "tie35",
+   "page": "p. 2347",
+   "quote": "en cuyos locales aparecen aglomerados los internos sometidos a diversas leyes",
+   "date": "1935-06-19",
+   "speaker": "administration",
+   "value": "Estaban amontonados en las cárceles",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vm",
+   "predicate": "takes_part_in",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "quote": "Se modifica la Ley de 4 de Agosto de 1933 denominada de Vagos y Maleantes",
+   "date": "1935-07-17",
+   "speaker": "administration",
+   "object": "n35",
+   "value": "mentioned",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "death",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "quote": "ha muerto al frente de su cargo, el día 10 del pasado mes de Junio, en el poblado de Vegas de Coria",
+   "date": "1935-06-10",
+   "speaker": "administration",
+   "value": "Murió en Vegas de Coria",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "age",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "quote": "se extingue prematuramente su vida a los cuarenta y cuatro años de edad",
+   "date": "1935-06-10",
+   "speaker": "administration",
+   "value": "44 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "health",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "quote": "debilitado su organismo por la fiebre palúdica",
+   "date": "1935-06-10",
+   "speaker": "administration",
+   "value": "Tenía paludismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "occupation",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "quote": "de pastorcillo analfabeto, que hasta los veinte años cumple su oficio por las serranías de Guadalupe",
+   "date": "..1924",
+   "speaker": "administration",
+   "value": "Primero fue pastor",
+   "term_unconfirmed": "Primero fue pastor",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "occupation",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "quote": "primer Maestro-Director de la Misión Pedagógica del Patronato Nacional de Las Hurdes",
+   "date": "1935-06-10",
+   "speaker": "administration",
+   "value": "Maestro y director de las escuelas de Las Hurdes",
+   "term_unconfirmed": "Maestro y director de las escuelas de Las Hurdes",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "condition",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "quote": "de pastorcillo analfabeto, que hasta los veinte años cumple su oficio por las serranías de Guadalupe",
+   "date": "..1924",
+   "speaker": "administration",
+   "value": "No sabía leer a los veinte años, cuando era pastor",
+   "codes": [
+    "literacy.cannot_read"
+   ],
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "was_in",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "quote": "previo reñido concurso-oposición celebrado en Madrid el año 1924, pasa a conquistar las montañas hurdanas",
+   "date": "1924",
+   "speaker": "administration",
+   "value": "Las Hurdes",
+   "presence": "arrived",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jos",
+   "predicate": "spouse_of",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "quote": "se concede a su viuda, doña Josefa Gallardo Rosado",
+   "date": "..1935-06-10",
+   "speaker": "administration",
+   "object": "mal",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jos",
+   "predicate": "marital_status",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "quote": "se concede a su viuda, doña Josefa Gallardo Rosado",
+   "date": "1935-07-21",
+   "speaker": "administration",
+   "value": "Viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "father_of",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "quote": "don Jacinto Maldonado y Gallardo, hijo del finado D. Fausto Maldonado y Otero y de doña Josefa Gallardo Rosado",
+   "date": "1935-07-21",
+   "speaker": "administration",
+   "object": "jac",
+   "tie_kind": "birth",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jos",
+   "predicate": "mother_of",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "quote": "don Jacinto Maldonado y Gallardo, hijo del finado D. Fausto Maldonado y Otero y de doña Josefa Gallardo Rosado",
+   "date": "1935-07-21",
+   "speaker": "administration",
+   "object": "jac",
+   "tie_kind": "birth",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jac",
+   "predicate": "other",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "quote": "se entenderá transferida al menor don Jacinto Maldonado y Gallardo",
+   "date": "1935-07-21",
+   "speaker": "administration",
+   "value": "Era menor de edad",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "takes_part_in",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "quote": "D. Fausto Maldonado y Otero, primer Maestro-Director",
+   "date": "1935-07-21",
+   "speaker": "administration",
+   "object": "h35",
+   "value": "mentioned",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jos",
+   "predicate": "takes_part_in",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "quote": "se concede a su viuda, doña Josefa Gallardo Rosado",
+   "date": "1935-07-21",
+   "speaker": "administration",
+   "object": "h35",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jac",
+   "predicate": "takes_part_in",
+   "source": "mod35",
+   "page": "pp. 808-809",
+   "quote": "se entenderá transferida al menor don Jacinto Maldonado y Gallardo",
+   "date": "1935-07-21",
+   "speaker": "administration",
+   "object": "h35",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vm",
+   "predicate": "takes_part_in",
+   "source": "ons35",
+   "page": "pp. 691-692",
+   "quote": "para instalar en ella la Colonia agrícola para vagos y maleantes",
+   "date": "..1935-10-25",
+   "speaker": "administration",
+   "object": "o35",
+   "value": "affected",
+   "date_kind": "within",
+   "modality": "recorded"
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Lista nominal de los hombres del asilo de San Fernando de Sevilla, con nombre, lugar de origen, edad y ropa, desde 1846",
+   "groups": [
+    "MOV.BEGGAR",
+    "POV.POOR"
+   ],
+   "place": "Sevilla",
+   "seen_in": "Gaceta de Madrid, 1847/4497, pp. 1-2"
+  },
+  {
+   "what": "Decreto de 7 de diciembre de 1934 sobre los edificios para vagos y maleantes",
+   "groups": [
+    "POV.POOR"
+   ],
+   "place": "España",
+   "seen_in": "Gaceta de Madrid, 1935/173, p. 2347"
+  },
+  {
+   "what": "Fichas y sentencias de los declarados peligrosos, en la Dirección General de Prisiones, 1934-1936",
+   "groups": [
+    "POV.POOR"
+   ],
+   "place": "España",
+   "seen_in": "Gaceta de Madrid, 1935/125, pp. 1044-1053"
+  }
+ ],
+ "readings": [
+  {
+   "source": "ber42",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "sev46",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "bar52",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mad56",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "vag68",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "der68",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ley33",
+   "images_read": "1-4",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cir34",
+   "images_read": "1-3",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "alc34",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "reg35",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "tie35",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mod35",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ons35",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
