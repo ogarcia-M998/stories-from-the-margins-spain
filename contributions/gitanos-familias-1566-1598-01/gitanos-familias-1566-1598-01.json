@@ -1,0 +1,3006 @@
+{
+ "schema": 3,
+ "batch": "gitanos-familias-1566-1598-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-familias-1566-1598-01/report.md"
+ ],
+ "notes": "Familias y otros lazos de gitanos en tiempos de Felipe II, sacados de dos artículos que citan los documentos.",
+ "sources": {
+  "cu": {
+   "type": "parish_entry",
+   "shelfmark": "Archivo Parroquial de Cuevas del Almanzora, Libro primero de bautismos",
+   "date": "1573..1590",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/1464990.pdf",
+   "method": "study",
+   "note": "No hemos visto el documento. Lo cita M. Martínez Martínez, Los gitanos en el reinado de Felipe II, p. 422, n. 59."
+  },
+  "l91": {
+   "type": "case_file",
+   "shelfmark": "Archivo Municipal de Lorca, Legajo monográfico sobre gitanos, Sala Tercera, petición de vecindad de 1591",
+   "date": "1591",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/1464990.pdf",
+   "method": "study",
+   "note": "No hemos visto el documento. Lo cita M. Martínez Martínez, Los gitanos en el reinado de Felipe II, p. 423 y n. 62."
+  },
+  "l67": {
+   "type": "case_file",
+   "shelfmark": "Archivo Municipal de Lorca, Legajo monográfico sobre gitanos, Sala Tercera, doc. 4",
+   "date": "1567-09-02",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/1464990.pdf",
+   "method": "study",
+   "note": "No hemos visto el documento. Lo cita M. Martínez Martínez, Los gitanos en el reinado de Felipe II, pp. 427-428 y n. 76. El número del documento lo da en Gitanos y moriscos, n. 11."
+  },
+  "zu": {
+   "type": "other",
+   "shelfmark": "La Zubia, compra de una suerte de repoblación y vecindad, 26 de abril de 1588",
+   "date": "1588..1590",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/1464990.pdf",
+   "method": "study",
+   "note": "No hemos visto el documento. Lo cita M. Martínez Martínez, Los gitanos en el reinado de Felipe II, p. 426 y n. 71. Él lo toma de A. Martín Quirantes, Gitanos repobladores (1995), pp. 86-88. No da la signatura."
+  },
+  "v96": {
+   "type": "case_file",
+   "shelfmark": "Archivo Histórico Provincial de Almería, P-1934",
+   "date": "1596",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/1464990.pdf",
+   "method": "study",
+   "note": "No hemos visto el documento. Lo cita M. Martínez Martínez, Los gitanos en el reinado de Felipe II, p. 426, n. 69."
+  },
+  "v91": {
+   "type": "case_file",
+   "shelfmark": "Archivo Histórico Provincial de Almería, P-1893",
+   "date": "1591-06",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/1464990.pdf",
+   "method": "study",
+   "note": "No hemos visto el documento. Lo cita M. Martínez Martínez, Los gitanos en el reinado de Felipe II, pp. 428-429 y n. 79."
+  },
+  "en": {
+   "type": "case_file",
+   "shelfmark": "Escrituras de soldada de niños gitanos, reinado de Felipe II",
+   "date": "1571~..1598",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/1464990.pdf",
+   "method": "study",
+   "note": "No hemos visto el documento. Lo cita M. Martínez Martínez, Los gitanos en el reinado de Felipe II, p. 428 y n. 78. No da la signatura ni la fecha de estas escrituras. Dice que son posteriores a la sublevación morisca."
+  },
+  "cas": {
+   "type": "case_file",
+   "shelfmark": "ARCHV, Pleitos Civiles, Pérez Alonso (F), caja 1258, n.º 8",
+   "date": "1581..",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/1464990.pdf",
+   "method": "study",
+   "note": "No hemos visto el documento. Lo cita M. Martínez Martínez, Los gitanos en el reinado de Felipe II, p. 425, n. 66. Dice que fue «años más tarde» del pleito de 1580 y 1581."
+  },
+  "loj": {
+   "type": "case_file",
+   "shelfmark": "Archivo de la Real Chancillería de Granada, cabina 322, legajo 4.447, n.º 11",
+   "date": "1576",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/1464990.pdf",
+   "method": "study",
+   "note": "No hemos visto el documento. Lo cita M. Martínez Martínez, Los gitanos en el reinado de Felipe II, p. 414 y n. 40."
+  },
+  "mup": {
+   "type": "case_file",
+   "shelfmark": "Archivo Municipal de Mula, Fondos del Marqués de los Vélez, caja 16",
+   "date": "1588-10",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/1464990.pdf",
+   "method": "study",
+   "note": "No hemos visto el documento. Lo cita M. Martínez Martínez, Los gitanos en el reinado de Felipe II, p. 413, n. 33."
+  },
+  "alm": {
+   "type": "register",
+   "shelfmark": "AHN, Órdenes Militares, legajo 37887",
+   "date": "1588..1593",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/1464990.pdf",
+   "method": "study",
+   "note": "No hemos visto el documento. Lo cita M. Martínez Martínez, Los gitanos en el reinado de Felipe II, pp. 409-411. Es el libro de entradas de los forzados."
+  },
+  "ale": {
+   "type": "other",
+   "shelfmark": "Informe secreto de Mateo Alemán sobre los forzados de Almadén, 1593",
+   "date": "1593",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/1464990.pdf",
+   "method": "study",
+   "note": "No hemos visto el documento. Lo cita M. Martínez Martínez, Los gitanos en el reinado de Felipe II, pp. 409-411. Él cita la edición de G. Bleiberg, El informe de Mateo Alemán (1977), pp. 366-404."
+  },
+  "ve": {
+   "type": "parish_entry",
+   "shelfmark": "Archivo Parroquial de Vera, Índice primero de bautismos, sin foliar",
+   "date": "1566",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2241839.pdf",
+   "method": "study",
+   "note": "No hemos visto el documento. Lo cita M. Martínez Martínez, Gitanos y moriscos, p. 96, n. 17."
+  },
+  "cm": {
+   "type": "parish_entry",
+   "shelfmark": "Archivo Parroquial de Cuevas del Almanzora, Libro primero de bautismos y matrimonios",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2241839.pdf",
+   "method": "study",
+   "note": "No hemos visto el documento. Lo cita M. Martínez Martínez, Gitanos y moriscos, p. 90, n. 1. Folio 169 v. No da la fecha."
+  },
+  "m98": {
+   "type": "case_file",
+   "shelfmark": "Archivo Municipal de Mula, Fondos del Marqués de los Vélez, caja 2, n.º 6",
+   "date": "1598-07",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2241839.pdf",
+   "method": "study",
+   "note": "No hemos visto el documento. Lo cita M. Martínez Martínez, Gitanos y moriscos, p. 93 y n. 12."
+  }
+ },
+ "persons": {
+  "gk": {
+   "name": "Gabriel",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hijo de Gabriel Bustamante. Lo bautizaron en Cuevas del Almanzora el 20 de septiembre de 1573."
+  },
+  "cs": {
+   "name": "Cristóbal de Sosa",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecino de Totana. En 1590 bautizó en Cuevas del Almanzora a su hijo Gabriel, que tuvo con Luisa Maldonado."
+  },
+  "lm": {
+   "name": "Luisa Maldonado",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecina de Totana. En 1590 bautizó en Cuevas del Almanzora a su hijo Gabriel, que tuvo con Cristóbal de Sosa."
+  },
+  "gs": {
+   "name": "Gabriel",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hijo de Cristóbal de Sosa y de Luisa Maldonado, vecinos de Totana. Lo bautizaron en Cuevas del Almanzora en 1590."
+  },
+  "mh": {
+   "name": "Mateo de Heredia",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Se casó con Andrea de Malla en Cuevas del Almanzora. Fueron testigos de la boda Luis Fajardo y su mujer. El estudio no da la fecha."
+  },
+  "am": {
+   "name": "Andrea de Malla",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Se casó con Mateo de Heredia en Cuevas del Almanzora. Fueron testigos de la boda Luis Fajardo y su mujer. El estudio no da la fecha."
+  },
+  "lf": {
+   "name": "Luis Fajardo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Noble. Con su mujer fue testigo de la boda de los gitanos Mateo de Heredia y Andrea de Malla."
+  },
+  "mb": {
+   "name": "Martín Bueno",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Con la gitana Clavellina bautizó en Vera a su hijo Alonso en 1566. El estudio cree que era morisco, porque un Martín Bueno tenía casa entre las de los moriscos de Almería."
+  },
+  "cl": {
+   "name": "Clavellina",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana. Con Martín Bueno bautizó en Vera a su hijo Alonso en 1566."
+  },
+  "al": {
+   "name": "Alonso",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hijo de Martín Bueno y de la gitana Clavellina. Lo bautizaron en Vera en 1566."
+  },
+  "jm": {
+   "name": "Juan Medrano",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Herrero que hacía barrenas, cabeza de familia. En 1567 pidió con otros seis la vecindad de Lorca, donde había puesto a sus hijos a servir. Se la negaron el 2 de septiembre. El documento los llama grecianos.",
+   "not_to_confuse_with": "Juan Medrano, gitano que bautizó a un hijo en Ribera del Fresno en 1599."
+  },
+  "bh": {
+   "name": "Bernardino de Heredia",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Herrero que hacía barrenas, cabeza de familia. En 1567 pidió con otros seis la vecindad de Lorca, donde había puesto a sus hijos a servir. Se la negaron el 2 de septiembre. El documento los llama grecianos.",
+   "spellings": [
+    "Bernadino de Heredia"
+   ]
+  },
+  "mm": {
+   "name": "Martín Medrano",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Herrero que hacía barrenas, cabeza de familia. En 1567 pidió con otros seis la vecindad de Lorca, donde había puesto a sus hijos a servir. Se la negaron el 2 de septiembre. El documento los llama grecianos."
+  },
+  "fm": {
+   "name": "Francisco Medrano",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Herrero que hacía barrenas, cabeza de familia. En 1567 pidió con otros seis la vecindad de Lorca, donde había puesto a sus hijos a servir. Se la negaron el 2 de septiembre. El documento los llama grecianos."
+  },
+  "rp": {
+   "name": "Rodrigo de Paredes",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Herrero que hacía barrenas, cabeza de familia. En 1567 pidió con otros seis la vecindad de Lorca, donde había puesto a sus hijos a servir. Se la negaron el 2 de septiembre. El documento los llama grecianos. El estudio cree que él era morisco."
+  },
+  "pm": {
+   "name": "Pedro Melchor de Hacis",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Herrero que hacía barrenas, cabeza de familia. En 1567 pidió con otros seis la vecindad de Lorca, donde había puesto a sus hijos a servir. Se la negaron el 2 de septiembre. El documento los llama grecianos. El estudio cree que él era morisco.",
+   "spellings": [
+    "Melchor de Hacis"
+   ]
+  },
+  "fh": {
+   "name": "Francisco Herrero",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Herrero que hacía barrenas, cabeza de familia. En 1567 pidió con otros seis la vecindad de Lorca, donde había puesto a sus hijos a servir. Se la negaron el 2 de septiembre. El documento los llama grecianos. El estudio cree que él era morisco."
+  },
+  "nm": {
+   "name": "Nicolás Maldonado",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Marido de Isabel de Quiñones. En 1591 estaba ausente y enfermo, y ella pidió en Lorca que les volvieran a dar la vecindad."
+  },
+  "nz": {
+   "name": "Nicolás Maldonado",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. En 1588 fue a La Zubia, cerca de Granada, a cobrar una deuda para Isabel de Tuvilla. Compró allí una suerte de repoblador y lo recibieron como vecino, con diez votos a favor y cinco en contra. En 1590 vendió y se fue con su mujer."
+  },
+  "iz": {
+   "name": "[mujer de Nicolás Maldonado, vecino de La Zubia, 1590]",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Se marchó de La Zubia con su marido, Nicolás Maldonado, en 1590. El estudio no da su nombre."
+  },
+  "it": {
+   "name": "Isabel de Tuvilla",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Dio poder a Nicolás Maldonado para cobrar una deuda en La Zubia en 1588."
+  },
+  "sj": {
+   "name": "Juan de Saldaña",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano de Vera. En 1596 un escudero estupró a su hija Constanza. Él cobró 30 ducados y las costas, y perdonó."
+  },
+  "co": {
+   "name": "Constanza",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana de Vera, hija de Juan de Saldaña. En 1596 la estupró Lorenzo de Cintas, escudero. Es la palabra del estudio, que lo cuenta entre las violencias. El estudio la pone entre las niñas y muchachas, sin decir su edad."
+  },
+  "ma": {
+   "name": "María Hernández",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana de Vera. Según el estudio es la madre de Constanza. En 1596 fue a casa del tío del hombre que había estuprado a su hija y lo amenazó con quemarlo. Él la denunció y después retiró la querella."
+  },
+  "lc": {
+   "name": "Lorenzo de Cintas",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Escudero de la compañía de soldados de Vera. En 1596 estupró a la gitana Constanza. Lo perdonaron por 30 ducados y las costas."
+  },
+  "bc": {
+   "name": "Bartolomé de Cintas",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Diácono de Vera y tío de Lorenzo de Cintas. La madre de la gitana a quien había estuprado su sobrino lo amenazó con quemarlo. Él se querelló contra ella, y pocos días después del perdón lo dejó."
+  },
+  "ba": {
+   "name": "Baltasar",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Niño gitano de Vera, menor de catorce años. En 1591 acabó su tiempo de criado en casa de Alonso García Laso y volvió con su madrastra. El amo quiso recuperarlo, y el alcalde mayor lo mandó otra vez con él por dos años."
+  },
+  "mb2": {
+   "name": "[madrastra de Baltasar, niño gitano de Vera, 1591]",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Tenía a su cargo a Baltasar. En 1591 se opuso a que volviera a servir a Alonso García Laso. Él la acusó de querer comerse la soldada del niño, y la justicia le quitó la razón. El estudio no da su nombre."
+  },
+  "ag": {
+   "name": "Alonso García Laso",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Vecino de Vera. En 1591 consiguió que el niño gitano Baltasar volviera a servirle dos años, contra la voluntad de su madrastra."
+  },
+  "be": {
+   "name": "Baltasar de Estrada",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. Puso a su hija María, de cinco años, a servir doce años en casa de Antonio Fajardo, por 7.500 maravedís para casarla."
+  },
+  "me": {
+   "name": "María",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Niña gitana de cinco años, hija de Baltasar de Estrada. Su padre la puso a servir doce años en casa de Antonio Fajardo. Al acabar le darían 7.500 maravedís para casarse."
+  },
+  "af": {
+   "name": "Antonio Fajardo",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Tomó a su servicio por doce años a María, niña gitana de cinco. Debía darle comida, ropa y cama, y 7.500 maravedís al final."
+  },
+  "ju": {
+   "name": "Juana",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Niña gitana de diez años, puesta a servir durante cuatro. Le daban 22 reales al año. El estudio no dice con quién."
+  },
+  "ca": {
+   "name": "Catalina",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Niña gitana de catorce años, puesta a servir durante cuatro. Le daban tres ducados y medio al año. El estudio no dice con quién."
+  },
+  "ine": {
+   "name": "Inés",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Niña gitana puesta a servir durante tres años. Le daban tres ducados al año. El estudio no dice con quién."
+  },
+  "sn": {
+   "name": "Sebastián Navarro",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, vecino de Castrofuerte, en León. Años después de 1581 un alguacil de Valderas lo acusó con otros de engañar en ventas y trueques."
+  },
+  "jt": {
+   "name": "Juan de la Traba",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Alguacil de Valderas, en León. Acusó a varios gitanos, entre ellos Sebastián Navarro, de engañar en ventas y trueques."
+  },
+  "ao": {
+   "name": "Alonso Mellado",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, vecino de Loja. En 1576 lo condenaron a galeras por robar ropa a la gitana María Hernández.",
+   "not_to_confuse_with": "Alonso Mellado, que compró a una muchacha gomera en 1490."
+  },
+  "mz": {
+   "name": "María Hernández",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana. Alonso Mellado, gitano de Loja, fue condenado a galeras en 1576 por robarle ropa."
+  },
+  "mp": {
+   "name": "Mari Pérez",
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana. La justicia de Mula la desterró dos años. En octubre de 1588 volvió diciendo que los había cumplido, y la acusaron de haberlo quebrantado."
+  },
+  "lb": {
+   "name": "Lope Belardo",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, quinquillero y herrero. En julio de 1598 pidió con otros tres permiso para trabajar y vender en Mula. Les dieron seis días."
+  },
+  "la": {
+   "name": "Luis de Acevedo",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, quinquillero y herrero. En julio de 1598 pidió con otros tres permiso para trabajar y vender en Mula. Les dieron seis días."
+  },
+  "mf": {
+   "name": "Marcos Fernández",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, quinquillero y herrero. En julio de 1598 pidió con otros tres permiso para trabajar y vender en Mula. Les dieron seis días."
+  },
+  "fj": {
+   "name": "Fabián Jiménez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano, quinquillero y herrero. En julio de 1598 pidió con otros tres permiso para trabajar y vender en Mula. Les dieron seis días."
+  },
+  "dg": {
+   "name": "Diego Gaiferos",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. En 1567 llegó a las minas de Almadén en una cadena de cinco condenados de la cárcel de Toledo."
+  },
+  "fr": {
+   "name": "Francisco Hernández",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano condenado por seis años a las minas de Almadén, donde entró el 11 de mayo de 1588. En 1593 Mateo Alemán no pudo interrogarlo, porque parecía fuera de juicio."
+  },
+  "ll": {
+   "name": "Luis de Malla",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. Cumplía cuatro años en las minas de Almadén desde el 14 de junio de 1589. En 1593 le contó a Mateo Alemán qué comían y vestían los forzados, y cómo los azotaba el capataz Luis Sánchez. Pidió que no echaran a nadie más a la mina."
+  },
+  "ft": {
+   "name": "Francisco Téllez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano de Málaga. Lo condenaron a 200 azotes y seis años por hurtar dos borricas, y lo mandaron a las minas de Almadén. En 1593 le temblaba todo el cuerpo y no respondía con sentido."
+  },
+  "fa": {
+   "name": "Francisco Amador",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Condenado a cuatro años, entró en las minas de Almadén el 14 de junio de 1589 y murió año y medio después. El estudio lo pone entre los gitanos."
+  },
+  "dh": {
+   "name": "Domingo Hernández",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Forzado de las minas de Almadén, de Castilla la Vieja. El azogue y el humo le llagaron la boca, y llevaba una caña para que no se le cerrara. Pidió al capataz que no lo matara. El estudio no dice que fuera gitano."
+  },
+  "ls": {
+   "name": "Luis Sánchez",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Capataz de las minas de Almadén, quizás de Chillón. Según el gitano Luis de Malla hacía azotar a los forzados hasta que les saltaba la sangre. En 1593 ya había muerto."
+  }
+ },
+ "claims": [
+  {
+   "subject": "P-99fd411f7e6d",
+   "predicate": "father_of",
+   "object": "gk",
+   "source": "cu",
+   "page": "según el estudio, p. 422, n. 59",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el 20 de septiembre de 1573 encontramos el bautizo de Gabriel, hijo de Gabriel Bustamante",
+   "tie_kind": "birth",
+   "speaker": "clergy",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "gk",
+   "predicate": "baptism",
+   "date": "1573-09-20",
+   "place": "Cuevas del Almanzora (Almería)",
+   "source": "cu",
+   "page": "según el estudio, p. 422, n. 59",
+   "quote": "el 20 de septiembre de 1573 encontramos el bautizo de Gabriel, hijo de Gabriel Bustamante",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gs",
+   "predicate": "baptism",
+   "date": "1590",
+   "place": "Cuevas del Almanzora (Almería)",
+   "source": "cu",
+   "page": "según el estudio, p. 422, n. 59",
+   "quote": "Ya en 1590, tenemos el bautizo de Gabriel, hijo de los vecinos de Totana: Cristóbal de Sosa y de Luisa Maldonado",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cs",
+   "predicate": "father_of",
+   "object": "gs",
+   "source": "cu",
+   "page": "según el estudio, p. 422, n. 59",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Ya en 1590, tenemos el bautizo de Gabriel, hijo de los vecinos de Totana: Cristóbal de Sosa y de Luisa Maldonado",
+   "tie_kind": "birth",
+   "speaker": "clergy",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "lm",
+   "predicate": "mother_of",
+   "object": "gs",
+   "source": "cu",
+   "page": "según el estudio, p. 422, n. 59",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Ya en 1590, tenemos el bautizo de Gabriel, hijo de los vecinos de Totana: Cristóbal de Sosa y de Luisa Maldonado",
+   "tie_kind": "birth",
+   "speaker": "clergy",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "cs",
+   "predicate": "vecino_of",
+   "value": "Totana (Murcia)",
+   "source": "cu",
+   "page": "según el estudio, p. 422, n. 59",
+   "modality": "recorded",
+   "quote": "Ya en 1590, tenemos el bautizo de Gabriel, hijo de los vecinos de Totana: Cristóbal de Sosa y de Luisa Maldonado",
+   "speaker": "clergy",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1590"
+  },
+  {
+   "subject": "cs",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "cu",
+   "page": "según el estudio, p. 422, n. 59",
+   "modality": "deduced",
+   "quote": "lo que confirma la estrecha relación entre las comunidades gitanas del sureste peninsular",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "comunidades gitanas",
+   "stance": "affirms",
+   "note": "Lo dice el estudio, no la partida que copia."
+  },
+  {
+   "subject": "lm",
+   "predicate": "vecino_of",
+   "value": "Totana (Murcia)",
+   "source": "cu",
+   "page": "según el estudio, p. 422, n. 59",
+   "modality": "recorded",
+   "quote": "Ya en 1590, tenemos el bautizo de Gabriel, hijo de los vecinos de Totana: Cristóbal de Sosa y de Luisa Maldonado",
+   "speaker": "clergy",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1590"
+  },
+  {
+   "subject": "lm",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "cu",
+   "page": "según el estudio, p. 422, n. 59",
+   "modality": "deduced",
+   "quote": "lo que confirma la estrecha relación entre las comunidades gitanas del sureste peninsular",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "comunidades gitanas",
+   "stance": "affirms",
+   "note": "Lo dice el estudio, no la partida que copia."
+  },
+  {
+   "subject": "P-99fd411f7e6d",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "cu",
+   "page": "según el estudio, p. 422, n. 59",
+   "modality": "deduced",
+   "quote": "lo que confirma la estrecha relación entre las comunidades gitanas del sureste peninsular",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "comunidades gitanas",
+   "stance": "affirms",
+   "note": "Lo dice el estudio, no la partida que copia."
+  },
+  {
+   "subject": "cs",
+   "predicate": "was_in",
+   "value": "Cuevas del Almanzora (Almería)",
+   "source": "cu",
+   "page": "según el estudio, p. 422, n. 59",
+   "modality": "recorded",
+   "quote": "Ya en 1590, tenemos el bautizo de Gabriel, hijo de los vecinos de Totana: Cristóbal de Sosa y de Luisa Maldonado",
+   "speaker": "clergy",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1590",
+   "presence": "present"
+  },
+  {
+   "subject": "lm",
+   "predicate": "was_in",
+   "value": "Cuevas del Almanzora (Almería)",
+   "source": "cu",
+   "page": "según el estudio, p. 422, n. 59",
+   "modality": "recorded",
+   "quote": "Ya en 1590, tenemos el bautizo de Gabriel, hijo de los vecinos de Totana: Cristóbal de Sosa y de Luisa Maldonado",
+   "speaker": "clergy",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1590",
+   "presence": "present"
+  },
+  {
+   "subject": "mh",
+   "predicate": "spouse_of",
+   "object": "am",
+   "source": "cm",
+   "page": "según el estudio, p. 90, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Luis Fajardo con su mujer, serían por ejemplo, testigos en el matrimonio de Mateo de Heredia con Andrea de Malla",
+   "speaker": "clergy",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "lf",
+   "predicate": "tied_to",
+   "object": "mh",
+   "source": "cm",
+   "page": "según el estudio, p. 90, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Luis Fajardo con su mujer, serían por ejemplo, testigos en el matrimonio de Mateo de Heredia con Andrea de Malla",
+   "speaker": "clergy",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "testigo de su boda"
+  },
+  {
+   "subject": "lf",
+   "predicate": "tied_to",
+   "object": "am",
+   "source": "cm",
+   "page": "según el estudio, p. 90, n. 1",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Luis Fajardo con su mujer, serían por ejemplo, testigos en el matrimonio de Mateo de Heredia con Andrea de Malla",
+   "speaker": "clergy",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "testigo de su boda"
+  },
+  {
+   "subject": "mb",
+   "predicate": "father_of",
+   "object": "al",
+   "source": "ve",
+   "page": "según el estudio, p. 96, n. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Martín y Clavellina bautizaban en 1566 en Vera a su hijo Alonso",
+   "tie_kind": "birth",
+   "speaker": "clergy",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "cl",
+   "predicate": "mother_of",
+   "object": "al",
+   "source": "ve",
+   "page": "según el estudio, p. 96, n. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Martín y Clavellina bautizaban en 1566 en Vera a su hijo Alonso",
+   "tie_kind": "birth",
+   "speaker": "clergy",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "mb",
+   "predicate": "partner_of",
+   "object": "cl",
+   "source": "ve",
+   "page": "según el estudio, p. 96, n. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "simple mezcolanza étnica a través de uniones de individuos de ambos sexos, como el caso de Martín Bueno y la gitana Clavellina",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "note": "No dice si estaban casados."
+  },
+  {
+   "subject": "al",
+   "predicate": "baptism",
+   "date": "1566",
+   "place": "Vera (Almería)",
+   "source": "ve",
+   "page": "según el estudio, p. 96, n. 17",
+   "quote": "Martín y Clavellina bautizaban en 1566 en Vera a su hijo Alonso",
+   "modality": "recorded",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mb",
+   "predicate": "was_in",
+   "value": "Vera (Almería)",
+   "source": "ve",
+   "page": "según el estudio, p. 96, n. 17",
+   "modality": "recorded",
+   "quote": "Martín y Clavellina bautizaban en 1566 en Vera a su hijo Alonso",
+   "speaker": "clergy",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1566",
+   "presence": "present"
+  },
+  {
+   "subject": "cl",
+   "predicate": "was_in",
+   "value": "Vera (Almería)",
+   "source": "ve",
+   "page": "según el estudio, p. 96, n. 17",
+   "modality": "recorded",
+   "quote": "Martín y Clavellina bautizaban en 1566 en Vera a su hijo Alonso",
+   "speaker": "clergy",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1566",
+   "presence": "present"
+  },
+  {
+   "subject": "cl",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ve",
+   "page": "según el estudio, p. 96, n. 17",
+   "modality": "recorded",
+   "quote": "simple mezcolanza étnica a través de uniones de individuos de ambos sexos, como el caso de Martín Bueno y la gitana Clavellina",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "gitana",
+   "stance": "affirms"
+  },
+  {
+   "subject": "mb",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "ve",
+   "page": "según el estudio, p. 96, n. 17",
+   "modality": "deduced",
+   "quote": "existe una referencia relativa a un tal Martín Bueno, dentro del apeo y deslinde de las casas de los moriscos de la ciudad de Almería",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "moriscos",
+   "stance": "affirms",
+   "note": "El estudio lo supone por el nombre. El apeo es de 21 de diciembre de 1572."
+  },
+  {
+   "subject": "jm",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "estos tres últimos moriscos, aunque en el documento no se menciona tal origen y sí su asignación al grupo de los grecianos",
+   "speaker": "administration",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "grecianos",
+   "stance": "affirms"
+  },
+  {
+   "subject": "jm",
+   "predicate": "occupation",
+   "value": "herrero",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "oficiales herreros de hacer barrenas y hombres dispuestos para trabajar",
+   "speaker": "litigant",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "herreros",
+   "date": "1567"
+  },
+  {
+   "subject": "jm",
+   "predicate": "was_in",
+   "value": "Lorca (Murcia)",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "Lorca alegaron infructuosamente como mérito",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1567",
+   "presence": "present"
+  },
+  {
+   "subject": "bh",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "estos tres últimos moriscos, aunque en el documento no se menciona tal origen y sí su asignación al grupo de los grecianos",
+   "speaker": "administration",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "grecianos",
+   "stance": "affirms"
+  },
+  {
+   "subject": "bh",
+   "predicate": "occupation",
+   "value": "herrero",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "oficiales herreros de hacer barrenas y hombres dispuestos para trabajar",
+   "speaker": "litigant",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "herreros",
+   "date": "1567"
+  },
+  {
+   "subject": "bh",
+   "predicate": "was_in",
+   "value": "Lorca (Murcia)",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "Lorca alegaron infructuosamente como mérito",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1567",
+   "presence": "present"
+  },
+  {
+   "subject": "mm",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "estos tres últimos moriscos, aunque en el documento no se menciona tal origen y sí su asignación al grupo de los grecianos",
+   "speaker": "administration",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "grecianos",
+   "stance": "affirms"
+  },
+  {
+   "subject": "mm",
+   "predicate": "occupation",
+   "value": "herrero",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "oficiales herreros de hacer barrenas y hombres dispuestos para trabajar",
+   "speaker": "litigant",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "herreros",
+   "date": "1567"
+  },
+  {
+   "subject": "mm",
+   "predicate": "was_in",
+   "value": "Lorca (Murcia)",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "Lorca alegaron infructuosamente como mérito",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1567",
+   "presence": "present"
+  },
+  {
+   "subject": "fm",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "estos tres últimos moriscos, aunque en el documento no se menciona tal origen y sí su asignación al grupo de los grecianos",
+   "speaker": "administration",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "grecianos",
+   "stance": "affirms"
+  },
+  {
+   "subject": "fm",
+   "predicate": "occupation",
+   "value": "herrero",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "oficiales herreros de hacer barrenas y hombres dispuestos para trabajar",
+   "speaker": "litigant",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "herreros",
+   "date": "1567"
+  },
+  {
+   "subject": "fm",
+   "predicate": "was_in",
+   "value": "Lorca (Murcia)",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "Lorca alegaron infructuosamente como mérito",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1567",
+   "presence": "present"
+  },
+  {
+   "subject": "rp",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "estos tres últimos moriscos, aunque en el documento no se menciona tal origen y sí su asignación al grupo de los grecianos",
+   "speaker": "administration",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "grecianos",
+   "stance": "affirms"
+  },
+  {
+   "subject": "rp",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "deduced",
+   "quote": "estos tres últimos moriscos, aunque en el documento no se menciona tal origen y sí su asignación al grupo de los grecianos",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "moriscos",
+   "stance": "affirms",
+   "note": "Lo deduce del apellido, muy común entre los moriscos del sureste. El documento no lo dice."
+  },
+  {
+   "subject": "rp",
+   "predicate": "occupation",
+   "value": "herrero",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "oficiales herreros de hacer barrenas y hombres dispuestos para trabajar",
+   "speaker": "litigant",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "herreros",
+   "date": "1567"
+  },
+  {
+   "subject": "rp",
+   "predicate": "was_in",
+   "value": "Lorca (Murcia)",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "Lorca alegaron infructuosamente como mérito",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1567",
+   "presence": "present"
+  },
+  {
+   "subject": "pm",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "estos tres últimos moriscos, aunque en el documento no se menciona tal origen y sí su asignación al grupo de los grecianos",
+   "speaker": "administration",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "grecianos",
+   "stance": "affirms"
+  },
+  {
+   "subject": "pm",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "deduced",
+   "quote": "estos tres últimos moriscos, aunque en el documento no se menciona tal origen y sí su asignación al grupo de los grecianos",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "moriscos",
+   "stance": "affirms",
+   "note": "Lo deduce del apellido, muy común entre los moriscos del sureste. El documento no lo dice."
+  },
+  {
+   "subject": "pm",
+   "predicate": "occupation",
+   "value": "herrero",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "oficiales herreros de hacer barrenas y hombres dispuestos para trabajar",
+   "speaker": "litigant",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "herreros",
+   "date": "1567"
+  },
+  {
+   "subject": "pm",
+   "predicate": "was_in",
+   "value": "Lorca (Murcia)",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "Lorca alegaron infructuosamente como mérito",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1567",
+   "presence": "present"
+  },
+  {
+   "subject": "fh",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "estos tres últimos moriscos, aunque en el documento no se menciona tal origen y sí su asignación al grupo de los grecianos",
+   "speaker": "administration",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "grecianos",
+   "stance": "affirms"
+  },
+  {
+   "subject": "fh",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "deduced",
+   "quote": "estos tres últimos moriscos, aunque en el documento no se menciona tal origen y sí su asignación al grupo de los grecianos",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "moriscos",
+   "stance": "affirms",
+   "note": "Lo deduce del apellido, muy común entre los moriscos del sureste. El documento no lo dice."
+  },
+  {
+   "subject": "fh",
+   "predicate": "occupation",
+   "value": "herrero",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "oficiales herreros de hacer barrenas y hombres dispuestos para trabajar",
+   "speaker": "litigant",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "herreros",
+   "date": "1567"
+  },
+  {
+   "subject": "fh",
+   "predicate": "was_in",
+   "value": "Lorca (Murcia)",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "modality": "recorded",
+   "quote": "Lorca alegaron infructuosamente como mérito",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1567",
+   "presence": "present"
+  },
+  {
+   "subject": "jm",
+   "predicate": "tied_to",
+   "object": "bh",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "piden juntos la vecindad de Lorca",
+   "date": "1567"
+  },
+  {
+   "subject": "jm",
+   "predicate": "tied_to",
+   "object": "mm",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "piden juntos la vecindad de Lorca",
+   "date": "1567"
+  },
+  {
+   "subject": "jm",
+   "predicate": "tied_to",
+   "object": "fm",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "piden juntos la vecindad de Lorca",
+   "date": "1567"
+  },
+  {
+   "subject": "bh",
+   "predicate": "tied_to",
+   "object": "mm",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "piden juntos la vecindad de Lorca",
+   "date": "1567"
+  },
+  {
+   "subject": "mm",
+   "predicate": "tied_to",
+   "object": "fm",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "piden juntos la vecindad de Lorca",
+   "date": "1567"
+  },
+  {
+   "subject": "fm",
+   "predicate": "tied_to",
+   "object": "rp",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "piden juntos la vecindad de Lorca",
+   "date": "1567"
+  },
+  {
+   "subject": "rp",
+   "predicate": "tied_to",
+   "object": "pm",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "piden juntos la vecindad de Lorca",
+   "date": "1567"
+  },
+  {
+   "subject": "pm",
+   "predicate": "tied_to",
+   "object": "fh",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "piden juntos la vecindad de Lorca",
+   "date": "1567"
+  },
+  {
+   "subject": "jm",
+   "predicate": "relative_of",
+   "object": "mm",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 75,
+   "arguments": [
+    "+ Llevan el mismo apellido, viajan juntos y tienen el mismo oficio.",
+    "+ Piden juntos la vecindad, cada uno como cabeza de su familia.",
+    "- El documento, tal como lo cita el estudio, no dice que fueran parientes.",
+    "- Medrano es apellido común entre gitanos de la época."
+   ],
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero",
+   "value": "quizás hermanos, o padre e hijos"
+  },
+  {
+   "subject": "jm",
+   "predicate": "relative_of",
+   "object": "fm",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 75,
+   "arguments": [
+    "+ Llevan el mismo apellido, viajan juntos y tienen el mismo oficio.",
+    "+ Piden juntos la vecindad, cada uno como cabeza de su familia.",
+    "- El documento, tal como lo cita el estudio, no dice que fueran parientes.",
+    "- Medrano es apellido común entre gitanos de la época."
+   ],
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero",
+   "value": "quizás hermanos, o padre e hijos"
+  },
+  {
+   "subject": "mm",
+   "predicate": "relative_of",
+   "object": "fm",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 75,
+   "arguments": [
+    "+ Llevan el mismo apellido, viajan juntos y tienen el mismo oficio.",
+    "+ Piden juntos la vecindad, cada uno como cabeza de su familia.",
+    "- El documento, tal como lo cita el estudio, no dice que fueran parientes.",
+    "- Medrano es apellido común entre gitanos de la época."
+   ],
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero",
+   "value": "quizás hermanos, o padre e hijos"
+  },
+  {
+   "subject": "nm",
+   "predicate": "spouse_of",
+   "object": "P-1277a3e87af3",
+   "source": "l91",
+   "page": "según el estudio, p. 423 y n. 62",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Isabel, mujer de Nicolás Maldonado, expresaba su desamparo por encontrarse su marido ausente y enfermo",
+   "speaker": "litigant",
+   "speaker_id": "P-1277a3e87af3",
+   "date": "1591"
+  },
+  {
+   "subject": "nm",
+   "predicate": "vecino_of",
+   "value": "Lorca (Murcia)",
+   "source": "l91",
+   "page": "según el estudio, p. 423 y n. 62",
+   "modality": "recorded",
+   "quote": "hacía ya dos años que fueron recibidos como vecinos y que en ese momento no constaba tal vecindad por haber perdido el escribano la petición",
+   "speaker": "family",
+   "speaker_id": "P-1277a3e87af3",
+   "date": "1589~"
+  },
+  {
+   "subject": "P-1277a3e87af3",
+   "predicate": "vecino_of",
+   "value": "Lorca (Murcia)",
+   "source": "l91",
+   "page": "según el estudio, p. 423 y n. 62",
+   "modality": "recorded",
+   "quote": "hacía ya dos años que fueron recibidos como vecinos y que en ese momento no constaba tal vecindad por haber perdido el escribano la petición",
+   "speaker": "self",
+   "speaker_id": "P-1277a3e87af3",
+   "date": "1589~"
+  },
+  {
+   "subject": "P-1277a3e87af3",
+   "predicate": "other",
+   "value": "Pedía la vecindad porque sin ella no podían salir de la ciudad a vender",
+   "source": "l91",
+   "page": "según el estudio, p. 423 y n. 62",
+   "modality": "recorded",
+   "quote": "poder salir de la ciudad y buscarse la vida vendiendo todo aquello en que traficaban",
+   "speaker": "self",
+   "speaker_id": "P-1277a3e87af3"
+  },
+  {
+   "subject": "nm",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "l91",
+   "page": "según el estudio, p. 423 y n. 62",
+   "modality": "deduced",
+   "quote": "después de haber estado residiendo en ella varios años, y en la que manifiesta que “el rey nuestro señor ha sido servido mandar (...) que los gitanos residan en los lugares donde sean vecinos",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "gitanos",
+   "stance": "affirms"
+  },
+  {
+   "subject": "nz",
+   "predicate": "tied_to",
+   "object": "it",
+   "source": "zu",
+   "page": "según el estudio, p. 426 y n. 71",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Nicolás Maldonado, por poder de Isabel de Tuvilla, se presentaba para cobrar una deuda en su nombre",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "cobra una deuda en su nombre",
+   "date": "1588"
+  },
+  {
+   "subject": "nz",
+   "predicate": "spouse_of",
+   "object": "iz",
+   "source": "zu",
+   "page": "según el estudio, p. 426 y n. 71",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Nicolás y su mujer terminaron marchándose precipitadamente, vendiendo su suerte en 7 de junio de 1590, no sin obtener una plusvalía de 22 ducados",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "nz",
+   "predicate": "vecino_of",
+   "value": "La Zubia (Granada)",
+   "source": "zu",
+   "page": "según el estudio, p. 426 y n. 71",
+   "modality": "recorded",
+   "quote": "comprar en 26 de abril de 1588 una suerte de vecindad en esta misma población, siendo recibido en cabildo abierto como vecino con 10 votos favorables y 5 en contra",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1588-04-26..1590-06-07",
+   "date_kind": "within"
+  },
+  {
+   "subject": "nz",
+   "predicate": "property",
+   "value": "Compró una suerte de repoblador el 26 de abril de 1588 y la vendió el 7 de junio de 1590, ganando 22 ducados",
+   "source": "zu",
+   "page": "según el estudio, p. 426 y n. 71",
+   "modality": "recorded",
+   "quote": "Nicolás y su mujer terminaron marchándose precipitadamente, vendiendo su suerte en 7 de junio de 1590, no sin obtener una plusvalía de 22 ducados",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "money": [
+    {
+     "kind": "trade",
+     "amount": "22 ducado",
+     "system": "CAS",
+     "direction": "in",
+     "payment": "paid"
+    }
+   ]
+  },
+  {
+   "subject": "iz",
+   "predicate": "was_in",
+   "value": "La Zubia (Granada)",
+   "source": "zu",
+   "page": "según el estudio, p. 426 y n. 71",
+   "modality": "recorded",
+   "quote": "Nicolás y su mujer terminaron marchándose precipitadamente, vendiendo su suerte en 7 de junio de 1590, no sin obtener una plusvalía de 22 ducados",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1590",
+   "presence": "present"
+  },
+  {
+   "subject": "nz",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "zu",
+   "page": "según el estudio, p. 426 y n. 71",
+   "modality": "deduced",
+   "quote": "varios gitanos comenzaron a frecuentar este lugar sin llegar a avecindarse, circunstancia que supuso cierto malestar entre el resto de los vecinos",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "gitanos",
+   "stance": "affirms"
+  },
+  {
+   "subject": "nz",
+   "predicate": "possibly_same",
+   "object": "nm",
+   "source": "zu",
+   "page": "según el estudio, p. 426 y n. 71",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 35,
+   "arguments": [
+    "+ El nombre y el apellido son los mismos, y los dos estaban casados.",
+    "+ Son los mismos años, y de La Zubia se fueron en junio de 1590.",
+    "- Isabel dice en 1591 que llevaban dos años de vecinos en Lorca, y el de La Zubia seguía allí en 1590.",
+    "- Maldonado es apellido común entre los gitanos de la época.",
+    "- El estudio nombra a los dos y no los une."
+   ],
+   "quote": "Nicolás y su mujer terminaron marchándose precipitadamente, vendiendo su suerte en 7 de junio de 1590, no sin obtener una plusvalía de 22 ducados"
+  },
+  {
+   "subject": "lm",
+   "predicate": "relative_of",
+   "object": "nm",
+   "source": "cu",
+   "page": "según el estudio, p. 422, n. 59",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 30,
+   "arguments": [
+    "+ Comparten apellido. Vivían en Totana y en Lorca, que son pueblos vecinos, en los mismos años.",
+    "- No hay más que el apellido y la cercanía."
+   ],
+   "quote": "Ya en 1590, tenemos el bautizo de Gabriel, hijo de los vecinos de Totana: Cristóbal de Sosa y de Luisa Maldonado",
+   "value": "quizás parientes"
+  },
+  {
+   "subject": "sj",
+   "predicate": "father_of",
+   "object": "co",
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Constanza, hija del veratense Juan de Saldaña, estuprada en 1596 por Lorenzo de Cintas, escudero de la compañía militar destinada en Vera",
+   "tie_kind": "birth",
+   "speaker": "clerk",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "bc",
+   "predicate": "relative_of",
+   "object": "lc",
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "acudiera a la casa de Bartolomé de Cintas, diácono y tío de Lorenzo, amenazándolo de quemarlo “y otras cosas”",
+   "speaker": "clerk",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "tío"
+  },
+  {
+   "subject": "ma",
+   "predicate": "mother_of",
+   "object": "co",
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 90,
+   "arguments": [
+    "+ El estudio dice que la madre de Constanza amenazó a Bartolomé, y que Bartolomé retiró después la querella contra María Hernández.",
+    "- No escribe que María Hernández fuera la madre."
+   ],
+   "quote": "Pocos días después de la escritura de perdón, Bartolomé otorgaba otra por la que se apartaba de la querella emprendida contra María Hernández",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "sj",
+   "predicate": "spouse_of",
+   "object": "ma",
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 75,
+   "arguments": [
+    "+ Son el padre y, casi seguro, la madre de Constanza.",
+    "- El estudio no dice que estuvieran casados."
+   ],
+   "quote": "Pocos días después de la escritura de perdón, Bartolomé otorgaba otra por la que se apartaba de la querella emprendida contra María Hernández"
+  },
+  {
+   "subject": "lc",
+   "predicate": "occupation",
+   "value": "escudero",
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "modality": "recorded",
+   "quote": "Constanza, hija del veratense Juan de Saldaña, estuprada en 1596 por Lorenzo de Cintas, escudero de la compañía militar destinada en Vera",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "escudero"
+  },
+  {
+   "subject": "bc",
+   "predicate": "occupation",
+   "value": "diácono",
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "modality": "recorded",
+   "quote": "acudiera a la casa de Bartolomé de Cintas, diácono y tío de Lorenzo, amenazándolo de quemarlo “y otras cosas”",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "diácono"
+  },
+  {
+   "subject": "co",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "modality": "recorded",
+   "quote": "incluso en acontecimientos tan graves como los estupros cometidos contra niñas y muchachas gitanas",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "gitanas",
+   "stance": "affirms"
+  },
+  {
+   "subject": "sj",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "modality": "deduced",
+   "quote": "la minoría gitana debió controlar en lo posible toda manifestación de violencia",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "minoría gitana",
+   "stance": "affirms"
+  },
+  {
+   "subject": "ma",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "modality": "deduced",
+   "quote": "la minoría gitana debió controlar en lo posible toda manifestación de violencia",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "minoría gitana",
+   "stance": "affirms"
+  },
+  {
+   "subject": "sj",
+   "predicate": "native_of",
+   "value": "Vera (Almería)",
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "modality": "recorded",
+   "quote": "Constanza, hija del veratense Juan de Saldaña, estuprada en 1596 por Lorenzo de Cintas, escudero de la compañía militar destinada en Vera",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "lc",
+   "predicate": "resides_in",
+   "value": "Vera (Almería)",
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "modality": "recorded",
+   "quote": "Constanza, hija del veratense Juan de Saldaña, estuprada en 1596 por Lorenzo de Cintas, escudero de la compañía militar destinada en Vera",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1596"
+  },
+  {
+   "subject": "mb2",
+   "predicate": "relative_of",
+   "object": "ba",
+   "source": "v91",
+   "page": "según el estudio, pp. 428-429 y n. 79",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "una vez finalizada la soldada de Baltasar, éste fue devuelto a su madrastra dando por finalizado el servicio",
+   "speaker": "clerk",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "madrastra"
+  },
+  {
+   "subject": "mb2",
+   "predicate": "guardian_of",
+   "object": "ba",
+   "source": "v91",
+   "page": "según el estudio, pp. 428-429 y n. 79",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "la oposición de su tutora legal",
+   "speaker": "clerk",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "ag",
+   "predicate": "employer_of",
+   "object": "ba",
+   "source": "v91",
+   "page": "según el estudio, pp. 428-429 y n. 79",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el alcalde mayor de Vera dictaminó ponerlo otra vez al servicio y soldada de Alonso García en junio de ese mismo año por un periodo de tan sólo dos años",
+   "speaker": "judge",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1591-06",
+   "note": "Ya le había servido antes de junio de 1591."
+  },
+  {
+   "subject": "ag",
+   "predicate": "vecino_of",
+   "value": "Vera (Almería)",
+   "source": "v91",
+   "page": "según el estudio, pp. 428-429 y n. 79",
+   "modality": "recorded",
+   "quote": "un niño cuyo servicio resultó ser muy disputado por Alonso García Laso, un vecino de Vera",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1591"
+  },
+  {
+   "subject": "ba",
+   "predicate": "resides_in",
+   "value": "Vera (Almería)",
+   "source": "v91",
+   "page": "según el estudio, pp. 428-429 y n. 79",
+   "modality": "recorded",
+   "quote": "el alcalde mayor de Vera dictaminó ponerlo otra vez al servicio y soldada de Alonso García en junio de ese mismo año por un periodo de tan sólo dos años",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1591"
+  },
+  {
+   "subject": "ba",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "v91",
+   "page": "según el estudio, pp. 428-429 y n. 79",
+   "modality": "recorded",
+   "term": "niños gitanos",
+   "stance": "affirms",
+   "quote": "Es difícil saber por qué estos niños gitanos son encomendados",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "be",
+   "predicate": "father_of",
+   "object": "me",
+   "source": "en",
+   "page": "según el estudio, p. 428 y n. 78",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su padre, Baltasar de Estrada, confiaba de esta forma su hija a Antonio Fajardo",
+   "tie_kind": "birth",
+   "speaker": "clerk",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "af",
+   "predicate": "employer_of",
+   "object": "me",
+   "source": "en",
+   "page": "según el estudio, p. 428 y n. 78",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su padre, Baltasar de Estrada, confiaba de esta forma su hija a Antonio Fajardo",
+   "speaker": "clerk",
+   "speaker_id": "Manuel Martínez Martínez",
+   "note": "La tomaba por doce años."
+  },
+  {
+   "subject": "be",
+   "predicate": "tied_to",
+   "object": "af",
+   "source": "en",
+   "page": "según el estudio, p. 428 y n. 78",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su padre, Baltasar de Estrada, confiaba de esta forma su hija a Antonio Fajardo",
+   "speaker": "clerk",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "le confía a su hija para que la sirva"
+  },
+  {
+   "subject": "me",
+   "predicate": "age",
+   "value": "5",
+   "source": "en",
+   "page": "según el estudio, p. 428 y n. 78",
+   "modality": "recorded",
+   "quote": "María, de tan sólo 5 años, pues ésta debía asistir por tiempo de 12 años “por precio de 7.500 maravedís que le ha de dar y pagar en fin de dicho tiempo para casar a la dicha María”",
+   "speaker": "clerk",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "me",
+   "predicate": "property",
+   "value": "Le prometieron 7.500 maravedís al cabo de doce años, para casarse",
+   "source": "en",
+   "page": "según el estudio, p. 428 y n. 78",
+   "modality": "recorded",
+   "quote": "María, de tan sólo 5 años, pues ésta debía asistir por tiempo de 12 años “por precio de 7.500 maravedís que le ha de dar y pagar en fin de dicho tiempo para casar a la dicha María”",
+   "speaker": "clerk",
+   "speaker_id": "Manuel Martínez Martínez",
+   "money": [
+    {
+     "kind": "wage",
+     "amount": "7500 maravedí",
+     "system": "CAS",
+     "direction": "in",
+     "payment": "promised",
+     "paid_by": "other"
+    }
+   ]
+  },
+  {
+   "subject": "ju",
+   "predicate": "age",
+   "value": "10",
+   "source": "en",
+   "page": "según el estudio, p. 428 y n. 78",
+   "modality": "recorded",
+   "quote": "En los casos de Juana y Catalina, niñas de 10 y 14 años respectivamente, se limita a cuatro años, mientras que la de Inés se reducía a tres",
+   "speaker": "clerk",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "ca",
+   "predicate": "age",
+   "value": "14",
+   "source": "en",
+   "page": "según el estudio, p. 428 y n. 78",
+   "modality": "recorded",
+   "quote": "En los casos de Juana y Catalina, niñas de 10 y 14 años respectivamente, se limita a cuatro años, mientras que la de Inés se reducía a tres",
+   "speaker": "clerk",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "ju",
+   "predicate": "property",
+   "value": "Servía cuatro años por 22 reales al año",
+   "source": "en",
+   "page": "según el estudio, p. 428 y n. 78",
+   "modality": "recorded",
+   "quote": "en el caso de Inés se elevaba a tres ducados (medio ducado menos que Catalina) y en el de Juana a 22 reales",
+   "speaker": "clerk",
+   "speaker_id": "Manuel Martínez Martínez",
+   "money": [
+    {
+     "kind": "wage",
+     "amount": "22 real",
+     "system": "CAS",
+     "per": "year",
+     "direction": "in",
+     "payment": "promised",
+     "paid_by": "other"
+    }
+   ]
+  },
+  {
+   "subject": "ca",
+   "predicate": "property",
+   "value": "Servía cuatro años por tres ducados y medio al año",
+   "source": "en",
+   "page": "según el estudio, p. 428 y n. 78",
+   "modality": "recorded",
+   "quote": "en el caso de Inés se elevaba a tres ducados (medio ducado menos que Catalina) y en el de Juana a 22 reales",
+   "speaker": "clerk",
+   "speaker_id": "Manuel Martínez Martínez",
+   "money": [
+    {
+     "kind": "wage",
+     "amount": "3.5 ducado",
+     "system": "CAS",
+     "per": "year",
+     "direction": "in",
+     "payment": "promised",
+     "paid_by": "other"
+    }
+   ]
+  },
+  {
+   "subject": "ine",
+   "predicate": "property",
+   "value": "Servía tres años por tres ducados al año",
+   "source": "en",
+   "page": "según el estudio, p. 428 y n. 78",
+   "modality": "recorded",
+   "quote": "en el caso de Inés se elevaba a tres ducados (medio ducado menos que Catalina) y en el de Juana a 22 reales",
+   "speaker": "clerk",
+   "speaker_id": "Manuel Martínez Martínez",
+   "money": [
+    {
+     "kind": "wage",
+     "amount": "3 ducado",
+     "system": "CAS",
+     "per": "year",
+     "direction": "in",
+     "payment": "promised",
+     "paid_by": "other"
+    }
+   ]
+  },
+  {
+   "subject": "me",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "en",
+   "page": "según el estudio, p. 428 y n. 78",
+   "modality": "recorded",
+   "term": "encomienda gitana",
+   "stance": "affirms",
+   "quote": "Tras la sublevación morisca los casos de encomienda gitana aumentaron considerablemente ante la escasez de niños y niñas moriscos",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "ju",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "en",
+   "page": "según el estudio, p. 428 y n. 78",
+   "modality": "recorded",
+   "term": "encomienda gitana",
+   "stance": "affirms",
+   "quote": "Tras la sublevación morisca los casos de encomienda gitana aumentaron considerablemente ante la escasez de niños y niñas moriscos",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "ca",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "en",
+   "page": "según el estudio, p. 428 y n. 78",
+   "modality": "recorded",
+   "term": "encomienda gitana",
+   "stance": "affirms",
+   "quote": "Tras la sublevación morisca los casos de encomienda gitana aumentaron considerablemente ante la escasez de niños y niñas moriscos",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "ine",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "en",
+   "page": "según el estudio, p. 428 y n. 78",
+   "modality": "recorded",
+   "term": "encomienda gitana",
+   "stance": "affirms",
+   "quote": "Tras la sublevación morisca los casos de encomienda gitana aumentaron considerablemente ante la escasez de niños y niñas moriscos",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "be",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "en",
+   "page": "según el estudio, p. 428 y n. 78",
+   "modality": "deduced",
+   "term": "encomienda gitana",
+   "stance": "affirms",
+   "quote": "Tras la sublevación morisca los casos de encomienda gitana aumentaron considerablemente ante la escasez de niños y niñas moriscos",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "jt",
+   "predicate": "accuses",
+   "object": "sn",
+   "source": "cas",
+   "page": "según el estudio, p. 425, n. 66",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juan de la Traba, alguacil de esa localidad, acusaba a varios gitanos, entre los cuales se hallaba Sebastián Navarro, vecino de Castrofuerte, de realizar varios fraudes y engaños por ventas y trueques",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "sn",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "cas",
+   "page": "según el estudio, p. 425, n. 66",
+   "modality": "recorded",
+   "quote": "Juan de la Traba, alguacil de esa localidad, acusaba a varios gitanos, entre los cuales se hallaba Sebastián Navarro, vecino de Castrofuerte, de realizar varios fraudes y engaños por ventas y trueques",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "gitanos",
+   "stance": "affirms"
+  },
+  {
+   "subject": "sn",
+   "predicate": "vecino_of",
+   "value": "Castrofuerte (León)",
+   "source": "cas",
+   "page": "según el estudio, p. 425, n. 66",
+   "modality": "recorded",
+   "quote": "Juan de la Traba, alguacil de esa localidad, acusaba a varios gitanos, entre los cuales se hallaba Sebastián Navarro, vecino de Castrofuerte, de realizar varios fraudes y engaños por ventas y trueques",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "jt",
+   "predicate": "occupation",
+   "value": "alguacil",
+   "source": "cas",
+   "page": "según el estudio, p. 425, n. 66",
+   "modality": "recorded",
+   "quote": "Juan de la Traba, alguacil de esa localidad, acusaba a varios gitanos, entre los cuales se hallaba Sebastián Navarro, vecino de Castrofuerte, de realizar varios fraudes y engaños por ventas y trueques",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "alguacil"
+  },
+  {
+   "subject": "jt",
+   "predicate": "resides_in",
+   "value": "Valderas (León)",
+   "source": "cas",
+   "page": "según el estudio, p. 425, n. 66",
+   "modality": "recorded",
+   "quote": "Juan de la Traba, alguacil de esa localidad, acusaba a varios gitanos, entre los cuales se hallaba Sebastián Navarro, vecino de Castrofuerte, de realizar varios fraudes y engaños por ventas y trueques",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "sn",
+   "predicate": "relative_of",
+   "object": "P-89619b59a71c",
+   "source": "cas",
+   "page": "según el estudio, p. 425, n. 66",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ Los dos son gitanos, se apellidan Navarro y son vecinos de Castrofuerte, un pueblo pequeño.",
+    "+ Francisco vivía allí con su familia desde hacía más de diez años.",
+    "- El estudio no dice que fueran parientes."
+   ],
+   "quote": "Juan de la Traba, alguacil de esa localidad, acusaba a varios gitanos, entre los cuales se hallaba Sebastián Navarro, vecino de Castrofuerte, de realizar varios fraudes y engaños por ventas y trueques",
+   "value": "quizás hijo o hermano"
+  },
+  {
+   "subject": "ao",
+   "predicate": "tied_to",
+   "object": "mz",
+   "source": "loj",
+   "page": "según el estudio, p. 414 y n. 40",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Alonso Mellado, vecino de Loja, condenado a galeras en 1576 por haber robado ropa a la también gitana María Hernández",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "condenado por robarle ropa",
+   "date": "1576"
+  },
+  {
+   "subject": "ao",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "loj",
+   "page": "según el estudio, p. 414 y n. 40",
+   "modality": "recorded",
+   "quote": "Alonso Mellado, vecino de Loja, condenado a galeras en 1576 por haber robado ropa a la también gitana María Hernández",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "también gitana",
+   "stance": "affirms"
+  },
+  {
+   "subject": "mz",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "loj",
+   "page": "según el estudio, p. 414 y n. 40",
+   "modality": "recorded",
+   "quote": "Alonso Mellado, vecino de Loja, condenado a galeras en 1576 por haber robado ropa a la también gitana María Hernández",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "gitana",
+   "stance": "affirms"
+  },
+  {
+   "subject": "ao",
+   "predicate": "vecino_of",
+   "value": "Loja (Granada)",
+   "source": "loj",
+   "page": "según el estudio, p. 414 y n. 40",
+   "modality": "recorded",
+   "quote": "Alonso Mellado, vecino de Loja, condenado a galeras en 1576 por haber robado ropa a la también gitana María Hernández",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1576"
+  },
+  {
+   "subject": "mp",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "mup",
+   "page": "según el estudio, p. 413, n. 33",
+   "modality": "recorded",
+   "quote": "muchas de las gitanas condenadas a esta pena lo incumplían",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "gitanas",
+   "stance": "affirms"
+  },
+  {
+   "subject": "mp",
+   "predicate": "was_in",
+   "value": "Mula (Murcia)",
+   "source": "mup",
+   "page": "según el estudio, p. 413, n. 33",
+   "modality": "recorded",
+   "quote": "Mari Pérez, quien en octubre de 1588 regresaba a Muía (Murcia) tras “cumplir” los dos años de destierro",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1588-10",
+   "presence": "present",
+   "note": "El texto digital pone Muía. Es Mula."
+  },
+  {
+   "subject": "lb",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "m98",
+   "page": "según el estudio, p. 93 y n. 12",
+   "modality": "recorded",
+   "quote": "Quinquilleros gitanos son Lope Belardo, Luis de Acevedo, Marcos Fernández y Fabián Jiménez",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "Quinquilleros gitanos",
+   "stance": "affirms"
+  },
+  {
+   "subject": "lb",
+   "predicate": "occupation",
+   "value": "herrero",
+   "source": "m98",
+   "page": "según el estudio, p. 93 y n. 12",
+   "modality": "recorded",
+   "quote": "oficiales herreros que solicitan en julio de 1598 al cabildo de Mula poder trabajar en esa villa para poder “vender la obra que hacen y trajeren”",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "herreros",
+   "date": "1598-07"
+  },
+  {
+   "subject": "lb",
+   "predicate": "was_in",
+   "value": "Mula (Murcia)",
+   "source": "m98",
+   "page": "según el estudio, p. 93 y n. 12",
+   "modality": "recorded",
+   "quote": "oficiales herreros que solicitan en julio de 1598 al cabildo de Mula poder trabajar en esa villa para poder “vender la obra que hacen y trajeren”",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1598-07",
+   "presence": "present"
+  },
+  {
+   "subject": "la",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "m98",
+   "page": "según el estudio, p. 93 y n. 12",
+   "modality": "recorded",
+   "quote": "Quinquilleros gitanos son Lope Belardo, Luis de Acevedo, Marcos Fernández y Fabián Jiménez",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "Quinquilleros gitanos",
+   "stance": "affirms"
+  },
+  {
+   "subject": "la",
+   "predicate": "occupation",
+   "value": "herrero",
+   "source": "m98",
+   "page": "según el estudio, p. 93 y n. 12",
+   "modality": "recorded",
+   "quote": "oficiales herreros que solicitan en julio de 1598 al cabildo de Mula poder trabajar en esa villa para poder “vender la obra que hacen y trajeren”",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "herreros",
+   "date": "1598-07"
+  },
+  {
+   "subject": "la",
+   "predicate": "was_in",
+   "value": "Mula (Murcia)",
+   "source": "m98",
+   "page": "según el estudio, p. 93 y n. 12",
+   "modality": "recorded",
+   "quote": "oficiales herreros que solicitan en julio de 1598 al cabildo de Mula poder trabajar en esa villa para poder “vender la obra que hacen y trajeren”",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1598-07",
+   "presence": "present"
+  },
+  {
+   "subject": "lb",
+   "predicate": "tied_to",
+   "object": "la",
+   "source": "m98",
+   "page": "según el estudio, p. 93 y n. 12",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Quinquilleros gitanos son Lope Belardo, Luis de Acevedo, Marcos Fernández y Fabián Jiménez",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "piden juntos trabajar en Mula",
+   "date": "1598-07"
+  },
+  {
+   "subject": "mf",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "m98",
+   "page": "según el estudio, p. 93 y n. 12",
+   "modality": "recorded",
+   "quote": "Quinquilleros gitanos son Lope Belardo, Luis de Acevedo, Marcos Fernández y Fabián Jiménez",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "Quinquilleros gitanos",
+   "stance": "affirms"
+  },
+  {
+   "subject": "mf",
+   "predicate": "occupation",
+   "value": "herrero",
+   "source": "m98",
+   "page": "según el estudio, p. 93 y n. 12",
+   "modality": "recorded",
+   "quote": "oficiales herreros que solicitan en julio de 1598 al cabildo de Mula poder trabajar en esa villa para poder “vender la obra que hacen y trajeren”",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "herreros",
+   "date": "1598-07"
+  },
+  {
+   "subject": "mf",
+   "predicate": "was_in",
+   "value": "Mula (Murcia)",
+   "source": "m98",
+   "page": "según el estudio, p. 93 y n. 12",
+   "modality": "recorded",
+   "quote": "oficiales herreros que solicitan en julio de 1598 al cabildo de Mula poder trabajar en esa villa para poder “vender la obra que hacen y trajeren”",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1598-07",
+   "presence": "present"
+  },
+  {
+   "subject": "la",
+   "predicate": "tied_to",
+   "object": "mf",
+   "source": "m98",
+   "page": "según el estudio, p. 93 y n. 12",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Quinquilleros gitanos son Lope Belardo, Luis de Acevedo, Marcos Fernández y Fabián Jiménez",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "piden juntos trabajar en Mula",
+   "date": "1598-07"
+  },
+  {
+   "subject": "fj",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "m98",
+   "page": "según el estudio, p. 93 y n. 12",
+   "modality": "recorded",
+   "quote": "Quinquilleros gitanos son Lope Belardo, Luis de Acevedo, Marcos Fernández y Fabián Jiménez",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "Quinquilleros gitanos",
+   "stance": "affirms"
+  },
+  {
+   "subject": "fj",
+   "predicate": "occupation",
+   "value": "herrero",
+   "source": "m98",
+   "page": "según el estudio, p. 93 y n. 12",
+   "modality": "recorded",
+   "quote": "oficiales herreros que solicitan en julio de 1598 al cabildo de Mula poder trabajar en esa villa para poder “vender la obra que hacen y trajeren”",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "herreros",
+   "date": "1598-07"
+  },
+  {
+   "subject": "fj",
+   "predicate": "was_in",
+   "value": "Mula (Murcia)",
+   "source": "m98",
+   "page": "según el estudio, p. 93 y n. 12",
+   "modality": "recorded",
+   "quote": "oficiales herreros que solicitan en julio de 1598 al cabildo de Mula poder trabajar en esa villa para poder “vender la obra que hacen y trajeren”",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1598-07",
+   "presence": "present"
+  },
+  {
+   "subject": "mf",
+   "predicate": "tied_to",
+   "object": "fj",
+   "source": "m98",
+   "page": "según el estudio, p. 93 y n. 12",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Quinquilleros gitanos son Lope Belardo, Luis de Acevedo, Marcos Fernández y Fabián Jiménez",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "piden juntos trabajar en Mula",
+   "date": "1598-07"
+  },
+  {
+   "subject": "dg",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "dentro de una cadena de cinco galeotes procedentes de la cárcel de Toledo entregada en Almadén, se encontraba el gitano Diego Gaiferos",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "gitano",
+   "stance": "affirms"
+  },
+  {
+   "subject": "dg",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "dentro de una cadena de cinco galeotes procedentes de la cárcel de Toledo entregada en Almadén, se encontraba el gitano Diego Gaiferos",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1567",
+   "presence": "present"
+  },
+  {
+   "subject": "fr",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "encontrara entre los 14 galeotes existentes a 3 gitanos. De ellos Francisco Hernández era el que se encontraba en las peores condiciones",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "gitanos",
+   "stance": "affirms"
+  },
+  {
+   "subject": "fr",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "alm",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "Francisco Hernández había sido condenado por seis años, habiendo entrado en la mina el 11 de mayo de 1588",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1588-05-11",
+   "presence": "present"
+  },
+  {
+   "subject": "fr",
+   "predicate": "other",
+   "value": "Mateo Alemán lo vio fuera de juicio y no pudo interrogarlo",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "parecía estar tonto y fuera de juicio, y lo pareció así por algunas cosas que el dicho Sr. Juez Visitador le preguntó a que no respondía a propósito",
+   "speaker": "judge",
+   "speaker_id": "Mateo Alemán",
+   "date": "1593"
+  },
+  {
+   "subject": "ll",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "El gitano Luis de Malla, próximo a extinguir su condena, pues desde el 14 de junio de 1589 se hallaba cumpliendo una pena de cuatro años",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "gitano",
+   "stance": "affirms"
+  },
+  {
+   "subject": "ll",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "alm",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "El gitano Luis de Malla, próximo a extinguir su condena, pues desde el 14 de junio de 1589 se hallaba cumpliendo una pena de cuatro años",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1589-06-14..1593",
+   "date_kind": "within",
+   "presence": "present"
+  },
+  {
+   "subject": "ll",
+   "predicate": "other",
+   "value": "Estuvo enfermo tres veces, y lo curaron en la enfermería de la mina",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "estado enfermo tres veces en diferentes tiempos y le han curado en la dicha enfermería",
+   "speaker": "self",
+   "speaker_id": "ll",
+   "date": "1593"
+  },
+  {
+   "subject": "ll",
+   "predicate": "other",
+   "value": "Pidió que no echaran a ningún forzado a la mina, y que cumplieran en galeras",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "no echar ningún forzado a la dicha mina, sino hacerles que cumplan sus condenaciones en las galeras",
+   "speaker": "self",
+   "speaker_id": "ll",
+   "date": "1593"
+  },
+  {
+   "subject": "ll",
+   "predicate": "accuses",
+   "object": "ls",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "conoció en la dicha fábrica un capataz que se llamaba Luis Sánchez, que era de Chillón, a lo que cree este testigo, el cual vio que daba demasiado trabajo a los dichos forzados",
+   "date": "1593",
+   "speaker": "self",
+   "speaker_id": "ll"
+  },
+  {
+   "subject": "ls",
+   "predicate": "occupation",
+   "value": "capataz",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "conoció en la dicha fábrica un capataz que se llamaba Luis Sánchez, que era de Chillón, a lo que cree este testigo, el cual vio que daba demasiado trabajo a los dichos forzados",
+   "speaker": "witness",
+   "speaker_id": "ll",
+   "term": "capataz"
+  },
+  {
+   "subject": "ls",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "conoció en la dicha fábrica un capataz que se llamaba Luis Sánchez, que era de Chillón, a lo que cree este testigo, el cual vio que daba demasiado trabajo a los dichos forzados",
+   "speaker": "witness",
+   "speaker_id": "ll",
+   "presence": "present"
+  },
+  {
+   "subject": "ls",
+   "predicate": "other",
+   "value": "Hacía azotar a los forzados con mimbres hasta que se quebraban y les saltaba la sangre",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "los sacaba fuera de la dicha mina y los hacía azotar cruelmente a la ley de la vayona con un manojo de mimbres hasta que se quebraban los mimbres y les saltaba la sangre",
+   "speaker": "witness",
+   "speaker_id": "ll"
+  },
+  {
+   "subject": "dh",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "un forzado que estaba en la dicha fábrica que se llamaba Domingo Hernández, que era de Castilla la Vieja",
+   "speaker": "witness",
+   "speaker_id": "ll",
+   "date": "1590~",
+   "presence": "present"
+  },
+  {
+   "subject": "dh",
+   "predicate": "native_of",
+   "value": "Castilla la Vieja",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "un forzado que estaba en la dicha fábrica que se llamaba Domingo Hernández, que era de Castilla la Vieja",
+   "speaker": "witness",
+   "speaker_id": "ll"
+  },
+  {
+   "subject": "ls",
+   "predicate": "tied_to",
+   "object": "dh",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "pidiéndole al dicho Luis Sánchez que no lo matase por amor de Dios, respondió: vos pagaréis aquí en este mundo y yo lo iré a pagar en el otro",
+   "speaker": "witness",
+   "speaker_id": "ll",
+   "value": "capataz que mandaba sobre él"
+  },
+  {
+   "subject": "ll",
+   "predicate": "tied_to",
+   "object": "dh",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el dicho Domingo Hernández dijo a este testigo y a los demás forzados, estando en la cárcel de la dicha fábrica",
+   "speaker": "self",
+   "speaker_id": "ll",
+   "value": "compañeros de prisión en la mina"
+  },
+  {
+   "subject": "ft",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "Otro gitano, el malagueño Francisco Téllez",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "gitano",
+   "stance": "affirms"
+  },
+  {
+   "subject": "ft",
+   "predicate": "native_of",
+   "value": "Málaga",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "Otro gitano, el malagueño Francisco Téllez",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez"
+  },
+  {
+   "subject": "ft",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "ale",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "falto de juicio y temblando todo el cuerpo, pies y manos y cabeza",
+   "speaker": "judge",
+   "speaker_id": "Mateo Alemán",
+   "date": "1593",
+   "presence": "present"
+  },
+  {
+   "subject": "fa",
+   "predicate": "was_in",
+   "value": "Almadén (Ciudad Real)",
+   "source": "alm",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "recorded",
+   "quote": "quien condenado por la justicia de su villa a cuatro años de galeras, se había incorporado a la mina en 14 de junio de 1589, falleciendo al año y medio de su entrada",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1589-06-14",
+   "presence": "present"
+  },
+  {
+   "subject": "fa",
+   "predicate": "death",
+   "date": "1590-12~",
+   "place": "Almadén (Ciudad Real)",
+   "source": "alm",
+   "page": "según el estudio, pp. 409-411",
+   "quote": "quien condenado por la justicia de su villa a cuatro años de galeras, se había incorporado a la mina en 14 de junio de 1589, falleciendo al año y medio de su entrada",
+   "modality": "recorded",
+   "speaker": "administration",
+   "note": "La fecha sale de sumar año y medio al día en que entró."
+  },
+  {
+   "subject": "fa",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "alm",
+   "page": "según el estudio, pp. 409-411",
+   "modality": "deduced",
+   "quote": "Otro gitano, el malagueño Francisco Téllez",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "term": "Otro gitano",
+   "stance": "affirms",
+   "note": "Lo dice de pasada, al hablar de Téllez."
+  },
+  {
+   "subject": "ll",
+   "predicate": "tied_to",
+   "object": "fa",
+   "source": "alm",
+   "page": "según el estudio, pp. 409-411",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "quien condenado por la justicia de su villa a cuatro años de galeras, se había incorporado a la mina en 14 de junio de 1589, falleciendo al año y medio de su entrada",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "value": "entraron el mismo día en la mina",
+   "date": "1589-06-14"
+  },
+  {
+   "subject": "jm",
+   "predicate": "takes_part_in",
+   "object": "e67",
+   "value": "petitioner",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero"
+  },
+  {
+   "subject": "bh",
+   "predicate": "takes_part_in",
+   "object": "e67",
+   "value": "petitioner",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero"
+  },
+  {
+   "subject": "mm",
+   "predicate": "takes_part_in",
+   "object": "e67",
+   "value": "petitioner",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero"
+  },
+  {
+   "subject": "fm",
+   "predicate": "takes_part_in",
+   "object": "e67",
+   "value": "petitioner",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero"
+  },
+  {
+   "subject": "rp",
+   "predicate": "takes_part_in",
+   "object": "e67",
+   "value": "petitioner",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero"
+  },
+  {
+   "subject": "pm",
+   "predicate": "takes_part_in",
+   "object": "e67",
+   "value": "petitioner",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero"
+  },
+  {
+   "subject": "fh",
+   "predicate": "takes_part_in",
+   "object": "e67",
+   "value": "petitioner",
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "quote": "Los cabezas de familia que solicitaban vecindad eran Juan Medrano, Bernadino de Heredia, Martín Medrano, Francisco Medrano, Rodrigo de Paredes, Pedro Melchor de Hacis y Francisco Herrero"
+  },
+  {
+   "subject": "co",
+   "predicate": "takes_part_in",
+   "object": "e96",
+   "value": "victim",
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "quote": "Constanza, hija del veratense Juan de Saldaña, estuprada en 1596 por Lorenzo de Cintas, escudero de la compañía militar destinada en Vera",
+   "harms": [
+    {
+     "code": "sexual_other",
+     "words": "estuprada"
+    }
+   ],
+   "speaker": "complainant",
+   "speaker_id": "sj"
+  },
+  {
+   "subject": "lc",
+   "predicate": "takes_part_in",
+   "object": "e96",
+   "value": "accused",
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "quote": "Constanza, hija del veratense Juan de Saldaña, estuprada en 1596 por Lorenzo de Cintas, escudero de la compañía militar destinada en Vera"
+  },
+  {
+   "subject": "sj",
+   "predicate": "takes_part_in",
+   "object": "e96",
+   "value": "complainant",
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "quote": "pago a la parte ofendida de 30 ducados y el pago de las costas judiciales"
+  },
+  {
+   "subject": "ma",
+   "predicate": "takes_part_in",
+   "object": "e96",
+   "value": "mentioned",
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "quote": "Pocos días después de la escritura de perdón, Bartolomé otorgaba otra por la que se apartaba de la querella emprendida contra María Hernández"
+  },
+  {
+   "subject": "bc",
+   "predicate": "takes_part_in",
+   "object": "e96",
+   "value": "mentioned",
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "quote": "acudiera a la casa de Bartolomé de Cintas, diácono y tío de Lorenzo, amenazándolo de quemarlo “y otras cosas”"
+  },
+  {
+   "subject": "sj",
+   "predicate": "property",
+   "value": "Recibió 30 ducados y las costas por perdonar a Lorenzo de Cintas",
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "modality": "recorded",
+   "quote": "mediante el pago a la parte ofendida de 30 ducados",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Martínez Martínez",
+   "date": "1596",
+   "money": [
+    {
+     "kind": "settlement",
+     "amount": "30 ducado",
+     "system": "CAS",
+     "direction": "in",
+     "payment": "paid",
+     "paid_by": "other"
+    }
+   ]
+  },
+  {
+   "subject": "ba",
+   "predicate": "takes_part_in",
+   "object": "e91",
+   "value": "affected",
+   "source": "v91",
+   "page": "según el estudio, pp. 428-429 y n. 79",
+   "quote": "el alcalde mayor de Vera dictaminó ponerlo otra vez al servicio y soldada de Alonso García en junio de ese mismo año por un periodo de tan sólo dos años"
+  },
+  {
+   "subject": "ag",
+   "predicate": "takes_part_in",
+   "object": "e91",
+   "value": "petitioner",
+   "source": "v91",
+   "page": "según el estudio, pp. 428-429 y n. 79",
+   "quote": "un niño cuyo servicio resultó ser muy disputado por Alonso García Laso, un vecino de Vera"
+  },
+  {
+   "subject": "mb2",
+   "predicate": "takes_part_in",
+   "object": "e91",
+   "value": "affected",
+   "source": "v91",
+   "page": "según el estudio, pp. 428-429 y n. 79",
+   "quote": "una vez finalizada la soldada de Baltasar, éste fue devuelto a su madrastra dando por finalizado el servicio"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Listas de gitanos presos en 1572 y 1573, con nombre y edad: AGS, Cámara de Castilla, Diversos, leg. 28, dos tomos",
+   "seen_in": "M. Martínez Martínez, Los gitanos en el reinado de Felipe II, Chronica Nova 30 (2003-2004), pp. 401-430",
+   "date": "1572..1573",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "Libro primero de bautismos y matrimonios de Cuevas del Almanzora, para reconstruir las familias",
+   "seen_in": "M. Martínez Martínez, Los gitanos en el reinado de Felipe II, Chronica Nova 30 (2003-2004), pp. 401-430",
+   "date": "1573..1590",
+   "place": "Cuevas del Almanzora (Almería)",
+   "groups": [
+    "COM.GITANO"
+   ]
+  }
+ ],
+ "events": {
+  "e67": {
+   "title_es": "Lorca niega la vecindad a siete familias de grecianos, herreros",
+   "type": "MEASURE",
+   "date": "1567-09-02",
+   "place": "Lorca (Murcia)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "source": "l67",
+   "page": "según el estudio, pp. 427-428 y n. 76",
+   "description_es": "Alegaban que eran herreros, que se habían aficionado a la ciudad y que habían puesto a sus hijos e hijas a servir con vecinos."
+  },
+  "e96": {
+   "title_es": "Un escudero de Vera estupra a la gitana Constanza, y la familia lo perdona por 30 ducados",
+   "type": "VIOLENCE",
+   "date": "1596",
+   "place": "Vera (Almería)",
+   "place_role": "happened",
+   "reality": "alleged",
+   "speaker": "complainant",
+   "level": "main",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "source": "v96",
+   "page": "según el estudio, p. 426, n. 69",
+   "description_es": "El padre firmó el perdón a cambio de 30 ducados y las costas. La madre amenazó con quemar al tío del agresor, que era diácono, y él se querelló contra ella. Pocos días después del perdón lo dejó."
+  },
+  "e91": {
+   "title_es": "El alcalde mayor de Vera devuelve al niño gitano Baltasar a su amo, contra su madrastra",
+   "type": "MEASURE",
+   "date": "1591-06",
+   "place": "Vera (Almería)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "source": "v91",
+   "page": "según el estudio, pp. 428-429 y n. 79",
+   "description_es": "El amo decía que la madrastra se comería la soldada del niño. Le nombraron un curador y lo pusieron a servir otros dos años."
+  }
+ },
+ "not_same": [
+  {
+   "ids": [
+    "gk",
+    "gs"
+   ],
+   "reason": "Tienen padres distintos y los bautizaron con diecisiete años de diferencia."
+  },
+  {
+   "ids": [
+    "ma",
+    "mz"
+   ],
+   "reason": "Una vivía en Vera en 1596 y a la otra le robaron en 1576. Solo comparten un nombre muy común."
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "cu",
+   "reference": "Archivo Parroquial de Cuevas del Almanzora, Libro primero de bautismos",
+   "stated_by": "scholar",
+   "note": "No lo hemos visto"
+  },
+  {
+   "source": "l91",
+   "reference": "Archivo Municipal de Lorca, Legajo monográfico sobre gitanos, Sala Tercera, petición de vecindad de 1591",
+   "stated_by": "scholar",
+   "note": "No lo hemos visto"
+  },
+  {
+   "source": "l67",
+   "reference": "Archivo Municipal de Lorca, Legajo monográfico sobre gitanos, Sala Tercera, doc. 4",
+   "stated_by": "scholar",
+   "note": "No lo hemos visto"
+  },
+  {
+   "source": "zu",
+   "reference": "La Zubia, compra de una suerte de repoblación y vecindad, 26 de abril de 1588",
+   "stated_by": "scholar",
+   "note": "No lo hemos visto"
+  },
+  {
+   "source": "v96",
+   "reference": "Archivo Histórico Provincial de Almería, P-1934",
+   "stated_by": "scholar",
+   "note": "No lo hemos visto"
+  },
+  {
+   "source": "v91",
+   "reference": "Archivo Histórico Provincial de Almería, P-1893",
+   "stated_by": "scholar",
+   "note": "No lo hemos visto"
+  },
+  {
+   "source": "en",
+   "reference": "Escrituras de soldada de niños gitanos, reinado de Felipe II",
+   "stated_by": "scholar",
+   "note": "No lo hemos visto"
+  },
+  {
+   "source": "cas",
+   "reference": "ARCHV, Pleitos Civiles, Pérez Alonso (F), caja 1258, n.º 8",
+   "stated_by": "scholar",
+   "note": "No lo hemos visto"
+  },
+  {
+   "source": "loj",
+   "reference": "Archivo de la Real Chancillería de Granada, cabina 322, legajo 4.447, n.º 11",
+   "stated_by": "scholar",
+   "note": "No lo hemos visto"
+  },
+  {
+   "source": "mup",
+   "reference": "Archivo Municipal de Mula, Fondos del Marqués de los Vélez, caja 16",
+   "stated_by": "scholar",
+   "note": "No lo hemos visto"
+  },
+  {
+   "source": "alm",
+   "reference": "AHN, Órdenes Militares, legajo 37887",
+   "stated_by": "scholar",
+   "note": "No lo hemos visto"
+  },
+  {
+   "source": "ale",
+   "reference": "Informe secreto de Mateo Alemán sobre los forzados de Almadén, 1593",
+   "stated_by": "scholar",
+   "note": "No lo hemos visto"
+  },
+  {
+   "source": "ve",
+   "reference": "Archivo Parroquial de Vera, Índice primero de bautismos, sin foliar",
+   "stated_by": "scholar",
+   "note": "No lo hemos visto"
+  },
+  {
+   "source": "cm",
+   "reference": "Archivo Parroquial de Cuevas del Almanzora, Libro primero de bautismos y matrimonios",
+   "stated_by": "scholar",
+   "note": "No lo hemos visto"
+  },
+  {
+   "source": "m98",
+   "reference": "Archivo Municipal de Mula, Fondos del Marqués de los Vélez, caja 2, n.º 6",
+   "stated_by": "scholar",
+   "note": "No lo hemos visto"
+  }
+ ]
+}
