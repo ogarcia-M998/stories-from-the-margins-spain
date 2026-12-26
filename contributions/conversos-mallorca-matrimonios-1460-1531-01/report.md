@@ -634,10 +634,10 @@
 - **Ponç Berard, marido de Violant (new), perhaps the same as, Ponç Berard (new): 55 %.** Inquisición de Mallorca. Reconciliados y relajados, edition of 1946, pages in the report; cited in Ap. II of the article, journal pp. 43-54: «Violant, esposa de Ponç B. r 1490»
   - + Los dos se llaman Ponç Berard y son de los mismos años.
   - - La mujer de uno se llamaba Violant en 1490, y la del otro Elionor en 1497.
-- **Lluís de Vallseca (new), perhaps the same as, Lluís Vallseca (P-fd2ebd2e7d94): 72 %.** P. de Montaner, MRAMEGH, vol. veintidós, Ap. I and II, journal pp. 41-54: «Su hija Graciosa Pinya fue la primera esposa del judeoconverso Lluís de Vallseca, fl. 1519»
+- **Lluís de Vallseca (new), perhaps the same as, Lluís Vallseca (P-fd2ebd2e7d94): 96 %.** P. de Montaner, MRAMEGH, vol. veintidós, Ap. I and II, journal pp. 41-54: «Su hija Graciosa Pinya fue la primera esposa del judeoconverso Lluís de Vallseca, fl. 1519»
+  - + El mismo autor, en un artículo de 2010, dice que el platero Lluís de Vallseca se casó primero con Graciosa Pinya y después con Elionor Tarongí.
   - + Los dos se llaman Lluís Vallseca, son conversos de Mallorca y viven en los mismos años.
-  - + El otro estaba casado en 1525 con Elionor Tarongí, y este ya había tenido una primera mujer.
-  - - El estudio no da aquí el oficio ni el nombre de la segunda mujer.
+  - - Este artículo de 2012 no da su oficio.
 - **Jaume Vida, marido de Violant (new), perhaps the same as, Jaume Vida (new): 40 %.** P. de Montaner, MRAMEGH, vol. veintidós, Ap. I and II, journal pp. 41-54: «Su viuda Violant, en la nómina de mallorquinas de natione israelitica de 1490»
   - + Los dos son sastres de Mallorca llamados Jaume Vida.
   - + El estudio une esta viuda con el Jaume condenado en 1497.
