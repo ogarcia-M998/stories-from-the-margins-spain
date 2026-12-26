@@ -107,6 +107,24 @@
    "report": "contributions/lecturas-gaceta-edades-01/report.md"
   },
   {
+   "id": "gaceta-ages-rest-2026-12",
+   "on": "2026-12-26",
+   "en": "The other ages read by machine in notices of the Gaceta, 1870-1889, read again on the page image",
+   "es": "Las demás edades leídas por una máquina en anuncios de la Gaceta, 1870-1889, vueltas a leer en la imagen",
+   "blind": true,
+   "against": "image",
+   "first_reader": "Claude, from OCR text",
+   "second_reader": "claude-opus-5-6",
+   "drawn": "not drawn: all that were left",
+   "population": 445,
+   "drawn_n": 445,
+   "read": 435,
+   "same": 382,
+   "less_exact": 25,
+   "different": 28,
+   "report": "contributions/lecturas-gaceta-edades-02/report.md"
+  },
+  {
    "id": "gaceta-trades-2026-12",
    "on": "2026-12-26",
    "en": "Name, date, sex and trade of people in notices of the Gaceta, 1873-1908, in two files that are not in the database",
@@ -375,7 +393,7 @@
      "detail": "born between 1701 and 1715, by ages that do not meet",
      "looked_at": {
       "result": "open",
-      "why": "Two ages in one file. The images were not opened.",
+      "why": "Two ages in one file, or in two files of one trial. The images were not opened: on 26 December 2026 the archive's site refused the visit.",
       "by": "Claude (claude-opus-5-6)",
       "on": "2026-12-26"
      }
@@ -398,8 +416,8 @@
      "other": null,
      "detail": "born between 1828 and 1839, by ages that do not meet",
      "looked_at": {
-      "result": "open",
-      "why": "The notice of 1875 speaks of him as already dead, so the age of 38 is not of that year. The place where it gives the age was not found.",
+      "result": "explained",
+      "why": "The Gaceta of 18 September 1875 does print 38 years, of a man «hoy difunto»: a judgment that repeats the age he gave years before. Read on the image. Our entry copies it well.",
       "by": "Claude (claude-opus-5-6)",
       "on": "2026-12-26"
      }
@@ -411,7 +429,7 @@
      "detail": "born between 1863 and 1878, by ages that do not meet",
      "looked_at": {
       "result": "open",
-      "why": "The Gaceta prints thirty-three, read on the image. The provincial bulletin was not opened.",
+      "why": "The Gaceta prints thirty-three, read on the image. The provincial bulletin was not opened. On 26 December 2026 its site refused the visit.",
       "by": "Claude (claude-opus-5-6)",
       "on": "2026-12-26"
      }
@@ -447,7 +465,7 @@
      "detail": "born between 1737 and 1768, by ages that do not meet",
      "looked_at": {
       "result": "open",
-      "why": "Two ages in one file. The images were not opened.",
+      "why": "Two ages in one file, or in two files of one trial. The images were not opened: on 26 December 2026 the archive's site refused the visit.",
       "by": "Claude (claude-opus-5-6)",
       "on": "2026-12-26"
      }
@@ -480,7 +498,13 @@
      "id": "P-f88ad53e81a9",
      "label": "José Virosta Fernández Riesgo",
      "other": null,
-     "detail": "born between 1842 and 1855, by ages that do not meet"
+     "detail": "born between 1842 and 1855, by ages that do not meet",
+     "looked_at": {
+      "result": "the sources disagree",
+      "why": "All the notices were read on the image: 39 in 1888, 56 in 1901, 49 in 1902, twice, and 56 in 1907. Our entries copy them well.",
+      "by": "Claude (claude-opus-5-6)",
+      "on": "2026-12-26"
+     }
     },
     {
      "id": "P-fbc3963afb71",
@@ -489,7 +513,7 @@
      "detail": "born between 1652 and 1667, by ages that do not meet",
      "looked_at": {
       "result": "open",
-      "why": "Two ages in one file. The images were not opened.",
+      "why": "Two ages in one file, or in two files of one trial. The images were not opened: on 26 December 2026 the archive's site refused the visit.",
       "by": "Claude (claude-opus-5-6)",
       "on": "2026-12-26"
      }
