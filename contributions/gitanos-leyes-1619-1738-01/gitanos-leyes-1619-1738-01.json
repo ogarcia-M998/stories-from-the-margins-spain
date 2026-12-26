@@ -1,0 +1,1204 @@
+{
+ "schema": 3,
+ "batch": "gitanos-leyes-1619-1738-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-leyes-1619-1738-01/report.md"
+ ],
+ "sources": {
+  "ra95": {
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 17,22",
+   "type": "royal_order",
+   "date": "1695-06-12..1695-06-22",
+   "pares_id": "7339921",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7339921",
+   "method": "image",
+   "note": "Impreso de ocho hojas, hecho en Valladolid. Está copiado entero."
+  },
+  "ra17": {
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 22,20",
+   "type": "royal_order",
+   "date": "1717-01-15..1717-06-03",
+   "pares_id": "7340169",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340169",
+   "method": "image",
+   "note": "Impreso. Se publicó el 24 de mayo de 1717, y las órdenes posteriores la llaman del 14 de mayo. Repite casi toda la ley de 1695: están copiados los capítulos que cambian."
+  },
+  "ra26": {
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 23,21",
+   "type": "royal_order",
+   "date": "1726-10-01..1726-10-26",
+   "pares_id": "7340209",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340209",
+   "method": "image",
+   "note": "Dos impresos de 1726. La cubierta pone el 28 de septiembre, y la provisión sobre gitanos es del 1 de octubre. En las imágenes falta la hoja 2."
+  },
+  "ra38": {
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 24,32",
+   "type": "royal_order",
+   "date": "1738-10-08..1738-11-04",
+   "pares_id": "7340281",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340281",
+   "method": "image",
+   "note": "Impreso con notas al margen, carta que lo acompaña y acuerdo de la Chancillería. El acuerdo está leído solo en parte."
+  },
+  "rq92": {
+   "id": "F-632d39c2bb33",
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 16,50",
+   "type": "royal_order",
+   "date": "1692-11-20",
+   "pares_id": "7339899",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7339899",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "oss": {
+   "name": "Francisco Ossorio de Castilla",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Fiscal del rey, de la orden de Calatrava. En 1726 pidió que los tribunales no oyeran a los gitanos y que echaran de Madrid a las gitanas que iban a pedir por sus maridos."
+  }
+ },
+ "collectives": {
+  "git": {
+   "description_es": "Gitanas que en 1726 iban a los tribunales de Madrid, Valladolid y otras ciudades a pedir por sus maridos",
+   "type": "other",
+   "sex": "female",
+   "place": "Madrid",
+   "date": "1726",
+   "level": "main",
+   "source": "ra26",
+   "page": "img 18"
+  }
+ },
+ "events": {
+  "l19": {
+   "title_es": "El rey manda que los gitanos salgan de España en seis meses o vivan en pueblos grandes",
+   "type": "RULE",
+   "date": "1619",
+   "description_es": "La pena era la muerte. Quien se quedara debía vivir en un pueblo de más de mil vecinos y dejar el traje, el nombre y la lengua. Lo pidió el reino, reunido en Cortes. La conocemos por el resumen que hace la orden de 1692.",
+   "source": "rq92",
+   "reality": "established",
+   "level": "main",
+   "place": "Corona de Castilla",
+   "place_role": "took_effect",
+   "page": "img 4",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "target": "Los gitanos",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los gitanos que volvieran",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Los gitanos que se quedaran",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 88,
+   "place_affected": "Corona de Castilla"
+  },
+  "l33": {
+   "title_es": "El rey hace esclavo de quien lo coja al gitano que ande por los caminos",
+   "type": "RULE",
+   "date": "1633-05-09",
+   "description_es": "Prohibió el traje y la lengua, con doscientos azotes y seis años de galeras. Los gitanos no podían salir del pueblo donde vivieran. A quien prendiera a uno con arma de fuego le daban treinta mil maravedís. La conocemos por el resumen que hace la orden de 1692.",
+   "source": "rq92",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "decided",
+   "page": "img 5",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "enslave",
+     "basis": "text",
+     "target": "Los gitanos hallados por los caminos",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "settle",
+     "basis": "text",
+     "target": "Los gitanos",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los gitanos que no cumplieran",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 90,
+   "place_affected": "Corona de Castilla"
+  },
+  "l95": {
+   "title_es": "El rey manda registrar a los gitanos de España y echar a los que no tengan vecindad",
+   "type": "RULE",
+   "date": "1695-06-12",
+   "description_es": "Tenían treinta días para declarar ante la justicia su nombre, sus hijos, su oficio, sus armas y sus animales. Después debían salir del reino, menos los avecindados en pueblos de más de doscientos vecinos. A estos solo les dejaba labrar la tierra. Se pregonó en Madrid el 14 de junio, y en Valladolid hicieron falta doscientos ejemplares más de los trescientos impresos.",
+   "source": "ra95",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "decided",
+   "page": "img 7",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "register",
+     "basis": "text",
+     "target": "Los gitanos",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "target": "Los gitanos sin vecindad",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Los gitanos avecindados",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los gitanos que fueran juntos con armas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "place_affected": "Corona de Castilla"
+  },
+  "l09": {
+   "title_es": "Echan de Madrid en cuatro días a las gitanas que no estén casadas con vecinos",
+   "type": "RULE",
+   "date": "1709",
+   "description_es": "La conocemos porque la recuerda la orden de 1726. Era el auto 133 de la parte segunda.",
+   "source": "ra26",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "took_effect",
+   "page": "img 5",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "target": "Las gitanas que estaban en Madrid",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 88
+  },
+  "l17": {
+   "title_es": "El rey señala cuarenta y una ciudades y villas donde pueden vivir los gitanos",
+   "type": "RULE",
+   "date": "1717-01-15",
+   "description_es": "En cuatro meses debían llevar al Consejo sus papeles de vecindad, para que les señalara pueblo. Las Chancillerías ya no podían dárselos. Repite casi toda la ley de 1695, y prohíbe además ser herrero. Se pregonó en Madrid el 24 de mayo. Las órdenes posteriores dicen el 14.",
+   "source": "ra17",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "decided",
+   "page": "img 8",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "settle",
+     "basis": "text",
+     "target": "Los gitanos",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Los herreros gitanos",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "register",
+     "basis": "text",
+     "target": "Los gitanos",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "place_affected": "Corona de Castilla"
+  },
+  "l26": {
+   "title_es": "El Consejo echa a las gitanas de Madrid y de las ciudades con audiencia",
+   "type": "RULE",
+   "date": "1726-10-01",
+   "description_es": "Las mujeres iban a los tribunales a pedir por sus maridos, que no se atrevían a presentarse. El Consejo dio a todas cuatro días para irse y les prohibió volver a pedir. También mandó que los tribunales no oyeran las quejas de los gitanos contra las justicias. Falta una hoja en las imágenes.",
+   "source": "ra26",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "decided",
+   "page": "img 18",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "target": "Las gitanas de Madrid, Valladolid y otras ciudades",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "institutional_access",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "target": "Los gitanos que se quejaban de las justicias",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "settle",
+     "basis": "text",
+     "target": "Las mujeres y los muchachos gitanos",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "place_affected": "Corona de Castilla"
+  },
+  "l27": {
+   "title_es": "El Consejo prohíbe a los gitanos salir de su pueblo para pedir vecindad",
+   "type": "RULE",
+   "date": "1727-02-04",
+   "description_es": "Decía que se juntaban en los caminos con esa excusa. Desde entonces debían pedir por medio de la justicia o de un procurador. La conocemos por el resumen que hace la orden de 1738.",
+   "source": "ra38",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "decided",
+   "page": "img 10",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "settle",
+     "basis": "text",
+     "target": "Los gitanos",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "institutional_access",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "target": "Los gitanos que pedían vecindad",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 90,
+   "place_affected": "Corona de Castilla"
+  },
+  "l38": {
+   "title_es": "El Consejo manda recoger a los gitanos los papeles que los declaraban castellanos viejos",
+   "type": "RULE",
+   "date": "1738-10-08",
+   "description_es": "Decía que muchos eran falsos. Los papeles irían al fiscal con un informe de su vida, y mientras tanto nadie podía echarlos. A quien no tuviera papeles lo prenderían. Repite además las órdenes de 1717, 1727 y 1731.",
+   "source": "ra38",
+   "reality": "established",
+   "level": "main",
+   "place": "Madrid",
+   "place_role": "decided",
+   "page": "img 12",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "demand_proof",
+     "basis": "text",
+     "target": "Los gitanos con papeles de vecindad",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "target": "Los gitanos sin papeles",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "dispossess",
+     "basis": "text",
+     "target": "Los gitanos que vendieran cosas prohibidas",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 94,
+   "interpretation_confidence": 92,
+   "place_affected": "Corona de Castilla"
+  }
+ },
+ "claims": [
+  {
+   "subject": "l19",
+   "predicate": "other",
+   "source": "rq92",
+   "quote": "pues no lo eran de nacion, quedasse perpetuamente este nombre, y vso confundido, y olvidado",
+   "page": "img 5",
+   "value": "La ley decía que no eran gitanos de nación, y que el nombre debía olvidarse para siempre",
+   "date": "1619",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l19",
+   "predicate": "other",
+   "source": "rq92",
+   "quote": "tratar en compras, ni ventas de ganados mayores, ni menores",
+   "page": "img 5",
+   "value": "Prohibía a los gitanos comprar y vender ganado",
+   "date": "1619",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l19",
+   "predicate": "threatens",
+   "source": "rq92",
+   "value": "A quien volviera, la muerte",
+   "quote": "que no bolviessen à ellos, pena de muerte",
+   "page": "img 5",
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "threatened",
+     "our_words": "pena de muerte"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l33",
+   "predicate": "threatens",
+   "source": "rq92",
+   "value": "A quien vistiera o hablara como gitano, azotes y galeras",
+   "quote": "pena de dozientos açotes, y seis años de galeras",
+   "page": "img 5",
+   "penalties": [
+    {
+     "kind": "flogging",
+     "state": "threatened",
+     "our_words": "doscientos azotes",
+     "amount": "200 lash"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l33",
+   "predicate": "threatens",
+   "source": "rq92",
+   "value": "A quien hallaran por los caminos, la esclavitud",
+   "quote": "quedasse por esclavo del que le cogiesse",
+   "page": "img 5",
+   "penalties": [
+    {
+     "kind": "sale_as_slave",
+     "state": "threatened",
+     "our_words": "quedar por esclavo de quien lo cogiera"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l33",
+   "predicate": "threatens",
+   "source": "rq92",
+   "value": "A quien llevara arma de fuego, ocho años de galeras",
+   "quote": "donde sirviesse por tiempo de ocho años",
+   "page": "img 5",
+   "penalties": [
+    {
+     "kind": "galleys",
+     "state": "threatened",
+     "our_words": "ocho años de galeras",
+     "amount": "8 year"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-364ebd0c91f0",
+   "predicate": "cites",
+   "source": "rq92",
+   "object": "l19",
+   "page": "img 4",
+   "quote": "promulgò en el año de mil seiscientos y diez y nueve",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-364ebd0c91f0",
+   "predicate": "cites",
+   "source": "rq92",
+   "object": "l33",
+   "page": "img 5",
+   "quote": "promulgò en esta Villa de Madrid à nueve de Mayo del año passado de mil seiscientos y treinta y tres",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "other",
+   "source": "ra95",
+   "quote": "no puedan tener otro exercicio, ni modo de vivir mas que el de la labrança",
+   "page": "img 9",
+   "value": "Solo podían labrar la tierra, y sus mujeres e hijos ayudarlos en eso",
+   "date": "1695-06-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "other",
+   "source": "ra95",
+   "quote": "no puedan tener en sus casas, ni fuera de ellas cavallos, ni yeguas",
+   "page": "img 9",
+   "value": "No podían tener caballos ni yeguas, solo una mula o un animal menor",
+   "date": "1695-06-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "other",
+   "source": "ra95",
+   "quote": "no puedan acudir, ni assistir à Ferias, ni Mercados",
+   "page": "img 10",
+   "value": "No podían ir a ferias ni mercados",
+   "date": "1695-06-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "other",
+   "source": "ra95",
+   "quote": "no puedan habitar en barrios separados de los otros vezinos",
+   "page": "img 10",
+   "value": "No podían vivir en barrio aparte, vestir distinto ni hablar su lengua",
+   "date": "1695-06-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "other",
+   "source": "ra95",
+   "quote": "Y las tales licencias se deveràn dar por escrito",
+   "page": "img 11",
+   "value": "Solo podían salir de su pueblo con licencia escrita de la justicia",
+   "date": "1695-06-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "other",
+   "source": "ra95",
+   "quote": "sea tenido por Gitano para el efecto referido",
+   "page": "img 12",
+   "value": "Era gitano para la ley quien llevara el traje, hablara la lengua o tuviera esa fama según cinco testigos",
+   "date": "1695-06-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "other",
+   "source": "ra95",
+   "quote": "entregando preso à otro compañero, ha de poder indultarse",
+   "page": "img 12",
+   "value": "Se perdonaba la muerte al gitano que entregara a un compañero",
+   "date": "1695-06-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "other",
+   "source": "ra95",
+   "quote": "tres deposiciones de los mismos Gitanos, hechas en tortura",
+   "page": "img 12",
+   "value": "Contra quien los ayudara bastaba lo que dijeran tres gitanos en el tormento",
+   "date": "1695-06-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "other",
+   "source": "ra95",
+   "quote": "sean bastantes las deposiciones de las mismas personas à quien se huvieren hecho los robos",
+   "page": "img 13",
+   "value": "Para condenarlos por robo en despoblado bastaba la palabra de dos robados",
+   "date": "1695-06-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "other",
+   "source": "ra95",
+   "quote": "se distribuyan entre las personas que huvieren assistido à executar la prision",
+   "page": "img 14",
+   "value": "Los bienes del gitano preso se repartían entre quienes ayudaran a prenderlo",
+   "date": "1695-06-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "other",
+   "source": "ra95",
+   "quote": "la permanencia de los Gitanos en estos Reynos ha dependido del favor, proteccion, y ayuda",
+   "page": "img 12",
+   "value": "El rey dice que los gitanos seguían en España porque gente de todas las clases los ayudaba",
+   "date": "1695-06-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "other",
+   "source": "ra95",
+   "quote": "la multiplicidad de las mismas leyes embaraça la comprehension",
+   "page": "img 7",
+   "value": "El rey admite que había tantas leyes que costaba entenderlas y cumplirlas",
+   "date": "1695-06-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "threatens",
+   "source": "ra95",
+   "value": "Al hombre que no se registrara, seis años de galeras",
+   "quote": "si fuere hombre incurra en la pena de seis años de Galeras",
+   "page": "img 8",
+   "penalties": [
+    {
+     "kind": "galleys",
+     "state": "threatened",
+     "our_words": "seis años de galeras",
+     "amount": "6 year"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "threatens",
+   "source": "ra95",
+   "value": "A la mujer que no se registrara, cien azotes y el destierro",
+   "quote": "si fuere muger, en la de cien açotes, y destierro de estos Reynos",
+   "page": "img 8",
+   "penalties": [
+    {
+     "kind": "flogging",
+     "state": "threatened",
+     "our_words": "cien azotes",
+     "amount": "100 lash"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "threatens",
+   "source": "ra95",
+   "value": "A tres o más gitanos juntos con armas de fuego, la muerte",
+   "quote": "aunque no se les pruebe otro delito, incurran en la pena de muerte",
+   "page": "img 11",
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "threatened",
+     "our_words": "pena de muerte"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "threatens",
+   "source": "ra95",
+   "value": "A los de catorce a diecisiete años, el presidio",
+   "quote": "siendo mayores de catorce, se embien à Presidios",
+   "page": "img 11",
+   "penalties": [
+    {
+     "kind": "forced_labour",
+     "state": "threatened",
+     "our_words": "trabajo en las obras de un presidio"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "threatens",
+   "source": "ra95",
+   "value": "Al noble que ayude a gitanos, seis mil ducados",
+   "quote": "incurra siendo noble en la pena de seis mil ducados",
+   "page": "img 12",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "seis mil ducados de multa",
+     "amount": "6000 ducado"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "threatens",
+   "source": "ra95",
+   "value": "Al plebeyo que ayude a gitanos, diez años de galeras",
+   "quote": "siendo pleveyo, en la de diez años de Galeras",
+   "page": "img 12",
+   "penalties": [
+    {
+     "kind": "galleys",
+     "state": "threatened",
+     "our_words": "diez años de galeras",
+     "amount": "10 year"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l95",
+   "predicate": "follows",
+   "source": "ra95",
+   "object": "E-364ebd0c91f0",
+   "page": "img 7",
+   "quote": "à la qual queden reducidas todas las que hasta aora se han dado",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred"
+  },
+  {
+   "subject": "l17",
+   "predicate": "other",
+   "source": "ra17",
+   "quote": "especialmente el de herreros",
+   "page": "img 8",
+   "value": "Entre los oficios prohibidos nombra el de herrero",
+   "date": "1717-01-15",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l17",
+   "predicate": "other",
+   "source": "ra17",
+   "quote": "de lo q̃ quedan absolutamente inhibidas",
+   "page": "img 8",
+   "value": "Quitó a las Chancillerías y Audiencias el poder de dar vecindad a los gitanos",
+   "date": "1717-01-15",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l17",
+   "predicate": "other",
+   "source": "ra17",
+   "quote": "las irremediables ocasiones de robar con seguridad à vista de los miserables pequeños Pueblos",
+   "page": "img 7",
+   "value": "El rey dice que vivir en pueblos pequeños les facilitaba juntarse y robar",
+   "date": "1717-01-15",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l17",
+   "predicate": "other",
+   "source": "ra17",
+   "quote": "expeler, y exterminar de ellos à los q̃ se dizen Gitanos",
+   "page": "img 6",
+   "value": "La ley no los llama gitanos, sino «los que se dicen gitanos»",
+   "date": "1717-01-15",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l17",
+   "predicate": "other",
+   "source": "ra17",
+   "quote": "el qual no ha de tener excepcion de inmunidad, menor edad, borrachera",
+   "page": "img 10",
+   "value": "El gitano que entregara a otro se libraba solo si el entregado podía recibir la pena de muerte",
+   "date": "1717-01-15",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l17",
+   "predicate": "other",
+   "source": "ra17",
+   "quote": "nos han de responder, y al Consejo de los insultos, robos, muertes",
+   "page": "img 13",
+   "value": "Los corregidores respondían de los delitos que cometieran los gitanos de su distrito",
+   "date": "1717-01-15",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l17",
+   "predicate": "other",
+   "source": "ra17",
+   "quote": "hazerla publicar al principio de cada año",
+   "page": "img 13",
+   "value": "La ley se pregonaría al empezar cada año",
+   "date": "1717-01-15",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l17",
+   "predicate": "threatens",
+   "source": "ra17",
+   "value": "Al hombre que viviera fuera del pueblo señalado, ocho años de galeras",
+   "quote": "le impõga la Justicia la pena de ocho años de Galeras",
+   "page": "img 8",
+   "penalties": [
+    {
+     "kind": "galleys",
+     "state": "threatened",
+     "our_words": "ocho años de galeras",
+     "amount": "8 year"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l17",
+   "predicate": "threatens",
+   "source": "ra17",
+   "value": "A la mujer que viviera fuera del pueblo señalado, doscientos azotes y el destierro",
+   "quote": "si fuere muger la de 200. azotes, y destierro de estos Reynos",
+   "page": "img 8",
+   "penalties": [
+    {
+     "kind": "flogging",
+     "state": "threatened",
+     "our_words": "doscientos azotes",
+     "amount": "200 lash"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l17",
+   "predicate": "occurred_on",
+   "source": "ra17",
+   "quote": "EN la Villa de Madrid à veinte y quatro dias del mès de Mayo",
+   "page": "img 14",
+   "value": "Se pregonó en Madrid el 24 de mayo, según el certificado impreso",
+   "date": "1717-05-24",
+   "speaker": "clerk",
+   "speaker_id": "Juan del Barco y Oliva"
+  },
+  {
+   "subject": "l17",
+   "predicate": "occurred_on",
+   "source": "ra26",
+   "quote": "vltimamente promulgada contra Gitanos en catorce de Mayo",
+   "page": "img 18",
+   "value": "La orden de 1726 dice que se promulgó el 14 de mayo",
+   "date": "1717-05-14",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l17",
+   "predicate": "follows",
+   "source": "ra17",
+   "object": "l95",
+   "page": "img 7",
+   "quote": "por la vltima Pragmatica, la vniversalidad del vecindario",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l38",
+   "predicate": "cites",
+   "source": "ra38",
+   "object": "E-e32d33fcb8b7",
+   "page": "img 10",
+   "quote": "catorce de Septiembre del año passado de mil setecientos y treinta y uno",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l26",
+   "predicate": "other",
+   "source": "ra26",
+   "quote": "mandamos no se les pueda oìr en los Tribunales superiores recurso alguno de quexa",
+   "page": "img 18",
+   "value": "Los tribunales superiores ya no podían oír las quejas de los gitanos contra las justicias",
+   "date": "1726-10-01",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l26",
+   "predicate": "other",
+   "source": "ra26",
+   "quote": "que no se dèn licencias para dos Gitanos, ni para muger alguna, ni muchacho",
+   "page": "img 19",
+   "value": "No se daban licencias para viajar a dos gitanos juntos, a mujeres ni a muchachos. Solo podían pedirla las viudas",
+   "date": "1726-10-01",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l26",
+   "predicate": "other",
+   "source": "ra26",
+   "quote": "pongais al pie de ellas, estando yà dado el cumplimiento",
+   "page": "img 19",
+   "value": "Las justicias debían apuntar las señas de cada gitano al pie de sus papeles",
+   "date": "1726-10-01",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l26",
+   "predicate": "other",
+   "source": "ra26",
+   "quote": "continuamente estaban recurriendo à los Tribunales superiores con quexas de las Justicias",
+   "page": "img 4",
+   "value": "Según el fiscal, los gitanos acudían sin parar a los tribunales a quejarse de las justicias",
+   "date": "1726-10-01",
+   "speaker": "prosecutor",
+   "speaker_id": "Francisco Ossorio de Castilla"
+  },
+  {
+   "subject": "l26",
+   "predicate": "other",
+   "source": "ra26",
+   "quote": "por esto solo venian à la solicitud las mugeres",
+   "page": "img 5",
+   "value": "Según el fiscal, solo iban las mujeres a pedir a los tribunales, porque los hombres estaban huidos o procesados",
+   "date": "1726-10-01",
+   "speaker": "prosecutor",
+   "speaker_id": "Francisco Ossorio de Castilla"
+  },
+  {
+   "subject": "l26",
+   "predicate": "other",
+   "source": "ra26",
+   "quote": "avisando à sus maridos, parientes, y amigos las ocasiones que podian tener",
+   "page": "img 5",
+   "value": "El fiscal dice que las mujeres espiaban para sus maridos y parientes",
+   "date": "1726-10-01",
+   "speaker": "prosecutor",
+   "speaker_id": "Francisco Ossorio de Castilla"
+  },
+  {
+   "subject": "l26",
+   "predicate": "other",
+   "source": "ra26",
+   "quote": "por la introducion que conseguian con los embustes de la Buenaventura",
+   "page": "img 5",
+   "value": "El fiscal dice que entraban en las casas con la buenaventura y robaban",
+   "date": "1726-10-01",
+   "speaker": "prosecutor",
+   "speaker_id": "Francisco Ossorio de Castilla"
+  },
+  {
+   "subject": "l26",
+   "predicate": "other",
+   "source": "ra26",
+   "quote": "Quanto serìa menos inconveniente se tolere algun excesso de parte de vos las Justicias",
+   "page": "img 5",
+   "value": "El fiscal prefería tolerar algún abuso de las justicias antes que oír las quejas de los gitanos",
+   "date": "1726-10-01",
+   "speaker": "prosecutor",
+   "speaker_id": "Francisco Ossorio de Castilla"
+  },
+  {
+   "subject": "l26",
+   "predicate": "other",
+   "source": "ra26",
+   "quote": "facilitandoles las informaciones que piden para recurrir à los Tribunales superiores",
+   "page": "img 5",
+   "value": "Según el fiscal, las justicias de los pueblos ayudaban a los gitanos con los papeles que pedían",
+   "date": "1726-10-01",
+   "speaker": "prosecutor",
+   "speaker_id": "Francisco Ossorio de Castilla"
+  },
+  {
+   "subject": "oss",
+   "predicate": "takes_part_in",
+   "source": "ra26",
+   "object": "l26",
+   "value": "petitioner",
+   "page": "img 4",
+   "quote": "Don Francisco Ossorio de Castilla"
+  },
+  {
+   "subject": "oss",
+   "predicate": "occupation",
+   "source": "ra26",
+   "value": "fiscal del Consejo",
+   "term": "nuestro Fiscal",
+   "quote": "nuestro Fiscal",
+   "page": "img 4",
+   "date": "1726-10-01",
+   "speaker": "administration"
+  },
+  {
+   "subject": "git",
+   "predicate": "takes_part_in",
+   "source": "ra26",
+   "object": "l26",
+   "value": "affected",
+   "page": "img 18",
+   "quote": "todas las Gitanas que"
+  },
+  {
+   "subject": "git",
+   "predicate": "group",
+   "source": "ra26",
+   "value": "COM.GITANO",
+   "term": "todas las Gitanas que",
+   "quote": "todas las Gitanas que",
+   "page": "img 18",
+   "stance": "affirms",
+   "date": "1726-10-01",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l26",
+   "predicate": "cites",
+   "source": "ra26",
+   "object": "l17",
+   "page": "img 18",
+   "quote": "vltimamente promulgada contra Gitanos en catorce de Mayo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l26",
+   "predicate": "cites",
+   "source": "ra26",
+   "object": "l09",
+   "page": "img 5",
+   "quote": "como se practicò en esta Corte el año de mil setecientos y nueve",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l27",
+   "predicate": "other",
+   "source": "ra38",
+   "quote": "sin privar por esto à los Gitanos de que acudiessen, por medio de Procurador",
+   "page": "img 10",
+   "value": "Podían seguir pidiendo por medio de un procurador",
+   "date": "1727-02-04",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l38",
+   "predicate": "other",
+   "source": "ra38",
+   "quote": "fraguando informaciones, de que son, y han sido reputados como Castellanos Viejos",
+   "page": "img 11",
+   "value": "El Consejo dice que inventaban pruebas de ser castellanos viejos para poder viajar y trabajar en lo prohibido",
+   "date": "1738-10-08",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l38",
+   "predicate": "other",
+   "source": "ra38",
+   "quote": "ni privarlos del domicilio en que se hallàren",
+   "page": "img 12",
+   "value": "No podían echar a quien tuviera papeles hasta que el Consejo decidiera",
+   "date": "1738-10-08",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l38",
+   "predicate": "other",
+   "source": "ra38",
+   "quote": "sea, y se entienda deteniendolas, interin que se dispone con toda seguridad su estrañamiento",
+   "page": "img 13",
+   "value": "A las gitanas desterradas las tendrían en la cárcel o en una casa de reclusión hasta poder sacarlas del reino",
+   "date": "1738-10-08",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l38",
+   "predicate": "other",
+   "source": "ra38",
+   "quote": "declaramos por decomisso, no solamente todo lo que les està prohibido",
+   "page": "img 12",
+   "value": "Perdían también lo que hubieran vendido o cambiado, si no aparecía el dueño",
+   "date": "1738-10-08",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l38",
+   "predicate": "other",
+   "source": "ra38",
+   "quote": "si hospedan, ò tienen alguna comunicacion, ò trato con Gitanos forasteros",
+   "page": "img 12",
+   "value": "Las justicias debían mirar si alojaban o trataban a gitanos de fuera",
+   "date": "1738-10-08",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l38",
+   "predicate": "threatens",
+   "source": "ra38",
+   "value": "A quien compre a un gitano cosas prohibidas, doscientos ducados",
+   "quote": "condenamos en la pena de doscientos ducados à qualquiera que contratàre con los que se dicen Gitanos",
+   "page": "img 13",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "doscientos ducados de multa",
+     "amount": "200 ducado"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l38",
+   "predicate": "cites",
+   "source": "ra38",
+   "object": "l17",
+   "page": "img 4",
+   "quote": "por Pragmatica, publicada en catorce de Mayo del año de mil setecientos y diez y siete",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l38",
+   "predicate": "cites",
+   "source": "ra38",
+   "object": "l27",
+   "page": "img 9",
+   "quote": "quatro de Febrero del año passado de mil setecientos y veinte y siete",
+   "speaker": "administration"
+  }
+ ],
+ "readings": [
+  {
+   "source": "ra95",
+   "images_read": "Las 19 imágenes, enteras",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ra17",
+   "images_read": "Las 15 imágenes. Copiados enteros los capítulos que cambian la ley de 1695",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ra26",
+   "images_read": "Imágenes 2, 4 a 7, 18 a 20 y 30, enteras, y parte de la 21",
+   "images_not_read": "Imágenes 8 a 17, que copian la ley de 1717, y 24 a 28, contra bandidos. La hoja 2 no está entre las imágenes",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ra38",
+   "images_read": "Las 19 imágenes. En la 15 solo una parte",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Hoja 2 de la provisión de 1 de octubre de 1726 sobre gitanos, que falta en las imágenes. Buscar otro ejemplar",
+   "seen_in": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 23,21, entre las imágenes 5 y 6",
+   "date": "1726-10-01",
+   "place": "Madrid",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "Los registros de gitanos con nombres, edades, hijos, oficios, armas y animales que cada pueblo debía mandar a su Chancillería en el verano de 1695",
+   "seen_in": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 17,22, img. 7 y 8",
+   "date": "1695",
+   "place": "España",
+   "groups": [
+    "COM.GITANO"
+   ]
+  },
+  {
+   "what": "Papeles de vecindad que los gitanos debían presentar en el Consejo en 1717, y los que las justicias debían recoger en 1738",
+   "seen_in": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 22,20, img. 7, y CAJA 24,32, img. 12",
+   "date": "1717..1738",
+   "place": "Madrid",
+   "groups": [
+    "COM.GITANO"
+   ]
+  }
+ ]
+}
