@@ -571,7 +571,7 @@ def compute(batches,today,known_ledger,public,av):
         off_[c]=off&V.WAY_OF_LIFE
         e['concerns']='marginalisation' if any(b!='our_reading' or g[:4]!='OCC.' for (e_,g),b in eg.items() if e_==c and (b=='impact' or g[:4]!='OCC.')) or off&V.WAY_OF_LIFE else 'life'
     for c in corr+nov:
-        if c['about'][:2]=='T-': continue   # a passage: looked for when the passages are ready
+        if c['about'][:2]=='T-' or ARG_ID.fullmatch(c['about']): continue   # a passage, or an argument: looked for when they are ready
         if not exists(c['about']): stop(f'correction or novelty in {c["batch"]} about {c["about"]}, which does not exist'); continue
         c['about']=R(c['about'])
     halt()
@@ -678,7 +678,8 @@ def compute(batches,today,known_ledger,public,av):
     [stop(f'correction in {c["batch"]} about the passage {c["about"]}, which does not exist') for c in corr if c['about'][:2]=='T-' and c['about'] not in psg]
     # --- arguments: the reasons that the documents give
     said_in_=collections.defaultdict(list); [said_in_[x['source_id']].append(x['text']) for x in psg.values()]
-    ARG,argcor,bad_=ARG_.rows(BASE+'data',lambda i:R(i) if R(i) in PP else None,lambda i:i if i in srcs else None,lambda s:geo(s),said_in_); [stop(m) for m in bad_]; corr=list(corr)+argcor
+    ARG,argcor,bad_=ARG_.rows(BASE+'data',lambda i:R(i) if R(i) in PP else None,lambda i:i if i in srcs else None,lambda s:geo(s),said_in_); [stop(m) for m in bad_]; known_a={x['id'] for t in list(ARG)[:2] for x in (ARG[t] if isinstance(ARG,dict) else t)}
+    [stop(f'correction in {c["batch"]} about {c["about"]}, and no argument or text has that identifier') for c in corr if ARG_ID.fullmatch(c['about']) and c['about'] not in known_a]; corr=list(corr)+argcor
     # --- ledger: nothing disappears in silence
     now_={}
     for i,h in claims.items():

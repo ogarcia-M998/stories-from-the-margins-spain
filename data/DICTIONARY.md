@@ -745,6 +745,17 @@ The document behind what we read, when we read a study, a web page or a catalogu
 - `stated_by`: Who gives the reference: scholar, cataloguer, press, or researcher when it is us who found it
 - `note`: How far it was checked, or what is missing in the reference
 
+## readings
+
+Which images of a source were read, which were not, and what was not found there. With this, a silence can count.
+
+- `source_id`: Source
+- `images_read`: Images, folios or pages read
+- `images_not_read`: Those left unread
+- `not_found`: What was looked for and does not appear
+- `reader`: Kind of reader
+- `read_on`: Date
+
 ## redirects
 
 Every record identifier with the person it belongs to today.
@@ -803,6 +814,18 @@ Searches made, also those that found nothing, and how much was read. Without the
 - `units_with_findings`: Units in which something was found; empty = unknown
 - `status`: How it ended
 - `limits`: Limits of the search
+
+## source_remarks
+
+What somebody, or we, say about a document: that it is forged, misdated, a copy of another; notes from reading it.
+
+- `source_id`: Document
+- `kind`: What is said of it
+- `value`: Detail
+- `other_source_id`: The document it is a copy of
+- `words`: Words of whoever says it
+- `speaker`: Who says it. Empty = a note of ours
+- `reason`: Reasons
 
 ## sources
 
@@ -919,6 +942,7 @@ Every controlled code used in the tables, with its label in both languages.
 - `v_sex_as_reason`: Where a speaker gives being a woman or a man as a reason, with the other reasons beside it; and where somebody argues that it was one (gender_reading). found_in tells them apart. case_id groups rows from one case.
 - `v_claim_evidence`: Each claim beside the words it rests on, in the whole passage and in the part that matters, with where they stand, whether they were read again and which reading is preferred. Start here to check a claim.
 - `v_to_transcribe`: What is missing in the source layer, document by document: claims whose words nobody has copied, quotations to confirm, and claims read in an image with no page. Those with most claims first.
+- `v_sources`: Each document with how close we have come to it, whether somebody contests it, and what rests on it. A source with no claims was read and gave nothing.
 - `v_untranslated`: Free Spanish texts that a page would show and that have no English yet, by field. n = different texts.
 - `v_six_questions`: One row for each event, question and answer: 1 set_apart_by_institution, 2 set_apart_by_community, 3 own_name (a participant accepts a name, in the paper that puts them in the event), 4 name_refused (the same, denying it or its grounds), 5 took_part_or_let_in (admitted, recognised, exempted, or a wage, trade, loan, rent, dowry or annuity), 6 neither. Every event has at least six rows, so count events with COUNT(DISTINCT event_id), never rows. not_stated means that nothing here answers the question, and never no. In 1 and 2, either (a guild or confraternity), other_author (an owner, an employer, other) and author_not_stated stand under both questions: do not add 1 and 2. yes_under_constraint: coercion is filled. In 6 there is no yes, because a program cannot tell: nothing_recorded (concerns = life) or only_a_name (only a name and no effect: somebody has to read it). found_in and ref_id lead to the row that answers
 - `v_group_reading`: For each group and each voice that gives the name (named_by): how many sources give it, how each was read at best (on image, in automatic text, or sources_not_opened = known only through a study, a catalogue, an index or a search), and how many people and collectives carry it. NEVER add rows: one source and one person can stand under several voices. Sources, passages, people and collectives are four measures. passages_in_those_sources counts all their copied passages, not only those with the name. first_date and last_date are the dates of the names, not the span of the group. More sources for one group may only mean that more was kept, put online or read. Always show named_by
@@ -1301,7 +1325,6 @@ SELECT shelfmark,type,claims,without_words,image_claims_without_page FROM v_to_t
 These need columns about how we work, which only matter to whoever works on the database:
 
 - v_event_versions
-- v_sources
 - v_joins
 - Events whose sources disagree
 - Inside one community: who is charged, punished, harmed or paid

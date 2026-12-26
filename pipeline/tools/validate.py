@@ -408,7 +408,7 @@ def validate(d,path='',known=None,new=False):
             if not check(o,t,w): continue
             for z in('source','read_in_source','other_source','primary_source'):
                 if o.get(z) and o[z] not in F and not(t=='primary_source' and re.fullmatch(r'F-[0-9a-f]{12}',o[z]) and (known is None or o[z] in known)): e(w,z+' does not exist: '+o[z])
-            if t in('correction','novelty') and not kind(o['about']) and not(t=='correction' and ANY_ID.fullmatch(o['about'])): e(w,f'"about" does not exist: {o["about"]}')
+            if t in('correction','novelty') and not kind(o['about']) and not(t=='correction' and (ANY_ID.fullmatch(o['about']) or ARG_ID.fullmatch(o['about']))): e(w,f'"about" does not exist: {o["about"]}')
             if t=='not_same' and (len(o['ids'])<2 or any(not kind(x) or kind(x)=='events' for x in o['ids'])): e(w,'ids: two or more persons, or two or more collectives, that exist')
             if t=='passage':
                 if has and not PS.in_order(o['text'],has): e(w,'PASSAGE not in the report: all its words must stand there, in the same order. It would not enter the database: '+o['text'][:70])

@@ -234,3 +234,32 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [chuetas-valenti-forteza-pina-1664-1883-01](chuetas-valenti-forteza-pina-1664-1883-01/report.md) | 6.0.52 | The chueta families Valentí Forteza and Piña in Palma, 1664-1883 |
 | [conversos-tarongi-vallseca-sicilia-1395-1673-01](conversos-tarongi-vallseca-sicilia-1395-1673-01/report.md) | 6.0.52 | The converso families Tarongí and Vallseca, from Mallorca to Sicily, 1395-1673 |
 | [locura-encierro-gaceta-1846-1864-45](locura-encierro-gaceta-1846-1864-45/report.md) | 6.0.52 | People held as mad and the houses that held them, in the Gaceta de Madrid, 1846-1864 |
+| [cigarreras-presidiarios-expositos-gaceta-1809-1845-56](cigarreras-presidiarios-expositos-gaceta-1809-1845-56/report.md) | 6.0.53 | Cigar makers, convicts, foundlings, deaf pupils and vagrants in the Gaceta de Madrid, 1809-1845 |
+| [cuatro-razas-hugo-la-haya-1823-1844-55](cuatro-razas-hugo-la-haya-1823-1844-55/report.md) | 6.0.53 | Vaqueiros and other set-apart peoples seen by foreigners, 1823 and 1844 |
+| [deportados-politica-gaceta-1837-1896-49](deportados-politica-gaceta-1837-1896-49/report.md) | 6.0.53 | People deported for politics in the Gaceta de Madrid, 1837-1896 |
+| [esclavitud-patronato-antillas-gaceta-1837-1886-50](esclavitud-patronato-antillas-gaceta-1837-1886-50/report.md) | 6.0.53 | Slavery and its end in Cuba and Puerto Rico in the Gaceta de Madrid, 1837-1886 |
+| [esclavizados-aguimes-tejeda-familias-1503-1802-01](esclavizados-aguimes-tejeda-familias-1503-1802-01/report.md) | 6.0.53 | Enslaved and freed families of Agüimes and Tejeda, Gran Canaria, 1503-1802 |
+| [esclavizados-granada-parroquias-familias-1519-1570-01](esclavizados-granada-parroquias-familias-1519-1570-01/report.md) | 6.0.53 | Families of enslaved and freed Black people in the parishes of Granada, 1519-1570 |
+| [esclavizados-mallorca-villalonga-1528-1609-01](esclavizados-mallorca-villalonga-1528-1609-01/report.md) | 6.0.53 | Enslaved and freed people in the houses of Villalonga, Santjohan and Fuster, Mallorca, 1528-1609 |
+| [esclavizados-moriscos-granada-1516-1574-01](esclavizados-moriscos-granada-1516-1574-01/report.md) | 6.0.53 | Enslaved people in morisco houses of Granada, 1516-1574 |
+| [gitanos-requena-1586-1811-01](gitanos-requena-1586-1811-01/report.md) | 6.0.53 | Gitano families of Requena, 1586-1811 |
+| [hurdes-gaceta-1909-1934-51](hurdes-gaceta-1909-1934-51/report.md) | 6.0.53 | Las Hurdes in the Gaceta de Madrid, 1909-1934 |
+| [judios-mallorca-familias-1247-1479-01](judios-mallorca-familias-1247-1479-01/report.md) | 6.0.53 | Jews of Mallorca, 1247-1479: families, teachers, guardians and brotherhoods |
+| [lepra-hospitales-gaceta-1784-1935-47](lepra-hospitales-gaceta-1784-1935-47/report.md) | 6.0.53 | People with leprosy, and the hospitals of San Lázaro and San Antón, in the Gaceta de Madrid, 1784-1935 |
+| [moriscos-almeria-avis-venegas-belvis-1475-1858-01](moriscos-almeria-avis-venegas-belvis-1475-1858-01/report.md) | 6.0.53 | Moriscos of Almería: Avís, Belvís and Granada Venegas, from the last Muslim kings to 1858 |
+| [moriscos-campos-villanueva-abaran-1612-1617-01](moriscos-campos-villanueva-abaran-1612-1617-01/report.md) | 6.0.53 | Morisco families of Campos del Río, Villanueva and Abarán, 1612-1617 |
+| [moriscos-daimiel-familias-1611-1646-01](moriscos-daimiel-familias-1611-1646-01/report.md) | 6.0.53 | Moriscos of Daimiel and the Campo de Calatrava: who sold with whom, 1611-1646 |
+| [muertos-no-catolicos-gaceta-1825-1938-54](muertos-no-catolicos-gaceta-1825-1938-54/report.md) | 6.0.53 | The dead who were not Catholic, and Freemasons, in the Gaceta de Madrid and the BOE, 1825-1938 |
+| [preguntas-respuestas-castellon-1739-01](preguntas-respuestas-castellon-1739-01/report.md) | 6.0.53 | What the Días family was asked, and what they answered (Castellón, 1739) |
+| [presos-presas-gaceta-1837-1862-46](presos-presas-gaceta-1837-1862-46/report.md) | 6.0.53 | Women and men in prison in the Gaceta de Madrid, 1837-1862 |
+| [prostitucion-trata-gaceta-1845-1935-52](prostitucion-trata-gaceta-1845-1935-52/report.md) | 6.0.53 | Prostitution and the trade in women in the Gaceta de Madrid, 1845-1935 |
+| [trabajo-pobreza-nodrizas-gaceta-1804-1873-48](trabajo-pobreza-nodrizas-gaceta-1804-1873-48/report.md) | 6.0.53 | Wet nurses, laundresses, blind sellers and working children in the Gaceta de Madrid, 1804-1873 |
+| [transcription-links-10](transcription-links-10/report.md) | 6.0.53 | The lawsuit of Legorreta about two millers called agotes, 1696-1700 |
+| [transcription-links-11](transcription-links-11/report.md) | 6.0.53 | Court notices of the Gaceta de Madrid: the words beside the claims |
+| [transcription-links-12](transcription-links-12/report.md) | 6.0.53 | Two studies about gitanos: the words beside the claims |
+| [vagos-mendigos-gaceta-1842-1935-53](vagos-mendigos-gaceta-1842-1935-53/report.md) | 6.0.53 | Vagrants and beggars in the Gaceta de Madrid, 1842-1935 |
+| [vaqueiros-biedes-torrestio-1666-1821-01](vaqueiros-biedes-torrestio-1666-1821-01/report.md) | 6.0.53 | Vaquero families of Biedes and Torrestío, 1666-1821 |
+| [vaqueiros-genestoso-corral-1729-1776-01](vaqueiros-genestoso-corral-1729-1776-01/report.md) | 6.0.53 | The Corral family and the pastures of Genestoso, 1729-1776 |
+| [xuetes-pico-cortes-pinya-1600-1800-01](xuetes-pico-cortes-pinya-1600-1800-01/report.md) | 6.0.53 | Chueta families and their partners: Picó, Cortès Enrich and the sculptors Pinya, 1600-1800 |
+| [xuetes-porreres-felanitx-familias-1821-1841-01](xuetes-porreres-felanitx-familias-1821-1841-01/report.md) | 6.0.53 | Chueta families under attack in Porreres and Felanitx, 1821-1841 |
+| [correccion-argumento-diego-moreno-01](correccion-argumento-diego-moreno-01/report.md) | 6.0.53 | Corrección de un argumento del pleito de Diego Moreno, 1610 |
