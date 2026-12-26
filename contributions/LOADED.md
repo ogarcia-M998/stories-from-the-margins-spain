@@ -263,3 +263,7 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [xuetes-pico-cortes-pinya-1600-1800-01](xuetes-pico-cortes-pinya-1600-1800-01/report.md) | 6.0.53 | Chueta families and their partners: Picó, Cortès Enrich and the sculptors Pinya, 1600-1800 |
 | [xuetes-porreres-felanitx-familias-1821-1841-01](xuetes-porreres-felanitx-familias-1821-1841-01/report.md) | 6.0.53 | Chueta families under attack in Porreres and Felanitx, 1821-1841 |
 | [correccion-argumento-diego-moreno-01](correccion-argumento-diego-moreno-01/report.md) | 6.0.53 | Corrección de un argumento del pleito de Diego Moreno, 1610 |
+| [gitanos-ciboure-san-juan-de-luz-familias-1642-1779-01](gitanos-ciboure-san-juan-de-luz-familias-1642-1779-01/report.md) | 6.0.54 | Gitano families of Ciboure and Saint-Jean-de-Luz, 1642-1779 |
+| [moriscos-esclavizados-archidona-1517-1532-01](moriscos-esclavizados-archidona-1517-1532-01/report.md) | 6.0.54 | Morisco families and enslaved people in the first book of baptisms of Archidona, 1517-1532 |
+| [mulatos-encarnacion-jalisco-familias-1758-1822-01](mulatos-encarnacion-jalisco-familias-1758-1822-01/report.md) | 6.0.54 | Free mulatto families of Encarnación (Jalisco), 1758-1822 |
+| [transcription-links-13](transcription-links-13/report.md) | 6.0.54 | Three lawsuits of the vaqueiros de alzada, read on the images (1736-1832) |
