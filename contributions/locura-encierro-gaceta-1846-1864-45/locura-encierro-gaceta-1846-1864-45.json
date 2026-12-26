@@ -1,0 +1,1384 @@
+{
+ "schema": 3,
+ "batch": "locura-encierro-gaceta-1846-1864-45",
+ "study": "medicine",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "locura-encierro-gaceta-1846-1864-45/report.md"
+ ],
+ "sources": {
+  "san46": {
+   "shelfmark": "Gaceta de Madrid, 1846/4310",
+   "type": "gazette",
+   "date": "1846-07-03",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1846/4310/A00003-00003.pdf",
+   "method": "image"
+  },
+  "com46": {
+   "shelfmark": "Gaceta de Madrid, 1846/4444",
+   "type": "gazette",
+   "date": "1846-11-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1846/4444/A00001-00001.pdf",
+   "method": "image"
+  },
+  "rub46": {
+   "shelfmark": "Gaceta de Madrid, 1846/4446",
+   "type": "gazette",
+   "date": "1846-11-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1846/4446/A00002-00003.pdf",
+   "method": "image"
+  },
+  "est48": {
+   "shelfmark": "Gaceta de Madrid, 1848/5138",
+   "type": "gazette",
+   "date": "1848-10-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1848/5138/A00001-00003.pdf",
+   "method": "image"
+  },
+  "vir49": {
+   "shelfmark": "Gaceta de Madrid, 1849/5314",
+   "type": "gazette",
+   "date": "1849-04-01",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1849/5314/A00004-00004.pdf",
+   "method": "image"
+  },
+  "leg51": {
+   "shelfmark": "Gaceta de Madrid, 1851/6389",
+   "type": "gazette",
+   "date": "1851-12-30",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1851/6389/A00003-00003.pdf",
+   "method": "image"
+  },
+  "leg52": {
+   "shelfmark": "Gaceta de Madrid, 1852/6415",
+   "type": "gazette",
+   "date": "1852-01-25",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1852/6415/A00003-00003.pdf",
+   "method": "image"
+  },
+  "val54": {
+   "shelfmark": "Gaceta de Madrid, 1854/667",
+   "type": "gazette",
+   "date": "1854-10-30",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1854/667/A00004-00004.pdf",
+   "method": "image"
+  },
+  "sbo55": {
+   "shelfmark": "Gaceta de Madrid, 1855/950",
+   "type": "gazette",
+   "date": "1855-08-09",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1855/950/A00003-00003.pdf",
+   "method": "image"
+  },
+  "leg56": {
+   "shelfmark": "Gaceta de Madrid, 1856/1237",
+   "type": "gazette",
+   "date": "1856-05-24",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1856/1237/A00004-00004.pdf",
+   "method": "image"
+  },
+  "est60": {
+   "shelfmark": "Gaceta de Madrid, 1860/167",
+   "type": "gazette",
+   "date": "1860-06-15",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1860/167/A00002-00002.pdf",
+   "method": "image"
+  },
+  "env60": {
+   "shelfmark": "Gaceta de Madrid, 1860/218",
+   "type": "gazette",
+   "date": "1860-08-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1860/218/A00002-00002.pdf",
+   "method": "image"
+  },
+  "lle64": {
+   "shelfmark": "Gaceta de Madrid, 1864/035",
+   "type": "gazette",
+   "date": "1864-02-04",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1864/035/A00002-00002.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "sgu": {
+   "name": "Ramón Sanguet",
+   "level": "main",
+   "summary_es": "Hombre encerrado en la casa de locos de Lérida. Otro hombre encerrado lo mató en el dormitorio en agosto de 1863.",
+   "sex": "male",
+   "spellings": [
+    "Ramon Sanguet"
+   ]
+  },
+  "cla": {
+   "name": "Antonio Clarico",
+   "level": "main",
+   "summary_es": "Hombre encerrado en la casa de locos de Lérida. En 1863 mató a Ramón Sanguet. Dijo que temía que Sanguet lo matara a él.",
+   "sex": "male"
+  },
+  "lan": {
+   "name": "Javier de Landa",
+   "level": "connected",
+   "summary_es": "Encargado de la casa de locos de Lérida en 1863. La vigilaba él solo con un mozo.",
+   "sex": "male",
+   "spellings": [
+    "Javier Landa"
+   ]
+  },
+  "rub": {
+   "name": "Pedro María Rubio",
+   "level": "connected",
+   "summary_es": "Médico de la reina. En 1846 pidió contar a los locos de España y hacer un hospital modelo donde nada recordara a un encierro.",
+   "sex": "male"
+  },
+  "puj": {
+   "name": "Antonio Pujadas",
+   "level": "connected",
+   "summary_es": "Médico. Dirigía en 1855 la casa de locos de San Baudilio de Llobregat. Decía que había que tratarlos como a «un niño viciado».",
+   "sex": "male"
+  }
+ },
+ "collectives": {
+  "esp": {
+   "description_es": "Personas tenidas por locas en España, contadas en 1846 y 1847",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "est48",
+   "page": "pp. 1-2"
+  },
+  "car": {
+   "description_es": "Personas tenidas por locas y metidas en cárceles, galeras y un presidio de España, 1846-1847",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "est48",
+   "page": "pp. 1-2"
+  },
+  "e59": {
+   "description_es": "Personas encerradas en las casas de locos de España a fines de 1859",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "est60",
+   "page": "p. 2"
+  },
+  "sac": {
+   "description_es": "Personas encerradas por locura en el hospital de Santa Cruz de Barcelona, 1846",
+   "type": "people_named_together",
+   "place": "Barcelona",
+   "source": "san46",
+   "page": "p. 3"
+  },
+  "leg": {
+   "description_es": "Personas encerradas en la casa de locos de Leganés, 1852-1856",
+   "type": "people_named_together",
+   "place": "Leganés",
+   "source": "leg56",
+   "page": "p. 4"
+  },
+  "v31": {
+   "description_es": "31 personas llevadas de la casa de locos de Leganés a la de Valladolid en 1854",
+   "type": "people_named_together",
+   "place": "Valladolid",
+   "source": "val54",
+   "page": "p. 4"
+  },
+  "sbo": {
+   "description_es": "Personas encerradas en la casa de locos de San Baudilio de Llobregat en 1855",
+   "type": "people_named_together",
+   "place": "San Baudilio de Llobregat",
+   "source": "sbo55",
+   "page": "p. 3"
+  }
+ },
+ "events": {
+  "mue": {
+   "title_es": "Antonio Clarico mata a Ramón Sanguet en la casa de locos de Lérida",
+   "type": "VIOLENCE",
+   "date": "1863-08-19..1863-08-20",
+   "place": "Lérida",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Fue de noche, después de la visita de las nueve y media. Lo encontraron a las cinco de la mañana. Clarico contó que Sanguet le había dicho que en seis meses no quedaría ningún loco. También dijo que esa noche se había levantado dos veces para matarlo. Nadie declaró haber oído nada. La casa tenía cuatro salas, cinco cuartos para los «furiosos», un encargado y un mozo.",
+   "source": "lle64",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "HEA.MADNESS"
+   ],
+   "date_kind": "within"
+  },
+  "pro": {
+   "title_es": "El Gobierno impide juzgar al encargado de la casa de locos de Lérida por la muerte de Ramón Sanguet",
+   "type": "PROSECUTION",
+   "date": "1863-08-20..1864-01-19",
+   "place": "Lérida",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El juez declaró a Clarico sin culpa y mandó encerrarlo en la misma casa. La Audiencia de Barcelona lo anuló y mandó incluir en el proceso al encargado, Javier de Landa. Él alegó que no tenía ningún reglamento. El gobernador y el Gobierno dijeron que había vigilado bien. No sabemos qué pasó después con Clarico.",
+   "source": "lle64",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "HEA.MADNESS"
+   ],
+   "offences": [
+    "homicide"
+   ],
+   "places_affected": [
+    {
+     "place": "Lérida"
+    },
+    {
+     "place": "Madrid"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "com": {
+   "title_es": "El Gobierno encarga los planos de un hospital modelo para locos",
+   "type": "MEASURE",
+   "date": "1846-11-13",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "La orden reconoce el «estado poco satisfactorio» de los hospitales y la «triste situación» de los locos en hospicios. Nombra a un médico, un funcionario y un arquitecto para elegir el terreno y hacer los planos. En estos papeles no consta que se construyera.",
+   "source": "com46",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "HEA.MADNESS"
+   ],
+   "impacts": [
+    {
+     "group_code": "HEA.MADNESS",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "cen": {
+   "title_es": "Cuentan a 7.277 locos en España: la mayoría vive con su familia y algunos en cárceles",
+   "type": "MEASURE",
+   "date": "1846..1847",
+   "place": "España",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Había 5.651 en su casa o con parientes y 1.626 recogidos. De los 66 lugares donde los recogían, solo cuatro eran casas para locos. Otros 17 eran cárceles, galeras o un presidio. En los hospitales moría cada año una cuarta parte de los que entraban. Son cifras de los gobiernos de provincia, y las de algunas parecen muy bajas: Ávila y Canarias dieron una sola persona.",
+   "source": "est48",
+   "page": "pp. 1-2",
+   "speaker": "administration",
+   "groups": [
+    "HEA.MADNESS"
+   ],
+   "date_kind": "within"
+  },
+  "c59": {
+   "title_es": "Hay 2.217 personas en las casas de locos de España a fines de 1859",
+   "type": "MEASURE",
+   "date": "1859-12-31",
+   "place": "España",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Se reparten en 17 casas. La mayor es la de Valencia, con 490. A casi 500 las llama «furiosas». En las provincias sin casa las tenían en otro sitio hasta llevarlas a la más cercana. Durante el año entraron 979 y salieron 912. El estado no dice cuántas murieron.",
+   "source": "est60",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "HEA.MADNESS"
+   ]
+  },
+  "en6": {
+   "title_es": "Prohíben mandar a los locos a Leganés sin preguntar antes si hay sitio",
+   "type": "RULE",
+   "date": "1860-07-28",
+   "place": "La Granja de San Ildefonso",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Jueces, militares y gobernadores los enviaban desde las provincias y a veces no cabían. La orden no dice dónde debían quedarse mientras tanto.",
+   "source": "env60",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "HEA.MADNESS"
+   ],
+   "impacts": [
+    {
+     "group_code": "HEA.MADNESS",
+     "domain": "institutional_access",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    },
+    {
+     "place": "Leganés"
+    }
+   ]
+  },
+  "sa6": {
+   "title_es": "Un periódico pide sacar a los locos del hospital de Santa Cruz de Barcelona",
+   "type": "EVERYDAY",
+   "date": "1846-06-28",
+   "place": "Barcelona",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El hospital iba a hacer mejoras en su zona. El periódico las llama una necesidad «urgentísima». Pide una casa cómoda y con aire fuera de la ciudad.",
+   "source": "san46",
+   "page": "p. 3",
+   "speaker": "administration",
+   "groups": [
+    "HEA.MADNESS"
+   ]
+  },
+  "vi9": {
+   "title_es": "El alcalde de Barcelona pide una torre militar para alojar a los locos",
+   "type": "MEASURE",
+   "date": "1849-03-25",
+   "place": "Barcelona",
+   "place_role": "took_effect",
+   "reality": "attempted",
+   "level": "main",
+   "description_es": "Era la torre de la Virreina, ocupada por soldados. La noticia no dice si el capitán general aceptó.",
+   "source": "vir49",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "HEA.MADNESS"
+   ]
+  },
+  "le1": {
+   "title_es": "Abre la casa de locos de Leganés",
+   "type": "MEASURE",
+   "date": "1851-12-30..1852-01-25",
+   "place": "Leganés",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La pagó la Junta de Beneficencia de Madrid. Tenía una parte para hombres y otra para mujeres. Al verla, un periódico escribió que ya no habría «encierros donde se agraven».",
+   "source": "leg51",
+   "page": "p. 3",
+   "speaker": "administration",
+   "groups": [
+    "HEA.MADNESS"
+   ],
+   "date_kind": "within"
+  },
+  "va4": {
+   "title_es": "Llevan a 31 locos de Leganés a Valladolid y tres caen enfermos",
+   "type": "MEASURE",
+   "date": "1854-10",
+   "place": "Valladolid",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Una junta de sanidad los sacó esa noche al hospital general, porque su enfermedad parecía sospechosa. No dice por qué los trasladaron ni si curaron.",
+   "source": "val54",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "HEA.MADNESS"
+   ]
+  },
+  "sb5": {
+   "title_es": "La casa de locos de San Baudilio dice haber curado a 26 personas en seis meses",
+   "type": "EVERYDAY",
+   "date": "1855-01-01..1855-06-30",
+   "place": "San Baudilio de Llobregat",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "description_es": "Tuvo a 142 «pensionistas» y murieron cuatro. Su director, que da las cifras, se queja de que las familias acudían antes a curanderos por creer que la locura venía de brujerías. Pide obligar a los enfermos a todo lo que ayude a curarlos.",
+   "source": "sbo55",
+   "page": "p. 3",
+   "speaker": "administration",
+   "groups": [
+    "HEA.MADNESS"
+   ],
+   "date_kind": "within"
+  }
+ },
+ "claims": [
+  {
+   "subject": "sgu",
+   "predicate": "group",
+   "source": "lle64",
+   "page": "p. 2",
+   "quote": "el cadáver del enajenado Ramon Sanguet",
+   "date": "1863-08",
+   "speaker": "administration",
+   "value": "HEA.MADNESS",
+   "term": "enajenado",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cla",
+   "predicate": "group",
+   "source": "lle64",
+   "page": "p. 2",
+   "quote": "los Médicos del establecimiento que reconocieron al enajenado Clarico",
+   "date": "1863-08",
+   "speaker": "administration",
+   "value": "HEA.MADNESS",
+   "term": "enajenado",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sgu",
+   "predicate": "takes_part_in",
+   "source": "lle64",
+   "page": "p. 2",
+   "quote": "muerto en un arrebato de locura por Antonio Clarico",
+   "date": "1863-08-19..1863-08-20",
+   "speaker": "administration",
+   "object": "mue",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "killing"
+    }
+   ],
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sgu",
+   "predicate": "death",
+   "source": "lle64",
+   "page": "p. 2",
+   "quote": "la noche anterior, despues de haber pasado el Consejo la visita acostumbrada, Antonio Clarico se arrojó sobre el Sanguet y le causó la muerte por medio de la sofocacion y á golpes",
+   "date": "1863-08-19..1863-08-20",
+   "speaker": "administration",
+   "value": "Muerto a golpes y ahogado",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sgu",
+   "predicate": "was_in",
+   "source": "lle64",
+   "page": "p. 2",
+   "quote": "el cadáver del enajenado Ramon Sanguet",
+   "date": "1863-08-19..1863-08-20",
+   "speaker": "administration",
+   "value": "Lérida",
+   "presence": "present",
+   "note": "En la casa de dementes de Lérida.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cla",
+   "predicate": "was_in",
+   "source": "lle64",
+   "page": "p. 2",
+   "quote": "encerrarlo en el mismo establecimiento",
+   "date": "1863-08-19..1863-08-20",
+   "speaker": "administration",
+   "value": "Lérida",
+   "presence": "present",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cla",
+   "predicate": "takes_part_in",
+   "source": "lle64",
+   "page": "p. 2",
+   "quote": "Antonio Clarico se arrojó sobre el Sanguet y le causó la muerte por medio de la sofocacion y á golpes",
+   "date": "1863-08-19..1863-08-20",
+   "speaker": "administration",
+   "object": "mue",
+   "value": "accused",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cla",
+   "predicate": "takes_part_in",
+   "source": "lle64",
+   "page": "p. 2",
+   "quote": "le declaró irresponsable y mandó encerrarlo en el mismo establecimiento, segun auto definitivo",
+   "date": "1863-08-20..1864-01-19",
+   "speaker": "administration",
+   "object": "pro",
+   "value": "accused",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lan",
+   "predicate": "takes_part_in",
+   "source": "lle64",
+   "page": "p. 2",
+   "quote": "procesar á D. Javier de Landa, conserge",
+   "date": "1863-08-20..1864-01-19",
+   "speaker": "administration",
+   "object": "pro",
+   "value": "accused",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cla",
+   "predicate": "testimony",
+   "source": "lle64",
+   "page": "p. 2",
+   "quote": "Clarico en su declaracion expuso que el haber muerto á Sanguet fué porque á su entrada en el establecimiento le habia dicho que dentro de seis meses no quedaria ningun loco, y porque aquella noche se habia levantado dos veces para matarle",
+   "date": "1863-08",
+   "speaker": "self",
+   "value": "Dijo que Sanguet se había levantado dos veces para matarlo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cla",
+   "predicate": "health",
+   "source": "lle64",
+   "page": "p. 2",
+   "quote": "los Médicos del establecimiento que reconocieron al enajenado Clarico informaron que padecia una monomanía homicida",
+   "date": "1863-08",
+   "speaker": "administration",
+   "value": "Los médicos dijeron que tenía una «monomanía homicida»",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cla",
+   "predicate": "tied_to",
+   "source": "lle64",
+   "page": "p. 2",
+   "quote": "el haber muerto á Sanguet fué porque á su entrada en el establecimiento le habia dicho que dentro de seis meses no quedaria ningun loco",
+   "date": "1863-08-19..1863-08-20",
+   "speaker": "administration",
+   "object": "sgu",
+   "tie_kind": "confinement",
+   "value": "Estaban encerrados en la misma casa",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lan",
+   "predicate": "occupation",
+   "source": "lle64",
+   "page": "p. 2",
+   "quote": "D. Javier de Landa, conserge de la casa de dementes",
+   "date": "1863-08",
+   "speaker": "administration",
+   "value": "conserje",
+   "term_unconfirmed": "conserje",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lan",
+   "predicate": "was_in",
+   "source": "lle64",
+   "page": "p. 2",
+   "quote": "está él solo con un mozo; que todas las noches hacian una visita á las nueve y media y otra por la mañana temprano",
+   "date": "1863-08-19..1863-08-20",
+   "speaker": "administration",
+   "value": "Lérida",
+   "presence": "present",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lan",
+   "predicate": "other",
+   "source": "lle64",
+   "page": "p. 2",
+   "quote": "no tenia ningun reglamento porque regirse",
+   "date": "1863-08",
+   "speaker": "self",
+   "value": "Dijo que no tenía ningún reglamento",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lan",
+   "predicate": "guardian_of",
+   "source": "lle64",
+   "page": "p. 2",
+   "quote": "para cuidar y vigilar la casa de dementes, compuesta de cuatro salas y cinco cuartos para los furiosos, está él solo con un mozo",
+   "date": "1863-08",
+   "speaker": "administration",
+   "object": "cla",
+   "value": "Vigilaba la casa donde estaba encerrado",
+   "modality": "recorded"
+  },
+  {
+   "subject": "esp",
+   "predicate": "takes_part_in",
+   "source": "com46",
+   "page": "p. 1",
+   "quote": "el estado poco satisfactorio de los hospitales de dementes, y la triste situacion de estos en los Hospicios y casas de Misericordia",
+   "date": "1846-11-13",
+   "speaker": "administration",
+   "object": "com",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rub",
+   "predicate": "takes_part_in",
+   "source": "com46",
+   "page": "p. 1",
+   "quote": "médico de Cámara de SS. MM. D. Pedro María Rubio",
+   "date": "1846-11-13",
+   "speaker": "administration",
+   "object": "com",
+   "value": "petitioner",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rub",
+   "predicate": "occupation",
+   "source": "com46",
+   "page": "p. 1",
+   "quote": "médico de Cámara de SS. MM. D. Pedro María Rubio",
+   "date": "1846-11-13",
+   "speaker": "administration",
+   "value": "médico de Cámara",
+   "term_unconfirmed": "médico de Cámara",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rub",
+   "predicate": "other",
+   "source": "rub46",
+   "page": "pp. 2-3",
+   "quote": "nada revele ni excite la idea de reclusion, la mas perjudicial á los enagenados, contribuye poderosamente á su curacion",
+   "date": "1846-10-10",
+   "speaker": "administration",
+   "value": "Escribió que la idea de encierro era lo que más dañaba a los locos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rub",
+   "predicate": "was_in",
+   "source": "rub46",
+   "page": "pp. 2-3",
+   "quote": "Madrid 10 de Octubre de 1846.=Excmo. Sr.=Pedro María Rubio",
+   "date": "1846-10-10",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "esp",
+   "predicate": "group",
+   "source": "est48",
+   "page": "pp. 1-2",
+   "quote": "los dementes que existian en la Península é islas adyacentes desde 1846 á 1847",
+   "date": "1846..1847",
+   "speaker": "administration",
+   "value": "HEA.MADNESS",
+   "term": "dementes",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "esp",
+   "predicate": "takes_part_in",
+   "source": "est48",
+   "page": "pp. 1-2",
+   "quote": "los dementes que existian en la Península é islas adyacentes desde 1846 á 1847",
+   "date": "1846..1847",
+   "speaker": "administration",
+   "object": "cen",
+   "value": "affected",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "esp",
+   "predicate": "size",
+   "source": "est48",
+   "page": "pp. 1-2",
+   "quote": "Total en las 49 provincias 7277",
+   "date": "1846..1847",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "7277 person",
+     "origin": "stated"
+    }
+   ],
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "esp",
+   "predicate": "size",
+   "source": "est48",
+   "page": "pp. 1-2",
+   "quote": "Total de dementes acogidos en establecimientos públicos 1626",
+   "date": "1846..1847",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "other",
+     "amount": "1626 person",
+     "origin": "stated",
+     "our_words": "recogidos en hospitales, hospicios y cárceles"
+    }
+   ],
+   "note": "El papel dice «acogidos». Incluye hospitales, hospicios y cárceles.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "esp",
+   "predicate": "size",
+   "source": "est48",
+   "page": "pp. 1-2",
+   "quote": "Total de dementes que se hallan en sus propias casas ó las de sus parientes 5651",
+   "date": "1846..1847",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "other",
+     "amount": "5651 person",
+     "origin": "stated",
+     "our_words": "en su casa o con parientes"
+    }
+   ],
+   "note": "Vivían en su casa o con parientes.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "esp",
+   "predicate": "size",
+   "source": "est48",
+   "page": "pp. 1-2",
+   "quote": "Total: 740, 281, 160, 187",
+   "date": "1846..1847",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "died",
+     "amount": "187 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Muertos al año, por término medio, en once hospitales. Entraban 740, curaban 281 y salían sin curar 160.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "car",
+   "predicate": "group",
+   "source": "est48",
+   "page": "pp. 1-2",
+   "quote": "Dementes acogidos en establecimientos públicos, y designacion",
+   "date": "1846..1847",
+   "speaker": "administration",
+   "value": "HEA.MADNESS",
+   "term": "dementes",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "car",
+   "predicate": "group",
+   "source": "est48",
+   "page": "pp. 1-2",
+   "quote": "Establecimientos penales. Cárceles públicas 14",
+   "date": "1846..1847",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "cárceles",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "car",
+   "predicate": "takes_part_in",
+   "source": "est48",
+   "page": "pp. 1-2",
+   "quote": "Total de establecimientos penales 17",
+   "date": "1846..1847",
+   "speaker": "administration",
+   "object": "cen",
+   "value": "affected",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "car",
+   "predicate": "other",
+   "source": "est48",
+   "page": "pp. 1-2",
+   "quote": "Cárcel del Ferrol 6",
+   "date": "1846..1847",
+   "speaker": "administration",
+   "value": "Seis estaban en la cárcel de Ferrol",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "car",
+   "predicate": "other",
+   "source": "est48",
+   "page": "pp. 1-2",
+   "quote": "Presidio de idem 3",
+   "date": "1846..1847",
+   "speaker": "administration",
+   "value": "Tres estaban en el presidio de Burgos",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "esp",
+   "predicate": "other",
+   "source": "est48",
+   "page": "pp. 1-2",
+   "quote": "Dementes que pagan: 103, 48, 151. Pago de mayores estancias (Toledo) 7 rs. Idem de menores (Alicante-Ubeda) 2 rs",
+   "date": "1846..1847",
+   "speaker": "administration",
+   "value": "Pagaban su estancia 151, entre 2 y 7 reales al día",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rub",
+   "predicate": "takes_part_in",
+   "source": "est48",
+   "page": "pp. 1-2",
+   "quote": "Sartorius.=Sr. Don Pedro María Rubio",
+   "date": "1846..1847",
+   "speaker": "administration",
+   "object": "cen",
+   "value": "author",
+   "note": "La orden va dirigida a él, que reunió los datos.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "e59",
+   "predicate": "group",
+   "source": "est60",
+   "page": "p. 2",
+   "quote": "Estado de las casas de Dementes del reino en 31 de Diciembre de 1859",
+   "date": "1859-12-31",
+   "speaker": "administration",
+   "value": "HEA.MADNESS",
+   "term": "dementes",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "e59",
+   "predicate": "takes_part_in",
+   "source": "est60",
+   "page": "p. 2",
+   "quote": "Estado de las casas de Dementes del reino en 31 de Diciembre de 1859",
+   "date": "1859-12-31",
+   "speaker": "administration",
+   "object": "c59",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "e59",
+   "predicate": "size",
+   "source": "est60",
+   "page": "p. 2",
+   "quote": "Total: 299, 1.031, 194, 626, 2.150; 643, 336; 608, 304; 306, 1.051, 188, 672, 2.217",
+   "date": "1859-12-31",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "2217 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "1.357 hombres y 860 mujeres, según nuestra suma.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "e59",
+   "predicate": "takes_part_in",
+   "source": "env60",
+   "page": "p. 2",
+   "quote": "que en ningun caso remita dementes á los establecimientos de su clase sin ponerse préviamente de acuerdo con las Juntas de que estos dependan",
+   "date": "1860-07-28",
+   "speaker": "administration",
+   "object": "en6",
+   "value": "affected",
+   "note": "La norma vale para todos los que enviaran a esas casas.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sac",
+   "predicate": "group",
+   "source": "san46",
+   "page": "p. 3",
+   "quote": "mejoras en el departamento de locos",
+   "date": "1846-06-28",
+   "speaker": "administration",
+   "value": "HEA.MADNESS",
+   "term": "locos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sac",
+   "predicate": "takes_part_in",
+   "source": "san46",
+   "page": "p. 3",
+   "quote": "mejoras en el departamento de locos",
+   "date": "1846-06-28",
+   "speaker": "administration",
+   "object": "sa6",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sac",
+   "predicate": "group",
+   "source": "vir49",
+   "page": "p. 4",
+   "quote": "un verdadero asilo para los infelices dementes",
+   "date": "1849-03-25",
+   "speaker": "administration",
+   "value": "HEA.MADNESS",
+   "term": "dementes",
+   "stance": "affirms",
+   "note": "La noticia habla de los locos de Barcelona en general.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sac",
+   "predicate": "takes_part_in",
+   "source": "vir49",
+   "page": "p. 4",
+   "quote": "un verdadero asilo para los infelices dementes",
+   "date": "1849-03-25",
+   "speaker": "administration",
+   "object": "vi9",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "leg",
+   "predicate": "group",
+   "source": "leg52",
+   "page": "p. 3",
+   "quote": "España tendrá para los desgraciados acometidos de enagenacion mental, no encierros donde se agraven, sino una mansion agradable",
+   "date": "1852-01-25",
+   "speaker": "administration",
+   "value": "HEA.MADNESS",
+   "term": "desgraciados acometidos de enagenacion mental",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "leg",
+   "predicate": "takes_part_in",
+   "source": "leg51",
+   "page": "p. 3",
+   "quote": "La casa de dementes establecida en el pueblo de Leganés, y cuya construccion se debe á la Junta provincial de Beneficencia, está ya concluida en sus dos departamentos de hombres y mugeres",
+   "date": "1851-12-30",
+   "speaker": "administration",
+   "object": "le1",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "leg",
+   "predicate": "group",
+   "source": "leg56",
+   "page": "p. 4",
+   "quote": "Pasa ya de ciento el número de dementes",
+   "date": "1856-05-24",
+   "speaker": "administration",
+   "value": "HEA.MADNESS",
+   "term": "dementes",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "leg",
+   "predicate": "size",
+   "source": "leg56",
+   "page": "p. 4",
+   "quote": "Pasa ya de ciento el número de dementes",
+   "date": "1856-05-24",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "100~ person",
+     "origin": "stated"
+    }
+   ],
+   "note": "«Pasa ya de ciento».",
+   "modality": "recorded"
+  },
+  {
+   "subject": "leg",
+   "predicate": "was_in",
+   "source": "leg56",
+   "page": "p. 4",
+   "quote": "Pasa ya de ciento el número de dementes que hay en el hospital de Leganés",
+   "date": "1856-05-24",
+   "speaker": "administration",
+   "value": "Leganés",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "v31",
+   "predicate": "group",
+   "source": "val54",
+   "page": "p. 4",
+   "quote": "vinieron á esta casa de dementes 31 de los de Leganés",
+   "date": "1854-10",
+   "speaker": "administration",
+   "value": "HEA.MADNESS",
+   "term": "dementes",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "v31",
+   "predicate": "size",
+   "source": "val54",
+   "page": "p. 4",
+   "quote": "vinieron á esta casa de dementes 31 de los de Leganés",
+   "date": "1854-10",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "31 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "v31",
+   "predicate": "takes_part_in",
+   "source": "val54",
+   "page": "p. 4",
+   "quote": "vinieron á esta casa de dementes 31 de los de Leganés",
+   "date": "1854-10",
+   "speaker": "administration",
+   "object": "va4",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "v31",
+   "predicate": "was_in",
+   "source": "val54",
+   "page": "p. 4",
+   "quote": "vinieron á esta casa de dementes 31 de los de Leganés",
+   "date": "1854-10",
+   "speaker": "administration",
+   "value": "Valladolid",
+   "presence": "arrived",
+   "modality": "recorded"
+  },
+  {
+   "subject": "v31",
+   "predicate": "was_in",
+   "source": "val54",
+   "page": "p. 4",
+   "quote": "vinieron á esta casa de dementes 31 de los de Leganés",
+   "date": "1854-10",
+   "speaker": "administration",
+   "value": "Leganés",
+   "presence": "left",
+   "modality": "recorded"
+  },
+  {
+   "subject": "v31",
+   "predicate": "health",
+   "source": "val54",
+   "page": "p. 4",
+   "quote": "los tres enfermos fueron trasladados al hospital general",
+   "date": "1854-10",
+   "speaker": "administration",
+   "value": "Tres enfermaron y los llevaron al hospital",
+   "modality": "recorded"
+  },
+  {
+   "subject": "v31",
+   "predicate": "part_of",
+   "source": "val54",
+   "page": "p. 4",
+   "quote": "vinieron á esta casa de dementes 31 de los de Leganés",
+   "date": "1854-10",
+   "speaker": "administration",
+   "object": "leg",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sbo",
+   "predicate": "group",
+   "source": "sbo55",
+   "page": "p. 3",
+   "quote": "Estado demostrativo de los alienados que ha tenido el instituto",
+   "date": "1855-01-01..1855-06-30",
+   "speaker": "administration",
+   "value": "HEA.MADNESS",
+   "term": "alienados",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sbo",
+   "predicate": "size",
+   "source": "sbo55",
+   "page": "p. 3",
+   "quote": "Total de pensionistas que ha tenido el instituto durante el semestre, 142",
+   "date": "1855-01-01..1855-06-30",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "142 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "La suma de las entradas y los que había da 138, no 142.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sbo",
+   "predicate": "size",
+   "source": "sbo55",
+   "page": "p. 3",
+   "quote": "Fallecidos durante el semestre, 4 hombres",
+   "date": "1855-01-01..1855-06-30",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "died",
+     "amount": "4 person",
+     "origin": "stated"
+    }
+   ],
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sbo",
+   "predicate": "takes_part_in",
+   "source": "sbo55",
+   "page": "p. 3",
+   "quote": "Total de pensionistas que ha tenido el instituto durante el semestre, 142",
+   "date": "1855-01-01..1855-06-30",
+   "speaker": "administration",
+   "object": "sb5",
+   "value": "affected",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sbo",
+   "predicate": "other",
+   "source": "sbo55",
+   "page": "p. 3",
+   "quote": "entregados muchos de ellos á manos de curanderos, por creer que la enfermedad es debida á brujerías",
+   "date": "..1855-07-01",
+   "speaker": "administration",
+   "value": "Antes habían llevado a muchos a curanderos, por creer que era brujería",
+   "modality": "alleged",
+   "date_kind": "within"
+  },
+  {
+   "subject": "puj",
+   "predicate": "takes_part_in",
+   "source": "sbo55",
+   "page": "p. 3",
+   "quote": "El médico director, Antonio Pujadas",
+   "date": "1855-07-01",
+   "speaker": "administration",
+   "object": "sb5",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "puj",
+   "predicate": "occupation",
+   "source": "sbo55",
+   "page": "p. 3",
+   "quote": "El médico director, Antonio Pujadas",
+   "date": "1855-07-01",
+   "speaker": "administration",
+   "value": "médico",
+   "term_unconfirmed": "médico",
+   "modality": "recorded"
+  },
+  {
+   "subject": "puj",
+   "predicate": "was_in",
+   "source": "sbo55",
+   "page": "p. 3",
+   "quote": "San Boy de Llobregat 1.º de Julio de 1855.=El médico director, Antonio Pujadas",
+   "date": "1855-07-01",
+   "speaker": "administration",
+   "value": "San Baudilio de Llobregat",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "puj",
+   "predicate": "guardian_of",
+   "source": "sbo55",
+   "page": "p. 3",
+   "quote": "El médico director, Antonio Pujadas",
+   "date": "1855-07-01",
+   "speaker": "administration",
+   "object": "sbo",
+   "value": "Dirigía la casa",
+   "modality": "recorded"
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Causa por la muerte de Ramón Sanguet en la casa de dementes de Lérida, 1863-1864",
+   "groups": [
+    "HEA.MADNESS"
+   ],
+   "place": "Lérida",
+   "seen_in": "Gaceta de Madrid, 1864/035, p. 2"
+  },
+  {
+   "what": "Respuestas de los jefes políticos sobre los dementes de cada provincia, 1846-1847",
+   "groups": [
+    "HEA.MADNESS"
+   ],
+   "place": "Madrid",
+   "seen_in": "Gaceta de Madrid, 1848/5138, pp. 1-2"
+  },
+  {
+   "what": "Informe sobre beneficencia con más estados de las casas de dementes, Gaceta del 4 de junio de 1860 (sin leer)",
+   "groups": [
+    "HEA.MADNESS"
+   ],
+   "place": "Madrid",
+   "seen_in": "Gaceta de Madrid, 1860/167, p. 2"
+  },
+  {
+   "what": "Libros de entrada de la casa de Santa Isabel de Leganés, desde 1852",
+   "groups": [
+    "HEA.MADNESS"
+   ],
+   "place": "Leganés",
+   "seen_in": "Gaceta de Madrid, 1851/6389, p. 3"
+  }
+ ],
+ "readings": [
+  {
+   "source": "san46",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "com46",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "rub46",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "est48",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "vir49",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "leg51",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "leg52",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "val54",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "sbo55",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "leg56",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "est60",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "env60",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "lle64",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
