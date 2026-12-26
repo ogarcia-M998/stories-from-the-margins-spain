@@ -1,0 +1,3686 @@
+{
+ "schema": 3,
+ "batch": "moriscos-almeria-avis-venegas-belvis-1475-1858-01",
+ "study": "moriscos",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "moriscos-almeria-avis-venegas-belvis-1475-1858-01/report.md"
+ ],
+ "sources": {
+  "m18": {
+   "type": "case_file",
+   "shelfmark": "Archivo del Ministerio de Justicia, Marquesado de Torre Alta, leg. 140-3, exp. 1220, pieza 18",
+   "date": "1545..1789",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/6273762.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita A. Martín Quirantes, Hidalguía 376 (2017). Reúne copias de pruebas, partidas y testamentos de la familia."
+  },
+  "m12": {
+   "type": "case_file",
+   "shelfmark": "Archivo del Ministerio de Justicia, Marquesado de Torre Alta, leg. 140-3, exp. 1220, pieza 12, memorial de José de Avís Venegas",
+   "date": "1789",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/6273762.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita A. Martín Quirantes, Hidalguía 376 (2017). El memorial también se imprimió en Madrid en 1789."
+  },
+  "gr": {
+   "type": "case_file",
+   "shelfmark": "Archivo de la Real Chancillería de Granada, caja 2476, pieza 3",
+   "date": "1608",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/6273762.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita A. Martín Quirantes, Hidalguía 376 (2017)."
+  },
+  "car": {
+   "type": "case_file",
+   "shelfmark": "Archivo de la Real Chancillería de Granada, caja 2608, pieza 1",
+   "date": "1554",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/6273762.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita A. Martín Quirantes, Hidalguía 376 (2017)."
+  },
+  "maz": {
+   "type": "case_file",
+   "shelfmark": "Archivo Histórico Nacional, Órdenes Militares, Santiago, exp. 5034",
+   "date": "1560",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/6273762.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita A. Martín Quirantes, Hidalguía 376 (2017). Pruebas de Alonso Maza y Venegas."
+  },
+  "tes": {
+   "type": "other",
+   "shelfmark": "Testamento de Alonso Avís Venegas",
+   "date": "1603-07-08",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/6273762.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita A. Martín Quirantes, Hidalguía 376 (2017). Lo publicó A. Muñoz Buendía (1991)."
+  },
+  "mar": {
+   "type": "early_print",
+   "shelfmark": "L. del Mármol Carvajal, Historia del rebelión y castigo de los moriscos del reino de Granada",
+   "date": "1600",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/6273762.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo cita A. Martín Quirantes, Hidalguía 376 (2017)."
+  },
+  "ar": {
+   "type": "article",
+   "shelfmark": "A. Martín Quirantes, Hidalguía, núm. trescientos setenta y seis",
+   "date": "2017",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/6273762.pdf",
+   "method": "study",
+   "note": "Leído entero."
+  }
+ },
+ "persons": {
+  "alb": {
+   "name": "Albofat Avís",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Alguacil y alcaide de Almería en tiempo de los reyes moros. Es el primero que se conoce de los Avís.",
+   "spellings": [
+    "ALBOFAT AVÍS"
+   ]
+  },
+  "hax": {
+   "name": "Ceti Haxa",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Mujer de Albofat Avís, en la Almería musulmana.",
+   "spellings": [
+    "CETI HAXA"
+   ]
+  },
+  "lui": {
+   "name": "Luis Avís, antes Mahamet",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Alguacil de Almería. Se bautizó, y él y su mujer se casaron otra vez por la Iglesia.",
+   "spellings": [
+    "Mahamet Avís",
+    "DON LUIS AVÍS"
+   ]
+  },
+  "isa": {
+   "name": "Isabel, mujer de Luis Avís",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería. Se bautizó con su marido, y se casaron otra vez por la Iglesia."
+  },
+  "die": {
+   "name": "Diego Avís Venegas de Córdoba",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Morisco noble de Mondújar, en Almería. En 1553 una sentencia lo libró de la farda, el impuesto de los moriscos. En 1558 todavía firmaba en árabe. Murió en 1566 o antes.",
+   "spellings": [
+    "el alguacil Abez",
+    "DON DIEGO AVÍS VENEGAS DE CÓRDOBA"
+   ]
+  },
+  "ibv": {
+   "name": "Isabel Belvís de Granada Venegas",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Morisca noble de Almería. Por su padre venía de los Belvís, y por su madre de los Granada Venegas. Murió en 1566 o antes."
+  },
+  "alo": {
+   "name": "Alonso Belvís, el Baho",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Segundo alguacil mayor y regidor de Almería. Antes se llamó Mahomed el Baho. Nació hacia 1474 e hizo testamento en 1548. Repartía la farda entre los moriscos.",
+   "spellings": [
+    "Mahomed El Baho",
+    "don Alonso Belvís, el Baho"
+   ]
+  },
+  "bri": {
+   "name": "Brianda de Granada Venegas",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Hija de Pedro de Granada, antes Cidi Yahya. Hizo testamento en Almería el 31 de julio de 1545 con un intérprete."
+  },
+  "fbv": {
+   "name": "Francisco de Belvís el Baho, antes Abdalá Solimán",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Alfaquí de Almería y secretario de el Zagal. Negoció la entrega de la ciudad en 1489. Se bautizó, y los Reyes Católicos lo nombraron primer alguacil mayor en 1500.",
+   "spellings": [
+    "Abdalá Solimán",
+    "Çulema el Baho",
+    "Francisco de Belvís el Baho"
+   ]
+  },
+  "vbv": {
+   "name": "Vicente Belvís, intérprete",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Intérprete de Brianda de Granada Venegas en su testamento de 1545, en Almería."
+  },
+  "ped": {
+   "name": "Pedro de Granada, antes Cidi Yahya Alnayar",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Príncipe de la familia real de Granada y alcaide de Almería. Se bautizó en la tienda de los Reyes Católicos, y ellos fueron sus padrinos. Murió en Laujar, en Andarax, el 6 de febrero de 1506.",
+   "spellings": [
+    "Cidi Yahya Alnayar",
+    "Abu Zakariyya Yahya al-Nayyar",
+    "Pedro Vanegas"
+   ]
+  },
+  "mer": {
+   "name": "María Venegas, antes Ceti Meriem",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Princesa de Granada, de los Bannigas. Mujer de Cidi Yahya, con el que se bautizó.",
+   "spellings": [
+    "Ceti Meriem",
+    "Cetti Merien"
+   ]
+  },
+  "rid": {
+   "name": "Ridwan Bannigas",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Magnate de Granada en el siglo XV. Muchos cuentan que era un hijo del señor de Luque, cautivo de niño y convertido al islam. El autor lo pone en duda.",
+   "spellings": [
+    "Ridwan Bannigaš"
+   ]
+  },
+  "me0": {
+   "name": "Cetti Merien, mujer de Ridwan Bannigas",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Señora de Granada en el siglo XV, madre de la mujer de Cidi Yahya."
+  },
+  "aln": {
+   "name": "Alonso de Granada Venegas",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Hijo de Pedro de Granada. Llevó el cuerpo de su padre a la capilla de San Pedro, en Granada.",
+   "spellings": [
+    "don Alonso Venegas"
+   ]
+  },
+  "leo": {
+   "name": "Leonor Venegas, nieta de Cidi Yahya",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Nieta de Pedro de Granada, según las pruebas que hizo Alonso Maza y Venegas para la orden de Santiago en 1560.",
+   "spellings": [
+    "doña Leonor Venegas"
+   ],
+   "not_to_confuse_with": "Leonor Avís Venegas, mujer de Gabriel de Gibaje."
+  },
+  "mzv": {
+   "name": "Alonso Maza y Venegas",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Granada. En 1560 probó su linaje para entrar en la orden de Santiago."
+  },
+  "avv": {
+   "name": "Alonso Avís Venegas de Granada",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Regidor de Almería. En la guerra de 1568 los moriscos le ofrecieron por carta hacerlo rey. Él llevó la carta al ayuntamiento y siguió leal, aunque enfermo desde entonces. Hizo testamento en 1603.",
+   "spellings": [
+    "don Alonso Habiz Venegas",
+    "don Alonso de Venegas"
+   ]
+  },
+  "lav": {
+   "name": "Leonor Avís Venegas",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, hija de Diego Avís. Mujer del alcaide Gabriel de Gibaje. Dos hijas suyas murieron en la torre de Huécija cuando se alzaron los moriscos."
+  },
+  "ram": {
+   "name": "Mateo el Rami",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Morisco de Almería. En la guerra de 1568 escribió a Alonso Avís Venegas para que aceptara ser rey."
+  },
+  "gab": {
+   "name": "Gabriel Venegas",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Hijo de Alonso Avís Venegas y de una mujer que su padre no nombra. En 1571 su padre le puso maestro. Heredó tierras y un par de bueyes. En 1608 tenía más de cuarenta años."
+  },
+  "alf": {
+   "name": "Alfonsa Fajardo",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Mujer de Gabriel Venegas, en Almería."
+  },
+  "mmi": {
+   "name": "María Miño",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Mujer de Alonso Avís Venegas. Hija de un regidor cristiano de Almería.",
+   "spellings": [
+    "María Muñoz",
+    "Luisa de Aponte"
+   ]
+  },
+  "jag": {
+   "name": "Juan Agustín Aponte",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Clérigo de San Juan, en Almería, hermano de María Miño."
+  },
+  "gom": {
+   "name": "Gómez de Aponte",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Regidor de Almería entre 1594 y 1603, hermano de María Miño."
+  },
+  "jap": {
+   "name": "Juan de Aponte",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Regidor de Almería, padre de María Miño."
+  },
+  "fov": {
+   "name": "Francisca Ortega de Valdivieso",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, madre de María Miño."
+  },
+  "iav": {
+   "name": "Isabel Avís Venegas de Granada",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Heredera del mayorazgo de la Torre. El 30 de abril de 1604 se casó en Almería con Juan de Careaga."
+  },
+  "fav": {
+   "name": "Francisca Avís Venegas",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Hija de Alonso Avís Venegas. Heredó el oficio de regidor de Almería, para dote de su marido."
+  },
+  "ggi": {
+   "name": "Gabriel de Gibaje",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Alcaide de la taha de Marchena por el duque de Maqueda. Marido de Leonor Avís Venegas."
+  },
+  "jgi": {
+   "name": "Juan de Gibaje, licenciado",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Regidor de Almería. Murió en la torre de Huécija cuando se alzaron los moriscos."
+  },
+  "fco": {
+   "name": "Francisca Ortiz de Careaga",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Mujer del licenciado Juan de Gibaje."
+  },
+  "dgi": {
+   "name": "Diego de Gibaje",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Capitán en la guerra de los moriscos, hermano de Gabriel."
+  },
+  "ag1": {
+   "name": "Alonso de Gibaje y Venegas",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Regidor de Almería y alcaide de su alcazaba. En 1608 tenía unos cuarenta años."
+  },
+  "igv": {
+   "name": "Isabel Gibaja Venegas",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, mujer del regidor Luis de la Trinidad."
+  },
+  "dgv": {
+   "name": "Diego de Gibaja Venegas",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería. Murió soltero."
+  },
+  "fgv": {
+   "name": "Francisca Gibaja",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Murió en la fortaleza de Huécija, con su hermana Leonor, cuando se alzaron los moriscos."
+  },
+  "lgv": {
+   "name": "Leonor Vanegas, hija de Gabriel de Gibaje",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Murió en la fortaleza de Huécija, con su hermana Francisca, cuando se alzaron los moriscos."
+  },
+  "ltr": {
+   "name": "Luis de la Trinidad",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Regidor de Almería, marido de Isabel Gibaja Venegas."
+  },
+  "ljt": {
+   "name": "Luis Jacinto de la Trinidad Benegas",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería. En 1618 recordó a sus antepasados moros para no pagar alcabalas."
+  },
+  "mpu": {
+   "name": "Mariana de la Puerta y Cervantes",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Mujer de Luis Jacinto de la Trinidad."
+  },
+  "lt2": {
+   "name": "Leonor de la Trinidad",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, hermana de Luis Jacinto."
+  },
+  "ft2": {
+   "name": "Francisca de la Trinidad",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, hermana de Luis Jacinto."
+  },
+  "cve": {
+   "name": "Constanza de la Vega",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, mujer de Alonso de Gibaje y Venegas.",
+   "spellings": [
+    "Constanza Rodríguez de Mira"
+   ]
+  },
+  "grm": {
+   "name": "Gabriel Rodríguez de Mira",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Regidor de Almería, padre de Constanza de la Vega."
+  },
+  "cvo": {
+   "name": "Constanza de la Vega Ortega",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, sobrina del deán Ortega."
+  },
+  "ag2": {
+   "name": "Alonso de Gibaje, el mozo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Regidor de Almería. Lo bautizaron el 6 de julio de 1591, y murió en 1639."
+  },
+  "jug": {
+   "name": "Juana de Gibaje",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, hija de Alonso de Gibaje y Venegas."
+  },
+  "svi": {
+   "name": "Sebastiana de Villarroel",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería. En 1608 se casó con Alonso de Gibaje.",
+   "spellings": [
+    "Sebastiana de Villaroel",
+    "Sebastiana de Villareal y Doro"
+   ]
+  },
+  "and": {
+   "name": "Andrés Alonso de Gibaje",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Regidor de Almería, nacido en 1609. En 1630 se casó con su parienta Feliciana de Careaga.",
+   "spellings": [
+    "ANDRÉS GIBAJE Y VILLAROEL"
+   ]
+  },
+  "jca": {
+   "name": "Juan Ortiz de Careaga y Valencia",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Alférez mayor de Almería. Lo bautizaron el 21 de noviembre de 1579. En 1604 se casó con Isabel Avís Venegas."
+  },
+  "pca": {
+   "name": "Pedro Ortiz de Careaga",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, padre de Juan de Careaga."
+  },
+  "jva": {
+   "name": "Juana de Valencia",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería. Heredó de su hermano el oficio de alférez mayor, y en 1577 lo unió a su mayorazgo."
+  },
+  "dba": {
+   "name": "Diego Sánchez de Badajoz",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Alférez mayor de Almería, hermano de Juana de Valencia."
+  },
+  "gba": {
+   "name": "Garci Sánchez de Badajoz, alférez mayor",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Primer alférez mayor de Almería, padre de Diego y de Juana."
+  },
+  "fca": {
+   "name": "Feliciana de Careaga Avís Venegas",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, heredera de los Avís y los Careaga. En 1630 se casó con su pariente Andrés de Gibaje."
+  },
+  "dca": {
+   "name": "Diego de Careaga",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Regidor de Almería, abuelo de Juan de Careaga."
+  },
+  "mmo": {
+   "name": "María de Morales",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, mujer de Diego de Careaga."
+  },
+  "pc0": {
+   "name": "Pedro de Careaga, licenciado",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Regidor de Almería. Murió en 1522, el día del terremoto que hundió la ciudad."
+  },
+  "lru": {
+   "name": "Leonor de Rueda",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Mujer del licenciado Pedro de Careaga. Murió hacia 1554."
+  },
+  "joc": {
+   "name": "Juan Ochoa Ortiz de Careaga",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Bilbao. Vino con cuatro naves a la guerra de Granada, y le dieron casas y tierras en Almería."
+  },
+  "ju7": {
+   "name": "Juan Avís Venegas de Careaga y Gibaje",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Señor de la Torre, en Almería. Lo bautizaron el 13 de junio de 1631. En 1662 pidió con su hermana no pagar alcabalas, como descendientes de Cidi Yahya.",
+   "spellings": [
+    "JUAN DE GIBAJE CAREGA AVÍS VENEGAS",
+    "don Juan de Xibaje Careaga Avís Venegas"
+   ]
+  },
+  "se7": {
+   "name": "Sebastiana Careaga Avís Venegas",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería. En 1662 pidió con su hermano no pagar alcabalas, como descendientes de Cidi Yahya."
+  },
+  "fbe": {
+   "name": "Francisco de Belvís, padrino en 1631",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería. En 1631 fue padrino de Juan Avís Venegas de Careaga."
+  },
+  "mig": {
+   "name": "María de Iguña y Fernández",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería. En 1668 se casó con Juan Avís Venegas de Careaga."
+  },
+  "mi1": {
+   "name": "Martín de Iguña, capitán",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Capitán y regidor de Almería, nacido en 1616, padre de María."
+  },
+  "lfc": {
+   "name": "Leonor Fernández Carrasco",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, madre de María de Iguña."
+  },
+  "jo8": {
+   "name": "José Avís Venegas de Careaga y Gibaje",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería. Lo bautizaron el 10 de junio de 1676. En 1699 se casó con una parienta en cuarto grado."
+  },
+  "mba": {
+   "name": "María Serafina de Ballesteros",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, nacida el 18 de septiembre de 1681. Mujer de José Avís Venegas, su pariente en cuarto grado."
+  },
+  "mtb": {
+   "name": "Mateo de Ballesteros",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, 1640-1688. Padre de María Serafina."
+  },
+  "fme": {
+   "name": "Francisca de Medrano",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, 1648-1717. Madre de María Serafina."
+  },
+  "rme": {
+   "name": "Rodrigo de Medrano",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, padre de Francisca."
+  },
+  "mgi": {
+   "name": "María Gibaje",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, mujer de Rodrigo de Medrano."
+  },
+  "an9": {
+   "name": "Andrés Avís Venegas de Careaga y Gibaje",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Alférez mayor de Almería, nacido el 9 de noviembre de 1700. En 1759 proclamó allí a Carlos III. Se casó con su prima hermana."
+  },
+  "fc9": {
+   "name": "Francisco de Careaga",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería. Murió soltero el 14 de septiembre de 1788."
+  },
+  "fr9": {
+   "name": "Francisca de Careaga",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, mujer de Francisco Antonio de Ballesteros."
+  },
+  "mc9": {
+   "name": "María Careaga Venegas y Granada",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, mujer de Rafael de Almansa."
+  },
+  "fab": {
+   "name": "Francisco Antonio de Ballesteros",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, marido de Francisca de Careaga."
+  },
+  "raf": {
+   "name": "Rafael de Almansa, vizconde",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "Regidor de Almería y vizconde del Castillo de Almansa en 1796."
+  },
+  "lba": {
+   "name": "Luisa Antonia de Ballesteros y Bocanegra",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, nacida el 30 de enero de 1719. En 1739 se casó con su primo hermano Andrés."
+  },
+  "flb": {
+   "name": "Francisco Luis de Ballesteros y Medrano",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, nacido en 1684. Padre de Luisa Antonia."
+  },
+  "imb": {
+   "name": "Ignacia María de Bocanegra",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Tíjola, en Almería, nacida en 1686. Madre de Luisa Antonia."
+  },
+  "jo1": {
+   "name": "José Avís Venegas de Careaga, marqués de Torre Alta",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, 1742-1818. En 1789 contó al rey su origen, desde los reyes moros de Granada, para pedir un título. En 1806 lo hicieron marqués."
+  },
+  "ac0": {
+   "name": "Andrés de Careaga",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería. Heredó a su tío Francisco y se casó con su sobrina Luisa."
+  },
+  "mtm": {
+   "name": "María Teresa Marín y Benavides",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, nacida en 1746. En 1765 se casó con José Avís Venegas."
+  },
+  "mi11": {
+   "name": "Miguel José Avís Venegas de Careaga",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería, 1781-1858. Segundo marqués de Torre Alta, alcalde de la ciudad y senador."
+  },
+  "ami": {
+   "name": "Antonia María de Careaga",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería. Murió soltera."
+  },
+  "can": {
+   "name": "Candelaria de Careaga",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería. Murió soltera."
+  },
+  "dol": {
+   "name": "Dolores de Careaga",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería. Murió soltera."
+  },
+  "luc": {
+   "name": "Luisa de Careaga",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "moriscos"
+   ],
+   "summary_es": "De Almería. Se casó con su tío Andrés de Careaga."
+  }
+ },
+ "claims": [
+  {
+   "subject": "alb",
+   "predicate": "spouse_of",
+   "object": "hax",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Casó con CETI HAXA",
+   "date": "1450..1490",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "alb",
+   "predicate": "father_of",
+   "object": "lui",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Casó con CETI HAXA, y fueron padres de: II. DON LUIS AVÍS",
+   "tie_kind": "birth",
+   "date": "1450..1500",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "hax",
+   "predicate": "mother_of",
+   "object": "lui",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Casó con CETI HAXA, y fueron padres de: II. DON LUIS AVÍS",
+   "tie_kind": "birth",
+   "date": "1450..1500",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "alb",
+   "predicate": "occupation",
+   "value": "Alguacil y alcaide de Almería",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "modality": "recorded",
+   "quote": "alguacil y alcayde de Almería muchos años y mandaba toda la tierra",
+   "date": "1450..1489",
+   "term": "alguacil y alcayde de Almería",
+   "speaker": "witness",
+   "speaker_id": "Testigo del siglo XVI, sin nombre en el estudio",
+   "date_kind": "within"
+  },
+  {
+   "subject": "lui",
+   "predicate": "spouse_of",
+   "object": "isa",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "que después de tornados cristianos los dichos alguacil y su muger se tornaron a casar según orden de la Santa Madre Yglesia",
+   "date": "1488..1501",
+   "speaker": "witness",
+   "speaker_id": "Testigo del siglo XVI, sin nombre en el estudio",
+   "date_kind": "within"
+  },
+  {
+   "subject": "lui",
+   "predicate": "called",
+   "value": "Mahamet Avís",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "modality": "recorded",
+   "quote": "Que antes de convertirse se llamó Mahamet Avís",
+   "date": "..1501",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "term": "Mahamet Avís",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "lui",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "modality": "recorded",
+   "quote": "que después de tornados cristianos los dichos alguacil y su muger se tornaron a casar según orden de la Santa Madre Yglesia",
+   "term": "tornados cristianos",
+   "stance": "affirms",
+   "date": "1488..1501",
+   "speaker": "witness",
+   "speaker_id": "Testigo del siglo XVI, sin nombre en el estudio",
+   "date_kind": "within"
+  },
+  {
+   "subject": "isa",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "modality": "recorded",
+   "quote": "que después de tornados cristianos los dichos alguacil y su muger se tornaron a casar según orden de la Santa Madre Yglesia",
+   "term": "tornados cristianos",
+   "stance": "affirms",
+   "date": "1488..1501",
+   "speaker": "witness",
+   "speaker_id": "Testigo del siglo XVI, sin nombre en el estudio",
+   "date_kind": "within"
+  },
+  {
+   "subject": "lui",
+   "predicate": "father_of",
+   "object": "die",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "se tornaron a casar según orden de la Santa Madre Yglesia”. Fueron padres de: III. DON DIEGO AVÍS VENEGAS DE CÓRDOBA",
+   "tie_kind": "birth",
+   "date": "..1545",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "isa",
+   "predicate": "mother_of",
+   "object": "die",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "se tornaron a casar según orden de la Santa Madre Yglesia”. Fueron padres de: III. DON DIEGO AVÍS VENEGAS DE CÓRDOBA",
+   "tie_kind": "birth",
+   "date": "..1545",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "die",
+   "predicate": "other",
+   "value": "Una sentencia del 21 de julio de 1553 lo libró de la farda, el impuesto de los moriscos",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "modality": "recorded",
+   "quote": "consiguió ser exento del impuesto de la farda, que pagaban los moriscos, por el hecho de ser “caballero hijodalgo notorio”",
+   "date": "1553-07-21",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "die",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "modality": "recorded",
+   "quote": "consiguió ser exento del impuesto de la farda, que pagaban los moriscos",
+   "stance": "affirms",
+   "date": "1553-07-21",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "term_unconfirmed": "moriscos"
+  },
+  {
+   "subject": "die",
+   "predicate": "resides_in",
+   "value": "Mondújar (Almería)",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "modality": "recorded",
+   "quote": "aparece avecindado en el lugar de Mondújar (Almería) administrando sus propiedades, pero firmando todavía en árabe",
+   "date": "1558",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "die",
+   "predicate": "language",
+   "value": "Firmaba en árabe",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "modality": "recorded",
+   "quote": "administrando sus propiedades, pero firmando todavía en árabe",
+   "date": "1558",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "term": "árabe"
+  },
+  {
+   "subject": "die",
+   "predicate": "property",
+   "value": "El mayorazgo de la Torre, en Mondújar",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "modality": "recorded",
+   "quote": "hacienda con su palacio, torre, ermita, jardín, tierra de riego y olivar con otros árboles situados en el lugar de Mondújar",
+   "date": "1545",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "die",
+   "predicate": "spouse_of",
+   "object": "ibv",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Casó con doña ISABEL BELVÍS DE GRANADA VENEGAS, que unía las sangres de dos familias moriscas al servicio de los Reyes Católicos",
+   "date": "..1545",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ibv",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "modality": "recorded",
+   "quote": "Casó con doña ISABEL BELVÍS DE GRANADA VENEGAS, que unía las sangres de dos familias moriscas al servicio de los Reyes Católicos",
+   "term": "moriscas",
+   "stance": "affirms",
+   "date": "1545",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "alo",
+   "predicate": "father_of",
+   "object": "ibv",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Doña Isabel era hija de don Alonso Belvís, el Baho y de su esposa doña Brianda de Granada Venegas",
+   "tie_kind": "birth",
+   "date": "..1545",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "bri",
+   "predicate": "mother_of",
+   "object": "ibv",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Doña Isabel era hija de don Alonso Belvís, el Baho y de su esposa doña Brianda de Granada Venegas",
+   "tie_kind": "birth",
+   "date": "..1545",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "alo",
+   "predicate": "spouse_of",
+   "object": "bri",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Doña Isabel era hija de don Alonso Belvís, el Baho y de su esposa doña Brianda de Granada Venegas",
+   "date": "..1545",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "alo",
+   "predicate": "called",
+   "value": "Mahomed el Baho",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "modality": "recorded",
+   "quote": "El que anteriormente fuera conocido como Mahomed El Baho (Muhammad el Baho), llegó a ser el segundo alguacil mayor de Almería",
+   "date": "..1500",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "term": "Mahomed El Baho",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "alo",
+   "predicate": "occupation",
+   "value": "Alguacil mayor y regidor de Almería",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "modality": "recorded",
+   "quote": "llegó a ser el segundo alguacil mayor de Almería, y regidor perpetuo de su ayuntamiento",
+   "date": "1526",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "term": "alguacil mayor"
+  },
+  {
+   "subject": "alo",
+   "predicate": "age",
+   "value": "63 años en 1537",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "modality": "recorded",
+   "quote": "En 1537 declara tener 63 años de edad",
+   "date": "1537",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "fbv",
+   "predicate": "father_of",
+   "object": "alo",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Era hijo de Abdalá Solimán, (`Abd Allah Sulayman) alfaquí de Almería, y secretario del príncipe el Zagal",
+   "tie_kind": "birth",
+   "date": "1474..1500",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fbv",
+   "predicate": "occupation",
+   "value": "Alfaquí de Almería y secretario de el Zagal",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "modality": "recorded",
+   "quote": "Era hijo de Abdalá Solimán, (`Abd Allah Sulayman) alfaquí de Almería, y secretario del príncipe el Zagal",
+   "date": "1489",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "term": "alfaquí"
+  },
+  {
+   "subject": "fbv",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "modality": "recorded",
+   "quote": "también conocido como Çulema el Baho, se convirtió adoptando el nombre de Francisco de Belvís el Baho",
+   "term": "se convirtió",
+   "stance": "affirms",
+   "date": "..1500",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "fbv",
+   "predicate": "called",
+   "value": "Çulema el Baho",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "modality": "recorded",
+   "quote": "también conocido como Çulema el Baho, se convirtió adoptando el nombre de Francisco de Belvís el Baho",
+   "date": "..1500",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "term": "Çulema el Baho",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "vbv",
+   "predicate": "tied_to",
+   "object": "bri",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "por lengua de el dicho Vicente Belvís que fue intérprete",
+   "date": "1545-07-31",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "value": "Intérprete de su testamento"
+  },
+  {
+   "subject": "bri",
+   "predicate": "language",
+   "value": "Hizo testamento con un intérprete",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "modality": "recorded",
+   "quote": "por lengua de el dicho Vicente Belvís que fue intérprete",
+   "date": "1545-07-31",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "term": "por lengua"
+  },
+  {
+   "subject": "vbv",
+   "predicate": "relative_of",
+   "object": "alo",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 72,
+   "arguments": [
+    "+ Tienen el mismo apellido, que tomó la familia al bautizarse.",
+    "+ Vicente sirve de intérprete a la mujer de Alonso.",
+    "- El testamento, tal como se cita, no dice el parentesco."
+   ],
+   "quote": "por lengua de el dicho Vicente Belvís que fue intérprete",
+   "value": "pariente"
+  },
+  {
+   "subject": "ped",
+   "predicate": "father_of",
+   "object": "bri",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "doña Brianda de Granada Venegas era hija de don Pedro de Granada y de doña María Venegas, o mejor Ceti Meriem, un matrimonio de importantes personajes que pronto vieron la necesidad de bautizarse",
+   "tie_kind": "birth",
+   "date": "..1506",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "mer",
+   "predicate": "mother_of",
+   "object": "bri",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "doña Brianda de Granada Venegas era hija de don Pedro de Granada y de doña María Venegas, o mejor Ceti Meriem, un matrimonio de importantes personajes que pronto vieron la necesidad de bautizarse",
+   "tie_kind": "birth",
+   "date": "..1506",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ped",
+   "predicate": "spouse_of",
+   "object": "mer",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "doña Brianda de Granada Venegas era hija de don Pedro de Granada y de doña María Venegas, o mejor Ceti Meriem, un matrimonio de importantes personajes que pronto vieron la necesidad de bautizarse",
+   "date": "1460..1506",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ped",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "modality": "recorded",
+   "quote": "doña Brianda de Granada Venegas era hija de don Pedro de Granada y de doña María Venegas, o mejor Ceti Meriem, un matrimonio de importantes personajes que pronto vieron la necesidad de bautizarse",
+   "term": "bautizarse",
+   "stance": "affirms",
+   "date": "1488..1506",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mer",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "modality": "recorded",
+   "quote": "doña Brianda de Granada Venegas era hija de don Pedro de Granada y de doña María Venegas, o mejor Ceti Meriem, un matrimonio de importantes personajes que pronto vieron la necesidad de bautizarse",
+   "term": "bautizarse",
+   "stance": "affirms",
+   "date": "1488..1506",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "rid",
+   "predicate": "father_of",
+   "object": "mer",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Había casado don Pedro con la “señora ynfanta” Cetti Merien (o Maryam) Bannigaš, hija de otra Cetti Merien y de Ridwan Bannigaš",
+   "tie_kind": "birth",
+   "date": "..1461",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "me0",
+   "predicate": "mother_of",
+   "object": "mer",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Había casado don Pedro con la “señora ynfanta” Cetti Merien (o Maryam) Bannigaš, hija de otra Cetti Merien y de Ridwan Bannigaš",
+   "tie_kind": "birth",
+   "date": "..1461",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "rid",
+   "predicate": "spouse_of",
+   "object": "me0",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Había casado don Pedro con la “señora ynfanta” Cetti Merien (o Maryam) Bannigaš, hija de otra Cetti Merien y de Ridwan Bannigaš",
+   "date": "..1461",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ped",
+   "predicate": "relative_of",
+   "object": "mer",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "en realidad Ceti Meriem era prima del padre de Cidi Yahya",
+   "date": "..1506",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "value": "hijo de un primo suyo",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ped",
+   "predicate": "baptism",
+   "value": "Bautizado en la tienda de los Reyes Católicos, que fueron sus padrinos",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "modality": "recorded",
+   "quote": "El hecho tuvo lugar el 25 de diciembre de 1488 en la tienda de los Reyes Católicos, actuando como padrinos los propios monarcas",
+   "date": "1488-12-25",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "note": "Otros autores lo ponen el 7 de diciembre de 1489."
+  },
+  {
+   "subject": "ped",
+   "predicate": "called",
+   "value": "Yahya Abuzacaría",
+   "source": "maz",
+   "page": "journal p. 595, note 19",
+   "modality": "recorded",
+   "quote": "Yahya Abuzacaría se conbirtió a nuestra santa fe católica y se llamó don Pedro Vanegas",
+   "date": "..1489",
+   "term": "Yahya Abuzacaría",
+   "speaker": "clerk",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ped",
+   "predicate": "death",
+   "value": "Murió en Laujar, en Andarax",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "modality": "recorded",
+   "quote": "Murió don Pedro en su retiro el 6 de febrero de 1506",
+   "date": "1506-02-06",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "ped",
+   "predicate": "property",
+   "value": "Los reyes le quitaron la fortaleza de Marchena después de la rebelión",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "modality": "recorded",
+   "quote": "durante la rebelión de los mudéjares de 1499-1500 los reyes le incautaron",
+   "date": "1499..1500",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ped",
+   "predicate": "father_of",
+   "object": "aln",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su hijo don Alonso mandó trasladar su cadáver a Granada para enterrarlo en la capilla de San Pedro",
+   "tie_kind": "birth",
+   "date": "1506",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "aln",
+   "predicate": "sibling_of",
+   "object": "bri",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 88,
+   "arguments": [
+    "+ Los dos son hijos de Pedro de Granada, según el mismo estudio.",
+    "+ En el archivo de la casa hay una donación de Brianda Venegas a Alonso Venegas.",
+    "- El estudio no los llama hermanos, y pudieron tener madres distintas."
+   ],
+   "quote": "una donación que yzo doña Brianda Venegas a don Alonso Venegas"
+  },
+  {
+   "subject": "ped",
+   "predicate": "relative_of",
+   "object": "leo",
+   "source": "maz",
+   "page": "journal p. 595, note 19",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "azia merzed al aguelo de doña Leonor Venegas que se llamaba Yahia Abu Zacaria de virey y alcayde de la ciudad de Almería",
+   "date": "1560",
+   "value": "abuelo",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "leo",
+   "predicate": "relative_of",
+   "object": "mzv",
+   "source": "maz",
+   "page": "journal p. 595, note 19",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ Su apellido es Venegas, y las pruebas de él hablan del abuelo de ella.",
+    "- El pasaje citado no dice qué parentesco tenían."
+   ],
+   "quote": "doña Leonor Venegas que se llamaba Yahia Abu Zacaria",
+   "value": "pariente, quizá madre"
+  },
+  {
+   "subject": "die",
+   "predicate": "father_of",
+   "object": "avv",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del matrimonio entre don Diego Avís Venegas de Córdoba y doña Isabel Belvís de Granada Venegas sobrevivieron sólo dos hijos",
+   "tie_kind": "birth",
+   "date": "1567-04-03",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "ibv",
+   "predicate": "mother_of",
+   "object": "avv",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del matrimonio entre don Diego Avís Venegas de Córdoba y doña Isabel Belvís de Granada Venegas sobrevivieron sólo dos hijos",
+   "tie_kind": "birth",
+   "date": "1567-04-03",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "die",
+   "predicate": "father_of",
+   "object": "lav",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del matrimonio entre don Diego Avís Venegas de Córdoba y doña Isabel Belvís de Granada Venegas sobrevivieron sólo dos hijos",
+   "tie_kind": "birth",
+   "date": "1567-04-03",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "ibv",
+   "predicate": "mother_of",
+   "object": "lav",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del matrimonio entre don Diego Avís Venegas de Córdoba y doña Isabel Belvís de Granada Venegas sobrevivieron sólo dos hijos",
+   "tie_kind": "birth",
+   "date": "1567-04-03",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "avv",
+   "predicate": "sibling_of",
+   "object": "lav",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del matrimonio entre don Diego Avís Venegas de Córdoba y doña Isabel Belvís de Granada Venegas sobrevivieron sólo dos hijos",
+   "date": "1567-04-03",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "avv",
+   "predicate": "occupation",
+   "value": "Regidor de Almería",
+   "source": "mar",
+   "page": "ed. 2015, pp. 259-261 and 309-310; journal pp. 597-599",
+   "modality": "recorded",
+   "quote": "era regidor de Almería y de los naturales del reino, aunque bien diferente dellos en su trato y costumbres",
+   "date": "1568..1571",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "term": "regidor",
+   "date_kind": "within"
+  },
+  {
+   "subject": "avv",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "mar",
+   "page": "ed. 2015, pp. 259-261 and 309-310; journal pp. 597-599",
+   "modality": "recorded",
+   "quote": "era regidor de Almería y de los naturales del reino, aunque bien diferente dellos en su trato y costumbres",
+   "term": "naturales del reino",
+   "stance": "affirms",
+   "date": "1568..1571",
+   "date_kind": "within",
+   "speaker": "scholar",
+   "speaker_id": "L. del Mármol Carvajal"
+  },
+  {
+   "subject": "ram",
+   "predicate": "tied_to",
+   "object": "avv",
+   "source": "mar",
+   "page": "ed. 2015, pp. 259-261 and 309-310; journal pp. 597-599",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "le había escrito Mateo el Rami sobre ello, rogándole de su parte que lo aceptase",
+   "date": "1568..1569",
+   "value": "Le ofrece ser rey de los moriscos",
+   "date_kind": "within",
+   "speaker": "scholar",
+   "speaker_id": "L. del Mármol Carvajal"
+  },
+  {
+   "subject": "avv",
+   "predicate": "father_of",
+   "object": "gab",
+   "source": "tes",
+   "page": "journal pp. 600-601",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Tuvo don Alonso Avís Venegas, un hijo “natural y putillo”, como lo nombra su padre en su testamento",
+   "tie_kind": "birth",
+   "date": "1603-07-08",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "gab",
+   "predicate": "called",
+   "value": "Hijo natural y putillo",
+   "source": "tes",
+   "page": "journal pp. 600-601",
+   "modality": "recorded",
+   "quote": "un hijo “natural y putillo”, como lo nombra su padre en su testamento",
+   "date": "1603-07-08",
+   "term": "natural y putillo",
+   "speaker": "family"
+  },
+  {
+   "subject": "gab",
+   "predicate": "spouse_of",
+   "object": "alf",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Contrajo matrimonio con doña Alfonsa Fajardo",
+   "date": "..1608",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "gab",
+   "predicate": "age",
+   "value": "Más de 40 años en 1608",
+   "source": "gr",
+   "page": "journal pp. 598-601",
+   "modality": "recorded",
+   "quote": "en 1608 se declaraba mayor de 40 años",
+   "date": "1608",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "avv",
+   "predicate": "spouse_of",
+   "object": "mmi",
+   "source": "gr",
+   "page": "journal pp. 598-601",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Casó con doña MARÍA MIÑO (O MUÑOZ), hermana de Juan Agustín Aponte, clérigo presbítero y beneficiado que fue de la iglesia de San Juan",
+   "date": "..1603",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "mmi",
+   "predicate": "sibling_of",
+   "object": "jag",
+   "source": "gr",
+   "page": "journal pp. 598-601",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Casó con doña MARÍA MIÑO (O MUÑOZ), hermana de Juan Agustín Aponte, clérigo presbítero y beneficiado que fue de la iglesia de San Juan",
+   "date": "1608",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "mmi",
+   "predicate": "sibling_of",
+   "object": "gom",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su otro hermano don Gómez de Aponte, fue regidor de la ciudad de Almería",
+   "date": "1594..1603",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jap",
+   "predicate": "father_of",
+   "object": "mmi",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los tres eran hijos de Juan de Aponte, igualmente regidor de Almería",
+   "tie_kind": "birth",
+   "date": "1594..1603",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fov",
+   "predicate": "mother_of",
+   "object": "mmi",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los tres eran hijos de Juan de Aponte, igualmente regidor de Almería y teniente de capitán de la gente de guerra de aquella ciudad, y de doña Francisca Ortega de Valdivieso",
+   "tie_kind": "birth",
+   "date": "1594..1603",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jap",
+   "predicate": "father_of",
+   "object": "jag",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los tres eran hijos de Juan de Aponte, igualmente regidor de Almería",
+   "tie_kind": "birth",
+   "date": "1594..1603",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fov",
+   "predicate": "mother_of",
+   "object": "jag",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los tres eran hijos de Juan de Aponte, igualmente regidor de Almería y teniente de capitán de la gente de guerra de aquella ciudad, y de doña Francisca Ortega de Valdivieso",
+   "tie_kind": "birth",
+   "date": "1594..1603",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jap",
+   "predicate": "father_of",
+   "object": "gom",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los tres eran hijos de Juan de Aponte, igualmente regidor de Almería",
+   "tie_kind": "birth",
+   "date": "1594..1603",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fov",
+   "predicate": "mother_of",
+   "object": "gom",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los tres eran hijos de Juan de Aponte, igualmente regidor de Almería y teniente de capitán de la gente de guerra de aquella ciudad, y de doña Francisca Ortega de Valdivieso",
+   "tie_kind": "birth",
+   "date": "1594..1603",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "avv",
+   "predicate": "father_of",
+   "object": "iav",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "El matrimonio sólo tuvo dos hijas: 1) Doña ISABEL, primogénita y heredera del mayorazgo familiar (que sigue), y 2) Doña FRANCISCA AVÍS VENEGAS",
+   "tie_kind": "birth",
+   "date": "1603",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "mmi",
+   "predicate": "mother_of",
+   "object": "iav",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "El matrimonio sólo tuvo dos hijas: 1) Doña ISABEL, primogénita y heredera del mayorazgo familiar (que sigue), y 2) Doña FRANCISCA AVÍS VENEGAS",
+   "tie_kind": "birth",
+   "date": "1603",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "avv",
+   "predicate": "father_of",
+   "object": "fav",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "El matrimonio sólo tuvo dos hijas: 1) Doña ISABEL, primogénita y heredera del mayorazgo familiar (que sigue), y 2) Doña FRANCISCA AVÍS VENEGAS",
+   "tie_kind": "birth",
+   "date": "1603",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "mmi",
+   "predicate": "mother_of",
+   "object": "fav",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "El matrimonio sólo tuvo dos hijas: 1) Doña ISABEL, primogénita y heredera del mayorazgo familiar (que sigue), y 2) Doña FRANCISCA AVÍS VENEGAS",
+   "tie_kind": "birth",
+   "date": "1603",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "iav",
+   "predicate": "sibling_of",
+   "object": "fav",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "El matrimonio sólo tuvo dos hijas: 1) Doña ISABEL, primogénita y heredera del mayorazgo familiar (que sigue), y 2) Doña FRANCISCA AVÍS VENEGAS",
+   "date": "1603",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "ggi",
+   "predicate": "spouse_of",
+   "object": "lav",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Doña LEONOR AVÍS VENEGAS, mujer de Don Gabriel de Gibaje, alcaide gobernador de la Taha de Marchena por el duque de Maqueda",
+   "date": "..1568",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "jgi",
+   "predicate": "father_of",
+   "object": "ggi",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su padre era el licenciado don Juan de Gibaje, que fue regidor de Almería y teniente de alcaide de su fortaleza, y que murió en la torre y castillo de Huécija cuando el alzamiento de los moriscos",
+   "tie_kind": "birth",
+   "date": "..1568",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "jgi",
+   "predicate": "death",
+   "value": "Murió en la torre de Huécija, en el alzamiento de los moriscos",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "modality": "recorded",
+   "quote": "Su padre era el licenciado don Juan de Gibaje, que fue regidor de Almería y teniente de alcaide de su fortaleza, y que murió en la torre y castillo de Huécija cuando el alzamiento de los moriscos",
+   "date": "1568",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "ggi",
+   "predicate": "sibling_of",
+   "object": "dgi",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su hermano Diego de Gibaje fue también capitán en la guerra",
+   "date": "1568..1571",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jgi",
+   "predicate": "spouse_of",
+   "object": "fco",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "tataranieto del licenciado Juan de Xibaje y de su esposa doña Francisca Ortiz de Careaga",
+   "date": "..1568",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "lav",
+   "predicate": "mother_of",
+   "object": "ag1",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "por la insistencia en conservar el apellido Venegas por vía femenina se pueden citar algunos de los hijos del matrimonio llamados",
+   "tie_kind": "birth",
+   "date": "1568",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "ggi",
+   "predicate": "father_of",
+   "object": "ag1",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "por la insistencia en conservar el apellido Venegas por vía femenina se pueden citar algunos de los hijos del matrimonio llamados",
+   "tie_kind": "birth",
+   "date": "1568",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "lav",
+   "predicate": "mother_of",
+   "object": "igv",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "por la insistencia en conservar el apellido Venegas por vía femenina se pueden citar algunos de los hijos del matrimonio llamados",
+   "tie_kind": "birth",
+   "date": "1568",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "ggi",
+   "predicate": "father_of",
+   "object": "igv",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "por la insistencia en conservar el apellido Venegas por vía femenina se pueden citar algunos de los hijos del matrimonio llamados",
+   "tie_kind": "birth",
+   "date": "1568",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "lav",
+   "predicate": "mother_of",
+   "object": "dgv",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Don DIEGO DE GIBAJA VENEGAS, que murió soltero",
+   "tie_kind": "birth",
+   "date": "1568",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "ggi",
+   "predicate": "father_of",
+   "object": "dgv",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Don DIEGO DE GIBAJA VENEGAS, que murió soltero",
+   "tie_kind": "birth",
+   "date": "1568",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "lav",
+   "predicate": "mother_of",
+   "object": "fgv",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Doña FRANCISCA GIBAJA, y 2.5) Doña LEONOR VANEGAS, que perecieron en la fortaleza de Huécija, durante la rebelión de los moriscos",
+   "tie_kind": "birth",
+   "date": "..1568",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ggi",
+   "predicate": "father_of",
+   "object": "fgv",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Doña FRANCISCA GIBAJA, y 2.5) Doña LEONOR VANEGAS, que perecieron en la fortaleza de Huécija, durante la rebelión de los moriscos",
+   "tie_kind": "birth",
+   "date": "..1568",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "fgv",
+   "predicate": "death",
+   "value": "Murió en la fortaleza de Huécija, en el alzamiento de los moriscos",
+   "source": "mar",
+   "page": "ed. 2015, pp. 259-261 and 309-310; journal pp. 597-599",
+   "modality": "recorded",
+   "quote": "Doña FRANCISCA GIBAJA, y 2.5) Doña LEONOR VANEGAS, que perecieron en la fortaleza de Huécija, durante la rebelión de los moriscos",
+   "date": "1568",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "lav",
+   "predicate": "mother_of",
+   "object": "lgv",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Doña FRANCISCA GIBAJA, y 2.5) Doña LEONOR VANEGAS, que perecieron en la fortaleza de Huécija, durante la rebelión de los moriscos",
+   "tie_kind": "birth",
+   "date": "..1568",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ggi",
+   "predicate": "father_of",
+   "object": "lgv",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Doña FRANCISCA GIBAJA, y 2.5) Doña LEONOR VANEGAS, que perecieron en la fortaleza de Huécija, durante la rebelión de los moriscos",
+   "tie_kind": "birth",
+   "date": "..1568",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "lgv",
+   "predicate": "death",
+   "value": "Murió en la fortaleza de Huécija, en el alzamiento de los moriscos",
+   "source": "mar",
+   "page": "ed. 2015, pp. 259-261 and 309-310; journal pp. 597-599",
+   "modality": "recorded",
+   "quote": "Doña FRANCISCA GIBAJA, y 2.5) Doña LEONOR VANEGAS, que perecieron en la fortaleza de Huécija, durante la rebelión de los moriscos",
+   "date": "1568",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "fgv",
+   "predicate": "sibling_of",
+   "object": "lgv",
+   "source": "mar",
+   "page": "ed. 2015, pp. 259-261 and 309-310; journal pp. 597-599",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Doña FRANCISCA GIBAJA, y 2.5) Doña LEONOR VANEGAS, que perecieron en la fortaleza de Huécija",
+   "date": "1568",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "ltr",
+   "predicate": "spouse_of",
+   "object": "igv",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "esposa de Luis de la Trinidad, también regidor de Almería, padres de: Leonor, Francisca y Luis Jacinto de la Trinidad Benegas",
+   "date": "..1618",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ltr",
+   "predicate": "father_of",
+   "object": "ljt",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "esposa de Luis de la Trinidad, también regidor de Almería, padres de: Leonor, Francisca y Luis Jacinto de la Trinidad Benegas",
+   "tie_kind": "birth",
+   "date": "..1618",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "igv",
+   "predicate": "mother_of",
+   "object": "ljt",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "esposa de Luis de la Trinidad, también regidor de Almería, padres de: Leonor, Francisca y Luis Jacinto de la Trinidad Benegas",
+   "tie_kind": "birth",
+   "date": "..1618",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ltr",
+   "predicate": "father_of",
+   "object": "lt2",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "esposa de Luis de la Trinidad, también regidor de Almería, padres de: Leonor, Francisca y Luis Jacinto de la Trinidad Benegas",
+   "tie_kind": "birth",
+   "date": "..1618",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "igv",
+   "predicate": "mother_of",
+   "object": "lt2",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "esposa de Luis de la Trinidad, también regidor de Almería, padres de: Leonor, Francisca y Luis Jacinto de la Trinidad Benegas",
+   "tie_kind": "birth",
+   "date": "..1618",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ltr",
+   "predicate": "father_of",
+   "object": "ft2",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "esposa de Luis de la Trinidad, también regidor de Almería, padres de: Leonor, Francisca y Luis Jacinto de la Trinidad Benegas",
+   "tie_kind": "birth",
+   "date": "..1618",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "igv",
+   "predicate": "mother_of",
+   "object": "ft2",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "esposa de Luis de la Trinidad, también regidor de Almería, padres de: Leonor, Francisca y Luis Jacinto de la Trinidad Benegas",
+   "tie_kind": "birth",
+   "date": "..1618",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ljt",
+   "predicate": "spouse_of",
+   "object": "mpu",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Éste último casó con doña Mariana de la Puerta y Cervantes",
+   "date": "1618",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "ljt",
+   "predicate": "other",
+   "value": "Pidió en 1618 no pagar alcabalas, como descendiente de Pedro de Granada",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "modality": "recorded",
+   "quote": "en 1618 Luis Jacinto de la Trinidad de Benegas, recupera",
+   "date": "1618",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "ag1",
+   "predicate": "spouse_of",
+   "object": "cve",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Casó con doña Constanza de la Vega o Constanza Rodríguez de Mira",
+   "date": "..1591",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "grm",
+   "predicate": "father_of",
+   "object": "cve",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Era doña Constanza, hija de otro regidor de Almería, don Gabriel Rodríguez de Mira, y de doña Constanza de la Vega Ortega",
+   "tie_kind": "birth",
+   "date": "..1591",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "cvo",
+   "predicate": "mother_of",
+   "object": "cve",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Era doña Constanza, hija de otro regidor de Almería, don Gabriel Rodríguez de Mira, y de doña Constanza de la Vega Ortega",
+   "tie_kind": "birth",
+   "date": "..1591",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "grm",
+   "predicate": "spouse_of",
+   "object": "cvo",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Era doña Constanza, hija de otro regidor de Almería, don Gabriel Rodríguez de Mira, y de doña Constanza de la Vega Ortega",
+   "date": "..1591",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ag1",
+   "predicate": "father_of",
+   "object": "jug",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Fueron padres de: 2.1.1) Doña JUANA, y 2.1.2) Don ALONSO DE GIBAJE, que heredó de su padre el regimiento de Almería",
+   "tie_kind": "birth",
+   "date": "1591..1608",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "cve",
+   "predicate": "mother_of",
+   "object": "jug",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Fueron padres de: 2.1.1) Doña JUANA, y 2.1.2) Don ALONSO DE GIBAJE, que heredó de su padre el regimiento de Almería",
+   "tie_kind": "birth",
+   "date": "1591..1608",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ag1",
+   "predicate": "father_of",
+   "object": "ag2",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Fueron padres de: 2.1.1) Doña JUANA, y 2.1.2) Don ALONSO DE GIBAJE, que heredó de su padre el regimiento de Almería",
+   "tie_kind": "birth",
+   "date": "1591..1608",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "cve",
+   "predicate": "mother_of",
+   "object": "ag2",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Fueron padres de: 2.1.1) Doña JUANA, y 2.1.2) Don ALONSO DE GIBAJE, que heredó de su padre el regimiento de Almería",
+   "tie_kind": "birth",
+   "date": "1591..1608",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ag2",
+   "predicate": "spouse_of",
+   "object": "svi",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Fue esposo de doña Sebastiana de Villaroel, padres de: 2.1.2.1) Don ANDRÉS ALONSO DE GIBAJE, casado con su parienta doña Feliciana de Careaga",
+   "date": "1608",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "ag2",
+   "predicate": "father_of",
+   "object": "and",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Fue esposo de doña Sebastiana de Villaroel, padres de: 2.1.2.1) Don ANDRÉS ALONSO DE GIBAJE, casado con su parienta doña Feliciana de Careaga",
+   "tie_kind": "birth",
+   "date": "1609",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "svi",
+   "predicate": "mother_of",
+   "object": "and",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Fue esposo de doña Sebastiana de Villaroel, padres de: 2.1.2.1) Don ANDRÉS ALONSO DE GIBAJE, casado con su parienta doña Feliciana de Careaga",
+   "tie_kind": "birth",
+   "date": "1609",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "jca",
+   "predicate": "spouse_of",
+   "object": "iav",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "fue casada por el obispo de Almería en esa misma ciudad el 30 de abril de 1604 con don Juan de Careaga",
+   "date": "1604-04-30",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "pca",
+   "predicate": "father_of",
+   "object": "jca",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "don Juan era hijo de don Pedro Ortiz de Careaga que había casado con doña Juana de Valencia",
+   "tie_kind": "birth",
+   "date": "1579",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "jva",
+   "predicate": "mother_of",
+   "object": "jca",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "don Juan era hijo de don Pedro Ortiz de Careaga que había casado con doña Juana de Valencia",
+   "tie_kind": "birth",
+   "date": "1579",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "pca",
+   "predicate": "spouse_of",
+   "object": "jva",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "don Juan era hijo de don Pedro Ortiz de Careaga que había casado con doña Juana de Valencia",
+   "date": "..1579",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "jva",
+   "predicate": "sibling_of",
+   "object": "dba",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Diego Sánchez de Badajoz en el cargo de Alférez Mayor de la ciudad de Almería, que a su vez había recibido el padre de ambos Garci Sánchez de Badajoz",
+   "date": "..1577",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "gba",
+   "predicate": "father_of",
+   "object": "dba",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "había recibido el padre de ambos Garci Sánchez de Badajoz",
+   "tie_kind": "birth",
+   "date": "..1577",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "gba",
+   "predicate": "father_of",
+   "object": "jva",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "había recibido el padre de ambos Garci Sánchez de Badajoz",
+   "tie_kind": "birth",
+   "date": "..1577",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "dca",
+   "predicate": "father_of",
+   "object": "pca",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "don Pedro era hijo a su vez de don Diego de Careaga, regidor de Almería y de doña María de Morales",
+   "tie_kind": "birth",
+   "date": "..1579",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "mmo",
+   "predicate": "mother_of",
+   "object": "pca",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "don Pedro era hijo a su vez de don Diego de Careaga, regidor de Almería y de doña María de Morales",
+   "tie_kind": "birth",
+   "date": "..1579",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "dca",
+   "predicate": "spouse_of",
+   "object": "mmo",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "don Pedro era hijo a su vez de don Diego de Careaga, regidor de Almería y de doña María de Morales",
+   "date": "..1579",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "pc0",
+   "predicate": "relative_of",
+   "object": "pca",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "nieto del licenciado don Pedro de Careaga (m. Almería, 1522), también regidor de la ciudad de Almería y de doña Leonor de Rueda",
+   "date": "..1579",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "value": "abuelo",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "lru",
+   "predicate": "relative_of",
+   "object": "pca",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "nieto del licenciado don Pedro de Careaga (m. Almería, 1522), también regidor de la ciudad de Almería y de doña Leonor de Rueda",
+   "date": "..1579",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "value": "abuela",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "joc",
+   "predicate": "relative_of",
+   "object": "pca",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "biznieto de don Juan Ochoa Ortiz de Careaga, que acudió desde Bilbao con cuatro navíos de guerra",
+   "date": "..1579",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "value": "bisabuelo",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "pc0",
+   "predicate": "death",
+   "value": "Murió el día del terremoto de Almería",
+   "source": "car",
+   "page": "journal p. 602",
+   "modality": "recorded",
+   "quote": "el día del terremoto que esta çiudad se hundió",
+   "date": "1522",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "jca",
+   "predicate": "father_of",
+   "object": "fca",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Carente de sucesión masculina el matrimonio entre don Juan de Careaga y doña Isabel Avís Venegas les sucedió su única hija llamada, VI. DOÑA FELICIANA DE CAREAGA AVÍS VENEGAS",
+   "tie_kind": "birth",
+   "date": "1604..1630",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "iav",
+   "predicate": "mother_of",
+   "object": "fca",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Carente de sucesión masculina el matrimonio entre don Juan de Careaga y doña Isabel Avís Venegas les sucedió su única hija llamada, VI. DOÑA FELICIANA DE CAREAGA AVÍS VENEGAS",
+   "tie_kind": "birth",
+   "date": "1604..1630",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "and",
+   "predicate": "spouse_of",
+   "object": "fca",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Casó en la misma ciudad el 3 de febrero de 1630 con su primo y sobrino don ANDRÉS GIBAJE Y VILLAROEL",
+   "date": "1630-02-03",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "and",
+   "predicate": "relative_of",
+   "object": "fca",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Casó en la misma ciudad el 3 de febrero de 1630 con su primo y sobrino don ANDRÉS GIBAJE Y VILLAROEL",
+   "date": "1630-02-03",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "value": "primo y sobrino"
+  },
+  {
+   "subject": "jca",
+   "predicate": "godparent_of",
+   "object": "and",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "siendo su padrino don Juan de Careaga, alférez mayor de la ciudad, es decir su futuro suegro",
+   "date": "1609",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "and",
+   "predicate": "father_of",
+   "object": "ju7",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Fueron padres de: 1) Don JUAN DE GIBAJE CAREGA AVÍS VENEGAS (que sigue), y 2) Doña SEBASTIANA CAREAGA AVÍS VENEGAS",
+   "tie_kind": "birth",
+   "date": "1631..1662",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fca",
+   "predicate": "mother_of",
+   "object": "ju7",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Fueron padres de: 1) Don JUAN DE GIBAJE CAREGA AVÍS VENEGAS (que sigue), y 2) Doña SEBASTIANA CAREAGA AVÍS VENEGAS",
+   "tie_kind": "birth",
+   "date": "1631..1662",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "and",
+   "predicate": "father_of",
+   "object": "se7",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Fueron padres de: 1) Don JUAN DE GIBAJE CAREGA AVÍS VENEGAS (que sigue), y 2) Doña SEBASTIANA CAREAGA AVÍS VENEGAS",
+   "tie_kind": "birth",
+   "date": "1631..1662",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fca",
+   "predicate": "mother_of",
+   "object": "se7",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Fueron padres de: 1) Don JUAN DE GIBAJE CAREGA AVÍS VENEGAS (que sigue), y 2) Doña SEBASTIANA CAREAGA AVÍS VENEGAS",
+   "tie_kind": "birth",
+   "date": "1631..1662",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ju7",
+   "predicate": "sibling_of",
+   "object": "se7",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "en 1662 junto a su hermano se acogió al privilegio (seguramente falso) que los Reyes Católicos otorgaron en 1501 a su antepasado don Pedro de Granada",
+   "date": "1662",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "ju7",
+   "predicate": "other",
+   "value": "Pidieron en 1662 no pagar alcabalas, como descendientes de Pedro de Granada",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "modality": "recorded",
+   "quote": "en 1662 junto a su hermano se acogió al privilegio (seguramente falso) que los Reyes Católicos otorgaron en 1501 a su antepasado don Pedro de Granada",
+   "date": "1662",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "se7",
+   "predicate": "other",
+   "value": "Pidieron en 1662 no pagar alcabalas, como descendientes de Pedro de Granada",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "modality": "recorded",
+   "quote": "en 1662 junto a su hermano se acogió al privilegio (seguramente falso) que los Reyes Católicos otorgaron en 1501 a su antepasado don Pedro de Granada",
+   "date": "1662",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "fbe",
+   "predicate": "godparent_of",
+   "object": "ju7",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el 13 de junio de 1631 siendo su padrino don Francisco de Belvís",
+   "date": "1631-06-13",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "fbe",
+   "predicate": "relative_of",
+   "object": "ju7",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 62,
+   "arguments": [
+    "+ Belvís es el apellido de una bisabuela de Feliciana, y la familia vivía en Almería.",
+    "+ Los padrinos solían ser parientes.",
+    "- La partida, como se cita, no dice el parentesco."
+   ],
+   "quote": "el 13 de junio de 1631 siendo su padrino don Francisco de Belvís",
+   "value": "pariente"
+  },
+  {
+   "subject": "ju7",
+   "predicate": "spouse_of",
+   "object": "mig",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Casó el 3 de octubre de 1668 en la iglesia parroquial del Sagrario de Almería con doña MARÍA DE IGUÑA Y FERNÁNDEZ",
+   "date": "1668-10-03",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "mi1",
+   "predicate": "father_of",
+   "object": "mig",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "hija del regidor perpetuo y capitán Martín de Iguña",
+   "tie_kind": "birth",
+   "date": "..1668",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "lfc",
+   "predicate": "mother_of",
+   "object": "mig",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "capitán del Socorro de la Costa, y de doña Leonor Fernández Carrasco",
+   "tie_kind": "birth",
+   "date": "..1668",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "unknown"
+  },
+  {
+   "subject": "ju7",
+   "predicate": "father_of",
+   "object": "jo8",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Sólo conozco un hijo de este matrimonio llamado. VIII. DON JOSÉ AVÍS VENEGAS DE CAREAGA Y GIBAJE",
+   "tie_kind": "birth",
+   "date": "1676",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "mig",
+   "predicate": "mother_of",
+   "object": "jo8",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Sólo conozco un hijo de este matrimonio llamado. VIII. DON JOSÉ AVÍS VENEGAS DE CAREAGA Y GIBAJE",
+   "tie_kind": "birth",
+   "date": "1676",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "jo8",
+   "predicate": "spouse_of",
+   "object": "mba",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el día 4 de octubre de 1699 a su parienta en cuarto grado doña MARÍA SERAFINA DE BALLESTEROS",
+   "date": "1699-10-04",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "jo8",
+   "predicate": "relative_of",
+   "object": "mba",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el día 4 de octubre de 1699 a su parienta en cuarto grado doña MARÍA SERAFINA DE BALLESTEROS",
+   "date": "1699-10-04",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "value": "pariente en cuarto grado"
+  },
+  {
+   "subject": "mtb",
+   "predicate": "father_of",
+   "object": "mba",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "hija de don Mateo de Ballesteros (n. Almería, 2 de abril de 1640)",
+   "tie_kind": "birth",
+   "date": "1681",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "fme",
+   "predicate": "mother_of",
+   "object": "mba",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "de una de las principales familias de aquella ciudad dice Piferrer, y de doña Francisca de Medrano",
+   "tie_kind": "birth",
+   "date": "1681",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "rme",
+   "predicate": "father_of",
+   "object": "fme",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisca Medrano Gibaje, hija de Rodrigo de Medrano y de María Gibaje",
+   "tie_kind": "birth",
+   "date": "1648",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "mgi",
+   "predicate": "mother_of",
+   "object": "fme",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisca Medrano Gibaje, hija de Rodrigo de Medrano y de María Gibaje",
+   "tie_kind": "birth",
+   "date": "1648",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "mtb",
+   "predicate": "spouse_of",
+   "object": "fme",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "con quien había casado el 31 de julio de 1678",
+   "date": "1678-07-31",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "mgi",
+   "predicate": "relative_of",
+   "object": "and",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 68,
+   "arguments": [
+    "+ Tienen el mismo apellido, poco común, en la misma ciudad.",
+    "+ La boda de su nieta con el nieto de Andrés necesitó dispensa por parentesco en cuarto grado.",
+    "- El estudio no nombra a los padres de María."
+   ],
+   "quote": "Francisca Medrano Gibaje, hija de Rodrigo de Medrano y de María Gibaje",
+   "value": "pariente"
+  },
+  {
+   "subject": "jo8",
+   "predicate": "father_of",
+   "object": "an9",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "1) Don ANDRÉS, (que sigue), y 2) Don FRANCISCO DE CAREAGA",
+   "tie_kind": "birth",
+   "date": "1700..1788",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mba",
+   "predicate": "mother_of",
+   "object": "an9",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "1) Don ANDRÉS, (que sigue), y 2) Don FRANCISCO DE CAREAGA",
+   "tie_kind": "birth",
+   "date": "1700..1788",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jo8",
+   "predicate": "father_of",
+   "object": "fc9",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "1) Don ANDRÉS, (que sigue), y 2) Don FRANCISCO DE CAREAGA",
+   "tie_kind": "birth",
+   "date": "1700..1788",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mba",
+   "predicate": "mother_of",
+   "object": "fc9",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "1) Don ANDRÉS, (que sigue), y 2) Don FRANCISCO DE CAREAGA",
+   "tie_kind": "birth",
+   "date": "1700..1788",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jo8",
+   "predicate": "father_of",
+   "object": "fr9",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Doña FRANCISCA DE CAREAGA, esposa de don Francisco Antonio de Ballesteros",
+   "tie_kind": "birth",
+   "date": "1700..1788",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mba",
+   "predicate": "mother_of",
+   "object": "fr9",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Doña FRANCISCA DE CAREAGA, esposa de don Francisco Antonio de Ballesteros",
+   "tie_kind": "birth",
+   "date": "1700..1788",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jo8",
+   "predicate": "father_of",
+   "object": "mc9",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Doña MARÍA CAREAGA VENEGAS Y GRANADA, casada con Don Rafael de Almansa, regidor de Almería",
+   "tie_kind": "birth",
+   "date": "1700..1788",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mba",
+   "predicate": "mother_of",
+   "object": "mc9",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Doña MARÍA CAREAGA VENEGAS Y GRANADA, casada con Don Rafael de Almansa, regidor de Almería",
+   "tie_kind": "birth",
+   "date": "1700..1788",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fab",
+   "predicate": "spouse_of",
+   "object": "fr9",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Doña FRANCISCA DE CAREAGA, esposa de don Francisco Antonio de Ballesteros",
+   "date": "1720..1788",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "raf",
+   "predicate": "spouse_of",
+   "object": "mc9",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Doña MARÍA CAREAGA VENEGAS Y GRANADA, casada con Don Rafael de Almansa, regidor de Almería",
+   "date": "1720..1796",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "an9",
+   "predicate": "spouse_of",
+   "object": "lba",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Casó con su prima hermana, doña LUISA ANTONIA DE BALLESTEROS Y BOCANEGRA, en Almería el 21 de enero de 1739",
+   "date": "1739-01-21",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "an9",
+   "predicate": "relative_of",
+   "object": "lba",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Casó con su prima hermana, doña LUISA ANTONIA DE BALLESTEROS Y BOCANEGRA, en Almería el 21 de enero de 1739",
+   "date": "1739-01-21",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "value": "primo hermano"
+  },
+  {
+   "subject": "imb",
+   "predicate": "mother_of",
+   "object": "lba",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "como hija de Ignacia María de Bocanegra (n. Tíjola, Almería, el 21 de febrero de 1686) y de don Francisco Luis de Ballesteros y Medrano",
+   "tie_kind": "birth",
+   "date": "1719",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "flb",
+   "predicate": "father_of",
+   "object": "lba",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "como hija de Ignacia María de Bocanegra (n. Tíjola, Almería, el 21 de febrero de 1686) y de don Francisco Luis de Ballesteros y Medrano",
+   "tie_kind": "birth",
+   "date": "1719",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "mtb",
+   "predicate": "father_of",
+   "object": "flb",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Abuelos paternos: los anteriormente mencionados Mateo de Ballesteros y Francisca Medrano Gibaje",
+   "tie_kind": "birth",
+   "date": "1684",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "fme",
+   "predicate": "mother_of",
+   "object": "flb",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Abuelos paternos: los anteriormente mencionados Mateo de Ballesteros y Francisca Medrano Gibaje",
+   "tie_kind": "birth",
+   "date": "1684",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "flb",
+   "predicate": "sibling_of",
+   "object": "mba",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Abuelos paternos: los anteriormente mencionados Mateo de Ballesteros y Francisca Medrano Gibaje",
+   "date": "1684",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "an9",
+   "predicate": "father_of",
+   "object": "jo1",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Sólo conozco dos hijos de esta pareja: 1) Don JOSÉ AVÍS VENEGAS DE CAREAGA (que sigue), y 2) Don ANDRÉS DE CAREAGA",
+   "tie_kind": "birth",
+   "date": "1742..1788",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "lba",
+   "predicate": "mother_of",
+   "object": "jo1",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Sólo conozco dos hijos de esta pareja: 1) Don JOSÉ AVÍS VENEGAS DE CAREAGA (que sigue), y 2) Don ANDRÉS DE CAREAGA",
+   "tie_kind": "birth",
+   "date": "1742..1788",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "an9",
+   "predicate": "father_of",
+   "object": "ac0",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Sólo conozco dos hijos de esta pareja: 1) Don JOSÉ AVÍS VENEGAS DE CAREAGA (que sigue), y 2) Don ANDRÉS DE CAREAGA",
+   "tie_kind": "birth",
+   "date": "1742..1788",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "lba",
+   "predicate": "mother_of",
+   "object": "ac0",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Sólo conozco dos hijos de esta pareja: 1) Don JOSÉ AVÍS VENEGAS DE CAREAGA (que sigue), y 2) Don ANDRÉS DE CAREAGA",
+   "tie_kind": "birth",
+   "date": "1742..1788",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jo1",
+   "predicate": "sibling_of",
+   "object": "ac0",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Sólo conozco dos hijos de esta pareja: 1) Don JOSÉ AVÍS VENEGAS DE CAREAGA (que sigue), y 2) Don ANDRÉS DE CAREAGA",
+   "date": "1742..1788",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jo1",
+   "predicate": "other",
+   "value": "Alegó en 1789 su origen morisco y real para pedir el título de marqués",
+   "source": "m12",
+   "page": "journal pp. 591 and 599",
+   "modality": "recorded",
+   "quote": "volverá a utilizarlo en su favor don José de Avís Venegas Careaga y Xibaje en 1789 para solicitar el título de Marqués de Torre Alta",
+   "date": "1789",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "jo1",
+   "predicate": "spouse_of",
+   "object": "mtm",
+   "source": "m18",
+   "page": "fols. 36-1035; journal pp. 591-608",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el 23 de marzo de 1765 en la parroquia de Santiago con MARÍA TERESA MARÍN Y BENAVIDES",
+   "date": "1765-03-23",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes"
+  },
+  {
+   "subject": "jo1",
+   "predicate": "father_of",
+   "object": "mi11",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "1) Don Miguel José Avís Venegas de Careaga (que sigue)",
+   "tie_kind": "birth",
+   "date": "1765..1818",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mtm",
+   "predicate": "mother_of",
+   "object": "mi11",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "1) Don Miguel José Avís Venegas de Careaga (que sigue)",
+   "tie_kind": "birth",
+   "date": "1765..1818",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jo1",
+   "predicate": "father_of",
+   "object": "ami",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "2) Doña ANTONIA MARÍA DE CAREAGA, citada por su tío abuelo don Francisco de Careaga en su testamento",
+   "tie_kind": "birth",
+   "date": "1765..1818",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mtm",
+   "predicate": "mother_of",
+   "object": "ami",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "2) Doña ANTONIA MARÍA DE CAREAGA, citada por su tío abuelo don Francisco de Careaga en su testamento",
+   "tie_kind": "birth",
+   "date": "1765..1818",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jo1",
+   "predicate": "father_of",
+   "object": "can",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "CANDELARIA DE CAREAGA",
+   "tie_kind": "birth",
+   "date": "1765..1818",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mtm",
+   "predicate": "mother_of",
+   "object": "can",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "CANDELARIA DE CAREAGA",
+   "tie_kind": "birth",
+   "date": "1765..1818",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jo1",
+   "predicate": "father_of",
+   "object": "dol",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "4) Doña DOLORES DE CAREAGA, igualmente muerta soltera",
+   "tie_kind": "birth",
+   "date": "1765..1818",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mtm",
+   "predicate": "mother_of",
+   "object": "dol",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "4) Doña DOLORES DE CAREAGA, igualmente muerta soltera",
+   "tie_kind": "birth",
+   "date": "1765..1818",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jo1",
+   "predicate": "father_of",
+   "object": "luc",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "5) Doña LUISA DE CAREAGA, que casó con su tío Andrés de Careaga",
+   "tie_kind": "birth",
+   "date": "1765..1818",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mtm",
+   "predicate": "mother_of",
+   "object": "luc",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "5) Doña LUISA DE CAREAGA, que casó con su tío Andrés de Careaga",
+   "tie_kind": "birth",
+   "date": "1765..1818",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ac0",
+   "predicate": "spouse_of",
+   "object": "luc",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "5) Doña LUISA DE CAREAGA, que casó con su tío Andrés de Careaga",
+   "date": "1780..1818",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ac0",
+   "predicate": "relative_of",
+   "object": "luc",
+   "source": "ar",
+   "page": "no. 376, pp. 589-624; page in the report",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "5) Doña LUISA DE CAREAGA, que casó con su tío Andrés de Careaga",
+   "date": "1780..1818",
+   "speaker": "scholar",
+   "speaker_id": "A. Martín Quirantes",
+   "value": "tío",
+   "date_kind": "within"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Archivo del Ministerio de Justicia, Marquesado de Torre Alta, leg. 140-3, exp. 1220, pieza 18, fols. 938-1035",
+   "seen_in": "A. Martín Quirantes (2017)",
+   "note": "Ahí declaran los testigos del siglo XVI sobre los Avís antes y después de bautizarse."
+  },
+  {
+   "what": "A. Muñoz Buendía, Supervivencia de la población morisca en Almería después de la expulsión de 1570: ejemplo de algunas familias (1991), pp. 503-537",
+   "seen_in": "A. Martín Quirantes (2017)",
+   "note": "Publica el testamento de 1603 y estudia más familias moriscas de Almería."
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "m18",
+   "reference": "Archivo del Ministerio de Justicia, Marquesado de Torre Alta, leg. 140-3, exp. 1220, pieza 18",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "m12",
+   "reference": "Archivo del Ministerio de Justicia, Marquesado de Torre Alta, leg. 140-3, exp. 1220, pieza 12, memorial de José de Avís Venegas",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "gr",
+   "reference": "Archivo de la Real Chancillería de Granada, caja 2476, pieza 3",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "car",
+   "reference": "Archivo de la Real Chancillería de Granada, caja 2608, pieza 1",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "maz",
+   "reference": "Archivo Histórico Nacional, Órdenes Militares, Santiago, exp. 5034",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "tes",
+   "reference": "Testamento de Alonso Avís Venegas",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "mar",
+   "reference": "L. del Mármol Carvajal, Historia del rebelión y castigo de los moriscos del reino de Granada",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  }
+ ]
+}
