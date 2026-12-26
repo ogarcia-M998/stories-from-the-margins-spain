@@ -1,0 +1,5342 @@
+{
+ "schema": 3,
+ "batch": "levas-mendigos-27",
+ "study": "outside_lineage",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "levas-mendigos-27/report.md"
+ ],
+ "sources": {
+  "lev": {
+   "shelfmark": "AHN, Consejos, L.1402, Exp.55",
+   "type": "case_file",
+   "date": "1811-10-06..1811-11-27",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4995121",
+   "method": "image"
+  },
+  "v04": {
+   "shelfmark": "ARCHV, Gobierno de la Sala del Crimen, caja 11,1",
+   "type": "case_file",
+   "date": "1804-05-05..1804-06-18",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12958772",
+   "method": "image"
+  },
+  "m08": {
+   "shelfmark": "AHN, Consejos, L.1399, Exp.6",
+   "type": "case_file",
+   "date": "1808-04-20..1808-04-21",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5002887",
+   "method": "image"
+  },
+  "b11": {
+   "shelfmark": "AHN, Consejos, L.1402, Exp.29",
+   "type": "case_file",
+   "date": "1811-12-07..1811-12-09",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4987665",
+   "method": "image"
+  },
+  "a14": {
+   "shelfmark": "AHN, Consejos, L.1404, Exp.71",
+   "type": "case_file",
+   "date": "1814-12-02..1815-07-29",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5126336",
+   "method": "image"
+  },
+  "c17": {
+   "shelfmark": "AHN, Consejos, L.1409, Exp.82",
+   "type": "case_file",
+   "date": "1817-02-03..1817-02-04",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5319125",
+   "method": "image"
+  },
+  "r25": {
+   "shelfmark": "ARCHV, Gobierno de la Sala del Crimen, caja 44,2",
+   "type": "case_file",
+   "date": "1825-12-03..1826",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12961048",
+   "method": "image"
+  },
+  "p27": {
+   "shelfmark": "ARCHV, Gobierno de la Sala del Crimen, caja 88,19",
+   "type": "case_file",
+   "date": "1827-07-04..1827-07-26",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12963797",
+   "method": "image"
+  },
+  "v29": {
+   "shelfmark": "ARCHV, Gobierno de la Sala del Crimen, caja 26,11",
+   "type": "case_file",
+   "date": "1829-11-24..1829-11-28",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12959052",
+   "method": "image"
+  },
+  "c33": {
+   "shelfmark": "ARCHV, Gobierno de la Sala del Crimen, caja 29,13",
+   "type": "case_file",
+   "date": "1833-09-16",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12959160",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "ber": {
+   "name": "Francisco Berruezo y Portillo",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Juez de vagos de Valladolid en 1804. Contó que mandaba al ejército a unos y echaba a los mendigos de fuera.",
+   "spellings": [
+    "Fran.co Berruezo y Portillo"
+   ]
+  },
+  "fmu": {
+   "name": "Rafael Fernández Muñoz",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Intendente interino de Valladolid. En 1804 dijo que no podía ocuparse de repartir la ayuda a los pobres."
+  },
+  "mtr": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Gobernador del Consejo de Castilla. En 1804 mandó llevar a la leva a los vagos y mendigos de Valladolid.",
+   "descriptor": "[conde de Montarco, gobernador del Consejo de Castilla, 1804]"
+  },
+  "ari": {
+   "name": "Antonio Arias Mon",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Decano del Consejo de Castilla. En abril de 1808 mandó que los mendigos de Madrid no salieran del albergue.",
+   "spellings": [
+    "Arias Mon"
+   ]
+  },
+  "pin": {
+   "name": "José Pinto",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 24 años y era soltero."
+  },
+  "lob": {
+   "name": "Pedro Lobo",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 12 años."
+  },
+  "bue": {
+   "name": "Juan Bueno",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 19 años y era soltero."
+  },
+  "vaa": {
+   "name": "Antonio Valverí",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 25 años y era casado.",
+   "spellings": [
+    "Antonio Valveri",
+    "Antonio Balberi"
+   ]
+  },
+  "var": {
+   "name": "Ramón Valverí",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 20 años y era soltero.",
+   "spellings": [
+    "Ramon Valveri",
+    "Ramon Balveri"
+   ]
+  },
+  "rod": {
+   "name": "Manuel Rodríguez",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 34 años y era casado."
+  },
+  "cei": {
+   "name": "José Ceira",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 18 años y era soltero.",
+   "spellings": [
+    "José Ceira",
+    "Jose Ceifa"
+   ]
+  },
+  "ort": {
+   "name": "Bruno Ortega",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 22 años y era soltero."
+  },
+  "bar": {
+   "name": "Luis Barrero",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 16 años y era soltero."
+  },
+  "mil": {
+   "name": "Julián Millán",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 20 años y era soltero."
+  },
+  "flo": {
+   "name": "Antonio Florencio Martín",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 57 años y era viudo."
+  },
+  "die": {
+   "name": "Francisco Díez",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 42 años y era viudo.",
+   "spellings": [
+    "Francisco Diez",
+    "Francisco Diaz"
+   ]
+  },
+  "pos": {
+   "name": "Juan Posada",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 22 años y era soltero.",
+   "spellings": [
+    "Juan Posada"
+   ]
+  },
+  "bra": {
+   "name": "Nicolás Brabo",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 35 años y era soltero."
+  },
+  "ser": {
+   "name": "Bernardo Serrano",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 24 años y era casado."
+  },
+  "sua": {
+   "name": "Miguel Suárez",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 30 años y era soltero."
+  },
+  "gmz": {
+   "name": "Gavino Martínez",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 34 años y era casado."
+  },
+  "orz": {
+   "name": "Francisco Ortiz",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 46 años y era casado."
+  },
+  "vil": {
+   "name": "José Villa",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 19 años y era soltero. Los jueces lo tuvieron por vago."
+  },
+  "tor": {
+   "name": "Ramón Tordura",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 20 años y era soltero."
+  },
+  "msr": {
+   "name": "Manuel Serrano",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 33 años y era casado."
+  },
+  "aro": {
+   "name": "Agustín Rodríguez",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 30 años y era soltero."
+  },
+  "cam": {
+   "name": "Francisco Campa",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 17 años y era soltero.",
+   "spellings": [
+    "Fran.co Campa",
+    "Fran.co de Campa"
+   ]
+  },
+  "tro": {
+   "name": "Antonio del Tronco",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 43 años y era soltero.",
+   "spellings": [
+    "Antonio del Tronco"
+   ]
+  },
+  "rey": {
+   "name": "Isidro Reyes",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 32 años y era soltero.",
+   "spellings": [
+    "Ysidro Reyes"
+   ]
+  },
+  "vio": {
+   "name": "Faustino Villoria",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 22 años y era casado. Los jueces lo tuvieron por vago.",
+   "spellings": [
+    "Faustino Biloria",
+    "Faustino Villoria"
+   ]
+  },
+  "psu": {
+   "name": "Pedro Suárez",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 40 años y era soltero."
+  },
+  "apa": {
+   "name": "Ramón Aparicio",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 40 años y era viudo."
+  },
+  "xim": {
+   "name": "Pedro Jiménez",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 53 años y era viudo.",
+   "spellings": [
+    "Pedro Ximenez"
+   ]
+  },
+  "vel": {
+   "name": "Ventura Velada",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 28 años y era casado.",
+   "spellings": [
+    "Bentura Velada"
+   ]
+  },
+  "mor": {
+   "name": "José Moren",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 30 años y era casado."
+  },
+  "cri": {
+   "name": "Mateo Cristóbal",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 33 años y era soltero.",
+   "spellings": [
+    "Mateo Cristoval"
+   ]
+  },
+  "gut": {
+   "name": "Rafael Gutiérrez",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 18 años y era soltero."
+  },
+  "mbu": {
+   "name": "Manuel Bueno",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 21 años y era soltero."
+  },
+  "bus": {
+   "name": "José Bustamante",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 31 años y era casado. Los jueces lo tuvieron por vago.",
+   "spellings": [
+    "D. José Bustam.te",
+    "D.n Juan Bustamante"
+   ]
+  },
+  "esc": {
+   "name": "Pedro Escudero",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 49 años y era viudo."
+  },
+  "mpe": {
+   "name": "Manuel Pérez",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Corte de Madrid por la leva de octubre de 1811. Tenía 63 años y era casado."
+  },
+  "fea": {
+   "name": "Juan Fernández",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Villa de Madrid por la leva de octubre de 1811. Tenía 38 años y era soltero. Los jueces lo tuvieron por vago.",
+   "spellings": [
+    "Juan Ferrz",
+    "Cachumbo"
+   ]
+  },
+  "ben": {
+   "name": "Ramón Bena",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Villa de Madrid por la leva de octubre de 1811. Tenía 16 años y era soltero. Los jueces lo tuvieron por vago.",
+   "spellings": [
+    "Ramon Bena"
+   ]
+  },
+  "bor": {
+   "name": "Gaspar Bornet",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Villa de Madrid por la leva de octubre de 1811. Tenía 22 años y era soltero. Los jueces lo tuvieron por vago.",
+   "spellings": [
+    "Gaspar Bornet",
+    "Gaspar Varnos",
+    "Gaspar Bonet"
+   ]
+  },
+  "vls": {
+   "name": "Nicolás Velas",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso en la Cárcel de Villa de Madrid por la leva de octubre de 1811. Tenía 32 años y era soltero. Los jueces lo tuvieron por vago.",
+   "spellings": [
+    "Nicolas Velas",
+    "Nicolas Velan",
+    "Nicolas Veland"
+   ]
+  },
+  "ant": {
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Vivía en la calle de la Arganzuela de Madrid en 1811. Su hermano Manuel estaba en su casa cuando lo detuvieron.",
+   "descriptor": "[Antonia, hermana de Manuel Serrano, calle de la Arganzuela de Madrid, 1811]"
+  },
+  "stf": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Ministro de Policía General en 1811. Mandó la leva de Madrid y un bando contra los mendigos.",
+   "descriptor": "[duque de Santafé, ministro de Policía General, Madrid, 1811]"
+  },
+  "aco": {
+   "name": "Antonio Cortés",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Decano de la Sala de Alcaldes de Madrid en 1811. Avisó al ministro de que no había dónde mandar a los vagos."
+  },
+  "gpr": {
+   "name": "Manuel García de la Prada",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Corregidor de Madrid. En diciembre de 1811 echó de la ciudad a los mendigos de fuera."
+  },
+  "ama": {
+   "name": "Antonio Amat y Tortosa",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Recibió del rey en 1814 el encargo de detener a bandidos y vagos en Madrid. En 1815 hubo quejas contra él.",
+   "spellings": [
+    "Antonio Amat y Tortosa",
+    "Antonio Amat de Tortosa"
+   ]
+  },
+  "cmn": {
+   "name": "Francisco Camaño",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "En febrero de 1817 un juez lo echó de Madrid porque no tenía casa ni de qué vivir. Le dio diez días."
+  },
+  "arj": {
+   "name": "José Manuel de Arjona",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Juez de la Comisión de Vagos de Madrid. En 1817 echó de la ciudad a un hombre sin casa ni dinero."
+  },
+  "vlo": {
+   "name": "Valentín López",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Alcalde de Palaciosrubios en 1827. Pidió recoger a los mendigos en casas de misericordia.",
+   "spellings": [
+    "Balentin Lopez"
+   ]
+  },
+  "cat": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Capitán general de Castilla la Vieja. En 1833 publicó las reglas de limpieza contra el cólera en Valladolid.",
+   "descriptor": "[duque de Castro-Terreño, capitán general, Valladolid, 1833]"
+  }
+ },
+ "collectives": {
+  "g04": {
+   "description_es": "Mendigos de Valladolid y personas a las que el juez llama “vagos” en 1804. El juez había mandado a unos al ejército y echado a otros de la ciudad. No se dan nombres ni cuántos eran",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Valladolid",
+   "date": "1804",
+   "level": "main",
+   "source": "v04",
+   "page": "imágenes 3-11"
+  },
+  "h04": {
+   "description_es": "Niños huérfanos y abandonados que un juez encontró en Valladolid y metió en la Casa de Misericordia en 1804. No se dan nombres",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Valladolid",
+   "date": "1804",
+   "level": "main",
+   "source": "v04",
+   "page": "imagen 5 (f. 3)"
+  },
+  "g08": {
+   "description_es": "Mendigos de Madrid en abril de 1808. No se dan nombres ni cuántos eran",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Madrid",
+   "date": "1808",
+   "level": "main",
+   "source": "m08",
+   "page": "imagen 1 (f. 299)"
+  },
+  "cco": {
+   "description_es": "Cárcel de Corte de Madrid",
+   "type": "prison",
+   "sex": "mixed",
+   "place": "Madrid",
+   "date": "1811",
+   "level": "connected",
+   "source": "lev",
+   "page": "imágenes 4 y 6-8"
+  },
+  "cvi": {
+   "description_es": "Cárcel de Villa de Madrid",
+   "type": "prison",
+   "sex": "mixed",
+   "place": "Madrid",
+   "date": "1811",
+   "level": "connected",
+   "source": "lev",
+   "page": "imágenes 4-5 y 9-11"
+  },
+  "l92": {
+   "description_es": "Los 92 hombres y niños presos en Madrid por la leva de octubre de 1811: 37 en la Cárcel de Corte y 55 en la de Villa. Los de la Cárcel de Villa se dan uno a uno en otra tanda",
+   "type": "people_named_together",
+   "sex": "male",
+   "place": "Madrid",
+   "date": "1811",
+   "level": "main",
+   "source": "lev",
+   "page": "imágenes 4-11"
+  },
+  "g11": {
+   "description_es": "Mendigos de Madrid en diciembre de 1811. Muchos habían llegado de fuera. No se dan nombres ni cuántos eran",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Madrid",
+   "date": "1811",
+   "level": "main",
+   "source": "b11",
+   "page": "imagen 3 (f. 157)"
+  },
+  "g14": {
+   "description_es": "Personas a las que Antonio Amat procesó en 1814 y 1815 por el encargo del rey. No se dan nombres ni cuántas eran",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Madrid",
+   "date": "1814..1815",
+   "level": "main",
+   "source": "a14",
+   "page": "imagen 10 (f. 1579)"
+  },
+  "g27": {
+   "description_es": "Mendigos que pedían por Palaciosrubios (Salamanca) en 1827. No se dan nombres ni cuántos eran",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Palaciosrubios",
+   "date": "1827",
+   "level": "main",
+   "source": "p27",
+   "page": "imagen 7 (f. 4)"
+  },
+  "g29": {
+   "description_es": "Voluntarios realistas a los que algunos jueces procesaban “en concepto de vagos” en 1829. No se dan nombres ni cuántos eran",
+   "type": "people_named_together",
+   "sex": "male",
+   "date": "1829",
+   "level": "main",
+   "source": "v29",
+   "page": "imagen 7 (f. 4)"
+  },
+  "g33": {
+   "description_es": "Mendigos de Valladolid en septiembre de 1833, cuando se temía el cólera. No se dan nombres",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Valladolid",
+   "date": "1833",
+   "level": "main",
+   "source": "c33",
+   "page": "imagen 2 (f. 2)"
+  },
+  "p33": {
+   "description_es": "Cuarenta presidiarios que limpiaban las calles de Valladolid en 1833. No se dan nombres",
+   "type": "people_named_together",
+   "sex": "male",
+   "place": "Valladolid",
+   "date": "1833",
+   "level": "main",
+   "source": "c33",
+   "page": "imagen 2 (f. 2)"
+  }
+ },
+ "events": {
+  "e04": {
+   "title_es": "Valladolid acuerda mandar a la leva a los vagos y a los mendigos que podrían trabajar",
+   "type": "MEASURE",
+   "date": "1804-05-05..1804-06-18",
+   "place": "Valladolid",
+   "place_role": "took_effect",
+   "reality": "ordered",
+   "level": "main",
+   "source": "v04",
+   "page": "imágenes 3-13 (ff. 2-7)",
+   "description_es": "El conde de Montarco, gobernador del Consejo, pide que el intendente, los jueces del crimen, el juez de vagos y el alcalde mayor se pongan de acuerdo. Los llama “usurpadores” de la ayuda que debían recibir los pobres de verdad. El juez de vagos cuenta lo que ya hacía. Mandaba al ejército a los que servían, echaba de la ciudad a los mendigos de fuera y metía a los niños huérfanos en la Casa de Misericordia. En junio los jueces deciden recoger a vagos y mendigos y entregarlos al intendente.",
+   "date_kind": "duration",
+   "places_affected": [
+    {
+     "place": "Valladolid"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "MOV.VAGRANT"
+    },
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "group_code": "MOV.VAGRANT"
+    },
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "group_code": "MOV.BEGGAR"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "e08": {
+   "title_es": "En Madrid prohíben a los mendigos salir del albergue, por miedo a que extiendan rumores",
+   "type": "RULE",
+   "date": "1808-04-20..1808-04-21",
+   "place": "Madrid",
+   "place_role": "took_effect",
+   "reality": "ordered",
+   "level": "main",
+   "source": "m08",
+   "page": "imágenes 1-4 (ff. 299-301)",
+   "description_es": "Arias Mon escribe a los alcaldes que por medio de los mendigos se quieren repartir noticias contra el gobierno. No deben salir de día ni de noche. A cambio, cada alcalde tiene que darles algo para que no mueran de hambre. La Sala contesta que lo hará siempre que le den dinero para mantenerlos.",
+   "date_kind": "duration",
+   "places_affected": [
+    {
+     "place": "Madrid"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "MOV.BEGGAR"
+    },
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "group_code": "MOV.BEGGAR"
+    },
+    {
+     "domain": "life_body",
+     "direction": "mixed",
+     "mechanism": "assist",
+     "basis": "text",
+     "group_code": "MOV.BEGGAR"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "l11": {
+   "title_es": "La policía llena las cárceles de Madrid en una leva general y 92 hombres y niños siguen presos",
+   "type": "MEASURE",
+   "date": "1811-10-06..1811-10-29",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "lev",
+   "page": "imágenes 1-13 (ff. 263-270)",
+   "description_es": "El Ministerio de Policía detiene a mucha gente y suelta a quienes “á primer exâmen no aparecian sospechosas”. Los demás siguen en las cárceles de Corte y de Villa. Las listas del 8 de octubre dan 37 nombres en una y 55 en otra, con edad, estado y casa. El más joven, Pedro Lobo, tiene doce años, y el mayor, Manuel Pérez, sesenta y tres. Todos tienen dónde dormir. La Sala examina la conducta de cada uno. A finales de mes dice que no sabe qué hacer con los que no se han librado de la nota de vagos.",
+   "date_kind": "duration",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "MOV.VAGRANT"
+    },
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "group_code": "MOV.VAGRANT"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "d11": {
+   "title_es": "De los 92 presos de la leva de Madrid, los jueces solo llaman vagos a siete",
+   "type": "PROSECUTION",
+   "date": "1811-11-01..1811-11-27",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "source": "lev",
+   "page": "imágenes 14-19 (ff. 271-275)",
+   "description_es": "El ministro quiere saber cuántos son “verdaderos vagos”. Cuatro jueces dan siete nombres. Dos son extranjeros, y el más joven tiene dieciséis años. No pueden mandarlos al ejército, y los hospicios no tienen con qué mantenerlos. El 18 de noviembre el duque de Santafé permite enviarlos al Presidio del Prado el tiempo que la Sala quiera. El 27 los jueces acuerdan tratarlo en cada sala. El expediente acaba ahí y no dice si fueron.",
+   "date_kind": "duration",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "LEG.PRISONER"
+    },
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "group_code": "LEG.PRISONER"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "m11": {
+   "title_es": "Madrid da dos días a los mendigos de fuera para irse y exige licencia a los demás",
+   "type": "RULE",
+   "date": "1811-12-07",
+   "place": "Madrid",
+   "place_role": "took_effect",
+   "reality": "ordered",
+   "level": "main",
+   "source": "b11",
+   "page": "imágenes 1-3 (ff. 156-157)",
+   "description_es": "El corregidor García de la Prada dice que hay demasiados “vagos que con título de pobres necesitados” piden en calles, iglesias y paseos. Los de fuera tienen 48 horas para marcharse. Los de Madrid solo podrán pedir con licencia suya, y nunca de noche, en los paseos ni a la puerta de los teatros. A los leprosos y enfermos contagiosos no se la dará. Quien impida una detención por pena también irá preso.",
+   "places_affected": [
+    {
+     "place": "Madrid"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "group_code": "MOV.BEGGAR"
+    },
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "group_code": "MOV.BEGGAR"
+    },
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "MOV.BEGGAR"
+    },
+    {
+     "domain": "occupation",
+     "direction": "mixed",
+     "mechanism": "demand_proof",
+     "basis": "text",
+     "group_code": "MOV.BEGGAR"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "a14": {
+   "title_es": "El rey encarga a Antonio Amat detener a bandidos, contrabandistas, vagos y “personas sediciosas”",
+   "type": "RULE",
+   "date": "1814-11-27",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "a14",
+   "page": "imágenes 1-9 (ff. 1573-1578)",
+   "description_es": "Amat ya perseguía a gente en Toledo y Ciudad Real, y quiere hacerlo en Madrid y su provincia. El rey manda que le ayuden jueces, soldados y las viejas hermandades. Él pide por su nombre a un alguacil y cuatro porteros. El gobernador de la Sala le contesta que no puede elegir a los hombres del tribunal, y que diga antes qué noticias quiere de los alcaldes de barrio.",
+   "places_affected": [
+    {
+     "place": "Madrid"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "MOV.VAGRANT"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "a15": {
+   "title_es": "El rey quita a Amat las causas que abrió y manda a la Sala juzgar las quejas contra él",
+   "type": "JURISDICTION",
+   "date": "1815-07-16..1815-07-29",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "a14",
+   "page": "imágenes 10-13 (ff. 1579-1582)",
+   "description_es": "Han pasado menos de ocho meses. La Sala de Alcaldes se queda con todas las causas de los que Amat procesó y con las quejas dadas contra él. Ni el corregidor de Toledo ni otro tribunal pueden seguir con ellas. El escribano va tres veces a su casa y la criada dice que no está. El 29 de julio se lo notifica en persona. Los papeles no cuentan quién se quejó ni de qué.",
+   "date_kind": "duration",
+   "places_affected": [
+    {
+     "place": "Madrid"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "c17": {
+   "title_es": "A Francisco Camaño le dan diez días para irse de Madrid por no tener casa ni de qué vivir",
+   "type": "MEASURE",
+   "date": "1817-01-28..1817-02-04",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "ordered",
+   "level": "main",
+   "source": "c17",
+   "page": "imágenes 1-3 (f. 799)",
+   "description_es": "La Sala de Alcaldes había escrito sobre él el 28 de enero. José Manuel de Arjona, juez de la Comisión de Vagos, contesta el 3 de febrero que le ha mandado salir. La Sala guarda el aviso. No hay ninguna palabra de Camaño ni se dice de dónde era.",
+   "date_kind": "duration",
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "group_code": "MOV.VAGRANT"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "r25": {
+   "title_es": "El rey vuelve a las leyes antiguas contra los vagos y pide castigarlos más deprisa",
+   "type": "RULE",
+   "date": "1825-12-03",
+   "place": "Madrid",
+   "place_role": "took_effect",
+   "reality": "ordered",
+   "level": "main",
+   "source": "r25",
+   "page": "imágenes 1-7 (ff. 1-4)",
+   "description_es": "En agosto de 1825 el Gobierno había dado una orden nueva sobre vagos. El Consejo no la ve clara y consulta el 9 de noviembre. El rey le da la razón. No cambiará las leyes que hay, pero quiere que se cumplan con más actividad. La Chancillería de Valladolid lo copia el 15 de diciembre para sus pueblos. Estos papeles no dicen qué mandaba la orden de agosto.",
+   "places_affected": [
+    {
+     "place": "Valladolid"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "maintains",
+     "mechanism": "punish",
+     "basis": "text",
+     "group_code": "MOV.VAGRANT"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "p27": {
+   "title_es": "Los alcaldes de Palaciosrubios piden encerrar a los mendigos y derribar las ruinas donde se duerme",
+   "type": "RULE",
+   "date": "1827-07-04..1827-07-26",
+   "place": "Palaciosrubios",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "source": "p27",
+   "page": "imágenes 1-10 (ff. 1-5)",
+   "description_es": "La Chancillería ha mandado buscar malhechores. Los alcaldes contestan que no han visto ninguno desde mayo de 1826, cuando dos hombres robaron seis mulas y mataron a un joven. Pero les parece que hay demasiados mendigos y que estarían mejor trabajando en casas de misericordia. Piden derribar una ermita en Villaflores, un convento en Zorita de la Frontera y un castillo entre Horcajo de las Torres y Rasueros. El fiscal lo pasa al gobernador de Salamanca.",
+   "date_kind": "duration",
+   "places_affected": [
+    {
+     "place": "Palaciosrubios"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "MOV.BEGGAR"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "v29": {
+   "title_es": "Los voluntarios realistas que no trabajan solo podrán ser juzgados como vagos si su jefe los echa",
+   "type": "RULE",
+   "date": "1829-11-06..1829-11-27",
+   "place": "Madrid",
+   "place_role": "took_effect",
+   "reality": "ordered",
+   "level": "main",
+   "source": "v29",
+   "page": "imágenes 1-9 (ff. 1-5)",
+   "description_es": "Los jueces de algunos pueblos procesaban como vagos a hombres de esta milicia del rey. El jefe del cuerpo en Valencia se quejó. El rey dispone que el juez mande las pruebas al jefe, que el jefe lo despida y que después lo juzguen como a cualquier vago. La Chancillería de Valladolid lo recibe en noviembre y lo manda a sus pueblos.",
+   "date_kind": "duration",
+   "places_affected": [
+    {
+     "place": "Valladolid"
+    },
+    {
+     "place": "Valencia"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "mixed",
+     "mechanism": "protect",
+     "basis": "text",
+     "group_code": "MOV.VAGRANT"
+    }
+   ],
+   "speaker": "administration"
+  },
+  "c33": {
+   "title_es": "Con el cólera cerca, Valladolid cierra la puerta a los mendigos de fuera",
+   "type": "RULE",
+   "date": "1833-09-16",
+   "place": "Valladolid",
+   "place_role": "took_effect",
+   "reality": "ordered",
+   "level": "main",
+   "source": "c33",
+   "page": "imágenes 2-3 (f. 2)",
+   "description_es": "El duque de Castro-Terreño publica ocho reglas de limpieza. La cuarta no deja entrar ni quedarse a mendigos que lleven menos de dos años en la ciudad. Los demás tendrán que llevar un papel del cura, del alcalde de barrio y de un policía. Debe decir que son pobres de verdad, que se portan bien y que no pueden trabajar. La séptima manda recoger la basura con cuarenta presidiarios.",
+   "places_affected": [
+    {
+     "place": "Valladolid"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "group_code": "MOV.BEGGAR"
+    },
+    {
+     "domain": "occupation",
+     "direction": "mixed",
+     "mechanism": "demand_proof",
+     "basis": "text",
+     "group_code": "MOV.BEGGAR"
+    },
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "group_code": "LEG.PRISONER"
+    }
+   ],
+   "speaker": "administration"
+  }
+ },
+ "claims": [
+  {
+   "subject": "g04",
+   "predicate": "takes_part_in",
+   "source": "v04",
+   "page": "imagen 5 (f. 3)",
+   "object": "e04",
+   "value": "victim",
+   "date": "1804-05-09",
+   "date_kind": "scope_only",
+   "speaker": "judge",
+   "harms": [
+    {
+     "code": "forced_labour"
+    },
+    {
+     "code": "expulsion"
+    }
+   ],
+   "quote": "destinar alas armas las personas utiles que he creido lo merecian, hacer salir del pueblo los mendigos que no son vecinos de el"
+  },
+  {
+   "subject": "g04",
+   "predicate": "group",
+   "source": "v04",
+   "page": "imagen 3 (f. 2)",
+   "value": "MOV.VAGRANT",
+   "term": "vagos y mendigos voluntarios",
+   "stance": "affirms",
+   "grounds": [
+    "way_of_life"
+   ],
+   "date": "1804-05-05",
+   "quote": "vagos y mendigos voluntarios ā la leva, como usurpadores del auxilio que pueden lograr los verdaderos indigentes",
+   "speaker": "administration"
+  },
+  {
+   "subject": "g04",
+   "predicate": "group",
+   "source": "v04",
+   "page": "imagen 5 (f. 3)",
+   "value": "MOV.BEGGAR",
+   "term": "mendigos que no son vecinos",
+   "stance": "affirms",
+   "grounds": [
+    "residence"
+   ],
+   "date": "1804-05-09",
+   "speaker": "judge",
+   "quote": "los mendigos que no son vecinos de el"
+  },
+  {
+   "subject": "h04",
+   "predicate": "takes_part_in",
+   "source": "v04",
+   "page": "imagen 5 (f. 3)",
+   "object": "e04",
+   "value": "affected",
+   "date": "1804-05-09",
+   "date_kind": "scope_only",
+   "speaker": "judge",
+   "quote": "recoger en la casa de Misericordia los niños huerfanos que he hallado abandonados, y son naturales de este Ovispado"
+  },
+  {
+   "subject": "g04",
+   "predicate": "other",
+   "source": "v04",
+   "page": "imagen 5 (f. 3)",
+   "value": "A nadie lo había mandado a obras públicas, porque no las había en la ciudad ni cerca",
+   "date": "1804-05-09",
+   "date_kind": "scope_only",
+   "speaker": "judge",
+   "quote": "No he destinado â travajos publicos por que no los hai"
+  },
+  {
+   "subject": "ber",
+   "predicate": "occupation",
+   "source": "v04",
+   "page": "imagen 12 (f. 6v)",
+   "value": "Juez de vagos",
+   "term": "Juez de vagos",
+   "date": "1804-06-16",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ber",
+   "predicate": "takes_part_in",
+   "source": "v04",
+   "page": "imágenes 5 y 13",
+   "object": "e04",
+   "value": "enforcer",
+   "date": "1804-05-09..1804-06-18",
+   "date_kind": "several_dates",
+   "speaker": "self"
+  },
+  {
+   "subject": "fmu",
+   "predicate": "occupation",
+   "source": "v04",
+   "page": "imagen 9 (f. 5)",
+   "value": "Intendente interino",
+   "term": "Yntendente Interino",
+   "date": "1804-05-12",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fmu",
+   "predicate": "takes_part_in",
+   "source": "v04",
+   "page": "imagen 9 (f. 5)",
+   "object": "e04",
+   "value": "petitioner",
+   "date": "1804-05-02..1804-05-12",
+   "date_kind": "several_dates",
+   "speaker": "self"
+  },
+  {
+   "subject": "mtr",
+   "predicate": "occupation",
+   "source": "v04",
+   "page": "imagen 9 (f. 5)",
+   "value": "Gobernador del Consejo",
+   "term": "Governador del consejo",
+   "date": "1804-05-05",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mtr",
+   "predicate": "takes_part_in",
+   "source": "v04",
+   "page": "imagen 3 (f. 2)",
+   "object": "e04",
+   "value": "author",
+   "date": "1804-05-05",
+   "speaker": "self"
+  },
+  {
+   "subject": "g08",
+   "predicate": "takes_part_in",
+   "source": "m08",
+   "page": "imagen 1 (f. 299)",
+   "object": "e08",
+   "value": "affected",
+   "date": "1808-04-20",
+   "quote": "que los pobres mendigos que haya en cada uno no salgan de sus albergues de dia ni de noche",
+   "speaker": "administration"
+  },
+  {
+   "subject": "g08",
+   "predicate": "group",
+   "source": "m08",
+   "page": "imagen 1 (f. 299)",
+   "value": "MOV.BEGGAR",
+   "term": "pobres mendigos",
+   "stance": "affirms",
+   "grounds": [
+    "poverty"
+   ],
+   "date": "1808-04-20",
+   "quote": "pobres mendigos",
+   "speaker": "administration"
+  },
+  {
+   "subject": "g08",
+   "predicate": "called",
+   "source": "m08",
+   "page": "imagen 1 (f. 299)",
+   "value": "Gentes miserables por las que se extienden noticias contra el gobierno",
+   "term": "gentes miserables",
+   "stance": "affirms",
+   "grounds": [
+    "conduct",
+    "poverty"
+   ],
+   "modality": "alleged",
+   "date": "1808-04-20",
+   "quote": "por medio de estas gentes miserables se procuran esparcir especies sediciosas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ari",
+   "predicate": "occupation",
+   "source": "m08",
+   "page": "imagen 4 (f. 301v)",
+   "value": "Decano del Consejo",
+   "term": "Decano del Consejo",
+   "date": "1808-04-21",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ari",
+   "predicate": "takes_part_in",
+   "source": "m08",
+   "page": "imagen 1 (f. 299)",
+   "object": "e08",
+   "value": "author",
+   "date": "1808-04-20",
+   "speaker": "self",
+   "note": "Firma solo “Arias Mon”. El nombre Antonio está en la ficha del catálogo."
+  },
+  {
+   "subject": "l92",
+   "predicate": "size",
+   "source": "lev",
+   "page": "imágenes 6-11",
+   "date": "1811-10-08",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "92 person",
+     "origin": "calculated",
+     "formula": "37 de la lista de la Cárcel de Corte más 55 de la lista de la Cárcel de Villa"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "subject": "l92",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 2 (f. 264)",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-06",
+   "quote": "permanecen aun en ambas Carceles las comprehendidas en la lista",
+   "speaker": "administration"
+  },
+  {
+   "subject": "l92",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 12 (f. 270)",
+   "value": "MOV.VAGRANT",
+   "term": "sospechosos de vagancia",
+   "stance": "doubts",
+   "modality": "alleged",
+   "date": "1811-10",
+   "speaker": "judge",
+   "quote": "la lista de los sospechosos de vagancia"
+  },
+  {
+   "subject": "l92",
+   "predicate": "charged_with",
+   "source": "lev",
+   "page": "imagen 12 (f. 270)",
+   "object": "l11",
+   "value": "Sospechosos de ser vagos",
+   "offences": [
+    {
+     "code": "vagrancy"
+    }
+   ],
+   "modality": "alleged",
+   "date": "1811-10",
+   "speaker": "judge",
+   "quote": "la lista de los sospechosos de vagancia"
+  },
+  {
+   "subject": "l92",
+   "predicate": "other",
+   "source": "lev",
+   "page": "imagen 12 (f. 270)",
+   "value": "A los que los jueces no vieron vagos los soltaron. No dice sus nombres",
+   "date": "1811-10",
+   "date_kind": "scope_only",
+   "speaker": "judge",
+   "quote": "fueron absueltos los q.e se consideraron libres dela nota de vagos"
+  },
+  {
+   "subject": "pin",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "24",
+   "date": "1811-10-08",
+   "quote": "José Pinto 24.a.s solt.o vive C.e dela Arganzuela n.o 3. Quartel de S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pin",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "José Pinto 24.a.s solt.o vive C.e dela Arganzuela n.o 3. Quartel de S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pin",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "José Pinto 24.a.s solt.o vive C.e dela Arganzuela n.o 3. Quartel de S.n Fran.co",
+   "note": "Calle de la Arganzuela, 3.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pin",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "José Pinto 24.a.s solt.o vive C.e dela Arganzuela n.o 3. Quartel de S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pin",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "José Pinto 24.a.s solt.o vive C.e dela Arganzuela n.o 3. Quartel de S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pin",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pin",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "José Pinto 24.a.s solt.o vive C.e dela Arganzuela n.o 3. Quartel de S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lob",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "12",
+   "date": "1811-10-08",
+   "quote": "Pedro Lobo. 12.a.s vive C.e de Toledo n.o 6. S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lob",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Pedro Lobo. 12.a.s vive C.e de Toledo n.o 6. S.n Fran.co",
+   "note": "Calle de Toledo, 6.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lob",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Pedro Lobo. 12.a.s vive C.e de Toledo n.o 6. S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lob",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Pedro Lobo. 12.a.s vive C.e de Toledo n.o 6. S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lob",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lob",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Pedro Lobo. 12.a.s vive C.e de Toledo n.o 6. S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bue",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "19",
+   "date": "1811-10-08",
+   "quote": "Juan Bueno 19.a.s S.ro vive C.e dela Paloma n.o 3. S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bue",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Juan Bueno 19.a.s S.ro vive C.e dela Paloma n.o 3. S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bue",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Juan Bueno 19.a.s S.ro vive C.e dela Paloma n.o 3. S.n Fran.co",
+   "note": "Calle de la Paloma, 3.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bue",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Juan Bueno 19.a.s S.ro vive C.e dela Paloma n.o 3. S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bue",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Juan Bueno 19.a.s S.ro vive C.e dela Paloma n.o 3. S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bue",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bue",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Juan Bueno 19.a.s S.ro vive C.e dela Paloma n.o 3. S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vaa",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "25",
+   "date": "1811-10-08",
+   "quote": "Ant.o Valveri: 25 a.s cas.do vive C.e dela Argan.la n.o 11 S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vaa",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "casado",
+   "date": "1811-10-08",
+   "quote": "Ant.o Valveri: 25 a.s cas.do vive C.e dela Argan.la n.o 11 S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vaa",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Ant.o Valveri: 25 a.s cas.do vive C.e dela Argan.la n.o 11 S.n Fran.co",
+   "note": "Calle de la Arganzuela, 11.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vaa",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Ant.o Valveri: 25 a.s cas.do vive C.e dela Argan.la n.o 11 S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vaa",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Ant.o Valveri: 25 a.s cas.do vive C.e dela Argan.la n.o 11 S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vaa",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vaa",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Ant.o Valveri: 25 a.s cas.do vive C.e dela Argan.la n.o 11 S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "var",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "20",
+   "date": "1811-10-08",
+   "quote": "Ramon Valveri. 20 a.s solt.o vive C.e la Paloma n.o 3 S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "var",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Ramon Valveri. 20 a.s solt.o vive C.e la Paloma n.o 3 S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "var",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Ramon Valveri. 20 a.s solt.o vive C.e la Paloma n.o 3 S.n Fran.co",
+   "note": "Calle de la Paloma, 3.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "var",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Ramon Valveri. 20 a.s solt.o vive C.e la Paloma n.o 3 S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "var",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Ramon Valveri. 20 a.s solt.o vive C.e la Paloma n.o 3 S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "var",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "var",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Ramon Valveri. 20 a.s solt.o vive C.e la Paloma n.o 3 S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rod",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "34",
+   "date": "1811-10-08",
+   "quote": "Man.l Rodrig.z 34 a.s casd.o Red de S.n Luis Posada dela Gallega.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rod",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "casado",
+   "date": "1811-10-08",
+   "quote": "Man.l Rodrig.z 34 a.s casd.o Red de S.n Luis Posada dela Gallega.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rod",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Man.l Rodrig.z 34 a.s casd.o Red de S.n Luis Posada dela Gallega.",
+   "note": "Red de San Luis, en la posada de la Gallega.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rod",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Man.l Rodrig.z 34 a.s casd.o Red de S.n Luis Posada dela Gallega.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rod",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Man.l Rodrig.z 34 a.s casd.o Red de S.n Luis Posada dela Gallega.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rod",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rod",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Man.l Rodrig.z 34 a.s casd.o Red de S.n Luis Posada dela Gallega.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cei",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "18",
+   "date": "1811-10-08",
+   "quote": "José Ceira 18 a.s solt.o vive Cruz del Espiritu S.to frente ala del Rubio Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cei",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "José Ceira 18 a.s solt.o vive Cruz del Espiritu S.to frente ala del Rubio Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cei",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "José Ceira 18 a.s solt.o vive Cruz del Espiritu S.to frente ala del Rubio Maravillas",
+   "note": "Calle de la Cruz del Espíritu Santo.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cei",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "José Ceira 18 a.s solt.o vive Cruz del Espiritu S.to frente ala del Rubio Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cei",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "José Ceira 18 a.s solt.o vive Cruz del Espiritu S.to frente ala del Rubio Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cei",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cei",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "José Ceira 18 a.s solt.o vive Cruz del Espiritu S.to frente ala del Rubio Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ort",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "22",
+   "date": "1811-10-08",
+   "quote": "Bruno Ortega 22.a.s solt.o C.e de Juanelo n.o 17. S.n Ysidro",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ort",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Bruno Ortega 22.a.s solt.o C.e de Juanelo n.o 17. S.n Ysidro",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ort",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Bruno Ortega 22.a.s solt.o C.e de Juanelo n.o 17. S.n Ysidro",
+   "note": "Calle de Juanelo, 17.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ort",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Bruno Ortega 22.a.s solt.o C.e de Juanelo n.o 17. S.n Ysidro",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ort",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Bruno Ortega 22.a.s solt.o C.e de Juanelo n.o 17. S.n Ysidro",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ort",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ort",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Bruno Ortega 22.a.s solt.o C.e de Juanelo n.o 17. S.n Ysidro",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bar",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "16",
+   "date": "1811-10-08",
+   "quote": "Luis Barrero 16.a.s solt.o C.e dela Magdalena frente ala Cochera de Portazgo.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bar",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Luis Barrero 16.a.s solt.o C.e dela Magdalena frente ala Cochera de Portazgo.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bar",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Luis Barrero 16.a.s solt.o C.e dela Magdalena frente ala Cochera de Portazgo.",
+   "note": "Calle de la Magdalena.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bar",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Luis Barrero 16.a.s solt.o C.e dela Magdalena frente ala Cochera de Portazgo.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bar",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Luis Barrero 16.a.s solt.o C.e dela Magdalena frente ala Cochera de Portazgo.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bar",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bar",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Luis Barrero 16.a.s solt.o C.e dela Magdalena frente ala Cochera de Portazgo.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mil",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "20",
+   "date": "1811-10-08",
+   "quote": "Julian Millan 20.a.s solt.o C.e Regeros n.o 7. Barquillo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mil",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Julian Millan 20.a.s solt.o C.e Regeros n.o 7. Barquillo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mil",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Julian Millan 20.a.s solt.o C.e Regeros n.o 7. Barquillo",
+   "note": "Calle de Regueros, 7.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mil",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Julian Millan 20.a.s solt.o C.e Regeros n.o 7. Barquillo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mil",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Julian Millan 20.a.s solt.o C.e Regeros n.o 7. Barquillo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mil",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mil",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Julian Millan 20.a.s solt.o C.e Regeros n.o 7. Barquillo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "flo",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "57",
+   "date": "1811-10-08",
+   "quote": "Ant.o Florencio Martin: 57 a.s viudo C.e del Aguila en el Juego de Vochas S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "flo",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "viudo",
+   "date": "1811-10-08",
+   "quote": "Ant.o Florencio Martin: 57 a.s viudo C.e del Aguila en el Juego de Vochas S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "flo",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Ant.o Florencio Martin: 57 a.s viudo C.e del Aguila en el Juego de Vochas S.n Fran.co",
+   "note": "Calle del Águila, en el juego de bochas.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "flo",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Ant.o Florencio Martin: 57 a.s viudo C.e del Aguila en el Juego de Vochas S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "flo",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Ant.o Florencio Martin: 57 a.s viudo C.e del Aguila en el Juego de Vochas S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "flo",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "flo",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Ant.o Florencio Martin: 57 a.s viudo C.e del Aguila en el Juego de Vochas S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "die",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "42",
+   "date": "1811-10-08",
+   "quote": "Fran.co Diez 42.a.s viudo C.e de Buenavista n.o 6. Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "die",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "viudo",
+   "date": "1811-10-08",
+   "quote": "Fran.co Diez 42.a.s viudo C.e de Buenavista n.o 6. Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "die",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Fran.co Diez 42.a.s viudo C.e de Buenavista n.o 6. Avapies",
+   "note": "Calle de Buenavista, 6.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "die",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Fran.co Diez 42.a.s viudo C.e de Buenavista n.o 6. Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "die",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Fran.co Diez 42.a.s viudo C.e de Buenavista n.o 6. Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "die",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "die",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Fran.co Diez 42.a.s viudo C.e de Buenavista n.o 6. Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pos",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "22",
+   "date": "1811-10-08",
+   "quote": "Juan Posada 22 a.s solt.o Posada dela Gallega Red de S.n Luis",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pos",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Juan Posada 22 a.s solt.o Posada dela Gallega Red de S.n Luis",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pos",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Juan Posada 22 a.s solt.o Posada dela Gallega Red de S.n Luis",
+   "note": "Red de San Luis, en la posada de la Gallega.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pos",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Juan Posada 22 a.s solt.o Posada dela Gallega Red de S.n Luis",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pos",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Juan Posada 22 a.s solt.o Posada dela Gallega Red de S.n Luis",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pos",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "pos",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Juan Posada 22 a.s solt.o Posada dela Gallega Red de S.n Luis",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bra",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "35",
+   "date": "1811-10-08",
+   "quote": "Nicolas Brabo. 35 a.s solt.o C.e de los dos Mancebos al alamillo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bra",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Nicolas Brabo. 35 a.s solt.o C.e de los dos Mancebos al alamillo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bra",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Nicolas Brabo. 35 a.s solt.o C.e de los dos Mancebos al alamillo",
+   "note": "Calle de los Dos Mancebos, junto al Alamillo.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bra",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Nicolas Brabo. 35 a.s solt.o C.e de los dos Mancebos al alamillo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bra",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Nicolas Brabo. 35 a.s solt.o C.e de los dos Mancebos al alamillo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bra",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bra",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Nicolas Brabo. 35 a.s solt.o C.e de los dos Mancebos al alamillo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ser",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "24",
+   "date": "1811-10-08",
+   "quote": "Bernardo Serrano: 24.a.s cas.do Cruz del Espiritu S.to frente ala dela Madera",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ser",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "casado",
+   "date": "1811-10-08",
+   "quote": "Bernardo Serrano: 24.a.s cas.do Cruz del Espiritu S.to frente ala dela Madera",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ser",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Bernardo Serrano: 24.a.s cas.do Cruz del Espiritu S.to frente ala dela Madera",
+   "note": "Calle de la Cruz del Espíritu Santo.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ser",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Bernardo Serrano: 24.a.s cas.do Cruz del Espiritu S.to frente ala dela Madera",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ser",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Bernardo Serrano: 24.a.s cas.do Cruz del Espiritu S.to frente ala dela Madera",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ser",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ser",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 6",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Bernardo Serrano: 24.a.s cas.do Cruz del Espiritu S.to frente ala dela Madera",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sua",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "30",
+   "date": "1811-10-08",
+   "quote": "Miguel Suarez. 30.a.s solt.o C.e dela Zarza sin salida n.o 19 Maravillas.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sua",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Miguel Suarez. 30.a.s solt.o C.e dela Zarza sin salida n.o 19 Maravillas.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sua",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Miguel Suarez. 30.a.s solt.o C.e dela Zarza sin salida n.o 19 Maravillas.",
+   "note": "Calle de la Zarza, 19, sin salida.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sua",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Miguel Suarez. 30.a.s solt.o C.e dela Zarza sin salida n.o 19 Maravillas.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sua",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Miguel Suarez. 30.a.s solt.o C.e dela Zarza sin salida n.o 19 Maravillas.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sua",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "sua",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Miguel Suarez. 30.a.s solt.o C.e dela Zarza sin salida n.o 19 Maravillas.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gmz",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "34",
+   "date": "1811-10-08",
+   "quote": "Gavino Martinez 34 a.s cas.do Cruz del Espiritu S.to n.o 2[…] Maravillas.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gmz",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "casado",
+   "date": "1811-10-08",
+   "quote": "Gavino Martinez 34 a.s cas.do Cruz del Espiritu S.to n.o 2[…] Maravillas.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gmz",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Gavino Martinez 34 a.s cas.do Cruz del Espiritu S.to n.o 2[…] Maravillas.",
+   "note": "Calle de la Cruz del Espíritu Santo.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gmz",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Gavino Martinez 34 a.s cas.do Cruz del Espiritu S.to n.o 2[…] Maravillas.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gmz",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Gavino Martinez 34 a.s cas.do Cruz del Espiritu S.to n.o 2[…] Maravillas.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gmz",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gmz",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Gavino Martinez 34 a.s cas.do Cruz del Espiritu S.to n.o 2[…] Maravillas.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "orz",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "46",
+   "date": "1811-10-08",
+   "quote": "Fran.co Ortiz 46.a.s cas.do Cruz del Espiritu S.to contiguo ala taona de Cortina. Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "orz",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "casado",
+   "date": "1811-10-08",
+   "quote": "Fran.co Ortiz 46.a.s cas.do Cruz del Espiritu S.to contiguo ala taona de Cortina. Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "orz",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Fran.co Ortiz 46.a.s cas.do Cruz del Espiritu S.to contiguo ala taona de Cortina. Maravillas",
+   "note": "Calle de la Cruz del Espíritu Santo, junto a una tahona.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "orz",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Fran.co Ortiz 46.a.s cas.do Cruz del Espiritu S.to contiguo ala taona de Cortina. Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "orz",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Fran.co Ortiz 46.a.s cas.do Cruz del Espiritu S.to contiguo ala taona de Cortina. Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "orz",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "orz",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Fran.co Ortiz 46.a.s cas.do Cruz del Espiritu S.to contiguo ala taona de Cortina. Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vil",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "19",
+   "date": "1811-10-08",
+   "quote": "José Villa: 19 a.s solt.o C.e dela fé frente la tienda Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vil",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "José Villa: 19 a.s solt.o C.e dela fé frente la tienda Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vil",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "José Villa: 19 a.s solt.o C.e dela fé frente la tienda Avapies",
+   "note": "Calle de la Fe, frente a la tienda.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vil",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "José Villa: 19 a.s solt.o C.e dela fé frente la tienda Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vil",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "José Villa: 19 a.s solt.o C.e dela fé frente la tienda Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vil",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vil",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "José Villa: 19 a.s solt.o C.e dela fé frente la tienda Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vil",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "object": "d11",
+   "value": "accused",
+   "date": "1811-11-06..1811-11-14",
+   "speaker": "judge",
+   "quote": "Josef Villa n.l de Madrid de 19 a.s",
+   "outcomes": [
+    {
+     "code": "no_known_end"
+    }
+   ],
+   "note": "Lo pone en la lista el alcalde Labandero. La lista se manda como “verdaderos vagos”. No hay sentencia en el expediente.",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "vil",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "value": "MOV.VAGRANT",
+   "term": "la Sala conceptuar ser vagos",
+   "stance": "affirms",
+   "modality": "alleged",
+   "date": "1811-11-06..1811-11-14",
+   "speaker": "judge",
+   "quote": "Josef Villa n.l de Madrid de 19 a.s",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "tor",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "20",
+   "date": "1811-10-08",
+   "quote": "Ramon Tordura: 20.a.s solt.o C.e dela Palma C.a de […] monta Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tor",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Ramon Tordura: 20.a.s solt.o C.e dela Palma C.a de […] monta Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tor",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Ramon Tordura: 20.a.s solt.o C.e dela Palma C.a de […] monta Maravillas",
+   "note": "Calle de la Palma.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tor",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Ramon Tordura: 20.a.s solt.o C.e dela Palma C.a de […] monta Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tor",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Ramon Tordura: 20.a.s solt.o C.e dela Palma C.a de […] monta Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tor",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tor",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Ramon Tordura: 20.a.s solt.o C.e dela Palma C.a de […] monta Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "msr",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "33",
+   "date": "1811-10-08",
+   "quote": "Man.l Serrano: 33.a.s cas.do forastero vive Casa de su herm.a Antonia C.e de Arganzuela frente la virgen",
+   "speaker": "administration"
+  },
+  {
+   "subject": "msr",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "casado",
+   "date": "1811-10-08",
+   "quote": "Man.l Serrano: 33.a.s cas.do forastero vive Casa de su herm.a Antonia C.e de Arganzuela frente la virgen",
+   "speaker": "administration"
+  },
+  {
+   "subject": "msr",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Man.l Serrano: 33.a.s cas.do forastero vive Casa de su herm.a Antonia C.e de Arganzuela frente la virgen",
+   "note": "Calle de la Arganzuela, en casa de su hermana Antonia.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "msr",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Man.l Serrano: 33.a.s cas.do forastero vive Casa de su herm.a Antonia C.e de Arganzuela frente la virgen",
+   "speaker": "administration"
+  },
+  {
+   "subject": "msr",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Man.l Serrano: 33.a.s cas.do forastero vive Casa de su herm.a Antonia C.e de Arganzuela frente la virgen",
+   "speaker": "administration"
+  },
+  {
+   "subject": "msr",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "msr",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Man.l Serrano: 33.a.s cas.do forastero vive Casa de su herm.a Antonia C.e de Arganzuela frente la virgen",
+   "speaker": "administration"
+  },
+  {
+   "subject": "aro",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "30",
+   "date": "1811-10-08",
+   "quote": "Agustin Rodrig.z 30.a.s solt.o Plazuela del Carmen en la Prenderia S.n Martin",
+   "speaker": "administration"
+  },
+  {
+   "subject": "aro",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Agustin Rodrig.z 30.a.s solt.o Plazuela del Carmen en la Prenderia S.n Martin",
+   "speaker": "administration"
+  },
+  {
+   "subject": "aro",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Agustin Rodrig.z 30.a.s solt.o Plazuela del Carmen en la Prenderia S.n Martin",
+   "note": "Plazuela del Carmen, en la prendería.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "aro",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Agustin Rodrig.z 30.a.s solt.o Plazuela del Carmen en la Prenderia S.n Martin",
+   "speaker": "administration"
+  },
+  {
+   "subject": "aro",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Agustin Rodrig.z 30.a.s solt.o Plazuela del Carmen en la Prenderia S.n Martin",
+   "speaker": "administration"
+  },
+  {
+   "subject": "aro",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "aro",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Agustin Rodrig.z 30.a.s solt.o Plazuela del Carmen en la Prenderia S.n Martin",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cam",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "17",
+   "date": "1811-10-08",
+   "quote": "Fran.co Campa 17.a.s solt.o Plazuela S.to Domingo q.to delos Aguadores Barquillo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cam",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Fran.co Campa 17.a.s solt.o Plazuela S.to Domingo q.to delos Aguadores Barquillo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cam",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Fran.co Campa 17.a.s solt.o Plazuela S.to Domingo q.to delos Aguadores Barquillo",
+   "note": "Plazuela de Santo Domingo, en el cuarto de los aguadores.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cam",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Fran.co Campa 17.a.s solt.o Plazuela S.to Domingo q.to delos Aguadores Barquillo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cam",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Fran.co Campa 17.a.s solt.o Plazuela S.to Domingo q.to delos Aguadores Barquillo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cam",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cam",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Fran.co Campa 17.a.s solt.o Plazuela S.to Domingo q.to delos Aguadores Barquillo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tro",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "43",
+   "date": "1811-10-08",
+   "quote": "Antonio del Tronco 43.a.s solt.o C.e del Relox ala del humilladero n.o 22. S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tro",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Antonio del Tronco 43.a.s solt.o C.e del Relox ala del humilladero n.o 22. S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tro",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Antonio del Tronco 43.a.s solt.o C.e del Relox ala del humilladero n.o 22. S.n Fran.co",
+   "note": "Calle del Reloj, junto a la del Humilladero, 22.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tro",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Antonio del Tronco 43.a.s solt.o C.e del Relox ala del humilladero n.o 22. S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tro",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Antonio del Tronco 43.a.s solt.o C.e del Relox ala del humilladero n.o 22. S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tro",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "tro",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Antonio del Tronco 43.a.s solt.o C.e del Relox ala del humilladero n.o 22. S.n Fran.co",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rey",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "32",
+   "date": "1811-10-08",
+   "quote": "Ysidro Reyes. 32.a.s solt.o C.e de Buena vista n.o 10 Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rey",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Ysidro Reyes. 32.a.s solt.o C.e de Buena vista n.o 10 Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rey",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Ysidro Reyes. 32.a.s solt.o C.e de Buena vista n.o 10 Avapies",
+   "note": "Calle de Buenavista, 10.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rey",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Ysidro Reyes. 32.a.s solt.o C.e de Buena vista n.o 10 Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rey",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Ysidro Reyes. 32.a.s solt.o C.e de Buena vista n.o 10 Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rey",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "rey",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Ysidro Reyes. 32.a.s solt.o C.e de Buena vista n.o 10 Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vio",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "22",
+   "date": "1811-10-08",
+   "quote": "Faustino Biloria 22.a.s cas.do C.e Atocha n.o 10. Avap[…]",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vio",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "casado",
+   "date": "1811-10-08",
+   "quote": "Faustino Biloria 22.a.s cas.do C.e Atocha n.o 10. Avap[…]",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vio",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Faustino Biloria 22.a.s cas.do C.e Atocha n.o 10. Avap[…]",
+   "note": "Calle de Atocha, 10.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vio",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Faustino Biloria 22.a.s cas.do C.e Atocha n.o 10. Avap[…]",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vio",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Faustino Biloria 22.a.s cas.do C.e Atocha n.o 10. Avap[…]",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vio",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vio",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Faustino Biloria 22.a.s cas.do C.e Atocha n.o 10. Avap[…]",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vio",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "object": "d11",
+   "value": "accused",
+   "date": "1811-11-06..1811-11-14",
+   "speaker": "judge",
+   "quote": "Faustino Villoria n.l de Mad.d de 22 a.s",
+   "outcomes": [
+    {
+     "code": "no_known_end"
+    }
+   ],
+   "note": "Lo pone en la lista el alcalde Labandero. La lista se manda como “verdaderos vagos”. No hay sentencia en el expediente.",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "vio",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "value": "MOV.VAGRANT",
+   "term": "la Sala conceptuar ser vagos",
+   "stance": "affirms",
+   "modality": "alleged",
+   "date": "1811-11-06..1811-11-14",
+   "speaker": "judge",
+   "quote": "Faustino Villoria n.l de Mad.d de 22 a.s",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "psu",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "40",
+   "date": "1811-10-08",
+   "quote": "Pedro Suarez 40.a.s solt.o Cruz del Espiritu S.to n.o […] Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "psu",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Pedro Suarez 40.a.s solt.o Cruz del Espiritu S.to n.o […] Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "psu",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Pedro Suarez 40.a.s solt.o Cruz del Espiritu S.to n.o […] Maravillas",
+   "note": "Calle de la Cruz del Espíritu Santo.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "psu",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Pedro Suarez 40.a.s solt.o Cruz del Espiritu S.to n.o […] Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "psu",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Pedro Suarez 40.a.s solt.o Cruz del Espiritu S.to n.o […] Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "psu",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "psu",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Pedro Suarez 40.a.s solt.o Cruz del Espiritu S.to n.o […] Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "apa",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "40",
+   "date": "1811-10-08",
+   "quote": "Ramon Aparicio 40.a.s viudo C.e S.n Damaso n.o 4 S.n Ysidro",
+   "speaker": "administration"
+  },
+  {
+   "subject": "apa",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "viudo",
+   "date": "1811-10-08",
+   "quote": "Ramon Aparicio 40.a.s viudo C.e S.n Damaso n.o 4 S.n Ysidro",
+   "speaker": "administration"
+  },
+  {
+   "subject": "apa",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Ramon Aparicio 40.a.s viudo C.e S.n Damaso n.o 4 S.n Ysidro",
+   "note": "Calle de San Dámaso, 4.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "apa",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Ramon Aparicio 40.a.s viudo C.e S.n Damaso n.o 4 S.n Ysidro",
+   "speaker": "administration"
+  },
+  {
+   "subject": "apa",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Ramon Aparicio 40.a.s viudo C.e S.n Damaso n.o 4 S.n Ysidro",
+   "speaker": "administration"
+  },
+  {
+   "subject": "apa",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "apa",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Ramon Aparicio 40.a.s viudo C.e S.n Damaso n.o 4 S.n Ysidro",
+   "speaker": "administration"
+  },
+  {
+   "subject": "xim",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "53",
+   "date": "1811-10-08",
+   "quote": "Pedro Ximenez: 53 a.s viudo: C.e de Chopa C.a Posada S.n Ysidro",
+   "speaker": "administration"
+  },
+  {
+   "subject": "xim",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "viudo",
+   "date": "1811-10-08",
+   "quote": "Pedro Ximenez: 53 a.s viudo: C.e de Chopa C.a Posada S.n Ysidro",
+   "speaker": "administration"
+  },
+  {
+   "subject": "xim",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Pedro Ximenez: 53 a.s viudo: C.e de Chopa C.a Posada S.n Ysidro",
+   "note": "Calle de Chopa, en la casa posada.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "xim",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Pedro Ximenez: 53 a.s viudo: C.e de Chopa C.a Posada S.n Ysidro",
+   "speaker": "administration"
+  },
+  {
+   "subject": "xim",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Pedro Ximenez: 53 a.s viudo: C.e de Chopa C.a Posada S.n Ysidro",
+   "speaker": "administration"
+  },
+  {
+   "subject": "xim",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "xim",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Pedro Ximenez: 53 a.s viudo: C.e de Chopa C.a Posada S.n Ysidro",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vel",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "28",
+   "date": "1811-10-08",
+   "quote": "Bentura Velada 28 a.s cas.do C.e del Prado frente al Quartel. S.n Geronimo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vel",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "casado",
+   "date": "1811-10-08",
+   "quote": "Bentura Velada 28 a.s cas.do C.e del Prado frente al Quartel. S.n Geronimo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vel",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Bentura Velada 28 a.s cas.do C.e del Prado frente al Quartel. S.n Geronimo",
+   "note": "Calle del Prado, frente al cuartel.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vel",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Bentura Velada 28 a.s cas.do C.e del Prado frente al Quartel. S.n Geronimo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vel",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Bentura Velada 28 a.s cas.do C.e del Prado frente al Quartel. S.n Geronimo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vel",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vel",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Bentura Velada 28 a.s cas.do C.e del Prado frente al Quartel. S.n Geronimo",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mor",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "30",
+   "date": "1811-10-08",
+   "quote": "José Moren: 30.a.s casado Plaza mayor Escalera contigua ala Lonja de D.n José. la Plaza",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mor",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "casado",
+   "date": "1811-10-08",
+   "quote": "José Moren: 30.a.s casado Plaza mayor Escalera contigua ala Lonja de D.n José. la Plaza",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mor",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "José Moren: 30.a.s casado Plaza mayor Escalera contigua ala Lonja de D.n José. la Plaza",
+   "note": "Plaza Mayor, en la escalera junto a la lonja de don José.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mor",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "José Moren: 30.a.s casado Plaza mayor Escalera contigua ala Lonja de D.n José. la Plaza",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mor",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "José Moren: 30.a.s casado Plaza mayor Escalera contigua ala Lonja de D.n José. la Plaza",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mor",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mor",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "José Moren: 30.a.s casado Plaza mayor Escalera contigua ala Lonja de D.n José. la Plaza",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cri",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "33",
+   "date": "1811-10-08",
+   "quote": "Mateo Cristoval: 33.a.s solt.o en Yd. Yd.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cri",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Mateo Cristoval: 33.a.s solt.o en Yd. Yd.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cri",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Mateo Cristoval: 33.a.s solt.o en Yd. Yd.",
+   "note": "Plaza Mayor, en la misma escalera que José Moren.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cri",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Mateo Cristoval: 33.a.s solt.o en Yd. Yd.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cri",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Mateo Cristoval: 33.a.s solt.o en Yd. Yd.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cri",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cri",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Mateo Cristoval: 33.a.s solt.o en Yd. Yd.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gut",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "18",
+   "date": "1811-10-08",
+   "quote": "Rafael Gutierrez: 18 a.s solt.o C.e de Zurita n.o 33 Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gut",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Rafael Gutierrez: 18 a.s solt.o C.e de Zurita n.o 33 Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gut",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Rafael Gutierrez: 18 a.s solt.o C.e de Zurita n.o 33 Avapies",
+   "note": "Calle de Zurita, 33.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gut",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Rafael Gutierrez: 18 a.s solt.o C.e de Zurita n.o 33 Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gut",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Rafael Gutierrez: 18 a.s solt.o C.e de Zurita n.o 33 Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gut",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gut",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Rafael Gutierrez: 18 a.s solt.o C.e de Zurita n.o 33 Avapies",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mbu",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "21",
+   "date": "1811-10-08",
+   "quote": "Man.l Bueno: 21.a.s solt.o C.e de Jesus y Maria frente la fabrica de sombreros en la libreria",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mbu",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Man.l Bueno: 21.a.s solt.o C.e de Jesus y Maria frente la fabrica de sombreros en la libreria",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mbu",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Man.l Bueno: 21.a.s solt.o C.e de Jesus y Maria frente la fabrica de sombreros en la libreria",
+   "note": "Calle de Jesús y María, en la librería frente a la fábrica de sombreros.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mbu",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Man.l Bueno: 21.a.s solt.o C.e de Jesus y Maria frente la fabrica de sombreros en la libreria",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mbu",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Man.l Bueno: 21.a.s solt.o C.e de Jesus y Maria frente la fabrica de sombreros en la libreria",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mbu",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mbu",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Man.l Bueno: 21.a.s solt.o C.e de Jesus y Maria frente la fabrica de sombreros en la libreria",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bus",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "31",
+   "date": "1811-10-08",
+   "quote": "D. José Bustam.te 31.a.s cas.do C.e del Olivo alto n.o 1. S.n Mart.n",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bus",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "casado",
+   "date": "1811-10-08",
+   "quote": "D. José Bustam.te 31.a.s cas.do C.e del Olivo alto n.o 1. S.n Mart.n",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bus",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "D. José Bustam.te 31.a.s cas.do C.e del Olivo alto n.o 1. S.n Mart.n",
+   "note": "Calle del Olivo Alto, 1.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bus",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "D. José Bustam.te 31.a.s cas.do C.e del Olivo alto n.o 1. S.n Mart.n",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bus",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "D. José Bustam.te 31.a.s cas.do C.e del Olivo alto n.o 1. S.n Mart.n",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bus",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bus",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "D. José Bustam.te 31.a.s cas.do C.e del Olivo alto n.o 1. S.n Mart.n",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bus",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "object": "d11",
+   "value": "accused",
+   "date": "1811-11-06..1811-11-14",
+   "speaker": "judge",
+   "quote": "D.n Juan Bustamante, Casado de 36 años natural de esta Corte sin destino",
+   "outcomes": [
+    {
+     "code": "no_known_end"
+    }
+   ],
+   "note": "Lo pone en la lista el alcalde Cejudo. La lista se manda como “verdaderos vagos”. No hay sentencia en el expediente.",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "bus",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "value": "MOV.VAGRANT",
+   "term": "la Sala conceptuar ser vagos",
+   "stance": "affirms",
+   "modality": "alleged",
+   "date": "1811-11-06..1811-11-14",
+   "speaker": "judge",
+   "quote": "D.n Juan Bustamante, Casado de 36 años natural de esta Corte sin destino",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "esc",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "49",
+   "date": "1811-10-08",
+   "quote": "Pedro Escudero: 49.a.s viudo: C.e S.ta Brigida n.o 5. Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "esc",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "viudo",
+   "date": "1811-10-08",
+   "quote": "Pedro Escudero: 49.a.s viudo: C.e S.ta Brigida n.o 5. Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "esc",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Pedro Escudero: 49.a.s viudo: C.e S.ta Brigida n.o 5. Maravillas",
+   "note": "Calle de Santa Brígida, 5.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "esc",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Pedro Escudero: 49.a.s viudo: C.e S.ta Brigida n.o 5. Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "esc",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Pedro Escudero: 49.a.s viudo: C.e S.ta Brigida n.o 5. Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "esc",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "esc",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Pedro Escudero: 49.a.s viudo: C.e S.ta Brigida n.o 5. Maravillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mpe",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "63",
+   "date": "1811-10-08",
+   "quote": "Man.l Perez: 63.a.s casado C.e dela Comadre C.a la taona",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mpe",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "casado",
+   "date": "1811-10-08",
+   "quote": "Man.l Perez: 63.a.s casado C.e dela Comadre C.a la taona",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mpe",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Man.l Perez: 63.a.s casado C.e dela Comadre C.a la taona",
+   "note": "Calle de la Comadre, junto a la tahona.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mpe",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "cco",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Man.l Perez: 63.a.s casado C.e dela Comadre C.a la taona",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mpe",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Man.l Perez: 63.a.s casado C.e dela Comadre C.a la taona",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mpe",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 4 (f. 265)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-06",
+   "quote": "Lista delos Presos que existen en la R.l Carcel de Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mpe",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 8",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Man.l Perez: 63.a.s casado C.e dela Comadre C.a la taona",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fea",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 9",
+   "value": "38",
+   "date": "1811-10-08",
+   "quote": "Juan Ferrz, de edad de 38 a.s S n.l de Madrid, vive Calle Real delos Guardias casa sin n.o a el lado dela Barberia de D.n Blas, à puerta de Calle.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fea",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 9",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Juan Ferrz, de edad de 38 a.s S n.l de Madrid, vive Calle Real delos Guardias casa sin n.o a el lado dela Barberia de D.n Blas, à puerta de Calle.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fea",
+   "predicate": "native_of",
+   "source": "lev",
+   "page": "imagen 9",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "date_kind": "scope_only",
+   "quote": "Juan Ferrz, de edad de 38 a.s S n.l de Madrid, vive Calle Real delos Guardias casa sin n.o a el lado dela Barberia de D.n Blas, à puerta de Calle.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fea",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 9",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Juan Ferrz, de edad de 38 a.s S n.l de Madrid, vive Calle Real delos Guardias casa sin n.o a el lado dela Barberia de D.n Blas, à puerta de Calle.",
+   "note": "Calle Real de los Guardias, al lado de una barbería.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fea",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 9",
+   "object": "cvi",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Juan Ferrz, de edad de 38 a.s S n.l de Madrid, vive Calle Real delos Guardias casa sin n.o a el lado dela Barberia de D.n Blas, à puerta de Calle.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fea",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 9",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Juan Ferrz, de edad de 38 a.s S n.l de Madrid, vive Calle Real delos Guardias casa sin n.o a el lado dela Barberia de D.n Blas, à puerta de Calle.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fea",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 9 (f. 268)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-08",
+   "quote": "Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fea",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 9",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Juan Ferrz, de edad de 38 a.s S n.l de Madrid, vive Calle Real delos Guardias casa sin n.o a el lado dela Barberia de D.n Blas, à puerta de Calle.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fea",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "object": "d11",
+   "value": "accused",
+   "date": "1811-11-06..1811-11-14",
+   "speaker": "judge",
+   "quote": "Juan Fernandez p.r mote cachumbo de 38 a.s n.l de M.d",
+   "outcomes": [
+    {
+     "code": "no_known_end"
+    }
+   ],
+   "note": "Lo pone en la lista el alcalde Silbela. La lista se manda como “verdaderos vagos”. No hay sentencia en el expediente.",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "fea",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "value": "MOV.VAGRANT",
+   "term": "la Sala conceptuar ser vagos",
+   "stance": "affirms",
+   "modality": "alleged",
+   "date": "1811-11-06..1811-11-14",
+   "speaker": "judge",
+   "quote": "Juan Fernandez p.r mote cachumbo de 38 a.s n.l de M.d",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "ben",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 10",
+   "value": "16",
+   "date": "1811-10-08",
+   "quote": "Ramon Bena, de edad de 16 a.s S n.l de Madrid, vive Calle Rea[…] frente al quartel de Guardias en la tienda",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ben",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 10",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Ramon Bena, de edad de 16 a.s S n.l de Madrid, vive Calle Rea[…] frente al quartel de Guardias en la tienda",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ben",
+   "predicate": "native_of",
+   "source": "lev",
+   "page": "imagen 10",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "date_kind": "scope_only",
+   "quote": "Ramon Bena, de edad de 16 a.s S n.l de Madrid, vive Calle Rea[…] frente al quartel de Guardias en la tienda",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ben",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 10",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Ramon Bena, de edad de 16 a.s S n.l de Madrid, vive Calle Rea[…] frente al quartel de Guardias en la tienda",
+   "note": "Calle Real, frente al cuartel de Guardias, en la tienda.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ben",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 10",
+   "object": "cvi",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Ramon Bena, de edad de 16 a.s S n.l de Madrid, vive Calle Rea[…] frente al quartel de Guardias en la tienda",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ben",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 10",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Ramon Bena, de edad de 16 a.s S n.l de Madrid, vive Calle Rea[…] frente al quartel de Guardias en la tienda",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ben",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 9 (f. 268)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-08",
+   "quote": "Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ben",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 10",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Ramon Bena, de edad de 16 a.s S n.l de Madrid, vive Calle Rea[…] frente al quartel de Guardias en la tienda",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ben",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "object": "d11",
+   "value": "accused",
+   "date": "1811-11-06..1811-11-14",
+   "speaker": "judge",
+   "quote": "Ramon Bena de 16 a.s n.l de M.d",
+   "outcomes": [
+    {
+     "code": "no_known_end"
+    }
+   ],
+   "note": "Lo pone en la lista el alcalde Silbela. La lista se manda como “verdaderos vagos”. No hay sentencia en el expediente.",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "ben",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "value": "MOV.VAGRANT",
+   "term": "la Sala conceptuar ser vagos",
+   "stance": "affirms",
+   "modality": "alleged",
+   "date": "1811-11-06..1811-11-14",
+   "speaker": "judge",
+   "quote": "Ramon Bena de 16 a.s n.l de M.d",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "bor",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 11",
+   "value": "22",
+   "date": "1811-10-08",
+   "quote": "Gaspar Bornet de 22. a.s de edad. S. n.l de francia, inmediaciones del Retiro en una taberna",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bor",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 11",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Gaspar Bornet de 22. a.s de edad. S. n.l de francia, inmediaciones del Retiro en una taberna",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bor",
+   "predicate": "native_of",
+   "source": "lev",
+   "page": "imagen 11",
+   "value": "Francia",
+   "date": "1811-10-08",
+   "date_kind": "scope_only",
+   "quote": "Gaspar Bornet de 22. a.s de edad. S. n.l de francia, inmediaciones del Retiro en una taberna",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bor",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 11",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Gaspar Bornet de 22. a.s de edad. S. n.l de francia, inmediaciones del Retiro en una taberna",
+   "note": "Cerca del Retiro, en una taberna.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bor",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 11",
+   "object": "cvi",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Gaspar Bornet de 22. a.s de edad. S. n.l de francia, inmediaciones del Retiro en una taberna",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bor",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 11",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Gaspar Bornet de 22. a.s de edad. S. n.l de francia, inmediaciones del Retiro en una taberna",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bor",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 9 (f. 268)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-08",
+   "quote": "Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bor",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 11",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Gaspar Bornet de 22. a.s de edad. S. n.l de francia, inmediaciones del Retiro en una taberna",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bor",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "object": "d11",
+   "value": "accused",
+   "date": "1811-11-06..1811-11-14",
+   "speaker": "judge",
+   "quote": "Nicolas Veland: Gaspar Varnos ò Bonet ambos Alemanes",
+   "outcomes": [
+    {
+     "code": "no_known_end"
+    }
+   ],
+   "note": "Lo pone en la lista el alcalde Castellana. La lista se manda como “verdaderos vagos”. No hay sentencia en el expediente.",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "bor",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "value": "MOV.VAGRANT",
+   "term": "la Sala conceptuar ser vagos",
+   "stance": "affirms",
+   "modality": "alleged",
+   "date": "1811-11-06..1811-11-14",
+   "speaker": "judge",
+   "quote": "Nicolas Veland: Gaspar Varnos ò Bonet ambos Alemanes",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "vls",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 11",
+   "value": "32",
+   "date": "1811-10-08",
+   "quote": "Nicolas Velas, de edad de 32 a.s S. n.l de francia, vive Yd.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vls",
+   "predicate": "marital_status",
+   "source": "lev",
+   "page": "imagen 11",
+   "value": "soltero",
+   "date": "1811-10-08",
+   "quote": "Nicolas Velas, de edad de 32 a.s S. n.l de francia, vive Yd.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vls",
+   "predicate": "native_of",
+   "source": "lev",
+   "page": "imagen 11",
+   "value": "Francia",
+   "date": "1811-10-08",
+   "date_kind": "scope_only",
+   "quote": "Nicolas Velas, de edad de 32 a.s S. n.l de francia, vive Yd.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vls",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 11",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Nicolas Velas, de edad de 32 a.s S. n.l de francia, vive Yd.",
+   "note": "Cerca del Retiro, en una taberna.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vls",
+   "predicate": "stays_in",
+   "source": "lev",
+   "page": "imagen 11",
+   "object": "cvi",
+   "value": "prisoner",
+   "date": "1811-10-08",
+   "quote": "Nicolas Velas, de edad de 32 a.s S. n.l de francia, vive Yd.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vls",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 11",
+   "object": "l11",
+   "value": "accused",
+   "date": "1811-10-08",
+   "quote": "Nicolas Velas, de edad de 32 a.s S. n.l de francia, vive Yd.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vls",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 9 (f. 268)",
+   "value": "LEG.PRISONER",
+   "term": "Presos",
+   "stance": "affirms",
+   "date": "1811-10-08",
+   "quote": "Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vls",
+   "predicate": "member_of",
+   "source": "lev",
+   "page": "imagen 11",
+   "object": "l92",
+   "value": "Preso de la leva",
+   "date": "1811-10-08",
+   "quote": "Nicolas Velas, de edad de 32 a.s S. n.l de francia, vive Yd.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vls",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "object": "d11",
+   "value": "accused",
+   "date": "1811-11-06..1811-11-14",
+   "speaker": "judge",
+   "quote": "Nicolas Veland: Gaspar Varnos ò Bonet ambos Alemanes",
+   "outcomes": [
+    {
+     "code": "no_known_end"
+    }
+   ],
+   "note": "Lo pone en la lista el alcalde Castellana. La lista se manda como “verdaderos vagos”. No hay sentencia en el expediente.",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "vls",
+   "predicate": "group",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "value": "MOV.VAGRANT",
+   "term": "la Sala conceptuar ser vagos",
+   "stance": "affirms",
+   "modality": "alleged",
+   "date": "1811-11-06..1811-11-14",
+   "speaker": "judge",
+   "quote": "Nicolas Veland: Gaspar Varnos ò Bonet ambos Alemanes",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "vls",
+   "predicate": "native_of",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "value": "Alemania",
+   "date": "1811-11-06..1811-11-14",
+   "date_kind": "scope_only",
+   "speaker": "judge",
+   "quote": "ambos Alemanes",
+   "note": "La lista de la cárcel del 8 de octubre dice natural de Francia."
+  },
+  {
+   "subject": "bor",
+   "predicate": "native_of",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "value": "Alemania",
+   "date": "1811-11-06..1811-11-14",
+   "date_kind": "scope_only",
+   "speaker": "judge",
+   "quote": "ambos Alemanes",
+   "note": "La lista de la cárcel del 8 de octubre dice natural de Francia."
+  },
+  {
+   "subject": "bor",
+   "predicate": "lives_with",
+   "source": "lev",
+   "page": "imagen 11 (f. 269)",
+   "object": "vls",
+   "value": "Los dos vivían en una taberna cerca del Retiro",
+   "date": "1811-10-08",
+   "quote": "Gaspar Bornet de 22. a.s de edad. S. n.l de francia, inmediaciones del Retiro en una taberna",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fea",
+   "predicate": "called",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "value": "Cachumbo, de mote",
+   "term": "mote cachumbo",
+   "stance": "affirms",
+   "date": "1811-11-06..1811-11-14",
+   "speaker": "judge",
+   "quote": "Juan Fernandez p.r mote cachumbo de 38 a.s n.l de M.d",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "bus",
+   "predicate": "age",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "value": "36",
+   "date": "1811-11-06..1811-11-14",
+   "speaker": "judge",
+   "quote": "D.n Juan Bustamante, Casado de 36 años natural de esta Corte sin destino",
+   "note": "La lista de la cárcel dice José y 31 años. Esta dice Juan y 36. Tomamos a los dos por el mismo hombre: los dos son don, casados y de la misma leva, y no hay otro Bustamante.",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "bus",
+   "predicate": "native_of",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "value": "Madrid",
+   "date": "1811-11-06..1811-11-14",
+   "date_kind": "scope_only",
+   "speaker": "judge",
+   "quote": "D.n Juan Bustamante, Casado de 36 años natural de esta Corte sin destino"
+  },
+  {
+   "subject": "vil",
+   "predicate": "native_of",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "value": "Madrid",
+   "date": "1811-11-06..1811-11-14",
+   "date_kind": "scope_only",
+   "speaker": "judge",
+   "quote": "Josef Villa n.l de Madrid de 19 a.s"
+  },
+  {
+   "subject": "vio",
+   "predicate": "native_of",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "value": "Madrid",
+   "date": "1811-11-06..1811-11-14",
+   "date_kind": "scope_only",
+   "speaker": "judge",
+   "quote": "Faustino Villoria n.l de Mad.d de 22 a.s"
+  },
+  {
+   "subject": "bus",
+   "predicate": "called",
+   "source": "lev",
+   "page": "imagen 16 (f. 272)",
+   "value": "Sin destino",
+   "term": "sin destino",
+   "stance": "affirms",
+   "grounds": [
+    "occupation"
+   ],
+   "date": "1811-11-06..1811-11-14",
+   "speaker": "judge",
+   "quote": "D.n Juan Bustamante, Casado de 36 años natural de esta Corte sin destino",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "ant",
+   "predicate": "sibling_of",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "msr",
+   "value": "Hermana",
+   "date": "1811-10-08",
+   "date_kind": "scope_only",
+   "quote": "Man.l Serrano: 33.a.s cas.do forastero vive Casa de su herm.a Antonia C.e de Arganzuela frente la virgen",
+   "note": "La lista dice “su herm.a Antonia”. El apellido es una suposición nuestra por el del hermano.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ant",
+   "predicate": "resides_in",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "Madrid",
+   "date": "1811-10-08",
+   "quote": "Man.l Serrano: 33.a.s cas.do forastero vive Casa de su herm.a Antonia C.e de Arganzuela frente la virgen",
+   "note": "Calle de la Arganzuela, frente a la Virgen.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ant",
+   "predicate": "lives_with",
+   "source": "lev",
+   "page": "imagen 7",
+   "object": "msr",
+   "value": "Lo tenía en su casa",
+   "date": "1811-10-08",
+   "quote": "Man.l Serrano: 33.a.s cas.do forastero vive Casa de su herm.a Antonia C.e de Arganzuela frente la virgen",
+   "speaker": "administration"
+  },
+  {
+   "subject": "msr",
+   "predicate": "called",
+   "source": "lev",
+   "page": "imagen 7",
+   "value": "Forastero",
+   "term": "forastero",
+   "stance": "affirms",
+   "grounds": [
+    "residence"
+   ],
+   "date": "1811-10-08",
+   "quote": "Man.l Serrano: 33.a.s cas.do forastero vive Casa de su herm.a Antonia C.e de Arganzuela frente la virgen",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cri",
+   "predicate": "lives_with",
+   "source": "lev",
+   "page": "imagen 8 (f. 267)",
+   "object": "mor",
+   "value": "La lista le da la misma dirección que a José Moren: “en Yd. Yd.”",
+   "date": "1811-10-08",
+   "quote": "Mateo Cristoval: 33.a.s solt.o en Yd. Yd.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "stf",
+   "predicate": "occupation",
+   "source": "lev",
+   "page": "imagen 2 (f. 264)",
+   "value": "Ministro de Policía General",
+   "term": "Ministerio de Policia General",
+   "date": "1811-10-06",
+   "speaker": "administration"
+  },
+  {
+   "subject": "stf",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 2 (f. 264)",
+   "object": "l11",
+   "value": "author",
+   "date": "1811-10-06",
+   "speaker": "self"
+  },
+  {
+   "subject": "stf",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imágenes 14 y 18",
+   "object": "d11",
+   "value": "author",
+   "date": "1811-11-01..1811-11-18",
+   "speaker": "self",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "aco",
+   "predicate": "takes_part_in",
+   "source": "lev",
+   "page": "imagen 13",
+   "object": "l11",
+   "value": "judge",
+   "date": "1811-10",
+   "speaker": "self",
+   "note": "La firma se lee con alguna duda. El margen lo llama solo Cortés."
+  },
+  {
+   "subject": "g11",
+   "predicate": "takes_part_in",
+   "source": "b11",
+   "page": "imagen 3 (f. 157)",
+   "object": "m11",
+   "value": "victim",
+   "modality": "ordered",
+   "date": "1811-12-07",
+   "harms": [
+    {
+     "code": "expulsion"
+    }
+   ],
+   "quote": "Todos los mendígos que no sean naturales ó vecinos de esta Corte saldrán de ella en el término de quarenta y ocho horas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "g11",
+   "predicate": "group",
+   "source": "b11",
+   "page": "imagen 3 (f. 157)",
+   "value": "MOV.BEGGAR",
+   "term": "mendigos",
+   "stance": "affirms",
+   "grounds": [
+    "way_of_life"
+   ],
+   "date": "1811-12-07",
+   "quote": "Todos los mendígos que no sean naturales ó vecinos de esta Corte",
+   "speaker": "administration"
+  },
+  {
+   "subject": "g11",
+   "predicate": "group",
+   "source": "b11",
+   "page": "imagen 3 (f. 157)",
+   "value": "MOV.VAGRANT",
+   "term": "vagos que con título de pobres necesitados",
+   "stance": "affirms",
+   "grounds": [
+    "conduct"
+   ],
+   "date": "1811-12-07",
+   "quote": "Siendo excesivo el número de vagos que con título de pobres necesitados se presentan en las calles de Madrid",
+   "speaker": "administration"
+  },
+  {
+   "subject": "g11",
+   "predicate": "other",
+   "source": "b11",
+   "page": "imagen 3 (f. 157)",
+   "value": "A los mendigos leprosos o con males contagiosos no les darían licencia. Los de fuera tenían que irse y los de Madrid ir al hospital",
+   "date": "1811-12-07",
+   "quote": "De ningun modo se concederá licencia para pedir limosna á los mendígos lacerados, leprosos, ó con enfermedades contagiosas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "g11",
+   "predicate": "other",
+   "source": "b11",
+   "page": "imagen 3 (f. 157)",
+   "value": "El bando cuenta con que la gente saldrá a defenderlos por compasión, y también lo castiga",
+   "date": "1811-12-07",
+   "quote": "si alguna persona, llevada de una perniciosa conmiseracion, impidiese directa ó indirectamente",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gpr",
+   "predicate": "occupation",
+   "source": "b11",
+   "page": "imagen 3 (f. 157)",
+   "value": "Corregidor de Madrid",
+   "term": "Corregidor de Madrid",
+   "date": "1811-12-07",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gpr",
+   "predicate": "takes_part_in",
+   "source": "b11",
+   "page": "imagen 3 (f. 157)",
+   "object": "m11",
+   "value": "author",
+   "date": "1811-12-07",
+   "speaker": "self"
+  },
+  {
+   "subject": "stf",
+   "predicate": "takes_part_in",
+   "source": "b11",
+   "page": "imágenes 1-2 (f. 156)",
+   "object": "m11",
+   "value": "author",
+   "date": "1811-12-08",
+   "speaker": "self",
+   "note": "Dice que el corregidor lo publicó por orden suya, y manda a los alcaides que admitan a los detenidos."
+  },
+  {
+   "subject": "g14",
+   "predicate": "takes_part_in",
+   "source": "a14",
+   "page": "imagen 10 (f. 1579)",
+   "object": "a15",
+   "value": "affected",
+   "date": "1815-07-16",
+   "quote": "todas las causas pendientes contra sugetos que hayan sido procesados por D. Antonio Amat y Tortosa",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ama",
+   "predicate": "occupation",
+   "source": "a14",
+   "page": "imagen 2 (f. 1573)",
+   "value": "Maestrante de Ronda y miembro de la Santa Hermandad de Toledo",
+   "term": "Hermano de la Santa Hermandad Real y vieja",
+   "date": "1814-11-27",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ama",
+   "predicate": "takes_part_in",
+   "source": "a14",
+   "page": "imágenes 1-9",
+   "object": "a14",
+   "value": "enforcer",
+   "date": "1814-11-27..1814-12-13",
+   "date_kind": "several_dates",
+   "note": "El título del catálogo lo llama Ignacio. Los papeles, siempre Antonio.",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ama",
+   "predicate": "takes_part_in",
+   "source": "a14",
+   "page": "imágenes 10-13",
+   "object": "a15",
+   "value": "accused",
+   "modality": "alleged",
+   "date": "1815-07-16",
+   "quote": "en todas las quejas dadas y que se dieren contra él",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ama",
+   "predicate": "resides_in",
+   "source": "a14",
+   "page": "imágenes 5 y 12",
+   "value": "Madrid",
+   "date": "1814-12-04..1815-07-24",
+   "quote": "la Calle de la Flor vaxa esquina a la del Rio",
+   "note": "Calle de la Flor Baja, 23, cuarto segundo.",
+   "speaker": "administration",
+   "date_kind": "scope_only"
+  },
+  {
+   "subject": "cmn",
+   "predicate": "takes_part_in",
+   "source": "c17",
+   "page": "imagen 2",
+   "object": "c17",
+   "value": "victim",
+   "date": "1817-02-03",
+   "speaker": "judge",
+   "quote": "salga de la Corte respecto à no tener en ella donde vivir, ni con que mantenerse",
+   "harms": [
+    {
+     "code": "expulsion"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "no_known_end"
+    }
+   ]
+  },
+  {
+   "subject": "cmn",
+   "predicate": "sentence",
+   "source": "c17",
+   "page": "imagen 2",
+   "object": "c17",
+   "value": "Salir de Madrid en diez días",
+   "date": "1817-02-03",
+   "speaker": "judge",
+   "modality": "ordered",
+   "quote": "salga de la Corte respecto à no tener en ella donde vivir, ni con que mantenerse",
+   "penalties": [
+    {
+     "kind": "banishment",
+     "state": "ordered",
+     "words": "dentro del termino de diez dias"
+    }
+   ]
+  },
+  {
+   "subject": "cmn",
+   "predicate": "was_in",
+   "source": "c17",
+   "page": "imagen 2",
+   "value": "Madrid",
+   "presence": "barred_from",
+   "date": "1817-02-03",
+   "speaker": "judge",
+   "quote": "salga de la Corte respecto à no tener en ella donde vivir, ni con que mantenerse"
+  },
+  {
+   "subject": "cmn",
+   "predicate": "group",
+   "source": "c17",
+   "page": "imagen 2",
+   "value": "POV.POOR",
+   "term": "ni con que mantenerse",
+   "stance": "affirms",
+   "grounds": [
+    "poverty"
+   ],
+   "date": "1817-02-03",
+   "speaker": "judge",
+   "quote": "salga de la Corte respecto à no tener en ella donde vivir, ni con que mantenerse"
+  },
+  {
+   "subject": "arj",
+   "predicate": "takes_part_in",
+   "source": "c17",
+   "page": "imágenes 1-3",
+   "object": "c17",
+   "value": "judge",
+   "date": "1817-02-03",
+   "speaker": "self"
+  },
+  {
+   "subject": "g27",
+   "predicate": "takes_part_in",
+   "source": "p27",
+   "page": "imagen 7 (f. 4)",
+   "object": "p27",
+   "value": "affected",
+   "date": "1827-07-04",
+   "speaker": "judge",
+   "quote": "la abundancia de mendigos que andan pordioseando puede ser muy perjudicial"
+  },
+  {
+   "subject": "g27",
+   "predicate": "group",
+   "source": "p27",
+   "page": "imagen 7 (f. 4)",
+   "value": "MOV.BEGGAR",
+   "term": "mendigos que andan pordioseando",
+   "stance": "affirms",
+   "grounds": [
+    "way_of_life"
+   ],
+   "date": "1827-07-04",
+   "speaker": "judge",
+   "quote": "la abundancia de mendigos que andan pordioseando puede ser muy perjudicial"
+  },
+  {
+   "subject": "vlo",
+   "predicate": "occupation",
+   "source": "p27",
+   "page": "imágenes 3 y 8",
+   "value": "Alcalde",
+   "term": "Alc.e",
+   "date": "1827-07-04",
+   "speaker": "administration"
+  },
+  {
+   "subject": "vlo",
+   "predicate": "takes_part_in",
+   "source": "p27",
+   "page": "imágenes 3 y 8",
+   "object": "p27",
+   "value": "petitioner",
+   "date": "1827-07-04",
+   "speaker": "self"
+  },
+  {
+   "subject": "g29",
+   "predicate": "takes_part_in",
+   "source": "v29",
+   "page": "imagen 7 (f. 4)",
+   "object": "v29",
+   "value": "affected",
+   "date": "1829-11-06",
+   "quote": "algunas Justicias procedian à encausar en concepto de vagos à varios individuos de tan honorifica clase",
+   "speaker": "administration"
+  },
+  {
+   "subject": "g29",
+   "predicate": "group",
+   "source": "v29",
+   "page": "imagen 7 (f. 4)",
+   "value": "MOV.VAGRANT",
+   "term": "en concepto de vagos",
+   "stance": "reports",
+   "modality": "alleged",
+   "date": "1829-11-06",
+   "quote": "algunas Justicias procedian à encausar en concepto de vagos à varios individuos de tan honorifica clase",
+   "speaker": "administration"
+  },
+  {
+   "subject": "g33",
+   "predicate": "takes_part_in",
+   "source": "c33",
+   "page": "imagen 2 (f. 2)",
+   "object": "c33",
+   "value": "victim",
+   "modality": "ordered",
+   "date": "1833-09-16",
+   "harms": [
+    {
+     "code": "exclusion"
+    }
+   ],
+   "quote": "No se permitirá á los mendigos forasteros, ó á los que no se hallen domiciliados en esta Capital por lo menos de dos años á esta parte, el que se introduzcan ó permanezcan en ella",
+   "speaker": "administration"
+  },
+  {
+   "subject": "g33",
+   "predicate": "group",
+   "source": "c33",
+   "page": "imagen 2 (f. 2)",
+   "value": "MOV.BEGGAR",
+   "term": "mendigos forasteros",
+   "stance": "affirms",
+   "grounds": [
+    "residence"
+   ],
+   "date": "1833-09-16",
+   "quote": "No se permitirá á los mendigos forasteros, ó á los que no se hallen domiciliados en esta Capital por lo menos de dos años á esta parte, el que se introduzcan ó permanezcan en ella",
+   "speaker": "administration"
+  },
+  {
+   "subject": "p33",
+   "predicate": "takes_part_in",
+   "source": "c33",
+   "page": "imagen 2 (f. 2)",
+   "object": "c33",
+   "value": "affected",
+   "modality": "ordered",
+   "date": "1833-09-16",
+   "quote": "se recogerán por una brigada de cuarenta presidarios dividida en cuatro cuadrillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "p33",
+   "predicate": "group",
+   "source": "c33",
+   "page": "imagen 2 (f. 2)",
+   "value": "LEG.PRISONER",
+   "term": "presidarios",
+   "stance": "affirms",
+   "date": "1833-09-16",
+   "quote": "se recogerán por una brigada de cuarenta presidarios dividida en cuatro cuadrillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "p33",
+   "predicate": "size",
+   "source": "c33",
+   "page": "imagen 2 (f. 2)",
+   "date": "1833-09-16",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "40 person",
+     "origin": "stated"
+    }
+   ],
+   "quote": "se recogerán por una brigada de cuarenta presidarios dividida en cuatro cuadrillas",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cat",
+   "predicate": "occupation",
+   "source": "c33",
+   "page": "imagen 2 (f. 2)",
+   "value": "Capitán general",
+   "term": "El Capitan general",
+   "date": "1833-09-16",
+   "speaker": "administration"
+  },
+  {
+   "subject": "cat",
+   "predicate": "takes_part_in",
+   "source": "c33",
+   "page": "imagen 2 (f. 2)",
+   "object": "c33",
+   "value": "author",
+   "date": "1833-09-16",
+   "speaker": "self"
+  }
+ ],
+ "corrections": [],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Causas de los presos por la leva de Madrid de octubre de 1811, una por preso, ante los alcaldes Castellana, Labandero, Cejudo y Silbela",
+   "groups": [
+    "MOV.VAGRANT"
+   ],
+   "place": "Madrid",
+   "seen_in": "AHN, Consejos, L.1402, Exp.55, imágenes 12-19"
+  },
+  {
+   "what": "Causas que formó Antonio Amat y Tortosa y quejas contra él, 1814-1815",
+   "groups": [
+    "MOV.VAGRANT"
+   ],
+   "place": "Madrid",
+   "seen_in": "AHN, Consejos, L.1404, Exp.71, imagen 10"
+  },
+  {
+   "what": "Real orden de 9 de agosto de 1825 sobre vagos y mal entretenidos, y consulta del Consejo de 9 de noviembre",
+   "groups": [
+    "MOV.VAGRANT"
+   ],
+   "place": "Madrid",
+   "seen_in": "ARCHV, Gobierno de la Sala del Crimen, caja 44,2, imagen 1"
+  },
+  {
+   "what": "Oficio de la Sala de Alcaldes de 28 de enero de 1817 sobre Francisco Camaño",
+   "groups": [
+    "MOV.VAGRANT"
+   ],
+   "place": "Madrid",
+   "seen_in": "AHN, Consejos, L.1409, Exp.82, imagen 2"
+  }
+ ],
+ "readings": [
+  {
+   "source": "lev",
+   "images_read": "1-19, all",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "v04",
+   "images_read": "1-14, all",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "m08",
+   "images_read": "1-4, all",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "b11",
+   "images_read": "1-3, all",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "a14",
+   "images_read": "1-13, all",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "c17",
+   "images_read": "1-3, all",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "r25",
+   "images_read": "1-8, all",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "p27",
+   "images_read": "1-10, all",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "v29",
+   "images_read": "1-10, all",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "c33",
+   "images_read": "1-3, all",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
