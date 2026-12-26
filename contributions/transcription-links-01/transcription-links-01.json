@@ -1011,6 +1011,14 @@
    "date": "1908-10-13",
    "url": "https://www.boe.es/datos/pdfs/BOE//1908/287/A00204-00209.pdf",
    "method": "image"
+  },
+  "casas": {
+   "id": "F-da30c0bb5c92",
+   "shelfmark": "ARCHV, Causas secretas, caja 33,21",
+   "type": "case_file",
+   "date": "1784-12-31..1807-11-23",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/545082",
+   "method": "image"
   }
  },
  "passages": [
@@ -2703,6 +2711,24 @@
    "key": "p177",
    "source": "s116",
    "text": "Ramón Santa María (expósito) y Pedro Iglesias (expósito)",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p178",
+   "source": "casas",
+   "page": "imágenes 72-73 (f. 30)",
+   "text": "No puedo prescindir de este echo tan escandaloso. Los Hospitales son para los Pobres: las reclusas de la Galera lo son notoriamente y de maior atencion que los que por su ociosidad y olgazaneria trastornan el orn de la sociedad, a estas seles admite: no se que razon habra para no hacerlo a aquellas: estar ya en las Puertas del Hospital y hacerlas retroceder creo es contra los principios de la caridad y humanidad",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p179",
+   "source": "casas",
+   "page": "imagen 97 (f. 41v)",
+   "text": "hasta en número de cerca de sesenta que contiene la reclusion",
    "words_by": "document",
    "read_from": "image",
    "reader": "ai_model"
@@ -19610,6 +19636,18 @@
    "passage": "p109",
    "relation": "supports",
    "reason": "The words name the person and carry what the claim says, close together. The words were in the report and in no passage"
+  },
+  {
+   "claim": "H-85cfad07d40f",
+   "passage": "p178",
+   "relation": "supports",
+   "reason": "The words as the report casas-correccion-26 gives them. The quotation in that batch differed from its report by a letter or two, so it could not be confirmed. The image was not opened again"
+  },
+  {
+   "claim": "H-cb71fd248850",
+   "passage": "p179",
+   "relation": "supports",
+   "reason": "The words as the report casas-correccion-26 gives them. The quotation in that batch differed from its report by a letter or two, so it could not be confirmed. The image was not opened again"
   }
  ]
 }

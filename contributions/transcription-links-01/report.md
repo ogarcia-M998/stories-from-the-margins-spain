@@ -20,7 +20,7 @@ Claims that stand and that a reader entered, without those that we deduce. Trial
 
 ## How the links were made
 
-2817 links: 2114 claims have words that support them, and 359 more have a passage beside them that a reader must still judge. 177 passages are new: their words were in our reports, between quotation marks, and in no passage.
+2819 links: 2116 claims have words that support them, and 359 more have a passage beside them that a reader must still judge. 179 passages are new: their words were in our reports, between quotation marks, and in no passage.
 
 A program looked for the full name of the person (two words or more, in any spelling recorded) in the passages of the same source and, where both give one, of the same page. A name that two people of that source share was left out. Then:
 
@@ -31,6 +31,8 @@ A program looked for the full name of the person (two words or more, in any spel
 **What was checked.** The model read the words around the name for most of the 750 or so direct links about groups, kinship and places. For the 344 links to a list it read the headings and a sample of the names. For trades, ages and marital state it read samples of 45 to 60. It took out two claims about the wife of Domingo Machado, whose name differs, and tightened the rule after finding a wife's trade given to the husband. Nobody has read every link. No link was compared with the image.
 
 **Left out.** Five passages that held notes or words of ours, and four that had been withdrawn before for the same reason. Where our report took the words from the catalogue of the archive, the passage says so (`archive_staff`).
+
+**Added after release 6.0.44.** Two quotations of casas-correccion-26 did not match their own report letter by letter (one said "dela caridad" and the report "de la caridad"; the other "en numero" and the report "en número"). The two claims are joined here to the words as the report has them. They are not in the table above.
 
 ## What is left
 
@@ -1099,3 +1101,15 @@ p. 942. First written down in `origen-quinquis/refutacion-moreno.md`.
 no page. First written down in `origen-quinquis/refutacion-virosta.md`.
 
 «Ramón Santa María (expósito) y Pedro Iglesias (expósito)»
+
+### p178. ARCHV, Causas secretas, caja 33,21
+
+imágenes 72-73 (f. 30). First written down in `casas-correccion-26/report.md`.
+
+«No puedo prescindir de este echo tan escandaloso. Los Hospitales son para los Pobres: las reclusas de la Galera lo son notoriamente y de maior atencion que los que por su ociosidad y olgazaneria trastornan el orn de la sociedad, a estas seles admite: no se que razon habra para no hacerlo a aquellas: estar ya en las Puertas del Hospital y hacerlas retroceder creo es contra los principios de la caridad y humanidad»
+
+### p179. ARCHV, Causas secretas, caja 33,21
+
+imagen 97 (f. 41v). First written down in `casas-correccion-26/report.md`.
+
+«hasta en número de cerca de sesenta que contiene la reclusion»
