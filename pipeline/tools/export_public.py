@@ -1,0 +1,107 @@
+#!/usr/bin/env python3
+"""The public copy, made by the program from the finished database and never by hand.
+  python3 tools/export_public.py <new folder>
+- Every person keeps their name, as the papers give it, victims included (a rule of the project since 24 December 2026). Nothing is covered.
+- Only the tables and columns in PUBLIC leave. What stays inside is how we work (batches, reports, leads), not what the papers say. The corrections do leave: a reader must be able to see what a record said before and why it changed, and tools/no_worse.py needs them.
+- The text of a modern edition or study is somebody else's: only the reference leaves (`text_state`).
+- Identifiers are those of the working database.
+The database inside is not touched."""
+import sys,os,csv,io,shutil,collections
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from lib import *
+import sqlite3,vocabulary as V_,schema_def as D_
+PUBLIC=dict(
+persons='id name label sex level study birth_from birth_to birth_basis death_from death_to death_basis active_from active_to groups summary_es summary_en life_story_es life_story_en translation_status not_to_confuse_with verification n_sources disputed life_id',
+lives='id main_person_id name probability reason n_persons decided_on',life_persons='life_id person_id position is_main probability linked_to link_probability arguments',life_clashes='life_id kind person_id other_person_id claim_id other_claim_id note found_by',
+redirects='record_id person_id',names='person_id wording type source_id source_basis speaker date_text doubtful search_key loose_key',
+events='id title_es title_en type subtype date_text sort_date date_from date_to date_end_to date_kind date_disputed place place_id place_role place_affected place_affected_id place_disputed reality concerns offences speaker level description_es description_en translation_status source_id page method status standing n_versions response',
+claims='id subject predicate object value term term_unconfirmed contrast sort_date tie_kind date_text date_from date_to date_kind date_end date_end_to date_said date_as_written calendar sequence presence journey duration place_words place_text place_id place_confidence source_id page method reading_confidence interpretation_confidence modality speaker speaker_id speaker_name on_behalf_of coercion stance grounds said_in decided_by basis probability arguments status undermined standing evidence reason alternative_reading assumed made_by voice why heard_from',
+claim_links='claim_id relation other_id',place_readings='claim_id place_text place_id confidence reason',offences='claim_id code words our_words act degree derived',outcomes='claim_id code date_text words our_words derived',
+penalties='claim_id kind amount quantity_min quantity_max unit each joint state condition words our_words derived',harms='claim_id code words our_words',claim_codes='claim_id code figure words',claim_trades='claim_id code basis',unverified_quotes='claim_id event_id source_id page why',translations='text_es text_en status',
+money='id claim_id counterpart collected_by paid_by kind direction amount quantity_min quantity_max unit system system_inferred uncertain per each times for_how_many payment asset part of_sex joint words our_words',
+measures='id claim_id aspect amount quantity_min quantity_max unit uncertain origin formula per sex part out_of out_of_min out_of_max out_of_id words our_words',
+collectives='id description_es description_en type sex place place_id date_text date_from date_to level source_id standing',event_groups='event_id group_code basis named_by',
+event_impacts='id event_id group_code applies_to_sex compared_with domain direction mechanism grounds speaker scope_ordered scope_documented basis target agent',
+sources='id shelfmark title type date url pares_id variants reuse credit found_by',primary_sources='claim_id event_id source_id primary_source_id reference page url stated_by note',passages='id source_id read_in_source_id text languages words_by read_from',passage_locations='passage_id page folio image_from image_to position hand transcription_rules reader read_on',
+passage_links='passage_id claim_id event_id impact relation words words_en page',passage_checks='passage_id second_passage_id blind result differing_words preferred_passage_id checked_on',places='id name type province region country lat lon radius_km checked',cases='measure code amount quantity_min quantity_max unit detail joint derived words our_words who_id who_kind sex event_id event_found_by_us date_from date_to office office_basis papers_of claim_id source_id page status standing modality speaker voice stance',
+event_sizes='event_id aspect unit per sex reach lowest highest open_below open_above approximate different_figures speakers sources origins state',
+vocabulary='vocabulary code label_en label_es definition_en',
+groups='code name_en name_es definition_en definition_es not_included_en not_included_es who_uses_the_word_en who_uses_the_word_es reviewed',searches='id question where_searched series territory date_from date_to route terms units_total units_read units_with_findings status limits',
+stops='who_id who_kind position order_from meaning was_there stance date_text date_from date_to began_by date_kind date_said sequence duration journey place_words place_text place_id place place_type lat lon radius_km place_confidence is_one_of_rival_places meaning_assumed event_id claim_id source_id page modality status standing speaker_label voice stands',
+route_steps='who_id who_kind track from_position to_position from_place to_place from_place_id to_place_id from_lat from_lon to_lat to_lon from_meaning to_meaning from_date to_date to_date_from to_date_to how draw another_stop_may_fall_between weakest_presence lowest_place_confidence meaning_assumed same_record from_claim_id to_claim_id',
+life_stops=None,life_route_steps=None,
+argument_texts='id batch position source_id images speaker_label speaker_persons composed_by reaches_us kind for_whom to_whom date_text date_from date_to place place_id answers reasons asks_es asks_en note_es note_en',
+arguments='id batch position text_id source_id image words gist_es gist_en group_named kind side act even_if sure found_by differences note_es',argument_links='id from_id to_id kind basis found_by note_es',
+argument_readings='id argument_ids level does_es does_en against_es against_en would_disprove_es would_disprove_en reader read_on state checked_by checked_on',
+corrections='about what before after cause reason corrected_on',
+meta='key value')
+FROM=dict(claims='(SELECT claims.*,'+D_.voice('claims')+' voice FROM claims)',event_sizes='v_event_size_range',redirects='(SELECT id record_id,person_id FROM records)',stops='stops',route_steps='route_steps',life_stops='life_stops',life_route_steps='life_route_steps')
+PUBLIC['life_stops']=PUBLIC['stops']+' person_id'; PUBLIC['life_route_steps']=PUBLIC['route_steps']+' from_person_id to_person_id rests_on_join'
+def make(db):
+    """-> ({path: text}, counts)"""
+    c=sqlite3.connect('file:'+db+'?mode=ro',uri=True); c.row_factory=sqlite3.Row; q=lambda s:c.execute(s).fetchall(); n=collections.Counter(); rows={}
+    barred={r[0] for r in q("SELECT p.id FROM passages p JOIN sources s ON s.id=p.source_id WHERE s.reuse='link_only' OR p.read_from='edition_or_study'")}   # somebody else's edition: only the reference
+    shut={r[0] for r in q("SELECT id FROM sources WHERE reuse='link_only'")}
+    for t,cols in PUBLIC.items():
+        rows[t]=[]
+        for r in q(f'SELECT {",".join(chr(34)+x+chr(34) for x in cols.split())} FROM {FROM.get(t,t)}'):
+            x={k:v for k,v in dict(r).items() if v not in(None,'')}
+            if t=='passages':
+                x['text_state']='left_out_belongs_to_somebody_else' if x['id'] in barred else 'as_transcribed'
+                if x['id'] in barred: x.pop('text',None); n["passages without their text: the edition is somebody else's"]+=1
+            if t=='arguments' and x['source_id'] in shut: x.pop('words',None)
+            if t=='passage_links' and x['passage_id'] in barred: x.pop('words',None); x.pop('words_en',None)
+            rows[t].append(x)
+    line=lambda x:json.dumps(x,ensure_ascii=False)+'\n'
+    F={f'tables/{t}.jsonl':''.join(sorted(map(line,R)) if t not in('stops','route_steps','life_stops','life_route_steps') else [line(x) for x in sorted(R,key=lambda x:(x['who_id'],x.get('track') or '',x.get('position') or x.get('from_position') or 0,line(x)))]) for t,R in rows.items()}
+    def sheet(head,R): s=io.StringIO(); w=csv.writer(s,lineterminator='\n'); w.writerow(head); w.writerows(sorted(R,key=repr)); return s.getvalue()
+    F['graph/nodes.csv']=sheet(['id','kind','label'],[[x['id'],'person',x['label']] for x in rows['persons']]+[[x['id'],'event',x['title_es']] for x in rows['events']]+[[x['id'],'collective',x['description_es']] for x in rows['collectives']])
+    F['graph/edges.csv']=sheet(['source','type','target','value','kind','basis','probability','status','standing','speaker','claim_id','source_id'],[[x['subject'],x['predicate'],x['object'],x.get('value'),x.get('tie_kind'),x.get('basis'),x.get('probability'),x['status'],x['standing'],x.get('speaker'),x['id'],x.get('source_id')] for x in rows['claims'] if x.get('object')])
+    n['people']=len(rows['persons']); n['people with a name']=sum('name' in x for x in rows['persons']); return F,n
+EXTRA=dict(passages=['text_state'])   # said by this program, not by the database
+def database(path,F):
+    """The same rows as the files, in one SQLite file, with every view and example query that still works without the hidden columns, and a dictionary of what is here. Nothing enters that is not already in the files."""
+    import queries
+    c=sqlite3.connect(path); c.execute('PRAGMA page_size=4096'); T={}
+    for f,b in sorted(F.items()):
+        if not f.endswith('.jsonl'): continue
+        t=f.split('/')[-1][:-6]; R=[json.loads(l) for l in b.splitlines()]; cols=PUBLIC[t].split()+EXTRA.get(t,[]); ty={x['name']:D_.SQLTYPE[x['type']] for x in D_.TABLES.get(t,{}).get('columns',[])}
+        c.execute(f'CREATE TABLE "{t}" ('+','.join(f'"{k}" {ty.get(k,"")}'.strip() for k in cols)+')'); T[t]=cols
+        c.executemany(f'INSERT INTO "{t}" VALUES ('+','.join('?'*len(cols))+')',[[json.dumps(x.get(k),ensure_ascii=False) if isinstance(x.get(k),(list,dict)) else x.get(k) for k in cols] for x in R])
+    c.execute("CREATE TABLE entities AS SELECT id,'person' kind,label FROM persons UNION ALL SELECT id,'event',title_es FROM events UNION ALL SELECT id,'collective',description_es FROM collectives"); T['entities']=['id','kind','label']
+    for t,k in [(t,'id') for t in T if 'id' in T[t]]+[(t,'claim_id') for t in T if 'claim_id' in T[t]]+[('claims','subject'),('claims','object'),('claims','source_id'),('stops','who_id'),('life_stops','who_id'),('life_route_steps','who_id'),('stops','place_id'),('route_steps','who_id'),('names','person_id'),('passage_locations','passage_id'),('passage_links','passage_id'),('event_groups','group_code'),('cases','who_id'),('claim_trades','code')]: c.execute(f'CREATE INDEX "{t}_{k}" ON "{t}"("{k}")')
+    saved={v:t for v,(t,_) in D_.SAVED.items()}; left=[]; V={}
+    for v,(d,s) in D_.VIEWS.items():
+        try:
+            s=s.replace("(SELECT MIN(rtrim(rtrim(r.batch,'0123456789'),'-')) FROM records r WHERE r.person_id=p.id)","json_extract(p.study,'$[0]')").replace("(SELECT MIN(rtrim(rtrim(r.batch,'0123456789'),'-')) FROM versions r WHERE r.entity_id=k.id)",'NULL')   # here the area is the study through which the person was reached
+            s=re.sub(r'\b([a-z])\.(?:batch|report|words_by_basis)\b(?! )',r'NULL',re.sub(r'\b([a-z])\.(batch|report|words_by_basis)\b(?= FROM)',r'NULL \2',re.sub(r'(?<=,)([a-z])\.(batch|report|words_by_basis)(?=,)',r'NULL \2',s)))   # how we work, not what the papers say
+            c.execute(f'CREATE VIEW {v} AS '+(f'SELECT * FROM {saved[v]}' if saved.get(v) in T else s)); c.execute(f'EXPLAIN SELECT * FROM {v}'); V[v]=d
+        except sqlite3.OperationalError as x: c.execute(f'DROP VIEW IF EXISTS {v}'); left.append((v,str(x)))
+    works=[]
+    for part,title,why,s in queries.Q:
+        try: c.execute('EXPLAIN '+s,{k:'' for k in re.findall(r':(\w+)',s)}); works.append((part,title,why,s))
+        except sqlite3.OperationalError as x: left.append((title,str(x)))
+    c.commit(); c.execute('ANALYZE'); c.commit(); c.execute('VACUUM'); c.close()
+    o=['# What is in this public copy','','`marginalia-public.sqlite` holds the same rows as `tables/*.jsonl`, with views and indexes. Every person appears with the names that the papers give. `text_state` says whether the text of a passage is here, or was left out because it belongs to a modern edition or study.','','Two cautions before counting: this is what we have read, not a sample of the past; and a name in `groups` or `v_group_claims` is what somebody called somebody.','',
+     '## Identifiers','','The same thing has the same identifier in every copy, also when its texts change. When two records are found to be one person, the old identifier leads to the new one in `redirects`. What is withdrawn as a mistake disappears.','',
+     '## How to search a name in any spelling','','`names.search_key`: small letters, no accents, one space between words. `names.loose_key` puts old spellings together. To compare, do the same to what the reader types: first small letters without accents, with ç read as z; then these replacements, in this order; then double letters become one.','','```']+[f'{a}  ->  {b!r}' for a,b in LOOSE_RULES]+['```','','For example: '+'; '.join(f'"{x}" gives `{loose(x)}`' for x in('Joseph Cortés','Ximénez','Catharina Bonnín','Hernández'))+'. It finds candidates; it proves nothing.','']
+    for t,cols in sorted(T.items()):
+        full=D_.TABLES.get(t) or {}; ds={x['name']:x['description'] for x in full.get('columns',[])}
+        o+=[f'## {t}','',full.get('description') or dict(redirects='Every record identifier with the person it belongs to today.',stops='The places of each person, group and event: the view v_stops, saved.',route_steps='The steps between places: the view v_route_steps, saved.',cases='Charges, endings, punishments and harms in one list: the view v_cases, saved.',event_sizes='How big each event was, by whoever says it: the view v_event_size_range, saved.').get(t,''),'']+[f'- `{k}`'+(f': {ds[k]}' if ds.get(k) else '') for k in cols]+['']
+    o+=['## Views','']+[f'- `{v}`: {d}' for v,d in V.items()]+['','## Example queries that run here','']
+    for part,title,why,s in works: o+=[f'### {title}','',why,'','```sql',s,'```','']
+    o+=['## Not in the public copy','','These need columns about how we work, which only matter to whoever works on the database:','']+[f'- {x}' for x,_ in left]
+    return '\n'.join(o)+'\n',len(V),len(works),left
+def main(a):
+    if not a or a[0].startswith('--'): sys.exit(__doc__)
+    out=os.path.abspath(a[0]); db=BASE+'generated/marginalia.sqlite'
+    if os.path.exists(out) and os.listdir(out): sys.exit('NOTHING WAS WRITTEN: that folder is not empty. Give a new one, so that nothing old stays behind.')
+    want=read_json(BASE+'schema/release.json')['release']; has=sqlite3.connect('file:'+db+'?mode=ro',uri=True).execute("SELECT value FROM meta WHERE key='release'").fetchone()[0]
+    if has!=want: sys.exit(f'NOTHING WAS WRITTEN: the database was built as release {has} and schema/release.json says {want}. Run build.py first.')
+    F,n=make(db); print(json.dumps(n,indent=1,ensure_ascii=False))
+    tmp=out+'.part'; shutil.rmtree(tmp,ignore_errors=True)
+    for f,b in F.items(): os.makedirs(os.path.dirname(f'{tmp}/{f}'),exist_ok=True); open(f'{tmp}/{f}','w',encoding='utf-8').write(b)
+    text,nv,nq,left=database(tmp+'/marginalia-public.sqlite',F); open(tmp+'/DICTIONARY.md','w',encoding='utf-8').write(text); print(f'SQLite file: {nv} views and {nq} example queries work; left out: '+'; '.join(f'{x} ({y})' for x,y in left))
+    if os.path.isdir(out): os.rmdir(out)
+    os.replace(tmp,out); print('written',len(F),'files'); return 0
+if __name__=='__main__': sys.exit(main(sys.argv[1:]))
