@@ -20,9 +20,11 @@ def places(p):
         if not re.fullmatch(r'L-[a-z0-9-]+',str(x.get('id'))): bad.append(f'{x.get("id")}: the identifier is L- and lower case letters, figures and hyphens')
         if not(isinstance(x.get('lat'),(int,float)) and isinstance(x.get('lon'),(int,float)) and -90<=x['lat']<=90 and -180<=x['lon']<=180): bad.append(f'{x.get("id")}: impossible coordinates')
     old={r[0] for r in find.db().execute('SELECT id FROM places')}; new={x.get('id') for x in L}
+    taken=dict(find.db().execute('SELECT DISTINCT place_text,place_id FROM claims WHERE place_id IS NOT NULL')) if os.path.basename(os.path.dirname(os.path.abspath(p))) not in loaded() else {}
     for w,v in (d.get('wordings') or {}).items():
         i=v.get('id') if isinstance(v,dict) else v
         if i not in old|new: bad.append(f'"{w}" goes to {i}, which does not exist')
+        elif w in taken and taken[w]!=i: bad.append(f'"{w}" already means {taken[w]} in the database, and here it would mean {i}. Write it with its province or country, "{w} (…)", here and in the batch')
     return bad
 KEYS_={'date':'date_text','source':'source_id'}   # a key of the batch and the field of the database, where they differ
 TEXT_=('summary_es','life_story_es','description_es','title_es','summary_en','life_story_en','description_en','title_en','value','title')

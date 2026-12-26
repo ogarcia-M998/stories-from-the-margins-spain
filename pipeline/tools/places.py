@@ -24,6 +24,9 @@ def merge(why):
             y=L.get(x['id'])
             if y and km(x,y)>max(5,x['radius_km'],y['radius_km']): bad.append(f'{x["id"]}: {round(km(x,y))} km apart in two files')
             L.setdefault(x['id'],x)
+        for k,v in d['wordings'].items():   # one wording, one place: the same name may be two places far apart, and the newest must not take the records of the other
+            a,b=[z['id'] if isinstance(z,dict) else z for z in(W.get(k,v),v)]
+            if SAME.get(a,a)!=SAME.get(b,b) and k not in(d.get('moved') or {}): bad.append(f'"{k}" already goes to {a}, and {os.path.basename(p)} sends it to {b}. Write the new one with its province or country, or give the reason in "moved"')
         W.update(d['wordings']); N.update(d.get('not_located') or {})
     fixed=read_json(T+'corrections.json') if os.path.exists(T+'corrections.json') else {}
     if fixed:

@@ -3,11 +3,11 @@
 It compares the files here with those of another commit. The rule is in AGENTS.md: what is here may be corrected, completed and made clearer, never lost, cut or blurred.
   data/           no identifier may vanish (joined people stay in redirects), no field that had something may be left empty, no text may lose more than a fifth of its length, nothing may rest on a
                   weaker reading than before, no charge, outcome, penalty, harm, sum, effect or name may be dropped, and no code of what a claim says (stance, force, speaker,
-                  reasons, object) may change without a correction that says so
+                  reasons, object) may change without a correction that says so. Nothing may move more than 40 km to another place without one
   contributions/  no file may vanish and no batch may lose entries
   docs, prompts   no file may vanish or lose more than a fifth of its words
 It cannot tell whether a new text is truer than the old one. That is for whoever reviews. Each line it prints must be put right, or explained in the pull request."""
-import sys,os,subprocess,json,gzip,sqlite3,tempfile
+import sys,os,subprocess,json,gzip,sqlite3,tempfile,math
 B=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RANK=dict(image=5,blind_rereading=5,htr=4,ocr=4,study=3,catalogue=2,index=2,search=1)   # how near to the document
 TEXTS={'persons':('name','label','summary_es','life_story_es','summary_en','life_story_en','not_to_confuse_with'),'events':('title_es','description_es','title_en','description_en'),'claims':('value','term'),'sources':('shelfmark','title'),'passages':('text',),'collectives':('description_es',)}
@@ -48,6 +48,13 @@ def compare(old,new):
                 elif f=='label' and not a.get('name') and z.get('name') and str(a[f]).strip('[]') in str(z.get('not_to_confuse_with') or ''): pass   # a person without a name has got one, and the old description is kept
                 elif f in TEXTS.get(t,()) and shorter(a[f],z[f]): bad.append(f'{i}: {f} went from {len(str(a[f]))} to {len(str(z[f]))} letters')
                 elif f in says and a[f]!=z[f] and a[f] not in(None,'','unknown') and moved.get(a[f])!=z[f] and not told[i] and not told[subject.get(i)]: bad.append(f'{i}: {f} was "{str(a[f])[:40]}" and is "{str(z[f])[:40]}", and no correction says so')
+    if both('places') and both('events') and both('claims'):   # the same name may be two places far apart: nothing goes from one to the other in silence
+        at={**{r[0]:r for r in old.execute('SELECT id,lat,lon FROM places')},**{r[0]:r for r in new.execute('SELECT id,lat,lon FROM places')}}
+        for t in('events','claims'):
+            A=dict(old.execute(f'SELECT id,place_id FROM {t} WHERE place_id IS NOT NULL'))
+            for i,z in new.execute(f'SELECT id,place_id FROM {t} WHERE place_id IS NOT NULL'):
+                a=A.get(i,z)
+                if a!=z and a in at and z in at and None not in at[a]+at[z] and math.hypot((at[a][1]-at[z][1])*111,(at[a][2]-at[z][2])*85)>40 and not told[i] and not told[subject.get(i)]: bad.append(f'{i}: it was at {a} and is at {z}, more than 40 km away, and no correction says so')
     for t,(who,what) in HANGS.items():
         if who not in both(t): 
             if cols(old,t): bad.append(f'the table {t} is gone')

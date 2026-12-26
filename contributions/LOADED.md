@@ -213,3 +213,8 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [gitanos-gipuzkoa-1661-1899-01](gitanos-gipuzkoa-1661-1899-01/report.md) | 6.0.50 | Gitanos in Gipuzkoa and the French Basque Country, 1661 to 1899. |
 | [lecturas-gaceta-edades-02](lecturas-gaceta-edades-02/report.md) | 6.0.50 | The other 445 ages of the Gaceta de Madrid (1870-1889) read again on the image: 57 corrected, and four names. |
 | [manumisiones-puerto-rico-1872-1873-39](manumisiones-puerto-rico-1872-1873-39/report.md) | 6.0.50 | People freed from slavery in Puerto Rico, by name, 1872 and 1873. |
+| [lugares-homonimos-01](lugares-homonimos-01/report.md) | 6.0.51 | Two towns called San Sebastián, in Gipuzkoa and in Puerto Rico, set apart. |
+| [argumentos-chuetas-01](argumentos-chuetas-01/report.md) | 6.0.51 | Arguments for and against the chuetas, 1773 to 1877. |
+| [esclavizados-tarifa-familias-1576-1785-01](esclavizados-tarifa-familias-1576-1785-01/report.md) | 6.0.51 | Enslaved and freed families of Tarifa, 1576 to 1785: 162 people. |
+| [judios-gaceta-1819-1935-41](judios-gaceta-1819-1935-41/report.md) | 6.0.51 | Jews in Spain in the Gaceta de Madrid, 1819 to 1935. |
+| [pobres-encerrados-vagos-gaceta-1779-1856-40](pobres-encerrados-vagos-gaceta-1779-1856-40/report.md) | 6.0.51 | Poor people shut in, foundlings and people called vagrants in the Gaceta de Madrid, 1779 to 1856. |
