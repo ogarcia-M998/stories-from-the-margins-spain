@@ -7,6 +7,7 @@
 | Check that a copy is whole | Yes | `python3 tools/verify_release.py` |
 | Make the SQLite file and the dictionary again from `data/tables/` | Yes, and it compares the result | `python3 tools/verify_release.py --full` |
 | Make the provenance report again | Yes | `python3 tools/provenance.py` |
+| Make the report on uncertainty again | Yes, and it compares the result | `python3 tools/uncertainty.py check` |
 | Test the program that builds the database | Yes | `python3 pipeline/tests/run.py` |
 | Go from a contribution to a public copy, twice, and compare the bytes | Yes, with a batch that stands alone | `python3 pipeline/tools/demo.py` |
 | Check every contribution | Yes | `python3 tools/check_batch.py contributions/<folder>` |
@@ -53,6 +54,7 @@ Other versions of SQLite may write the same content with other bytes. The manife
 | `releases/<release>/manifest.json` | The same, kept for each release |
 | `releases/<release>/tests.json` | The result of every check |
 | `releases/<release>/provenance.json` | The figures of [PROVENANCE.md](PROVENANCE.md) |
+| `releases/<release>/uncertainty.json` | The figures of [UNCERTAINTY.md](UNCERTAINTY.md), from release 6.0.49 on, and every contradiction found |
 | [releases/releases.json](../releases/releases.json) | All releases since the first, with commit, checksum, rows and changes of schema |
 
 A release cannot name its own commit, because the commit is made after it. The next release writes it in `releases.json`.

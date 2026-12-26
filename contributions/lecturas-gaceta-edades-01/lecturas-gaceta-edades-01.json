@@ -1,0 +1,583 @@
+{
+ "schema": 3,
+ "batch": "lecturas-gaceta-edades-01",
+ "study": "quinquis",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "lecturas-gaceta-edades-01/report.md"
+ ],
+ "sources": {
+  "s5e0f7f": {
+   "id": "F-5e0f7f6b1c08",
+   "shelfmark": "Gaceta de Madrid, 1875/215",
+   "type": "gazette",
+   "date": "1875-08-03",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/215/A00323-00329.pdf",
+   "method": "image"
+  },
+  "s2f419b": {
+   "id": "F-2f419b1cca40",
+   "shelfmark": "Gaceta de Madrid, 1875/019",
+   "type": "gazette",
+   "date": "1875-01-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/019/A00157-00160.pdf",
+   "method": "image"
+  },
+  "sea3fb8": {
+   "id": "F-ea3fb8231674",
+   "shelfmark": "Gaceta de Madrid, 1885/230",
+   "type": "gazette",
+   "date": "1885-08-18",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1885/230/A00523-00527.pdf",
+   "method": "image"
+  },
+  "sefe59e": {
+   "id": "F-efe59ecd1fb9",
+   "shelfmark": "Gaceta de Madrid, 1877/274",
+   "type": "gazette",
+   "date": "1877-10-01",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1877/274/A00008-00010.pdf",
+   "method": "image"
+  },
+  "sdea3d1": {
+   "id": "F-dea3d11943c9",
+   "shelfmark": "Gaceta de Madrid, 1880/274",
+   "type": "gazette",
+   "date": "1880-09-30",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1880/274/A01094-01096.pdf",
+   "method": "image"
+  },
+  "s601da9": {
+   "id": "F-601da955328d",
+   "shelfmark": "Gaceta de Madrid, 1879/224",
+   "type": "gazette",
+   "date": "1879-08-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1879/224/A00510-00514.pdf",
+   "method": "image"
+  },
+  "sf1af94": {
+   "id": "F-f1af94a134dc",
+   "shelfmark": "Gaceta de Madrid, 1878/012",
+   "type": "gazette",
+   "date": "1878-01-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1878/012/A00097-00101.pdf",
+   "method": "image"
+  },
+  "sb0c64e": {
+   "id": "F-b0c64e691b5c",
+   "shelfmark": "Gaceta de Madrid, 1878/131",
+   "type": "gazette",
+   "date": "1878-05-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1878/131/A00390-00392.pdf",
+   "method": "image"
+  },
+  "sb5240d": {
+   "id": "F-b5240d3a0e31",
+   "shelfmark": "Gaceta de Madrid, 1889/224",
+   "type": "gazette",
+   "date": "1889-08-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1889/224/A00507-00512.pdf",
+   "method": "image"
+  },
+  "s34d9d8": {
+   "id": "F-34d9d804617e",
+   "shelfmark": "Gaceta de Madrid, 1886/233",
+   "type": "gazette",
+   "date": "1886-08-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1886/233/A00573-00576.pdf",
+   "method": "image"
+  },
+  "s038bfe": {
+   "id": "F-038bfe71fabd",
+   "shelfmark": "Gaceta de Madrid, 1887/224",
+   "type": "gazette",
+   "date": "1887-08-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1887/224/A00444-00452.pdf",
+   "method": "image"
+  },
+  "s1432b5": {
+   "id": "F-1432b56ede28",
+   "shelfmark": "Gaceta de Madrid, 1888/191",
+   "type": "gazette",
+   "date": "1888-07-09",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1888/191/A00096-00100.pdf",
+   "method": "image"
+  },
+  "sfbad2b": {
+   "id": "F-fbad2bdafcc9",
+   "shelfmark": "Gaceta de Madrid, 1886/004",
+   "type": "gazette",
+   "date": "1886-01-04",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1886/004/A00033-00038.pdf",
+   "method": "image"
+  },
+  "s01f781": {
+   "id": "F-01f781a39820",
+   "shelfmark": "Gaceta de Madrid, 1883/343",
+   "type": "gazette",
+   "date": "1883-12-09",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1883/343/A00756-00760.pdf",
+   "method": "image"
+  },
+  "sf32f0c": {
+   "id": "F-f32f0cfe0222",
+   "shelfmark": "Gaceta de Madrid, 1887/292",
+   "type": "gazette",
+   "date": "1887-10-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1887/292/A00204-00206.pdf",
+   "method": "image"
+  }
+ },
+ "claims": [
+  {
+   "key": "edad-3aceb5",
+   "subject": "P-325e7a29854f",
+   "predicate": "age",
+   "value": "51",
+   "date": "1875-08-03",
+   "source": "s5e0f7f",
+   "quote": "como de 51 años de edad",
+   "method": "image",
+   "page": "p. 329"
+  },
+  {
+   "key": "edad-f7d733",
+   "subject": "P-9c4435493490",
+   "predicate": "age",
+   "value": "22",
+   "date": "1875-01-19",
+   "source": "s2f419b",
+   "quote": "de 22 años de edad",
+   "method": "image",
+   "page": "p. 160"
+  },
+  {
+   "key": "edad-977e61",
+   "subject": "P-294f96a90ddf",
+   "predicate": "age",
+   "value": "18",
+   "date": "1885-08-18",
+   "source": "sea3fb8",
+   "quote": "de 18 años",
+   "method": "image",
+   "page": "p. 524"
+  },
+  {
+   "key": "edad-286118",
+   "subject": "P-17a60da757d1",
+   "predicate": "age",
+   "value": "24~",
+   "date": "1877-10-01",
+   "source": "sefe59e",
+   "quote": "como de unos 24 años",
+   "method": "image",
+   "page": "p. 9"
+  },
+  {
+   "key": "edad-2e3f13",
+   "subject": "P-69ad01c7e94f",
+   "predicate": "age",
+   "value": "32",
+   "date": "1880-09-30",
+   "source": "sdea3d1",
+   "quote": "de 32 años",
+   "method": "image",
+   "page": "p. 1096"
+  },
+  {
+   "key": "edad-8b8045",
+   "subject": "P-28b8f2d57f5c",
+   "predicate": "age",
+   "value": "51",
+   "date": "1879-08-12",
+   "source": "s601da9",
+   "quote": "de 51 años de edad",
+   "method": "image",
+   "page": "p. 513"
+  },
+  {
+   "key": "edad-a43b8e",
+   "subject": "P-54a65279d1a8",
+   "predicate": "age",
+   "value": "54",
+   "date": "1878-01-12",
+   "source": "sf1af94",
+   "quote": "de 54 años",
+   "method": "image",
+   "page": "p. 98"
+  },
+  {
+   "key": "edad-c75af5",
+   "subject": "P-54a65279d1a8",
+   "predicate": "age",
+   "value": "54",
+   "date": "1878-05-11",
+   "source": "sb0c64e",
+   "quote": "de 54 años de edad",
+   "method": "image",
+   "page": "p. 391"
+  },
+  {
+   "key": "edad-bddfeb",
+   "subject": "P-5edd07ddd707",
+   "predicate": "age",
+   "value": "40-44",
+   "date": "1889-08-12",
+   "source": "sb5240d",
+   "quote": "como de unos cuarenta á cuarenta y cuatro años",
+   "method": "image",
+   "page": "p. 510 ó 511"
+  },
+  {
+   "key": "edad-d9f6b7",
+   "subject": "P-65305e214d81",
+   "predicate": "age",
+   "value": "19-20",
+   "date": "1886-08-21",
+   "source": "s34d9d8",
+   "quote": "de 19 á 20 años de edad",
+   "method": "image",
+   "page": "p. 575"
+  },
+  {
+   "key": "edad-227203",
+   "subject": "P-8929fa544d9d",
+   "predicate": "age",
+   "value": "28-30",
+   "date": "1886-08-21",
+   "source": "s34d9d8",
+   "quote": "de 28 á 30 años de edad",
+   "method": "image",
+   "page": "p. 575"
+  },
+  {
+   "key": "edad-91115a",
+   "subject": "P-660f35c13672",
+   "predicate": "age",
+   "value": "18-20",
+   "date": "1887-08-12",
+   "source": "s038bfe",
+   "quote": "de diez y ocho á veinte años de edad",
+   "method": "image",
+   "page": "p. 445"
+  },
+  {
+   "key": "edad-a5076d",
+   "subject": "P-ea3df6c9b0c6",
+   "predicate": "age",
+   "value": "28-30",
+   "date": "1888-07-09",
+   "source": "s1432b5",
+   "quote": "de veinte y ocho á treinta años",
+   "method": "image",
+   "page": "p. 97"
+  },
+  {
+   "key": "edad-ea02fa",
+   "subject": "P-6771e5711d12",
+   "predicate": "age",
+   "value": "28-30",
+   "date": "1886-01-04",
+   "source": "sfbad2b",
+   "quote": "de unos 28 á 30 años de edad",
+   "method": "image",
+   "page": "p. 35"
+  },
+  {
+   "key": "edad-79b264",
+   "subject": "P-ab573cc450fa",
+   "predicate": "age",
+   "value": "58-60",
+   "date": "1883-12-09",
+   "source": "s01f781",
+   "quote": "de 58 á 60 años de edad",
+   "method": "image",
+   "page": "p. 758"
+  },
+  {
+   "key": "edad-dafb35",
+   "subject": "P-cff892592114",
+   "predicate": "age",
+   "value": "11-12",
+   "date": "1887-10-19",
+   "source": "sf32f0c",
+   "quote": "de once á doce años de edad",
+   "method": "image",
+   "page": "p. 206"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "H-3aceb5f8b1d2",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "En la imagen se lee «como de 51 años de edad». El texto automático daba 31. Ocupa su lugar en este lote edad-3aceb5.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-325e7a29854f",
+   "what": "summary_es",
+   "before": "Mariano Valverde Gómez, tendero y quincallero, de 31 años, natural de Hellín. Buscado o procesado por: juego de azar. Arévalo (municipal), 1875-08-03.",
+   "after": "Mariano Valverde Gómez, tendero y quincallero, de 51 años, natural de Hellín. Buscado o procesado por: juego de azar. Arévalo (municipal), 1875-08-03.",
+   "cause": "misreading",
+   "reason": "En la imagen se lee «como de 51 años de edad». El texto automático daba 31. Ocupa su lugar en este lote edad-3aceb5.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-f7d733bb1761",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "En la imagen se lee «de 22 años de edad». El texto automático daba 33. Ocupa su lugar en este lote edad-f7d733.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-9c4435493490",
+   "what": "summary_es",
+   "before": "Francisco Ubeda y Ortolá, quinquillero, de 33 años, natural de L'Olleria. Buscado o procesado por: hurto de dinero. Cocentaina, 1875-01-19.",
+   "after": "Francisco Ubeda y Ortolá, quinquillero, de 22 años, natural de L'Olleria. Buscado o procesado por: hurto de dinero. Cocentaina, 1875-01-19.",
+   "cause": "misreading",
+   "reason": "En la imagen se lee «de 22 años de edad». El texto automático daba 33. Ocupa su lugar en este lote edad-f7d733.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-977e612c7c62",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "En la imagen se lee «de 18 años». El texto automático daba 43. Ocupa su lugar en este lote edad-977e61.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-294f96a90ddf",
+   "what": "summary_es",
+   "before": "Miguel Jiménez Ríos, quinquillero de oficio y ambulante, de 43 años, natural de [pueblo no dicho]. Buscado o procesado por: robo. Castro Urdiales, 1885-08-18.",
+   "after": "Miguel Jiménez Ríos, quinquillero de oficio y ambulante, de 18 años, natural de [pueblo no dicho]. Buscado o procesado por: robo. Castro Urdiales, 1885-08-18.",
+   "cause": "misreading",
+   "reason": "En la imagen se lee «de 18 años». El texto automático daba 43. Ocupa su lugar en este lote edad-977e61.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-286118e467bb",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "En la imagen se lee «como de unos 24 años». El texto automático daba 21. Ocupa su lugar en este lote edad-286118.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-17a60da757d1",
+   "what": "summary_es",
+   "before": "Juan Tejada, quinquillero, de 21 años. Buscado o procesado por: hurto de caballerías. Talavera de la Reina, 1877-10-01.",
+   "after": "Juan Tejada, quinquillero, de unos 24 años. Buscado o procesado por: hurto de caballerías. Talavera de la Reina, 1877-10-01.",
+   "cause": "misreading",
+   "reason": "En la imagen se lee «como de unos 24 años». El texto automático daba 21. Ocupa su lugar en este lote edad-286118.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-2e3f13e2bbb8",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "En la imagen se lee «de 32 años». El texto automático daba 38. Ocupa su lugar en este lote edad-2e3f13.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-69ad01c7e94f",
+   "what": "summary_es",
+   "before": "Francisco Dochao Fernández, quinquillero, de 38 años, natural de San Pedro de Muras. Buscado o procesado por: hurto a Antonio Casal. Santander, 1880-09-30.",
+   "after": "Francisco Dochao Fernández, quinquillero, de 32 años, natural de San Pedro de Muras. Buscado o procesado por: hurto a Antonio Casal. Santander, 1880-09-30.",
+   "cause": "misreading",
+   "reason": "En la imagen se lee «de 32 años». El texto automático daba 38. Ocupa su lugar en este lote edad-2e3f13.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-8b8045dbe550",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "En la imagen se lee «de 51 años de edad». El texto automático daba 61. Ocupa su lugar en este lote edad-8b8045.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-a43b8ecf626d",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "En la imagen se lee «de 54 años». El texto automático daba 34. Ocupa su lugar en este lote edad-a43b8e.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-c75af5a9dea9",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "En la imagen se lee «de 54 años de edad». El texto automático daba 64. Ocupa su lugar en este lote edad-c75af5.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-54a65279d1a8",
+   "what": "summary_es",
+   "before": "Nicolás Guadalupe Rodríguez y Gómez, vasero, de 64 años. Buscado o procesado por: hurto de caballerías. Puente del Arzobispo, 1878-05-11.",
+   "after": "Nicolás Guadalupe Rodríguez y Gómez, vasero, de 54 años. Buscado o procesado por: hurto de caballerías. Puente del Arzobispo, 1878-05-11.",
+   "cause": "misreading",
+   "reason": "En la imagen se lee «de 54 años de edad». El texto automático daba 64. Ocupa su lugar en este lote edad-c75af5.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-bddfeba52c90",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "omitted_context",
+   "reason": "El anuncio da dos edades, «como de unos cuarenta á cuarenta y cuatro años», y aquí constaba solo una, 40: se perdía la duda del papel. Ocupa su lugar en este lote edad-bddfeb.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-5edd07ddd707",
+   "what": "summary_es",
+   "before": "Toribio Rodríguez Aguilar, pordiosea y vende quincalla y sanguijuelas, de 40 años, natural de Guadramiro. Buscado o procesado por: robo de una pollina. Ledesma, 1889-08-12.",
+   "after": "Toribio Rodríguez Aguilar, pordiosea y vende quincalla y sanguijuelas, de 40 a 44 años, natural de Guadramiro. Buscado o procesado por: robo de una pollina. Ledesma, 1889-08-12.",
+   "cause": "omitted_context",
+   "reason": "El anuncio da dos edades, «como de unos cuarenta á cuarenta y cuatro años», y aquí constaba solo una, 40: se perdía la duda del papel. Ocupa su lugar en este lote edad-bddfeb.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-d9f6b758943f",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "omitted_context",
+   "reason": "El anuncio da dos edades, «de 19 á 20 años de edad», y aquí constaba solo una, 19: se perdía la duda del papel. Ocupa su lugar en este lote edad-d9f6b7.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-65305e214d81",
+   "what": "summary_es",
+   "before": "Teresa, quinquillera / quincallera, de 19 años. Buscado o procesado por: hurto de un pollino en Canalejas. Sahagún, 1886-08-21.",
+   "after": "Teresa, quinquillera / quincallera, de 19 a 20 años. Buscado o procesado por: hurto de un pollino en Canalejas. Sahagún, 1886-08-21.",
+   "cause": "omitted_context",
+   "reason": "El anuncio da dos edades, «de 19 á 20 años de edad», y aquí constaba solo una, 19: se perdía la duda del papel. Ocupa su lugar en este lote edad-d9f6b7.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-2272033b918d",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "omitted_context",
+   "reason": "El anuncio da dos edades, «de 28 á 30 años de edad», y aquí constaba solo una, 28: se perdía la duda del papel. Ocupa su lugar en este lote edad-227203.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-8929fa544d9d",
+   "what": "summary_es",
+   "before": "Manuel , ó Julián Díez, quinquillero / quincallero, de 28 años. Testigos o sospechosos, hurto de un pollino en Canalejas. Sahagún, 1886-08-21.",
+   "after": "Manuel , ó Julián Díez, quinquillero / quincallero, de 28 a 30 años. Testigos o sospechosos, hurto de un pollino en Canalejas. Sahagún, 1886-08-21.",
+   "cause": "omitted_context",
+   "reason": "El anuncio da dos edades, «de 28 á 30 años de edad», y aquí constaba solo una, 28: se perdía la duda del papel. Ocupa su lugar en este lote edad-227203.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-91115af77652",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "omitted_context",
+   "reason": "El anuncio da dos edades, «de diez y ocho á veinte años de edad», y aquí constaba solo una, 18: se perdía la duda del papel. Ocupa su lugar en este lote edad-91115a.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-660f35c13672",
+   "what": "summary_es",
+   "before": "Pedro Pérez García, quincallero, de 18 años, natural de Alicante. Víctima de lesiones. Alcaraz, 1886-07-15.",
+   "after": "Pedro Pérez García, quincallero, de 18 a 20 años, natural de Alicante. Víctima de lesiones. Alcaraz, 1886-07-15.",
+   "cause": "omitted_context",
+   "reason": "El anuncio da dos edades, «de diez y ocho á veinte años de edad», y aquí constaba solo una, 18: se perdía la duda del papel. Ocupa su lugar en este lote edad-91115a.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-a5076dfdeb8c",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "omitted_context",
+   "reason": "El anuncio da dos edades, «de veinte y ocho á treinta años», y aquí constaba solo una, 28: se perdía la duda del papel. Ocupa su lugar en este lote edad-a5076d.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-ea3df6c9b0c6",
+   "what": "summary_es",
+   "before": "Luisa la Cordobesa, quincallera o vendedora ambulante, de 28 años, natural de [Córdoba, por el apodo]. Buscado o procesado por: robo; grupo buscado. Albacete, 1888-07-09.",
+   "after": "Luisa la Cordobesa, quincallera o vendedora ambulante, de 28 a 30 años, natural de [Córdoba, por el apodo]. Buscado o procesado por: robo; grupo buscado. Albacete, 1888-07-09.",
+   "cause": "omitted_context",
+   "reason": "El anuncio da dos edades, «de veinte y ocho á treinta años», y aquí constaba solo una, 28: se perdía la duda del papel. Ocupa su lugar en este lote edad-a5076d.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-ea02faf53aaf",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "omitted_context",
+   "reason": "El anuncio da dos edades, «de unos 28 á 30 años de edad», y aquí constaba solo una, 28: se perdía la duda del papel. Ocupa su lugar en este lote edad-ea02fa.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-6771e5711d12",
+   "what": "summary_es",
+   "before": "Joaquín Gómez, quinquillero, de 28 años. Buscado o procesado por: hurto. Madrid (Buenavista), 1886-01-04.",
+   "after": "Joaquín Gómez, quinquillero, de 28 a 30 años. Buscado o procesado por: hurto. Madrid (Buenavista), 1886-01-04.",
+   "cause": "omitted_context",
+   "reason": "El anuncio da dos edades, «de unos 28 á 30 años de edad», y aquí constaba solo una, 28: se perdía la duda del papel. Ocupa su lugar en este lote edad-ea02fa.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-79b2649f8897",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "omitted_context",
+   "reason": "El anuncio da dos edades, «de 58 á 60 años de edad», y aquí constaba solo una, 60: se perdía la duda del papel. Ocupa su lugar en este lote edad-79b264.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-ab573cc450fa",
+   "what": "summary_es",
+   "before": "Andrés Gallego García, quinquillero, de 60 años. Buscado o procesado por: hurto de maíz. Lorca, 1883-12-09.",
+   "after": "Andrés Gallego García, quinquillero, de 58 a 60 años. Buscado o procesado por: hurto de maíz. Lorca, 1883-12-09.",
+   "cause": "omitted_context",
+   "reason": "El anuncio da dos edades, «de 58 á 60 años de edad», y aquí constaba solo una, 60: se perdía la duda del papel. Ocupa su lugar en este lote edad-79b264.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "H-dafb35973a73",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "omitted_context",
+   "reason": "El anuncio da dos edades, «de once á doce años de edad», y aquí constaba solo una, 11: se perdía la duda del papel. Ocupa su lugar en este lote edad-dafb35.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-cff892592114",
+   "what": "summary_es",
+   "before": "Maximino Virosta, de 11 años. Buscado o procesado por: sustracción de cartera. Vitoria, 1887-10-19.",
+   "after": "Maximino Virosta, de 11 a 12 años. Buscado o procesado por: sustracción de cartera. Vitoria, 1887-10-19.",
+   "cause": "omitted_context",
+   "reason": "El anuncio da dos edades, «de once á doce años de edad», y aquí constaba solo una, 11: se perdía la duda del papel. Ocupa su lugar en este lote edad-dafb35.",
+   "corrected_on": "2026-12-26"
+  }
+ ]
+}

@@ -20,6 +20,10 @@ jobs:
         run: |
           python3 tools/provenance.py | diff - docs/PROVENANCE.md
           python3 tools/provenance.py --es | diff - docs/PROVENANCE.es.md
+      - name: The report on uncertainty is the one the data gives
+        run: |
+          python3 tools/uncertainty.py check
+          python3 tools/test_anomalies.py
       - name: The program that builds the database
         run: python3 pipeline/tests/run.py
       - name: From a contribution to a public copy, twice

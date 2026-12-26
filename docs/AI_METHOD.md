@@ -49,6 +49,8 @@ Nothing is changed in silence.
 
 `tools/no_worse.py` then compares the new state with the one before. A loss that no correction explains stops the release.
 
+`python3 tools/anomalies.py` then goes over the whole database and lists what cannot be true together, where the sources disagree, and where a claim says more than its evidence. When a case has been looked at, the result goes in `tools/anomalies_reviewed.json`, and the case stays in the list with it.
+
 ## To repeat one reading
 
 1. Choose a source that has an image: `python3 tools/find.py source "…"`.
@@ -58,6 +60,8 @@ Nothing is changed in silence.
 5. Send the differences as a pull request, with `corrections` or a second reading in `checks` (`"blind": true` if you did not see ours). A result in which we were wrong is as useful as one in which we were right.
 
 Write down the model with its full name, the date, the instructions with their commit, the size of the images, and whether the reader had seen our text. With that, somebody else can judge your comparison too.
+
+**To read many again at random:** `python3 tools/blind_sample.py draw` writes a list that does not show what we have, and `compare` compares when it is filled in. The result goes in `tools/comparisons.json`. Call it a comparison of two readings, and never a verification.
 
 ## How good it is
 
