@@ -112,6 +112,13 @@ Go through the document in this order, so that nothing is left out:
 
 For each claim ask five questions: *who says it, in which act, how surely, when, and on which page?*
 
+**Show the words.** Most of the older claims cannot be checked without going back to the archive, because nobody copied the words they rest on. New work must not add to that gap. Five kinds of claim always carry the words of the document: the names of groups (`group`, `called`, `member_of`), kinship, prosecution and punishment, property, and places (origin, home, presence, journeys). For each of them do one of these:
+
+- `quote`: the words, letter by letter, as they stand between «…» in the report. One quotation may serve several claims. In a list, quote the line with the name, and link the heading that carries the word.
+- `links`: join the claim to a passage that is already in the database, or to one of your own in `passages`. Give the claim a `key`.
+- `basis: inferred`, if no document says it and you deduce it.
+- `note`: "No transcription: …" with the true reason, if the words cannot be copied (the page is damaged, the study does not give them). **Never write a quotation to satisfy the program.** A gap that is declared is better than words nobody wrote.
+
 The faults that the reviews of this database found most often:
 
 - The seat of a court, or the town where a paper was signed or printed, taken as a place where the person was. It goes only on the event, with `place_role: decided` or `published`.
@@ -132,7 +139,7 @@ The faults that the reviews of this database found most often:
 python3 tools/check_batch.py contributions/<area>-<topic>-NN
 ```
 
-It must show **0 errors**. Read every warning, and either repair it or say in the report why it stands. Never silence a warning by inventing a value.
+It must show **0 errors**. It also counts how many of your claims of those five kinds show their words. In batches made from 27 December 2026 on, a claim of those kinds without words, when the document itself was read, is an error, and so is a quotation that is not in the report. Read every warning, and either repair it or say in the report why it stands. Never silence a warning by inventing a value.
 
 The program cannot tell whether what you wrote is true. So then:
 

@@ -31,6 +31,14 @@ In brackets, the range that holds 95 in 100 of 4,000 redraws of the issues. The 
 
 A second measure, which does not depend on how a notice opens, shows the same step: the words "Juez de primera instancia" or "Juez de instrucción" appear 2.6 times per issue in 1850-1859, 4.2 in the 1860s, 9.8 in the 1870s, 15.6 in the 1880s, 18.4 in the 1890s and 22.1 in 1900-1909.
 
+### Added on 26 December 2026: the count of quincalleros is a floor
+
+The program misses some notices, because the automatic text breaks the word. It came out when notices were read on the image for the [comparison group](../gaceta-comparacion-01/report.md): that of 3 July 1876 (Aracena) names «Cipriana la Quinquillera», and the program had not seen her.
+
+We checked it against the database. In the sampled issues of 1850-1889 the database has a quincallero notice in 28, and the program had found 21 of them. In those of 1890-1908 it had found all 14. The seven it missed are of 16 February 1861, 21 January 1866, 22 April 1876, 3 July 1876, 13 October 1877, 28 July 1881 and 1 May 1882.
+
+Adding them, the sampled issues that name a quincallero are 6 instead of 4 in 1850-1872, 32 instead of 27 in 1873-1889, and unchanged after that (16 and 24). For each 1,000 criminal notices that makes 6.6, 7.6, 6.3 and 7.7 issues. **The conclusion does not change: the share stays level, and more clearly so than in the table above.** The table keeps the figures of the first count, and its last column does not include these seven.
+
 ## What changed in 1873 and 1909
 
 - **1873.** The word *requisitoria* appears 3 times in the 448 sampled issues before 1873, and in the issues of early 1873 it starts to appear in January and February. Notices of 1873 to 1876 cite "la ley de Enjuiciamiento criminal", its articles 129, 130 and 139, and one calls it "ley provisional". That fits the provisional law of criminal procedure of 1872. **We have not found or read the text of that law**, so the link is our inference from the dates and the citations.

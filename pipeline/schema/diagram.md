@@ -1,0 +1,305 @@
+# How the tables connect
+
+*Generated from the code by `tools/document.py`. Do not edit by hand.*
+
+Each line is a link declared in the database file. `||` = always there, `|o` = may be empty, `o{` = many rows. The word on the line is the field that holds the link. All fields are in the [data dictionary](data-dictionary.md).
+
+## The core
+
+Fields shown: keys, links and required fields.
+
+```mermaid
+erDiagram
+  sources ||--o{ passages : "source_id"
+  sources |o--o{ passages : "read_in_source_id"
+  passages ||--o{ passage_links : "passage_id"
+  claims |o--o{ passage_links : "claim_id"
+  events |o--o{ passage_links : "event_id"
+  entities ||--o{ persons : "id"
+  persons ||--o{ records : "person_id"
+  records ||--o{ names : "record_id"
+  persons ||--o{ names : "person_id"
+  sources |o--o{ names : "source_id"
+  entities ||--o{ events : "id"
+  places |o--o{ events : "place_id"
+  places |o--o{ events : "place_affected_id"
+  sources ||--o{ events : "source_id"
+  entities ||--o{ collectives : "id"
+  places |o--o{ collectives : "place_id"
+  sources |o--o{ collectives : "source_id"
+  entities ||--o{ claims : "subject"
+  entities |o--o{ claims : "object"
+  places |o--o{ claims : "place_id"
+  sources |o--o{ claims : "source_id"
+  entities |o--o{ claims : "speaker_id"
+  events |o--o{ claims : "said_in"
+  claims ||--o{ money : "claim_id"
+  entities |o--o{ money : "counterpart"
+  entities |o--o{ money : "collected_by"
+  claims ||--o{ measures : "claim_id"
+  entities |o--o{ measures : "out_of_id"
+  claims ||--o{ offences : "claim_id"
+  claims ||--o{ outcomes : "claim_id"
+  claims ||--o{ penalties : "claim_id"
+  claims ||--o{ harms : "claim_id"
+  passages {
+    text id PK
+    text source_id FK
+    text read_in_source_id FK
+    text text
+    text words_by
+    text words_by_basis
+    text report_hash
+  }
+  passage_links {
+    text passage_id FK
+    text claim_id FK
+    text event_id FK
+    bool impact
+    text relation
+    text decided_by
+  }
+  persons {
+    text id PK
+    text label
+    text level
+    json groups
+    bool story_to_check
+    text verification
+    int n_sources
+    bool disputed
+    text life_id FK
+  }
+  records {
+    text id PK
+    text person_id FK
+    text batch FK
+    text local_key
+    text level
+  }
+  names {
+    text record_id FK
+    text person_id FK
+    text wording
+    text type
+    text source_id FK
+    text source_basis
+    bool doubtful
+    text search_key
+    text loose_key
+  }
+  events {
+    text id PK
+    text title_es
+    text type
+    text date_text
+    bool date_disputed
+    text place_id FK
+    text place_affected_id FK
+    bool place_disputed
+    text reality
+    text concerns
+    text level
+    text description_es
+    text source_id FK
+    text status
+    bool standing
+    int n_versions
+    text batch FK
+  }
+  collectives {
+    text id PK
+    text description_es
+    bool type_disputed
+    text place_id FK
+    text source_id FK
+    bool standing
+    text batch FK
+  }
+  claims {
+    text id PK
+    text subject FK
+    text predicate
+    text object FK
+    text place_id FK
+    text source_id FK
+    text modality
+    text speaker_id FK
+    text said_in FK
+    text status
+    bool standing
+    text evidence
+    bool exclude_from_dates
+    text made_by
+    text batch
+    text subject_record
+  }
+  money {
+    text id PK
+    text claim_id FK
+    text counterpart FK
+    text collected_by FK
+    text kind
+    text amount
+    bool system_inferred
+    bool uncertain
+    bool each
+    bool part
+  }
+  measures {
+    text id PK
+    text claim_id FK
+    text aspect
+    text amount
+    text unit
+    bool uncertain
+    text origin
+    bool part
+    text out_of_id FK
+  }
+  offences {
+    text claim_id FK
+    text code
+    bool derived
+  }
+  outcomes {
+    text claim_id FK
+    text code
+    bool derived
+  }
+  penalties {
+    text claim_id FK
+    text kind
+    bool each
+    text state
+    bool derived
+  }
+  harms {
+    text claim_id FK
+    text code
+  }
+  sources {
+    text id PK
+    text reuse
+    text found_by FK
+  }
+  places {
+    text id PK
+    text name
+  }
+  entities {
+    text id PK
+    text kind
+    text label
+  }
+```
+
+## Records, versions, places and book-keeping
+
+How each person or event keeps the records it was built from, and what was searched, corrected or decided.
+
+```mermaid
+erDiagram
+  entities ||--o{ persons : "id"
+  lives |o--o{ persons : "life_id"
+  persons ||--o{ lives : "main_person_id"
+  lives ||--o{ life_persons : "life_id"
+  persons ||--o{ life_persons : "person_id"
+  persons |o--o{ life_persons : "linked_to"
+  lives ||--o{ life_clashes : "life_id"
+  persons |o--o{ life_clashes : "person_id"
+  persons |o--o{ life_clashes : "other_person_id"
+  claims |o--o{ life_clashes : "claim_id"
+  claims |o--o{ life_clashes : "other_claim_id"
+  persons ||--o{ records : "person_id"
+  batches ||--o{ records : "batch"
+  records ||--o{ names : "record_id"
+  persons ||--o{ names : "person_id"
+  sources |o--o{ names : "source_id"
+  entities ||--o{ events : "id"
+  places |o--o{ events : "place_id"
+  places |o--o{ events : "place_affected_id"
+  sources ||--o{ events : "source_id"
+  batches ||--o{ events : "batch"
+  entities ||--o{ versions : "entity_id"
+  batches ||--o{ versions : "batch"
+  sources |o--o{ versions : "source_id"
+  events ||--o{ event_groups : "event_id"
+  groups ||--o{ event_groups : "group_code"
+  events ||--o{ event_impacts : "event_id"
+  groups |o--o{ event_impacts : "group_code"
+  entities ||--o{ collectives : "id"
+  places |o--o{ collectives : "place_id"
+  sources |o--o{ collectives : "source_id"
+  batches ||--o{ collectives : "batch"
+  entities ||--o{ claims : "subject"
+  entities |o--o{ claims : "object"
+  places |o--o{ claims : "place_id"
+  sources |o--o{ claims : "source_id"
+  entities |o--o{ claims : "speaker_id"
+  events |o--o{ claims : "said_in"
+  claims ||--o{ claim_links : "claim_id"
+  claims ||--o{ place_readings : "claim_id"
+  places |o--o{ place_readings : "place_id"
+  claims ||--o{ money : "claim_id"
+  entities |o--o{ money : "counterpart"
+  entities |o--o{ money : "collected_by"
+  claims ||--o{ measures : "claim_id"
+  entities |o--o{ measures : "out_of_id"
+  claims ||--o{ claim_codes : "claim_id"
+  claims ||--o{ offences : "claim_id"
+  claims ||--o{ outcomes : "claim_id"
+  claims ||--o{ penalties : "claim_id"
+  claims ||--o{ harms : "claim_id"
+  sources ||--o{ source_remarks : "source_id"
+  sources |o--o{ source_remarks : "other_source_id"
+  batches ||--o{ source_remarks : "batch"
+  claims |o--o{ primary_sources : "claim_id"
+  events |o--o{ primary_sources : "event_id"
+  sources ||--o{ primary_sources : "source_id"
+  sources |o--o{ primary_sources : "primary_source_id"
+  batches ||--o{ primary_sources : "batch"
+  sources ||--o{ passages : "source_id"
+  sources |o--o{ passages : "read_in_source_id"
+  passages ||--o{ passage_locations : "passage_id"
+  passages ||--o{ passage_checks : "passage_id"
+  passages |o--o{ passage_checks : "second_passage_id"
+  passages |o--o{ passage_checks : "preferred_passage_id"
+  sources ||--o{ readings : "source_id"
+  batches |o--o{ readings : "batch"
+  passages ||--o{ passage_links : "passage_id"
+  claims |o--o{ passage_links : "claim_id"
+  events |o--o{ passage_links : "event_id"
+  claims |o--o{ unverified_quotes : "claim_id"
+  events |o--o{ unverified_quotes : "event_id"
+  sources ||--o{ unverified_quotes : "source_id"
+  claims ||--o{ claim_trades : "claim_id"
+  places |o--o{ place_wordings : "place_id"
+  entities ||--o{ novelty : "about"
+  batches ||--o{ novelty : "batch"
+  batches ||--o{ discarded : "batch"
+  batches ||--o{ leads : "batch"
+  sources ||--o{ argument_texts : "source_id"
+  places |o--o{ argument_texts : "place_id"
+  argument_texts ||--o{ arguments : "text_id"
+  sources ||--o{ arguments : "source_id"
+  arguments ||--o{ argument_links : "from_id"
+  arguments ||--o{ argument_links : "to_id"
+```
+
+No declared links: `withdrawn`, `translations`, `vocabulary`, `corrections`, `searches`, `argument_readings`, `hypotheses`, `objections`, `decisions`, `meta`. `decisions` keeps identifiers inside its field `data`. `corrections.about`, `withdrawn.id` and `hypothesis_evidence.target_id` hold identifiers of several kinds, also of things that are no longer there.
+
+## Reading a claim
+
+```mermaid
+flowchart LR
+  S["subject<br/>person, event or collective"] -->|predicate| O["object<br/>person, event or collective"]
+  S -->|predicate| W["value<br/>text or code"]
+  C(("one claim")) --- S
+  C --> F["source and page"]
+  F --> T["passage: the words copied"]
+  C --> H["speaker, modality, stance, grounds"]
+  C --> M["money, situations, offences,<br/>outcomes, penalties, harms"]
+  C --> P["place and dates"]
+  C --> E["status: current, disputed,<br/>superseded, corrected, refuted"]
+```
