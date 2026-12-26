@@ -1,0 +1,4200 @@
+{
+ "schema": 3,
+ "batch": "esclavizados-granada-parroquias-familias-1519-1570-01",
+ "study": "enslaved",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "esclavizados-granada-parroquias-familias-1519-1570-01/report.md"
+ ],
+ "sources": {
+  "anA": {
+   "type": "register",
+   "shelfmark": "Granada, archivo de la parroquia de Santa Ana, libros de bautismos y desposorios",
+   "date": "1549..1559",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9229435.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo citan J. A. Luna Díaz y P. Luna Cortacans, Chronica Nova 49 (2023), pp. 315-348."
+  },
+  "nic": {
+   "type": "register",
+   "shelfmark": "Granada, archivo de la parroquia de San Nicolás, libros de bautismos y desposorios",
+   "date": "1544..1568",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9229435.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo citan J. A. Luna Díaz y P. Luna Cortacans, Chronica Nova 49 (2023), pp. 315-348."
+  },
+  "mat": {
+   "type": "register",
+   "shelfmark": "Granada, archivo de la parroquia de San Matías, libros de bautismos y desposorios",
+   "date": "1550",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9229435.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo citan J. A. Luna Díaz y P. Luna Cortacans, Chronica Nova 49 (2023), pp. 315-348."
+  },
+  "ped": {
+   "type": "register",
+   "shelfmark": "Granada, archivo de la parroquia de San Pedro, libros de bautismos y desposorios",
+   "date": "1555",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9229435.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo citan J. A. Luna Díaz y P. Luna Cortacans, Chronica Nova 49 (2023), pp. 315-348."
+  },
+  "may": {
+   "type": "register",
+   "shelfmark": "Granada, archivo de la parroquia de la Iglesia Mayor, libros de bautismos y desposorios",
+   "date": "1533..1570",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9229435.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo citan J. A. Luna Díaz y P. Luna Cortacans, Chronica Nova 49 (2023), pp. 315-348."
+  },
+  "jos": {
+   "type": "register",
+   "shelfmark": "Granada, archivo de la parroquia de San José, libros de bautismos y desposorios",
+   "date": "1544..1565",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9229435.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo citan J. A. Luna Díaz y P. Luna Cortacans, Chronica Nova 49 (2023), pp. 315-348."
+  },
+  "mig": {
+   "type": "register",
+   "shelfmark": "Granada, archivo de la parroquia de San Miguel, libros de bautismos y desposorios",
+   "date": "1544..1568",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9229435.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo citan J. A. Luna Díaz y P. Luna Cortacans, Chronica Nova 49 (2023), pp. 315-348."
+  },
+  "mag": {
+   "type": "register",
+   "shelfmark": "Granada, archivo de la parroquia de la Magdalena, libros de bautismos y desposorios",
+   "date": "1547",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9229435.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo citan J. A. Luna Díaz y P. Luna Cortacans, Chronica Nova 49 (2023), pp. 315-348."
+  },
+  "alh": {
+   "type": "register",
+   "shelfmark": "Granada, archivo de la parroquia de la Alhambra, libros de bautismos y desposorios",
+   "date": "1518..1568",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9229435.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo citan J. A. Luna Díaz y P. Luna Cortacans, Chronica Nova 49 (2023), pp. 315-348."
+  },
+  "san": {
+   "type": "register",
+   "shelfmark": "Granada, archivo de la parroquia de Santiago, libros de bautismos y desposorios",
+   "date": "1555..1558",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9229435.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo citan J. A. Luna Díaz y P. Luna Cortacans, Chronica Nova 49 (2023), pp. 315-348."
+  },
+  "ild": {
+   "type": "register",
+   "shelfmark": "Granada, archivo de la parroquia de San Ildefonso, libros de bautismos y desposorios",
+   "date": "1518..1568",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9229435.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo citan J. A. Luna Díaz y P. Luna Cortacans, Chronica Nova 49 (2023), pp. 315-348."
+  },
+  "vel": {
+   "type": "register",
+   "shelfmark": "Testamento de Ana Marín, de Vélez Blanco",
+   "date": "1501..1568",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9229435.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo citan J. A. Luna Díaz y P. Luna Cortacans, Chronica Nova 49 (2023), pp. 315-348. La nota no da la fecha ni la signatura."
+  },
+  "hor": {
+   "type": "register",
+   "shelfmark": "Libertad y dote de Francisca, esclava de Luis Hernández",
+   "date": "1501..1568",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9229435.pdf",
+   "method": "study",
+   "note": "No hemos visto el original. Lo citan J. A. Luna Díaz y P. Luna Cortacans, Chronica Nova 49 (2023), pp. 315-348. La nota no da la fecha ni la signatura."
+  }
+ },
+ "persons": {
+  "jl": {
+   "name": "Juan Latino",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Negro, esclavo del duque de Sessa, libre desde 1538. Estudió en Granada y ganó la cátedra de gramática y latín de la universidad. Con Ana de Carloval tuvo al menos cinco hijos."
+  },
+  "ac": {
+   "name": "Ana de Carloval",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Señora de Granada, mujer de Juan Latino, que había sido esclavo. Tuvieron al menos cinco hijos entre 1549 y 1559."
+  },
+  "dse": {
+   "name": "Duque de Sessa, dueño de Juan Latino",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Nieto del Gran Capitán. Fue dueño de Juan Latino, que quedó libre en 1538."
+  },
+  "l1": {
+   "name": "Juana, hija de Juan Latino",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija de Juan Latino y de Ana de Carloval. Se bautizó en Santa Ana de Granada, el 30 de junio de 1549."
+  },
+  "l2": {
+   "name": "Bernardino, hijo de Juan Latino",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hijo de Juan Latino y de Ana de Carloval. Se bautizó en Santa Ana de Granada, el 9 de abril de 1552."
+  },
+  "l3": {
+   "name": "Juan, hijo de Juan Latino, bautizado en 1554",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hijo de Juan Latino y de Ana de Carloval. Se bautizó en Santa Ana de Granada, el 25 de noviembre de 1554. Quizá murió pronto, porque a otro hermano le pusieron el mismo nombre.",
+   "not_to_confuse_with": "Juan, su hermano, bautizado en 1559."
+  },
+  "l4": {
+   "name": "Ana, hija de Juan Latino",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija de Juan Latino y de Ana de Carloval. Se bautizó en Santa Ana de Granada, el 17 de junio de 1556."
+  },
+  "l5": {
+   "name": "Juan, hijo de Juan Latino, bautizado en 1559",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hijo de Juan Latino y de Ana de Carloval. Se bautizó en Santa Ana de Granada, el 5 de marzo de 1559.",
+   "not_to_confuse_with": "Juan, su hermano, bautizado en 1554."
+  },
+  "jx": {
+   "name": "Juan Ximénez, negro",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hombre negro de Granada. Se casó en San Nicolás, en el Albaicín, en diciembre de 1549."
+  },
+  "ig": {
+   "name": "Isabel González, negra",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mujer negra de Granada. Se casó en San Nicolás, en el Albaicín, en diciembre de 1549."
+  },
+  "az": {
+   "name": "Álvaro Zurita",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hombre negro de Granada. Se casó en San Nicolás, en el Albaicín, el 23 de enero de 1552. En 1553 fue testigo de otra boda."
+  },
+  "ms": {
+   "name": "María Serrano, negra",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mujer negra de Granada. Se casó en San Nicolás, en el Albaicín, el 23 de enero de 1552."
+  },
+  "acb": {
+   "name": "Antón de Córdoba, moreno",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hombre negro de Granada. Se casó en San Nicolás, en el Albaicín, el 11 de junio de 1553."
+  },
+  "ch": {
+   "name": "Catalina Hernández, morena",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mujer negra de Granada. Se casó en San Nicolás, en el Albaicín, el 11 de junio de 1553."
+  },
+  "jc": {
+   "name": "Juan Camino, moreno",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hombre negro de Granada. En 1553 fue testigo de la boda de Antón de Córdoba y Catalina Hernández, en San Nicolás."
+  },
+  "jbm": {
+   "name": "Juan (esclavizado de Blas de Mendoza)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hombre negro, esclavo de Blas de Mendoza en Granada. En 1550 se casó con Ana, esclava de otra casa.",
+   "spellings": [
+    "Juan"
+   ]
+  },
+  "acr": {
+   "name": "Ana (esclavizada de Catalina de Ripa)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Catalina de Ripa en Granada. En 1550 se casó con Juan, esclavo de otra casa.",
+   "spellings": [
+    "Ana"
+   ]
+  },
+  "bm": {
+   "name": "Blas de Mendoza",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Dueño de Juan, negro, que se casó en Granada en 1550."
+  },
+  "cr": {
+   "name": "Catalina de Ripa",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Dueña de Ana, esclava que se casó en Granada en 1550."
+  },
+  "jhm": {
+   "name": "Jorge (esclavizado de Hernando Muley)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hombre negro de Hernando Muley, en Granada. En 1555 se casó con Catalina, esclava de otra casa.",
+   "spellings": [
+    "Jorge"
+   ]
+  },
+  "cdx": {
+   "name": "Catalina (esclavizada de Diego Xama)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Diego Xama en Granada. En 1555 se casó con Jorge, negro de otra casa.",
+   "spellings": [
+    "Catalina"
+   ]
+  },
+  "hm": {
+   "name": "Hernando Muley",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Dueño de Jorge, negro, que se casó en Granada en 1555. Lleva el apellido de una familia morisca conocida."
+  },
+  "dx": {
+   "name": "Diego Xama",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Dueño de Catalina, esclava que se casó en Granada en 1555."
+  },
+  "fcg": {
+   "name": "Francisco Carrillo de Guzmán",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hombre negro y libre de Granada. En agosto de 1567 probó que era libre, y se casó con Jerónima de Rivera."
+  },
+  "jri": {
+   "name": "Jerónima de Rivera",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mujer negra y libre de Granada. En agosto de 1567 probó que era libre, y se casó con Francisco Carrillo de Guzmán."
+  },
+  "cgv": {
+   "name": "Catalina (esclavizada de Gómez de Villanueva)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Gómez de Villanueva en Granada, casada con Felipe, aguador. En 1565 bautizaron a su hijo Antón.",
+   "spellings": [
+    "Catalina"
+   ]
+  },
+  "fel": {
+   "name": "Felipe, aguador",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Aguador negro de Granada, marido de Catalina, que era esclava. En 1565 bautizaron a su hijo Antón."
+  },
+  "anf": {
+   "name": "Antón, hijo de Felipe y Catalina",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hijo de un aguador negro y de una esclava. Se bautizó en San José de Granada el 15 de julio de 1565."
+  },
+  "gv": {
+   "name": "Gómez de Villanueva",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Dueño de Catalina, esclava casada en Granada, en 1565."
+  },
+  "jho": {
+   "name": "Juan, negro horro",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hombre negro y libre de Granada. En agosto de 1544 se anunció su boda con Juliana, esclava."
+  },
+  "jra": {
+   "name": "Juliana (esclavizada de Rodrigo Álvarez)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Rodrigo Álvarez en Granada. En agosto de 1544 se anunció su boda con Juan, negro libre.",
+   "spellings": [
+    "Juliana"
+   ]
+  },
+  "ra": {
+   "name": "Rodrigo Álvarez",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Dueño de Juliana, esclava que se iba a casar en Granada en 1544."
+  },
+  "jga": {
+   "name": "Juan García, ganadero",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Ganadero de Antonio de Peralta. En 1570 se casó en Granada con Juliana Rodríguez, cautiva de la guerra de los moriscos."
+  },
+  "jro": {
+   "name": "Juliana Rodríguez",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Cautiva de la guerra de los moriscos, criada en Granada. Se casó con el ganadero Juan García el 18 de septiembre de 1570."
+  },
+  "ape": {
+   "name": "Antonio de Peralta",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Amo del ganadero Juan García, en Granada, en 1570."
+  },
+  "jba": {
+   "name": "Juan, bañero",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Bañero negro de Granada. En 1544 bautizó a su hija Isabel con María Cozaicaza."
+  },
+  "mco": {
+   "name": "María Cozaicaza",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mujer negra de Granada. En 1544 bautizó a su hija Isabel, con Juan, bañero."
+  },
+  "ijb": {
+   "name": "Isabel, hija de Juan y de María Cozaicaza",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija de un bañero negro y de María Cozaicaza. Se bautizó en San Miguel de Granada el 18 de julio de 1544."
+  },
+  "lmo": {
+   "name": "Luis de Molina",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Se casó con Francisca de Molina, mujer negra, en la Magdalena de Granada, el 30 de noviembre de 1547."
+  },
+  "fmo": {
+   "name": "Francisca de Molina",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mujer negra de Granada, que vivía en el Humilladero de San Sebastián. Se casó con Luis de Molina el 30 de noviembre de 1547."
+  },
+  "mmj": {
+   "name": "María (esclavizada de Martín de Jaén)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava del mercader Martín de Jaén, en Granada. En 1556 bautizó a su hija Catalina.",
+   "spellings": [
+    "María"
+   ]
+  },
+  "cmj": {
+   "name": "Catalina, hija de María, esclava de Martín de Jaén",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija de María. La apuntaron como esclava al bautizarla en Santiago de Granada, el 29 de enero de 1556. Era de color membrillo.",
+   "spellings": [
+    "Catalina"
+   ]
+  },
+  "mj": {
+   "name": "Martín de Jaén",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mercader de Granada. En 1556 era dueño de María y de su hija Catalina."
+  },
+  "iam": {
+   "name": "Isabel (esclavizada de Alonso Méndez)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Alonso Méndez, en Granada. La bautizaron con su hija Luisa el 14 de junio de 1557.",
+   "spellings": [
+    "Isabel"
+   ]
+  },
+  "lam": {
+   "name": "Luisa, hija de Isabel, esclava de Alonso Méndez",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija de Isabel. Las bautizaron a las dos el mismo día en San Ildefonso de Granada, el 14 de junio de 1557.",
+   "spellings": [
+    "Luisa"
+   ]
+  },
+  "am": {
+   "name": "Alonso Méndez",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Dueño de Isabel y de su hija Luisa, en Granada, en 1557."
+  },
+  "meb": {
+   "name": "María (esclavizada de Esteban de Barba)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Esteban de Barba, en Granada. Bautizó a su hija María en 1555 y a su hijo Cristóbal en 1558.",
+   "spellings": [
+    "María"
+   ]
+  },
+  "mm2": {
+   "name": "María, hija de María, esclava de Esteban de Barba",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija de María. La bautizaron en Santiago de Granada el 11 de febrero de 1555.",
+   "spellings": [
+    "María"
+   ]
+  },
+  "cm2": {
+   "name": "Cristóbal, hijo de María, esclava de Esteban de Barba",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hijo de María. Lo bautizaron en Santiago de Granada el 26 de junio de 1558.",
+   "spellings": [
+    "Cristóbal"
+   ]
+  },
+  "eb": {
+   "name": "Esteban de Barba",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Dueño de María y de sus dos hijos, en Granada, entre 1555 y 1558."
+  },
+  "jgv": {
+   "name": "Juana (esclavizada de Pedro Granada Venegas)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Pedro Granada Venegas, de veinte años. La bautizaron en Granada en julio de 1562, poco antes de que naciera su hija Ana.",
+   "spellings": [
+    "Juana"
+   ]
+  },
+  "agv": {
+   "name": "Ana, hija de Juana, esclava de Pedro Granada Venegas",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija de Juana. La bautizaron en la Iglesia Mayor de Granada el 12 de agosto de 1562, menos de un mes después que a su madre.",
+   "spellings": [
+    "Ana"
+   ]
+  },
+  "pgv": {
+   "name": "Pedro Granada Venegas",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "De la nobleza morisca de Granada. En 1562 bautizó a su esclava Juana y a la hija de ella."
+  },
+  "idm": {
+   "name": "Isabel (esclavizada de Diego de Mendoza, mercader)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava del mercader morisco Diego de Mendoza, en Granada. Bautizó a tres hijos en San Miguel entre 1554 y 1558.",
+   "spellings": [
+    "Isabel"
+   ]
+  },
+  "f1": {
+   "name": "Francisco, hijo de Isabel, esclava de Diego de Mendoza, mercader",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Niño negro, hijo de Isabel. Lo bautizaron en San Miguel de Granada el 18 de mayo de 1554.",
+   "spellings": [
+    "Francisco"
+   ]
+  },
+  "f2": {
+   "name": "Gracia, hija de Isabel, esclava de Diego de Mendoza, mercader",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija de Isabel. La bautizaron en San Miguel de Granada el 13 de mayo de 1557.",
+   "spellings": [
+    "Gracia"
+   ]
+  },
+  "f3": {
+   "name": "Antón, hijo de Isabel, esclava de Diego de Mendoza, mercader",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hijo de Isabel. Lo bautizaron en San Miguel de Granada el 3 de agosto de 1558.",
+   "spellings": [
+    "Antón"
+   ]
+  },
+  "dm": {
+   "name": "Diego de Mendoza, mercader",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mercader morisco de Granada, vecino de San Miguel. Fue dueño de Juan, de Isabel y de los tres hijos de ella."
+  },
+  "jdm": {
+   "name": "Juan (esclavizado de Diego de Mendoza)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hombre negro del mercader morisco Diego de Mendoza, en Granada, en 1553.",
+   "spellings": [
+    "Juan"
+   ]
+  },
+  "lma": {
+   "name": "Luisa de Madueño (esclavizada de Ana de Majecillo y Madueño)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mujer negra, esclava de Ana de Majecillo y Madueño, en Granada. En enero de 1560 bautizaron a sus mellizos, Rafael y Micaela.",
+   "spellings": [
+    "Luisa de Madueño"
+   ]
+  },
+  "raf": {
+   "name": "Rafael, hijo de Luisa de Madueño, esclava de Ana de Majecillo y Madueño",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mellizo de Micaela, hijo de Luisa de Madueño. Lo bautizaron en Granada el 14 de enero de 1560.",
+   "spellings": [
+    "Rafael"
+   ]
+  },
+  "mic": {
+   "name": "Micaela, hija de Luisa de Madueño, esclava de Ana de Majecillo y Madueño",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Melliza de Rafael, hija de Luisa de Madueño. La bautizaron en Granada el 14 de enero de 1560.",
+   "spellings": [
+    "Micaela"
+   ]
+  },
+  "amm": {
+   "name": "Ana de Majecillo y Madueño",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Viuda de Granada. En enero de 1560 bautizó a los mellizos de su esclava Luisa, que llevaba su apellido."
+  },
+  "jmt": {
+   "name": "Juana (esclavizada de Martín de la Torre)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava del capellán Martín de la Torre, en Granada. En 1551 bautizó a su hijo Martín.",
+   "spellings": [
+    "Juana"
+   ]
+  },
+  "mjt": {
+   "name": "Martín, hijo de Juana, esclava de Martín de la Torre",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hijo de Juana. Lo bautizaron en la Iglesia Mayor de Granada el 4 de marzo de 1551. Lleva el nombre del dueño de su madre.",
+   "spellings": [
+    "Martín"
+   ]
+  },
+  "mt": {
+   "name": "Martín de la Torre",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Capellán de la Capilla Real de Granada. En 1551 era dueño de Juana y de su hijo Martín."
+  },
+  "ite": {
+   "name": "Isabel (esclavizada de la marquesa de Tendilla)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Servía a la marquesa, en la Alhambra de Granada, con su hijo Juan. El estudio la cuenta entre los esclavos de la casa.",
+   "spellings": [
+    "Isabel"
+   ]
+  },
+  "jte": {
+   "name": "Juan, hijo de Isabel, de la casa de Tendilla",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hijo de Isabel. Estaba con su madre al servicio de la marquesa, en la Alhambra de Granada."
+  },
+  "jad": {
+   "name": "Juan de Adarve",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo de Isabel de Porcel, en la Alhambra de Granada. En 1556 bautizaron a su hija Juana."
+  },
+  "jjd": {
+   "name": "Juana (esclavizada de Isabel de Porcel)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Isabel de Porcel, en la Alhambra de Granada. En 1556 bautizaron a su hija, con Juan de Adarve.",
+   "spellings": [
+    "Juana"
+   ]
+  },
+  "jh1": {
+   "name": "Juana, hija de Juan de Adarve",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija de dos esclavos de Isabel de Porcel. La bautizaron en la Alhambra de Granada el 17 de noviembre de 1556."
+  },
+  "ipo": {
+   "name": "Isabel de Porcel",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Señora de la Alhambra, con el cargo de guardar el palacio real. En 1556 bautizó a la hija de Juan de Adarve y de Juana, esclavos."
+  },
+  "pop": {
+   "name": "Ponce Porcel",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Alcaide del palacio real de la Alhambra. Dejó el cargo a su hija Isabel."
+  },
+  "lpe": {
+   "name": "Lázaro de Peralta",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Jurado, de Úbeda. Se casó con Isabel de Porcel, y fue teniente de alcaide de la Alhambra."
+  },
+  "fhe": {
+   "name": "Francisco Hérmez",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mercader morisco de Granada, vecino de San Nicolás. Bautizó a su esclavo Pedro en 1560, y casó a su esclava Esperanza en 1567."
+  },
+  "mhe": {
+   "name": "Miguel Hérmez",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mercader morisco de Granada, vecino de San Nicolás, hermano de Francisco. En 1568 bautizó a su esclava Leonor."
+  },
+  "pfh": {
+   "name": "Pedro (esclavizado de Francisco Hérmez)",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hombre negro, esclavo del mercader Francisco Hérmez. Lo bautizaron en San Nicolás de Granada en 1560.",
+   "spellings": [
+    "Pedro"
+   ]
+  },
+  "efh": {
+   "name": "Esperanza (esclavizada de Francisco Hérmez)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava del mercader Francisco Hérmez. Se casó en San Nicolás de Granada con Antón Hernández, en 1567.",
+   "spellings": [
+    "Esperanza"
+   ]
+  },
+  "ahe": {
+   "name": "Antón Hernández",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Se casó en San Nicolás de Granada en 1567 con Esperanza, esclava de Francisco Hérmez."
+  },
+  "lmh": {
+   "name": "Leonor (esclavizada de Miguel Hérmez)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava del mercader Miguel Hérmez. La bautizaron en San Nicolás de Granada en 1568.",
+   "spellings": [
+    "Leonor"
+   ]
+  },
+  "men": {
+   "name": "Mencía, liberta",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mujer de Granada que había sido esclava. Su hijo se bautizó en San Miguel, con dos escuderos como responsables."
+  },
+  "dme": {
+   "name": "Diego, hijo de Mencía",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Se bautizó en San Miguel de Granada. Su madre había sido esclava."
+  },
+  "hel": {
+   "name": "Helena, liberta",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mujer de Granada que había sido esclava. Su hijo se bautizó en San Miguel, con dos escuderos como responsables."
+  },
+  "jhe": {
+   "name": "Juan, hijo de Helena",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Se bautizó en San Miguel de Granada. Su madre había sido esclava."
+  },
+  "ine": {
+   "name": "Inés (esclavizada de Ana Marín)",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclava de Ana Marín, de Vélez Blanco. Crió a los hijos de su dueña, que por eso la dejó libre."
+  },
+  "amr": {
+   "name": "Ana Marín",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Señora de Vélez Blanco. Dejó libre a su esclava Inés, por haber criado a sus hijos."
+  },
+  "fra": {
+   "name": "Francisca, liberta de Luis Hernández",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mujer negra, esclava de Luis Hernández, en Granada. Él la dejó libre, y le dio casa, tierra y ocho ducados para una viña."
+  },
+  "lhe": {
+   "name": "Luis Hernández",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Dueño de Francisca, en Granada. La dejó libre, y le dio una casa, cinco marjales y ocho ducados."
+  },
+  "bsi": {
+   "name": "Beatriz, ahijada de Diego de Siloé",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hija de un esclavo del arquitecto Diego de Siloé. La bautizaron en Granada el 27 de abril de 1533, y el propio Siloé fue su padrino."
+  },
+  "dsi": {
+   "name": "Diego de Siloé",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Maestro de obras de la catedral de Granada. En 1533 fue padrino de la hija de un esclavo suyo."
+  },
+  "asi": {
+   "name": "Ana, hermana de Diego de Siloé",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hermana del arquitecto Diego de Siloé. En 1533 fue madrina de Beatriz, hija de un esclavo de él."
+  },
+  "esi": {
+   "name": "Esclavo de Diego de Siloé, padre de Beatriz",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Esclavo del arquitecto Diego de Siloé, en Granada. En 1533 bautizaron a su hija Beatriz. La cita no da su nombre."
+  },
+  "cpr": {
+   "name": "Catalina la prieta",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Criada del morisco Luis Alfaquiz y de su mujer, en Granada. La bautizaron en San Ildefonso el 21 de marzo de 1530. El estudio la tiene por esclava."
+  },
+  "lal": {
+   "name": "Luis Alfaquiz",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Artesano morisco de Granada. En 1530, con su mujer, bautizó a Catalina la prieta."
+  },
+  "asn": {
+   "name": "Andrés, negro de la Alhambra",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Hombre negro. Servía a Juan Sánchez y a Mayor Díaz, en la Alhambra de Granada, en febrero de 1519."
+  },
+  "msn": {
+   "name": "María, negra de la Alhambra",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mujer negra. Servía a Juan Sánchez y a Mayor Díaz, en la Alhambra de Granada, en febrero de 1519."
+  },
+  "jsa": {
+   "name": "Juan Sánchez, de la Alhambra",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Marido de Mayor Díaz, en la Alhambra de Granada. En 1519 los servían Andrés y María, negros."
+  },
+  "mdi": {
+   "name": "Mayor Díaz",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "enslaved"
+   ],
+   "summary_es": "Mujer de Juan Sánchez, en la Alhambra de Granada. En 1519 los servían Andrés y María, negros."
+  }
+ },
+ "claims": [
+  {
+   "subject": "jl",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "anA",
+   "page": "journal p. 320",
+   "modality": "recorded",
+   "quote": "Juan Latino, un esclavo negro de misterioso origen",
+   "term": "negro",
+   "stance": "affirms",
+   "date": "..1538",
+   "date_kind": "unknown",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans"
+  },
+  {
+   "subject": "jl",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "anA",
+   "page": "journal p. 320",
+   "modality": "recorded",
+   "quote": "Juan Latino, un esclavo negro de misterioso origen",
+   "term": "esclavo",
+   "stance": "affirms",
+   "date": "..1538",
+   "date_kind": "unknown",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans"
+  },
+  {
+   "subject": "dse",
+   "predicate": "master_of",
+   "object": "jl",
+   "source": "anA",
+   "page": "journal p. 320",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "servir al Duque de Sessa, nieto del Gran Capitán, obtuvo la libertad en 1538",
+   "date": "..1538",
+   "date_kind": "unknown",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans"
+  },
+  {
+   "subject": "jl",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "anA",
+   "page": "journal p. 320",
+   "modality": "recorded",
+   "quote": "servir al Duque de Sessa, nieto del Gran Capitán, obtuvo la libertad en 1538",
+   "term": "libertad",
+   "stance": "affirms",
+   "date": "1538",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans"
+  },
+  {
+   "subject": "jl",
+   "predicate": "occupation",
+   "value": "Catedrático de gramática y latín en la Universidad de Granada",
+   "source": "anA",
+   "page": "journal p. 320",
+   "modality": "recorded",
+   "quote": "consiguió la cátedra de gramática y latín en la universidad fundada por Carlos I. Casado con Dª. Ana de Carloval",
+   "date": "1546..1568",
+   "term": "cátedra de gramática y latín",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jl",
+   "predicate": "spouse_of",
+   "object": "ac",
+   "source": "anA",
+   "page": "journal p. 320",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "consiguió la cátedra de gramática y latín en la universidad fundada por Carlos I. Casado con Dª. Ana de Carloval",
+   "date": "1549",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans"
+  },
+  {
+   "subject": "jl",
+   "predicate": "father_of",
+   "object": "l1",
+   "source": "anA",
+   "page": "journal p. 320",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juana (30-6-1549), Bernardino (9-4-1552), Juan (25-11-1554), Ana (17-6-1556) y de nuevo Juan (5-3-1559)",
+   "tie_kind": "birth",
+   "date": "1549-06-30",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ac",
+   "predicate": "mother_of",
+   "object": "l1",
+   "source": "anA",
+   "page": "journal p. 320",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juana (30-6-1549), Bernardino (9-4-1552), Juan (25-11-1554), Ana (17-6-1556) y de nuevo Juan (5-3-1559)",
+   "tie_kind": "birth",
+   "date": "1549-06-30",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "l1",
+   "predicate": "baptism",
+   "source": "anA",
+   "page": "journal p. 320",
+   "modality": "recorded",
+   "quote": "Juana (30-6-1549), Bernardino (9-4-1552), Juan (25-11-1554), Ana (17-6-1556) y de nuevo Juan (5-3-1559)",
+   "date": "1549-06-30",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "jl",
+   "predicate": "father_of",
+   "object": "l2",
+   "source": "anA",
+   "page": "journal p. 320",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juana (30-6-1549), Bernardino (9-4-1552), Juan (25-11-1554), Ana (17-6-1556) y de nuevo Juan (5-3-1559)",
+   "tie_kind": "birth",
+   "date": "1552-04-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ac",
+   "predicate": "mother_of",
+   "object": "l2",
+   "source": "anA",
+   "page": "journal p. 320",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juana (30-6-1549), Bernardino (9-4-1552), Juan (25-11-1554), Ana (17-6-1556) y de nuevo Juan (5-3-1559)",
+   "tie_kind": "birth",
+   "date": "1552-04-09",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "l2",
+   "predicate": "baptism",
+   "source": "anA",
+   "page": "journal p. 320",
+   "modality": "recorded",
+   "quote": "Juana (30-6-1549), Bernardino (9-4-1552), Juan (25-11-1554), Ana (17-6-1556) y de nuevo Juan (5-3-1559)",
+   "date": "1552-04-09",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "jl",
+   "predicate": "father_of",
+   "object": "l3",
+   "source": "anA",
+   "page": "journal p. 320",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juana (30-6-1549), Bernardino (9-4-1552), Juan (25-11-1554), Ana (17-6-1556) y de nuevo Juan (5-3-1559)",
+   "tie_kind": "birth",
+   "date": "1554-11-25",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ac",
+   "predicate": "mother_of",
+   "object": "l3",
+   "source": "anA",
+   "page": "journal p. 320",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juana (30-6-1549), Bernardino (9-4-1552), Juan (25-11-1554), Ana (17-6-1556) y de nuevo Juan (5-3-1559)",
+   "tie_kind": "birth",
+   "date": "1554-11-25",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "l3",
+   "predicate": "baptism",
+   "source": "anA",
+   "page": "journal p. 320",
+   "modality": "recorded",
+   "quote": "Juana (30-6-1549), Bernardino (9-4-1552), Juan (25-11-1554), Ana (17-6-1556) y de nuevo Juan (5-3-1559)",
+   "date": "1554-11-25",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "jl",
+   "predicate": "father_of",
+   "object": "l4",
+   "source": "anA",
+   "page": "journal p. 320",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juana (30-6-1549), Bernardino (9-4-1552), Juan (25-11-1554), Ana (17-6-1556) y de nuevo Juan (5-3-1559)",
+   "tie_kind": "birth",
+   "date": "1556-06-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ac",
+   "predicate": "mother_of",
+   "object": "l4",
+   "source": "anA",
+   "page": "journal p. 320",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juana (30-6-1549), Bernardino (9-4-1552), Juan (25-11-1554), Ana (17-6-1556) y de nuevo Juan (5-3-1559)",
+   "tie_kind": "birth",
+   "date": "1556-06-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "l4",
+   "predicate": "baptism",
+   "source": "anA",
+   "page": "journal p. 320",
+   "modality": "recorded",
+   "quote": "Juana (30-6-1549), Bernardino (9-4-1552), Juan (25-11-1554), Ana (17-6-1556) y de nuevo Juan (5-3-1559)",
+   "date": "1556-06-17",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "jl",
+   "predicate": "father_of",
+   "object": "l5",
+   "source": "anA",
+   "page": "journal p. 320",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juana (30-6-1549), Bernardino (9-4-1552), Juan (25-11-1554), Ana (17-6-1556) y de nuevo Juan (5-3-1559)",
+   "tie_kind": "birth",
+   "date": "1559-03-05",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ac",
+   "predicate": "mother_of",
+   "object": "l5",
+   "source": "anA",
+   "page": "journal p. 320",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juana (30-6-1549), Bernardino (9-4-1552), Juan (25-11-1554), Ana (17-6-1556) y de nuevo Juan (5-3-1559)",
+   "tie_kind": "birth",
+   "date": "1559-03-05",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "l5",
+   "predicate": "baptism",
+   "source": "anA",
+   "page": "journal p. 320",
+   "modality": "recorded",
+   "quote": "Juana (30-6-1549), Bernardino (9-4-1552), Juan (25-11-1554), Ana (17-6-1556) y de nuevo Juan (5-3-1559)",
+   "date": "1559-03-05",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "jl",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "anA",
+   "page": "journal p. 320",
+   "modality": "recorded",
+   "quote": "las actas bautismales granadinas de la parroquia de Santa Ana prestan testimonio de su numerosa prole",
+   "date": "1549..1559",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ac",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "anA",
+   "page": "journal p. 320",
+   "modality": "recorded",
+   "quote": "las actas bautismales granadinas de la parroquia de Santa Ana prestan testimonio de su numerosa prole",
+   "date": "1549..1559",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jx",
+   "predicate": "spouse_of",
+   "object": "ig",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "en diciembre de 1549 se desposó Juan Ximénez con Isabel González, negros",
+   "date": "1549-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jx",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "en diciembre de 1549 se desposó Juan Ximénez con Isabel González, negros",
+   "term": "negros",
+   "stance": "affirms",
+   "date": "1549-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ig",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "en diciembre de 1549 se desposó Juan Ximénez con Isabel González, negros",
+   "term": "negros",
+   "stance": "affirms",
+   "date": "1549-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jx",
+   "predicate": "marriage",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "en diciembre de 1549 se desposó Juan Ximénez con Isabel González, negros",
+   "date": "1549-12",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "ig",
+   "predicate": "marriage",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "en diciembre de 1549 se desposó Juan Ximénez con Isabel González, negros",
+   "date": "1549-12",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "az",
+   "predicate": "spouse_of",
+   "object": "ms",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "María Serrano contrajo matrimonio con Álvaro Zurita, ambos negros (23-1-1552)",
+   "date": "1552-01-23",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "az",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "María Serrano contrajo matrimonio con Álvaro Zurita, ambos negros (23-1-1552)",
+   "term": "negros",
+   "stance": "affirms",
+   "date": "1552-01-23",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ms",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "María Serrano contrajo matrimonio con Álvaro Zurita, ambos negros (23-1-1552)",
+   "term": "negros",
+   "stance": "affirms",
+   "date": "1552-01-23",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "az",
+   "predicate": "marriage",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "María Serrano contrajo matrimonio con Álvaro Zurita, ambos negros (23-1-1552)",
+   "date": "1552-01-23",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "ms",
+   "predicate": "marriage",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "María Serrano contrajo matrimonio con Álvaro Zurita, ambos negros (23-1-1552)",
+   "date": "1552-01-23",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "acb",
+   "predicate": "spouse_of",
+   "object": "ch",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Antón de Córdoba, moreno, y Catalina Hernández, morena, (11-6-1553)",
+   "date": "1553-06-11",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "acb",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "Antón de Córdoba, moreno, y Catalina Hernández, morena, (11-6-1553)",
+   "term": "moreno",
+   "stance": "affirms",
+   "date": "1553-06-11",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ch",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "Antón de Córdoba, moreno, y Catalina Hernández, morena, (11-6-1553)",
+   "term": "morena",
+   "stance": "affirms",
+   "date": "1553-06-11",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "acb",
+   "predicate": "marriage",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "Antón de Córdoba, moreno, y Catalina Hernández, morena, (11-6-1553)",
+   "date": "1553-06-11",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "ch",
+   "predicate": "marriage",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "Antón de Córdoba, moreno, y Catalina Hernández, morena, (11-6-1553)",
+   "date": "1553-06-11",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "jc",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "se citó como testigos a Álvaro Zurita, registrado como moreno, y a Juan Camino, también moreno",
+   "term": "moreno",
+   "stance": "affirms",
+   "date": "1553-06-11",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jc",
+   "predicate": "tied_to",
+   "object": "acb",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "se citó como testigos a Álvaro Zurita, registrado como moreno, y a Juan Camino, también moreno",
+   "date": "1553-06-11",
+   "value": "Testigo de su boda",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "az",
+   "predicate": "tied_to",
+   "object": "acb",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "se citó como testigos a Álvaro Zurita, registrado como moreno, y a Juan Camino, también moreno",
+   "date": "1553-06-11",
+   "value": "Testigo de su boda",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jc",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "se citó como testigos a Álvaro Zurita, registrado como moreno, y a Juan Camino, también moreno",
+   "date": "1553-06-11",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jbm",
+   "predicate": "spouse_of",
+   "object": "acr",
+   "source": "mat",
+   "page": "journal p. 333",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juan, moreno, esclavo de Blas de Mendoza, casó con Ana, esclava de Catalina de Ripa (San Matías, 7-4-1550)",
+   "date": "1550-04-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "bm",
+   "predicate": "master_of",
+   "object": "jbm",
+   "source": "mat",
+   "page": "journal p. 333",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juan, moreno, esclavo de Blas de Mendoza, casó con Ana, esclava de Catalina de Ripa (San Matías, 7-4-1550)",
+   "date": "1550-04-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cr",
+   "predicate": "master_of",
+   "object": "acr",
+   "source": "mat",
+   "page": "journal p. 333",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juan, moreno, esclavo de Blas de Mendoza, casó con Ana, esclava de Catalina de Ripa (San Matías, 7-4-1550)",
+   "date": "1550-04-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jbm",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "mat",
+   "page": "journal p. 333",
+   "modality": "recorded",
+   "quote": "Juan, moreno, esclavo de Blas de Mendoza, casó con Ana, esclava de Catalina de Ripa (San Matías, 7-4-1550)",
+   "term": "esclavo",
+   "stance": "affirms",
+   "date": "1550-04-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "acr",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "mat",
+   "page": "journal p. 333",
+   "modality": "recorded",
+   "quote": "Juan, moreno, esclavo de Blas de Mendoza, casó con Ana, esclava de Catalina de Ripa (San Matías, 7-4-1550)",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1550-04-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jbm",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "mat",
+   "page": "journal p. 333",
+   "modality": "recorded",
+   "quote": "Juan, moreno, esclavo de Blas de Mendoza, casó con Ana, esclava de Catalina de Ripa (San Matías, 7-4-1550)",
+   "term": "moreno",
+   "stance": "affirms",
+   "date": "1550-04-07",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jbm",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "mat",
+   "page": "journal p. 333",
+   "modality": "recorded",
+   "quote": "Juan, moreno, esclavo de Blas de Mendoza, casó con Ana, esclava de Catalina de Ripa (San Matías, 7-4-1550)",
+   "date": "1550-04-07",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "acr",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "mat",
+   "page": "journal p. 333",
+   "modality": "recorded",
+   "quote": "Juan, moreno, esclavo de Blas de Mendoza, casó con Ana, esclava de Catalina de Ripa (San Matías, 7-4-1550)",
+   "date": "1550-04-07",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jhm",
+   "predicate": "spouse_of",
+   "object": "cdx",
+   "source": "ped",
+   "page": "journal p. 333",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Jorge, negro de Hernando Muley, se unió a Catalina, esclava de Diego Xama (San Pedro, 17-7-1555)",
+   "date": "1555-07-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "hm",
+   "predicate": "master_of",
+   "object": "jhm",
+   "source": "ped",
+   "page": "journal p. 333",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Jorge, negro de Hernando Muley, se unió a Catalina, esclava de Diego Xama (San Pedro, 17-7-1555)",
+   "date": "1555-07-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dx",
+   "predicate": "master_of",
+   "object": "cdx",
+   "source": "ped",
+   "page": "journal p. 333",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Jorge, negro de Hernando Muley, se unió a Catalina, esclava de Diego Xama (San Pedro, 17-7-1555)",
+   "date": "1555-07-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cdx",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "ped",
+   "page": "journal p. 333",
+   "modality": "recorded",
+   "quote": "Jorge, negro de Hernando Muley, se unió a Catalina, esclava de Diego Xama (San Pedro, 17-7-1555)",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1555-07-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jhm",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "ped",
+   "page": "journal p. 333",
+   "modality": "recorded",
+   "quote": "Jorge, negro de Hernando Muley, se unió a Catalina, esclava de Diego Xama (San Pedro, 17-7-1555)",
+   "term": "negro",
+   "stance": "affirms",
+   "date": "1555-07-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jhm",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "ped",
+   "page": "journal p. 333",
+   "modality": "recorded",
+   "quote": "Jorge, negro de Hernando Muley, se unió a Catalina, esclava de Diego Xama (San Pedro, 17-7-1555)",
+   "date": "1555-07-17",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cdx",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "ped",
+   "page": "journal p. 333",
+   "modality": "recorded",
+   "quote": "Jorge, negro de Hernando Muley, se unió a Catalina, esclava de Diego Xama (San Pedro, 17-7-1555)",
+   "date": "1555-07-17",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "hm",
+   "predicate": "relative_of",
+   "object": "P-d97e722d0917",
+   "source": "ped",
+   "page": "journal p. 333",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 66,
+   "arguments": [
+    "+ Los dos llevan el apellido Muley, raro y conocido, en la Granada de los mismos años.",
+    "- El acta no dice el parentesco."
+   ],
+   "quote": "Jorge, negro de Hernando Muley, se unió a Catalina, esclava de Diego Xama (San Pedro, 17-7-1555)",
+   "value": "pariente"
+  },
+  {
+   "subject": "fcg",
+   "predicate": "spouse_of",
+   "object": "jri",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisco Carrillo de Guzmán, moreno, y Jerónima de Rivera, morena, los quales dieron ynformación ante el Sr. Provisor, el Dr. Romero, ser libres",
+   "date": "1567-08-11",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "fcg",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Francisco Carrillo de Guzmán, moreno, y Jerónima de Rivera, morena, los quales dieron ynformación ante el Sr. Provisor, el Dr. Romero, ser libres",
+   "term": "moreno",
+   "stance": "affirms",
+   "date": "1567-08-11",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jri",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Francisco Carrillo de Guzmán, moreno, y Jerónima de Rivera, morena, los quales dieron ynformación ante el Sr. Provisor, el Dr. Romero, ser libres",
+   "term": "morena",
+   "stance": "affirms",
+   "date": "1567-08-11",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "fcg",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Francisco Carrillo de Guzmán, moreno, y Jerónima de Rivera, morena, los quales dieron ynformación ante el Sr. Provisor, el Dr. Romero, ser libres",
+   "date": "1567-08-11",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jri",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Francisco Carrillo de Guzmán, moreno, y Jerónima de Rivera, morena, los quales dieron ynformación ante el Sr. Provisor, el Dr. Romero, ser libres",
+   "date": "1567-08-11",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "fel",
+   "predicate": "spouse_of",
+   "object": "cgv",
+   "source": "jos",
+   "page": "journal pp. 333-334",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Catalina, esclava de Gómez de Villanueva, casada con Felipe, aguador negro (bautizo de su hijo Antón, parroquia de San José, 15-7-1565)",
+   "date": "1565-07-15",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "gv",
+   "predicate": "master_of",
+   "object": "cgv",
+   "source": "jos",
+   "page": "journal pp. 333-334",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Catalina, esclava de Gómez de Villanueva, casada con Felipe, aguador negro (bautizo de su hijo Antón, parroquia de San José, 15-7-1565)",
+   "date": "1565-07-15",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cgv",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "jos",
+   "page": "journal pp. 333-334",
+   "modality": "recorded",
+   "quote": "Catalina, esclava de Gómez de Villanueva, casada con Felipe, aguador negro (bautizo de su hijo Antón, parroquia de San José, 15-7-1565)",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1565-07-15",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "fel",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "jos",
+   "page": "journal pp. 333-334",
+   "modality": "recorded",
+   "quote": "Catalina, esclava de Gómez de Villanueva, casada con Felipe, aguador negro (bautizo de su hijo Antón, parroquia de San José, 15-7-1565)",
+   "term": "negro",
+   "stance": "affirms",
+   "date": "1565-07-15",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "fel",
+   "predicate": "occupation",
+   "value": "Aguador",
+   "source": "jos",
+   "page": "journal pp. 333-334",
+   "modality": "recorded",
+   "quote": "Catalina, esclava de Gómez de Villanueva, casada con Felipe, aguador negro (bautizo de su hijo Antón, parroquia de San José, 15-7-1565)",
+   "date": "1565-07-15",
+   "term": "aguador",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cgv",
+   "predicate": "mother_of",
+   "object": "anf",
+   "source": "jos",
+   "page": "journal pp. 333-334",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Catalina, esclava de Gómez de Villanueva, casada con Felipe, aguador negro (bautizo de su hijo Antón, parroquia de San José, 15-7-1565)",
+   "tie_kind": "birth",
+   "date": "1565-07-15",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "fel",
+   "predicate": "father_of",
+   "object": "anf",
+   "source": "jos",
+   "page": "journal pp. 333-334",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Catalina, esclava de Gómez de Villanueva, casada con Felipe, aguador negro (bautizo de su hijo Antón, parroquia de San José, 15-7-1565)",
+   "tie_kind": "birth",
+   "date": "1565-07-15",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "anf",
+   "predicate": "baptism",
+   "source": "jos",
+   "page": "journal pp. 333-334",
+   "modality": "recorded",
+   "quote": "Catalina, esclava de Gómez de Villanueva, casada con Felipe, aguador negro (bautizo de su hijo Antón, parroquia de San José, 15-7-1565)",
+   "date": "1565-07-15",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "fel",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "jos",
+   "page": "journal pp. 333-334",
+   "modality": "recorded",
+   "quote": "Catalina, esclava de Gómez de Villanueva, casada con Felipe, aguador negro (bautizo de su hijo Antón, parroquia de San José, 15-7-1565)",
+   "date": "1565-07-15",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cgv",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "jos",
+   "page": "journal pp. 333-334",
+   "modality": "recorded",
+   "quote": "Catalina, esclava de Gómez de Villanueva, casada con Felipe, aguador negro (bautizo de su hijo Antón, parroquia de San José, 15-7-1565)",
+   "date": "1565-07-15",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jho",
+   "predicate": "betrothed_to",
+   "object": "jra",
+   "source": "jos",
+   "page": "journal pp. 333-334",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "la amonestación de Juan, negro horro, y de Juliana, esclava de Rodrigo Álvarez (San José, 28-8-1544)",
+   "date": "1544-08-28",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jho",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "jos",
+   "page": "journal pp. 333-334",
+   "modality": "recorded",
+   "quote": "la amonestación de Juan, negro horro, y de Juliana, esclava de Rodrigo Álvarez (San José, 28-8-1544)",
+   "term": "horro",
+   "stance": "affirms",
+   "date": "1544-08-28",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jho",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "jos",
+   "page": "journal pp. 333-334",
+   "modality": "recorded",
+   "quote": "la amonestación de Juan, negro horro, y de Juliana, esclava de Rodrigo Álvarez (San José, 28-8-1544)",
+   "term": "negro",
+   "stance": "affirms",
+   "date": "1544-08-28",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jra",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "jos",
+   "page": "journal pp. 333-334",
+   "modality": "recorded",
+   "quote": "la amonestación de Juan, negro horro, y de Juliana, esclava de Rodrigo Álvarez (San José, 28-8-1544)",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1544-08-28",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ra",
+   "predicate": "master_of",
+   "object": "jra",
+   "source": "jos",
+   "page": "journal pp. 333-334",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "la amonestación de Juan, negro horro, y de Juliana, esclava de Rodrigo Álvarez (San José, 28-8-1544)",
+   "date": "1544-08-28",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jho",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "jos",
+   "page": "journal pp. 333-334",
+   "modality": "recorded",
+   "quote": "la amonestación de Juan, negro horro, y de Juliana, esclava de Rodrigo Álvarez (San José, 28-8-1544)",
+   "date": "1544-08-28",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jra",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "jos",
+   "page": "journal pp. 333-334",
+   "modality": "recorded",
+   "quote": "la amonestación de Juan, negro horro, y de Juliana, esclava de Rodrigo Álvarez (San José, 28-8-1544)",
+   "date": "1544-08-28",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jga",
+   "predicate": "spouse_of",
+   "object": "jro",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el matrimonio entre Juan García, ganadero de Antonio de Peralta, y Juliana Rodríguez, criada cautiva [esclava] de la guerra de los moriscos (Iglesia Mayor, 18-9-1570)",
+   "date": "1570-09-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jro",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "el matrimonio entre Juan García, ganadero de Antonio de Peralta, y Juliana Rodríguez, criada cautiva [esclava] de la guerra de los moriscos (Iglesia Mayor, 18-9-1570)",
+   "term": "cautiva",
+   "stance": "affirms",
+   "date": "1570-09-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ape",
+   "predicate": "employer_of",
+   "object": "jga",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el matrimonio entre Juan García, ganadero de Antonio de Peralta, y Juliana Rodríguez, criada cautiva [esclava] de la guerra de los moriscos (Iglesia Mayor, 18-9-1570)",
+   "date": "1570-09-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jga",
+   "predicate": "occupation",
+   "value": "Ganadero",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "el matrimonio entre Juan García, ganadero de Antonio de Peralta, y Juliana Rodríguez, criada cautiva [esclava] de la guerra de los moriscos (Iglesia Mayor, 18-9-1570)",
+   "date": "1570-09-18",
+   "term": "ganadero",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jga",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "el matrimonio entre Juan García, ganadero de Antonio de Peralta, y Juliana Rodríguez, criada cautiva [esclava] de la guerra de los moriscos (Iglesia Mayor, 18-9-1570)",
+   "date": "1570-09-18",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jro",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "el matrimonio entre Juan García, ganadero de Antonio de Peralta, y Juliana Rodríguez, criada cautiva [esclava] de la guerra de los moriscos (Iglesia Mayor, 18-9-1570)",
+   "date": "1570-09-18",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jro",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "el matrimonio entre Juan García, ganadero de Antonio de Peralta, y Juliana Rodríguez, criada cautiva [esclava] de la guerra de los moriscos (Iglesia Mayor, 18-9-1570)",
+   "stance": "affirms",
+   "date": "1570-09-18",
+   "term_unconfirmed": "moriscos",
+   "note": "El acta la llama cautiva de la guerra de los moriscos, y no morisca.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jba",
+   "predicate": "father_of",
+   "object": "ijb",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Isabel, hija de Juan, negro, bañero, y de María Cozaicaza, negra (San Miguel, 18-7-1544)",
+   "tie_kind": "birth",
+   "date": "1544-07-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mco",
+   "predicate": "mother_of",
+   "object": "ijb",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Isabel, hija de Juan, negro, bañero, y de María Cozaicaza, negra (San Miguel, 18-7-1544)",
+   "tie_kind": "birth",
+   "date": "1544-07-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jba",
+   "predicate": "partner_of",
+   "object": "mco",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Isabel, hija de Juan, negro, bañero, y de María Cozaicaza, negra (San Miguel, 18-7-1544)",
+   "date": "1544-07-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jba",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "Isabel, hija de Juan, negro, bañero, y de María Cozaicaza, negra (San Miguel, 18-7-1544)",
+   "term": "negro",
+   "stance": "affirms",
+   "date": "1544-07-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mco",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "Isabel, hija de Juan, negro, bañero, y de María Cozaicaza, negra (San Miguel, 18-7-1544)",
+   "term": "negra",
+   "stance": "affirms",
+   "date": "1544-07-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jba",
+   "predicate": "occupation",
+   "value": "Bañero",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "Isabel, hija de Juan, negro, bañero, y de María Cozaicaza, negra (San Miguel, 18-7-1544)",
+   "date": "1544-07-18",
+   "term": "bañero",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ijb",
+   "predicate": "baptism",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "Isabel, hija de Juan, negro, bañero, y de María Cozaicaza, negra (San Miguel, 18-7-1544)",
+   "date": "1544-07-18",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "jba",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "Isabel, hija de Juan, negro, bañero, y de María Cozaicaza, negra (San Miguel, 18-7-1544)",
+   "date": "1544-07-18",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mco",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "Isabel, hija de Juan, negro, bañero, y de María Cozaicaza, negra (San Miguel, 18-7-1544)",
+   "date": "1544-07-18",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lmo",
+   "predicate": "spouse_of",
+   "object": "fmo",
+   "source": "mag",
+   "page": "journal p. 329, note 54",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisca de Molina y Luis de Molina, y ella era negra e moraba al Humilladero de San Sebastián (Magdalena, 30-11-1547)",
+   "date": "1547-11-30",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "fmo",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "mag",
+   "page": "journal p. 329, note 54",
+   "modality": "recorded",
+   "quote": "Francisca de Molina y Luis de Molina, y ella era negra e moraba al Humilladero de San Sebastián (Magdalena, 30-11-1547)",
+   "term": "negra",
+   "stance": "affirms",
+   "date": "1547-11-30",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "fmo",
+   "predicate": "resides_in",
+   "value": "Granada",
+   "source": "mag",
+   "page": "journal p. 329, note 54",
+   "modality": "recorded",
+   "quote": "Francisca de Molina y Luis de Molina, y ella era negra e moraba al Humilladero de San Sebastián (Magdalena, 30-11-1547)",
+   "date": "1547-11-30",
+   "note": "En el Humilladero de San Sebastián.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lmo",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "mag",
+   "page": "journal p. 329, note 54",
+   "modality": "recorded",
+   "quote": "Francisca de Molina y Luis de Molina, y ella era negra e moraba al Humilladero de San Sebastián (Magdalena, 30-11-1547)",
+   "date": "1547-11-30",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mmj",
+   "predicate": "mother_of",
+   "object": "cmj",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Catalina, de color membrillo, se la registró como esclava, hija de María, esclava de Martín de Jaén, mercader (Santiago, 29-1-1556)",
+   "tie_kind": "birth",
+   "date": "1556-01-29",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cmj",
+   "predicate": "baptism",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "modality": "recorded",
+   "quote": "Catalina, de color membrillo, se la registró como esclava, hija de María, esclava de Martín de Jaén, mercader (Santiago, 29-1-1556)",
+   "date": "1556-01-29",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "mj",
+   "predicate": "master_of",
+   "object": "mmj",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Catalina, de color membrillo, se la registró como esclava, hija de María, esclava de Martín de Jaén, mercader (Santiago, 29-1-1556)",
+   "date": "1556-01-29",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mj",
+   "predicate": "master_of",
+   "object": "cmj",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Catalina, de color membrillo, se la registró como esclava, hija de María, esclava de Martín de Jaén, mercader (Santiago, 29-1-1556)",
+   "date": "1556-01-29",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mmj",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "modality": "recorded",
+   "quote": "Catalina, de color membrillo, se la registró como esclava, hija de María, esclava de Martín de Jaén, mercader (Santiago, 29-1-1556)",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1556-01-29",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mmj",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "modality": "recorded",
+   "quote": "Catalina, de color membrillo, se la registró como esclava, hija de María, esclava de Martín de Jaén, mercader (Santiago, 29-1-1556)",
+   "date": "1556-01-29",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cmj",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "modality": "recorded",
+   "quote": "Catalina, de color membrillo, se la registró como esclava, hija de María, esclava de Martín de Jaén, mercader (Santiago, 29-1-1556)",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1556-01-29",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cmj",
+   "predicate": "appearance",
+   "value": "De color membrillo",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "modality": "recorded",
+   "quote": "Catalina, de color membrillo, se la registró como esclava, hija de María, esclava de Martín de Jaén, mercader (Santiago, 29-1-1556)",
+   "date": "1556-01-29",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mj",
+   "predicate": "occupation",
+   "value": "Mercader",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "modality": "recorded",
+   "quote": "Catalina, de color membrillo, se la registró como esclava, hija de María, esclava de Martín de Jaén, mercader (Santiago, 29-1-1556)",
+   "date": "1556-01-29",
+   "term": "mercader",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "iam",
+   "predicate": "mother_of",
+   "object": "lam",
+   "source": "ild",
+   "page": "journal pp. 317, 323 and 345",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "bautizo de Isabel, esclava de Alonso Méndez, y su hija Luisa (San Ildefonso, 14-6-1557)",
+   "tie_kind": "birth",
+   "date": "1557-06-14",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lam",
+   "predicate": "baptism",
+   "source": "ild",
+   "page": "journal pp. 317, 323 and 345",
+   "modality": "recorded",
+   "quote": "bautizo de Isabel, esclava de Alonso Méndez, y su hija Luisa (San Ildefonso, 14-6-1557)",
+   "date": "1557-06-14",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "am",
+   "predicate": "master_of",
+   "object": "iam",
+   "source": "ild",
+   "page": "journal pp. 317, 323 and 345",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "bautizo de Isabel, esclava de Alonso Méndez, y su hija Luisa (San Ildefonso, 14-6-1557)",
+   "date": "1557-06-14",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "am",
+   "predicate": "master_of",
+   "object": "lam",
+   "source": "ild",
+   "page": "journal pp. 317, 323 and 345",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "bautizo de Isabel, esclava de Alonso Méndez, y su hija Luisa (San Ildefonso, 14-6-1557)",
+   "date": "1557-06-14",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "iam",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "ild",
+   "page": "journal pp. 317, 323 and 345",
+   "modality": "recorded",
+   "quote": "bautizo de Isabel, esclava de Alonso Méndez, y su hija Luisa (San Ildefonso, 14-6-1557)",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1557-06-14",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "iam",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "ild",
+   "page": "journal pp. 317, 323 and 345",
+   "modality": "recorded",
+   "quote": "bautizo de Isabel, esclava de Alonso Méndez, y su hija Luisa (San Ildefonso, 14-6-1557)",
+   "date": "1557-06-14",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "iam",
+   "predicate": "baptism",
+   "source": "ild",
+   "page": "journal pp. 317, 323 and 345",
+   "modality": "recorded",
+   "quote": "bautizo de Isabel, esclava de Alonso Méndez, y su hija Luisa (San Ildefonso, 14-6-1557)",
+   "date": "1557-06-14",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "meb",
+   "predicate": "mother_of",
+   "object": "mm2",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "María fue identificada como esclava de Esteban de Barba en el bautizo de su hija María (Santiago, 11-2-1555) y como criada y esclava en el de su hijo Cristóbal (Santiago, 26-6-58)",
+   "tie_kind": "birth",
+   "date": "1555-02-11",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mm2",
+   "predicate": "baptism",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "modality": "recorded",
+   "quote": "María fue identificada como esclava de Esteban de Barba en el bautizo de su hija María (Santiago, 11-2-1555) y como criada y esclava en el de su hijo Cristóbal (Santiago, 26-6-58)",
+   "date": "1555-02-11",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "meb",
+   "predicate": "mother_of",
+   "object": "cm2",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "María fue identificada como esclava de Esteban de Barba en el bautizo de su hija María (Santiago, 11-2-1555) y como criada y esclava en el de su hijo Cristóbal (Santiago, 26-6-58)",
+   "tie_kind": "birth",
+   "date": "1558-06-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cm2",
+   "predicate": "baptism",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "modality": "recorded",
+   "quote": "María fue identificada como esclava de Esteban de Barba en el bautizo de su hija María (Santiago, 11-2-1555) y como criada y esclava en el de su hijo Cristóbal (Santiago, 26-6-58)",
+   "date": "1558-06-26",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "eb",
+   "predicate": "master_of",
+   "object": "meb",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "María fue identificada como esclava de Esteban de Barba en el bautizo de su hija María (Santiago, 11-2-1555) y como criada y esclava en el de su hijo Cristóbal (Santiago, 26-6-58)",
+   "date": "1555-02-11",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "eb",
+   "predicate": "master_of",
+   "object": "mm2",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "María fue identificada como esclava de Esteban de Barba en el bautizo de su hija María (Santiago, 11-2-1555) y como criada y esclava en el de su hijo Cristóbal (Santiago, 26-6-58)",
+   "date": "1555-02-11",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "eb",
+   "predicate": "master_of",
+   "object": "cm2",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "María fue identificada como esclava de Esteban de Barba en el bautizo de su hija María (Santiago, 11-2-1555) y como criada y esclava en el de su hijo Cristóbal (Santiago, 26-6-58)",
+   "date": "1555-02-11",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "meb",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "modality": "recorded",
+   "quote": "María fue identificada como esclava de Esteban de Barba en el bautizo de su hija María (Santiago, 11-2-1555) y como criada y esclava en el de su hijo Cristóbal (Santiago, 26-6-58)",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1555-02-11",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "meb",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "modality": "recorded",
+   "quote": "María fue identificada como esclava de Esteban de Barba en el bautizo de su hija María (Santiago, 11-2-1555) y como criada y esclava en el de su hijo Cristóbal (Santiago, 26-6-58)",
+   "date": "1555-02-11",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mm2",
+   "predicate": "sibling_of",
+   "object": "cm2",
+   "source": "san",
+   "page": "journal pp. 319 and 335",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "María fue identificada como esclava de Esteban de Barba en el bautizo de su hija María (Santiago, 11-2-1555) y como criada y esclava en el de su hijo Cristóbal (Santiago, 26-6-58)",
+   "date": "1558-06-26",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jgv",
+   "predicate": "mother_of",
+   "object": "agv",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Pedro Granada Venegas […] Bautizó el 18 de julio de 1562 en la Iglesia Mayor a Juana, su esclava… de edad de veinte años, supuestamente recién comprada, y poco después, el 12 de agosto, a su hija Ana",
+   "tie_kind": "birth",
+   "date": "1562-08-12",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "agv",
+   "predicate": "baptism",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Pedro Granada Venegas […] Bautizó el 18 de julio de 1562 en la Iglesia Mayor a Juana, su esclava… de edad de veinte años, supuestamente recién comprada, y poco después, el 12 de agosto, a su hija Ana",
+   "date": "1562-08-12",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "pgv",
+   "predicate": "master_of",
+   "object": "jgv",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Pedro Granada Venegas […] Bautizó el 18 de julio de 1562 en la Iglesia Mayor a Juana, su esclava… de edad de veinte años, supuestamente recién comprada, y poco después, el 12 de agosto, a su hija Ana",
+   "date": "1562-07-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pgv",
+   "predicate": "master_of",
+   "object": "agv",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Pedro Granada Venegas […] Bautizó el 18 de julio de 1562 en la Iglesia Mayor a Juana, su esclava… de edad de veinte años, supuestamente recién comprada, y poco después, el 12 de agosto, a su hija Ana",
+   "date": "1562-07-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jgv",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Pedro Granada Venegas […] Bautizó el 18 de julio de 1562 en la Iglesia Mayor a Juana, su esclava… de edad de veinte años, supuestamente recién comprada, y poco después, el 12 de agosto, a su hija Ana",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1562-07-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jgv",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Pedro Granada Venegas […] Bautizó el 18 de julio de 1562 en la Iglesia Mayor a Juana, su esclava… de edad de veinte años, supuestamente recién comprada, y poco después, el 12 de agosto, a su hija Ana",
+   "date": "1562-07-18",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jgv",
+   "predicate": "age",
+   "value": "20 años",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Pedro Granada Venegas […] Bautizó el 18 de julio de 1562 en la Iglesia Mayor a Juana, su esclava… de edad de veinte años, supuestamente recién comprada, y poco después, el 12 de agosto, a su hija Ana",
+   "date": "1562-07-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jgv",
+   "predicate": "baptism",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Pedro Granada Venegas […] Bautizó el 18 de julio de 1562 en la Iglesia Mayor a Juana, su esclava… de edad de veinte años, supuestamente recién comprada, y poco después, el 12 de agosto, a su hija Ana",
+   "date": "1562-07-18",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "pgv",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "la influyente familia morisca de los Granada Venegas",
+   "term": "morisca",
+   "stance": "affirms",
+   "date": "1562",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans"
+  },
+  {
+   "subject": "idm",
+   "predicate": "mother_of",
+   "object": "f1",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)",
+   "tie_kind": "birth",
+   "date": "1554-05-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "f1",
+   "predicate": "baptism",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)",
+   "date": "1554-05-18",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "idm",
+   "predicate": "mother_of",
+   "object": "f2",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)",
+   "tie_kind": "birth",
+   "date": "1557-05-13",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "f2",
+   "predicate": "baptism",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)",
+   "date": "1557-05-13",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "idm",
+   "predicate": "mother_of",
+   "object": "f3",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)",
+   "tie_kind": "birth",
+   "date": "1558-08-03",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "f3",
+   "predicate": "baptism",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)",
+   "date": "1558-08-03",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "dm",
+   "predicate": "master_of",
+   "object": "idm",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)",
+   "date": "1554-05-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dm",
+   "predicate": "master_of",
+   "object": "f1",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)",
+   "date": "1554-05-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dm",
+   "predicate": "master_of",
+   "object": "f2",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)",
+   "date": "1554-05-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dm",
+   "predicate": "master_of",
+   "object": "f3",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)",
+   "date": "1554-05-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "idm",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)",
+   "stance": "affirms",
+   "date": "1554-05-18",
+   "term_unconfirmed": "esclavo",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "idm",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)",
+   "date": "1554-05-18",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dm",
+   "predicate": "master_of",
+   "object": "jdm",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)",
+   "date": "1553",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jdm",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)",
+   "term": "negro",
+   "stance": "affirms",
+   "date": "1553",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "f1",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)",
+   "term": "negro",
+   "stance": "affirms",
+   "date": "1554-05-18",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "f1",
+   "predicate": "sibling_of",
+   "object": "f2",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)",
+   "date": "1557-05-13",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "f2",
+   "predicate": "sibling_of",
+   "object": "f3",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)",
+   "date": "1558-08-03",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jdm",
+   "predicate": "partner_of",
+   "object": "idm",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 22,
+   "arguments": [
+    "+ Viven en la misma casa, y a él lo apuntan medio año antes del primer hijo de ella.",
+    "- Ninguna de las tres partidas, como se citan, nombra al padre."
+   ],
+   "quote": "Diego de Mendoza […] fue dueño de Juan, negro, (31-11-1553), Isabel, y los hijos de esta: Francisco, negro (18-5-1554), Gracia (13-5-1557) y Antón (3-8-1558)"
+  },
+  {
+   "subject": "lma",
+   "predicate": "mother_of",
+   "object": "raf",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "La viuda Dª. Ana de Majecillo y Madueño bautiza a los mellizos Rafael y Micaela, hijos de su esclava negra Luisa de Madueño (Iglesia Mayor, 14-1-1560)",
+   "tie_kind": "birth",
+   "date": "1560-01-14",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "raf",
+   "predicate": "baptism",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "La viuda Dª. Ana de Majecillo y Madueño bautiza a los mellizos Rafael y Micaela, hijos de su esclava negra Luisa de Madueño (Iglesia Mayor, 14-1-1560)",
+   "date": "1560-01-14",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "lma",
+   "predicate": "mother_of",
+   "object": "mic",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "La viuda Dª. Ana de Majecillo y Madueño bautiza a los mellizos Rafael y Micaela, hijos de su esclava negra Luisa de Madueño (Iglesia Mayor, 14-1-1560)",
+   "tie_kind": "birth",
+   "date": "1560-01-14",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mic",
+   "predicate": "baptism",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "La viuda Dª. Ana de Majecillo y Madueño bautiza a los mellizos Rafael y Micaela, hijos de su esclava negra Luisa de Madueño (Iglesia Mayor, 14-1-1560)",
+   "date": "1560-01-14",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "amm",
+   "predicate": "master_of",
+   "object": "lma",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "La viuda Dª. Ana de Majecillo y Madueño bautiza a los mellizos Rafael y Micaela, hijos de su esclava negra Luisa de Madueño (Iglesia Mayor, 14-1-1560)",
+   "date": "1560-01-14",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "amm",
+   "predicate": "master_of",
+   "object": "raf",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "La viuda Dª. Ana de Majecillo y Madueño bautiza a los mellizos Rafael y Micaela, hijos de su esclava negra Luisa de Madueño (Iglesia Mayor, 14-1-1560)",
+   "date": "1560-01-14",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "amm",
+   "predicate": "master_of",
+   "object": "mic",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "La viuda Dª. Ana de Majecillo y Madueño bautiza a los mellizos Rafael y Micaela, hijos de su esclava negra Luisa de Madueño (Iglesia Mayor, 14-1-1560)",
+   "date": "1560-01-14",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lma",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "La viuda Dª. Ana de Majecillo y Madueño bautiza a los mellizos Rafael y Micaela, hijos de su esclava negra Luisa de Madueño (Iglesia Mayor, 14-1-1560)",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1560-01-14",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lma",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "La viuda Dª. Ana de Majecillo y Madueño bautiza a los mellizos Rafael y Micaela, hijos de su esclava negra Luisa de Madueño (Iglesia Mayor, 14-1-1560)",
+   "date": "1560-01-14",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lma",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "La viuda Dª. Ana de Majecillo y Madueño bautiza a los mellizos Rafael y Micaela, hijos de su esclava negra Luisa de Madueño (Iglesia Mayor, 14-1-1560)",
+   "term": "negra",
+   "stance": "affirms",
+   "date": "1560-01-14",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "raf",
+   "predicate": "sibling_of",
+   "object": "mic",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "La viuda Dª. Ana de Majecillo y Madueño bautiza a los mellizos Rafael y Micaela, hijos de su esclava negra Luisa de Madueño (Iglesia Mayor, 14-1-1560)",
+   "date": "1560-01-14",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "amm",
+   "predicate": "marital_status",
+   "value": "Viuda",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "La viuda Dª. Ana de Majecillo y Madueño bautiza a los mellizos Rafael y Micaela, hijos de su esclava negra Luisa de Madueño (Iglesia Mayor, 14-1-1560)",
+   "date": "1560-01-14",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jmt",
+   "predicate": "mother_of",
+   "object": "mjt",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Martín, hijo de Juana, que consta como esclava de Martín de la Torre, capellán de la Capilla Real (4-3-1551)",
+   "tie_kind": "birth",
+   "date": "1551-03-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mjt",
+   "predicate": "baptism",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Martín, hijo de Juana, que consta como esclava de Martín de la Torre, capellán de la Capilla Real (4-3-1551)",
+   "date": "1551-03-04",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "mt",
+   "predicate": "master_of",
+   "object": "jmt",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Martín, hijo de Juana, que consta como esclava de Martín de la Torre, capellán de la Capilla Real (4-3-1551)",
+   "date": "1551-03-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mt",
+   "predicate": "master_of",
+   "object": "mjt",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Martín, hijo de Juana, que consta como esclava de Martín de la Torre, capellán de la Capilla Real (4-3-1551)",
+   "date": "1551-03-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jmt",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Martín, hijo de Juana, que consta como esclava de Martín de la Torre, capellán de la Capilla Real (4-3-1551)",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1551-03-04",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jmt",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Martín, hijo de Juana, que consta como esclava de Martín de la Torre, capellán de la Capilla Real (4-3-1551)",
+   "date": "1551-03-04",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mt",
+   "predicate": "occupation",
+   "value": "Capellán de la Capilla Real",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Martín, hijo de Juana, que consta como esclava de Martín de la Torre, capellán de la Capilla Real (4-3-1551)",
+   "date": "1551-03-04",
+   "term": "capellán",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ite",
+   "predicate": "mother_of",
+   "object": "jte",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Al servicio de la familia Tendilla, la señora Marquesa tenía a su disposición a Isabel y su hijo Juan",
+   "tie_kind": "birth",
+   "date": "1518..1568",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jad",
+   "predicate": "father_of",
+   "object": "jh1",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "bautizó a Juana, hija de Juan de Adarve y de Juana, esclavos (17-11-1556)",
+   "tie_kind": "birth",
+   "date": "1556-11-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jjd",
+   "predicate": "mother_of",
+   "object": "jh1",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "bautizó a Juana, hija de Juan de Adarve y de Juana, esclavos (17-11-1556)",
+   "tie_kind": "birth",
+   "date": "1556-11-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jad",
+   "predicate": "partner_of",
+   "object": "jjd",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "bautizó a Juana, hija de Juan de Adarve y de Juana, esclavos (17-11-1556)",
+   "date": "1556-11-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jad",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "modality": "recorded",
+   "quote": "bautizó a Juana, hija de Juan de Adarve y de Juana, esclavos (17-11-1556)",
+   "term": "esclavos",
+   "stance": "affirms",
+   "date": "1556-11-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ipo",
+   "predicate": "master_of",
+   "object": "jad",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "bautizó a Juana, hija de Juan de Adarve y de Juana, esclavos (17-11-1556)",
+   "date": "1556-11-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jjd",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "modality": "recorded",
+   "quote": "bautizó a Juana, hija de Juan de Adarve y de Juana, esclavos (17-11-1556)",
+   "term": "esclavos",
+   "stance": "affirms",
+   "date": "1556-11-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ipo",
+   "predicate": "master_of",
+   "object": "jjd",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "bautizó a Juana, hija de Juan de Adarve y de Juana, esclavos (17-11-1556)",
+   "date": "1556-11-17",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jh1",
+   "predicate": "baptism",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "modality": "recorded",
+   "quote": "bautizó a Juana, hija de Juan de Adarve y de Juana, esclavos (17-11-1556)",
+   "date": "1556-11-17",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "jad",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "modality": "recorded",
+   "quote": "bautizó a Juana, hija de Juan de Adarve y de Juana, esclavos (17-11-1556)",
+   "date": "1556-11-17",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jjd",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "modality": "recorded",
+   "quote": "bautizó a Juana, hija de Juan de Adarve y de Juana, esclavos (17-11-1556)",
+   "date": "1556-11-17",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pop",
+   "predicate": "father_of",
+   "object": "ipo",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Dª. Isabel de Porcel, hija de D. Ponce Porcel, que recibió de su padre la alcaidía y guarda del palacio real de la Alhambra",
+   "tie_kind": "birth",
+   "date": "1556",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans"
+  },
+  {
+   "subject": "lpe",
+   "predicate": "spouse_of",
+   "object": "ipo",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Casó con el jurado Lázaro de Peralta, procedente de Úbeda",
+   "date": "1556",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans"
+  },
+  {
+   "subject": "fhe",
+   "predicate": "sibling_of",
+   "object": "mhe",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Los hermanos Miguel y Francisco Hérmez, mercaderes",
+   "date": "1560..1568",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fhe",
+   "predicate": "occupation",
+   "value": "Mercader",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "Los hermanos Miguel y Francisco Hérmez, mercaderes",
+   "date": "1560..1568",
+   "term": "mercaderes",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fhe",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "Entre la población morisca hubo incluso ricos mercaderes como los hermanos Miguel y Francisco Hérmez",
+   "term": "morisca",
+   "stance": "affirms",
+   "date": "1560..1568",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mhe",
+   "predicate": "occupation",
+   "value": "Mercader",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "Los hermanos Miguel y Francisco Hérmez, mercaderes",
+   "date": "1560..1568",
+   "term": "mercaderes",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mhe",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "Entre la población morisca hubo incluso ricos mercaderes como los hermanos Miguel y Francisco Hérmez",
+   "term": "morisca",
+   "stance": "affirms",
+   "date": "1560..1568",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fhe",
+   "predicate": "master_of",
+   "object": "pfh",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisco bautizó a Pedro, esclavo negro (1560), y casó a su esclava Esperanza con Antón Hernández (1567)",
+   "date": "1560",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "fhe",
+   "predicate": "master_of",
+   "object": "efh",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisco bautizó a Pedro, esclavo negro (1560), y casó a su esclava Esperanza con Antón Hernández (1567)",
+   "date": "1567",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mhe",
+   "predicate": "master_of",
+   "object": "lmh",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Miguel bautizo a su esclava Leonor (1568)",
+   "date": "1568",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pfh",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "Francisco bautizó a Pedro, esclavo negro (1560), y casó a su esclava Esperanza con Antón Hernández (1567)",
+   "term": "esclavo",
+   "stance": "affirms",
+   "date": "1560",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pfh",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "Francisco bautizó a Pedro, esclavo negro (1560), y casó a su esclava Esperanza con Antón Hernández (1567)",
+   "term": "negro",
+   "stance": "affirms",
+   "date": "1560",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "efh",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "Francisco bautizó a Pedro, esclavo negro (1560), y casó a su esclava Esperanza con Antón Hernández (1567)",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1567",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lmh",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "Miguel bautizo a su esclava Leonor (1568)",
+   "term": "esclava",
+   "stance": "affirms",
+   "date": "1568",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ahe",
+   "predicate": "spouse_of",
+   "object": "efh",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Francisco bautizó a Pedro, esclavo negro (1560), y casó a su esclava Esperanza con Antón Hernández (1567)",
+   "date": "1567",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "pfh",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "Francisco bautizó a Pedro, esclavo negro (1560), y casó a su esclava Esperanza con Antón Hernández (1567)",
+   "date": "1560",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "efh",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "Francisco bautizó a Pedro, esclavo negro (1560), y casó a su esclava Esperanza con Antón Hernández (1567)",
+   "date": "1567",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "ahe",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "Francisco bautizó a Pedro, esclavo negro (1560), y casó a su esclava Esperanza con Antón Hernández (1567)",
+   "date": "1567",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lmh",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "nic",
+   "page": "journal p. 321, note 16, and p. 323, note 30",
+   "modality": "recorded",
+   "quote": "Miguel bautizo a su esclava Leonor (1568)",
+   "date": "1568",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "men",
+   "predicate": "mother_of",
+   "object": "dme",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Pedro Hernández de Carvajal y de Peñalva, feligreses de San Miguel, que fueron responsables del bautismo de esclavos que habían sido manumitidos: Diego, hijo de Mencía, y Juan, hijo de Helena",
+   "tie_kind": "birth",
+   "date": "1538..1568",
+   "speaker": "clergy",
+   "date_kind": "within"
+  },
+  {
+   "subject": "men",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "junto a la madre: esclava que fue",
+   "term": "esclava que fue",
+   "stance": "affirms",
+   "date": "1538..1568",
+   "speaker": "clergy",
+   "date_kind": "within"
+  },
+  {
+   "subject": "dme",
+   "predicate": "baptism",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "Pedro Hernández de Carvajal y de Peñalva, feligreses de San Miguel, que fueron responsables del bautismo de esclavos que habían sido manumitidos: Diego, hijo de Mencía, y Juan, hijo de Helena",
+   "date": "1538..1568",
+   "speaker": "clergy",
+   "place": "Granada",
+   "date_kind": "within"
+  },
+  {
+   "subject": "men",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "Pedro Hernández de Carvajal y de Peñalva, feligreses de San Miguel, que fueron responsables del bautismo de esclavos que habían sido manumitidos: Diego, hijo de Mencía, y Juan, hijo de Helena",
+   "date": "1538..1568",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy",
+   "date_kind": "within"
+  },
+  {
+   "subject": "hel",
+   "predicate": "mother_of",
+   "object": "jhe",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Pedro Hernández de Carvajal y de Peñalva, feligreses de San Miguel, que fueron responsables del bautismo de esclavos que habían sido manumitidos: Diego, hijo de Mencía, y Juan, hijo de Helena",
+   "tie_kind": "birth",
+   "date": "1538..1568",
+   "speaker": "clergy",
+   "date_kind": "within"
+  },
+  {
+   "subject": "hel",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "junto a la madre: esclava que fue",
+   "term": "esclava que fue",
+   "stance": "affirms",
+   "date": "1538..1568",
+   "speaker": "clergy",
+   "date_kind": "within"
+  },
+  {
+   "subject": "jhe",
+   "predicate": "baptism",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "Pedro Hernández de Carvajal y de Peñalva, feligreses de San Miguel, que fueron responsables del bautismo de esclavos que habían sido manumitidos: Diego, hijo de Mencía, y Juan, hijo de Helena",
+   "date": "1538..1568",
+   "speaker": "clergy",
+   "place": "Granada",
+   "date_kind": "within"
+  },
+  {
+   "subject": "hel",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "mig",
+   "page": "journal pp. 323, 329 and 343",
+   "modality": "recorded",
+   "quote": "Pedro Hernández de Carvajal y de Peñalva, feligreses de San Miguel, que fueron responsables del bautismo de esclavos que habían sido manumitidos: Diego, hijo de Mencía, y Juan, hijo de Helena",
+   "date": "1538..1568",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy",
+   "date_kind": "within"
+  },
+  {
+   "subject": "amr",
+   "predicate": "master_of",
+   "object": "ine",
+   "source": "vel",
+   "page": "journal p. 320, note 14, after N. Cabrillana, Almería morisca, p. 139",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "además de que es muy buena mujer ha criado mis hijos, y con toda lealtad ha hecho muchos y muy buenos servicios",
+   "date": "1501..1568",
+   "speaker": "self",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ine",
+   "predicate": "occupation",
+   "value": "Crió a los hijos de su dueña",
+   "source": "vel",
+   "page": "journal p. 320, note 14, after N. Cabrillana, Almería morisca, p. 139",
+   "modality": "recorded",
+   "quote": "además de que es muy buena mujer ha criado mis hijos, y con toda lealtad ha hecho muchos y muy buenos servicios",
+   "date": "1501..1568",
+   "term": "ha criado mis hijos",
+   "speaker": "self",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ine",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "vel",
+   "page": "journal p. 320, note 14, after N. Cabrillana, Almería morisca, p. 139",
+   "modality": "recorded",
+   "quote": "es mi voluntad determinar de que la dejo por mi parte libre e horra",
+   "term": "libre e horra",
+   "stance": "affirms",
+   "date": "1501..1568",
+   "speaker": "self",
+   "date_kind": "within"
+  },
+  {
+   "subject": "ine",
+   "predicate": "was_in",
+   "value": "Vélez-Blanco (Almería)",
+   "source": "vel",
+   "page": "journal p. 320, note 14, after N. Cabrillana, Almería morisca, p. 139",
+   "modality": "recorded",
+   "quote": "Ana Marín, de Vélez Blanco, decía de su esclava Inés",
+   "date": "1501..1568",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans",
+   "date_kind": "within"
+  },
+  {
+   "subject": "lhe",
+   "predicate": "master_of",
+   "object": "fra",
+   "source": "hor",
+   "page": "journal p. 320, note 15, after A. García Pedraza (2002), vol. II, p. 976",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Luis Hernández, que libertó a su esclava negra Francisca y la dotó con una casa, 5 marjales y 8 ducados para comprar una viña",
+   "date": "1501..1568",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fra",
+   "predicate": "group",
+   "value": "LEG.FREED",
+   "source": "hor",
+   "page": "journal p. 320, note 15, after A. García Pedraza (2002), vol. II, p. 976",
+   "modality": "recorded",
+   "quote": "Luis Hernández, que libertó a su esclava negra Francisca y la dotó con una casa, 5 marjales y 8 ducados para comprar una viña",
+   "term": "libertó",
+   "stance": "affirms",
+   "date": "1501..1568",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fra",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "hor",
+   "page": "journal p. 320, note 15, after A. García Pedraza (2002), vol. II, p. 976",
+   "modality": "recorded",
+   "quote": "Luis Hernández, que libertó a su esclava negra Francisca y la dotó con una casa, 5 marjales y 8 ducados para comprar una viña",
+   "term": "negra",
+   "stance": "affirms",
+   "date": "1501..1568",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans",
+   "date_kind": "within"
+  },
+  {
+   "subject": "fra",
+   "predicate": "property",
+   "value": "Recibe casa, cinco marjales y ocho ducados al quedar libre",
+   "source": "hor",
+   "page": "journal p. 320, note 15, after A. García Pedraza (2002), vol. II, p. 976",
+   "modality": "recorded",
+   "quote": "Luis Hernández, que libertó a su esclava negra Francisca y la dotó con una casa, 5 marjales y 8 ducados para comprar una viña",
+   "date": "1501..1568",
+   "speaker": "scholar",
+   "speaker_id": "J. A. Luna Díaz y P. Luna Cortacans",
+   "money": [
+    {
+     "kind": "alms",
+     "amount": "8 ducado",
+     "system": "CAS",
+     "direction": "in"
+    }
+   ],
+   "date_kind": "within"
+  },
+  {
+   "subject": "esi",
+   "predicate": "father_of",
+   "object": "bsi",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Beatriz, hija de un esclavo de Diego de Siloé, maestro de obras, apadrinada por el propio Siloé y su hermana Ana",
+   "tie_kind": "birth",
+   "date": "1533-04-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dsi",
+   "predicate": "master_of",
+   "object": "esi",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Beatriz, hija de un esclavo de Diego de Siloé, maestro de obras, apadrinada por el propio Siloé y su hermana Ana",
+   "date": "1533-04-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "esi",
+   "predicate": "group",
+   "value": "LEG.ENSLAVED",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Beatriz, hija de un esclavo de Diego de Siloé, maestro de obras, apadrinada por el propio Siloé y su hermana Ana",
+   "term": "esclavo",
+   "stance": "affirms",
+   "date": "1533-04-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dsi",
+   "predicate": "godparent_of",
+   "object": "bsi",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Beatriz, hija de un esclavo de Diego de Siloé, maestro de obras, apadrinada por el propio Siloé y su hermana Ana",
+   "date": "1533-04-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "asi",
+   "predicate": "godparent_of",
+   "object": "bsi",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Beatriz, hija de un esclavo de Diego de Siloé, maestro de obras, apadrinada por el propio Siloé y su hermana Ana",
+   "date": "1533-04-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "dsi",
+   "predicate": "sibling_of",
+   "object": "asi",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Beatriz, hija de un esclavo de Diego de Siloé, maestro de obras, apadrinada por el propio Siloé y su hermana Ana",
+   "date": "1533-04-27",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "bsi",
+   "predicate": "baptism",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Beatriz, hija de un esclavo de Diego de Siloé, maestro de obras, apadrinada por el propio Siloé y su hermana Ana",
+   "date": "1533-04-27",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "dsi",
+   "predicate": "occupation",
+   "value": "Maestro de obras",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Beatriz, hija de un esclavo de Diego de Siloé, maestro de obras, apadrinada por el propio Siloé y su hermana Ana",
+   "date": "1533-04-27",
+   "term": "maestro de obras",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "esi",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Beatriz, hija de un esclavo de Diego de Siloé, maestro de obras, apadrinada por el propio Siloé y su hermana Ana",
+   "date": "1533-04-27",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "asi",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "may",
+   "page": "journal pp. 323-344",
+   "modality": "recorded",
+   "quote": "Beatriz, hija de un esclavo de Diego de Siloé, maestro de obras, apadrinada por el propio Siloé y su hermana Ana",
+   "date": "1533-04-27",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lal",
+   "predicate": "employer_of",
+   "object": "cpr",
+   "source": "ild",
+   "page": "journal pp. 317, 323 and 345",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Catalina la prieta fue criada de Luis Alfaquiz, morisco, y de su mujer (San Ildefonso, 21-3-1530)",
+   "date": "1530-03-21",
+   "note": "El estudio cree que era esclava. La partida, como se cita, dice «criada».",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cpr",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "ild",
+   "page": "journal pp. 317, 323 and 345",
+   "modality": "recorded",
+   "quote": "Catalina la prieta fue criada de Luis Alfaquiz, morisco, y de su mujer (San Ildefonso, 21-3-1530)",
+   "term": "prieta",
+   "stance": "affirms",
+   "date": "1530-03-21",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "lal",
+   "predicate": "group",
+   "value": "REL.MORISCO",
+   "source": "ild",
+   "page": "journal pp. 317, 323 and 345",
+   "modality": "recorded",
+   "quote": "Catalina la prieta fue criada de Luis Alfaquiz, morisco, y de su mujer (San Ildefonso, 21-3-1530)",
+   "term": "morisco",
+   "stance": "affirms",
+   "date": "1530-03-21",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "cpr",
+   "predicate": "baptism",
+   "source": "ild",
+   "page": "journal pp. 317, 323 and 345",
+   "modality": "recorded",
+   "quote": "Catalina la prieta fue criada de Luis Alfaquiz, morisco, y de su mujer (San Ildefonso, 21-3-1530)",
+   "date": "1530-03-21",
+   "speaker": "clergy",
+   "place": "Granada"
+  },
+  {
+   "subject": "jsa",
+   "predicate": "spouse_of",
+   "object": "mdi",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Andrés y María, negros, sirvieron a Juan Sánchez y su mujer Mayor Díaz (Alhambra, 5-2-1519)",
+   "date": "1519-02-05",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "asn",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "modality": "recorded",
+   "quote": "Andrés y María, negros, sirvieron a Juan Sánchez y su mujer Mayor Díaz (Alhambra, 5-2-1519)",
+   "term": "negros",
+   "stance": "affirms",
+   "date": "1519-02-05",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jsa",
+   "predicate": "employer_of",
+   "object": "asn",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Andrés y María, negros, sirvieron a Juan Sánchez y su mujer Mayor Díaz (Alhambra, 5-2-1519)",
+   "date": "1519-02-05",
+   "note": "La partida, como se cita, dice que «sirvieron», y no que fueran esclavos.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mdi",
+   "predicate": "employer_of",
+   "object": "asn",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Andrés y María, negros, sirvieron a Juan Sánchez y su mujer Mayor Díaz (Alhambra, 5-2-1519)",
+   "date": "1519-02-05",
+   "note": "La partida, como se cita, dice que «sirvieron», y no que fueran esclavos.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "msn",
+   "predicate": "group",
+   "value": "ORI.NEGRO",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "modality": "recorded",
+   "quote": "Andrés y María, negros, sirvieron a Juan Sánchez y su mujer Mayor Díaz (Alhambra, 5-2-1519)",
+   "term": "negros",
+   "stance": "affirms",
+   "date": "1519-02-05",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "jsa",
+   "predicate": "employer_of",
+   "object": "msn",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Andrés y María, negros, sirvieron a Juan Sánchez y su mujer Mayor Díaz (Alhambra, 5-2-1519)",
+   "date": "1519-02-05",
+   "note": "La partida, como se cita, dice que «sirvieron», y no que fueran esclavos.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "mdi",
+   "predicate": "employer_of",
+   "object": "msn",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Andrés y María, negros, sirvieron a Juan Sánchez y su mujer Mayor Díaz (Alhambra, 5-2-1519)",
+   "date": "1519-02-05",
+   "note": "La partida, como se cita, dice que «sirvieron», y no que fueran esclavos.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "asn",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "modality": "recorded",
+   "quote": "Andrés y María, negros, sirvieron a Juan Sánchez y su mujer Mayor Díaz (Alhambra, 5-2-1519)",
+   "date": "1519-02-05",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  },
+  {
+   "subject": "msn",
+   "predicate": "was_in",
+   "value": "Granada",
+   "source": "alh",
+   "page": "journal pp. 327, 344 and 345",
+   "modality": "recorded",
+   "quote": "Andrés y María, negros, sirvieron a Juan Sánchez y su mujer Mayor Díaz (Alhambra, 5-2-1519)",
+   "date": "1519-02-05",
+   "note": "El acto está en el libro de una parroquia de Granada.",
+   "speaker": "clergy"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Libros de bautismos y desposorios de las parroquias de Granada, 1508-1568: 855 esclavos bautizados en siete parroquias",
+   "seen_in": "J. A. Luna Díaz y P. Luna Cortacans, tabla 9",
+   "note": "El artículo solo nombra a una parte."
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "anA",
+   "reference": "Granada, archivo de la parroquia de Santa Ana, libros de bautismos y desposorios",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "nic",
+   "reference": "Granada, archivo de la parroquia de San Nicolás, libros de bautismos y desposorios",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "mat",
+   "reference": "Granada, archivo de la parroquia de San Matías, libros de bautismos y desposorios",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "ped",
+   "reference": "Granada, archivo de la parroquia de San Pedro, libros de bautismos y desposorios",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "may",
+   "reference": "Granada, archivo de la parroquia de la Iglesia Mayor, libros de bautismos y desposorios",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "jos",
+   "reference": "Granada, archivo de la parroquia de San José, libros de bautismos y desposorios",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "mig",
+   "reference": "Granada, archivo de la parroquia de San Miguel, libros de bautismos y desposorios",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "mag",
+   "reference": "Granada, archivo de la parroquia de la Magdalena, libros de bautismos y desposorios",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "alh",
+   "reference": "Granada, archivo de la parroquia de la Alhambra, libros de bautismos y desposorios",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "san",
+   "reference": "Granada, archivo de la parroquia de Santiago, libros de bautismos y desposorios",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "ild",
+   "reference": "Granada, archivo de la parroquia de San Ildefonso, libros de bautismos y desposorios",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "vel",
+   "reference": "Testamento de Ana Marín, de Vélez Blanco",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  },
+  {
+   "source": "hor",
+   "reference": "Libertad y dote de Francisca, esclava de Luis Hernández",
+   "stated_by": "scholar",
+   "note": "No hemos visto el original. Solo conocemos lo que transcribe, cita o resume el estudio."
+  }
+ ]
+}
