@@ -52,6 +52,7 @@ Los nombres de los campos de la base de datos van en `código` y se explican en 
 5. **Mantenemos juntas las explicaciones rivales, también las aburridas.** Un grupo puede parecer que surge en cierto año solo porque entonces empieza un nuevo tipo de registro.
 6. **La protección, la admisión y la vida corriente cuentan como prueba**, igual que la persecución. El trabajo, el salario, las deudas, la comida y la enfermedad merecen registrarse por sí mismos, con etiqueta o sin ella.
 7. **Decimos qué demostraría que nos equivocamos.** Si una idea encaja con cualquier documento, no sirve de nada.
+8. **Estudiamos a las personas como actores históricos, y no solo como objetos de represión.** La mayor parte de lo que hizo una persona no fue ni exclusión ni integración, y no lo leemos como una cosa o la otra porque esa persona lleve un nombre (§9.8, y objeción 11 en el §10).
 
 ---
 
@@ -875,6 +876,25 @@ La base de datos se auditó el 23 de diciembre de 2026, al cerrarse su primera c
 
 Mostrar quién aplicó una etiqueta y si se negó. Permitir que quien lee cambie entre las palabras de la fuente y nuestras categorías. Mostrar las zonas y los años *sin buscar* de otra manera que los *buscados sin resultado*. Ofrecer juntas las hipótesis rivales. Dar a la protección, la admisión y la vida corriente el mismo peso visual que al castigo.
 
+### 9.8 Seis cosas que hay que separar
+
+Quien parte de la marginalidad corre el riesgo de encontrarla en todas partes. Por eso se preguntan seis cosas por separado. Son **seis preguntas y no seis casillas**: un mismo hecho puede responder a varias, y la mayoría responde solo a una o dos. Ninguna es un tipo de persona.
+
+| Pregunta | Qué cuenta como respuesta | Dónde está hoy | Qué falta |
+|---|---|---|---|
+| **1. ¿Los apartó una institución?** | Una orden, una sentencia, un registro o una negativa de una oficina | `event_impacts` (`mechanism`, `direction`), `modality`, `decided_by` | Quién lo hizo: `agent` es texto libre, y está relleno en 287 de 2.956 efectos |
+| **2. ¿Los apartó una comunidad?** | Vecinos, un gremio, una parroquia o parientes que insultan, rechazan, murmuran o separan | Los mismos efectos; atribuciones de grupo en las que habla `neighbour`, `rumour` o `witness` | Lo mismo. Un gremio o una cofradía puede ser las dos cosas: se escribe qué cuerpo era, sin forzar la elección |
+| **3. ¿Cómo se llamaban ellos?** | Sus propias palabras, con la coacción y la pregunta a la que respondían | Atribuciones de grupo con `speaker: self`; `called` | Hay pocas pruebas. En 90 casos la persona o el colectivo acepta el nombre de una comunidad, y salen de solo 12 fuentes |
+| **4. ¿Tomaron, rechazaron o cambiaron un nombre, y para qué?** | *Que* lo hicieron: `stance` (`denies`, `disputes_grounds`), `contrast`. *Para qué*: solo si lo dice una fuente | Las afirmaciones, para lo primero. Para lo segundo, `argument_readings`: una lectura firmada, con lo que habla en contra | «Estratégico» es nuestra palabra para un motivo. Nunca es el valor de un campo |
+| **5. ¿En qué participaron, o dónde se les admitió?** | Trabajo, crédito, propiedad, cargos, matrimonio, pertenencia, una licencia concedida | `admit`, `recognise`, `exempt`; `money`, `member_of`, `business_partner_of`, `employer_of` | Nada dice si la otra parte también llevaba un nombre. Que no conste ninguno no significa que no lo tuviera |
+| **6. ¿Qué no fue ni lo uno ni lo otro?** | Amistad, cortejo, enfermedad, juego, un préstamo, un viaje, una riña por otra cosa | Los hechos, `tied_to` (amistad, vecindad, crédito, cuidado, amor), `lives_with`, `godparent_of` | Una manera de verlo, porque el nombre lo tapa (abajo) |
+
+**El nombre se traga la vida corriente.** La columna `concerns` tiene dos valores, `marginalisation` y `life`, y un nombre de grupo basta para el primero. En la versión 6.0.43, 4.235 de 5.860 hechos están bajo `marginalisation`. De 912 de ellos no registramos ningún efecto, cargo, desenlace, pena ni daño: solo el nombre. En 244 de esos el nombre está únicamente por una lectura nuestra. De los 331 hechos de tipo `EVERYDAY` (vida cotidiana), 275 caen bajo `marginalisation`. *Dos ejemplos.* Úrsula Forteza le cuenta a una vecina que despreció un clavel que le mandó Onofre Cortés (AHN, Inquisición, 1713, exp. 13, imágenes 102-103). Isabel Pomar, viuda, busca un préstamo de quinientas libras sobre las casas donde vive (AHN, Inquisición, 1708, exp. 3, imágenes 65-66).
+
+Eso no convierte los 912 en vida corriente. Algunos son pleitos de libertad, donde el nombre es todo el asunto. Y del clavel sabemos porque la Inquisición lo escribió. El papel pertenece a la maquinaria aunque el acto no, y hay que decir las dos cosas. Por eso, **mientras la columna no distinga sus motivos, no se debe usar `concerns` para contar marginación**: hay que decir qué se hizo, quién lo hizo y quién puso el nombre.
+
+**Un ejemplo con varias respuestas.** En diciembre de 1572 prendieron en Vélez Málaga a siete personas en una leva de gitanos. Preguntadas una a una, todas negaron ser gitanas y dijeron ser «grecianos» (griegos) (M. Martínez Martínez, *Chronica Nova* 30, p. 417, n. 49). La captura responde a la pregunta 1. Lo que contestaron, ya presas, corresponde a la 3 y a la primera parte de la 4: rechazaron un nombre y dieron otro. Si era verdad, prudencia o ambas cosas, el papel no lo dice, y nosotros no elegimos.
+
 ---
 
 ## 10. Los argumentos contra este marco
@@ -903,6 +923,10 @@ Estas son las objeciones más fuertes que conocemos.
 
 10. **Buscar la verdad sobre la gente puede ser repetir al inquisidor.** Ibáñez termina su libro de 1979 diciendo que toda persecución del bien y la verdad es inquisitorial, y que la encuesta, el examen y la confesión pertenecen a esa estrategia (pp. 360-361). Nosotros buscamos a personas a las que buscaron unas oficinas, con los papeles de esas mismas oficinas, y preguntamos cómo de segura es cada cosa. *No lo seguimos hasta el final.* Sin preguntar qué es seguro, un cargo y un hecho parecerían iguales, y eso favorecería a quien acusa. Pero la objeción pone límites: la ficha de una persona no es un veredicto, una duda se queda escrita, y a nadie se le da un grupo para completar una tabla.
 
+11. **Si buscamos marginalidad, la encontraremos en todas partes.** Es un peligro distinto del tercero. La lente puede acertar con una orden de expulsión y deformar, sin embargo, un cortejo, una deuda o una comida, que se vuelven episodios de exclusión solo porque alguno de los presentes lleva un nombre. Nuestros propios datos lo muestran: un nombre bastó para clasificar 912 hechos como marginación (§9.8). *Qué hacemos.* Preguntamos por separado las seis cosas del §9.8, y dejamos que «ni lo uno ni lo otro» sea una respuesta.
+
+    *El remedio tiene su propio peligro.* El historiador Walter Johnson, que escribe sobre la esclavitud en Estados Unidos, advierte contra el propósito de devolver a la gente su «agencia». La palabra trae consigo una idea liberal del individuo libre que elige, y tiende a confundir ser humano, actuar y resistir («On Agency», 2003, pp. 114-116; lo conocemos por un resumen automático del texto). Él pregunta, en cambio, por las condiciones en que vivía la gente. Por eso aquí un acto corriente no se registra como prueba de libertad, ni una negativa como resistencia. *Una prueba.* Tomar veinte hechos que solo lleven un nombre y pedir a dos lectores que respondan a las seis preguntas sin ver el trabajo del otro. Si no coinciden en más de una cuarta parte (es nuestra convención), las preguntas están mal planteadas y hay que reescribirlas. No se ha hecho.
+
 ### Cómo cambiar este documento
 
 Propón un cambio con una razón y, si es posible, con un documento. Conserva la versión anterior. Cualquier afirmación sobre cuándo o por qué se formó un grupo concreto va en la tabla `hypotheses` de la base de trabajo, y no aquí. Hay que revisar el conjunto cuando alguien haya leído a fondo los textos de la sección 11.
@@ -930,6 +954,7 @@ Por orden de utilidad. Las referencias completas están en la sección 12, cuand
 15. Las pragmáticas de 1499, 1633 y 1783 y los decretos de 1782-1788, en los originales.
 16. Todas las citas marcadas con † y todas las afirmaciones marcadas con ‡.
 17. Ibáñez, *Del algoritmo al sujeto* y *El regreso del sujeto*, sin leer; *Por una sociología de la vida cotidiana* (1994), leído en parte. La crítica que le hace Malaina, conocida solo por un resumen.
+18. Johnson, «On Agency» (2003), conocido solo por un resumen automático (objeción 11 en el §10).
 
 ---
 
@@ -959,7 +984,7 @@ Salvo que una nota diga otra cosa, estas obras **no se abrieron** para esta vers
 
 **Teoría, fuentes y archivos** (las obras que solo se mencionan en el Apéndice A se enumeran allí)
 - G. Agamben, *Homo sacer* (1995); *Stato di eccezione* (2003). F. Barth (ed.), *Ethnic Groups and Boundaries* (1969). P. Bourdieu, «Les rites comme actes d'institution» (1982); *Language and Symbolic Power* (1991). R. Brubaker, «Ethnicity without Groups» (2002). J. Butler, *Excitable Speech* (1997). S. Castro-Gómez, *La hybris del punto cero* (2005). G. Deleuze y F. Guattari, *Mille plateaux* (1980).
-- N. Elias, *Über den Prozess der Zivilisation* (1939). N. Elias y J. Scotson, *The Established and the Outsiders* (1965; con la introducción posterior de Elias, ed. de 1994). N. Fraser, «Foucault on Modern Power», *Praxis International* 1:3 (1981); «Rethinking Recognition» (2000). C. Ginzburg, *Il formaggio e i vermi* (1976); «The Inquisitor as Anthropologist» (1989). E. Goffman, *Stigma* (1963). J. Ibáñez, *Más allá de la sociología. El grupo de discusión: teoría y crítica* (1979), leído en un escaneo como se dice arriba; *Por una sociología de la vida cotidiana* (1994).
+- N. Elias, *Über den Prozess der Zivilisation* (1939). N. Elias y J. Scotson, *The Established and the Outsiders* (1965; con la introducción posterior de Elias, ed. de 1994). N. Fraser, «Foucault on Modern Power», *Praxis International* 1:3 (1981); «Rethinking Recognition» (2000). C. Ginzburg, *Il formaggio e i vermi* (1976); «The Inquisitor as Anthropologist» (1989). E. Goffman, *Stigma* (1963). J. Ibáñez, *Más allá de la sociología. El grupo de discusión: teoría y crítica* (1979), leído en un escaneo como se dice arriba; *Por una sociología de la vida cotidiana* (1994). W. Johnson, «On Agency», *Journal of Social History* 37:1 (2003), pp. 113-124.
 - E. Said, *Orientalism* (1978; prólogo a la edición española, 2002). J. C. Scott, *The Art of Not Being Governed* (2009). G. Spivak, «Can the Subaltern Speak?» (1988).
 
 **Exclusión, sangre, pertenencia y tribunal**
