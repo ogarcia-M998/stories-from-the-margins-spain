@@ -1,0 +1,4629 @@
+{
+ "schema": 3,
+ "batch": "bautismos-gaceta-1721-1782-36",
+ "study": "several",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "bautismos-gaceta-1721-1782-36/report.md"
+ ],
+ "sources": {
+  "g21": {
+   "shelfmark": "Gaceta de Madrid, 1721/019",
+   "type": "gazette",
+   "date": "1721-05-13",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1721/019/A00076-00076.pdf",
+   "method": "image"
+  },
+  "g23": {
+   "shelfmark": "Gaceta de Madrid, 1723/034",
+   "type": "gazette",
+   "date": "1723-08-24",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1723/034/A00136-00136.pdf",
+   "method": "image"
+  },
+  "g24a": {
+   "shelfmark": "Gaceta de Madrid, 1724/015",
+   "type": "gazette",
+   "date": "1724-04-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1724/015/A00060-00060.pdf",
+   "method": "image"
+  },
+  "g24b": {
+   "shelfmark": "Gaceta de Madrid, 1724/023",
+   "type": "gazette",
+   "date": "1724-06-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1724/023/A00092-00092.pdf",
+   "method": "image"
+  },
+  "g24c": {
+   "shelfmark": "Gaceta de Madrid, 1724/027",
+   "type": "gazette",
+   "date": "1724-07-04",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1724/027/A00108-00108.pdf",
+   "method": "image"
+  },
+  "g25": {
+   "shelfmark": "Gaceta de Madrid, 1725/027",
+   "type": "gazette",
+   "date": "1725-07-03",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1725/027/A00108-00108.pdf",
+   "method": "image"
+  },
+  "g36": {
+   "shelfmark": "Gaceta de Madrid, 1736/030",
+   "type": "gazette",
+   "date": "1736-07-24",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1736/030/A00124-00124.pdf",
+   "method": "image"
+  },
+  "g37": {
+   "shelfmark": "Gaceta de Madrid, 1737/017",
+   "type": "gazette",
+   "date": "1737-04-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1737/017/A00068-00068.pdf",
+   "method": "image"
+  },
+  "g39a": {
+   "shelfmark": "Gaceta de Madrid, 1739/021",
+   "type": "gazette",
+   "date": "1739-05-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1739/021/A00139-00140.pdf",
+   "method": "image"
+  },
+  "g39b": {
+   "shelfmark": "Gaceta de Madrid, 1739/029",
+   "type": "gazette",
+   "date": "1739-07-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1739/029/A00204-00204.pdf",
+   "method": "image"
+  },
+  "g41a": {
+   "shelfmark": "Gaceta de Madrid, 1741/007",
+   "type": "gazette",
+   "date": "1741-02-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1741/007/A00055-00056.pdf",
+   "method": "image"
+  },
+  "g41b": {
+   "shelfmark": "Gaceta de Madrid, 1741/023",
+   "type": "gazette",
+   "date": "1741-06-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1741/023/A00184-00184.pdf",
+   "method": "image"
+  },
+  "g43": {
+   "shelfmark": "Gaceta de Madrid, 1743/030",
+   "type": "gazette",
+   "date": "1743-07-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1743/030/A00244-00244.pdf",
+   "method": "image"
+  },
+  "g52a": {
+   "shelfmark": "Gaceta de Madrid, 1752/012",
+   "type": "gazette",
+   "date": "1752-03-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1752/012/A00095-00096.pdf",
+   "method": "image"
+  },
+  "g52b": {
+   "shelfmark": "Gaceta de Madrid, 1752/035",
+   "type": "gazette",
+   "date": "1752-08-29",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1752/035/A00283-00284.pdf",
+   "method": "image"
+  },
+  "g78a": {
+   "shelfmark": "Gaceta de Madrid, 1778/053",
+   "type": "gazette",
+   "date": "1778-11-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1778/053/A00523-00523.pdf",
+   "method": "image"
+  },
+  "g78b": {
+   "shelfmark": "Gaceta de Madrid, 1778/066",
+   "type": "gazette",
+   "date": "1778-12-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1778/066/A00639-00640.pdf",
+   "method": "image"
+  },
+  "g79a": {
+   "shelfmark": "Gaceta de Madrid, 1779/075",
+   "type": "gazette",
+   "date": "1779-09-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1779/075/A00660-00660.pdf",
+   "method": "image"
+  },
+  "g79b": {
+   "shelfmark": "Gaceta de Madrid, 1779/095",
+   "type": "gazette",
+   "date": "1779-11-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1779/095/A00844-00845.pdf",
+   "method": "image"
+  },
+  "g81a": {
+   "shelfmark": "Gaceta de Madrid, 1781/034",
+   "type": "gazette",
+   "date": "1781-04-27",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1781/034/A00350-00350.pdf",
+   "method": "image"
+  },
+  "g81b": {
+   "shelfmark": "Gaceta de Madrid, 1781/071",
+   "type": "gazette",
+   "date": "1781-09-04",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1781/071/A00716-00717.pdf",
+   "method": "image"
+  },
+  "g82a": {
+   "shelfmark": "Gaceta de Madrid, 1782/011",
+   "type": "gazette",
+   "date": "1782-02-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1782/011/A00107-00107.pdf",
+   "method": "image"
+  },
+  "g82b": {
+   "shelfmark": "Gaceta de Madrid, 1782/046",
+   "type": "gazette",
+   "date": "1782-06-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1782/046/A00457-00458.pdf",
+   "method": "image"
+  },
+  "g82c": {
+   "shelfmark": "Gaceta de Madrid, 1782/053",
+   "type": "gazette",
+   "date": "1782-07-02",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1782/053/A00534-00535.pdf",
+   "method": "image"
+  },
+  "g82d": {
+   "shelfmark": "Gaceta de Madrid, 1782/058",
+   "type": "gazette",
+   "date": "1782-07-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1782/058/A00603-00603.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "t21": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Musulmán bautizado en el palacio de Aranjuez el 6 de mayo de 1721, delante de los reyes. La Gaceta lo llama turco. No da su nombre.",
+   "descriptor": "[turco bautizado en Aranjuez en 1721]"
+  },
+  "t23": {
+   "name": "Antonio Ginés Felipe Lorenzo Francisco Javier Carlos",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Esclavo de los condes de Lemos. La Gaceta lo llama turco. Lo bautizaron en El Escorial en agosto de 1723.",
+   "spellings": [
+    "Antonio Jinès Phelipe Lorenço Francisco Xavier Carlos"
+   ]
+  },
+  "lem": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Dueño, con la condesa, de un esclavo turco bautizado en El Escorial en 1723.",
+   "descriptor": "[conde de Lemos en 1723]"
+  },
+  "lec": {
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Condesa de Lemos en 1723. Fue dueña y madrina de un esclavo turco bautizado en El Escorial.",
+   "descriptor": "[condesa de Lemos en 1723]"
+  },
+  "ped": {
+   "name": "Pedro Nolasco de los Remedios y Salcedo",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Niño argelino de nueve años. En 1724 el rey padre, Felipe V, lo dio como esclavo a la Virgen de los Remedios de un convento de Madrid. Allí lo bautizaron."
+  },
+  "ben": {
+   "name": "Benito de Monserrate",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Argelino de 13 años, apresado en la costa de Valencia. Felipe V lo dio al convento de Monserrate de Madrid. Lo bautizaron en junio de 1724."
+  },
+  "fra": {
+   "name": "Francisco de Paula José de la Soledad y Girón",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Joven argelino, capturado en la costa de Valencia. Felipe V lo dio para servir en una capilla de Madrid. Lo bautizaron en julio de 1724.",
+   "spellings": [
+    "Francisco de Paula Joseph de la Soledad y Giròn"
+   ]
+  },
+  "fel": {
+   "name": "Felipe V",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Rey de España. En 1724, después de dejar el trono, dio a iglesias de Madrid tres jóvenes argelinos apresados."
+  },
+  "a25": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Esclavo de los condes de Villafranca de Gaytán, nacido en Argel. Tenía 20 años cuando lo bautizaron en Nuevo Baztán en 1725. La Gaceta no da su nombre.",
+   "descriptor": "[esclavo argelino bautizado en Nuevo Baztán en 1725]"
+  },
+  "sob": {
+   "name": "Joaquín de Sobremonte",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Hijo de los condes de Villafranca de Gaytán. En 1725 fue padrino del esclavo de sus padres."
+  },
+  "rac": {
+   "name": "María Josefa Francisca Javier Guzmán el Bueno y Silva",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Judía de Livorno, de 23 años. En 1736 dejó a su marido y a dos hijos, y vino a Madrid con otros dos. Los bautizaron a los tres.",
+   "aliases": [
+    "Rachel Gutiérrez"
+   ]
+  },
+  "jpz": {
+   "name": "José Pedro Zoilo Guzmán el Bueno y Silva",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hijo de Rachel Gutiérrez. Tenía 33 meses cuando lo bautizaron con ella en Madrid en 1736."
+  },
+  "mfj": {
+   "name": "María Faustina Josefa Guzmán el Bueno y Silva",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Hija de Rachel Gutiérrez. Tenía diez meses cuando la bautizaron con ella en Madrid en 1736."
+  },
+  "moy": {
+   "name": "Moyses de Medico",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Judío de Livorno. En 1736 su mujer lo dejó y se fue a Madrid con dos de los cuatro hijos."
+  },
+  "oss": {
+   "name": "Francisca Pérez de Guzmán el Bueno",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Duquesa de Osuna. En 1736 fue madrina de una judía de Livorno y de sus dos hijos, y les dio su apellido."
+  },
+  "isa": {
+   "name": "Juan José Pedro Salvador Tineo",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Judío de Livorno. Dejó a sus padres y sus bienes, y vino a España con las tropas del rey. Lo bautizaron en Madrid en 1737.",
+   "aliases": [
+    "Isaac Cardoso"
+   ]
+  },
+  "tin": {
+   "name": "Juan Tineo",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Capitán de las Guardias de Infantería. En 1737 fue padrino de Isaac Cardoso, que tomó su apellido."
+  },
+  "bor": {
+   "name": "Francisco de Borja Patricio Antonio",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hombre negro de 30 años, recién traído de África. Lo bautizaron en San Martín de Madrid en mayo de 1739."
+  },
+  "and": {
+   "name": "Buenaventura Francisco Antonio de la Concepción",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Joven de Túnez, capturado en julio de 1738. Un año después era esclavo de los marqueses de Perales y lo bautizaron en Madrid.",
+   "aliases": [
+    "Andrajaman"
+   ]
+  },
+  "per_": {
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Conde de Villanueva y marqués de Perales. En 1739 era dueño, con su mujer, de un joven tunecino, y fueron sus padrinos.",
+   "descriptor": "[conde de Villanueva y marqués de Perales en 1739]"
+  },
+  "jam": {
+   "name": "Francisco Pablo Esteban Joaquín de la Paz",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Musulmán al que convirtieron los capuchinos de El Pardo. Lo bautizaron en Fuencarral en febrero de 1741.",
+   "aliases": [
+    "Jamet Asiain"
+   ]
+  },
+  "tho": {
+   "name": "Tomás Antonio del Sacramento",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Muchacho negro de 14 años, bautizado en San Martín de Madrid el día del Corpus de 1741. Lo preparó un capellán de los soldados suizos."
+  },
+  "lac": {
+   "name": "Juan de Lacy",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Capellán mayor de San Antonio de los Alemanes, en Madrid. Fue padrino de un muchacho negro en 1741. Había convertido a 248 protestantes."
+  },
+  "pbv": {
+   "name": "Pedro Bernardo Vicente María",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Joven musulmán que decía ser de Marruecos. Lo bautizaron en Plasencia en 1743."
+  },
+  "m12": {
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Niña musulmana de 12 años, esclava de un médico de la reina. La bautizaron en Madrid en marzo de 1752 junto a un niño de 10. La Gaceta no da sus nombres.",
+   "descriptor": "[niña esclava de José García Borunda, 12 años, 1752]"
+  },
+  "m10": {
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Niño musulmán de 10 años, esclavo de un médico de la reina. Lo bautizaron en Madrid en marzo de 1752 junto a una niña de 12. La Gaceta no da sus nombres.",
+   "descriptor": "[niño esclavo de José García Borunda, 10 años, 1752]"
+  },
+  "gbo": {
+   "name": "José García Borunda",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Médico de la reina en Madrid. En 1752 tenía dos niños musulmanes como esclavos, de 12 y 10 años, y fue su padrino."
+  },
+  "f1": {
+   "name": "Fernando José María",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Musulmán apresado a finales de 1751 en un combate contra navíos argelinos. Lo bautizaron en la catedral de Cádiz en junio de 1752, con otros tres."
+  },
+  "f2": {
+   "name": "Jacobo José María",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Musulmán apresado a finales de 1751 en un combate contra navíos argelinos. Lo bautizaron en la catedral de Cádiz en junio de 1752, con otros tres."
+  },
+  "f3": {
+   "name": "Antonio José María",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Musulmán apresado a finales de 1751 en un combate contra navíos argelinos. Lo bautizaron en la catedral de Cádiz en junio de 1752, con otros tres."
+  },
+  "f4": {
+   "name": "Francisco María José",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Musulmán apresado a finales de 1751 en un combate contra navíos argelinos. Lo bautizaron en la catedral de Cádiz en junio de 1752, con otros tres."
+  },
+  "cam": {
+   "name": "José Campins",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Capellán de la Armada. En 1752 preparó a cuatro prisioneros musulmanes en Cádiz y fue su padrino."
+  },
+  "jba": {
+   "name": "José Baltasar de San Antolín",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hombre negro, africano, de 21 años. Lo bautizaron en la catedral de Palencia en 1778. Entró vestido como en su país y después le pusieron ropa europea."
+  },
+  "q1": {
+   "name": "Carlos José de la Purísima",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Marroquí de 28 años, hijo de un capitán de la guardia del rey de Marruecos. Se pasó a Ceuta y el rey pagó su mantenimiento. Lo bautizaron en Alicante en diciembre de 1778.",
+   "aliases": [
+    "Maxamet-Ven-Elgachs"
+   ]
+  },
+  "q2": {
+   "name": "Francisco Antonio María de San Nicolás",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Marroquí de 36 años, hijo de un alcaide de provincia. Se pasó a Ceuta y el rey pagó su mantenimiento. Lo bautizaron en Alicante en diciembre de 1778.",
+   "aliases": [
+    "Chilaliven-Maxamet-Venaisa"
+   ]
+  },
+  "q3": {
+   "name": "Pedro Agustín María de la Concepción",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Maestro de escuela marroquí, de 30 años. Se pasó a Ceuta y el rey pagó su mantenimiento. Lo bautizaron en Alicante en diciembre de 1778.",
+   "aliases": [
+    "Abselen Ven-Maxamet El-Miqui"
+   ]
+  },
+  "q4": {
+   "name": "Ana María de la Concepción",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Musulmana del campo de Orán. La bautizaron en Alicante en diciembre de 1778, con tres marroquíes.",
+   "aliases": [
+    "Lima Laxabia Zaida Berxer"
+   ]
+  },
+  "god": {
+   "name": "Antonio José Agustín",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Musulmán de Mequinez. En diciembre de 1778 se pasó a Melilla y de allí lo llevaron a Málaga, donde vivía de una paga del rey. Lo bautizaron en agosto de 1779.",
+   "aliases": [
+    "Godovan-Ben-Abdalid"
+   ]
+  },
+  "ali": {
+   "name": "José Pablo Dionisio del Santo Rosario",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Hombre de Damasco, de 50 años. Había servido 15 en Orán. Iba a Santiago de Galicia, enfermó en Almansa y se quedó. Lo bautizaron allí en 1779.",
+   "aliases": [
+    "Aliphat"
+   ]
+  },
+  "gua": {
+   "name": "Guaza",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Mujer negra de Tombuctú. La robaron y la vendieron cerca de Orán. Huyó y entró como esclava en casa del comandante de Orán. Fue libre en Leganés en 1781.",
+   "life_story_es": "Nació hacia 1758 en «Tumbut», que parece Tombuctú. La robaron, la llevaron a Mascara, cerca de Orán, y la vendieron a un musulmán. Huyó de él. Al llegar a las puertas de Orán, que era de España, «se vendió ella misma por esclava» al comandante general, Luis Antonio de Carvajal. El comandante murió. Su viuda, Isabel de Castañeda, le dio la libertad al mismo tiempo que la bautizaron, en Leganés, el 26 de marzo de 1781. Tenía 23 años. La Gaceta no dice qué nombre le pusieron."
+  },
+  "crv": {
+   "name": "Luis Antonio de Carvajal",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Comandante general de Orán. Compró a Guaza, que había huido de otro amo. Murió antes de marzo de 1781."
+  },
+  "cas": {
+   "name": "Isabel de Castañeda",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Viuda de Luis Antonio de Carvajal. En 1781 dio la libertad a Guaza en Leganés."
+  },
+  "mco": {
+   "name": "Manuel de la Concepción",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Marroquí de 20 años. Dejó Marruecos, pasó por Tánger y Algeciras, y lo bautizaron en Córdoba en agosto de 1781."
+  },
+  "jst": {
+   "name": "José de la Santísima Trinidad",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Joven de Damasco, de 19 años y de familia acomodada. Dejó su casa y lo bautizaron en Córdoba en agosto de 1781, después de una enfermedad grave."
+  },
+  "sal": {
+   "name": "José Antonio de San Agustín",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Judío de Mantua, de 40 años. Lo bautizaron en Benavente en enero de 1782. No se sabe cómo llegó allí.",
+   "aliases": [
+    "Salomon Greset"
+   ]
+  },
+  "mgr": {
+   "name": "Marco Greset",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Judío. Padre de Salomon Greset, de Mantua."
+  },
+  "ama": {
+   "name": "Amalia Paduana",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Madre de Salomon Greset, de Mantua."
+  },
+  "abd": {
+   "name": "Juan José Tadeo Miguel",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Tunecino, viudo, de 29 años. En 1780 se pasó a Orán. En Murcia lo tuvieron en la casa de misericordia y lo bautizaron en mayo de 1782. La Gaceta no dice cuál de los dos nombres le tocó a cada uno. Se sigue el orden en que los pone.",
+   "aliases": [
+    "Abdala"
+   ]
+  },
+  "mah": {
+   "name": "Miguel Tadeo Juan",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Tunecino, soltero, de 20 años. En 1780 se pasó a Orán. En Murcia lo tuvieron en la casa de misericordia y lo bautizaron en mayo de 1782. La Gaceta no dice cuál de los dos nombres le tocó a cada uno. Se sigue el orden en que los pone.",
+   "aliases": [
+    "Mahomet"
+   ]
+  },
+  "mal": {
+   "name": "María Josefa Isabel",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Musulmana de Mascara. A los 10 años un tío suyo la vendió en Orán. Fue esclava en Cartagena y Murcia hasta los 40. La bautizaron en Murcia en 1782.",
+   "aliases": [
+    "Maluca"
+   ]
+  },
+  "zar": {
+   "name": "María Josefa Catalina Juana del Espíritu Santo",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Esclava del cónsul de Francia en Cartagena. Tenía 50 años en 1782. Llevaba 20 entre cristianos y no había querido bautizarse hasta entonces.",
+   "aliases": [
+    "Zara"
+   ]
+  },
+  "pra": {
+   "name": "Juan Pedro Prat",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Cónsul de Francia en Cartagena en 1782. Amo de Zara, a la que bautizaron con 50 años."
+  }
+ },
+ "collectives": {},
+ "events": {
+  "e24": {
+   "title_es": "Felipe V da tres jóvenes argelinos apresados a iglesias de Madrid",
+   "type": "TRAFFICKING",
+   "date": "..1724-07-02",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "source": "g24b",
+   "page": "p. 92",
+   "description_es": "Los habían capturado en la costa de Valencia y se los presentaron al rey. Uno tenía 9 años y otro 13. Los dio al convento de la Merced, al de Monserrate y a la capilla de la Soledad. Del más pequeño dice la Gaceta que lo dio «por esclavo».",
+   "speaker": "administration",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "enslave",
+     "basis": "text",
+     "group_code": "REL.MUSLIM"
+    }
+   ],
+   "date_kind": "within",
+   "groups": [
+    "REL.MUSLIM",
+    "LEG.ENSLAVED"
+   ],
+   "places_affected": [
+    {
+     "place": "Madrid"
+    }
+   ]
+  },
+  "e36": {
+   "title_es": "Una judía de Livorno deja a su marido y a dos hijos y se bautiza en Madrid con los otros dos",
+   "type": "OWN_ACTION",
+   "date": "1736-04-29..1736-07-21",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "g36",
+   "page": "p. 124",
+   "description_es": "Salió de Livorno el 29 de abril con el capellán de un regimiento español. Dejó también a su madre y a sus hermanos. La duquesa de Osuna fue la madrina de los tres y les dio su apellido.",
+   "speaker": "administration",
+   "date_kind": "within",
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  "e52": {
+   "title_es": "Bautizan en Cádiz a cuatro musulmanes apresados por la Armada",
+   "type": "EVERYDAY",
+   "date": "1752-06-22",
+   "place": "Cádiz",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "g52b",
+   "page": "p. 284",
+   "description_es": "Los habían hecho prisioneros a finales de 1751, en un combate con navíos de Argel. Los preparó el capellán de la Armada. La Gaceta no dice si quedaron libres.",
+   "speaker": "administration",
+   "groups": [
+    "REL.MUSLIM"
+   ]
+  },
+  "e78": {
+   "title_es": "El rey manda a Alicante a tres marroquíes que se habían pasado a Ceuta",
+   "type": "RELIEF",
+   "date": "1778-06..1778-12-07",
+   "place": "Alicante",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "source": "g78b",
+   "page": "p. 639",
+   "description_es": "El rey pagó su mantenimiento. Los bautizaron el 7 de diciembre, junto a una mujer del campo de Orán. Fueron en procesión, vestidos con túnicas blancas.",
+   "speaker": "administration",
+   "date_kind": "within",
+   "groups": [
+    "REL.MUSLIM"
+   ]
+  },
+  "e79": {
+   "title_es": "Un hombre de Damasco va hacia Santiago de Galicia, enferma en Almansa y se queda",
+   "type": "OWN_ACTION",
+   "date": "1778-07..1779-10-09",
+   "place": "Almansa",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "g79b",
+   "page": "pp. 844-845",
+   "description_es": "Aliphat tenía 50 años y había servido 15 en Orán. Estuvo en el hospital y pidió el bautismo al párroco. Esperó quince meses.",
+   "speaker": "administration",
+   "date_kind": "within",
+   "groups": [
+    "ORI.TURCO"
+   ]
+  },
+  "e81": {
+   "title_es": "Guaza huye de su amo y se vende ella misma como esclava en Orán",
+   "type": "OWN_ACTION",
+   "date": "..1781-03-26",
+   "place": "Orán",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "source": "g81a",
+   "page": "p. 350",
+   "description_es": "La habían robado en su tierra y vendido a un musulmán de Mascara. En Orán la tomó el comandante general. La Gaceta escribe que la guió «La Divina Providencia». No sabemos cómo lo contaba ella.",
+   "speaker": "administration",
+   "date_kind": "within",
+   "groups": [
+    "LEG.ENSLAVED",
+    "ORI.NEGRO"
+   ]
+  },
+  "e8l": {
+   "title_es": "Una viuda da la libertad a Guaza el día en que la bautizan",
+   "type": "GRACE",
+   "date": "1781-03-26",
+   "place": "Leganés",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "source": "g81a",
+   "page": "p. 350",
+   "description_es": "Isabel de Castañeda era la viuda del comandante de Orán que la había comprado. Guaza tenía 23 años.",
+   "speaker": "administration",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "group_code": "ORI.NEGRO"
+    }
+   ],
+   "groups": [
+    "LEG.ENSLAVED",
+    "ORI.NEGRO"
+   ]
+  },
+  "e48": {
+   "title_es": "Un tío vende a Maluca en Orán cuando tiene 10 años",
+   "type": "TRAFFICKING",
+   "date": "1748~",
+   "place": "Orán",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "g82c",
+   "page": "pp. 534-535",
+   "description_es": "Después la llevaron a Cartagena y a Murcia, y fue esclava 30 años. Quedó libre cuando murieron sus amos. La fecha se calcula por su edad en 1782.",
+   "speaker": "administration",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "enslave",
+     "basis": "text",
+     "group_code": "REL.MUSLIM"
+    }
+   ],
+   "groups": [
+    "REL.MUSLIM",
+    "LEG.ENSLAVED"
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "t21",
+   "predicate": "baptism",
+   "source": "g21",
+   "page": "p. 76",
+   "quote": "administrò el Sacramento del Bautismo, en la Real Capilla de aquel RealSitio, à vn Turco",
+   "date": "1721-05-06",
+   "speaker": "administration",
+   "place": "Aranjuez",
+   "modality": "recorded"
+  },
+  {
+   "subject": "t21",
+   "predicate": "was_in",
+   "source": "g21",
+   "page": "p. 76",
+   "quote": "administrò el Sacramento del Bautismo, en la Real Capilla de aquel RealSitio, à vn Turco",
+   "date": "1721-05-06",
+   "speaker": "administration",
+   "value": "Aranjuez",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "t21",
+   "predicate": "group",
+   "source": "g21",
+   "page": "p. 76",
+   "quote": "à vn Turco",
+   "date": "1721-05-06",
+   "speaker": "administration",
+   "value": "ORI.TURCO",
+   "term": "Turco",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "t21",
+   "predicate": "other",
+   "source": "g21",
+   "page": "p. 76",
+   "quote": "Dizen, que el motivo que tuvo para convertirse, fue, aversele aparecido San Antonio con el Niño Jesvs, y dichole, se convirtiesse, y resistiendolo èl, le mostrò el Santo à Mahoma en las penas que padece",
+   "date": "1721-05-06",
+   "speaker": "administration",
+   "value": "Contaban que se le había aparecido San Antonio",
+   "note": "La Gaceta lo da como algo que se decía.",
+   "modality": "alleged"
+  },
+  {
+   "subject": "t21",
+   "predicate": "other",
+   "source": "g21",
+   "page": "p. 76",
+   "quote": "sin embargo de la dificultad que le costaba la pronunciacion",
+   "date": "1721-05-06",
+   "speaker": "administration",
+   "value": "Le costaba pronunciar las oraciones",
+   "modality": "recorded"
+  },
+  {
+   "subject": "t23",
+   "predicate": "baptism",
+   "source": "g23",
+   "page": "p. 136",
+   "quote": "se bautizò en la Parroquial de la Villa del Escorial vn Turco, esclavo de los señores Condes de Lemos",
+   "date": "1723-08-22",
+   "speaker": "administration",
+   "place": "El Escorial",
+   "modality": "recorded"
+  },
+  {
+   "subject": "t23",
+   "predicate": "was_in",
+   "source": "g23",
+   "page": "p. 136",
+   "quote": "se bautizò en la Parroquial de la Villa del Escorial vn Turco, esclavo de los señores Condes de Lemos",
+   "date": "1723-08-22",
+   "speaker": "administration",
+   "value": "El Escorial",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "t23",
+   "predicate": "group",
+   "source": "g23",
+   "page": "p. 136",
+   "quote": "se bautizò en la Parroquial de la Villa del Escorial vn Turco, esclavo de los señores Condes de Lemos",
+   "date": "1723-08-22",
+   "speaker": "administration",
+   "value": "ORI.TURCO",
+   "term": "Turco",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "t23",
+   "predicate": "group",
+   "source": "g23",
+   "page": "p. 136",
+   "quote": "se bautizò en la Parroquial de la Villa del Escorial vn Turco, esclavo de los señores Condes de Lemos",
+   "date": "1723-08-22",
+   "speaker": "administration",
+   "value": "LEG.ENSLAVED",
+   "term": "esclavo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lem",
+   "predicate": "master_of",
+   "source": "g23",
+   "page": "p. 136",
+   "quote": "se bautizò en la Parroquial de la Villa del Escorial vn Turco, esclavo de los señores Condes de Lemos",
+   "date": "1723-08-22",
+   "speaker": "administration",
+   "object": "t23",
+   "value": "Amo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lec",
+   "predicate": "master_of",
+   "source": "g23",
+   "page": "p. 136",
+   "quote": "se bautizò en la Parroquial de la Villa del Escorial vn Turco, esclavo de los señores Condes de Lemos",
+   "date": "1723-08-22",
+   "speaker": "administration",
+   "object": "t23",
+   "value": "Ama",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lec",
+   "predicate": "godparent_of",
+   "source": "g23",
+   "page": "p. 136",
+   "quote": "fueron sus padrinos el señor Cardenal Bellugà, y la señora Condesa de Lemos",
+   "date": "1723-08-22",
+   "speaker": "administration",
+   "object": "t23",
+   "value": "Madrina de bautismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lem",
+   "predicate": "godparent_of",
+   "source": "g23",
+   "page": "p. 136",
+   "quote": "inmediatamente le confirmò dicho señor Cardenal Borja, y fueron sus padrinos los señores Condes de Lemos",
+   "date": "1723-08-22",
+   "speaker": "administration",
+   "object": "t23",
+   "value": "Padrino de confirmación",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ped",
+   "predicate": "baptism",
+   "source": "g24a",
+   "page": "p. 60",
+   "quote": "El dia cinco bautizò el señor Don Juan de Camargo, Obispo de Pamplona, Inquisidor General, y del Gavinete de su Mag. en la Iglesia de San Justo, à vn Niño, Moro Argelino, de nueve años",
+   "date": "1724-04-05",
+   "speaker": "administration",
+   "place": "Madrid",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ped",
+   "predicate": "was_in",
+   "source": "g24a",
+   "page": "p. 60",
+   "quote": "El dia cinco bautizò el señor Don Juan de Camargo, Obispo de Pamplona, Inquisidor General, y del Gavinete de su Mag. en la Iglesia de San Justo, à vn Niño, Moro Argelino, de nueve años",
+   "date": "1724-04-05",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ped",
+   "predicate": "group",
+   "source": "g24a",
+   "page": "p. 60",
+   "quote": "à vn Niño, Moro Argelino, de nueve años, que el Rey padre nuestro señor diò por esclavo à Nuestra Señora de los Remedios",
+   "date": "1724-04-05",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Moro Argelino",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ped",
+   "predicate": "group",
+   "source": "g24a",
+   "page": "p. 60",
+   "quote": "à vn Niño, Moro Argelino, de nueve años, que el Rey padre nuestro señor diò por esclavo à Nuestra Señora de los Remedios",
+   "date": "1724-04-05",
+   "speaker": "administration",
+   "value": "LEG.ENSLAVED",
+   "term": "esclavo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ped",
+   "predicate": "age",
+   "source": "g24a",
+   "page": "p. 60",
+   "quote": "à vn Niño, Moro Argelino, de nueve años, que el Rey padre nuestro señor diò por esclavo à Nuestra Señora de los Remedios",
+   "date": "1724-04-05",
+   "speaker": "administration",
+   "value": "9",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ped",
+   "predicate": "native_of",
+   "source": "g24a",
+   "page": "p. 60",
+   "quote": "Moro Argelino",
+   "date": "1724-04-05",
+   "speaker": "administration",
+   "value": "Argelia",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ped",
+   "predicate": "takes_part_in",
+   "source": "g24a",
+   "page": "p. 60",
+   "quote": "à vn Niño, Moro Argelino, de nueve años, que el Rey padre nuestro señor diò por esclavo à Nuestra Señora de los Remedios",
+   "date": "..1724-04-05",
+   "speaker": "administration",
+   "object": "e24",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "enslavement"
+    }
+   ],
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fel",
+   "predicate": "takes_part_in",
+   "source": "g24a",
+   "page": "p. 60",
+   "quote": "à vn Niño, Moro Argelino, de nueve años, que el Rey padre nuestro señor diò por esclavo à Nuestra Señora de los Remedios",
+   "date": "..1724-04-05",
+   "speaker": "administration",
+   "object": "e24",
+   "value": "author",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ben",
+   "predicate": "baptism",
+   "source": "g24b",
+   "page": "p. 92",
+   "quote": "El dia tres de Junio de 1724. se bautizò, en la Parroquia de San Martin de esta Corte, vn Moro, natural de Argèl",
+   "date": "1724-06-03",
+   "speaker": "administration",
+   "place": "Madrid",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ben",
+   "predicate": "was_in",
+   "source": "g24b",
+   "page": "p. 92",
+   "quote": "El dia tres de Junio de 1724. se bautizò, en la Parroquia de San Martin de esta Corte, vn Moro, natural de Argèl",
+   "date": "1724-06-03",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ben",
+   "predicate": "group",
+   "source": "g24b",
+   "page": "p. 92",
+   "quote": "vn Moro, natural de Argèl, de edad de 13. años, que el Rey Padre nuestro señor diò al Convento de Nuestra Señora de Monserrate, de esta Corte",
+   "date": "1724-06-03",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Moro",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ben",
+   "predicate": "group",
+   "source": "g24b",
+   "page": "p. 92",
+   "quote": "de los que le presentaron à su Mag. apresados en la Costa de Valencia",
+   "date": "1724-06-03",
+   "speaker": "administration",
+   "value": "LEG.CAPTIVE",
+   "term": "apresados",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ben",
+   "predicate": "age",
+   "source": "g24b",
+   "page": "p. 92",
+   "quote": "vn Moro, natural de Argèl, de edad de 13. años, que el Rey Padre nuestro señor diò al Convento de Nuestra Señora de Monserrate, de esta Corte",
+   "date": "1724-06-03",
+   "speaker": "administration",
+   "value": "13",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ben",
+   "predicate": "native_of",
+   "source": "g24b",
+   "page": "p. 92",
+   "quote": "vn Moro, natural de Argèl, de edad de 13. años, que el Rey Padre nuestro señor diò al Convento de Nuestra Señora de Monserrate, de esta Corte",
+   "date": "1724-06-03",
+   "speaker": "administration",
+   "value": "Argel",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ben",
+   "predicate": "takes_part_in",
+   "source": "g24b",
+   "page": "p. 92",
+   "quote": "vn Moro, natural de Argèl, de edad de 13. años, que el Rey Padre nuestro señor diò al Convento de Nuestra Señora de Monserrate, de esta Corte",
+   "date": "..1724-06-03",
+   "speaker": "administration",
+   "object": "e24",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "confinement"
+    }
+   ],
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ben",
+   "predicate": "other",
+   "source": "g24b",
+   "page": "p. 92",
+   "quote": "que el Rey Padre nuestro señor diò al Convento de Nuestra Señora de Monserrate",
+   "date": "1724-06-03",
+   "speaker": "administration",
+   "value": "Felipe V lo dio al convento de Monserrate de Madrid",
+   "note": "No sabemos si el convento lo tuvo como esclavo. La Gaceta solo dice que el rey lo dio.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fra",
+   "predicate": "baptism",
+   "source": "g24c",
+   "page": "p. 108",
+   "quote": "El Domingo dos del corriente se administrò el Santo Sacramento del Bautismo, en la Parroquia de San Sebastian, à vn mozo, que aviendo nacido Moro Argelino",
+   "date": "1724-07-02",
+   "speaker": "administration",
+   "place": "Madrid",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fra",
+   "predicate": "was_in",
+   "source": "g24c",
+   "page": "p. 108",
+   "quote": "El Domingo dos del corriente se administrò el Santo Sacramento del Bautismo, en la Parroquia de San Sebastian, à vn mozo, que aviendo nacido Moro Argelino",
+   "date": "1724-07-02",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fra",
+   "predicate": "group",
+   "source": "g24c",
+   "page": "p. 108",
+   "quote": "à vn mozo, que aviendo nacido Moro Argelino, fue cautivado en la Costa de Valencia, y el Rey Padre nuestro señor le diò para que sirviesse en la Capilla de Nuestra Señora de la Soledad",
+   "date": "1724-07-02",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Moro Argelino",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fra",
+   "predicate": "group",
+   "source": "g24c",
+   "page": "p. 108",
+   "quote": "à vn mozo, que aviendo nacido Moro Argelino, fue cautivado en la Costa de Valencia, y el Rey Padre nuestro señor le diò para que sirviesse en la Capilla de Nuestra Señora de la Soledad",
+   "date": "1724-07-02",
+   "speaker": "administration",
+   "value": "LEG.CAPTIVE",
+   "term": "cautivado",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fra",
+   "predicate": "native_of",
+   "source": "g24c",
+   "page": "p. 108",
+   "quote": "nacido Moro Argelino",
+   "date": "1724-07-02",
+   "speaker": "administration",
+   "value": "Argelia",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fra",
+   "predicate": "takes_part_in",
+   "source": "g24c",
+   "page": "p. 108",
+   "quote": "à vn mozo, que aviendo nacido Moro Argelino, fue cautivado en la Costa de Valencia, y el Rey Padre nuestro señor le diò para que sirviesse en la Capilla de Nuestra Señora de la Soledad",
+   "date": "..1724-07-02",
+   "speaker": "administration",
+   "object": "e24",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "confinement"
+    }
+   ],
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fra",
+   "predicate": "occupation",
+   "source": "g24c",
+   "page": "p. 108",
+   "quote": "à vn mozo, que aviendo nacido Moro Argelino, fue cautivado en la Costa de Valencia, y el Rey Padre nuestro señor le diò para que sirviesse en la Capilla de Nuestra Señora de la Soledad",
+   "date": "1724",
+   "speaker": "administration",
+   "value": "Sirviente de una capilla",
+   "term": "para que sirviesse en la Capilla",
+   "modality": "recorded"
+  },
+  {
+   "subject": "a25",
+   "predicate": "baptism",
+   "source": "g25",
+   "page": "p. 108",
+   "quote": "El dia de San Pedro se bautizò en la Parroquia de San Francisco Xavier, del Nuevo Vaztàn, vn gallardo Africano de edad de 20. años",
+   "date": "1725-06-29",
+   "speaker": "administration",
+   "place": "Nuevo Baztán",
+   "modality": "recorded"
+  },
+  {
+   "subject": "a25",
+   "predicate": "was_in",
+   "source": "g25",
+   "page": "p. 108",
+   "quote": "El dia de San Pedro se bautizò en la Parroquia de San Francisco Xavier, del Nuevo Vaztàn, vn gallardo Africano de edad de 20. años",
+   "date": "1725-06-29",
+   "speaker": "administration",
+   "value": "Nuevo Baztán",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "a25",
+   "predicate": "group",
+   "source": "g25",
+   "page": "p. 108",
+   "quote": "vn gallardo Africano de edad de 20. años, bien instruido en nuestra Santa Religion, natural de Argèl, esclavo de los Condes de Villafranca de Gaytan",
+   "date": "1725-06-29",
+   "speaker": "administration",
+   "value": "LEG.ENSLAVED",
+   "term": "esclavo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "a25",
+   "predicate": "called",
+   "source": "g25",
+   "page": "p. 108",
+   "quote": "vn gallardo Africano",
+   "date": "1725-06-29",
+   "speaker": "administration",
+   "value": "africano",
+   "term": "Africano",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "a25",
+   "predicate": "age",
+   "source": "g25",
+   "page": "p. 108",
+   "quote": "vn gallardo Africano de edad de 20. años, bien instruido en nuestra Santa Religion, natural de Argèl, esclavo de los Condes de Villafranca de Gaytan",
+   "date": "1725-06-29",
+   "speaker": "administration",
+   "value": "20",
+   "modality": "recorded"
+  },
+  {
+   "subject": "a25",
+   "predicate": "native_of",
+   "source": "g25",
+   "page": "p. 108",
+   "quote": "natural de Argèl",
+   "date": "1725-06-29",
+   "speaker": "administration",
+   "value": "Argel",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sob",
+   "predicate": "godparent_of",
+   "source": "g25",
+   "page": "p. 108",
+   "quote": "siendo Padrino su hijo Don Joachin de Sobremonte",
+   "date": "1725-06-29",
+   "speaker": "administration",
+   "object": "a25",
+   "value": "Padrino de bautismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "a25",
+   "predicate": "condition",
+   "source": "g25",
+   "page": "p. 108",
+   "quote": "esclavo de los Condes de Villafranca de Gaytan, que se hallaron presentes",
+   "date": "1725-06-29",
+   "speaker": "administration",
+   "value": "Sus amos eran los condes de Villafranca de Gaytán, que estaban delante",
+   "modality": "recorded",
+   "codes": [
+    "household.in_masters_house"
+   ]
+  },
+  {
+   "subject": "rac",
+   "predicate": "baptism",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "El dia 21. de este mes se bautizaron en la Iglesia de San Luis de esta Corte Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "place": "Madrid",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rac",
+   "predicate": "was_in",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "El dia 21. de este mes se bautizaron en la Iglesia de San Luis de esta Corte Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rac",
+   "predicate": "group",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses, tambien Hebreos, naturales todos de la Ciudad de Liorna",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "Nacion Hebrea",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rac",
+   "predicate": "native_of",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses, tambien Hebreos, naturales todos de la Ciudad de Liorna",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "value": "Livorno",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "oss",
+   "predicate": "godparent_of",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "Fue Madrina de los tres la Excelentissima señora Doña Francisca Perez de Guzmàn el Bueno, Duquesa de Ossuna",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "object": "rac",
+   "value": "Madrina de bautismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jpz",
+   "predicate": "baptism",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "El dia 21. de este mes se bautizaron en la Iglesia de San Luis de esta Corte Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "place": "Madrid",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jpz",
+   "predicate": "was_in",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "El dia 21. de este mes se bautizaron en la Iglesia de San Luis de esta Corte Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jpz",
+   "predicate": "group",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses, tambien Hebreos, naturales todos de la Ciudad de Liorna",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "Hebreos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jpz",
+   "predicate": "native_of",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses, tambien Hebreos, naturales todos de la Ciudad de Liorna",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "value": "Livorno",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "oss",
+   "predicate": "godparent_of",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "Fue Madrina de los tres la Excelentissima señora Doña Francisca Perez de Guzmàn el Bueno, Duquesa de Ossuna",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "object": "jpz",
+   "value": "Madrina de bautismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mfj",
+   "predicate": "baptism",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "El dia 21. de este mes se bautizaron en la Iglesia de San Luis de esta Corte Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "place": "Madrid",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mfj",
+   "predicate": "was_in",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "El dia 21. de este mes se bautizaron en la Iglesia de San Luis de esta Corte Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mfj",
+   "predicate": "group",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses, tambien Hebreos, naturales todos de la Ciudad de Liorna",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "Hebreos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mfj",
+   "predicate": "native_of",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses, tambien Hebreos, naturales todos de la Ciudad de Liorna",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "value": "Livorno",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "oss",
+   "predicate": "godparent_of",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "Fue Madrina de los tres la Excelentissima señora Doña Francisca Perez de Guzmàn el Bueno, Duquesa de Ossuna",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "object": "mfj",
+   "value": "Madrina de bautismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rac",
+   "predicate": "age",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses, tambien Hebreos, naturales todos de la Ciudad de Liorna",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "value": "23",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jpz",
+   "predicate": "age",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses, tambien Hebreos, naturales todos de la Ciudad de Liorna",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "value": "33 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mfj",
+   "predicate": "age",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses, tambien Hebreos, naturales todos de la Ciudad de Liorna",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "value": "10 meses",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rac",
+   "predicate": "called",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses, tambien Hebreos, naturales todos de la Ciudad de Liorna",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "value": "Rachel Gutiérrez",
+   "term": "Rachel Gutiérrez",
+   "stance": "affirms",
+   "note": "Era su nombre antes del bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rac",
+   "predicate": "mother_of",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses, tambien Hebreos, naturales todos de la Ciudad de Liorna",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "object": "jpz",
+   "tie_kind": "birth",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rac",
+   "predicate": "mother_of",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses, tambien Hebreos, naturales todos de la Ciudad de Liorna",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "object": "mfj",
+   "tie_kind": "birth",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rac",
+   "predicate": "spouse_of",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "à su marido llamado Moyses de Medico",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "object": "moy",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rac",
+   "predicate": "takes_part_in",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "abandonando, por abrazar nuestra Santa Religion, à su marido llamado Moyses de Medico, à su madre, otros dos hijos, sus hermanos, y demàs parientes, y todas sus conveniencias",
+   "date": "1736-04-29",
+   "speaker": "administration",
+   "object": "e36",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "moy",
+   "predicate": "takes_part_in",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "abandonando, por abrazar nuestra Santa Religion, à su marido llamado Moyses de Medico, à su madre, otros dos hijos, sus hermanos, y demàs parientes, y todas sus conveniencias",
+   "date": "1736-04-29",
+   "speaker": "administration",
+   "object": "e36",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rac",
+   "predicate": "testimony",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "abandonando, por abrazar nuestra Santa Religion, à su marido llamado Moyses de Medico, à su madre, otros dos hijos, sus hermanos, y demàs parientes, y todas sus conveniencias",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "value": "Quería ser católica",
+   "note": "Lo dice la Gaceta, no ella.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "moy",
+   "predicate": "resides_in",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "naturales todos de la Ciudad de Liorna",
+   "date": "1736",
+   "speaker": "administration",
+   "value": "Livorno",
+   "date_kind": "scope_only",
+   "modality": "deduced",
+   "note": "Se deduce porque su familia salió de Livorno y él se quedó."
+  },
+  {
+   "subject": "rac",
+   "predicate": "other",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "abandonando, por abrazar nuestra Santa Religion, à su marido llamado Moyses de Medico, à su madre, otros dos hijos, sus hermanos, y demàs parientes, y todas sus conveniencias",
+   "date": "1736-04-29",
+   "speaker": "administration",
+   "value": "Dejó en Livorno a su madre, a dos hijos y a sus hermanos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jpz",
+   "predicate": "takes_part_in",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "de donde salieron el dia 29. de Abril",
+   "date": "1736-04-29",
+   "speaker": "administration",
+   "object": "e36",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mfj",
+   "predicate": "takes_part_in",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "de donde salieron el dia 29. de Abril",
+   "date": "1736-04-29",
+   "speaker": "administration",
+   "object": "e36",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "isa",
+   "predicate": "baptism",
+   "source": "g37",
+   "page": "p. 68",
+   "quote": "Sabado Santo se bautizò, y confirmò en la Iglesia Parroquial de San Martin de esta Corte, Isaac Cardoso",
+   "date": "1737-04-20",
+   "speaker": "administration",
+   "place": "Madrid",
+   "note": "El Sábado Santo de 1737 fue el 20 de abril.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "isa",
+   "predicate": "was_in",
+   "source": "g37",
+   "page": "p. 68",
+   "quote": "Sabado Santo se bautizò, y confirmò en la Iglesia Parroquial de San Martin de esta Corte, Isaac Cardoso",
+   "date": "1737-04-20",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "isa",
+   "predicate": "group",
+   "source": "g37",
+   "page": "p. 68",
+   "quote": "Isaac Cardoso, de Nacion, y Religion Hebreo, natural de Liorna",
+   "date": "1737-04-20",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "de Nacion, y Religion Hebreo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "isa",
+   "predicate": "native_of",
+   "source": "g37",
+   "page": "p. 68",
+   "quote": "Isaac Cardoso, de Nacion, y Religion Hebreo, natural de Liorna",
+   "date": "1737-04-20",
+   "speaker": "administration",
+   "value": "Livorno",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "isa",
+   "predicate": "called",
+   "source": "g37",
+   "page": "p. 68",
+   "quote": "Isaac Cardoso, de Nacion, y Religion Hebreo, natural de Liorna",
+   "date": "1737-04-20",
+   "speaker": "administration",
+   "value": "Isaac Cardoso",
+   "term": "Isaac Cardoso",
+   "stance": "affirms",
+   "note": "Era su nombre antes del bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tin",
+   "predicate": "godparent_of",
+   "source": "g37",
+   "page": "p. 68",
+   "quote": "Fueron sus Padrinos, en el del Bautismo Don Juan Tinèo, Capitan del Regimiento de Guardias de Infanteria Española",
+   "date": "1737-04-20",
+   "speaker": "administration",
+   "object": "isa",
+   "value": "Padrino de bautismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "isa",
+   "predicate": "other",
+   "source": "g37",
+   "page": "p. 68",
+   "quote": "el qual, por abrazar nuestra Santa Religion, abandonò su patria, padres, y bienes, y se vino à estos Reynos en el Navio San Isidro con las Tropas de S. M.",
+   "date": "1737-04-20",
+   "speaker": "administration",
+   "value": "Dejó a sus padres y sus bienes, y vino en un barco con las tropas del rey",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bor",
+   "predicate": "baptism",
+   "source": "g39a",
+   "page": "p. 140",
+   "quote": "El dia 14. del corriente se bautizò en la Iglesia Parroquial de San Martin de esta Corte un Negro Bozàl",
+   "date": "1739-05-14",
+   "speaker": "administration",
+   "place": "Madrid",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bor",
+   "predicate": "was_in",
+   "source": "g39a",
+   "page": "p. 140",
+   "quote": "El dia 14. del corriente se bautizò en la Iglesia Parroquial de San Martin de esta Corte un Negro Bozàl",
+   "date": "1739-05-14",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bor",
+   "predicate": "group",
+   "source": "g39a",
+   "page": "p. 140",
+   "quote": "un Negro Bozàl, de edad de 30. años",
+   "date": "1739-05-14",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "Negro Bozàl",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bor",
+   "predicate": "age",
+   "source": "g39a",
+   "page": "p. 140",
+   "quote": "un Negro Bozàl, de edad de 30. años",
+   "date": "1739-05-14",
+   "speaker": "administration",
+   "value": "30",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bor",
+   "predicate": "called",
+   "source": "g39a",
+   "page": "p. 140",
+   "quote": "un Negro Bozàl, de edad de 30. años",
+   "date": "1739-05-14",
+   "speaker": "administration",
+   "value": "bozal",
+   "term": "Bozàl",
+   "stance": "affirms",
+   "note": "Llamaban bozal a quien habían traído de África hacía poco. La Gaceta no dice que fuera esclavo ni quién era su amo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bor",
+   "predicate": "other",
+   "source": "g39a",
+   "page": "p. 140",
+   "quote": "siendo su Madrina la Excelentissima señora Duquesa de Bejar",
+   "date": "1739-05-14",
+   "speaker": "administration",
+   "value": "La duquesa de Béjar fue su madrina",
+   "modality": "recorded"
+  },
+  {
+   "subject": "and",
+   "predicate": "baptism",
+   "source": "g39b",
+   "page": "p. 204",
+   "quote": "El Martes 14. del corriente, dia de San Buenaventura, fue bautizado, y confirmado en la Iglesia Parroquial de San Sebastian de esta Villa un Joven Turco",
+   "date": "1739-07-14",
+   "speaker": "administration",
+   "place": "Madrid",
+   "modality": "recorded"
+  },
+  {
+   "subject": "and",
+   "predicate": "was_in",
+   "source": "g39b",
+   "page": "p. 204",
+   "quote": "El Martes 14. del corriente, dia de San Buenaventura, fue bautizado, y confirmado en la Iglesia Parroquial de San Sebastian de esta Villa un Joven Turco",
+   "date": "1739-07-14",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "and",
+   "predicate": "group",
+   "source": "g39b",
+   "page": "p. 204",
+   "quote": "un Joven Turco, natural de Tunez, de edad de 21. años, Esclavo de los Condes de Villanueva, Marqueses de Perales",
+   "date": "1739-07-14",
+   "speaker": "administration",
+   "value": "ORI.TURCO",
+   "term": "Joven Turco",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "and",
+   "predicate": "group",
+   "source": "g39b",
+   "page": "p. 204",
+   "quote": "un Joven Turco, natural de Tunez, de edad de 21. años, Esclavo de los Condes de Villanueva, Marqueses de Perales",
+   "date": "1739-07-14",
+   "speaker": "administration",
+   "value": "LEG.ENSLAVED",
+   "term": "Esclavo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "and",
+   "predicate": "age",
+   "source": "g39b",
+   "page": "p. 204",
+   "quote": "un Joven Turco, natural de Tunez, de edad de 21. años, Esclavo de los Condes de Villanueva, Marqueses de Perales",
+   "date": "1739-07-14",
+   "speaker": "administration",
+   "value": "21",
+   "modality": "recorded"
+  },
+  {
+   "subject": "and",
+   "predicate": "native_of",
+   "source": "g39b",
+   "page": "p. 204",
+   "quote": "un Joven Turco, natural de Tunez, de edad de 21. años, Esclavo de los Condes de Villanueva, Marqueses de Perales",
+   "date": "1739-07-14",
+   "speaker": "administration",
+   "value": "Túnez",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "per_",
+   "predicate": "master_of",
+   "source": "g39b",
+   "page": "p. 204",
+   "quote": "un Joven Turco, natural de Tunez, de edad de 21. años, Esclavo de los Condes de Villanueva, Marqueses de Perales",
+   "date": "1739-07-14",
+   "speaker": "administration",
+   "object": "and",
+   "value": "Amo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "per_",
+   "predicate": "godparent_of",
+   "source": "g39b",
+   "page": "p. 204",
+   "quote": "fueron sus Padrinos los expressados Condes",
+   "date": "1739-07-14",
+   "speaker": "administration",
+   "object": "and",
+   "value": "Padrino de bautismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "and",
+   "predicate": "group",
+   "source": "g39b",
+   "page": "p. 204",
+   "quote": "fue cautivado el dia 15. de Julio de 1738",
+   "date": "1738-07-15",
+   "speaker": "administration",
+   "value": "LEG.CAPTIVE",
+   "term": "cautivado",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "and",
+   "predicate": "called",
+   "source": "g39b",
+   "page": "p. 204",
+   "quote": "renunciando el nombre de Andrajaman, que tenia",
+   "date": "1739-07-14",
+   "speaker": "administration",
+   "value": "Andrajaman",
+   "term": "Andrajaman",
+   "stance": "affirms",
+   "note": "Era su nombre antes del bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jam",
+   "predicate": "baptism",
+   "source": "g41a",
+   "page": "p. 56",
+   "quote": "El Lunes 13. del corriente se bautizò en la Iglesia Parroquial de Fuencarràl un Moro, llamado Jamet Asiain",
+   "date": "1741-02-13",
+   "speaker": "administration",
+   "place": "Fuencarral",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jam",
+   "predicate": "was_in",
+   "source": "g41a",
+   "page": "p. 56",
+   "quote": "El Lunes 13. del corriente se bautizò en la Iglesia Parroquial de Fuencarràl un Moro, llamado Jamet Asiain",
+   "date": "1741-02-13",
+   "speaker": "administration",
+   "value": "Fuencarral",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jam",
+   "predicate": "group",
+   "source": "g41a",
+   "page": "p. 56",
+   "quote": "un Moro, llamado Jamet Asiain, à quien los Padres Capuchinos del Pardo convirtieron, y cathequizaron",
+   "date": "1741-02-13",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Moro",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jam",
+   "predicate": "called",
+   "source": "g41a",
+   "page": "p. 56",
+   "quote": "un Moro, llamado Jamet Asiain",
+   "date": "1741-02-13",
+   "speaker": "administration",
+   "value": "Jamet Asiain",
+   "term": "Jamet Asiain",
+   "stance": "affirms",
+   "note": "Era su nombre antes del bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jam",
+   "predicate": "other",
+   "source": "g41a",
+   "page": "p. 56",
+   "quote": "un Moro, llamado Jamet Asiain, à quien los Padres Capuchinos del Pardo convirtieron, y cathequizaron",
+   "date": "1741-02-13",
+   "speaker": "administration",
+   "value": "Lo convirtieron los capuchinos de El Pardo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tho",
+   "predicate": "baptism",
+   "source": "g41b",
+   "page": "p. 184",
+   "quote": "Jueves, dia del Corpus, por la tarde se bautizò en la Iglesia Parroquial de San Martin de esta Corte, un Negro",
+   "date": "1741-06-01",
+   "speaker": "administration",
+   "place": "Madrid",
+   "note": "El jueves del Corpus de 1741 fue el 1 de junio.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tho",
+   "predicate": "was_in",
+   "source": "g41b",
+   "page": "p. 184",
+   "quote": "Jueves, dia del Corpus, por la tarde se bautizò en la Iglesia Parroquial de San Martin de esta Corte, un Negro",
+   "date": "1741-06-01",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tho",
+   "predicate": "group",
+   "source": "g41b",
+   "page": "p. 184",
+   "quote": "un Negro, de edad de 14. años",
+   "date": "1741-06-01",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "Negro",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tho",
+   "predicate": "age",
+   "source": "g41b",
+   "page": "p. 184",
+   "quote": "un Negro, de edad de 14. años",
+   "date": "1741-06-01",
+   "speaker": "administration",
+   "value": "14",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lac",
+   "predicate": "godparent_of",
+   "source": "g41b",
+   "page": "p. 184",
+   "quote": "Fue su Padrino el Doctor Don Juan de Lacy, Capellan Mayor de la Real Iglesia de San Antonio de los Alemanes, quien le instruyò, y cathequizò",
+   "date": "1741-06-01",
+   "speaker": "administration",
+   "object": "tho",
+   "value": "Padrino de bautismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lac",
+   "predicate": "occupation",
+   "source": "g41b",
+   "page": "p. 184",
+   "quote": "Capellan Mayor de la Real Iglesia de San Antonio de los Alemanes",
+   "date": "1741-06-01",
+   "speaker": "administration",
+   "value": "Capellán mayor",
+   "term": "Capellan Mayor",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lac",
+   "predicate": "other",
+   "source": "g41b",
+   "page": "p. 184",
+   "quote": "ha reducido, y convertido al Gremio de nuestra Santa Madre Iglesia, con su Apostolico zelo, y ciencia de todos los Idiomas, 248. Hereges de diferentes Sectas, y Naciones",
+   "date": "1734..1741",
+   "speaker": "administration",
+   "value": "La Gaceta dice que había convertido a 248 protestantes",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pbv",
+   "predicate": "baptism",
+   "source": "g43",
+   "page": "p. 244",
+   "quote": "se le subministrò el Sacramento del Bautismo en la Iglesia Parroquial de Santa Maria",
+   "date": "..1743-07-23",
+   "speaker": "administration",
+   "place": "Plasencia",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pbv",
+   "predicate": "was_in",
+   "source": "g43",
+   "page": "p. 244",
+   "quote": "se le subministrò el Sacramento del Bautismo en la Iglesia Parroquial de Santa Maria",
+   "date": "..1743-07-23",
+   "speaker": "administration",
+   "value": "Plasencia",
+   "presence": "present",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pbv",
+   "predicate": "group",
+   "source": "g43",
+   "page": "p. 244",
+   "quote": "un Joven Moro, que dixo ser natural de Marruecos",
+   "date": "..1743-07-23",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Joven Moro",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pbv",
+   "predicate": "native_of",
+   "source": "g43",
+   "page": "p. 244",
+   "quote": "un Joven Moro, que dixo ser natural de Marruecos",
+   "date": "..1743-07-23",
+   "speaker": "administration",
+   "value": "Marruecos",
+   "date_kind": "scope_only",
+   "note": "Lo dijo él, según la Gaceta.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "m12",
+   "predicate": "baptism",
+   "source": "g52a",
+   "page": "p. 96",
+   "quote": "El dia 19. de este mes se bautizaron en la Iglesia Parroquial de S. Ginès de esta Corte una Mora, de edad de 12. años, y un Moro de 10",
+   "date": "1752-03-19",
+   "speaker": "administration",
+   "place": "Madrid",
+   "modality": "recorded"
+  },
+  {
+   "subject": "m12",
+   "predicate": "was_in",
+   "source": "g52a",
+   "page": "p. 96",
+   "quote": "El dia 19. de este mes se bautizaron en la Iglesia Parroquial de S. Ginès de esta Corte una Mora, de edad de 12. años, y un Moro de 10",
+   "date": "1752-03-19",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "m12",
+   "predicate": "group",
+   "source": "g52a",
+   "page": "p. 96",
+   "quote": "una Mora, de edad de 12. años, y un Moro de 10, ambos Esclavos del Doct. D. Joseph Garcia Borunda",
+   "date": "1752-03-19",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Mora",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "m12",
+   "predicate": "group",
+   "source": "g52a",
+   "page": "p. 96",
+   "quote": "una Mora, de edad de 12. años, y un Moro de 10, ambos Esclavos del Doct. D. Joseph Garcia Borunda",
+   "date": "1752-03-19",
+   "speaker": "administration",
+   "value": "LEG.ENSLAVED",
+   "term": "Esclavos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "m12",
+   "predicate": "age",
+   "source": "g52a",
+   "page": "p. 96",
+   "quote": "una Mora, de edad de 12. años, y un Moro de 10, ambos Esclavos del Doct. D. Joseph Garcia Borunda",
+   "date": "1752-03-19",
+   "speaker": "administration",
+   "value": "12",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gbo",
+   "predicate": "master_of",
+   "source": "g52a",
+   "page": "p. 96",
+   "quote": "una Mora, de edad de 12. años, y un Moro de 10, ambos Esclavos del Doct. D. Joseph Garcia Borunda",
+   "date": "1752-03-19",
+   "speaker": "administration",
+   "object": "m12",
+   "value": "Amo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gbo",
+   "predicate": "godparent_of",
+   "source": "g52a",
+   "page": "p. 96",
+   "quote": "Joseph Garcia Borunda, Medico del Numero de la Reyna nuestra Señora, quien sirviò de Padrino",
+   "date": "1752-03-19",
+   "speaker": "administration",
+   "object": "m12",
+   "value": "Padrino de bautismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "m10",
+   "predicate": "baptism",
+   "source": "g52a",
+   "page": "p. 96",
+   "quote": "El dia 19. de este mes se bautizaron en la Iglesia Parroquial de S. Ginès de esta Corte una Mora, de edad de 12. años, y un Moro de 10",
+   "date": "1752-03-19",
+   "speaker": "administration",
+   "place": "Madrid",
+   "modality": "recorded"
+  },
+  {
+   "subject": "m10",
+   "predicate": "was_in",
+   "source": "g52a",
+   "page": "p. 96",
+   "quote": "El dia 19. de este mes se bautizaron en la Iglesia Parroquial de S. Ginès de esta Corte una Mora, de edad de 12. años, y un Moro de 10",
+   "date": "1752-03-19",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "m10",
+   "predicate": "group",
+   "source": "g52a",
+   "page": "p. 96",
+   "quote": "una Mora, de edad de 12. años, y un Moro de 10, ambos Esclavos del Doct. D. Joseph Garcia Borunda",
+   "date": "1752-03-19",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Moro",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "m10",
+   "predicate": "group",
+   "source": "g52a",
+   "page": "p. 96",
+   "quote": "una Mora, de edad de 12. años, y un Moro de 10, ambos Esclavos del Doct. D. Joseph Garcia Borunda",
+   "date": "1752-03-19",
+   "speaker": "administration",
+   "value": "LEG.ENSLAVED",
+   "term": "Esclavos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "m10",
+   "predicate": "age",
+   "source": "g52a",
+   "page": "p. 96",
+   "quote": "una Mora, de edad de 12. años, y un Moro de 10, ambos Esclavos del Doct. D. Joseph Garcia Borunda",
+   "date": "1752-03-19",
+   "speaker": "administration",
+   "value": "10",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gbo",
+   "predicate": "master_of",
+   "source": "g52a",
+   "page": "p. 96",
+   "quote": "una Mora, de edad de 12. años, y un Moro de 10, ambos Esclavos del Doct. D. Joseph Garcia Borunda",
+   "date": "1752-03-19",
+   "speaker": "administration",
+   "object": "m10",
+   "value": "Amo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gbo",
+   "predicate": "godparent_of",
+   "source": "g52a",
+   "page": "p. 96",
+   "quote": "Joseph Garcia Borunda, Medico del Numero de la Reyna nuestra Señora, quien sirviò de Padrino",
+   "date": "1752-03-19",
+   "speaker": "administration",
+   "object": "m10",
+   "value": "Padrino de bautismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "m12",
+   "predicate": "tied_to",
+   "source": "g52a",
+   "page": "p. 96",
+   "quote": "una Mora, de edad de 12. años, y un Moro de 10, ambos Esclavos del Doct. D. Joseph Garcia Borunda",
+   "date": "1752-03-19",
+   "speaker": "administration",
+   "object": "m10",
+   "value": "Eran esclavos del mismo amo y los bautizaron juntos",
+   "tie_kind": "other",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gbo",
+   "predicate": "occupation",
+   "source": "g52a",
+   "page": "p. 96",
+   "quote": "Medico del Numero de la Reyna",
+   "date": "1752-03-19",
+   "speaker": "administration",
+   "value": "Médico de la reina",
+   "term": "Medico del Numero",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f1",
+   "predicate": "baptism",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "se bautizaron en la Cathedràl de esta Ciudad quatro Moros",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "place": "Cádiz",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f1",
+   "predicate": "was_in",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "se bautizaron en la Cathedràl de esta Ciudad quatro Moros",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "value": "Cádiz",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f1",
+   "predicate": "group",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "quatro Moros",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Moros",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f1",
+   "predicate": "group",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "quatro Moros, de los que el Gefe de Esquadra D. Pedro Stuart apresò en el Combate Navàl, que tuvo con los Navios Argelinos à fines del año passado",
+   "date": "1751..1752-06-22",
+   "speaker": "administration",
+   "value": "LEG.CAPTIVE",
+   "term": "apresò",
+   "stance": "affirms",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f1",
+   "predicate": "takes_part_in",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "quatro Moros, de los que el Gefe de Esquadra D. Pedro Stuart apresò en el Combate Navàl, que tuvo con los Navios Argelinos à fines del año passado",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "object": "e52",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cam",
+   "predicate": "godparent_of",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "haviendo sido su Padrino el Doct. D. Joseph Campins, Capellàn de la Real Armada",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "object": "f1",
+   "value": "Padrino de bautismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f2",
+   "predicate": "baptism",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "se bautizaron en la Cathedràl de esta Ciudad quatro Moros",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "place": "Cádiz",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f2",
+   "predicate": "was_in",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "se bautizaron en la Cathedràl de esta Ciudad quatro Moros",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "value": "Cádiz",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f2",
+   "predicate": "group",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "quatro Moros",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Moros",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f2",
+   "predicate": "group",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "quatro Moros, de los que el Gefe de Esquadra D. Pedro Stuart apresò en el Combate Navàl, que tuvo con los Navios Argelinos à fines del año passado",
+   "date": "1751..1752-06-22",
+   "speaker": "administration",
+   "value": "LEG.CAPTIVE",
+   "term": "apresò",
+   "stance": "affirms",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f2",
+   "predicate": "takes_part_in",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "quatro Moros, de los que el Gefe de Esquadra D. Pedro Stuart apresò en el Combate Navàl, que tuvo con los Navios Argelinos à fines del año passado",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "object": "e52",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cam",
+   "predicate": "godparent_of",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "haviendo sido su Padrino el Doct. D. Joseph Campins, Capellàn de la Real Armada",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "object": "f2",
+   "value": "Padrino de bautismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f3",
+   "predicate": "baptism",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "se bautizaron en la Cathedràl de esta Ciudad quatro Moros",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "place": "Cádiz",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f3",
+   "predicate": "was_in",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "se bautizaron en la Cathedràl de esta Ciudad quatro Moros",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "value": "Cádiz",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f3",
+   "predicate": "group",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "quatro Moros",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Moros",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f3",
+   "predicate": "group",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "quatro Moros, de los que el Gefe de Esquadra D. Pedro Stuart apresò en el Combate Navàl, que tuvo con los Navios Argelinos à fines del año passado",
+   "date": "1751..1752-06-22",
+   "speaker": "administration",
+   "value": "LEG.CAPTIVE",
+   "term": "apresò",
+   "stance": "affirms",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f3",
+   "predicate": "takes_part_in",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "quatro Moros, de los que el Gefe de Esquadra D. Pedro Stuart apresò en el Combate Navàl, que tuvo con los Navios Argelinos à fines del año passado",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "object": "e52",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cam",
+   "predicate": "godparent_of",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "haviendo sido su Padrino el Doct. D. Joseph Campins, Capellàn de la Real Armada",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "object": "f3",
+   "value": "Padrino de bautismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f4",
+   "predicate": "baptism",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "se bautizaron en la Cathedràl de esta Ciudad quatro Moros",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "place": "Cádiz",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f4",
+   "predicate": "was_in",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "se bautizaron en la Cathedràl de esta Ciudad quatro Moros",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "value": "Cádiz",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f4",
+   "predicate": "group",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "quatro Moros",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Moros",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f4",
+   "predicate": "group",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "quatro Moros, de los que el Gefe de Esquadra D. Pedro Stuart apresò en el Combate Navàl, que tuvo con los Navios Argelinos à fines del año passado",
+   "date": "1751..1752-06-22",
+   "speaker": "administration",
+   "value": "LEG.CAPTIVE",
+   "term": "apresò",
+   "stance": "affirms",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f4",
+   "predicate": "takes_part_in",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "quatro Moros, de los que el Gefe de Esquadra D. Pedro Stuart apresò en el Combate Navàl, que tuvo con los Navios Argelinos à fines del año passado",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "object": "e52",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cam",
+   "predicate": "godparent_of",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "haviendo sido su Padrino el Doct. D. Joseph Campins, Capellàn de la Real Armada",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "object": "f4",
+   "value": "Padrino de bautismo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f1",
+   "predicate": "tied_to",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "poniendoles los nombres de Fernando Joseph Maria, Jacobo Joseph Maria, Antonio Joseph Maria, y Francisco Maria Joseph",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "object": "f2",
+   "value": "Los apresaron y los bautizaron juntos",
+   "tie_kind": "other",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f1",
+   "predicate": "tied_to",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "poniendoles los nombres de Fernando Joseph Maria, Jacobo Joseph Maria, Antonio Joseph Maria, y Francisco Maria Joseph",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "object": "f3",
+   "value": "Los apresaron y los bautizaron juntos",
+   "tie_kind": "other",
+   "modality": "recorded"
+  },
+  {
+   "subject": "f1",
+   "predicate": "tied_to",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "poniendoles los nombres de Fernando Joseph Maria, Jacobo Joseph Maria, Antonio Joseph Maria, y Francisco Maria Joseph",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "object": "f4",
+   "value": "Los apresaron y los bautizaron juntos",
+   "tie_kind": "other",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jba",
+   "predicate": "baptism",
+   "source": "g78a",
+   "page": "p. 523",
+   "quote": "El dia 7 del mes próximo pasado se bautizó solemnemente en la Parroquia de esta Catedral un Negro Africano",
+   "date": "1778-09-07",
+   "speaker": "administration",
+   "place": "Palencia",
+   "note": "La carta es del 15 de octubre y dice «del mes próximo pasado».",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jba",
+   "predicate": "was_in",
+   "source": "g78a",
+   "page": "p. 523",
+   "quote": "El dia 7 del mes próximo pasado se bautizó solemnemente en la Parroquia de esta Catedral un Negro Africano",
+   "date": "1778-09-07",
+   "speaker": "administration",
+   "value": "Palencia",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jba",
+   "predicate": "group",
+   "source": "g78a",
+   "page": "p. 523",
+   "quote": "un Negro Africano de edad de 21 años",
+   "date": "1778-09-07",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "Negro Africano",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jba",
+   "predicate": "age",
+   "source": "g78a",
+   "page": "p. 523",
+   "quote": "un Negro Africano de edad de 21 años",
+   "date": "1778-09-07",
+   "speaker": "administration",
+   "value": "21",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jba",
+   "predicate": "custom",
+   "source": "g78a",
+   "page": "p. 523",
+   "quote": "Fue á la Iglesia vestido á usanza de su pays, y despues se le puso el trage regular Europeo á expensas de dicho Sr. Ilmo.",
+   "date": "1778-09-07",
+   "speaker": "administration",
+   "value": "Fue a la iglesia vestido como en su país y después le pusieron ropa europea",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jba",
+   "predicate": "other",
+   "source": "g78a",
+   "page": "p. 523",
+   "quote": "costeó quanto fue necesario para la manutencion y decencia de dicho catecumeno",
+   "date": "..1778-09-07",
+   "speaker": "administration",
+   "value": "El obispo pagó su comida y su ropa",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q1",
+   "predicate": "baptism",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "El 7 se bautizaron en la Colegiata de esta ciudad con la mayor pompa, solemnidad y concurso 3 Moros Marroquíes",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "place": "Alicante",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q1",
+   "predicate": "was_in",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "El 7 se bautizaron en la Colegiata de esta ciudad con la mayor pompa, solemnidad y concurso 3 Moros Marroquíes",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "Alicante",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q1",
+   "predicate": "group",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "3 Moros Marroquíes",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Moros Marroquíes",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q1",
+   "predicate": "called",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "Maxamet-Ven-Elgachs, de 28 años, hijo de un Capitan de la guardia del Rey de Marruecos",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "Maxamet-Ven-Elgachs",
+   "term": "Maxamet-Ven-Elgachs",
+   "stance": "affirms",
+   "note": "Era su nombre antes del bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q1",
+   "predicate": "age",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "Maxamet-Ven-Elgachs, de 28 años, hijo de un Capitan de la guardia del Rey de Marruecos",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "28",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q1",
+   "predicate": "native_of",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "3 Moros Marroquíes",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "Marruecos",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q1",
+   "predicate": "takes_part_in",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "que se vinieron separadamente á Ceuta, desde cuya plaza se trasladaron aquí por orden del Rey N. Sr. en el mes de Junio último, y se les mantiene á expensas Reales",
+   "date": "1778-06..1778-12-07",
+   "speaker": "administration",
+   "object": "e78",
+   "value": "affected",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q1",
+   "predicate": "was_in",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "que se vinieron separadamente á Ceuta",
+   "date": "..1778-06",
+   "speaker": "administration",
+   "value": "Ceuta",
+   "presence": "arrived",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q2",
+   "predicate": "baptism",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "El 7 se bautizaron en la Colegiata de esta ciudad con la mayor pompa, solemnidad y concurso 3 Moros Marroquíes",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "place": "Alicante",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q2",
+   "predicate": "was_in",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "El 7 se bautizaron en la Colegiata de esta ciudad con la mayor pompa, solemnidad y concurso 3 Moros Marroquíes",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "Alicante",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q2",
+   "predicate": "group",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "3 Moros Marroquíes",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Moros Marroquíes",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q2",
+   "predicate": "called",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "Chilaliven-Maxamet-Venaisa, de 36, hijo de un Alcayde de Provincia",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "Chilaliven-Maxamet-Venaisa",
+   "term": "Chilaliven-Maxamet-Venaisa",
+   "stance": "affirms",
+   "note": "Era su nombre antes del bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q2",
+   "predicate": "age",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "Chilaliven-Maxamet-Venaisa, de 36, hijo de un Alcayde de Provincia",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "36",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q2",
+   "predicate": "native_of",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "3 Moros Marroquíes",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "Marruecos",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q2",
+   "predicate": "takes_part_in",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "que se vinieron separadamente á Ceuta, desde cuya plaza se trasladaron aquí por orden del Rey N. Sr. en el mes de Junio último, y se les mantiene á expensas Reales",
+   "date": "1778-06..1778-12-07",
+   "speaker": "administration",
+   "object": "e78",
+   "value": "affected",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q2",
+   "predicate": "was_in",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "que se vinieron separadamente á Ceuta",
+   "date": "..1778-06",
+   "speaker": "administration",
+   "value": "Ceuta",
+   "presence": "arrived",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q3",
+   "predicate": "baptism",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "El 7 se bautizaron en la Colegiata de esta ciudad con la mayor pompa, solemnidad y concurso 3 Moros Marroquíes",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "place": "Alicante",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q3",
+   "predicate": "was_in",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "El 7 se bautizaron en la Colegiata de esta ciudad con la mayor pompa, solemnidad y concurso 3 Moros Marroquíes",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "Alicante",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q3",
+   "predicate": "group",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "3 Moros Marroquíes",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Moros Marroquíes",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q3",
+   "predicate": "called",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "Abselen Ven-Maxamet El-Miqui, de 30, maestro de escuela",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "Abselen Ven-Maxamet El-Miqui",
+   "term": "Abselen Ven-Maxamet El-Miqui",
+   "stance": "affirms",
+   "note": "Era su nombre antes del bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q3",
+   "predicate": "age",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "Abselen Ven-Maxamet El-Miqui, de 30, maestro de escuela",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "30",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q3",
+   "predicate": "native_of",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "3 Moros Marroquíes",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "Marruecos",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q3",
+   "predicate": "takes_part_in",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "que se vinieron separadamente á Ceuta, desde cuya plaza se trasladaron aquí por orden del Rey N. Sr. en el mes de Junio último, y se les mantiene á expensas Reales",
+   "date": "1778-06..1778-12-07",
+   "speaker": "administration",
+   "object": "e78",
+   "value": "affected",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q3",
+   "predicate": "was_in",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "que se vinieron separadamente á Ceuta",
+   "date": "..1778-06",
+   "speaker": "administration",
+   "value": "Ceuta",
+   "presence": "arrived",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q3",
+   "predicate": "occupation",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "Abselen Ven-Maxamet El-Miqui, de 30, maestro de escuela",
+   "date": "..1778",
+   "speaker": "administration",
+   "value": "Maestro de escuela",
+   "term": "maestro de escuela",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q1",
+   "predicate": "other",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "Maxamet-Ven-Elgachs, de 28 años, hijo de un Capitan de la guardia del Rey de Marruecos",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "Era hijo de un capitán de la guardia del rey de Marruecos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q2",
+   "predicate": "other",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "Chilaliven-Maxamet-Venaisa, de 36, hijo de un Alcayde de Provincia",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "Era hijo de un alcaide de provincia",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q4",
+   "predicate": "baptism",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "Igualmente recibió el bautismo al mismo tiempo una Mahometana del campo de Oran llamada Lima Laxabia Zaida Berxer",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "place": "Alicante",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q4",
+   "predicate": "was_in",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "Igualmente recibió el bautismo al mismo tiempo una Mahometana del campo de Oran llamada Lima Laxabia Zaida Berxer",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "Alicante",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q4",
+   "predicate": "group",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "Igualmente recibió el bautismo al mismo tiempo una Mahometana del campo de Oran llamada Lima Laxabia Zaida Berxer",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Mahometana",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q4",
+   "predicate": "called",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "Igualmente recibió el bautismo al mismo tiempo una Mahometana del campo de Oran llamada Lima Laxabia Zaida Berxer",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "Lima Laxabia Zaida Berxer",
+   "term": "Lima Laxabia Zaida Berxer",
+   "stance": "affirms",
+   "note": "Era su nombre antes del bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q4",
+   "predicate": "native_of",
+   "source": "g78b",
+   "page": "p. 639",
+   "quote": "una Mahometana del campo de Oran",
+   "date": "1778-12-07",
+   "speaker": "administration",
+   "value": "Orán",
+   "date_kind": "scope_only",
+   "note": "Del campo de Orán, es decir, de los alrededores.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "god",
+   "predicate": "baptism",
+   "source": "g79a",
+   "page": "p. 660",
+   "quote": "El 28 del pasado D. Pedro Nieto Arcipreste del Sagrario de esta Catedral administró el Sto. Bautismo á un Moro natural de Mequinéz",
+   "date": "1779-08-28",
+   "speaker": "administration",
+   "place": "Málaga",
+   "modality": "recorded"
+  },
+  {
+   "subject": "god",
+   "predicate": "was_in",
+   "source": "g79a",
+   "page": "p. 660",
+   "quote": "El 28 del pasado D. Pedro Nieto Arcipreste del Sagrario de esta Catedral administró el Sto. Bautismo á un Moro natural de Mequinéz",
+   "date": "1779-08-28",
+   "speaker": "administration",
+   "value": "Málaga",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "god",
+   "predicate": "group",
+   "source": "g79a",
+   "page": "p. 660",
+   "quote": "un Moro natural de Mequinéz llamado Godovan-Ben-Abdalid",
+   "date": "1779-08-28",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Moro",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "god",
+   "predicate": "native_of",
+   "source": "g79a",
+   "page": "p. 660",
+   "quote": "un Moro natural de Mequinéz llamado Godovan-Ben-Abdalid",
+   "date": "1779-08-28",
+   "speaker": "administration",
+   "value": "Mequinez",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "god",
+   "predicate": "called",
+   "source": "g79a",
+   "page": "p. 660",
+   "quote": "un Moro natural de Mequinéz llamado Godovan-Ben-Abdalid",
+   "date": "1779-08-28",
+   "speaker": "administration",
+   "value": "Godovan-Ben-Abdalid",
+   "term": "Godovan-Ben-Abdalid",
+   "stance": "affirms",
+   "note": "Era su nombre antes del bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "god",
+   "predicate": "was_in",
+   "source": "g79a",
+   "page": "p. 660",
+   "quote": "quien se había pasado á Melilla en Diciembre del año último",
+   "date": "1778-12",
+   "speaker": "administration",
+   "value": "Melilla",
+   "presence": "arrived",
+   "modality": "recorded"
+  },
+  {
+   "subject": "god",
+   "predicate": "other",
+   "source": "g79a",
+   "page": "p. 660",
+   "quote": "donde ha permanecido manteniendose con una asignacion de la piedad Real",
+   "date": "1778-12..1779-08",
+   "speaker": "administration",
+   "value": "Vivía de una paga del rey",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ali",
+   "predicate": "baptism",
+   "source": "g79b",
+   "page": "pp. 844-845",
+   "quote": "fué bautizado solemnemente por el referido Párroco el dia 9",
+   "date": "1779-10-09",
+   "speaker": "administration",
+   "place": "Almansa",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ali",
+   "predicate": "was_in",
+   "source": "g79b",
+   "page": "pp. 844-845",
+   "quote": "fué bautizado solemnemente por el referido Párroco el dia 9",
+   "date": "1779-10-09",
+   "speaker": "administration",
+   "value": "Almansa",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ali",
+   "predicate": "group",
+   "source": "g79b",
+   "page": "pp. 844-845",
+   "quote": "Un Turco llamado Aliphat natural de Damasco de edad de 50 años",
+   "date": "1779-10-09",
+   "speaker": "administration",
+   "value": "ORI.TURCO",
+   "term": "Turco",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ali",
+   "predicate": "native_of",
+   "source": "g79b",
+   "page": "pp. 844-845",
+   "quote": "Un Turco llamado Aliphat natural de Damasco de edad de 50 años",
+   "date": "1779-10-09",
+   "speaker": "administration",
+   "value": "Damasco",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ali",
+   "predicate": "age",
+   "source": "g79b",
+   "page": "pp. 844-845",
+   "quote": "Un Turco llamado Aliphat natural de Damasco de edad de 50 años",
+   "date": "1779-10-09",
+   "speaker": "administration",
+   "value": "50",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ali",
+   "predicate": "called",
+   "source": "g79b",
+   "page": "pp. 844-845",
+   "quote": "Un Turco llamado Aliphat natural de Damasco de edad de 50 años",
+   "date": "1779-10-09",
+   "speaker": "administration",
+   "value": "Aliphat",
+   "term": "Aliphat",
+   "stance": "affirms",
+   "note": "Era su nombre antes del bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ali",
+   "predicate": "occupation",
+   "source": "g79b",
+   "page": "pp. 844-845",
+   "quote": "que sirvió 15 de Moro de paz en Oran",
+   "date": "..1778",
+   "speaker": "administration",
+   "value": "Sirvió 15 años a los españoles en Orán",
+   "term": "Moro de paz",
+   "note": "Llamaban «moros de paz» a los musulmanes de los alrededores de Orán que vivían en paz con los españoles.",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ali",
+   "predicate": "was_in",
+   "source": "g79b",
+   "page": "pp. 844-845",
+   "quote": "que sirvió 15 de Moro de paz en Oran",
+   "date": "..1778",
+   "speaker": "administration",
+   "value": "Orán",
+   "presence": "lived",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ali",
+   "predicate": "takes_part_in",
+   "source": "g79b",
+   "page": "pp. 844-845",
+   "quote": "llegó á esta Ciudad á primeros de Julio del año pasado dirigiendo su viage á Santiago de Galicia",
+   "date": "1778-07",
+   "speaker": "administration",
+   "object": "e79",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ali",
+   "predicate": "was_in",
+   "source": "g79b",
+   "page": "pp. 844-845",
+   "quote": "llegó á esta Ciudad á primeros de Julio del año pasado dirigiendo su viage á Santiago de Galicia",
+   "date": "1778-07",
+   "speaker": "administration",
+   "value": "Almansa",
+   "presence": "arrived",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ali",
+   "predicate": "was_in",
+   "source": "g79b",
+   "page": "pp. 844-845",
+   "quote": "dirigiendo su viage á Santiago de Galicia",
+   "date": "1778-07",
+   "speaker": "administration",
+   "value": "Santiago de Compostela",
+   "presence": "bound_for",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gua",
+   "predicate": "baptism",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "El dia 26 de Marzo bautizó el Doctor D. Pedro Cabezon, Cura Párroco de la Villa de Leganés, á una Negra llamada Guaza",
+   "date": "1781-03-26",
+   "speaker": "administration",
+   "place": "Leganés",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gua",
+   "predicate": "was_in",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "El dia 26 de Marzo bautizó el Doctor D. Pedro Cabezon, Cura Párroco de la Villa de Leganés, á una Negra llamada Guaza",
+   "date": "1781-03-26",
+   "speaker": "administration",
+   "value": "Leganés",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gua",
+   "predicate": "group",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "una Negra llamada Guaza de edad de 23 años",
+   "date": "1781-03-26",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "Negra",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gua",
+   "predicate": "age",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "una Negra llamada Guaza de edad de 23 años",
+   "date": "1781-03-26",
+   "speaker": "administration",
+   "value": "23",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gua",
+   "predicate": "group",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "en donde se vendió ella misma por esclava al Mariscal de Campo D. Luis Antonio de Carvajal, Comandante General de aquella Plaza",
+   "date": "..1781-03-26",
+   "speaker": "administration",
+   "value": "LEG.ENSLAVED",
+   "term": "esclava",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "crv",
+   "predicate": "master_of",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "en donde se vendió ella misma por esclava al Mariscal de Campo D. Luis Antonio de Carvajal, Comandante General de aquella Plaza",
+   "date": "..1781-03-26",
+   "speaker": "administration",
+   "object": "gua",
+   "value": "Amo",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gua",
+   "predicate": "group",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "su viuda Doña Isabél de Castañeda trabajó con incesante zelo hasta conseguirlo, dándole al mismo tiempo su libertad",
+   "date": "1781-03-26",
+   "speaker": "administration",
+   "value": "LEG.FREED",
+   "term": "su libertad",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cas",
+   "predicate": "master_of",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "su viuda Doña Isabél de Castañeda trabajó con incesante zelo hasta conseguirlo, dándole al mismo tiempo su libertad",
+   "date": "..1781-03-26",
+   "speaker": "administration",
+   "object": "gua",
+   "value": "Ama",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gua",
+   "predicate": "native_of",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "fue robada de Tumbut su patria",
+   "date": "..1781",
+   "speaker": "administration",
+   "value": "Tombuctú",
+   "date_kind": "scope_only",
+   "modality": "recorded",
+   "note": "La Gaceta escribe «Tumbut». Parece Tombuctú, pero no es seguro."
+  },
+  {
+   "subject": "gua",
+   "predicate": "takes_part_in",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "vendida á un Moro de cuya esclavitud se huyó. La Divina Providencia la conduxo hasta las puertas de Orán en donde se vendió ella misma",
+   "date": "..1781-03-26",
+   "speaker": "administration",
+   "object": "e81",
+   "value": "author",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gua",
+   "predicate": "takes_part_in",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "su viuda Doña Isabél de Castañeda trabajó con incesante zelo hasta conseguirlo, dándole al mismo tiempo su libertad",
+   "date": "1781-03-26",
+   "speaker": "administration",
+   "object": "e8l",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cas",
+   "predicate": "takes_part_in",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "su viuda Doña Isabél de Castañeda trabajó con incesante zelo hasta conseguirlo, dándole al mismo tiempo su libertad",
+   "date": "1781-03-26",
+   "speaker": "administration",
+   "object": "e8l",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "crv",
+   "predicate": "takes_part_in",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "en donde se vendió ella misma por esclava al Mariscal de Campo D. Luis Antonio de Carvajal, Comandante General de aquella Plaza",
+   "date": "..1781-03-26",
+   "speaker": "administration",
+   "object": "e81",
+   "value": "beneficiary",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gua",
+   "predicate": "was_in",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "llevada á Máscara, pueblo junto á la Plaza de Orán, y vendida á un Moro de cuya esclavitud se huyó",
+   "date": "..1781-03-26",
+   "speaker": "administration",
+   "value": "Mascara (Argelia)",
+   "presence": "sent_to",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gua",
+   "predicate": "was_in",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "en donde se vendió ella misma por esclava al Mariscal de Campo D. Luis Antonio de Carvajal, Comandante General de aquella Plaza",
+   "date": "..1781-03-26",
+   "speaker": "administration",
+   "value": "Orán",
+   "presence": "lived",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cas",
+   "predicate": "spouse_of",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "su viuda Doña Isabél de Castañeda",
+   "date": "..1781-03-26",
+   "speaker": "administration",
+   "object": "crv",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "crv",
+   "predicate": "occupation",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "Comandante General de aquella Plaza",
+   "date": "..1781",
+   "speaker": "administration",
+   "value": "Comandante general de Orán",
+   "term": "Comandante General",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "crv",
+   "predicate": "death",
+   "source": "g81a",
+   "page": "p. 350",
+   "quote": "Habiendo fallecido este antes que la Negra se hallase en estado de ser admitida en nuestra Sta. Religion",
+   "date": "..1781-03-26",
+   "speaker": "administration",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mco",
+   "predicate": "baptism",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "El 18 del corriente se administró el Bautismo con toda solemnidad á un Moro Marroquí de edad de 20 años, y á un Turco natural de Damasco",
+   "date": "1781-08-18",
+   "speaker": "administration",
+   "place": "Córdoba",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mco",
+   "predicate": "was_in",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "El 18 del corriente se administró el Bautismo con toda solemnidad á un Moro Marroquí de edad de 20 años, y á un Turco natural de Damasco",
+   "date": "1781-08-18",
+   "speaker": "administration",
+   "value": "Córdoba",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mco",
+   "predicate": "was_in",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "se hallaron en Tanger de donde se transfirieron á Algeciras",
+   "date": "..1781-08-18",
+   "speaker": "administration",
+   "value": "Tánger",
+   "presence": "passed_through",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mco",
+   "predicate": "was_in",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "se hallaron en Tanger de donde se transfirieron á Algeciras",
+   "date": "..1781-08-18",
+   "speaker": "administration",
+   "value": "Algeciras",
+   "presence": "arrived",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jst",
+   "predicate": "baptism",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "El 18 del corriente se administró el Bautismo con toda solemnidad á un Moro Marroquí de edad de 20 años, y á un Turco natural de Damasco",
+   "date": "1781-08-18",
+   "speaker": "administration",
+   "place": "Córdoba",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jst",
+   "predicate": "was_in",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "El 18 del corriente se administró el Bautismo con toda solemnidad á un Moro Marroquí de edad de 20 años, y á un Turco natural de Damasco",
+   "date": "1781-08-18",
+   "speaker": "administration",
+   "value": "Córdoba",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jst",
+   "predicate": "was_in",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "se hallaron en Tanger de donde se transfirieron á Algeciras",
+   "date": "..1781-08-18",
+   "speaker": "administration",
+   "value": "Tánger",
+   "presence": "passed_through",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jst",
+   "predicate": "was_in",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "se hallaron en Tanger de donde se transfirieron á Algeciras",
+   "date": "..1781-08-18",
+   "speaker": "administration",
+   "value": "Algeciras",
+   "presence": "arrived",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mco",
+   "predicate": "group",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "El 18 del corriente se administró el Bautismo con toda solemnidad á un Moro Marroquí de edad de 20 años, y á un Turco natural de Damasco",
+   "date": "1781-08-18",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Moro Marroquí",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jst",
+   "predicate": "group",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "El 18 del corriente se administró el Bautismo con toda solemnidad á un Moro Marroquí de edad de 20 años, y á un Turco natural de Damasco",
+   "date": "1781-08-18",
+   "speaker": "administration",
+   "value": "ORI.TURCO",
+   "term": "Turco",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jst",
+   "predicate": "group",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "Anhelando estos jóvenes Mahometanos",
+   "date": "1781-08-18",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Mahometanos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mco",
+   "predicate": "age",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "un Moro Marroquí de edad de 20 años",
+   "date": "1781-08-18",
+   "speaker": "administration",
+   "value": "20",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jst",
+   "predicate": "age",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "un Turco natural de Damasco de la de 19",
+   "date": "1781-08-18",
+   "speaker": "administration",
+   "value": "19",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mco",
+   "predicate": "native_of",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "un Moro Marroquí",
+   "date": "1781-08-18",
+   "speaker": "administration",
+   "value": "Marruecos",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jst",
+   "predicate": "native_of",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "un Turco natural de Damasco",
+   "date": "1781-08-18",
+   "speaker": "administration",
+   "value": "Damasco",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jst",
+   "predicate": "other",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "la casa de sus padres que era gente acomodada",
+   "date": "1781-08-18",
+   "speaker": "administration",
+   "value": "Su familia era acomodada",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jst",
+   "predicate": "health",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "le sobrevino una enfermedad de peligro",
+   "date": "..1781-08-18",
+   "speaker": "administration",
+   "value": "Tuvo una enfermedad grave antes del bautismo",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mco",
+   "predicate": "tied_to",
+   "source": "g81b",
+   "page": "pp. 716-717",
+   "quote": "abandonaron su pátria dexando el primero la Ciudad de Marruecos y el segundo la casa de sus padres que era gente acomodada, y se hallaron en Tanger",
+   "date": "1781-08-18",
+   "speaker": "administration",
+   "object": "jst",
+   "value": "Pasaron juntos a España",
+   "tie_kind": "other",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sal",
+   "predicate": "baptism",
+   "source": "g82a",
+   "page": "p. 107",
+   "quote": "El dia 13 de Enero se bautizó en la Iglesia Parroquial de Santa Maria del Azogue de esta Villa un adulto de edad de 40 años",
+   "date": "1782-01-13",
+   "speaker": "administration",
+   "place": "Benavente",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sal",
+   "predicate": "was_in",
+   "source": "g82a",
+   "page": "p. 107",
+   "quote": "El dia 13 de Enero se bautizó en la Iglesia Parroquial de Santa Maria del Azogue de esta Villa un adulto de edad de 40 años",
+   "date": "1782-01-13",
+   "speaker": "administration",
+   "value": "Benavente",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sal",
+   "predicate": "group",
+   "source": "g82a",
+   "page": "p. 107",
+   "quote": "Hebreo de nacion que dixo llamarse Salomon Greset, hijo de Marco Greset y Amalia Paduana, y ser natural de Mantua",
+   "date": "1782-01-13",
+   "speaker": "administration",
+   "value": "REL.JEW",
+   "term": "Hebreo de nacion",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sal",
+   "predicate": "age",
+   "source": "g82a",
+   "page": "p. 107",
+   "quote": "un adulto de edad de 40 años",
+   "date": "1782-01-13",
+   "speaker": "administration",
+   "value": "40",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sal",
+   "predicate": "native_of",
+   "source": "g82a",
+   "page": "p. 107",
+   "quote": "Hebreo de nacion que dixo llamarse Salomon Greset, hijo de Marco Greset y Amalia Paduana, y ser natural de Mantua",
+   "date": "1782-01-13",
+   "speaker": "administration",
+   "value": "Mantua",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sal",
+   "predicate": "called",
+   "source": "g82a",
+   "page": "p. 107",
+   "quote": "Hebreo de nacion que dixo llamarse Salomon Greset, hijo de Marco Greset y Amalia Paduana, y ser natural de Mantua",
+   "date": "1782-01-13",
+   "speaker": "administration",
+   "value": "Salomon Greset",
+   "term": "Salomon Greset",
+   "stance": "affirms",
+   "note": "Era su nombre antes del bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mgr",
+   "predicate": "father_of",
+   "source": "g82a",
+   "page": "p. 107",
+   "quote": "hijo de Marco Greset",
+   "date": "1782-01-13",
+   "speaker": "administration",
+   "object": "sal",
+   "tie_kind": "birth",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ama",
+   "predicate": "mother_of",
+   "source": "g82a",
+   "page": "p. 107",
+   "quote": "hijo de Marco Greset y Amalia Paduana",
+   "date": "1782-01-13",
+   "speaker": "administration",
+   "object": "sal",
+   "tie_kind": "birth",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mgr",
+   "predicate": "tied_to",
+   "source": "g82a",
+   "page": "p. 107",
+   "quote": "hijo de Marco Greset y Amalia Paduana",
+   "date": "1782-01-13",
+   "speaker": "administration",
+   "object": "ama",
+   "value": "Tuvieron un hijo",
+   "tie_kind": "other",
+   "modality": "recorded"
+  },
+  {
+   "subject": "abd",
+   "predicate": "baptism",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "se les administró en la vigilia de Pentecostés en la citada Iglesia de S. Miguel por el propio Párroco",
+   "date": "1782-05-18",
+   "speaker": "administration",
+   "place": "Murcia",
+   "note": "La víspera de Pentecostés de 1782 fue el 18 de mayo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "abd",
+   "predicate": "was_in",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "se les administró en la vigilia de Pentecostés en la citada Iglesia de S. Miguel por el propio Párroco",
+   "date": "1782-05-18",
+   "speaker": "administration",
+   "value": "Murcia",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "abd",
+   "predicate": "group",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "Abdala viudo, de edad de 29 años, y Mahomet mancebo de 20, naturales de Tunez y de religion Mahometana",
+   "date": "1782-05-18",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "religion Mahometana",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "abd",
+   "predicate": "called",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "Abdala viudo, de edad de 29 años, y Mahomet mancebo de 20, naturales de Tunez y de religion Mahometana",
+   "date": "1782-05-18",
+   "speaker": "administration",
+   "value": "Abdala",
+   "term": "Abdala",
+   "stance": "affirms",
+   "note": "Era su nombre antes del bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "abd",
+   "predicate": "age",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "Abdala viudo, de edad de 29 años, y Mahomet mancebo de 20, naturales de Tunez y de religion Mahometana",
+   "date": "1782-05-18",
+   "speaker": "administration",
+   "value": "29",
+   "modality": "recorded"
+  },
+  {
+   "subject": "abd",
+   "predicate": "marital_status",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "Abdala viudo, de edad de 29 años, y Mahomet mancebo de 20, naturales de Tunez y de religion Mahometana",
+   "date": "1782-05-18",
+   "speaker": "administration",
+   "value": "viudo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "abd",
+   "predicate": "native_of",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "Abdala viudo, de edad de 29 años, y Mahomet mancebo de 20, naturales de Tunez y de religion Mahometana",
+   "date": "1782-05-18",
+   "speaker": "administration",
+   "value": "Túnez",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "abd",
+   "predicate": "was_in",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "se pasaron en 1780 á Oran",
+   "date": "1780",
+   "speaker": "administration",
+   "value": "Orán",
+   "presence": "arrived",
+   "modality": "recorded"
+  },
+  {
+   "subject": "abd",
+   "predicate": "condition",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "los colocó en la Real Casa de Misericordia de esta Ciudad así para examinar la solidez de su vocacion",
+   "date": "..1782-05-18",
+   "speaker": "administration",
+   "value": "Lo tuvieron en la casa de misericordia de Murcia",
+   "date_kind": "within",
+   "modality": "recorded",
+   "codes": [
+    "household.institution"
+   ]
+  },
+  {
+   "subject": "mah",
+   "predicate": "baptism",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "se les administró en la vigilia de Pentecostés en la citada Iglesia de S. Miguel por el propio Párroco",
+   "date": "1782-05-18",
+   "speaker": "administration",
+   "place": "Murcia",
+   "note": "La víspera de Pentecostés de 1782 fue el 18 de mayo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mah",
+   "predicate": "was_in",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "se les administró en la vigilia de Pentecostés en la citada Iglesia de S. Miguel por el propio Párroco",
+   "date": "1782-05-18",
+   "speaker": "administration",
+   "value": "Murcia",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mah",
+   "predicate": "group",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "Abdala viudo, de edad de 29 años, y Mahomet mancebo de 20, naturales de Tunez y de religion Mahometana",
+   "date": "1782-05-18",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "religion Mahometana",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mah",
+   "predicate": "called",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "Abdala viudo, de edad de 29 años, y Mahomet mancebo de 20, naturales de Tunez y de religion Mahometana",
+   "date": "1782-05-18",
+   "speaker": "administration",
+   "value": "Mahomet",
+   "term": "Mahomet",
+   "stance": "affirms",
+   "note": "Era su nombre antes del bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mah",
+   "predicate": "age",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "Abdala viudo, de edad de 29 años, y Mahomet mancebo de 20, naturales de Tunez y de religion Mahometana",
+   "date": "1782-05-18",
+   "speaker": "administration",
+   "value": "20",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mah",
+   "predicate": "marital_status",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "Abdala viudo, de edad de 29 años, y Mahomet mancebo de 20, naturales de Tunez y de religion Mahometana",
+   "date": "1782-05-18",
+   "speaker": "administration",
+   "value": "soltero",
+   "note": "El papel dice «mancebo», es decir, joven soltero.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mah",
+   "predicate": "native_of",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "Abdala viudo, de edad de 29 años, y Mahomet mancebo de 20, naturales de Tunez y de religion Mahometana",
+   "date": "1782-05-18",
+   "speaker": "administration",
+   "value": "Túnez",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mah",
+   "predicate": "was_in",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "se pasaron en 1780 á Oran",
+   "date": "1780",
+   "speaker": "administration",
+   "value": "Orán",
+   "presence": "arrived",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mah",
+   "predicate": "condition",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "los colocó en la Real Casa de Misericordia de esta Ciudad así para examinar la solidez de su vocacion",
+   "date": "..1782-05-18",
+   "speaker": "administration",
+   "value": "Lo tuvieron en la casa de misericordia de Murcia",
+   "date_kind": "within",
+   "modality": "recorded",
+   "codes": [
+    "household.institution"
+   ]
+  },
+  {
+   "subject": "abd",
+   "predicate": "tied_to",
+   "source": "g82b",
+   "page": "pp. 457-458",
+   "quote": "Abdala viudo, de edad de 29 años, y Mahomet mancebo de 20, naturales de Tunez y de religion Mahometana",
+   "date": "1782-05-18",
+   "speaker": "administration",
+   "object": "mah",
+   "value": "Se pasaron juntos a Orán",
+   "tie_kind": "other",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "baptism",
+   "source": "g82c",
+   "page": "pp. 534-535",
+   "quote": "El dia 15 del corriente se bautizó en la Iglesia Parroquial de S. Pedro de esta Ciudad una Mora llamada Maluca",
+   "date": "1782-06-15",
+   "speaker": "administration",
+   "place": "Murcia",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "was_in",
+   "source": "g82c",
+   "page": "pp. 534-535",
+   "quote": "El dia 15 del corriente se bautizó en la Iglesia Parroquial de S. Pedro de esta Ciudad una Mora llamada Maluca",
+   "date": "1782-06-15",
+   "speaker": "administration",
+   "value": "Murcia",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "group",
+   "source": "g82c",
+   "page": "pp. 534-535",
+   "quote": "una Mora llamada Maluca de 44 años, natural de Máscara",
+   "date": "1782-06-15",
+   "speaker": "administration",
+   "value": "REL.MUSLIM",
+   "term": "Mora",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "age",
+   "source": "g82c",
+   "page": "pp. 534-535",
+   "quote": "una Mora llamada Maluca de 44 años, natural de Máscara",
+   "date": "1782-06-15",
+   "speaker": "administration",
+   "value": "44",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "native_of",
+   "source": "g82c",
+   "page": "pp. 534-535",
+   "quote": "una Mora llamada Maluca de 44 años, natural de Máscara",
+   "date": "1782-06-15",
+   "speaker": "administration",
+   "value": "Mascara (Argelia)",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "called",
+   "source": "g82c",
+   "page": "pp. 534-535",
+   "quote": "una Mora llamada Maluca de 44 años, natural de Máscara",
+   "date": "1782-06-15",
+   "speaker": "administration",
+   "value": "Maluca",
+   "term": "Maluca",
+   "stance": "affirms",
+   "note": "Era su nombre antes del bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "takes_part_in",
+   "source": "g82c",
+   "page": "pp. 534-535",
+   "quote": "A la edad de 10 fue vendida en la Plaza de Oran por un tio suyo",
+   "date": "1748~",
+   "speaker": "administration",
+   "object": "e48",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "enslavement"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "was_in",
+   "source": "g82c",
+   "page": "pp. 534-535",
+   "quote": "A la edad de 10 fue vendida en la Plaza de Oran por un tio suyo",
+   "date": "1748~",
+   "speaker": "administration",
+   "value": "Orán",
+   "presence": "passed_through",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "group",
+   "source": "g82c",
+   "page": "pp. 534-535",
+   "quote": "desde allí pasó á Cartagena, y luego á esta Ciudad, y en ambos pueblos sirvió de esclava hasta la edad de 40 años en que quedó libre por muerte de sus amos",
+   "date": "1748..1778",
+   "speaker": "administration",
+   "value": "LEG.ENSLAVED",
+   "term": "esclava",
+   "stance": "affirms",
+   "date_kind": "duration",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "group",
+   "source": "g82c",
+   "page": "pp. 534-535",
+   "quote": "desde allí pasó á Cartagena, y luego á esta Ciudad, y en ambos pueblos sirvió de esclava hasta la edad de 40 años en que quedó libre por muerte de sus amos",
+   "date": "1778~",
+   "speaker": "administration",
+   "value": "LEG.FREED",
+   "term": "quedó libre",
+   "stance": "affirms",
+   "note": "Tenía 40 años. La fecha se calcula por su edad.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "was_in",
+   "source": "g82c",
+   "page": "pp. 534-535",
+   "quote": "desde allí pasó á Cartagena, y luego á esta Ciudad, y en ambos pueblos sirvió de esclava hasta la edad de 40 años en que quedó libre por muerte de sus amos",
+   "date": "1748..1778",
+   "speaker": "administration",
+   "value": "Cartagena",
+   "presence": "lived",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mal",
+   "predicate": "was_in",
+   "source": "g82c",
+   "page": "pp. 534-535",
+   "quote": "desde allí pasó á Cartagena, y luego á esta Ciudad, y en ambos pueblos sirvió de esclava hasta la edad de 40 años en que quedó libre por muerte de sus amos",
+   "date": "1748..1782",
+   "speaker": "administration",
+   "value": "Murcia",
+   "presence": "lived",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "zar",
+   "predicate": "baptism",
+   "source": "g82d",
+   "page": "p. 603",
+   "quote": "El 19 de Mayo bautizó el Cura de la Parroquia de Sta. Maria de Gracia",
+   "date": "1782-05-19",
+   "speaker": "administration",
+   "place": "Cartagena",
+   "modality": "recorded"
+  },
+  {
+   "subject": "zar",
+   "predicate": "was_in",
+   "source": "g82d",
+   "page": "p. 603",
+   "quote": "El 19 de Mayo bautizó el Cura de la Parroquia de Sta. Maria de Gracia",
+   "date": "1782-05-19",
+   "speaker": "administration",
+   "value": "Cartagena",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "zar",
+   "predicate": "group",
+   "source": "g82d",
+   "page": "p. 603",
+   "quote": "una muger de edad de 50 años llamada Zara, esclava de D. Juan Pedro Prat Cónsul de Francia",
+   "date": "1782-05-19",
+   "speaker": "administration",
+   "value": "LEG.ENSLAVED",
+   "term": "esclava",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "zar",
+   "predicate": "age",
+   "source": "g82d",
+   "page": "p. 603",
+   "quote": "una muger de edad de 50 años llamada Zara, esclava de D. Juan Pedro Prat Cónsul de Francia",
+   "date": "1782-05-19",
+   "speaker": "administration",
+   "value": "50",
+   "modality": "recorded"
+  },
+  {
+   "subject": "zar",
+   "predicate": "called",
+   "source": "g82d",
+   "page": "p. 603",
+   "quote": "una muger de edad de 50 años llamada Zara, esclava de D. Juan Pedro Prat Cónsul de Francia",
+   "date": "1782-05-19",
+   "speaker": "administration",
+   "value": "Zara",
+   "term": "Zara",
+   "stance": "affirms",
+   "note": "Era su nombre antes del bautismo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pra",
+   "predicate": "master_of",
+   "source": "g82d",
+   "page": "p. 603",
+   "quote": "una muger de edad de 50 años llamada Zara, esclava de D. Juan Pedro Prat Cónsul de Francia",
+   "date": "1782-05-19",
+   "speaker": "administration",
+   "object": "zar",
+   "value": "Amo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "zar",
+   "predicate": "other",
+   "source": "g82d",
+   "page": "p. 603",
+   "quote": "Aunque habia estado entre Christianos al pié de 20 años no se le advirtió el menor deseo de abrazar la verdadera Religion hasta 6 ó 7 meses há",
+   "date": "1762..1782",
+   "speaker": "administration",
+   "value": "Llevaba unos 20 años entre cristianos y no quería bautizarse",
+   "date_kind": "scope_only",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pra",
+   "predicate": "occupation",
+   "source": "g82d",
+   "page": "p. 603",
+   "quote": "Cónsul de Francia",
+   "date": "1782-05-19",
+   "speaker": "administration",
+   "value": "Cónsul de Francia en Cartagena",
+   "term": "Cónsul",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lem",
+   "predicate": "was_in",
+   "source": "g23",
+   "page": "p. 136",
+   "quote": "Villa del Escorial vn Turco, esclavo de los señores Condes de Lemos",
+   "date": "1723-08-22",
+   "speaker": "administration",
+   "value": "El Escorial",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lec",
+   "predicate": "was_in",
+   "source": "g23",
+   "page": "p. 136",
+   "quote": "fueron sus padrinos el señor Cardenal Bellugà, y la señora Condesa de Lemos",
+   "date": "1723-08-22",
+   "speaker": "administration",
+   "value": "El Escorial",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "oss",
+   "predicate": "was_in",
+   "source": "g36",
+   "page": "p. 124",
+   "quote": "Fue Madrina de los tres la Excelentissima señora Doña Francisca Perez de Guzmàn el Bueno, Duquesa de Ossuna",
+   "date": "1736-07-21",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lac",
+   "predicate": "was_in",
+   "source": "g41b",
+   "page": "p. 184",
+   "quote": "Fue su Padrino el Doctor Don Juan de Lacy, Capellan Mayor de la Real Iglesia de San Antonio de los Alemanes",
+   "date": "1741-06-01",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "lived",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gbo",
+   "predicate": "was_in",
+   "source": "g52a",
+   "page": "p. 96",
+   "quote": "de esta Corte una Mora, de edad de 12. años, y un Moro de 10, ambos Esclavos del Doct. D. Joseph Garcia Borunda",
+   "date": "1752-03-19",
+   "speaker": "administration",
+   "value": "Madrid",
+   "presence": "lived",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cam",
+   "predicate": "was_in",
+   "source": "g52b",
+   "page": "p. 284",
+   "quote": "haviendo sido su Padrino el Doct. D. Joseph Campins, Capellàn de la Real Armada",
+   "date": "1752-06-22",
+   "speaker": "administration",
+   "value": "Cádiz",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pra",
+   "predicate": "was_in",
+   "source": "g82d",
+   "page": "p. 603",
+   "quote": "esclava de D. Juan Pedro Prat",
+   "date": "1782-05-19",
+   "speaker": "administration",
+   "value": "Cartagena",
+   "presence": "lived",
+   "modality": "recorded"
+  }
+ ],
+ "corrections": [],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Partida de bautismo de Guaza en Leganés, 26 de marzo de 1781: el nombre que le pusieron",
+   "groups": [
+    "LEG.ENSLAVED",
+    "ORI.NEGRO"
+   ],
+   "place": "Leganés",
+   "seen_in": "Gaceta de Madrid, 1781/034, p. 350"
+  },
+  {
+   "what": "Partida de bautismo de Rachel Gutiérrez y sus dos hijos, San Luis de Madrid, 21 de julio de 1736",
+   "groups": [
+    "REL.JEW"
+   ],
+   "place": "Madrid",
+   "seen_in": "Gaceta de Madrid, 1736/030, p. 124"
+  },
+  {
+   "what": "Partida de bautismo de los dos niños esclavos de José García Borunda, San Ginés de Madrid, 19 de marzo de 1752: sus nombres",
+   "groups": [
+    "LEG.ENSLAVED",
+    "REL.MUSLIM"
+   ],
+   "place": "Madrid",
+   "seen_in": "Gaceta de Madrid, 1752/012, p. 96"
+  }
+ ],
+ "readings": [
+  {
+   "source": "g21",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g23",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g24a",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g24b",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g24c",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g25",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g36",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g37",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g39a",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g39b",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g41a",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g41b",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g43",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g52a",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g52b",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g78a",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g78b",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g79a",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g79b",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g81a",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g81b",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g82a",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g82b",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g82c",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "g82d",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
