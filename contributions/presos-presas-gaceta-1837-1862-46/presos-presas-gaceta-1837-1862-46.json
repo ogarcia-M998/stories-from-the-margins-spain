@@ -1,0 +1,2313 @@
+{
+ "schema": 3,
+ "batch": "presos-presas-gaceta-1837-1862-46",
+ "study": "several",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "presos-presas-gaceta-1837-1862-46/report.md"
+ ],
+ "sources": {
+  "pob37": {
+   "shelfmark": "Gaceta de Madrid, 1837/882",
+   "type": "gazette",
+   "date": "1837-05-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1837/882/A00001-00001.pdf",
+   "method": "image"
+  },
+  "bon39": {
+   "shelfmark": "Gaceta de Madrid, 1839/1611",
+   "type": "gazette",
+   "date": "1839-04-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1839/1611/A00001-00001.pdf",
+   "method": "image"
+  },
+  "val39": {
+   "shelfmark": "Gaceta de Madrid, 1839/1863",
+   "type": "gazette",
+   "date": "1839-12-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1839/1863/A00002-00002.pdf",
+   "method": "image"
+  },
+  "ceu41": {
+   "shelfmark": "Gaceta de Madrid, 1841/2577",
+   "type": "gazette",
+   "date": "1841-10-30",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1841/2577/A00003-00003.pdf",
+   "method": "image"
+  },
+  "cue44": {
+   "shelfmark": "Gaceta de Madrid, 1844/3502",
+   "type": "gazette",
+   "date": "1844-04-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1844/3502/A00002-00002.pdf",
+   "method": "image"
+  },
+  "jor44": {
+   "shelfmark": "Gaceta de Madrid, 1844/3521",
+   "type": "gazette",
+   "date": "1844-05-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1844/3521/A00001-00001.pdf",
+   "method": "image"
+  },
+  "bad45": {
+   "shelfmark": "Gaceta de Madrid, 1845/3818",
+   "type": "gazette",
+   "date": "1845-02-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/3818/A00002-00002.pdf",
+   "method": "image"
+  },
+  "zar45": {
+   "shelfmark": "Gaceta de Madrid, 1845/3968",
+   "type": "gazette",
+   "date": "1845-07-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/3968/A00002-00002.pdf",
+   "method": "image"
+  },
+  "ceu46": {
+   "shelfmark": "Gaceta de Madrid, 1846/4148",
+   "type": "gazette",
+   "date": "1846-01-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1846/4148/A00004-00004.pdf",
+   "method": "image"
+  },
+  "gal46": {
+   "shelfmark": "Gaceta de Madrid, 1846/4447",
+   "type": "gazette",
+   "date": "1846-11-17",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1846/4447/A00003-00003.pdf",
+   "method": "image"
+  },
+  "lop51": {
+   "shelfmark": "Gaceta de Madrid, 1851/6271",
+   "type": "gazette",
+   "date": "1851-09-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1851/6271/A00003-00003.pdf",
+   "method": "image"
+  },
+  "mur56": {
+   "shelfmark": "Gaceta de Madrid, 1856/1188",
+   "type": "gazette",
+   "date": "1856-04-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1856/1188/A00004-00004.pdf",
+   "method": "image"
+  },
+  "tol57": {
+   "shelfmark": "Gaceta de Madrid, 1857/1636",
+   "type": "gazette",
+   "date": "1857-06-28",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1857/1636/A00001-00001.pdf",
+   "method": "image"
+  },
+  "mal58": {
+   "shelfmark": "Gaceta de Madrid, 1858/151",
+   "type": "gazette",
+   "date": "1858-05-31",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1858/151/A00003-00003.pdf",
+   "method": "image"
+  },
+  "pra59": {
+   "shelfmark": "Gaceta de Madrid, 1859/306",
+   "type": "gazette",
+   "date": "1859-11-02",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1859/306/A00001-00001.pdf",
+   "method": "image"
+  },
+  "car60": {
+   "shelfmark": "Gaceta de Madrid, 1860/281",
+   "type": "gazette",
+   "date": "1860-10-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1860/281/A00001-00001.pdf",
+   "method": "image"
+  },
+  "rec61": {
+   "shelfmark": "Gaceta de Madrid, 1862/196",
+   "type": "gazette",
+   "date": "1862-07-15",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1862/196/A00002-00003.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "jro": {
+   "name": "Joaquín Rodríguez",
+   "level": "main",
+   "summary_es": "Soldado de Granada, preso en Bonanza. Murió allí cuando reclamaba 225 reales que le debía el ejército.",
+   "sex": "male",
+   "spellings": [
+    "Joaquin Rodriguez"
+   ]
+  },
+  "mon": {
+   "name": "Manuel Montesinos",
+   "level": "connected",
+   "summary_es": "Comandante de la prisión de Valencia en 1839, donde se abrió una escuela para los muchachos presos.",
+   "sex": "male"
+  },
+  "cue": {
+   "name": "Pedro Cuesta",
+   "level": "main",
+   "summary_es": "Preso y cabo de presos en Barcelona. En 1844 intentó quitarse la vida.",
+   "sex": "male"
+  },
+  "bre": {
+   "descriptor": "Preso condenado a muerte en Badajoz en 1845",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso condenado al garrote por matar a un cabo de presos. Se dijo que se casó con una presa la víspera."
+  },
+  "bra": {
+   "descriptor": "Presa de Badajoz que se casó en 1845 con un condenado a muerte",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Presa acusada de infanticidio. Se dijo que se casó con un condenado a muerte la víspera de la ejecución."
+  },
+  "lac": {
+   "name": "Lacruz",
+   "level": "main",
+   "summary_es": "Preso enviado de Zaragoza a Valencia en 1845 por la muerte del general Esteller.",
+   "sex": "male"
+  },
+  "las": {
+   "name": "Lasala",
+   "level": "main",
+   "summary_es": "Preso enviado de Zaragoza a Valencia en 1845 por la muerte del general Esteller.",
+   "sex": "male"
+  },
+  "cpr": {
+   "descriptor": "Preso ejecutado en Ceuta en 1846",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Preso ejecutado por matar a un compañero. Quien lo vio contó que esperó la muerte sereno y conversando."
+  },
+  "rul": {
+   "name": "Jaime Rull",
+   "level": "connected",
+   "summary_es": "Director de la prisión de mujeres de Barcelona en 1846.",
+   "sex": "male"
+  },
+  "flo": {
+   "name": "Francisco López",
+   "level": "main",
+   "summary_es": "Vecino de Burujón (Toledo). Había cumplido condena. En 1851 lo detuvieron en una batida contra una banda.",
+   "sex": "male",
+   "spellings": [
+    "Francisco Lopez"
+   ]
+  },
+  "mur": {
+   "name": "Antonio Murillo Rodríguez",
+   "level": "main",
+   "summary_es": "Preso en el Peñón de Vélez de la Gomera. En 1856 escapó de noche saltando dos murallas hacia el mar.",
+   "sex": "male",
+   "spellings": [
+    "Antonio Murillo Rodriguez"
+   ]
+  },
+  "ron": {
+   "name": "Eduardo Ronquillo",
+   "level": "main",
+   "summary_es": "Preso en Toledo. Dijo que no podía cargar agua porque tenía los pies llagados, y los cabos lo golpearon.",
+   "sex": "male"
+  },
+  "reg": {
+   "name": "Antonio Reguera",
+   "level": "connected",
+   "summary_es": "Comandante de la prisión de Toledo. El Gobierno impidió que lo juzgaran por la paliza a un preso.",
+   "sex": "male"
+  },
+  "tru": {
+   "name": "Lorenzo Trujillo",
+   "level": "connected",
+   "summary_es": "Alcalde de Prado del Rey en 1859. Mandó a dos presas a cumplir la condena en su casa.",
+   "sex": "male"
+  }
+ },
+ "collectives": {
+  "ppo": {
+   "description_es": "Personas presas y pobres en las cárceles de España, 1837",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "pob37",
+   "page": "p. 1"
+  },
+  "vam": {
+   "description_es": "Muchachos presos en la prisión de Valencia que van a su escuela, 1839",
+   "type": "people_named_together",
+   "place": "Valencia",
+   "source": "val39",
+   "page": "p. 2"
+  },
+  "ce1": {
+   "description_es": "Hombres presos en Ceuta, 1841",
+   "type": "people_named_together",
+   "place": "Ceuta",
+   "source": "ceu41",
+   "page": "p. 3"
+  },
+  "jor": {
+   "description_es": "Hombres presos cedidos para trabajar en obras en España, 1844",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "jor44",
+   "page": "p. 1"
+  },
+  "gab": {
+   "description_es": "Mujeres presas en la penitenciaría de Barcelona, antes casa galera, 1846",
+   "type": "people_named_together",
+   "place": "Barcelona",
+   "source": "gal46",
+   "page": "p. 3"
+  },
+  "mgu": {
+   "description_es": "Ocho soldados y mandos detenidos por la fuga de Antonio Murillo, 1856",
+   "type": "people_named_together",
+   "place": "Peñón de Vélez de la Gomera",
+   "source": "mur56",
+   "page": "p. 4"
+  },
+  "mam": {
+   "description_es": "Mujeres presas en la cárcel de Málaga, 1858",
+   "type": "people_named_together",
+   "place": "Málaga",
+   "source": "mal58",
+   "page": "p. 3"
+  },
+  "prm": {
+   "description_es": "Dos mujeres condenadas a días de cárcel en Prado del Rey, 1859",
+   "type": "people_named_together",
+   "place": "Prado del Rey",
+   "source": "pra59",
+   "page": "p. 1"
+  },
+  "cap": {
+   "description_es": "Personas que cumplen condena en las prisiones de España, 1860",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "car60",
+   "page": "p. 1"
+  },
+  "rec": {
+   "description_es": "Mujeres que cumplían condena en las prisiones de España a fines de 1861",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "rec61",
+   "page": "pp. 2-3"
+  }
+ },
+ "events": {
+  "po3": {
+   "title_es": "Los ayuntamientos darán de comer a los presos pobres si demuestran que lo son",
+   "type": "RULE",
+   "date": "1837-05-03",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Mientras se comprobaba, el pueblo de la cárcel adelantaba la comida ocho días como mucho. Un escribano y el juez debían certificar que el preso no tenía bienes. Si se descubría que los tenía, dejaban de darle de comer. La comida iba antes que cualquier otro gasto de la causa.",
+   "source": "pob37",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER",
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.PRISONER",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "bo9": {
+   "title_es": "Muere preso Joaquín Rodríguez y nadie encuentra a su familia para darle su dinero",
+   "type": "EVERYDAY",
+   "date": "..1839-03-15",
+   "place": "Bonanza",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Había sido soldado y reclamó desde la prisión 225 reales de su paga. Se los concedieron, pero ya había muerto. Buscaron a sus padres en Granada sin éxito. El anuncio pide que los reclamen. No dice de qué murió ni por qué estaba preso.",
+   "source": "bon39",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "places_affected": [
+    {
+     "place": "Bonanza"
+    },
+    {
+     "place": "Granada"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "va9": {
+   "title_es": "La prisión de Valencia abre una escuela para los muchachos presos",
+   "type": "EVERYDAY",
+   "date": "1839-10..1839-12-07",
+   "place": "Valencia",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "description_es": "Aprendían a leer, escribir y contar, y un oficio. Un visitante alaba al comandante, Manuel Montesinos. Dice que la disciplina era «severa, sin ser opresiva» y que apenas castigaban. De los muchachos dice que habían nacido «en la miseria y abandono». Ningún preso da su opinión.",
+   "source": "val39",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "date_kind": "within"
+  },
+  "c41": {
+   "title_es": "Reparten ropa a los presos de Ceuta para que no pasen frío",
+   "type": "RELIEF",
+   "date": "1841-10",
+   "place": "Ceuta",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La habían hecho ellos mismos en los talleres de la prisión. Fueron 742 chaquetones, 700 pantalones y 700 camisas. También dieron un real a cada preso y dos a los cabos. El jefe habla de «cubrir la desnudez de los presidiarios».",
+   "source": "ceu41",
+   "page": "p. 3",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.PRISONER",
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "cu4": {
+   "title_es": "Pedro Cuesta, preso en Barcelona, intenta quitarse la vida",
+   "type": "OWN_ACTION",
+   "date": "1844-04-07",
+   "place": "Barcelona",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Entregó al alcalde del barrio un papel con sus motivos. El periódico cree que fueron amores con una criada de la casa. No dice si sobrevivió. El caso pasó al juez.",
+   "source": "cue44",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ]
+  },
+  "jo4": {
+   "title_es": "Quien use presos para sus obras tendrá que pagar 34 maravedís al día por cada uno",
+   "type": "RULE",
+   "date": "1844-04-30",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Hasta entonces se cedían a ayuntamientos, autoridades y particulares. La orden busca ahorro para el Tesoro. No dice si el preso recibía algo. Quedan fuera las carreteras de Motril, Cabrillas y Bonanza y el Canal de Castilla.",
+   "source": "jor44",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.PRISONER",
+     "domain": "occupation",
+     "direction": "maintains",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "ba5": {
+   "title_es": "Un condenado a muerte se casa con una presa la víspera de su ejecución en Badajoz",
+   "type": "PROSECUTION",
+   "date": "1845-02-19..1845-02-20",
+   "place": "Badajoz",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "description_es": "La Audiencia de Cáceres lo condenó al garrote por matar a un cabo de presos delante de sus compañeros. A ella la acusaban de infanticidio. El periódico cuenta la boda como un rumor. La noticia es de antes de la ejecución: no confirma que se cumpliera. No da el nombre de ninguno.",
+   "source": "bad45",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "offences": [
+    "homicide"
+   ],
+   "date_kind": "within"
+  },
+  "za5": {
+   "title_es": "Llevan presos de Zaragoza a Valencia por la muerte del general Esteller y los robos de Barbastro",
+   "type": "PROSECUTION",
+   "date": "1845-07-20",
+   "place": "Zaragoza",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Salieron a las cinco y media de la madrugada. Entre ellos iban Lacruz y Lasala. La noticia no da sus nombres de pila ni la pena.",
+   "source": "zar45",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "places_affected": [
+    {
+     "place": "Zaragoza"
+    },
+    {
+     "place": "Valencia"
+    }
+   ]
+  },
+  "c46": {
+   "title_es": "Ejecutan en Ceuta a un preso que mató a un compañero",
+   "type": "PROSECUTION",
+   "date": "1846-01-09",
+   "place": "Ceuta",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Pasó sus últimas 24 horas en la capilla, hablando con quienes iban a verlo. La noticia lamenta su muerte: «Séale ligera la tierra». No dice su nombre.",
+   "source": "ceu46",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "offences": [
+    "homicide"
+   ]
+  },
+  "ga6": {
+   "title_es": "Las presas de Barcelona tejen, hilan y guardan un tercio de lo que ganan",
+   "type": "EVERYDAY",
+   "date": "1846-11",
+   "place": "Barcelona",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Otro tercio era para sus gastos. El último se lo quedaba el director para comprarles ropa y zapatos. El jefe político alabó la limpieza y pagó una comida extra. También vio una sala en ruinas: habían pedido arreglarla y nadie había hecho caso.",
+   "source": "gal46",
+   "page": "p. 3",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ]
+  },
+  "lo1": {
+   "title_es": "Vecinos de Nuño Gómez y Garciotún atrapan a Francisco López",
+   "type": "PROSECUTION",
+   "date": "1851-09",
+   "place": "Nuño Gómez",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Los dirigía el secretario del Ayuntamiento de Nuño Gómez. El gobernador lo llama «bandido» y de la partida de un tal Saturnino. No sabemos si lo juzgaron.",
+   "source": "lop51",
+   "page": "p. 3",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ]
+  },
+  "mu6": {
+   "title_es": "Antonio Murillo se fuga de noche del Peñón de Vélez de la Gomera",
+   "type": "OWN_ACTION",
+   "date": "1856-03-03",
+   "place": "Peñón de Vélez de la Gomera",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Lo tenían con grillos en un calabozo. Creían que alguien le había abierto dos puertas. Saltó dos murallas con cuerdas y se echó al mar. Cinco días después no lo habían encontrado. Detuvieron a los ocho soldados de la guardia, incluido un teniente con casi cuarenta años de servicio. La noticia habla además de siete arrestados.",
+   "source": "mur56",
+   "page": "p. 4",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER",
+    "MOV.FUGITIVE"
+   ],
+   "offences": [
+    "escape"
+   ]
+  },
+  "ro7": {
+   "title_es": "Apalean en Toledo a Eduardo Ronquillo, un preso con los pies llagados",
+   "type": "VIOLENCE",
+   "date": "..1857-06-26",
+   "place": "Toledo",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Lo habían atrapado tras una fuga y lo pusieron a llevar agua. Se negó porque las alpargatas le habían llagado los pies. Se quejó al comandante, que mandó a los cabos hacerse respetar «á todo trance». Volvieron a pegarle y lo hirieron. Según el informe oficial, él los insultó y amenazó. El juez quiso procesar al comandante. El gobernador y el Gobierno lo impidieron. El papel deja abierto que respondan los cabos.",
+   "source": "tol57",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "date_kind": "within"
+  },
+  "ma8": {
+   "title_es": "Quieren sacar a las presas de la cárcel de Málaga para dejar sitio a los demás",
+   "type": "MEASURE",
+   "date": "1858-05-26",
+   "place": "Málaga",
+   "place_role": "happened",
+   "reality": "attempted",
+   "level": "main",
+   "description_es": "Pensaban llevarlas al segundo piso del correccional de San Carlos. El Ayuntamiento iba a mirar el local. La razón que dan es dar más sitio a los demás presos. No sabemos si se hizo.",
+   "source": "mal58",
+   "page": "p. 3",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ]
+  },
+  "pr9": {
+   "title_es": "El alcalde de Prado del Rey manda a dos presas a su casa porque la cárcel no tiene sitio",
+   "type": "MEASURE",
+   "date": "..1859-10-24",
+   "place": "Prado del Rey",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La cárcel era una sola sala, insegura y malsana, para cinco o seis personas. Iban a juntarse allí hombres y mujeres. El mismo alcalde las había condenado. Un juez quiso procesarlo por soltarlas, y el Gobierno le dio la razón al alcalde. No se dice qué falta cometieron ellas ni cómo se llamaban.",
+   "source": "pra59",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.PRISONER",
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "ca0": {
+   "title_es": "Los jefes de las prisiones podrán leer las cartas de los presos y quedarse su dinero en depósito",
+   "type": "RULE",
+   "date": "1860-10-02",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Debían abrirlas delante del preso y dárselas, salvo que revelaran un delito. El dinero iba entero a una libreta de ahorros a su nombre. La orden compara a los condenados con menores de edad. Nació de unos envíos de dinero retenidos en Ceuta.",
+   "source": "car60",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.PRISONER",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "LEG.PRISONER",
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    },
+    {
+     "place": "Ceuta"
+    }
+   ]
+  },
+  "re1": {
+   "title_es": "España tiene a 2.021 mujeres presas a fines de 1861, tres de cada cuatro por robos y hurtos",
+   "type": "MEASURE",
+   "date": "1861-12-31",
+   "place": "España",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Más de la mitad cumplía por hurto, es decir, robar sin violencia: 1.100. Otras 422 por robo, 115 por homicidio, 70 por infanticidio y 10 por vagar o mendigar. Había 246 menores de veinte años. A Coruña y Pontevedra eran las provincias con más. En ese año murieron 80. No se da ningún nombre.",
+   "source": "rec61",
+   "page": "pp. 2-3",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "ppo",
+   "predicate": "group",
+   "source": "pob37",
+   "page": "p. 1",
+   "quote": "al modo de socorrer á los presos pobres",
+   "date": "1837-05-03",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "presos pobres",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ppo",
+   "predicate": "group",
+   "source": "pob37",
+   "page": "p. 1",
+   "quote": "al modo de socorrer á los presos pobres",
+   "date": "1837-05-03",
+   "speaker": "administration",
+   "value": "POV.POOR",
+   "term": "presos pobres",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ppo",
+   "predicate": "takes_part_in",
+   "source": "pob37",
+   "page": "p. 1",
+   "quote": "en cuyas cárceles existan presos pobres encausados por jueces y tribunales tanto civiles como militares",
+   "date": "1837-05-03",
+   "speaker": "administration",
+   "object": "po3",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jro",
+   "predicate": "group",
+   "source": "bon39",
+   "page": "p. 1",
+   "quote": "mandando entregar á dicho presidiario",
+   "date": "..1839-03-15",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "presidiario",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jro",
+   "predicate": "takes_part_in",
+   "source": "bon39",
+   "page": "p. 1",
+   "quote": "Habiendo fallecido en el presidio de Bonanza Joaquin Rodriguez",
+   "date": "..1839-03-15",
+   "speaker": "administration",
+   "object": "bo9",
+   "value": "affected",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jro",
+   "predicate": "death",
+   "source": "bon39",
+   "page": "p. 1",
+   "quote": "Habiendo fallecido en el presidio de Bonanza Joaquin Rodriguez",
+   "date": "..1839-03-15",
+   "speaker": "administration",
+   "value": "Murió preso en Bonanza",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jro",
+   "predicate": "was_in",
+   "source": "bon39",
+   "page": "p. 1",
+   "quote": "desde el presidio de Bonanza, donde se hallaba destinado",
+   "date": "..1839-03-15",
+   "speaker": "administration",
+   "value": "Bonanza",
+   "presence": "present",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jro",
+   "predicate": "native_of",
+   "source": "bon39",
+   "page": "p. 1",
+   "quote": "por ser natural de aquella ciudad",
+   "date": "1839",
+   "speaker": "administration",
+   "value": "Granada",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jro",
+   "predicate": "occupation",
+   "source": "bon39",
+   "page": "p. 1",
+   "quote": "en el extinguido regimiento 2.º de Cataluña, del que era soldado",
+   "date": "..1839",
+   "speaker": "administration",
+   "value": "soldado",
+   "term_unconfirmed": "soldado",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jro",
+   "predicate": "property",
+   "source": "bon39",
+   "page": "p. 1",
+   "quote": "la cantidad de 225 rs. vn. procedentes de alcances á su favor",
+   "date": "..1839-03-15",
+   "speaker": "administration",
+   "value": "Se le debían 225 reales de su paga de soldado",
+   "money": [
+    {
+     "kind": "wage",
+     "amount": "225 real",
+     "system": "CAS.VELLON",
+     "direction": "in"
+    }
+   ],
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vam",
+   "predicate": "group",
+   "source": "val39",
+   "page": "p. 2",
+   "quote": "la escuela para muchachos y la enfermería",
+   "date": "1839-12-07",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "presidiarios",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vam",
+   "predicate": "group",
+   "source": "val39",
+   "page": "p. 2",
+   "quote": "aquellos desgraciados que, nacidos en la miseria y abandono",
+   "date": "1839-12-07",
+   "speaker": "administration",
+   "value": "POV.POOR",
+   "term": "nacidos en la miseria",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vam",
+   "predicate": "takes_part_in",
+   "source": "val39",
+   "page": "p. 2",
+   "quote": "aquellos desgraciados que, nacidos en la miseria y abandono",
+   "date": "1839-12-07",
+   "speaker": "administration",
+   "object": "va9",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vam",
+   "predicate": "was_in",
+   "source": "val39",
+   "page": "p. 2",
+   "quote": "el presidio correccional de Valencia",
+   "date": "1839-12-07",
+   "speaker": "administration",
+   "value": "Valencia",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vam",
+   "predicate": "other",
+   "source": "val39",
+   "page": "p. 2",
+   "quote": "se les enseña á leer, escribir",
+   "date": "1839-12-07",
+   "speaker": "administration",
+   "value": "Aprendían a leer, escribir, contar y un oficio",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mon",
+   "predicate": "occupation",
+   "source": "val39",
+   "page": "p. 2",
+   "quote": "comandante D. Manuel Montesinos",
+   "date": "1839-12-07",
+   "speaker": "administration",
+   "value": "comandante de la prisión",
+   "term_unconfirmed": "comandante de la prisión",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mon",
+   "predicate": "was_in",
+   "source": "val39",
+   "page": "p. 2",
+   "quote": "comandante D. Manuel Montesinos y del mayor D. Tomas Martin, á quienes seríamos injustos si no tributásemos el elogio merecido, esperando que dentro de poco el presidio correccional de Valencia",
+   "date": "1839-12-07",
+   "speaker": "administration",
+   "value": "Valencia",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mon",
+   "predicate": "guardian_of",
+   "source": "val39",
+   "page": "p. 2",
+   "quote": "comandante D. Manuel Montesinos",
+   "date": "1839-12-07",
+   "speaker": "administration",
+   "object": "vam",
+   "value": "Mandaba la prisión",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ce1",
+   "predicate": "group",
+   "source": "ceu41",
+   "page": "p. 3",
+   "quote": "cubrir la desnudez de los presidiarios",
+   "date": "1841-10",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "presidiarios",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ce1",
+   "predicate": "takes_part_in",
+   "source": "ceu41",
+   "page": "p. 3",
+   "quote": "cubrir la desnudez de los presidiarios",
+   "date": "1841-10",
+   "speaker": "administration",
+   "object": "c41",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ce1",
+   "predicate": "was_in",
+   "source": "ceu41",
+   "page": "p. 3",
+   "quote": "cubrir la desnudez de los presidiarios",
+   "date": "1841-10",
+   "speaker": "administration",
+   "value": "Ceuta",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ce1",
+   "predicate": "other",
+   "source": "ceu41",
+   "page": "p. 3",
+   "quote": "de los construidos en los talleres de aquel establecimiento presidial",
+   "date": "1841-10",
+   "speaker": "administration",
+   "value": "Hacían las telas y la ropa en los talleres",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cue",
+   "predicate": "group",
+   "source": "cue44",
+   "page": "p. 2",
+   "quote": "el cabo de presidarios Pedro Cuesta",
+   "date": "1844-04-07",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "cabo de presidarios",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cue",
+   "predicate": "takes_part_in",
+   "source": "cue44",
+   "page": "p. 2",
+   "quote": "el cabo de presidarios Pedro Cuesta",
+   "date": "1844-04-07",
+   "speaker": "administration",
+   "object": "cu4",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cue",
+   "predicate": "was_in",
+   "source": "cue44",
+   "page": "p. 2",
+   "quote": "calle de Tantarantana intentó suicidarse el cabo de presidarios Pedro Cuesta",
+   "date": "1844-04-07",
+   "speaker": "administration",
+   "value": "Barcelona",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cue",
+   "predicate": "other",
+   "source": "cue44",
+   "page": "p. 2",
+   "quote": "un papel escrito que al parecer traia preparado, y entregó el paciente al alcalde de barrio en el acto de constituirse al punto de la ocurrencia, da á conocer los motivos de tan premeditada resolucion",
+   "date": "1844-04-07",
+   "speaker": "administration",
+   "value": "Entregó un papel que contaba sus motivos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jor",
+   "predicate": "group",
+   "source": "jor44",
+   "page": "p. 1",
+   "quote": "las concesiones de confinados hechas hasta el dia",
+   "date": "1844-04-30",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "confinados",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "jor",
+   "predicate": "takes_part_in",
+   "source": "jor44",
+   "page": "p. 1",
+   "quote": "las concesiones de confinados hechas hasta el dia á corporaciones, autoridades, establecimientos y particulares",
+   "date": "1844-04-30",
+   "speaker": "administration",
+   "object": "jo4",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bre",
+   "predicate": "group",
+   "source": "bad45",
+   "page": "p. 2",
+   "quote": "ha dictado á un presidiario que mató",
+   "date": "1845-02-19",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "presidiario",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bra",
+   "predicate": "group",
+   "source": "bad45",
+   "page": "p. 2",
+   "quote": "con una presa y encausada",
+   "date": "1845-02-19",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "presa",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bre",
+   "predicate": "takes_part_in",
+   "source": "bad45",
+   "page": "p. 2",
+   "quote": "la sentencia de garrote vil que la audiencia de Cáceres ha dictado á un presidiario",
+   "date": "1845-02-19",
+   "speaker": "administration",
+   "object": "ba5",
+   "value": "convicted",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bra",
+   "predicate": "takes_part_in",
+   "source": "bad45",
+   "page": "p. 2",
+   "quote": "con una presa y encausada",
+   "date": "1845-02-19",
+   "speaker": "administration",
+   "object": "ba5",
+   "value": "affected",
+   "modality": "alleged"
+  },
+  {
+   "subject": "bre",
+   "predicate": "sentence",
+   "source": "bad45",
+   "page": "p. 2",
+   "quote": "la sentencia de garrote vil que la audiencia de Cáceres ha dictado á un presidiario",
+   "date": "1845-02-19",
+   "speaker": "administration",
+   "value": "Muerte en el garrote",
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "ordered",
+     "words": "garrote vil"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "bre",
+   "predicate": "spouse_of",
+   "source": "bad45",
+   "page": "p. 2",
+   "quote": "dícese que hoy se ha casado el reo en la capilla con una presa",
+   "date": "1845-02-19",
+   "speaker": "administration",
+   "object": "bra",
+   "modality": "alleged"
+  },
+  {
+   "subject": "bra",
+   "predicate": "charged_with",
+   "source": "bad45",
+   "page": "p. 2",
+   "quote": "encausada por delito de infanticidio",
+   "date": "1845-02-19",
+   "speaker": "administration",
+   "modality": "alleged",
+   "offences": [
+    {
+     "code": "homicide",
+     "words": "infanticidio"
+    }
+   ]
+  },
+  {
+   "subject": "bre",
+   "predicate": "was_in",
+   "source": "bad45",
+   "page": "p. 2",
+   "quote": "hoy se ha casado el reo en la capilla",
+   "date": "1845-02-19",
+   "speaker": "administration",
+   "value": "Badajoz",
+   "presence": "present",
+   "modality": "alleged"
+  },
+  {
+   "subject": "bra",
+   "predicate": "was_in",
+   "source": "bad45",
+   "page": "p. 2",
+   "quote": "hoy se ha casado el reo en la capilla con una presa",
+   "date": "1845-02-19",
+   "speaker": "administration",
+   "value": "Badajoz",
+   "presence": "present",
+   "modality": "alleged"
+  },
+  {
+   "subject": "lac",
+   "predicate": "group",
+   "source": "zar45",
+   "page": "p. 2",
+   "quote": "varios de los confinados á presidio por las causas de los robos de Barbastro y de la muerte del general Esteller: entre estos últimos marcharon los señores Lacruz y Lasala",
+   "date": "1845-07-20",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "confinados á presidio",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lac",
+   "predicate": "takes_part_in",
+   "source": "zar45",
+   "page": "p. 2",
+   "quote": "entre estos últimos marcharon los señores Lacruz y Lasala",
+   "date": "1845-07-20",
+   "speaker": "administration",
+   "object": "za5",
+   "value": "convicted",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lac",
+   "predicate": "was_in",
+   "source": "zar45",
+   "page": "p. 2",
+   "quote": "salieron de esta capital con direccion á Valencia",
+   "date": "1845-07-20",
+   "speaker": "administration",
+   "value": "Zaragoza",
+   "presence": "left",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lac",
+   "predicate": "was_in",
+   "source": "zar45",
+   "page": "p. 2",
+   "quote": "salieron de esta capital con direccion á Valencia",
+   "date": "1845-07-20",
+   "speaker": "administration",
+   "value": "Valencia",
+   "presence": "bound_for",
+   "modality": "recorded"
+  },
+  {
+   "subject": "las",
+   "predicate": "group",
+   "source": "zar45",
+   "page": "p. 2",
+   "quote": "varios de los confinados á presidio por las causas de los robos de Barbastro y de la muerte del general Esteller: entre estos últimos marcharon los señores Lacruz y Lasala",
+   "date": "1845-07-20",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "confinados á presidio",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "las",
+   "predicate": "takes_part_in",
+   "source": "zar45",
+   "page": "p. 2",
+   "quote": "entre estos últimos marcharon los señores Lacruz y Lasala",
+   "date": "1845-07-20",
+   "speaker": "administration",
+   "object": "za5",
+   "value": "convicted",
+   "modality": "recorded"
+  },
+  {
+   "subject": "las",
+   "predicate": "was_in",
+   "source": "zar45",
+   "page": "p. 2",
+   "quote": "salieron de esta capital con direccion á Valencia",
+   "date": "1845-07-20",
+   "speaker": "administration",
+   "value": "Zaragoza",
+   "presence": "left",
+   "modality": "recorded"
+  },
+  {
+   "subject": "las",
+   "predicate": "was_in",
+   "source": "zar45",
+   "page": "p. 2",
+   "quote": "salieron de esta capital con direccion á Valencia",
+   "date": "1845-07-20",
+   "speaker": "administration",
+   "value": "Valencia",
+   "presence": "bound_for",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lac",
+   "predicate": "tied_to",
+   "source": "zar45",
+   "page": "p. 2",
+   "quote": "entre estos últimos marcharon los señores Lacruz y Lasala",
+   "date": "1845-07-20",
+   "speaker": "administration",
+   "object": "las",
+   "tie_kind": "confinement",
+   "value": "Iban presos en el mismo grupo y por la misma causa",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cpr",
+   "predicate": "group",
+   "source": "ceu46",
+   "page": "p. 4",
+   "quote": "la última pena un presidario",
+   "date": "1846-01-09",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "presidario",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cpr",
+   "predicate": "takes_part_in",
+   "source": "ceu46",
+   "page": "p. 4",
+   "quote": "sufrió la última pena un presidario",
+   "date": "1846-01-09",
+   "speaker": "administration",
+   "object": "c46",
+   "value": "convicted",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cpr",
+   "predicate": "death",
+   "source": "ceu46",
+   "page": "p. 4",
+   "quote": "sufrió la última pena un presidario",
+   "date": "1846-01-09",
+   "speaker": "administration",
+   "value": "Ejecutado",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cpr",
+   "predicate": "was_in",
+   "source": "ceu46",
+   "page": "p. 4",
+   "quote": "Durante las 24 horas que ha permanecido en capilla",
+   "date": "1846-01-09",
+   "speaker": "administration",
+   "value": "Ceuta",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cpr",
+   "predicate": "sentence",
+   "source": "ceu46",
+   "page": "p. 4",
+   "quote": "la última pena un presidario por haber dado muerte violenta á un compañero suyo",
+   "date": "1846-01-09",
+   "speaker": "administration",
+   "value": "Muerte",
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "carried_out",
+     "words": "la última pena"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "gab",
+   "predicate": "group",
+   "source": "gal46",
+   "page": "p. 3",
+   "quote": "del método de vida que llevan las penadas",
+   "date": "1846-11",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "penadas",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gab",
+   "predicate": "takes_part_in",
+   "source": "gal46",
+   "page": "p. 3",
+   "quote": "del método de vida que llevan las penadas",
+   "date": "1846-11",
+   "speaker": "administration",
+   "object": "ga6",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gab",
+   "predicate": "was_in",
+   "source": "gal46",
+   "page": "p. 3",
+   "quote": "el edificio que ocupa la penitenciaría de mugeres",
+   "date": "1846-11",
+   "speaker": "administration",
+   "value": "Barcelona",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gab",
+   "predicate": "occupation",
+   "source": "gal46",
+   "page": "p. 3",
+   "quote": "principalmente á la de tejer, hilar cáñamo y hacer calceta",
+   "date": "1846-11",
+   "speaker": "administration",
+   "value": "tejedoras e hilanderas en la prisión",
+   "term_unconfirmed": "tejedoras e hilanderas en la prisión",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gab",
+   "predicate": "other",
+   "source": "gal46",
+   "page": "p. 3",
+   "quote": "pudiéndola retirar en el dia en que consiga su libertad",
+   "date": "1846-11",
+   "speaker": "administration",
+   "value": "Solo podían retirar sus ahorros al quedar libres",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gab",
+   "predicate": "other",
+   "source": "gal46",
+   "page": "p. 3",
+   "quote": "del estado ruinoso en que se encuentra una de las cuadras del edificio, y de que hasta ahora han sido desatendidas",
+   "date": "1846-11",
+   "speaker": "administration",
+   "value": "Una sala estaba en ruinas y nadie había hecho caso",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rul",
+   "predicate": "occupation",
+   "source": "gal46",
+   "page": "p. 3",
+   "quote": "al celoso director D. Jaime Rull",
+   "date": "1846-11",
+   "speaker": "administration",
+   "value": "director de la prisión de mujeres",
+   "term_unconfirmed": "director de la prisión de mujeres",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rul",
+   "predicate": "was_in",
+   "source": "gal46",
+   "page": "p. 3",
+   "quote": "al celoso director D. Jaime Rull",
+   "date": "1846-11",
+   "speaker": "administration",
+   "value": "Barcelona",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rul",
+   "predicate": "guardian_of",
+   "source": "gal46",
+   "page": "p. 3",
+   "quote": "al celoso director D. Jaime Rull",
+   "date": "1846-11",
+   "speaker": "administration",
+   "object": "gab",
+   "value": "Dirigía la prisión",
+   "modality": "recorded"
+  },
+  {
+   "subject": "flo",
+   "predicate": "group",
+   "source": "lop51",
+   "page": "p. 3",
+   "quote": "vecino de Burujon y confinado cumplido",
+   "date": "..1851-09",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "confinado cumplido",
+   "stance": "affirms",
+   "note": "Ya había cumplido su condena.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "flo",
+   "predicate": "takes_part_in",
+   "source": "lop51",
+   "page": "p. 3",
+   "quote": "la captura del bandido Francisco Lopez",
+   "date": "1851-09",
+   "speaker": "administration",
+   "object": "lo1",
+   "value": "accused",
+   "modality": "recorded"
+  },
+  {
+   "subject": "flo",
+   "predicate": "vecino_of",
+   "source": "lop51",
+   "page": "p. 3",
+   "quote": "Francisco Lopez, vecino de Burujon",
+   "date": "1851-09",
+   "speaker": "administration",
+   "value": "Burujón",
+   "modality": "recorded"
+  },
+  {
+   "subject": "flo",
+   "predicate": "called",
+   "source": "lop51",
+   "page": "p. 3",
+   "quote": "la captura del bandido Francisco Lopez",
+   "date": "1851-09",
+   "speaker": "administration",
+   "value": "bandido",
+   "term": "bandido",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mur",
+   "predicate": "group",
+   "source": "mur56",
+   "page": "p. 4",
+   "quote": "el confinado Antonio Murillo Rodriguez",
+   "date": "1856-03-03",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "confinado",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mur",
+   "predicate": "group",
+   "source": "mur56",
+   "page": "p. 4",
+   "quote": "se habia fugado del calabozo en que estaba encerrado el confinado Antonio Murillo Rodriguez",
+   "date": "1856-03-03",
+   "speaker": "administration",
+   "value": "MOV.FUGITIVE",
+   "term": "fugado",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mur",
+   "predicate": "takes_part_in",
+   "source": "mur56",
+   "page": "p. 4",
+   "quote": "se habia fugado del calabozo en que estaba encerrado el confinado Antonio Murillo Rodriguez",
+   "date": "1856-03-03",
+   "speaker": "administration",
+   "object": "mu6",
+   "value": "accused",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mur",
+   "predicate": "was_in",
+   "source": "mur56",
+   "page": "p. 4",
+   "quote": "se habia fugado del calabozo en que estaba encerrado el confinado Antonio Murillo Rodriguez",
+   "date": "1856-03-03",
+   "speaker": "administration",
+   "value": "Peñón de Vélez de la Gomera",
+   "presence": "left",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mur",
+   "predicate": "other",
+   "source": "mur56",
+   "page": "p. 4",
+   "quote": "la dejada de los grillos que tenia puestos",
+   "date": "1856-03-03",
+   "speaker": "administration",
+   "value": "Llevaba grillos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mgu",
+   "predicate": "group",
+   "source": "mur56",
+   "page": "p. 4",
+   "quote": "se hallan presos el Teniente, un sargento, un cabo y cinco individuos de tropa que componian la guardia que custodiaba á Murillo",
+   "date": "1856-03",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "presos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mgu",
+   "predicate": "takes_part_in",
+   "source": "mur56",
+   "page": "p. 4",
+   "quote": "se hallan presos el Teniente, un sargento, un cabo y cinco individuos de tropa que componian la guardia que custodiaba á Murillo",
+   "date": "1856-03",
+   "speaker": "administration",
+   "object": "mu6",
+   "value": "accused",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mgu",
+   "predicate": "size",
+   "source": "mur56",
+   "page": "p. 4",
+   "quote": "un sargento, un cabo y cinco individuos de tropa",
+   "date": "1856-03",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "imprisoned",
+     "amount": "8 person",
+     "origin": "stated"
+    }
+   ],
+   "note": "Con el teniente son ocho, según nuestra suma.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mgu",
+   "predicate": "guardian_of",
+   "source": "mur56",
+   "page": "p. 4",
+   "quote": "la guardia que custodiaba á Murillo",
+   "date": "1856-03-03",
+   "speaker": "administration",
+   "object": "mur",
+   "value": "Lo vigilaban la noche de la fuga",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ron",
+   "predicate": "group",
+   "source": "tol57",
+   "page": "p. 1",
+   "quote": "del confinado Eduardo Ronquillo no deben",
+   "date": "..1857-06-26",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "confinado",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ron",
+   "predicate": "takes_part_in",
+   "source": "tol57",
+   "page": "p. 1",
+   "quote": "los cuales le apalearon y causaron lesiones ménos graves",
+   "date": "..1857-06-26",
+   "speaker": "administration",
+   "object": "ro7",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "blows"
+    }
+   ],
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ron",
+   "predicate": "was_in",
+   "source": "tol57",
+   "page": "p. 1",
+   "quote": "fué apresado y entregado nuevamente en el presidio de Toledo",
+   "date": "..1857-06-26",
+   "speaker": "administration",
+   "value": "Toledo",
+   "presence": "present",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ron",
+   "predicate": "group",
+   "source": "tol57",
+   "page": "p. 1",
+   "quote": "habiendo quebrantado su condena Eduardo Ronquillo",
+   "date": "..1857-06-26",
+   "speaker": "administration",
+   "value": "MOV.FUGITIVE",
+   "term": "quebrantado su condena",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ron",
+   "predicate": "testimony",
+   "source": "tol57",
+   "page": "p. 1",
+   "quote": "manifestando que las esparteñas que llevaba le tenian llagados los piés, le castigaron los cabos con las varas",
+   "date": "..1857-06-26",
+   "speaker": "self",
+   "value": "Dijo que las alpargatas le habían llagado los pies",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "takes_part_in",
+   "source": "tol57",
+   "page": "p. 1",
+   "quote": "para procesar á D. Antonio Reguera, de cuyo",
+   "date": "..1857-06-26",
+   "speaker": "administration",
+   "object": "ro7",
+   "value": "accused",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "occupation",
+   "source": "tol57",
+   "page": "p. 1",
+   "quote": "D. Antonio Reguera, Comandante del presidio",
+   "date": "..1857-06-26",
+   "speaker": "administration",
+   "value": "comandante de la prisión",
+   "term_unconfirmed": "comandante de la prisión",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "was_in",
+   "source": "tol57",
+   "page": "p. 1",
+   "quote": "D. Antonio Reguera, Comandante del presidio",
+   "date": "..1857-06-26",
+   "speaker": "administration",
+   "value": "Toledo",
+   "presence": "present",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "guardian_of",
+   "source": "tol57",
+   "page": "p. 1",
+   "quote": "D. Antonio Reguera, Comandante del presidio",
+   "date": "..1857-06-26",
+   "speaker": "administration",
+   "object": "ron",
+   "value": "Mandaba la prisión donde estaba",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mam",
+   "predicate": "group",
+   "source": "mal58",
+   "page": "p. 3",
+   "quote": "trasladar á las mujeres presas",
+   "date": "1858-05-26",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "mujeres presas",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mam",
+   "predicate": "takes_part_in",
+   "source": "mal58",
+   "page": "p. 3",
+   "quote": "trasladar á las mujeres presas",
+   "date": "1858-05-26",
+   "speaker": "administration",
+   "object": "ma8",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mam",
+   "predicate": "was_in",
+   "source": "mal58",
+   "page": "p. 3",
+   "quote": "trasladar á las mujeres presas en el mismo establecimiento",
+   "date": "1858-05-26",
+   "speaker": "administration",
+   "value": "Málaga",
+   "presence": "present",
+   "modality": "recorded"
+  },
+  {
+   "subject": "prm",
+   "predicate": "group",
+   "source": "pra59",
+   "page": "p. 1",
+   "quote": "á dos mujeres que estaban en la cárcel extinguiendo condena",
+   "date": "..1859-10-24",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "mujeres sentenciadas",
+   "stance": "affirms",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "prm",
+   "predicate": "takes_part_in",
+   "source": "pra59",
+   "page": "p. 1",
+   "quote": "mandar que las mujeres sentenciadas pasasen á sus respectivas casas",
+   "date": "..1859-10-24",
+   "speaker": "administration",
+   "object": "pr9",
+   "value": "beneficiary",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "prm",
+   "predicate": "size",
+   "source": "pra59",
+   "page": "p. 1",
+   "quote": "condenó á dos mujeres á sufrir cierto número de dias de arresto",
+   "date": "..1859-10-24",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "imprisoned",
+     "amount": "2 person",
+     "origin": "stated"
+    }
+   ],
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "prm",
+   "predicate": "was_in",
+   "source": "pra59",
+   "page": "p. 1",
+   "quote": "á dos mujeres que estaban en la cárcel extinguiendo condena",
+   "date": "..1859-10-24",
+   "speaker": "administration",
+   "value": "Prado del Rey",
+   "presence": "present",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tru",
+   "predicate": "takes_part_in",
+   "source": "pra59",
+   "page": "p. 1",
+   "quote": "para procesar á D. Lorenzo Trujillo, Alcalde de Prado del Rey",
+   "date": "..1859-10-24",
+   "speaker": "administration",
+   "object": "pr9",
+   "value": "accused",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tru",
+   "predicate": "occupation",
+   "source": "pra59",
+   "page": "p. 1",
+   "quote": "D. Lorenzo Trujillo, Alcalde de Prado del Rey",
+   "date": "..1859-10-24",
+   "speaker": "administration",
+   "value": "alcalde",
+   "term_unconfirmed": "alcalde",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tru",
+   "predicate": "was_in",
+   "source": "pra59",
+   "page": "p. 1",
+   "quote": "D. Lorenzo Trujillo, Alcalde de Prado del Rey",
+   "date": "..1859-10-24",
+   "speaker": "administration",
+   "value": "Prado del Rey",
+   "presence": "present",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "prm",
+   "predicate": "other",
+   "source": "pra59",
+   "page": "p. 1",
+   "quote": "una sala capaz de contener cinco ó seis personas, insegura y mal sana",
+   "date": "..1859-10-24",
+   "speaker": "administration",
+   "value": "La cárcel era una sola sala insegura y malsana",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cap",
+   "predicate": "group",
+   "source": "car60",
+   "page": "p. 1",
+   "quote": "pueden intervenir la correspondencia de los confinados",
+   "date": "1860-10-02",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "confinados",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cap",
+   "predicate": "takes_part_in",
+   "source": "car60",
+   "page": "p. 1",
+   "quote": "pueden intervenir la correspondencia de los confinados",
+   "date": "1860-10-02",
+   "speaker": "administration",
+   "object": "ca0",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cap",
+   "predicate": "other",
+   "source": "car60",
+   "page": "p. 1",
+   "quote": "los penados que se hallan privados de todos los derechos civiles",
+   "date": "1860-10-02",
+   "speaker": "administration",
+   "value": "No tenían ningún derecho civil",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rec",
+   "predicate": "group",
+   "source": "rec61",
+   "page": "pp. 2-3",
+   "quote": "las reclusas existentes en el año 1861, clasificadas por delitos",
+   "date": "1861-12-31",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "reclusas",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rec",
+   "predicate": "takes_part_in",
+   "source": "rec61",
+   "page": "pp. 2-3",
+   "quote": "las reclusas existentes en el año 1861, clasificadas por delitos",
+   "date": "1861-12-31",
+   "speaker": "administration",
+   "object": "re1",
+   "value": "convicted",
+   "modality": "recorded"
+  },
+  {
+   "subject": "rec",
+   "predicate": "size",
+   "source": "rec61",
+   "page": "pp. 2-3",
+   "quote": "Existencia para el año siguiente 2.021",
+   "date": "1861-12-31",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "imprisoned",
+     "amount": "2021 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "rec",
+   "predicate": "size",
+   "source": "rec61",
+   "page": "pp. 2-3",
+   "quote": "Fallecidas 80",
+   "date": "1861",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "died",
+     "amount": "80 person",
+     "origin": "stated"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "rec",
+   "predicate": "size",
+   "source": "rec61",
+   "page": "pp. 2-3",
+   "quote": "Hurtos 1.100",
+   "date": "1861-12-31",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "other",
+     "amount": "1100 person",
+     "origin": "stated",
+     "our_words": "presas por hurto"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "rec",
+   "predicate": "size",
+   "source": "rec61",
+   "page": "pp. 2-3",
+   "quote": "Robos 422",
+   "date": "1861-12-31",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "other",
+     "amount": "422 person",
+     "origin": "stated",
+     "our_words": "presas por robo"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "rec",
+   "predicate": "size",
+   "source": "rec61",
+   "page": "pp. 2-3",
+   "quote": "Homicidio 115",
+   "date": "1861-12-31",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "other",
+     "amount": "115 person",
+     "origin": "stated",
+     "our_words": "presas por homicidio"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "rec",
+   "predicate": "size",
+   "source": "rec61",
+   "page": "pp. 2-3",
+   "quote": "Infanticidio 70",
+   "date": "1861-12-31",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "other",
+     "amount": "70 person",
+     "origin": "stated",
+     "our_words": "presas por infanticidio"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "rec",
+   "predicate": "size",
+   "source": "rec61",
+   "page": "pp. 2-3",
+   "quote": "Aborto 4",
+   "date": "1861-12-31",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "other",
+     "amount": "4 person",
+     "origin": "stated",
+     "our_words": "presas por aborto"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "rec",
+   "predicate": "size",
+   "source": "rec61",
+   "page": "pp. 2-3",
+   "quote": "Adulterio 19",
+   "date": "1861-12-31",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "other",
+     "amount": "19 person",
+     "origin": "stated",
+     "our_words": "presas por adulterio"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "rec",
+   "predicate": "size",
+   "source": "rec61",
+   "page": "pp. 2-3",
+   "quote": "Vagancia y mendicidad 10",
+   "date": "1861-12-31",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "other",
+     "amount": "10 person",
+     "origin": "stated",
+     "our_words": "presas por vagar y mendigar"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "rec",
+   "predicate": "size",
+   "source": "rec61",
+   "page": "pp. 2-3",
+   "quote": "Menores de 20 años 246",
+   "date": "1861-12-31",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "other",
+     "amount": "246 person",
+     "origin": "stated",
+     "our_words": "menores de 20 años"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "rec",
+   "predicate": "size",
+   "source": "rec61",
+   "page": "pp. 2-3",
+   "quote": "Coruña 175",
+   "date": "1861-12-31",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "other",
+     "amount": "175 person",
+     "origin": "stated",
+     "our_words": "nacidas en la provincia de A Coruña"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "rec",
+   "predicate": "size",
+   "source": "rec61",
+   "page": "pp. 2-3",
+   "quote": "Penas perpétuas 56",
+   "date": "1861-12-31",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "other",
+     "amount": "56 person",
+     "origin": "stated",
+     "our_words": "con condena para siempre"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "rec",
+   "predicate": "size",
+   "source": "rec61",
+   "page": "pp. 2-3",
+   "quote": "Reincidentes 275",
+   "date": "1861-12-31",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "other",
+     "amount": "275 person",
+     "origin": "stated",
+     "our_words": "condenadas más de una vez"
+    }
+   ],
+   "modality": "recorded"
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Diligencias por la captura de Francisco López en los montes de Fresnedoso, 1851",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "place": "Nuño Gómez",
+   "seen_in": "Gaceta de Madrid, 1851/6271, p. 3"
+  },
+  {
+   "what": "Causa por las lesiones de Eduardo Ronquillo en el presidio de Toledo, hacia 1857",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "place": "Toledo",
+   "seen_in": "Gaceta de Madrid, 1857/1636, p. 1"
+  },
+  {
+   "what": "Sumaria por la fuga de Antonio Murillo Rodríguez del Peñón de Vélez de la Gomera, 1856",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "place": "Peñón de Vélez de la Gomera",
+   "seen_in": "Gaceta de Madrid, 1856/1188, p. 4"
+  },
+  {
+   "what": "Causa contra Lacruz, Lasala y otros por la muerte del general Esteller en Zaragoza",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "place": "Zaragoza",
+   "seen_in": "Gaceta de Madrid, 1845/3968, p. 2"
+  },
+  {
+   "what": "Estados de las reclusas y confinados de España de 1857, 1858, 1859 y 1860 en la Gaceta (1859/127-131, 1860/021-031, 1861/180-186, 1862/001-017), sin transcribir",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "place": "España",
+   "seen_in": "Gaceta de Madrid, 1862/196, pp. 2-3"
+  }
+ ],
+ "readings": [
+  {
+   "source": "pob37",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "bon39",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "val39",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ceu41",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cue44",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "jor44",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "bad45",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "zar45",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "ceu46",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "gal46",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "lop51",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mur56",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "tol57",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mal58",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "pra59",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "car60",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "rec61",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
